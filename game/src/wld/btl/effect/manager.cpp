@@ -1,0 +1,146 @@
+// What owns the battle's effects (wld::btl::effect::Manager) and the functions that start an effect.
+
+#include <cstring>
+#include <new>
+
+#include "eft/manager.h"
+#include "fake.h"
+#include "math/vector.h"
+#include "wld/btl/effect.h"
+#include "wld/btl/unit/model.h"
+#include "wld/btl/unit/parts.h"
+#include "wld/chr/handle.h"
+
+namespace wld {
+namespace btl {
+namespace effect {
+
+// Kept (possibly original): hidden visibility, here and below: the original reaches it directly, as from its own file.
+__attribute__((visibility("hidden"))) Manager* g_Manager = nullptr;
+
+inline EffectHandle::EffectHandle(Effect* object) : Handle<Effect>(object) {}
+
+namespace {
+
+/** `effect` as an Effect, or null when its class is not one (the type tree of Effect::getType). */
+Effect* CastEffect(Effect* effect) {
+    const EffectType* type = effect->getType();
+    const EffectType* target = Effect::GetStaticType();
+    if (type != target) {
+        do {
+            type = type->m_Parent;
+        } while (type != nullptr && type != target);
+        effect = type == nullptr ? nullptr : effect;
+    }
+    return effect;
+}
+
+/**
+ * Puts a new effect in the manager's list, or gives its slot back when its eft effect could not
+ * start; the handle names it, or nothing.
+ */
+EffectHandle Finish(Manager* owner, Effect* effect) {
+    if (!effect->m_Handle.isValid()) {
+        effect->~Effect();
+        owner->m_Alloc.Free(effect);
+        effect = nullptr;
+    } else {
+        owner->m_List.push_back(*effect);
+    }
+    return EffectHandle(effect);
+}
+
+/** Puts a new effect in the manager's list, or gives its slot back, as Finish does; for the Entry with a scale. */
+// FAKE: written another way: the original reads the id through the address of the handle here.
+EffectHandle FinishSplit(Manager* owner, Effect* effect) {
+    eft::Handle* handle = &effect->m_Handle;
+    bool valid = false;
+    auto* target = handle->m_Effect;
+    if (target != nullptr) {
+        FAKE_VALUE_VOLATILE(handle);
+        valid = target->m_Id == handle->m_Id;
+    }
+    if (!valid) {
+        effect->~Effect();
+        owner->m_Alloc.Free(effect);
+        effect = nullptr;
+    } else {
+        owner->m_List.push_back(*effect);
+    }
+    return EffectHandle(effect);
+}
+
+}  // namespace
+
+Manager::Manager(BattleWork* work) : m_BattleWork(work) {
+    new (&m_Alloc) util::FastAllocLite<Effect, 0>;
+    m_Alloc.Initialize(0x200, 0x20);
+}
+
+Manager::~Manager() {
+    // The pool is a member of a union, so it is destroyed by hand.
+    m_Alloc.Finalize();
+    m_Alloc.~FastAllocLite<Effect, 0>();
+}
+
+Effect* Manager::find(const char* name) {
+    for (Effect& node : m_List) {
+        Effect* effect = CastEffect(&node);
+        if (std::strcmp(effect->m_Name, name) == 0) {
+            return effect;
+        }
+    }
+    return nullptr;
+}
+
+/** dst = src. */
+// FAKE: copied in three pieces from the front, because the original stores them in that order.
+static inline void AssignHeadFirst(eft::Handle& dst, const eft::Handle& src) {
+    u64 a, b;
+    u32 c;
+    std::memcpy(&a, &src, 8);
+    std::memcpy(&b, reinterpret_cast<const u8*>(&src) + 8, 8);
+    std::memcpy(&dst, &a, 8);
+    std::memcpy(&c, reinterpret_cast<const u8*>(&src) + 0x10, 4);
+    std::memcpy(reinterpret_cast<u8*>(&dst) + 8, &b, 8);
+    std::memcpy(reinterpret_cast<u8*>(&dst) + 0x10, &c, 4);
+}
+
+EffectHandle Entry(Manager* owner, const char* name, const char* label, const math::Vec3& pos,
+                   f32 scale, const math::Vec3& rot) {
+    Effect* effect = new (owner->m_Alloc.Alloc()) Effect(owner);
+    std::strcpy(effect->m_Name, name);
+    std::strcpy(effect->m_Label, label);
+    effect->m_Position = pos;
+    effect->m_Scale = math::Vec3(scale, scale, scale);
+    effect->m_Rot = rot;
+    AssignHeadFirst(effect->m_Handle, eft::g_Manager->entry(label, pos, rot, scale, false));
+    effect->setDefaultRotateOrder();
+    return FinishSplit(owner, effect);
+}
+
+EffectHandle Entry(Manager* owner, const char* name, const char* label, unit::UNITPARTS* parts,
+                   const char* locator) {
+    // Only effects of the "Eff_" kind can be put on a part.
+    if (std::strncmp(label, "Eff_", 4) != 0) {
+        return EffectHandle();
+    }
+    Effect* effect = new (owner->m_Alloc.Alloc()) Effect(owner);
+    std::strcpy(effect->m_Name, name);
+    std::strcpy(effect->m_Label, label);
+    if (parts != nullptr) {
+        AssignHeadFirst(effect->m_Handle,
+                        eft::g_Manager->entry(label, chr::ChrHandle(parts->m_Model.get()), locator,
+                                              nn::util::Vector3f::ConstantZero, 1.0f));
+    }
+    return Finish(owner, effect);
+}
+
+}  // namespace effect
+}  // namespace btl
+}  // namespace wld
+
+/** The manager's pool set-up, out of line here; BattleWork::init calls it. */
+template void util::FastAllocBase<wld::btl::effect::Effect, 0, u16>::Pool::Initialize(u16 capacity, u32 alignment);
+// Kept (possibly original): explicit instantiation, the counterpart of the extern template in the field object unit.
+template class util::FastAllocLite<wld::btl::effect::Effect, 0>;

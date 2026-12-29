@@ -1,0 +1,298 @@
+#pragma once
+
+// gfx::LightBase and the lights deriving from it (AmbientLight, DirectionalLight, PointLight, SpotLight), the
+// data of a light and the groups that own them. A light object is a handle: it keeps a weak reference to the
+// light's data, which the light group owns, and a pointer to that data for the setters.
+
+#include "as/string.h"
+#include <cstring>
+#include <memory>
+#include <utility>
+#include <vector>
+
+#include "nn/util/util_Vector.h"
+#include "types.h"
+
+namespace gfx {
+
+namespace models {
+class DefaultObj;
+}  // namespace models
+
+class LightBase;
+
+/** The unit vector a directional light shines along, from its azimuth and altitude in degrees. */
+nn::util::Vector3fType CalcLightDirection(f32 azimuth, f32 altitude);
+
+/**
+ * The data of one light: the point and spot lights a light group owns and the renderer's own lights
+ * (OwnedLight). It is changed through the LightBase handles and DefaultObj::forEachLight.
+ */
+struct alignas(16) LightInfo {
+    /** The kinds of light (m_Type). */
+    enum Type {
+        TYPE_POINT = 1,
+        TYPE_SPOT = 2,
+        TYPE_DIRECTIONAL = 3,
+        TYPE_AMBIENT = 4,
+    };
+
+    LightInfo();
+
+    /** Whether the light is called `name`. */
+    bool isNamed(const as::basic_string& name) const;
+
+    /** Copies `name`, cut to the size of m_Name. */
+    void setName(const char* name) {
+        strncpy(m_Name, name, sizeof(m_Name));
+        m_Name[sizeof(m_Name) - 1] = '\0';
+    }
+
+    s32 m_Type;                          // 0x00 (Type)
+    u8 pad_04[0x10 - 0x04];
+    nn::util::Vector3fType m_Direction;  // 0x10: of a directional or spot light
+    nn::util::Vector3fType m_Color;      // 0x20
+    nn::util::Vector3fType m_Position;   // 0x30
+    f32 m_OuterConeAngle;                // 0x40: of a spot light
+    f32 m_InnerConeAngle;                // 0x44
+    f32 m_OuterRadius;                   // 0x48: the far end of a spot light
+    f32 m_InnerRadius;                   // 0x4c: the near end of a spot light
+    bool m_Visible;                      // 0x50
+    u8 pad_51[0x54 - 0x51];
+    f32 m_Azimuth;                       // 0x54: of a directional or spot light
+    f32 m_Altitude;                      // 0x58
+    // The factor the light's own animation or fade puts on its intensity (0 to 1 for a fade,
+    // 0 to 100 from a light animation's position x), 1 by default. A lamp with 0 is skipped.
+    // DefaultObj::calcAnim steps the fade, LightAnimSet::applyTo writes the animated value.
+    f32 m_AnimIntensity;                 // 0x5c
+    // The script's multiplier (SetLightIntensitySubMul), 1 by default.
+    f32 m_IntensitySubMul;               // 0x60
+    f32 m_Intensity;                     // 0x64: the file's intensity
+    // Two values from the light's "LightParams" (entries 10 and 11 of a point light, 9 and 10 of
+    // a spot light) that TileBasedObj hands the lighting shader unread: 1, 1 by default.
+    f32 m_ShaderParams[2];               // 0x68
+    // The radii follow the bone's scale while set (chr::EnableLightRadiusScale).
+    bool m_RadiusScale;                  // 0x70
+    u8 pad_71[0x74 - 0x71];
+    // The largest axis scale of the bone the light is on (1 when m_RadiusScale is off);
+    // DefaultObj::calcAttachments writes it, the radii are multiplied by it.
+    f32 m_RadiusScaleFactor;             // 0x74
+    u8 pad_78[0x80 - 0x78];
+    // The bone matrix the light follows while m_UsesMatrix is set (LightBase::setMatrix).
+    nn::util::MatrixRowMajor4x3fType m_Matrix;  // 0x80
+    // The slot of gfx::OmniShadow the light casts its shadow with (0 or 1), or -1 for none.
+    s32 m_ShadowSlot;                    // 0xc0
+    s32 m_UsesMatrix;                    // 0xc4
+    // The "LightParams" entry 5 of a point light times 10 (0 for a spot light); TileBasedObj
+    // hands it to the lighting shader; the code gives no other use.
+    s32 m_ShaderParamTenths;                  // 0xc8
+    bool m_CastShadow;                   // 0xcc
+    bool m_DefaultCastShadow;            // 0xcd: what SetLightCastShadowToDefault restores
+    // The colour is scaled by the probes' light scale even when no probe header is loaded (set
+    // for the lights of a model's bones, clear for those of a light file; the effect manager
+    // passes its own flag on to the lights of a new effect).
+    bool m_ScaleWithoutProbes;           // 0xce
+    // The model drives the light: DefaultObj::calcAttachments moves it to its bone and
+    // DefaultObj::calcAnim fades it. True by default.
+    bool m_ModelControlled;              // 0xcf
+    bool reserved_d0;                         // 0xd0: true for the lights of a model
+    // The model's light animation writes the light (LightAnimSet::applyTo). True by default.
+    bool m_Animated;                     // 0xd1
+    // The colour is scaled by the probe header's light scale over its reference (the light's
+    // "LightParams" entry 6 of a point light or 7 of a spot light, above 0). True by default.
+    bool m_ScalesWithProbes;             // 0xd2
+    bool m_ApplyBackSurface;             // 0xd3
+    // What TileBasedObj::calcPost hands the lighting shader: the back colour's flag, no diffuse, a flag
+    // whose meaning only the shader knows, and which of the two falloffs the light uses. The last two are
+    // the "LightParams" entries 9 and 7 of a point light, 8 and 0 of a spot light.
+    bool m_BackFlag;                     // 0xd4
+    bool m_DiffuseOff;                   // 0xd5
+    u8 m_ShaderFlag;                        // 0xd6
+    u8 pad_d7;
+    s32 m_UsesAltFalloff;                       // 0xd8: TileBasedObj's m_HasAltFalloffLights
+    char m_Name[0x40];                   // 0xdc: "light<n>" for a group's lights
+    u8 pad_11c[0x120 - 0x11c];
+};
+static_assert(sizeof(LightInfo) == 0x120, "LightInfo layout");
+static_assert(offsetof(LightInfo, m_Visible) == 0x50, "LightInfo layout");
+static_assert(offsetof(LightInfo, m_RadiusScale) == 0x70, "LightInfo layout");
+static_assert(offsetof(LightInfo, m_ModelControlled) == 0xcf, "LightInfo layout");
+static_assert(offsetof(LightInfo, m_Name) == 0xdc, "LightInfo layout");
+typedef LightInfo LightData;
+
+// A file of light settings (DefaultObj::createLights reads the header at 0x430, its count at +4,
+// and the 0x60-byte records from 0x438). Unknown: the rest of its layout.
+class LightSetting;
+
+/** A handle on a light of a light group. */
+class LightBase {
+public:
+    LightBase();
+    LightBase(const LightBase& other);
+    LightBase& operator=(const LightBase& other) = default;
+    virtual ~LightBase();
+
+    /** Whether the light still exists (the script's isValid). */
+    bool isValid() const;
+    /**
+     * Places the light at the translation of `mtx` and points it along its row 2, keeping the matrix while
+     * the light follows a bone (DefaultObj::calcAttachments).
+     */
+    void setMatrix(const nn::util::MatrixRowMajor4x3fType& mtx);
+
+    /** Sets the direction of a directional or spot light from its azimuth and altitude. */
+    void setDirection(f32 azimuth, f32 altitude) {
+        if (isValid()) {
+            m_Light->m_Azimuth = azimuth;
+            m_Light->m_Altitude = altitude;
+            m_Light->m_Direction = CalcLightDirection(azimuth, altitude);
+        }
+    }
+
+    /** Sets the light's colour. */
+    void setColor(const nn::util::Vector3fType& color);
+    void setRadius(f32 outer, f32 inner);
+    void setInnerRadius(f32 radius);
+    void setOuterRadius(f32 radius);
+    void setConeAngles(f32 inner, f32 outer);
+    void setCastShadow(bool cast);
+    void setName(const char* name);
+    void setPosition(const nn::util::Vector3fType& position);
+    void setIntensity(f32 intensity);
+    void setAnimIntensity(f32 intensity);
+    void setScalesWithProbes(bool enable);
+    void setApplyBackSurface(bool enable);
+
+    std::weak_ptr<LightData> m_Data;  // 0x08
+    LightData* m_Light;               // 0x18: what m_Data refers to
+};
+static_assert(sizeof(LightBase) == 0x20, "LightBase layout");
+static_assert(offsetof(LightBase, m_Light) == 0x18, "LightBase layout");
+
+/** The script type gfx::PointLight (0x20 bytes). */
+class PointLight : public LightBase {
+public:
+    /**
+     * A handle to no light. The constructor and the destructor are defined in one source file, which keeps
+     * the vtable there.
+     */
+    PointLight();
+    PointLight(const PointLight& other);
+    // FAKE: a second copy constructor, inline for eft::EmitterLight; the plain one is defined in a source
+    // file.
+    struct InlineCopy {};
+    PointLight(const PointLight& other, InlineCopy) : LightBase(other) {}
+    PointLight& operator=(const PointLight& other) = default;
+    ~PointLight() override;
+
+    /** Shows or hides the light, if there is one. */
+    void setVisible(bool visible) {
+        if (isValid()) {
+            m_Light->m_Visible = visible;
+        }
+    }
+};
+static_assert(sizeof(PointLight) == 0x20, "PointLight layout");
+
+/** The script type gfx::SpotLight (0x20 bytes). */
+class SpotLight : public LightBase {
+public:
+    /** A handle to no light, as PointLight's. */
+    SpotLight();
+    SpotLight(const SpotLight& other);
+    // FAKE: as PointLight's.
+    struct InlineCopy {};
+    SpotLight(const SpotLight& other, InlineCopy) : LightBase(other) {}
+    SpotLight& operator=(const SpotLight& other) = default;
+    ~SpotLight() override;
+
+    /** Shows or hides the light, if there is one. */
+    void setVisible(bool visible) {
+        if (isValid()) {
+            m_Light->m_Visible = visible;
+        }
+    }
+
+    /** LightBase::setDirection, with the light read once (DefaultObj::createLights). */
+    void setDirection(f32 azimuth, f32 altitude) {
+        if (isValid()) {
+            LightInfo* light = m_Light;
+            light->m_Azimuth = azimuth;
+            light->m_Altitude = altitude;
+            light->m_Direction = CalcLightDirection(azimuth, altitude);
+        }
+    }
+};
+static_assert(sizeof(SpotLight) == 0x20, "SpotLight layout");
+
+/** The global (directional) light of a scene, held by the renderer. */
+class DirectionalLight : public LightBase {
+public:
+    static const s32 TYPE = LightData::TYPE_DIRECTIONAL;
+
+    ~DirectionalLight() override;
+};
+
+/** The ambient light of a scene. */
+class AmbientLight : public LightBase {
+public:
+    static const s32 TYPE = LightData::TYPE_AMBIENT;
+
+    ~AmbientLight() override;
+};
+
+/**
+ * A light that owns its data rather than leaving it to a light group: the renderer's global, event and effect
+ * lights.
+ */
+template <class T>
+struct OwnedLight {
+    /** Makes new data of the light's type called `name` and points the light at it. */
+    void create(const char* name);
+
+    T m_Handle;                          // 0x00
+    std::shared_ptr<LightData> m_Owner;  // 0x20
+};
+
+/** The point and spot lights of one scene. */
+class LightGroup {
+public:
+    /** Makes an empty group called `name`, of which at most 31 characters are kept. */
+    explicit LightGroup(const char* name);
+    ~LightGroup();
+
+    /** A new point light, named "light<n>". */
+    PointLight createPointLight();
+    /** A new spot light, named "light<n>". */
+    SpotLight createSpotLight();
+    /** Removes the light from the group. */
+    void destroyLight(const LightBase& light);
+
+    /** Records that `model` takes its lights from `setting` and makes them. */
+    void addLightAnim(models::DefaultObj* model, LightSetting* setting);
+    /** Frees the light animations of `model`, forgets it and releases their file. */
+    void removeLightAnim(models::DefaultObj* model);
+
+    /** The number of lights in the group. */
+    size_t getLightCount() const;
+
+    /** Drops every light and restarts the numbering of their names. */
+    void clear() {
+        m_Lights.clear();
+        m_NextLightId = 0;
+    }
+
+    std::vector<std::shared_ptr<LightInfo>> m_Lights;  // 0x00
+    // The models whose lights come from a light setting.
+    std::vector<std::pair<models::DefaultObj*, LightSetting*>> m_LightAnims;  // 0x18
+    char m_Name[0x20];   // 0x30
+    s32 m_NextLightId;   // 0x50: the number of the next light's name
+    bool m_IsEnabled;    // 0x54: true after construction (no reader is known)
+    u8 pad_55[0x58 - 0x55];
+    s32 reserved_58;     // 0x58: 0 after construction and never read
+    u8 pad_5c[0x60 - 0x5c];  // std::make_shared<LightGroup> allocates 0x78 bytes
+};
+static_assert(sizeof(LightGroup) == 0x60, "LightGroup layout");
+static_assert(offsetof(LightGroup, m_IsEnabled) == 0x54, "LightGroup layout");
+
+}  // namespace gfx

@@ -1,0 +1,699 @@
+// The field's partner manager (wld::fld::party::Manager).
+
+#include <string.h>
+
+#include <list>
+#include <new>
+#include <string>
+
+#include "wld/chr/kind_cast.h"
+#include "as/manager.h"
+#include "dbg/draw_manager.h"
+#include "fake.h"
+#include "gfx/cam/viewproj.h"
+#include "gfx/scene_obj.h"
+#include "wld/chr/chr.h"
+#include "wld/chr/hit_part.h"
+#include "wld/fld/chr_views.h"
+#include "wld/fld/manager.h"
+#include "wld/fld/party/active.h"
+#include "wld/fld/party/manager.h"
+#include "wld/fld/party/party.h"
+#include "wld/fld/party/state.h"
+#include "wld/fld/player/manager.h"
+#include "wld/fld/player/player.h"
+
+namespace wld {
+namespace fld {
+namespace party {
+
+/** A copy of the partners on the field. */
+// FAKE: Manager::getPartyList() for Party::updateMove, where the game has it inlined; the other callers use the
+// one in party.cpp.
+std::list<Party*> GetPartyListCopy(const Manager* manager) {
+    return manager->m_PartyList;
+}
+
+/** Forgets the script thread of `func`. */
+// FAKE: a function of its own, for Party::init (party.cpp).
+void ResetFuncAtLink(chr::ScriptFunc* func) {
+    func->m_Context.reset();
+}
+
+// The group of the wind's hit part.
+const u32 PART_GROUP_WIND = 5;
+// Mario's actions that keep the partner busy: the hiding in Vivian's shadow and Koops's shell attack.
+const u32 PLAYER_ACTION_ABILITY = player::ACTION_VIVIAN_HIDE | player::ACTION_KOURA_ATTACK;
+
+/** Whether the context of `handle` is running. */
+static inline bool IsContextRunning(const as::ContextHandle& handle) {
+    as::Context* context = handle.get();
+    return context != nullptr && context->m_State == as::Context::STATE_RUNNING;
+}
+
+Manager::Manager(cam::RoadData* road)
+    : chr::Manager(road),
+      m_Following(nullptr),
+      m_ScriptEntry(false),
+      m_CloudWindTimeMax(1000.0f),
+      m_CloudWindTime(0.0f),
+      m_CloudWindPower(1.0f),
+      m_CloudWindPowerMax(1.0f) {
+    m_PartyAlloc.Initialize(8, 0x20);
+}
+
+Manager::~Manager() {
+    m_PartyAlloc.Finalize();
+    m_PartyList.clear();
+}
+
+std::list<Party*> Manager::getActivePartyList() {
+    std::list<Party*> list;
+    for (chr::Chr& chr : m_ChrList) {
+        bool active = chr.m_ExistState != chr::EXIST_STATE_REMOVED && chr.m_StateReady;
+        if (active) {
+            const chr::ChrType* type = static_cast<const chr::ChrType*>(chr.getChrType());
+            Party* party = static_cast<Party*>(&chr);
+            if (!type->isKindOf(Party::GetStaticType())) {
+                party = nullptr;
+            }
+            list.push_back(party);
+        }
+    }
+    return list;
+}
+
+/** The first of the partners that are out, or null. */
+Party* GetFirstActiveParty() {
+    std::list<Party*> list = fld::g_Manager->m_PartyManager->getActivePartyList();
+    return list.begin() == list.end() ? nullptr : list.front();
+}
+
+/** Whether Flurrie is the partner that is out and blows her wind. */
+static inline bool IsBlowingWind() {
+    player::Player* mario = player::g_Manager->find("mario");
+    if (mario == nullptr) {
+        return false;
+    }
+    Party* party = g_Manager->m_Following;
+    if (party == nullptr || party->m_PartyMemberType != pouch::PARTY_CLOUD) {
+        return false;
+    }
+    bool running = IsContextRunning(party->m_Command);
+    if (IsContextRunning(party->m_CancelAction)) {
+        running = true;
+    }
+    if ((player::g_Manager->find("mario")->m_Flags->action & PLAYER_ACTION_ABILITY) == 0 && !running) {
+        return false;
+    }
+    return true;
+}
+
+/** `chr` as a partner, or null when it is none. */
+static inline Party* CastToParty(chr::Chr* chr) {
+    if (chr != nullptr) {
+        const chr::ChrType* type = static_cast<const chr::ChrType*>(chr->getChrType());
+        const chr::ChrType* target = Party::GetStaticType();
+        if (type == target) {
+            return static_cast<Party*>(chr);
+        }
+        do {
+            type = type->m_Parent;
+        } while (type != nullptr && type != target);
+        if (type == nullptr) {
+            return nullptr;
+        }
+        return static_cast<Party*>(chr);
+    }
+    return nullptr;
+}
+
+Party* Manager::find(const char* name) {
+    for (chr::Chr& chr : m_ChrList) {
+        if (strcmp(chr.m_Name, name) == 0) {
+            return CastToParty(&chr);
+        }
+    }
+    return nullptr;
+}
+
+void Manager::updateLast() {}
+
+bool Manager::canStartAbility() {
+    if (m_PartyList.empty()) {
+        return true;
+    }
+    for (Party* party : m_PartyList) {
+        if (party->m_Data != nullptr && party->m_Data->independent) {
+            if (IsContextRunning(party->m_ActionContext)) {
+                return false;
+            }
+            if (!party->isVisible()) {
+                return false;
+            }
+            continue;
+        }
+        if (!party->isVisible()) {
+            continue;
+        }
+        if (IsContextRunning(party->m_ActionContext)) {
+            return false;
+        }
+        if (party->m_NoFollowMove) {
+            return false;
+        }
+        if (party->m_StopRequest.get()) {
+            return false;
+        }
+        if (party->m_Action.get()) {
+            return false;
+        }
+    }
+    return true;
+}
+
+void Manager::remove(chr::Chr* chr) {
+    m_ChrList.erase(*chr);
+    Party* party = chr::KindCast<Party>(chr);
+    party->~Party();
+    m_PartyAlloc.Free(party);
+}
+
+#if ENCORE
+/**
+ * With more partners out than the game ever has (features/coop), an ability can leave one with a wrong place in the row, and the
+ * row would close into a ring. The list is always right, so the row is made from it before it changes.
+ */
+static void MendRow(Manager* manager) {
+    player::Player* const mario = player::g_Manager->find("mario");
+    if (mario == nullptr || manager->m_PartyList.size() < 3) {
+        return;
+    }
+    Party* before = nullptr;
+    for (Party* party : manager->m_PartyList) {
+        if (party == nullptr) {
+            continue;
+        }
+        party->m_Target.isSecond = before == nullptr;
+        party->m_Target.first = before;
+        party->m_Target.second = before == nullptr ? mario : nullptr;
+        party->m_NextFollower = nullptr;
+        (before == nullptr ? mario->m_Party : before->m_NextFollower) = party;
+        before = party;
+    }
+}
+#endif
+
+void Manager::removeParty(Party* party) {
+    if (party == nullptr) {
+        return;
+    }
+#if ENCORE
+    MendRow(this);
+#endif
+    if (m_Following == party) {
+        m_Following = nullptr;
+    }
+    // The partner after it follows what it followed.
+    if (party->m_Target.isSecond) {
+        Party* next = party->m_NextFollower;
+        player::Player* mario = player::g_Manager->find("mario");
+        mario->m_Party = next;
+        mario->m_PartyNoFollowArea = false;
+        if (next != nullptr) {
+            next->m_Target.first = nullptr;
+            next->m_Target.isSecond = true;
+            next->m_Target.second = player::g_Manager->find("mario");
+        }
+    } else {
+        Party* next = party->m_NextFollower;
+        Party* prev = static_cast<Party*>(party->m_Target.first);
+        if (prev != nullptr) {
+            prev->m_NextFollower = next;
+        }
+        if (next != nullptr) {
+            next->m_Target.first = prev;
+            next->m_Target.second = nullptr;
+            next->m_Target.isSecond = false;
+        }
+    }
+    party->m_Target.isSecond = false;
+    party->m_NextFollower = nullptr;
+    party->m_Target.first = nullptr;
+    party->m_Target.second = nullptr;
+    if (IsContextRunning(party->m_StayEvent)) {
+        as::g_Manager->stopContext(party->m_StayEvent, true);
+        party->m_StayEvent.reset();
+    }
+    s32 i = 0;
+    for (Party* p : m_PartyList) {
+        if (p == party) {
+            auto it = m_PartyList.begin();
+            std::advance(it, i);
+            m_PartyList.erase(it);
+            party->m_FollowReset.m_Current = false;
+            return;
+        }
+        i++;
+    }
+}
+
+/** Makes `party` follow Mario directly, ahead of the partner that did. */
+static inline void FollowMario(Party* party) {
+    player::Player* mario = player::g_Manager->find("mario");
+    Party* prev = mario->m_Party;
+    mario->m_Party = party;
+    party->m_Target.isSecond = true;
+    party->m_Target.first = nullptr;
+    party->m_Target.second = player::g_Manager->find("mario");
+    if (prev != nullptr) {
+        party->m_NextFollower = prev;
+        prev->m_Target.isSecond = false;
+        prev->m_Target.first = party;
+        prev->m_Target.second = nullptr;
+    }
+}
+
+/** Adds `party` behind the last partner: addParty(party, true). */
+// FAKE: always_inline, so that it is inlined at every use, as in the game.
+__attribute__((always_inline)) static inline void AddPartyLast(Manager* mgr, Party* party) {
+    (void)std::distance(mgr->m_PartyList.begin(), mgr->m_PartyList.end());
+    player::Player* mario = player::g_Manager->find("mario");
+    Party* first = mario->m_Party;
+    if (first == nullptr) {
+        FollowMario(party);
+    } else {
+        Party* tail = first;
+        Party* next = first->m_NextFollower;
+        if (next != nullptr) {
+            do {
+                tail = next;
+                next = next->m_NextFollower;
+            } while (next != nullptr);
+        }
+        Target* target = &party->m_Target;
+        target->first = tail;
+        Party** nextFollowerPtr = &tail->m_NextFollower;
+        // FAKE: keeps the pointer to the next follower a value of its own.
+        FAKE_VALUE_VOLATILE(nextFollowerPtr);
+        FAKE_USE_VOLATILE(tail);
+        target->isSecond = false;
+        FAKE_BARRIER_VOLATILE();
+        target->second = nullptr;
+        *nextFollowerPtr = party;
+        party->m_NextFollower = nullptr;
+    }
+    mgr->m_PartyList.push_back(party);
+}
+
+void Manager::addParty(Party* party, bool last) {
+#if ENCORE
+    MendRow(this);
+#endif
+    (void)std::distance(m_PartyList.begin(), m_PartyList.end());
+    player::Player* mario = player::g_Manager->find("mario");
+    if (!last) {
+        // The new partner is the one following Mario.
+        FollowMario(party);
+        m_PartyList.push_front(party);
+        m_Following = party;
+        return;
+    }
+    Party* first = mario->m_Party;
+    if (first == nullptr) {
+        FollowMario(party);
+    } else {
+        Party* tail = first;
+        Party* next = first->m_NextFollower;
+        if (next != nullptr) {
+            do {
+                tail = next;
+                next = next->m_NextFollower;
+            } while (next != nullptr);
+        }
+        Party** nextFollowerPtr = &tail->m_NextFollower;
+        // FAKE: keeps the pointer to the next follower a value of its own.
+        FAKE_VALUE_VOLATILE(nextFollowerPtr);
+        Target* target = &party->m_Target;
+        FAKE_VALUE_VOLATILE(target);
+        target->isSecond = false;
+        target->first = tail;
+        target->second = nullptr;
+        *nextFollowerPtr = party;
+        party->m_NextFollower = nullptr;
+    }
+    m_PartyList.push_back(party);
+}
+
+void Manager::removeAll() {
+    std::list<Party*> parties = getActivePartyList();
+    for (Party* party : parties) {
+        removeParty(party);
+    }
+    m_PartyList.clear();
+    player::g_Manager->find("mario")->m_Party = nullptr;
+    while (!m_ChrList.empty()) {
+        remove(&m_ChrList.front());
+    }
+}
+
+PartyHandle Manager::create(const EntryParam& param) {
+    Party* party = new (m_PartyAlloc.Alloc()) Party(this);
+    party->init(param);
+    m_ChrList.push_back(*party);
+    party->setup();
+    party->m_FollowReset.m_Current = false;
+    // A partner placed somewhere starts there, one above the floor.
+    if (param.pos.get_x() != 0.0f || param.pos.get_y() != 0.0f || param.pos.get_z() != 0.0f) {
+        math::Vec3 pos = param.pos + math::Vec3(0.0f, 1.0f, 0.0f);
+        // FAKE: the position is put together in the order in which the game does it, with a read of m_Position.z that
+        // it does not need.
+        math::Vec3 tmp = pos;
+        tmp.set_z(party->m_Position.get_z());
+        FAKE_VALUE_FP(tmp._v);
+        party->m_Position._v = __builtin_shufflevector(tmp._v, pos._v, 0, 1, 6, 3);
+        party->m_SetPos._v = __builtin_shufflevector(tmp._v, party->m_Position._v, 0, 1, 6, 3);
+        party->m_SetPosPrev._v = __builtin_shufflevector(tmp._v, party->m_SetPos._v, 0, 1, 6, 3);
+        // FAKE: markPositionChanged() written out, with g_Counter read again after the two cases join.
+        bool changed = true;
+        if (party->m_PosChangeCount == 0) {
+            party->m_PosChangeCount = 1;
+        } else if (party->m_PosChangeFrame != sys::g_Counter) {
+            if (++party->m_PosChangeCount == 0) {
+                party->m_PosChangeCount = 1;
+            }
+        } else {
+            changed = false;
+        }
+        if (changed) {
+            // FAKE: an empty asm that counts as a write to memory, so that values are read again after it.
+            FAKE_CLOBBER();
+            party->m_PosChangeFrame = sys::g_Counter;
+        }
+        party->updateAttached();
+    }
+    return PartyHandle(party);
+}
+
+void Manager::entryPouchParty() {
+    EntryParam param;
+    param.first = true;
+    param.follower = false;
+
+    u32 id = static_cast<u32>(pouch::g_PouchData->followingParty);
+    const char* name = id >= pouch::PARTY_COUNT ? "不明" : g_PartyNames[id];
+    const data::PartyData* data = data::FindPartyData(name);
+    if (data != nullptr) {
+        param.name = name;
+        param.data = data;
+        Party* party = new (m_PartyAlloc.Alloc()) Party(this);
+        party->init(param);
+        m_ChrList.push_back(*party);
+        party->setup();
+        addParty(party, false);
+        if (pouch::g_PouchData->entryMode == ENTRY_MODE_ROLL) {
+            party->hide();
+        }
+    }
+
+    param.first = false;
+    param.follower = false;
+    param.pos = math::Vec3(0.0f, 0.0f, 0.0f);
+    param.name = nullptr;
+    param.data = nullptr;
+
+    u32 exId = static_cast<u32>(pouch::g_PouchData->exParty - EXPARTY_NONE);
+    const char* exName = exId >= EX_PARTY_NAME_COUNT ? "不明" : g_ExPartyNames[exId];
+    const data::PartyData* exData = data::FindPartyData(exName);
+    if (exData != nullptr) {
+        param.first = true;
+        param.name = exName;
+        param.data = exData;
+        Party* party = new (m_PartyAlloc.Alloc()) Party(this);
+        party->init(param);
+        m_ChrList.push_back(*party);
+        party->setup();
+        AddPartyLast(this, party);
+        if (pouch::g_PouchData->entryMode == ENTRY_MODE_ROLL) {
+            party->hide();
+        }
+    }
+}
+
+void Manager::checkCancelAction() {
+    Party* target = nullptr;
+    for (Party* party : m_PartyList) {
+        if (party == nullptr) {
+            break;
+        }
+        bool cond = party->m_Data != nullptr && party->m_Data->independent;
+        if (cond || target == nullptr) {
+            target = party;
+        }
+    }
+#if ENCORE
+    // The other players' companions are in the list as well (features/coop): the ability is the one of Mario's partner.
+    if (m_Following != nullptr && m_Following->m_Data != nullptr && m_Following->m_Data->independent) {
+        target = m_Following;
+    }
+#endif
+    if (target == nullptr) {
+        return;
+    }
+    if (target->m_PartyMemberType == pouch::PARTY_CLOUD) {
+        bool running = IsContextRunning(target->m_Command);
+        if (IsContextRunning(target->m_CancelAction)) {
+            running = true;
+        }
+        if ((player::g_Manager->find("mario")->m_Flags->action & PLAYER_ACTION_ABILITY) != 0 || running ||
+            IsContextRunning(target->m_SubCommand)) {
+            target->forceCancelAction();
+            if (target->m_Data->script != nullptr && target->m_SubCommand.get() != nullptr) {
+                as::g_Manager->stopContext(target->m_SubCommand, true);
+            }
+            target->changeState(STATE_COMMAND, true);
+            return;
+        }
+    }
+    bool landingEffect = target->m_LandingEffect;
+    target->m_LandingEffect = false;
+    bool landingSE = target->m_LandingSE;
+    target->m_LandingSE = false;
+    target->m_PrevStateId = target->m_StateManager->m_Current->m_Id;
+    target->m_StateManager->change(STATE_COMMAND);
+    if (landingEffect) {
+        target->m_LandingEffect = true;
+    }
+    if (landingSE) {
+        target->m_LandingSE = true;
+    }
+}
+
+void Manager::startCloudWind() {
+    if (!IsBlowingWind()) {
+        return;
+    }
+    Party* party = g_Manager->m_Following;
+    collision::hit::ShapeObj* wind = chr::FindPart(party->m_HitShape, "wind_hit");
+    f32 power = m_CloudWindPower;
+    m_CloudWindTime = 0.0f;
+    m_CloudWindPowerMax = power;
+    if (wind->m_ShapeKind != collision::hit::SHAPE_KIND_YAOBB) {
+        return;
+    }
+    if (wind->m_Owner != nullptr) {
+        wind->m_Owner->m_Changed = true;
+        power = m_CloudWindPowerMax;
+    }
+    // The wind's reach shrinks until it no longer hits the map.
+    while (true) {
+        // FAKE: isHitMap never reads its object and the game passes none.
+        collision::hit::ShapeObj* unused;
+        if (!unused->isHitMap(power, wind)) {
+            m_CloudWindPowerMax = power;
+            return;
+        }
+        power -= 0.01f;
+        if (power <= 0.0f) {
+            break;
+        }
+    }
+    m_CloudWindPowerMax = 0.0f;
+}
+
+void Manager::addCloudWindTime(f32 time) {
+    if (!IsBlowingWind()) {
+        return;
+    }
+    Party* party = g_Manager->m_Following;
+    collision::hit::ShapeObj* wind = chr::FindPart(party->m_HitShape, "wind_hit");
+    f32 next = m_CloudWindTime + time;
+    f32 power = (next / m_CloudWindTimeMax) * 0.8f + 0.2f;
+    if (power > m_CloudWindPowerMax) {
+        power = m_CloudWindPowerMax;
+    }
+    if (!wind->isHitMap(power, wind)) {
+        m_CloudWindTime = next > m_CloudWindTimeMax ? m_CloudWindTimeMax : next;
+    }
+}
+
+bool Manager::isInCloudWind(const math::Vec3& pos) {
+    if (!IsBlowingWind()) {
+        return false;
+    }
+    collision::hit::ShapeObj* wind = chr::FindPart(g_Manager->m_Following->m_HitShape, "wind_hit");
+    math::Vec3 p = pos;
+    player::Player* mario = player::g_Manager->find("mario");
+    if (wind->m_Owner != nullptr && !wind->m_Owner->isEnabled()) {
+        return false;
+    }
+    if (!wind->m_Enabled || !wind->m_Active || wind->m_ShapeKind != collision::hit::SHAPE_KIND_YAOBB) {
+        return false;
+    }
+    if (wind->m_Owner != nullptr) {
+        wind->m_Owner->m_Changed = true;
+    }
+    const collision::shape::YAOBB& box = wind->GetShape<collision::shape::YAOBB>();
+    math::Vec3 windPos = mario->m_Position;
+    f32 scale = (m_CloudWindTime / m_CloudWindTimeMax) * 0.8f + 0.2f;
+    if (scale > m_CloudWindPowerMax) {
+        scale = m_CloudWindPowerMax;
+    }
+    math::Vec3 offset = box.GetCenter();
+    offset.set_x(scale * offset.get_x());
+    windPos.set_y(windPos.get_y() + 0.0f);
+    math::Vec3 d = p - (windPos + offset);
+    math::Vec3 halfSize = box.extent;
+    // The half width is scaled before the depth test.
+    f32 halfX = halfSize.get_x() * scale;
+    if (!(d.get_z() > halfSize.get_z()) && !(d.get_z() < -halfSize.get_z())) {
+        if (!(d.get_x() > halfX) && !(d.get_x() < -halfX)) {
+            return (!(d.get_y() > halfSize.get_y())) & (!(d.get_y() < -halfSize.get_y()));
+        }
+    }
+    return false;
+}
+
+bool Manager::isInCloudWindFix(const math::Vec3& pos) {
+    if (!IsBlowingWind()) {
+        return false;
+    }
+    collision::hit::ShapeObj* wind = chr::FindPart(g_Manager->m_Following->m_HitShape, "wind_hit");
+    math::Vec3 p = pos;
+    player::Player* mario = player::g_Manager->find("mario");
+    if (wind->m_Owner != nullptr && !wind->m_Owner->isEnabled()) {
+        return false;
+    }
+    if (!wind->m_Enabled || !wind->m_Active || wind->m_ShapeKind != collision::hit::SHAPE_KIND_YAOBB) {
+        return false;
+    }
+    if (wind->m_Owner != nullptr) {
+        wind->m_Owner->m_Changed = true;
+    }
+    f32 scale = m_CloudWindPower;
+    const collision::shape::YAOBB& box = wind->GetShape<collision::shape::YAOBB>();
+    math::Vec3 windPos = mario->m_Position;
+    math::Vec3 offset = box.GetCenter();
+    offset.set_x(offset.get_x() * scale);
+    windPos.set_y(windPos.get_y() + 0.0f);
+    math::Vec3 d = p - (windPos + offset);
+    math::Vec3 halfSize = box.extent;
+    // The half width is scaled before the depth test.
+    f32 halfX = halfSize.get_x() * scale;
+    if (!(d.get_z() > halfSize.get_z()) && !(d.get_z() < -halfSize.get_z())) {
+        if (!(d.get_x() > halfX) && !(d.get_x() < -halfX)) {
+            return (!(d.get_y() > halfSize.get_y())) & (!(d.get_y() < -halfSize.get_y()));
+        }
+    }
+    return false;
+}
+
+// The names of the states (PartyStateId) for the debug text.
+// FAKE: `used` keeps the table one of pointers; the compiler would store it as offsets.
+__attribute__((used)) static const char* const s_PartyStateNames[] = {
+    "Init",
+    "Stay",
+    "Walk",
+    "Dash",
+    "Jump",
+    "JumpDir",
+    "Fall",
+    "FallDir",
+    "Landing",
+    "Return",
+    "Stop",
+    "Command",
+    "CommandHint",
+    "BeginSlitMode",
+    "EndSlitMode",
+};
+
+void Manager::drawDebugName() {
+    if (m_DrawDebugName <= 0) {
+        return;
+    }
+    dbg::g_DrawManager->m_Style2D->m_Mode = 0;
+    dbg::g_DrawManager->m_Style2D->m_Color = math::Vec4(0.0f, 0.0f, 0.0f, 0.8f);
+    std::list<chr::Chr*> chrs = getChrList();
+    std::list<std::list<chr::Chr*>> groups;
+    for (chr::Chr*& chr : chrs) {
+        bool grouped;
+        {
+            math::Vec3 pos = chr->m_Position;
+            if (!isDebugDrawRange(pos) || !isDebugDrawTarget(chr)) {
+                continue;
+            }
+        }
+        grouped = false;
+        for (std::list<chr::Chr*>& group : groups) {
+            math::Vec3 d = group.front()->m_Position - chr->m_Position;
+            if (d.Dot(d) <= 1.0f) {
+                group.push_back(chr);
+                grouped = true;
+                break;
+            }
+        }
+        if (!grouped) {
+            std::list<chr::Chr*> group;
+            group.push_back(chr);
+            groups.push_back(group);
+        }
+    }
+    for (std::list<chr::Chr*>& group : groups) {
+        // The group's screen position (the text drawn at it is left out of the release build).
+        {
+            nn::util::Vector3f screen;
+            math::Vec3 world = group.front()->m_Position;
+            group.front()->m_ModelLoads.m_Model->m_Scene->m_Camera->calcScreenPos(static_cast<math::Vec3*>(&screen), world);
+        }
+        for (chr::Chr*& chr : group) {
+            std::string text;
+            std::string state = "";
+            if (!chr->m_ModelLoads.m_Model->m_Visible) {
+                state += "Hide";
+            }
+            if (chr->isCheckToHitMapLower() && !chr->isGrounded()) {
+                if (state != "") {
+                    state += ", ";
+                }
+                state += "Fly";
+            }
+            if (state != "") {
+                state = " - " + state;
+            }
+            const char* id = chr->getId();
+            text = std::string(chr->m_Name) + (id != nullptr ? "  [" + std::string(id) + "]" : "") + state;
+            if (m_DrawDebugNameState) {
+                text += "\n";
+                text += "State[";
+                text += s_PartyStateNames[static_cast<u32>(static_cast<Party*>(chr)->m_StateManager->m_Current->m_Id)];
+                text += "]";
+            }
+            (void)text;
+        }
+    }
+}
+
+}  // namespace party
+}  // namespace fld
+}  // namespace wld

@@ -1,0 +1,74 @@
+#pragma once
+
+// The graphics library's weak handles: gfx::HandlePtr, the part of a graphics object that owns its handle
+// slot, and gfx::Handle<T> (derived from util::HandlePtr and util::Handle<T>). Both add a virtual
+// that returns the class's runtime type node. Member names are invented.
+
+#include "types.h"
+#include "util/handle.h"
+
+namespace gfx {
+
+/**
+ * A node of the graphics library's own runtime type tree: each class's node points to its base class's node,
+ * the roots to null.
+ */
+struct RuntimeTypeInfo {
+    explicit RuntimeTypeInfo(const RuntimeTypeInfo* parent) : m_Parent(parent) {}
+
+    const RuntimeTypeInfo* m_Parent;
+};
+
+/** The part of a graphics object that owns its slot in the handle table. */
+class HandlePtr : public ::util::HandlePtr {
+public:
+    HandlePtr() = default;
+    /** Takes a slot of handle table `type` (the model objects take one of table 0). */
+    explicit HandlePtr(u32 type) : ::util::HandlePtr(type) {}
+    /** The root of the tree under gfx::HandlePtr. */
+    static const RuntimeTypeInfo* getRuntimeTypeInfoStatic() {
+        static const RuntimeTypeInfo s_TypeInfo(nullptr);
+        return &s_TypeInfo;
+    }
+    /** The node of the object's own class. */
+    virtual const RuntimeTypeInfo* getRuntimeTypeInfo() const;
+};
+
+/** A handle to a graphics object of type T. */
+template <class T>
+class Handle : public ::util::Handle<T> {
+public:
+    Handle() {}
+    explicit Handle(T* object) : ::util::Handle<T>(object) {}
+
+    /** Every Handle<T> is a root of its own. */
+    static const RuntimeTypeInfo* getRuntimeTypeInfoStatic() {
+        static const RuntimeTypeInfo s_TypeInfo(nullptr);
+        return &s_TypeInfo;
+    }
+    virtual const RuntimeTypeInfo* getRuntimeTypeInfo() const { return getRuntimeTypeInfoStatic(); }
+
+    /** The object, or null when the handle names none or its slot was reused. */
+    T* get() const {
+        if (this->m_Index == ::util::HANDLE_INDEX_NONE) {
+            return nullptr;
+        }
+        ::util::HandleSlot& slot = ::util::g_HandleSlots[this->m_Type][this->m_Index];
+        T* object = reinterpret_cast<T*>(slot.object);
+        if (object == nullptr) {
+            return nullptr;
+        }
+        return slot.serial == this->m_Serial ? object : nullptr;
+    }
+
+    /** The object, without testing for an empty handle or slot. */
+    T* operator->() const {
+        u32 index = this->m_Index;
+        ::util::HandleSlot* slots = ::util::g_HandleSlots[this->m_Type];
+        ::util::HandleSlot& slot = slots[index];
+        T* object = reinterpret_cast<T*>(slot.object);
+        return slot.serial == this->m_Serial ? object : nullptr;
+    }
+};
+
+}  // namespace gfx

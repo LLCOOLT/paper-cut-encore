@@ -1,0 +1,113 @@
+#pragma once
+
+// fs::GfxFile: a file whose data the GPU reads (textures, models, shaders). It is ready only after
+// _setupTask has registered it with the graphics code on the main thread, and releasing it waits
+// until the GPU is done with the frame. Subclasses: fs::BntxFile, fs::ResFile, fs::LightResFile.
+
+#include <stddef.h>
+#include <map>
+#include <string>
+#include <unordered_map>
+#include <vector>
+
+#include "fs/file.h"
+#include "gfx/light_base.h"
+
+namespace gfx {
+struct AnimTable;
+}  // namespace gfx
+
+namespace fs {
+
+class GfxFile : public File {
+public:
+    GfxFile(Manager* manager, const char* name, nn::MemoryResource* memory) : File(manager, name, memory) {}
+    ~GfxFile() override {}
+
+    bool _isGpuResource() override { return true; }
+    bool _needsSetup() override { return true; }
+};
+
+/** A texture archive (.bntx). */
+class BntxFile : public GfxFile {
+public:
+    /** Only names the file; its data arrives later. */
+    BntxFile(Manager* manager, const char* name, nn::MemoryResource* memory);
+    ~BntxFile() override;
+    /** Registers the textures with the graphics code. */
+    void _setupTask() override;
+};
+
+/**
+ * A model archive (.bfres). Its setup loads the ELF modules embedded in the archive's external files.
+ */
+class ResFile : public GfxFile {
+public:
+    ResFile(Manager* manager, const char* name, nn::MemoryResource* memory);
+    ~ResFile() override;
+    void _setupTask() override;
+
+    struct BlockTable;
+
+    // One slot for each model, freed with the file.
+    BlockTable* m_Blocks;  // 0x3d8
+    gfx::AnimTable* m_AnimTable;  // 0x3e0: the archive's animations by name
+    // The ELF modules among the external files (fs::Elf, by name).
+    std::map<std::string, void*> m_EmbeddedFiles;  // 0x3e8
+};
+static_assert(offsetof(ResFile, m_Blocks) == 0x3d8, "ResFile layout");
+static_assert(offsetof(ResFile, m_EmbeddedFiles) == 0x3e8, "ResFile layout");
+
+/**
+ * One slot per model of the archive, filled when the models are created (gfx::GobjFile's
+ * constructor reads the archive from it).
+ */
+struct ResFile::BlockTable {
+    ResFile* m_File;  // 0x00
+    s32 m_Count;      // 0x08
+    void** m_Blocks;  // 0x10
+};
+static_assert(sizeof(ResFile::BlockTable) == 0x18, "ResFile::BlockTable layout");
+static_assert(offsetof(ResFile::BlockTable, m_Blocks) == 0x10, "ResFile::BlockTable layout");
+
+/**
+ * A light setting archive (.bfres of scene animations): the default lights, read from the "LightParams"
+ * user data of its first scene animation's light animations, the scene animations found by the CRC-32 of
+ * their names, and each scene animation's "Enable" flags, all built by its setup.
+ */
+class LightResFile : public GfxFile {
+public:
+    /** One light: the CRC-32 of its name and its settings. */
+    struct Light {
+        /** Not trivial, so that m_Lights moves its elements one at a time when it grows. */
+        ~Light() {}
+
+        u32 m_NameHash;  // 0x00
+        u8 pad_04[0x10 - 0x04];
+        gfx::LightInfo m_Info;  // 0x10
+    };
+
+    LightResFile(Manager* manager, const char* name, nn::MemoryResource* memory);
+    ~LightResFile() override;
+    /** Registers the archive, then builds the lights and the tables. */
+    void _setupTask() override;
+
+    /** The index of the scene animation whose name has the CRC-32 `hash`, or -1. */
+    s32 findAnimIndex(u32 hash) const;
+
+    std::vector<Light> m_Lights;  // 0x3d8
+    // The index of each scene animation, by the CRC-32 of its name.
+    std::unordered_map<u32, s32> m_LightIndices;  // 0x3f0
+    // The "Enable" user data of each light animation (1 without one), per scene animation.
+    std::vector<std::vector<s32> > m_IndexTables;  // 0x418
+    // The archive's first external file and its data (null when the file is empty).
+    void* m_ExternalFile;  // 0x430
+    void* m_ExternalData;  // 0x438
+};
+static_assert(sizeof(LightResFile) == 0x440, "LightResFile layout");
+static_assert(offsetof(LightResFile, m_Lights) == 0x3d8, "LightResFile layout");
+static_assert(offsetof(LightResFile, m_ExternalData) == 0x438, "LightResFile layout");
+static_assert(sizeof(LightResFile::Light) == 0x130, "LightResFile::Light layout");
+static_assert(offsetof(LightResFile::Light, m_Info) == 0x10, "LightResFile::Light layout");
+
+}  // namespace fs

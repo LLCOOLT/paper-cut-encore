@@ -1,0 +1,80 @@
+// What the links of the bero kinds (ベロ, 背景ベロ) do (wld::fld::maplink::ctrl::LinkBero).
+
+#include "wld/fld/maplink/ctrl/link_bero.h"
+
+#include "wld/fld/cases/check_bero.h"
+#include "wld/fld/cases/manager.h"
+#include "wld/fld/gmap/gmap.h"
+#include "wld/fld/gmap/manager.h"
+#include "wld/fld/manager.h"
+#include "wld/res/res_script.h"
+#include "fake.h"
+
+namespace wld {
+namespace fld {
+namespace maplink {
+namespace ctrl {
+
+/** The default exit functions of types 2 to 12. */
+static const char* const s_ExitFuncs[] = {
+    "mapLinkExitDefaultBeroDoor",
+    "mapLinkExitDefaultDokan",
+    "mapLinkExitDefaultDokan",
+    "mapLinkExitDefaultDoor",
+    "mapLinkExitDefaultGoal",
+    "mapLinkExitDefaultBero",
+    "mapLinkExitDefaultEvent",
+    "mapLinkExitDefaultPitfall",
+    "mapLinkExitDefaultPitfall",
+    "mapLinkExitDefaultStairUp",
+    "mapLinkExitDefaultStairDown",
+};
+/** The exit function of a link: its own, else the one of its type and side. */
+static inline const char* ExitFunc(LinkNode* link) {
+    const char* func = link->m_ExitFunc.c_str();
+    if (*func == 0) {
+        s32 index = link->getType() - 2;
+        if (static_cast<u32>(index) <= 10) {
+            const char* const* table = s_ExitFuncs;
+            // FAKE: FAKE_VALUE2: keeps the table of absolute pointers and the signed index.
+            FAKE_VALUE2(table, index);
+            func = table[index];
+        } else {
+            func = "mapLinkExitDefaultBero";
+        }
+    }
+    return func;
+}
+
+/** Enters the case that sends the player through the map's edge. */
+void LinkBero::entry(LinkNode* link) {
+    cases::EntryData data;
+    static cases::Check_Bero s_Check;
+    data.m_Check = &s_Check;
+    data.m_Flags = cases::Obj::FLG_LOCK;
+    data.m_Name = link->nameOrNull();
+    data.m_Locate = link->locateOrNull();
+    data.m_Func = ExitFunc(link);
+    data.m_Type = collision::hit::HIT_PLACE_FOOT;
+    as::ScriptHandle script = g_Manager->m_GmapManager->getGmap()->m_ScriptRes.getAs<res::ResScript>()->getScript();
+    // FAKE: the assignment below sets this pointer again; without this store the compiler shortens the
+    // assignment.
+    data.m_Script.m_Ptr = script.m_Ptr;
+    data.m_Script = script;
+    data.m_Callback = ExitByCase;
+    g_Manager->m_CasesManager->entry(data);
+    const void* arg = data.m_Arg;
+    const char* name = data.m_Name;
+    const char* func = data.m_Func;
+    cases::Obj* obj = g_Manager->m_CasesManager->find(name, arg, func);
+    if (obj != nullptr) {
+        obj->m_TypeMask |= BERO_HIT_PLACES;
+    }
+}
+
+LinkBero::~LinkBero() {}
+
+}  // namespace ctrl
+}  // namespace maplink
+}  // namespace fld
+}  // namespace wld

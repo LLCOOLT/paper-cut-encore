@@ -1,0 +1,1651 @@
+#pragma once
+
+// gfx::Manager, the renderer's owner of the nn::gfx device and the shared resources, gfx::Renderer, the
+// texture, shader and probe libraries, and gfx::GobjManager, the graphics objects of a map.
+
+#include <array>
+#include <cstring>
+#include <functional>
+#include <list>
+#include <map>
+#include <memory>
+#include <mutex>
+#include <set>
+#include <string>
+#include <unordered_map>
+#include <vector>
+
+#include "gfx/cam/viewproj.h"
+#include "fs/archive_property_file.h"
+#include "gfx/command_buffer.h"
+#include "fs/gfx_file.h"
+#include "gfx/light_base.h"
+#include "nn/g3d/g3d_ResShader.h"
+#include "nn/g3d/g3d_SkeletonObj.h"
+#include "nn/gfx/gfx_Texture.h"
+#include "gfx/render_params.h"
+#include "gfx/uniform_buffer_class.h"
+#include "mem/manager.h"
+
+#include "nn/gfx/gfx_DescriptorPool.h"
+#include "nn/gfx/gfx_DescriptorSlot.h"
+#include "nn/gfx/gfx_Device.h"
+#include "nn/gfx/gfx_Enum.h"
+#include "nn/gfx/gfx_Initialize.h"
+#include "nn/gfx/gfx_Sampler.h"
+#include "nn/g3d/g3d_Bounding.h"
+#include "nn/g3d/g3d_MaterialObj.h"
+#include "nn/gfx/gfx_State.h"
+#include "nn/gfx/gfx_Queue.h"
+#include "nn/gfx/gfx_SwapChain.h"
+#include "nn/gfx/gfx_ResTexture.h"
+#include "nn/os/os_Mutex.h"
+#include "nn/os/os_Thread.h"
+#include "nn/util/util_BitArray.h"
+#include "nn/util/util_StringUtil.h"
+#include "nn/vi/vi_Api.h"
+#include "nn/util/util_MathTypes.h"
+#include "types.h"
+#if ENCORE
+#include "encore/screen_size.h"
+#endif
+
+namespace nn {
+namespace g3d {
+class MaterialObj;
+class ResShaderArchive;
+struct TextureRef;
+}  // namespace g3d
+namespace gfx {
+class ResTextureFile;
+template <class TTarget>
+class TDevice;
+}  // namespace gfx
+}  // namespace nn
+namespace fs {
+class File;
+}  // namespace fs
+struct NVNsampler;
+
+namespace gfx {
+namespace filters {
+class Silhouette;
+}  // namespace filters
+
+class Camera;
+class ColorBuffer;
+class TaskManager;
+class FrameBuffer;
+class DepthBuffer;
+namespace models {
+class BatchObj;
+class DefaultObj;
+}  // namespace models
+namespace grass {
+class GrassModel;
+}
+class CommandBuffer;
+class UniformBuffer;
+class DelayDelete;
+class LightGroup;
+class ExtraMaterials;
+class Manager;
+class ModelObj;
+class RenderObj;
+class Shader;
+struct GpuMemory;
+struct TextureInitArg;
+
+/** The textures the game's resource archives provide (the manager keeps one at 0x5a78). */
+class TextureLibrary {
+public:
+    /** An archive's textures (0x30 bytes). */
+    struct Entry {
+        fs::BntxFile* m_File = nullptr;  // 0x00
+        nn::gfx::ResTextureFile* m_Archive = nullptr;  // 0x08: set by update once the file is ready
+        std::string m_Path;              // 0x10
+        s32 m_Group;                     // 0x28: what findTexture is asked for (8: the defaults)
+        bool m_IsLoaded = false;         // 0x2c
+    };
+
+    /** What find looks for: archives of `*m_Group` holding the texture `*m_Prefix + *m_Name`. */
+    struct FindArg {
+        const s32* m_Group;
+        const std::string* m_Prefix;
+        const std::string* m_Name;
+    };
+
+    /** The descriptor slot of texture `name` in group `group`, invalid if none. */
+    nn::gfx::DescriptorSlot findTexture(s32 group, const char* name);
+    /** Texture `name` of group `group`, or the first default texture (group 8) when there is none. */
+    nn::g3d::TextureRef findTextureOrDefault(s32 group, const char* name);
+    /** Texture `prefix + name` of group `group`, or no texture. */
+    nn::g3d::TextureRef findTexture(s32 group, const std::string& prefix, const std::string& name);
+    /** The texture `arg` asks for among the loaded entries of [begin, end), or null. */
+    static nn::gfx::ResTexture* find(const FindArg& arg, const Entry* begin, const Entry* end);
+
+    /** Loads the start-up textures. */
+    void loadStartup();
+    ~TextureLibrary();
+    /**
+     * Opens the archive `path` into group `group` of the map's or the display positions' textures unless it
+     * is there already.
+     */
+    void loadMap(s32 group, const char* path);
+    void loadDispos(s32 group, const char* path);
+    /** Takes the archive of each entry whose file has become ready. */
+    void update();
+
+    /** Whether every start-up archive is loaded. */
+    bool isStartupLoaded() const {
+        for (const Entry& entry : m_Entries) {
+            if (!entry.m_IsLoaded) {
+                return false;
+            }
+        }
+        return !m_Entries.empty();
+    }
+
+    explicit TextureLibrary(Manager* manager) : m_Manager(manager) {}
+
+    Manager* m_Manager;                  // 0x00
+    std::vector<Entry> m_Entries;        // 0x08: the start-up archives
+    std::vector<Entry> m_MapEntries;     // 0x20
+    std::vector<Entry> m_DisposEntries;  // 0x38
+};
+static_assert(sizeof(TextureLibrary) == 0x50, "TextureLibrary layout");
+static_assert(sizeof(TextureLibrary::Entry) == 0x30, "TextureLibrary::Entry layout");
+static_assert(offsetof(TextureLibrary::Entry, m_IsLoaded) == 0x2c, "TextureLibrary::Entry layout");
+
+/** The shader archives ("contents:/shaders/%s.bfsha"), by name (the manager keeps one at 0x5a70). */
+class ShaderLibrary {
+public:
+    /** Opens the archive `name`, or every archive of the game's list when null, and adds it. */
+    void load(const char* name);
+    /** The archive called `name`, or null. */
+    nn::g3d::ResShaderArchive* find(const char* name);
+
+    // The archives' user pointers hold their files.
+    std::unordered_map<std::string, nn::g3d::ResShaderArchive*> m_Archives;  // 0x00
+};
+static_assert(sizeof(ShaderLibrary) == 0x28, "ShaderLibrary layout");
+
+/**
+ * The light probes of the map: a stack of probe levels, each loaded from "%s/%s.probe.header" and
+ * ".probe.bntx" under the search paths.
+ */
+class GridLightProbe {
+public:
+    /** The header of the loaded probes: the baked sun's colour. */
+    struct Header {
+        u8 pad_0[0x8];
+        s32 m_ProbeCount;   // 0x08
+        // The grid: probes along x, y and z, the origin and the spacing (EnvObj::apply).
+        s32 m_CountX;       // 0x0c
+        s32 m_CountY;       // 0x10
+        s32 m_CountZ;       // 0x14
+        f32 m_Origin[3];    // 0x18: before GridLightProbe::m_BaseOffset is added
+        f32 m_Spacing[3];   // 0x24
+        f32 m_SunColor[3];  // 0x30
+        u8 pad_3c[0x40 - 0x3c];
+        // The scale the lights' colours are multiplied by over the reference brightness (the ratio
+        // SceneObjAfterPP::calc applies).
+        f32 m_LightScale;      // 0x40
+        f32 m_LightReference;  // 0x44
+        u8 pad_48[0x50 - 0x48];
+        f32 m_YOffsetFlagValue;  // 0x50: 1.0 in every file but tik_05 (0.0); below FLT_EPSILON sets GridLightProbe::m_UsesGiVolumeYOffset
+        u8 pad_54[0x60 - 0x54];
+        // The probes (Probe, m_ProbeCount of them) follow.
+    };
+    /** One loaded probe: the baked sun's direction, when it has one. */
+    struct Probe {
+        u8 pad_0[0x44];
+        f32 m_SunAzimuth;   // 0x44
+        f32 m_SunAltitude;  // 0x48
+        u16 m_HasSun;       // 0x4c: set in the sets with a baked sun of their own
+        u16 m_IsEnabled;    // 0x4e: set in every shipped file (ProbeRef::m_HasSun)
+    };
+    static_assert(sizeof(Header) == 0x60, "GridLightProbe::Header");
+    static_assert(sizeof(Probe) == 0x50, "GridLightProbe::Probe");
+
+    explicit GridLightProbe(Manager* manager) : m_Manager(manager) {}
+
+    /** Loads the probes `name` with the sub probes `subProbes`. False when no header could be opened. */
+    bool load(bool keepLevels, const char* name, const std::vector<std::string>& subProbes);
+    /** Drops the probes pushed last. */
+    void pop();
+    /** Resets the probes; without `keepLevels` also drops the files of the top level and the sub probes. */
+    void reset(bool keepLevels);
+    /** Pushes a level of the probes `name`, from the first search path that has its header. */
+    bool push(const char* name);
+    /** Adds a directory the probes are looked for in. */
+    void addSearchPath(const char* path);
+    /** The slot of the base probes' texture `name`, invalid if none. */
+    nn::gfx::DescriptorSlot findTexture(const char* name) const;
+    ~GridLightProbe();
+    /** The slot of the texture `name` of the probes in use, invalid if none. */
+    nn::gfx::DescriptorSlot findLevelTexture(const char* name) const;
+
+    /** A probe of the header and whether it has a sun (16 bytes). */
+    struct ProbeRef {
+        const Probe* m_Probe;  // 0x00: in the header's entries (0x50 bytes each, from +0x60)
+        bool m_HasSun;         // 0x08: the entry's u16 at +0x4e is set
+        const Probe* get() const { return m_Probe; }
+    };
+    // The levels push and pop keep.
+    static const s32 LEVEL_COUNT = 2;
+
+    Manager* m_Manager;  // 0x00
+    s32 m_Depth = 0;  // 0x08: pushes not popped yet
+    std::vector<std::string> m_SearchPaths;  // 0x10 (addSearchPath)
+    std::string m_Name;                      // 0x28: of the base probes (load)
+    fs::File* m_HeaderFile = nullptr;        // 0x40: "%s/%s.probe.header"
+    Header* m_Header = nullptr;  // 0x48
+    s32 pad_50 = 0;
+    std::vector<ProbeRef> m_Probes;  // 0x58: m_Header's probes
+    fs::File* m_TextureFile = nullptr;  // 0x70: "%s/%s.probe.bntx"
+    // The probes' textures ("yoffsets", "shadowLight"; GIVolumes::applyProbeShadow).
+    void* m_Textures = nullptr;  // 0x78
+    /** An allocator that gets its memory as std::allocator does. */
+    // FAKE: it declares construct(), so that the elements are moved one by one when a level's vector grows.
+    template <class T>
+    struct LevelAllocator : std::allocator<T> {
+        template <class U>
+        struct rebind {
+            typedef LevelAllocator<U> other;
+        };
+        LevelAllocator() {}
+        template <class U>
+        LevelAllocator(const LevelAllocator<U>&) {}
+        void construct(T* p, const T& v) { ::new (static_cast<void*>(p)) T(v); }
+    };
+    std::vector<fs::File*, LevelAllocator<fs::File*>> m_LevelFiles[LEVEL_COUNT];  // 0x80
+    std::vector<std::string> m_LevelNames[LEVEL_COUNT];  // 0xb0
+    std::string m_LevelIds[LEVEL_COUNT];                 // 0xe0
+    bool m_UsesGiVolumeYOffset = true;                            // 0x110: header +0x50 < FLT_EPSILON; the use_gi_volumes_yoffset shader option (only tik_05)
+    /** A sub probe set of the map (0x50 bytes). */
+    struct SubProbe {
+        std::string m_Name;      // 0x00
+        std::string m_Path;      // 0x18
+        fs::File* m_HeaderFile;  // 0x30
+        Header* m_Header;        // 0x38
+        fs::File* m_TextureFile; // 0x40
+        void* m_Textures;        // 0x48
+    };
+    std::vector<SubProbe> m_SubProbes;  // 0x118
+    s32 m_SubProbeIndex = 0;            // 0x130: one past the sub probe in use, or 0
+    u8 pad_134[0x140 - 0x134];
+    nn::util::Vector3fType m_BaseOffset = {nn::util::neon::VectorZero()};  // 0x140: where the probes are sampled from
+
+    /** Uses the sub probe set called `name`, or none. */
+    void selectSubProbe(const char* name);
+    /** The header of the sub probe set in use, else of the probes, for loaded probes. */
+    const Header* getLevelHeader() const {
+        size_t index = m_SubProbeIndex - 1;
+        if (index < m_SubProbes.size()) {
+            return m_SubProbes[index].m_Header;
+        }
+        return m_Header;
+    }
+    /** The header of the sub probe set in use, else of the probes. */
+    const Header* getSunHeader() const;
+    void getSunColor(f32& red, f32& green, f32& blue) const;
+    /**
+     * The two numbers the lights' colours are scaled by, from the header getSunHeader gives. False, writing
+     * nothing, without a header.
+     */
+    bool getLightScale(f32& scale, f32& reference) const;
+    /**
+     * The baked sun of the probes: its colour from the header, its direction from the first probe that has
+     * one. Writes nothing without a header.
+     */
+    void getBakeSun(f32& azimuth, f32& altitude, f32& red, f32& green, f32& blue) const;
+};
+static_assert(offsetof(GridLightProbe, m_TextureFile) == 0x70, "GridLightProbe layout");
+static_assert(offsetof(GridLightProbe, m_BaseOffset) == 0x140, "GridLightProbe layout");
+static_assert(sizeof(GridLightProbe::ProbeRef) == 0x10, "GridLightProbe::ProbeRef layout");
+static_assert(offsetof(GridLightProbe::ProbeRef, m_HasSun) == 0x8, "GridLightProbe::ProbeRef layout");
+static_assert(sizeof(GridLightProbe::SubProbe) == 0x50, "GridLightProbe::SubProbe layout");
+static_assert(offsetof(GridLightProbe::SubProbe, m_Textures) == 0x48, "GridLightProbe::SubProbe layout");
+/** Another name for the light probes, used by the code of the renderer. */
+using LightProbeManager = GridLightProbe;
+
+/** The effect render parameters (the renderer keeps one at 0x378). */
+class EffectParamsSet {
+public:
+    /** Switches to the effect parameters `id`. */
+    bool change(const char* id, size_t length, bool immediate, bool tryOther);
+
+    u8 reserved_0[0x20] = {};  // 0x00: cleared by change, never read
+    nn::util::Vector3fType m_MetalIBLIntensity = {nn::util::neon::VectorSet(1.0f, 1.0f, 1.0f, 0.0f)};  // 0x20: "metalIBLIntensity"
+    s32 m_NonMetalBeautyLightingRatio = 100;  // 0x30: "nonMetalBeautyLightingRatio"
+    f32 m_NonMetalExposureOnUnlit = 0.0f;     // 0x34: "nonMetalExposureOnUnlit"
+    s32 m_MetalIBLToGray = 0;                 // 0x38: "metalIBLToGray"
+    bool m_ReduceSceneEV = false;             // 0x3c: "reduceSceneEV"
+    std::string m_Id;  // 0x40: of the parameters in use
+};
+static_assert(sizeof(EffectParamsSet) == 0x60, "EffectParamsSet layout");
+static_assert(offsetof(EffectParamsSet, m_Id) == 0x40, "EffectParamsSet layout");
+
+struct ModelAnimSet;
+
+/**
+ * The data of the graphics objects (gobj) among a model archive's files, found through the archive's modules
+ * ("wld::fld::data::data"). DefaultObj's constructor makes one per model of the archive.
+ */
+class GobjFile {
+public:
+    /** Looks the data up in `blocks`' archive. */
+    explicit GobjFile(fs::ResFile::BlockTable* blocks);
+
+    /** One instance record of a group's shape, version 2 (0x40 bytes). Later versions use Point. */
+    struct PointV2 {
+        f32 m_Matrix[3][3];  // 0x00: the three rows of the rotation and scale
+        f32 m_Position[3];   // 0x24
+        // 0x30: unsigned numbers the batch keeps as floats in the instance's user data: the
+        // variant (GrassDrawObj::calc: the albedo texture-array layer), the sway phase, the size
+        // in percent, and a running id.
+        u32 m_User[4];
+    };
+    /** One instance record of a group's shape, the layout of every version but 2 (0x50 bytes). */
+    struct Point {
+        f32 m_Matrix[3][3];  // 0x00
+        f32 m_Position[3];   // 0x24
+        u32 m_User[4];       // 0x30: as in PointV2
+        // 0x40: the instance's sway vector, taken only when m_SwayFlag is 1 (else the batch uses
+        // (0, 1, 0, 0)).
+        f32 m_Sway[3];
+        f32 m_SwayFlag;  // 0x4c
+    };
+    /** One run of instances of one shape (0x20 bytes). */
+    struct GroupShape {
+        // Into GobjManager::m_Groups; createBatchObj gives its entry the last shape's.
+        u32 m_GroupIndex;  // 0x00
+        u8 pad_4[0x8 - 0x4];
+        u32 m_ShapeIndex;  // 0x08: of the model
+        u8 pad_c[0x14 - 0xc];
+        u32 m_PointCount;     // 0x14
+        const void* m_Points;  // 0x18: PointV2 records in version 2, else Point
+    };
+    /** One group of the data (0x18 bytes). */
+    struct Group {
+        u32 m_Id;  // 0x00: the data_GobjRes group number (1.. in usu_00)
+        u8 pad_4[0x8 - 0x4];
+        // createBatchObj adds every shape of the group, so a group can hold several runs.
+        const GroupShape* m_Shapes;  // 0x08
+        u32 m_ShapeCount;            // 0x10
+        u8 pad_14[0x18 - 0x14];
+    };
+    /** The header m_Data points at ("wld::fld::data::data"); each count comes before its pointer. */
+    struct Header {
+        u32 m_Version;  // 0x00: 2 for the 0x40-byte instance record, any other for 0x50
+        u32 m_PointCount;  // 0x04
+        const void* m_Points;  // 0x08
+        u32 m_DisposCount;     // 0x10
+        u8 pad_14[0x18 - 0x14];
+        const void* m_Dispos;  // 0x18
+        u32 m_EmitterCount;    // 0x20
+        u8 pad_24[0x28 - 0x24];
+        const void* m_Emitters;  // 0x28
+        u32 m_GroupCount;        // 0x30
+        u8 pad_34[0x38 - 0x34];
+        const Group* m_Groups;  // 0x38
+    };
+    const Header* getHeader() const { return reinterpret_cast<const Header*>(m_Data); }
+
+    // Its header.
+    const s32* m_Data;  // 0x00
+};
+static_assert(sizeof(GobjFile) == 0x8, "GobjFile layout");
+static_assert(sizeof(GobjFile::PointV2) == 0x40, "GobjFile::PointV2 layout");
+static_assert(offsetof(GobjFile::PointV2, m_User) == 0x30, "GobjFile::PointV2 layout");
+static_assert(sizeof(GobjFile::Point) == 0x50, "GobjFile::Point layout");
+static_assert(offsetof(GobjFile::Point, m_SwayFlag) == 0x4c, "GobjFile::Point layout");
+static_assert(sizeof(GobjFile::GroupShape) == 0x20, "GobjFile::GroupShape layout");
+static_assert(offsetof(GobjFile::GroupShape, m_Points) == 0x18, "GobjFile::GroupShape layout");
+static_assert(sizeof(GobjFile::Group) == 0x18, "GobjFile::Group layout");
+static_assert(offsetof(GobjFile::Group, m_ShapeCount) == 0x10, "GobjFile::Group layout");
+
+/**
+ * The graphics objects (gobj) of the map: grass, flowers and the like, many copies of a few models that sway
+ * and are crushed underfoot.
+ */
+class GobjManager {
+public:
+    /** Removes `obj` from the batched models (DefaultObj::destroy hands back each model it was given). */
+    void removeBatchObj(models::BatchObj* obj);
+    ~GobjManager();
+
+    /**
+     * One group of graphics objects (0x38 bytes; GrassDrawObj reads only its data). The group's name
+     * ("...Grass...", "...Wheat...": snd::Gobj picks its sounds by it) comes first; snd::Gobj reads both
+     * through ModelEntry::m_Owner.
+     */
+    struct Group {
+        char m_Name[0x20];     // 0x00
+        // The group's files, released by releaseMap.
+        fs::File* m_ModelFile = nullptr;  // 0x20
+        fs::File* m_DataFile = nullptr;   // 0x28
+        std::unique_ptr<grass::GrassModel> m_Data;  // 0x30: null for an unused group
+    };
+    /** A model of a group (0x48 bytes; the grass draws walk them). */
+    struct ModelEntry {
+        ModelEntry() = default;
+        ModelEntry(const ModelEntry& other);
+        ModelEntry(ModelEntry&&) = default;
+        ModelEntry& operator=(const ModelEntry&) = default;
+        ModelEntry& operator=(ModelEntry&& other) {
+            m_Owner = other.m_Owner;
+            m_Model = other.m_Model;
+            m_GroupIndex = other.m_GroupIndex;
+            m_StateSlots = std::move(other.m_StateSlots);
+            m_Timers = std::move(other.m_Timers);
+            return *this;
+        }
+
+        GobjManager* m_Owner;         // 0x00
+        ModelObj* m_Model;            // 0x08: the batched model
+        s32 m_GroupIndex;             // 0x10: into m_Groups
+        // Per instance of m_Model, its slot in m_Data's instance states (-1: none; SLOT_COUNT:
+        // crushed and waiting).
+        std::vector<s32> m_StateSlots;  // 0x18
+        // Per instance, the game frames it has waited since its crush.
+        std::vector<f32> m_Timers;      // 0x30
+
+        /**
+         * Crushes instance `instance`: starts a crush slot of the group this frame unless one was started
+         * already.
+         */
+        void crushInstance(s32 instance);
+        /**
+         * Grows instance `instance` back: starts the group's growing slot for this frame unless one was
+         * started already.
+         */
+        void restoreInstance(s32 instance);
+        /**
+         * The state slot of instance `instance` (-1: none), and whether the group's animation of that slot is
+         * in state `state`.
+         */
+        s32 getStateSlot(s32 instance) const;
+        models::BatchObj* getBatch() const;
+        bool isInstanceState(s32 instance, s32 state) const;
+    };
+
+    explicit GobjManager(Manager* manager);
+
+    Manager* m_Manager;  // 0x00: whose renderer holds the "Grass" object (GobjInfluencerComponent::calc)
+    Group m_Groups[16];  // 0x08
+    std::vector<ModelEntry> m_Models;  // 0x388
+    /** m_DrawPass values. */
+    enum DrawPass : s32 {
+        DRAW_PASS_SCENE,   // GrassDrawObj::drawGrass
+        DRAW_PASS_SHADOW,  // GrassDrawObj::drawShadowCaster
+    };
+    s32 m_DrawPass = DRAW_PASS_SCENE;  // 0x3a0: what the batched models are drawn for
+    s32 m_VisibilitySet = 0;  // 0x3a4: the set of GrassModel::m_ShapeVisibility in use, 0 for the grass draws
+    // Frames a crushed instance waits before it grows back (GrassDrawObj::calc).
+    s32 m_RestoreFrames;  // 0x3a8
+    // What the grass influence map is filled with where nothing touches it: the first value is used while
+    // m_InfluenceMode is not 1 (GrassDrawObj::calc).
+    f32 m_InfluenceFill[2];  // 0x3ac
+    // The batched models lean along their sway, and the sway's scale (BatchObj::m_TiltsBySway and
+    // m_SwayScale, handed on by GrassDrawObj::calc).
+    bool m_TiltsBySway;  // 0x3b4
+    u8 pad_3b5[0x3b8 - 0x3b5];
+    f32 m_SwayScale;     // 0x3b8
+    f32 m_BatchRadius;  // 0x3bc: of the batched models' frustum test
+    bool m_IsAnimePaused;  // 0x3c0
+    u8 pad_3c1[0x3c4 - 0x3c1];
+    // The frames each gfx::grass::GrassModel animation set runs ahead of the one before.
+    f32 m_AnimFrameOffset;  // 0x3c4
+    // The map's batched object settings: 1.5 each, then the map's wld::fld::data::GobjParam
+    // (all but the second; wld::fld::Manager::disposMap). No reader is known.
+    f32 m_MapParams[9];  // 0x3c8
+    // How far above or below an influencer the grass still bends (GrassDrawObj::calc writes it to the grass
+    // constants).
+    f32 m_InfluenceReach;  // 0x3ec
+    // Given to every GrassModel animation set (as the pointer at 0x68 of ModelAnimSet).
+    void* m_AnimClock = nullptr;     // 0x3f0
+    // 1 picks the second of m_InfluenceFill.
+    s32 m_InfluenceMode = 0;   // 0x3f8
+    bool m_DrawsModel = false;     // 0x3fc
+    u8 pad_3fd[0x400 - 0x3fd];
+    /**
+     * The grass programs GrassModel::drawShapes loads, by its option bits: the main pass, the fit programs
+     * ("GobjFitShader") and the shadow pass.
+     */
+    struct GrassShaders {
+        std::shared_ptr<Shader> m_Main[0x1000];          // 0x00000
+        std::shared_ptr<Shader> m_Fit[0x1000];           // 0x10000
+        std::array<std::shared_ptr<Shader>, 8> m_Shadow; // 0x20000
+    };
+    GrassShaders m_Shaders;  // 0x400
+
+    /**
+     * Creates the batched model of group `group` of the gobj data `data` (a GobjFile::Header) for `model`,
+     * adds an instance for every point of the group's shapes, and enters it in m_Models. Returns that new
+     * entry; its m_Model is the batch (DefaultObj's constructor).
+     */
+    ModelEntry* createBatchObj(models::DefaultObj* model, const void* data, s32 group);
+    /** Creates the grass programs of every option set (wld::fld::Manager::enterMap). */
+    void enterMap();
+    /** Drops the grass programs (wld::fld::Manager::exitMap). */
+    void exitMap();
+    /** Releases the map's gobj files (wld::fld::Manager::releaseMap). */
+    void releaseMap();
+};
+static_assert(sizeof(GobjManager::Group) == 0x38, "GobjManager::Group layout");
+static_assert(offsetof(GobjManager::Group, m_Data) == 0x30, "GobjManager::Group layout");
+static_assert(sizeof(GobjManager::ModelEntry) == 0x48, "GobjManager::ModelEntry layout");
+static_assert(offsetof(GobjManager::ModelEntry, m_Timers) == 0x30, "GobjManager::ModelEntry layout");
+static_assert(sizeof(GobjManager::GrassShaders) == 0x20080, "GobjManager::GrassShaders layout");
+static_assert(offsetof(GobjManager::GrassShaders, m_Shadow) == 0x20000, "GobjManager::GrassShaders layout");
+
+/**
+ * The argument of the renderer's events (Renderer::sendEvent): up to ten numbers, whose meaning Renderer::Event
+ * gives for each event, and the command buffer of the events sent while drawing.
+ */
+struct SceneDrawEvent {
+    // The first six numbers. EVENT_RESIZE gives the first two their names.
+    f32 m_Width = 0.0f;   // 0x00
+    f32 m_Height = 0.0f;  // 0x04
+    f32 m_Param0 = 0.0f;  // 0x08
+    f32 m_Param1 = 0.0f;  // 0x0c
+    f32 m_Param2 = 0.0f;  // 0x10
+    f32 m_Param3 = 0.0f;  // 0x14
+    u64 pad_18[2] = {};   // the other four, which no event sets
+    // How many of the numbers the sender set. Nothing reads it.
+    s32 m_ParamCount = 0;  // 0x28
+    CommandBuffer* m_Buffer = nullptr;  // 0x30
+    std::string m_Name;                 // 0x38
+};
+static_assert(offsetof(SceneDrawEvent, m_Buffer) == 0x30, "SceneDrawEvent layout");
+static_assert(offsetof(GobjManager, m_MapParams) == 0x3c8 && offsetof(GobjManager, m_InfluenceReach) == 0x3ec,
+              "GobjManager layout");
+
+/** Updates and draws the render objects in the order of their priorities, and holds the render parameters. */
+class Renderer {
+public:
+    /** Binds `material`'s constants of buffer `bufferIndex` for the next draw. */
+    void bindMaterial(CommandBuffer& buffer, nn::g3d::MaterialObj* material, s32 bufferIndex);
+    /**
+     * A render object the renderer draws, by name ("SSAO", "EventFilter", ...), in the order of their
+     * priorities.
+     */
+    struct Entry {
+        /** The entry of `obj` called `name` (cut to 31 characters), which `deleter` destroys. */
+        template <class Deleter>
+        Entry(const char* name, s32 priority, RenderObj* obj, Deleter&& deleter)
+            // FAKE: the name is copied in the initialiser of m_Priority, and m_Obj is made through a unique
+            // pointer of the lambda, which decides the order of the stores.
+            : m_Priority((nn::util::Strlcpy(m_Name, name, sizeof(m_Name)), priority)),
+              m_Obj(std::unique_ptr<RenderObj, Deleter>(obj, static_cast<Deleter&&>(deleter))) {}
+
+        char m_Name[0x20];  // 0x00
+        s32 m_Priority;     // 0x20
+        std::unique_ptr<RenderObj, std::function<void(RenderObj*)>> m_Obj;  // 0x30
+    };
+
+    void setUsesNormalOffset(bool uses) { m_UsesNormalOffset = uses; }
+    void setAppliedType(s32 type) { m_AppliedType = type; }
+    void setSilhouetteType(s32 type) { m_SilhouetteType = type; }
+
+    /** The render object called `name` if it is a T, else null. */
+    template <class T>
+    T* find(const char* name) {
+        std::vector<Entry>::iterator it = m_Entries.begin();
+        std::vector<Entry>::iterator end = m_Entries.end();
+        for (; it != end; ++it) {
+            if (strcmp(it->m_Name, name) == 0) {
+                break;
+            }
+        }
+        if (it == end) {
+            return nullptr;
+        }
+        return dynamic_cast<T*>(it->m_Obj.get());
+    }
+
+    /** The flags of a room in the "optimization" settings (m_OptimizationFlags; the names are invented). */
+    enum OptimizationFlag {
+        OPTIMIZATION_DEPTH_FIRST_DOCKED = 1 << 0,    // the scenes draw their depth before their colours
+        OPTIMIZATION_DEPTH_FIRST_HANDHELD = 1 << 1,
+        OPTIMIZATION_LIGHTS_AFTER_DEPTH = 1 << 2,    // gfx::TileBasedObj draws the depth first
+        OPTIMIZATION_SMALL_SCREEN_DOCKED = 1 << 3,   // the scenes are drawn at a lower resolution
+        OPTIMIZATION_SMALL_SCREEN_HANDHELD = 1 << 4,
+    };
+
+    /** The indices of m_AfterReflectionCategories: "player", "npc", "item" and "other". */
+    enum AfterReflectionCategory {
+        AFTER_REFLECTION_PLAYER,
+        AFTER_REFLECTION_NPC,
+        AFTER_REFLECTION_ITEM,
+        AFTER_REFLECTION_OTHER,
+        AFTER_REFLECTION_CATEGORIES,
+    };
+
+    // The pass of m_Views that isVisible tests against m_CullSphere rather than a view volume.
+    static const s32 PASS_CULL_SPHERE = 7;
+    /**
+     * What the render objects are told (sendEvent, RenderObj::onEvent). The names are invented after what the
+     * objects do; the numbers in SceneDrawEvent are given in brackets.
+     */
+    enum Event {
+        // The size the scenes are drawn at has changed: the objects resize their targets (width, height).
+        EVENT_RESIZE = 0,
+        // A map or battle starts from its own settings: the objects forget what scripts have changed.
+        EVENT_RESET_SCRIPT_SETTINGS = 1,
+        EVENT_LIGHT_PROBES_LOADED = 2,
+        // calc sends it when the sun's azimuth or altitude changed.
+        EVENT_SUN_MOVED = 3,
+        // The static objects of the map have changed, so their shadow has to be drawn again. No object here
+        // reacts to it.
+        EVENT_UPDATE_STATIC_OBJ_SHADOW = 4,
+        // A map is set up: wld::fld::Manager::disposMap, and the battle map's init state.
+        EVENT_MAP_READY = 6,
+        // LdrCorrectionFilter's settings for PreHUD (whether it is on, its strength).
+        EVENT_LDR_CORRECTION = 7,
+        EVENT_TO_TARGET = 8,
+        EVENT_STARTUP = 9,
+        // ShadowReceiver draws its shadows for the after-reflection elements in this frame. Never sent.
+        EVENT_AFTER_REFLECTION_SHADOW = 10,
+        // Guess: TileBasedObj only notes it, as "skips a draw". Never sent.
+        EVENT_SKIP_TILE_LIGHTS = 11,
+        // TileBasedObj binds the lists of the lights in each tile for the scene drawn next.
+        EVENT_BIND_TILE_LIGHTS = 12,
+        // EnvObj binds the light cookie texture (the texture slot).
+        EVENT_BIND_LIGHT_COOKIE = 13,
+        // PreHUD blurs the screen behind a menu or ends it (1 to begin, steps, frames, 1 to dim as well, how
+        // dark, 1 for all steps at once).
+        EVENT_BLUR = 14,
+        // Guess: there is a reflection (1 when it is lit). TileBasedObj only notes it. Never sent.
+        EVENT_REFLECTION = 15,
+        // EffectDistributor hands the effects out again. Never sent.
+        EVENT_DISTRIBUTE_EFFECTS = 17,
+        // While the field is left or entered, draw starts with the filters.
+        EVENT_BEGIN_FILTERS = 19,
+        EVENT_END_FILTERS = 20,
+    };
+
+    /** Runs the render objects' calc and blends the render parameters. */
+    void calc();
+    /** Draws the render objects in the order of their priorities. */
+    void draw(CommandBuffer& buffer);
+    /**
+     * Hands `params` to the lights and render objects that use them. With `fetch` it goes the other way:
+     * `params` is overwritten with what those objects hold now, and with `clearProbes` as well its sub probe
+     * and place are cleared, else the sub probe is set to the one in use.
+     */
+    void applyRenderParams(const RenderParams& params, bool fetch, bool clearProbes);
+    /** Loads the light probe of `params` (or the default one). */
+    void applyLightProbe(const RenderParamsEntry& params);
+    /** Gives the "Environment" object the cube maps of `params`. */
+    void applyIblTextures(const RenderParams& params);
+    /** A new light group called `name`, which the renderer keeps until destroyLightGroup. */
+    std::shared_ptr<LightGroup> createLightGroup(const char* name);
+    void destroyLightGroup(const std::shared_ptr<LightGroup>& group);
+    /** Whether `sphere` (and `aabb`) can be seen from pass `pass`. */
+    bool isVisible(u64 pass, const nn::g3d::Sphere& sphere) const;
+    bool isVisible(u64 pass, const nn::g3d::Aabb& aabb, const nn::g3d::Sphere& sphere) const;
+    /** Binds the uniform block of `material` unless the draw thread bound it last. */
+    void bindMaterialBlock(CommandBuffer& buffer, const nn::g3d::MaterialObj& material, s32 bufferIndex);
+    /**
+     * Binds `block`, a model instance set's own copy of the uniform block of `material`, as the material
+     * block of the vertex and pixel stages.
+     */
+    void bindMaterialBlock(CommandBuffer& buffer, const nn::g3d::MaterialObj& material, const UniformBuffer& block);
+    /** Reads the flags of `id` (OPTIMIZATION_*) from the "optimization" settings. */
+    void loadOptimization(const std::string& id);
+    /** Drops what the last parameters loaded and loads `id` again; whether it loaded. */
+    bool reloadRenderParams(const std::string& id, bool apply, bool resetEnv);
+    /**
+     * Reads or writes the renderer's own "after_ref", "env", "event" and "etc" settings; `reset` puts the
+     * defaults back first.
+     */
+    void exchangeEnvParams(fs::ArchiveProperties::Property* property, bool reset);
+
+    /** Removes the render object called `name`. */
+    void remove(const char* name);
+    /** Whether the object of `entry` takes part in the draw at its priority. */
+    u8 isDrawnAt(const Entry& entry) const;
+    /** Puts back the defaults of the character settings. */
+    void resetCharaSettings() {
+        m_PeraCharaUseSubSetting = false;
+        m_PeraCharaSubSettingApplied = false;
+        m_PeraCharaDirection = 0.2f;
+        m_PeraCharaIndirectIntensity = 0.85f;
+        m_PeraCharaEmission = 0.15f;
+        m_PeraCharaProbeShadowIntensity = 1.0f;
+        m_PeraCharaShadingType = 0.5f;
+        m_PeraCharaLightingRatio = 100;
+        m_PeraCharaEnableAddColorParam = false;
+        m_PeraCharaDirectIntensity = 1.0f;
+        m_PeraCharaAddColorParam._v = nn::util::neon::VectorZero();
+    }
+    /** Puts back the defaults of the item settings. */
+    void resetItemSettings() {
+        struct ItemSettings {
+            s32 m_NonMetalBeautyLightingRatio = 100;
+            f32 m_NonMetalExposureOnUnlit = 0.0f;
+            s32 m_MetalIBLToGray = 0;
+            nn::util::Vector3fType m_MetalIBLIntensity{1.0f, 1.0f, 1.0f};
+            s32 m_CoatIBLToGray = 0;
+            nn::util::Vector3fType m_CoatIBLIntensity{1.0f, 1.0f, 1.0f};
+            bool m_ReduceSceneEV = false;
+            bool m_UseSubSetting = false;
+            nn::util::Vector3fType m_StarstoneIBLIntensity{1.0f, 1.0f, 1.0f};
+        };
+        static_assert(sizeof(ItemSettings) == 0x60, "ItemSettings size mismatch");
+        m_ItemSubSettingApplied = false;
+        *reinterpret_cast<ItemSettings*>(&m_ItemNonMetalBeautyLightingRatio) = ItemSettings();
+    }
+    /** The parameters of category `category`, or the current ones. */
+    const RenderParamsEntry* findParams(const char* category) const {
+        for (std::vector<RenderParamsEntry>::const_iterator it = m_Params.begin(); it != m_Params.end(); ++it) {
+            if (strcmp(it->m_Category, category) == 0) {
+                return &*it;
+            }
+        }
+        return m_CurrentParams.get();
+    }
+
+    /** The render object called `name`, or null. */
+    RenderObj* findObj(const char* name);
+
+    /**
+     * Adds `obj` to the objects the renderer draws, as `name`, at draw priority `priority`. The renderer
+     * destroys the object when the entry goes.
+     */
+    void _addImpl(RenderObj* obj, const char* name, s32 priority);
+    void add(RenderObj* obj, const char* name, s32 priority) { _addImpl(obj, name, priority); }
+    /** Moves the render object called `name` to `priority`. */
+    void setDrawPriority(const char* name, s32 priority);
+    /**
+     * Loads the render parameters `id` (a map's name, or "fld_default"): its own settings from
+     * render_params.data, its categories from "<id>_Sub" in sub_render_params.data, and (unless
+     * `inheritProbe`) the light probes called `id`; `withOptimization` also reads the depth prepass flags of
+     * `id`. False when render_params.data has no set `id`.
+     */
+    bool loadRenderParams(const std::string& id, bool withOptimization, bool inheritProbe);
+    /** Keeps a copy of the render parameters in use for endOtherRenderParams. */
+    void saveRenderParams();
+    /**
+     * Forgets the light probes, the render parameters and their files, and puts the characters' and items'
+     * settings back to their defaults (for scene::A_Boot).
+     */
+    void startup();
+    /** Makes the renderer without its lights, which initialize creates. */
+    explicit Renderer(Manager& manager);
+    ~Renderer();
+    void initialize();
+
+    /**
+     * Switches to the characters' render parameters `id`. With `reset` the defaults come first. False when
+     * `tryOther` is set and the archive has no such parameters.
+     */
+    bool changeCharaParams(const char* id, size_t length, bool reset, bool tryOther);
+    /**
+     * Switches to the item settings `id`. With `reset` the defaults come first. False when `tryOther` is set
+     * and the archive has no such settings.
+     */
+    bool changeItemParams(const char* id, size_t length, bool reset, bool other, bool tryOther);
+    /** Puts back the render parameters that saveRenderParams kept. */
+    void endOtherRenderParams();
+    /** Blends towards the sub render parameters `id` over `sec` seconds. False without render parameters. */
+    // FAKE: declared with another symbol name.
+    bool changeSubRenderParams(std::string id, f32 sec, s32 mode, s32 ease) __asm__("_ZN3gfx8Renderer21changeSubRenderParamsENSt3__112basic_stringIcNS1_11char_traitsIcEENS1_9allocatorIcEEEEiif");
+    /**
+     * Blends over `sec` seconds towards the sub render parameters of `place` that its present state asks for.
+     */
+    bool changeSubRenderParamsByPlace(std::string place, f32 sec);
+    /** Sets how far the sub render parameters `id` are blended in. */
+    bool changeSubRenderParamsDirect(const std::string& id, f32 rate, bool noFinish);
+    /** The name of the sub render parameters in use, "Undefined" before any. */
+    std::string getSubRenderParamsName() const;
+    /** Switches the grid light probe to `id`. */
+    void changeGridLightProbe(const char* id, size_t length);
+    /** Sets the state of the sub settings of `place`. */
+    void setSubSettingPlaceState(std::string place, s32 state);
+    /** Passes `event` with `arg` to every render object. */
+    void sendEvent(s32 event, const void* arg);
+
+    /**
+     * Forgets what the calling draw thread bound last, so that the next element drawn binds everything again.
+     */
+    void clearDrawCache();
+    // m_DrawCaches entries: the skeleton's matrix palette and the shape's block that DefaultObj::setupShape
+    // binds. Unknown: the other entries.
+    static const s32 DRAW_CACHE_SKELETON = 3;
+    static const s32 DRAW_CACHE_SHAPE = 4;
+    /**
+     * Whether the calling draw thread's cache entry `entry` already holds `address`; records it when not, so
+     * that the caller binds it. Always false while m_UsesDrawCache is clear.
+     */
+    inline bool isCachedConstantBuffer(s32 entry, const nn::gfx::GpuAddress& address);
+
+    Manager* m_Manager;  // 0x00
+    std::vector<Entry> m_Entries;  // 0x08
+    // The player's position, which the player silhouette is centred above.
+    math::Vec3 m_PlayerPosition;      // 0x20
+    math::Vec3 m_LightCastShadowPos;  // 0x30
+    /** From where the lights that cast shadows are picked (script SetFixedModeForLightCastShadow). */
+    enum LightCastShadowMode {
+        LIGHT_CAST_SHADOW_PLAYER = 0,     // from the player
+        LIGHT_CAST_SHADOW_FIX_NEXT = 1,   // the player's update keeps his position and sets the next mode
+        LIGHT_CAST_SHADOW_FIXED = 2,      // from the kept position, m_LightCastShadowPos
+    };
+    s32 m_LightCastShadowMode = LIGHT_CAST_SHADOW_PLAYER;  // 0x40
+    u8 pad_44[0x48 - 0x44];
+    std::vector<std::shared_ptr<LightGroup>> m_LightGroups;  // 0x48
+    // The renderer's own lights, named by initialize. EnvObj::calc reads them.
+    OwnedLight<DirectionalLight> m_GlobalLight;       // 0x60: "Sun Directional Light"
+    // In use while m_ManualSunEnable is clear.
+    OwnedLight<DirectionalLight> m_BakeSunLight;      // 0x90: "Bake Sun Info"
+    OwnedLight<DirectionalLight> m_EventShadowLight;  // 0xc0: "Event Shadow Light"
+    OwnedLight<DirectionalLight> m_EffectLight;       // 0xf0: "Effect Directional Light"
+    OwnedLight<AmbientLight> m_DiffuseAmbientLight;         // 0x120: "Diffuse Ambient Light"
+    OwnedLight<AmbientLight> m_EffectDiffuseAmbientLight;   // 0x150
+    OwnedLight<AmbientLight> m_SpecularIblMultiplier;       // 0x180
+    OwnedLight<AmbientLight> m_SpecularIblMetalMultiplier;  // 0x1b0
+    OwnedLight<AmbientLight> m_DiffuseIblMultiplier;        // 0x1e0
+    // The "env" settings (exchangeEnvParams). ExtraMaterials::update reads them by
+    // ExtraMaterials::Entry::m_ColcorNo % 4, for the materials without their own colour.
+    f32 m_SpecularGroupIntensity[4] = {1.0f, 1.0f, 1.0f, 1.0f};  // 0x210
+    // ExtraMaterials::update indexes four values here; exchangeEnvParams names two.
+    f32 m_SpecularGroupToGray[4] = {};  // 0x220
+    // The scale of m_BakeSunLight's colour, read by EnvObj::calc as four floats.
+    union {
+        nn::util::Vector3fType m_BakeSunIntensityMultiplier{1.0f, 1.0f, 1.0f};  // 0x230
+        nn::util::Vector4fType m_SunColorScale;               // 0x230
+    };
+    // The sun's direction calc last told the render objects about (EVENT_SUN_MOVED; the light
+    // in use is m_GlobalLight or m_BakeSunLight by m_ManualSunEnable).
+    f32 m_LastSunAzimuth = 0.0f;        // 0x240
+    f32 m_LastSunAltitude = 0.0f;       // 0x244
+    // m_GlobalLight replaces m_BakeSunLight.
+    bool m_ManualSunEnable = false;      // 0x248
+    bool m_DynamicShadowEnable = false;  // 0x249
+    bool reserved_24a[3] = {};        // 0x24a
+    bool m_EnablesDarkFlame = false;       // 0x24d: "darkFrameEnable"
+    // gfx::DepthShadowObj draws its cascades only while this is set, with its own switch.
+    bool m_EnablesDepthShadow = false;     // 0x24e
+    bool reserved_24f = false;  // 0x24f
+    bool m_EventShadowLightEnable = false;  // 0x250: "event/shadowLightEnable"
+    // Both are set once, when the boot scene starts the renderer. Without them the point and spot lights light
+    // nothing, and the fog, depth of field, bloom and event filters (priorities 0x70 to 0x7f, 0x90 to 0x9f and
+    // 0xb0 to 0xbf) are not drawn.
+    bool m_EnablesLights = false;       // 0x251
+    bool m_EnablesPostEffects = false;  // 0x252
+    u8 pad_253;
+    // How the shadows of the point and spot lights are drawn; only the one below is told apart, and used.
+    static const s32 LOCAL_SHADOW_MODE_VSM = 2;  // variance shadow maps (the shader option "omni_use_vsm")
+    s32 m_LocalShadowMode = 0;         // 0x254
+    // The probe lighting of the sub render parameters applied last (applyRenderParams; named
+    // after their keys).
+    f32 m_IndirectIntensity = 1.0f;              // 0x258: "indirectIntensity"
+    f32 m_IndirectSaturation = 0.0f;             // 0x25c: "indirectSaturation"
+    f32 m_ProbeShadowIntensity = 1.0f;           // 0x260: "probeShadowIntensity"
+    bool m_ProbeShadowIntensityAsBright = false;  // 0x264: "probeShadowIntensityAsBright"
+    f32 m_ProbeShadowEnhanceLow = 0.0f;          // 0x268: "probeShadow_EnhanceLow"
+    f32 m_ProbeShadowEnhanceHigh = 0.0f;         // 0x26c: "probeShadow_EnhanceHigh"
+    // The second event silhouette (wld::GfxObj::initialize sets it; DefaultObj::collect gives the shapes of the second silhouette pair their elements while it is shown).
+    filters::Silhouette* m_EventSilhouette2 = nullptr;  // 0x270
+    u8 pad_278 = 0;
+    // The character parameters (changeCharaParams; named after their keys).
+    bool m_PeraCharaUseSubSetting = false;      // 0x279
+    bool m_PeraCharaSubSettingApplied = false;  // 0x27a
+    f32 m_PeraCharaIndirectIntensity = 1.0f;   // 0x27c
+    f32 m_PeraCharaEmission = 0.0f;            // 0x280
+    // Renderer::calc copies it to the "direction" of the characters' extra materials (slots 14 and 15);
+    // a negative value turns off their baked sun shadow (ExtraMaterials::update). Not read from chara.data.
+    f32 m_PeraCharaDirection = 0.2f;           // 0x284
+    f32 m_PeraCharaShadingType = 1.0f;         // 0x288
+    s32 m_PeraCharaLightingRatio = 100;       // 0x28c
+    f32 m_SunSpecularScale = 1.0f;             // 0x290
+    f32 m_SunDiffuseScale = 1.0f;              // 0x294
+    // The w of the environments' metal specular ambient and diffuse IBL constants (EnvObj::apply,
+    // Env2dObj::apply).
+    f32 m_SpecAmbientMetalAlpha = 0.0f;        // 0x298
+    f32 m_DiffIblAlpha = 0.0f;                 // 0x29c
+    f32 m_PeraCharaMinAmbient = 0.0f;          // 0x2a0
+    f32 m_PeraCharaMaxAmbient = 0.0f;          // 0x2a4
+    f32 m_PeraCharaProbeShadowIntensity = 0.0f;  // 0x2a8
+    // Renderer::calc copies it to the "softness" of the characters' extra materials. Not read from chara.data.
+    f32 m_PeraCharaSoftness = 0.0f;              // 0x2ac
+    bool m_PeraCharaEnableAddColorParam = false;  // 0x2b0
+    nn::util::Vector3fType m_PeraCharaAddColorParam{};  // 0x2c0
+    f32 m_PeraCharaDirectIntensity = 1.0f;     // 0x2d0
+    f32 m_PeraCharaDirectSpecularScale = 1.0f;  // 0x2d4
+    std::string m_CharaParamsId;   // 0x2d8
+    std::string m_ItemParamsId;    // 0x2f0
+    u8 pad_308[0x310 - 0x308];
+    // The item parameters (changeItemParams; named after their keys).
+    s32 m_ItemNonMetalBeautyLightingRatio = 100;  // 0x310
+    f32 m_ItemNonMetalExposureOnUnlit = 0.0f;      // 0x314
+    s32 m_ItemMetalIBLToGray = 0;               // 0x318
+    nn::util::Vector3fType m_ItemMetalIBLIntensity{1.0f, 1.0f, 1.0f};  // 0x320
+    s32 m_ItemCoatIBLToGray = 0;                // 0x330
+    nn::util::Vector3fType m_ItemCoatIBLIntensity{1.0f, 1.0f, 1.0f};   // 0x340
+    bool m_ItemReduceSceneEV = false;               // 0x350
+    bool m_ItemUseSubSetting = false;               // 0x351
+    nn::util::Vector3fType m_ItemStarstoneIBLIntensity{1.0f, 1.0f, 1.0f};  // 0x360
+    bool m_ItemSubSettingApplied = false;           // 0x370
+    std::unique_ptr<EffectParamsSet> m_EffectParams;  // 0x378
+    // The shadow receiver's "normalOffset", "appliedType" and "silhouetteType".
+    bool m_UsesNormalOffset = false;   // 0x380
+    s32 m_AppliedType = 0;         // 0x384
+    s32 m_SilhouetteType = 0;      // 0x388
+    // The default collect type gathers only the shapes of node category NODE_CATEGORY_GFX_FILTER_MASK,
+    // besides models masked from the filters (DefaultObj::collect).
+    bool m_GfxFilterMaskOnly = false;  // 0x38c
+    u8 pad_38d[0x390 - 0x38d];
+    // "env/probeBaseOffsetFollowFlag": the axes along which the probes follow m_ProbeFollowPosition.
+    static const s32 PROBE_FOLLOW_X = 1 << 0;
+    static const s32 PROBE_FOLLOW_Y = 1 << 1;
+    static const s32 PROBE_FOLLOW_Z = 1 << 2;
+    u64 m_ProbeFollowFlags = 0;  // 0x390
+    /** "env/probeFollowChannel": what the probes follow (the names are invented). */
+    enum ProbeFollowMode {
+        PROBE_FOLLOW_NOTHING = 0,  // m_ProbeFollowPosition stays zero
+        PROBE_FOLLOW_LOCATOR = 1,  // the locator a ProbeTranslateComponent names
+        PROBE_FOLLOW_PLAYER = 2,   // the player of the field
+    };
+    s32 m_ProbeFollowMode = PROBE_FOLLOW_NOTHING;  // 0x398
+    nn::util::Vector3fType m_ProbeFollowPosition{};  // 0x3a0
+    nn::util::Vector3fType m_LightProbeBaseOffset{};  // 0x3b0
+    // The parameters of each category, and the copy saveRenderParams keeps of them.
+    std::vector<RenderParamsEntry> m_Params;       // 0x3c0: twelve
+    std::vector<RenderParamsEntry> m_SavedParams;  // 0x3d8
+    std::unique_ptr<RenderParamsEntry> m_CurrentParams;       // 0x3f0
+    std::unique_ptr<RenderParamsEntry> m_SavedCurrentParams;  // 0x3f8
+    // The sub render parameters blended from and to (changeSubRenderParams).
+    const RenderParamsEntry* m_SubParamsFrom = nullptr;     // 0x400
+    const RenderParamsEntry* m_SubParamsTo = nullptr;       // 0x408
+    const RenderParamsEntry* m_SavedSubParamsTo = nullptr;  // 0x410
+    f32 m_SubBlendFrame = 0.0f;    // 0x418
+    f32 m_SubBlendFrames = 0.0f;   // 0x41c: of the blend, at 60 a second
+    s32 m_SubBlendEase = 0;     // 0x420
+    bool m_SubBlendFlags[2] = {};  // 0x424
+    u8 pad_426[0x430 - 0x426];
+    /**
+     * Where the free "param3f" and "param4f" parameters come from and go to: applyRenderParams reads them
+     * with the getters and hands them to the setters.
+     */
+    std::function<nn::util::Vector3fType()> m_GetParam3f;              // 0x430
+    std::function<void(const nn::util::Vector3fType&)> m_SetParam3f;  // 0x460
+    std::function<nn::util::Vector4fType()> m_GetParam4f;              // 0x490
+    std::function<void(const nn::util::Vector4fType&)> m_SetParam4f;  // 0x4c0
+    // The sub setting state of each place (setSubSettingPlaceState) and the saved copy.
+    std::map<std::string, s32> m_SubSettingPlaceStates;       // 0x4f0
+    std::map<std::string, s32> m_SavedSubSettingPlaceStates;  // 0x508
+    s32 m_SubBlendState = 0;  // 0x520: cleared by changeSubRenderParams
+    u8 pad_524[0x530 - 0x524];
+    // The views of the scenes, by pass (SceneObj::m_Pass). Guess: the count, from the space before the cull
+    // sphere.
+    cam::RenderView m_Views[25];  // 0x530 (0xf0 bytes each)
+    u8 pad_1ca0[0x1d80 - 0x1ca0];
+    // What isVisible tests pass PASS_CULL_SPHERE against.
+    nn::g3d::Sphere m_CullSphere;  // 0x1d80
+    u8 pad_1da0[0x1fc0 - 0x1da0];
+    // Cleared by gfx::DepthShadowObj::draw while the draw thread waits for the cascades recorded on their
+    // threads.
+    bool m_UsesDrawCache[3] = {true};  // 0x1fc0: by Manager::getDrawThreadIndex
+    u8 pad_1fc3[0x1fc8 - 0x1fc3];
+    /** What a draw thread bound last (six pointers). */
+    struct DrawCache {
+        const void* m_Bound[6];
+    };
+    DrawCache m_DrawCaches[3] = {};  // 0x1fc8: by Manager::getDrawThreadIndex
+    /**
+     * The renderer's own constants (slot 1 of every stage): the buffer, then the 0x400 bytes Renderer::calc
+     * copies into it, up to m_EventTarget. Guess: both are one struct in the game; only the first member of
+     * the data is in it here.
+     */
+    struct {
+        UniformBuffer m_Constants;  // 0x2058
+        // The sun shadow's constants, written by gfx::DepthShadowObj::calc.
+        nn::util::Float4 m_SunShadowColor;  // 0x20f8: the shadow light's colour (white or the event shadow light's), w 1
+    };
+    // Of each cascade.
+    nn::util::FloatColumnMajor4x4 m_SunShadowViewProj0;  // 0x2108
+    nn::util::FloatColumnMajor4x4 m_SunShadowViewProj1;  // 0x2148
+    u8 pad_2188[0x2248 - 0x2188];
+    // The cascades' split distances: their nearer ends, then the fade-out band.
+    nn::util::Float4 m_SunShadowSplits;  // 0x2248
+    f32 m_SunShadowTexelSize[3];         // 0x2258: one over each cascade's map side
+    u8 pad_2264[0x2268 - 0x2264];
+    f32 m_SunShadowBias[3];              // 0x2268: "bias3" xyz
+    /**
+     * The omni shadows' constants (gfx::OmniShadow::calc). The matrices are inside a struct that starts
+     * before them; where it starts is a guess.
+     */
+    struct {
+        u8 pad_00[0x04];
+        nn::util::FloatColumnMajor4x3 m_ViewMatrices[2];  // 0x04
+    } m_OmniPoints;  // 0x2274
+    nn::util::FloatColumnMajor4x4 m_OmniSpotViewProj[2];       // 0x22d8
+    struct {
+        f32 m_Near;
+        f32 m_InverseDepthRange;
+    } m_OmniPointDepth[2];                                     // 0x2358
+    f32 m_OmniShadowKinds[2];                                  // 0x2368
+    u8 pad_2370[0x23e8 - 0x2370];
+    // ShadowReceiver::calc copies its normal offset scales here.
+    f32 m_NormalOffsetScale[2];  // 0x23e8
+    u8 pad_23f0[0x23f8 - 0x23f0];
+    // "cascadeBorderBlendBand", once per cascade (gfx::DepthShadowObj::calc).
+    f32 m_SunShadowBorderBlendBand[3];  // 0x23f8
+    // 1 less the receiver's sun shadow darkness, 0 to 1 (ShadowReceiver::calc).
+    f32 m_SunShadowStrength;  // 0x2404
+    // The drop shadow's light, as gfx::OffScreenShadowObj::calc leaves it.
+    nn::util::FloatColumnMajor4x4 m_DropShadowViewProj;  // 0x2408: the off-screen view and projection, by column
+    // The inverses of m_SunShadowViewProj0/1 (gfx::DepthShadowObj::calc).
+    nn::util::FloatColumnMajor4x4 m_SunShadowInvViewProj0;  // 0x2448
+    nn::util::FloatColumnMajor4x4 m_SunShadowInvViewProj1;  // 0x2488
+    f32 m_DropShadowLightDir[3];       // 0x24c8
+    f32 m_DropShadowLightingBlendRate; // 0x24d4
+    f32 m_DropShadowDarkness;          // 0x24d8
+    f32 m_DropShadowAmount;            // 0x24dc
+    // More of the sun shadow's constants (gfx::DepthShadowObj::calc).
+    f32 m_SunShadowDarknessThresholdMin;  // 0x24e0: at most the maximum less 0.001, at least 0
+    f32 m_SunShadowDarknessThresholdMax;  // 0x24e4
+    f32 m_SunShadowExtNewMethod;          // 0x24e8: 1 with "extNewMethod", else 0
+    f32 m_SunShadowExtBias;               // 0x24ec: "extShadowBias"
+    f32 m_SunShadowCloseReceiverOffset;   // 0x24f0: "shadowCloseReceiverOffset" / 2000
+    f32 m_SunShadowDepthCorrection;       // 0x24f4: "depthDiffDarknessDepthCorrection"
+    // The render object every event reaches first.
+    std::unique_ptr<RenderObj> m_EventTarget;  // 0x24f8
+    // The extra material constants the scenes' pixel shaders read.
+    std::unique_ptr<ExtraMaterials> m_ExtraMaterials;  // 0x2500
+    u8 pad_2508[0x2510 - 0x2508];
+    std::function<void()> reserved_2510;  // 0x2510
+    bool m_HasRenderParams = false;        // 0x2540: loadRenderParams found the parameters
+    std::string m_OptimizationId;  // 0x2548
+    std::string m_RenderParamsId;  // 0x2560
+    std::string m_LightProbeName;         // 0x2578: of the probes loaded
+    std::string m_DefaultLightProbeName;  // 0x2590
+    // What saveRenderParams keeps for endOtherRenderParams; m_SavedOptimizationId is only set between
+    // the two.
+    std::unique_ptr<fs::ArchiveProperties::Property> m_SavedEnvParams;  // 0x25a8
+    std::string m_SavedOptimizationId;         // 0x25b0
+    std::string m_SavedRenderParamsId;         // 0x25c8
+    std::string m_SavedLightProbeName;         // 0x25e0
+    std::string m_SavedDefaultLightProbeName;  // 0x25f8
+    // The sub probes the loaded categories name, each once.
+    std::vector<std::string> m_SubProbeNames;  // 0x2610
+    s32 m_ParamsFileIndex = 0;                    // 0x2628: which of m_ParamsFiles is in use
+    // FAKE: LevelAllocator, so that the elements are moved one by one when the vector grows.
+    std::vector<fs::File*, GridLightProbe::LevelAllocator<fs::File*>> m_ParamsFiles[2];  // 0x2630
+    std::set<std::string> m_LoadedNames;  // 0x2660
+    // OPTIMIZATION_* of the room; loadOptimization keeps the upper half.
+    u64 m_OptimizationFlags = 0;  // 0x2678
+    // Lets OPTIMIZATION_LIGHTS_AFTER_DEPTH make gfx::TileBasedObj draw after the depth.
+    bool m_EnablesDepthPrepass = true;  // 0x2680
+    // "etc/disablePlayerSil"; the silhouettes skip their update while set.
+    bool m_DisablePlayerSil = false;  // 0x2681
+    u8 pad_2682[0x2684 - 0x2682];
+    // The visible share of the silhouette's source model (DefaultObj::updateQueryResults).
+    f32 m_SilhouetteVisibility = 1.0f;    // 0x2684
+    bool m_DistributeEffectFixPreModel = false;  // 0x2688: "etc/distributeEffectFixPreModel"
+    u8 pad_2689[0x268c - 0x2689];
+    s32 m_FirstDrawPriority = 0;  // 0x268c: draw skips the objects below it (EVENT_BEGIN_FILTERS)
+    s32 m_StartDrawPriority = 0xe0;       // 0x2690: where the filters start (SetStartDrawPriotiryTo*)
+    // Set by gfx::DepthShadowObj after its draw: something was drawn into a cascade's map, and something of
+    // the second (non-base) pass was.
+    bool m_HasDepthShadow = false;         // 0x2694
+    bool m_HasDepthShadowNonBase = false;  // 0x2695
+    // The paper shadows are drawn this frame (ExtObj::calcView tests it).
+    bool m_HasPeraShadow = false;  // 0x2696
+    // Set by SsaoObj::drawEx once the occlusion is drawn, with whether it was for the characters only.
+    // draw clears both.
+    bool m_HasSsao = false;           // 0x2697
+    bool m_HasSsaoCharaOnly = false;  // 0x2698
+    // SceneObjAfterReflection draws only while this is set.
+    bool m_EnablesAfterReflection = false;  // 0x2699: "after_ref/enable"
+    bool m_AfterReflectionSsrImageShading = false;  // 0x269a
+    // Set when that scene picked something to draw.
+    bool m_HasAfterReflection = false;  // 0x269b
+    // "after_ref/category/player", "npc", "item" and "other".
+    bool m_AfterReflectionCategories[AFTER_REFLECTION_CATEGORIES];  // 0x269c
+    // What draw binds to every texture slot first, and the target it clears once (laid out as
+    // util::TextureSet).
+    std::unique_ptr<ColorBuffer> m_DummyTarget;  // 0x26a0
+    nn::gfx::Sampler m_Sampler;  // 0x26a8
+    u8 pad_26a8_end[0x2720 - 0x26a8 - sizeof(nn::gfx::Sampler)];
+    nn::gfx::DescriptorSlot m_DummyTextureSlot;  // 0x2720
+    nn::gfx::DescriptorSlot m_DummyTextureSamplerSlot;  // 0x2728
+    s32 m_DummyTextureWidth = 0;                 // 0x2730
+    s32 m_DummyTextureHeight = 0;                // 0x2734
+    nn::gfx::Sampler m_DummySampler;  // 0x2738
+    u8 pad_2738_end[0x27b0 - 0x2738 - sizeof(nn::gfx::Sampler)];
+    nn::gfx::DescriptorSlot m_DummySamplerSlot;  // 0x27b0
+    bool m_IsDummyTargetCleared = false;  // 0x27b8
+    u8 pad_27b9[0x27bc - 0x27b9];
+    // Set by filters::Silhouette::draw around its second element draw, where models::DefaultObj::drawShape
+    // picks another program; calc clears it.
+    s32 m_SilhouetteDrawPass = 0;  // 0x27bc
+};
+static_assert(offsetof(Renderer, m_SilhouetteDrawPass) == 0x27bc, "Renderer layout");
+static_assert(sizeof(Renderer) == 0x27c0, "Renderer size");
+static_assert(offsetof(Renderer, m_LightGroups) == 0x48, "Renderer layout");
+static_assert(offsetof(GridLightProbe::Header, m_LightReference) == 0x44, "GridLightProbe::Header layout");
+static_assert(offsetof(GridLightProbe::Header, m_YOffsetFlagValue) == 0x50, "GridLightProbe::Header layout");
+static_assert(offsetof(Renderer, m_GlobalLight) == 0x60, "Renderer layout");
+static_assert(offsetof(Renderer, m_SpecularGroupIntensity) == 0x210, "Renderer layout");
+static_assert(offsetof(Renderer, m_ManualSunEnable) == 0x248, "Renderer layout");
+static_assert(offsetof(Renderer, m_IndirectIntensity) == 0x258, "Renderer layout");
+static_assert(offsetof(Renderer, m_GetParam3f) == 0x430, "Renderer layout");
+static_assert(offsetof(Renderer, m_SetParam4f) == 0x4c0, "Renderer layout");
+static_assert(offsetof(Renderer, m_SubSettingPlaceStates) == 0x4f0, "Renderer layout");
+static_assert(offsetof(Renderer, m_EventSilhouette2) == 0x270, "Renderer layout");
+static_assert(offsetof(Renderer, m_GfxFilterMaskOnly) == 0x38c, "Renderer layout");
+static_assert(sizeof(Renderer::Entry) == 0x70, "Renderer::Entry layout");
+static_assert(offsetof(Renderer::Entry, m_Obj) == 0x30, "Renderer::Entry layout");
+
+/** Makes the manager the one in use (g_Manager) before its members are made. */
+struct ManagerSelf {
+    explicit ManagerSelf(Manager* manager);
+};
+
+/**
+ * Switches of the graphics work (Manager::m_UpdateFlags), all on from the start. The names are invented; bit 7
+ * is never read.
+ */
+static const u64 UPDATE_AS_TASKS = 1 << 0;        // the render objects update as worker tasks
+static const u64 UPDATE_DRAWS_AS_TASKS = 1 << 1;  // the render objects record their drawing as worker tasks
+// Without UPDATE_AS_TASKS: a scene's calc and calcWorld calls run on the worker pool.
+static const u64 UPDATE_PARALLEL_CALC = 1 << 2;
+static const u64 UPDATE_PARALLEL_CALC_WORLD = 1 << 3;
+static const u64 UPDATE_PARALLEL_ELEMENTS = 1 << 4;  // a scene's elements are drawn by its element manager's threads
+static const u64 UPDATE_PARALLEL_SHADOWS = 1 << 5;   // DepthShadowObj's cascades are recorded on threads
+static const u64 UPDATE_CULLS_MODELS = 1 << 6;       // models outside the view collect no elements
+static const u64 UPDATE_LOD_BY_DISTANCE = 1 << 8;    // models pick their level of detail by the camera's distance
+static const u64 UPDATE_CULLS_SUBMESHES = 1 << 9;    // only the submeshes in view are drawn
+static const u64 UPDATE_KEEPS_UNCHANGED_BOUNDS = 1 << 10;  // a model that did not change keeps its bounds
+static const u64 UPDATE_SKIPS_HIDDEN = 1 << 11;            // hidden models get no calcWorld
+static const u64 UPDATE_DEFERS_HIDDEN = 1 << 12;     // a hidden model's skeleton waits for the chr update
+static const u64 UPDATE_CULLS_BY_DISTANCE = 1 << 13;  // BatchObj leaves out far instances and those behind
+static const u64 UPDATE_CULLS_BY_FRUSTUM = 1 << 14;   // BatchObj leaves out groups and instances out of view
+static const u64 UPDATE_ALL = 0x7fff;
+
+/** Owns the nn::gfx device, the memory, the buffers, the cameras and the libraries of the graphics. */
+class Manager : private ManagerSelf {
+public:
+    // The heap the delayed work and the graphics objects' own allocations come from.
+    static const s32 HEAP = 3;
+    // Frames the manager waits before running delayed work (the GPU may still use the object).
+    static const s32 DELAY_FRAMES = 2;
+
+    /** What the renderer draws (m_DrawMask; the names are invented, bit 2 is never tested). */
+    enum DrawMask {
+        DRAW_MASK_SCENES = 1 << 0,         // the 3D scenes: priorities 0x20 to 0x8f
+        DRAW_MASK_2D = 1 << 1,             // the scenes over them: priorities 0xe0 to 0xef
+        DRAW_MASK_EVENT_FILTERS = 1 << 3,  // gfx::EventDistortionFilter and gfx::EventMonitorFilter
+        DRAW_MASK_ALL = 0xf,
+    };
+
+    /** Takes `camera` off the manager's cameras. */
+    void removeCamera(Camera* camera);
+
+    /**
+     * Work run a few frames later, when the GPU no longer uses what it frees. Subclasses: fs::FileDeleter,
+     * destroyColorBuffer's DelayCleanup and delayDelete's DelayT.
+     */
+    class Delay {
+    public:
+        virtual ~Delay() {}  // (one copy for every subclass)
+        virtual void exec() = 0;
+
+        static void* operator new(size_t size) { return mem::g_Manager->Alloc(size, 0x10, HEAP); }
+        static void operator delete(void* ptr) { mem::g_Manager->GetAllocator(HEAP)->Free(ptr); }
+
+        s32 m_Frames = DELAY_FRAMES;      // 0x08
+        DelayDelete* m_Target = nullptr;  // 0x10
+        s64 m_Serial = -1;                // 0x18: the manager's count when the work was queued
+    };
+
+    /**
+     * The delayed deletion's target: the object's DelayDelete part, or the object itself for a type without
+     * one (gfx::MemoryPoolSet, whose DelayT stores the object's own address).
+     */
+    static DelayDelete* toDelayTarget(DelayDelete* obj) { return obj; }
+    static DelayDelete* toDelayTarget(void* obj) { return static_cast<DelayDelete*>(obj); }
+
+    /** Deletes `obj` once the GPU can no longer be using it. */
+    template <class T>
+    void delayDelete(T* obj) {
+        class DelayT : public Delay {
+        public:
+            explicit DelayT(T* obj) : m_Obj(obj) {}
+            void exec() override { delete m_Obj; }
+
+            T* m_Obj;  // 0x20
+        };
+        // FAKE: only for a Camera, the target is worked out after the allocation.
+        constexpr bool lateTarget = std::is_same<T, Camera>::value;
+        DelayDelete* target = nullptr;
+        if (!lateTarget) {
+            target = toDelayTarget(obj);
+        }
+        DelayQueue& queue = m_DelayQueue;
+        s64 serial = queue.m_Serial++;
+        if (queue.m_Serial < 0) {
+            queue.m_Serial = 0;
+        }
+        Delay* delay = new DelayT(obj);
+        if (lateTarget) {
+            target = toDelayTarget(obj);
+        }
+        delay->m_Target = target;
+        delay->m_Serial = serial;
+        queue.m_List.push_back(std::unique_ptr<Delay>(delay));
+    }
+
+    Manager();
+    /** Creates the GPU memories, the descriptor pools, the general buffers and the renderer. */
+    void initialize();
+    /** Creates the shared colour and depth buffers that follow the screen size. */
+    void _initializeGeneralBuffer();
+    /** Makes a descriptor pool of `slotCount` slots in m_BufferMemory. */
+    void InitializeDescriptorPool(nn::gfx::DescriptorPool& pool, nn::gfx::DescriptorPoolType type, s32 slotCount);
+    /**
+     * Runs the delayed work, updates the cameras and the renderer, records and submits the frame and applies
+     * a new screen size.
+     */
+    void calc();
+    void draw();
+    void main();
+    /** Asks for the screen size of the console in the hand. */
+    void setHandheldMode();
+    /** Switches to the screen size of the docked console. */
+    void setDockedMode();
+    /** Calls the resize function of every general buffer. */
+    void resizeGeneralColorBuffers(s32 width, s32 height, bool skipFirst);
+    void resizeGeneralDepthBuffers(s32 width, s32 height);
+    /** Makes the scene's frame buffer the render target with the screen's viewport. */
+    void setFrameBufferView(CommandBuffer& buffer);
+    /** Destroys the shared colour buffer `name` once the GPU is done with it. */
+    void destroyColorBuffer(const char* name);
+
+    /** Saves the offsets of the three GPU memories (popMemoryOffsets restores them). */
+    void pushMemoryOffsets();
+    /** Gives back what the GPU memories have handed out since the last pushMemoryOffsets. */
+    void popMemoryOffsets();
+
+    /** Adds a GPU memory to the manager's list. */
+    void addGpuMemory(GpuMemory* memory);
+    /** Takes `memory` off the manager's list and deletes it. */
+    void removeGpuMemory(GpuMemory* memory);
+    /** Makes a GPU memory that the manager owns. */
+    GpuMemory* createGpuMemory(const GpuMemory::InitArg& arg);
+    /** Adds a command buffer to the ones the manager flips each frame. */
+    void addCommandBuffer(CommandBuffer* buffer);
+
+    /** Registers `sampler` in the sampler pool and returns its descriptor slot. */
+    nn::gfx::DescriptorSlot registerNvnSampler(NVNsampler* sampler);
+    /** Gives a texture view a descriptor slot, remembered by the view. */
+    nn::gfx::DescriptorSlot registerTextureView(nn::gfx::TextureView* view);
+    /** Gives a texture view a descriptor slot as an image, which shaders can write to. */
+    nn::gfx::DescriptorSlot registerImage(nn::gfx::TextureView* view);
+    /** Gives the descriptor slot of a texture view back. */
+    void unregisterTextureView(nn::gfx::TextureView* view);
+    void registerTextureFile(nn::gfx::ResTextureFile* file);
+    void unregisterTextureFile(nn::gfx::ResTextureFile* file);
+
+    /** Calls calcPost of every render object that is not hidden. */
+    void calcPostRenderObjs();
+
+    /**
+     * Sets the viewport to the size the scenes are drawn at and the scissor rectangle to it without the
+     * margins.
+     */
+    void setScreenViewport(CommandBuffer& buffer);
+    /** Sets the viewport and the scissor to the size of the display: 1920x1080 docked, 1280x720 in the hand. */
+    void setSceneViewport(CommandBuffer& buffer);
+    /** Makes the shared frame buffer the render targets and sets the screen's viewport. */
+    void setSharedFrameBufferView(CommandBuffer& buffer);
+    /** Which of the three draw threads the caller runs on; 0 on any other thread. */
+    size_t getDrawThreadIndex() const {
+        nn::os::ThreadType* thread = nn::os::GetCurrentThread();
+        if (m_DrawThreads[0] == thread) {
+            return 0;
+        }
+        if (m_DrawThreads[1] == thread) {
+            return 1;
+        }
+        return m_DrawThreads[2] == thread ? 2 : 0;
+    }
+
+    /** Sets a viewport and a scissor rectangle of `width` x `height` at the origin. */
+    inline void setViewport(CommandBuffer& buffer, f32 width, f32 height);
+
+    /** Removes the command buffer from the manager's list and deletes it. */
+    void destroyCommandBuffer(CommandBuffer* buffer);
+
+    /**
+     * Gives the sampler a slot in the sampler descriptor pool, or the slot of an equal sampler already there.
+     */
+    nn::gfx::DescriptorSlot registerSampler(const nn::gfx::Sampler* sampler);
+    /** Takes the first free slot of the texture pool and writes `view` into it (for the font files). */
+    s32 allocTextureSlot(const nn::gfx::TTextureView<nn::gfx::DefaultApi>& view, nn::gfx::DescriptorSlot* slot) {
+        s32 index;
+        {
+            std::lock_guard<nn::os::Mutex> lock(m_DescriptorMutex);
+            index = m_TextureSlotBits.acquire(m_TextureSlotBase);
+        }
+        m_TexturePool.BeginUpdate();
+        m_TexturePool.SetTextureView(index, &view);
+        m_TexturePool.EndUpdate();
+        m_TexturePool.GetDescriptorSlot(slot, index);
+        return index;
+    }
+    /** Gives a slot that allocTextureSlot took back. */
+    void freeTextureSlot(const nn::gfx::DescriptorSlot& slot) {
+        s32 index = m_TexturePool.GetDescriptorSlotIndex(slot);
+        std::lock_guard<nn::os::Mutex> lock(m_DescriptorMutex);
+        m_TextureSlotBits.release(index - m_TextureSlotBase);
+    }
+    /**
+     * The device the font and effect resources are set up on: the manager's own address (the device is its
+     * first member).
+     */
+    nn::gfx::TDevice<nn::gfx::DefaultApi>* getDevice() { return &m_Device; }
+    /** Takes a slot of registerImage back. */
+    void unregisterImage(const nn::gfx::DescriptorSlot& slot);
+    /** Adds `camera` to the manager's camera list. */
+    void addCamera(class Camera* camera);
+
+    /**
+     * Creates the shared colour buffer `name`. `resize` is called when the screen size changes, `setup`
+     * adjusts the texture before it is created and `copy` copies it (wld::GfxObj's capture buffers).
+     */
+    bool createColorBuffer(const char* name, s32 width, s32 height, nn::gfx::ImageFormat format,
+                           const std::function<void(ColorBuffer*, s32, s32)>& resize,
+                           const std::function<void(TextureInitArg&)>& setup,
+                           const std::function<bool(ColorBuffer*, s32, s32, CommandBuffer&, s32)>& copy);
+    /** The shared colour buffer called `name` ("pre_hud", "full_r11g11b10", ...). */
+    ColorBuffer* findColorBuffer(const char* name);
+    /** The shared depth buffer called `name` ("full_d24s8", ...), or null. */
+    DepthBuffer* findDepthBuffer(const char* name);
+
+    nn::gfx::Device m_Device;  // 0x0000
+    // The shared GPU memories, by TextureInitArg::m_MemoryIndex, and the same
+    // three under their own names.
+    union {
+        struct {
+            // The GPU memory the render objects' constant buffers are carved from.
+            GpuMemory* m_BufferMemory;     // 0x3018
+            GpuMemory* m_CachedMemory;     // 0x3020
+            GpuMemory* m_InvisibleMemory;  // 0x3028
+        };
+        GpuMemory* m_Memories[3];  // 0x3018
+    };
+    // The frame buffer a scene drawing into the shared targets uses when it draws alone.
+    std::shared_ptr<FrameBuffer> m_SharedFrameBuffer;  // 0x3030
+    // The frame buffer the scene is drawn into (gfx::TracingPaperObj lights its layers into it).
+    std::shared_ptr<FrameBuffer> m_FrameBuffer;  // 0x3040
+    // The deferred shading's frame buffer: colour 0-2 and the depth the screen-space passes read
+    // (SsaoObj, TileBasedObj, PreHUD).
+    std::shared_ptr<FrameBuffer> m_GBuffer;  // 0x3050
+    // The frame buffer the other scenes drawing into the shared targets use.
+    std::shared_ptr<FrameBuffer> m_SceneFrameBuffer;  // 0x3060
+    // The command buffer draw records the frame into (initialize: "main", 1 MB of commands).
+    CommandBuffer* m_CommandBuffer = nullptr;  // 0x3070
+    nn::vi::Display* m_Display = nullptr;  // 0x3078: the default display
+    nn::vi::Layer* m_Layer = nullptr;      // 0x3080: the layer the swap chain shows on
+    s32 m_Width = 1600;   // 0x3088: of the screen the render objects draw to
+    s32 m_Height = 900;  // 0x308c
+    // The screen size Manager::main applies next (setHandheldMode, setDockedMode).
+    s32 m_RequestedWidth = 1600;   // 0x3090
+    s32 m_RequestedHeight = 900;  // 0x3094
+    bool m_ShadowMapSizeSetChanged = false;  // 0x3098: the set in use is not the one the shadow maps were built with
+    s32 m_ShadowMapSizeSet = 11;          // 0x309c: the depth shadow's map size preset when docked
+    s32 m_ShadowMapSizeSetMobile = 11;    // 0x30a0: the same, undocked
+    u8 pad_30a4[0x30a8 - 0x30a4];
+    // The display's two scan buffers (initialize: 1920x1080, R8G8B8A8).
+    nn::gfx::SwapChain m_SwapChain;  // 0x30a8
+    u8 pad_3240[0x36c8 - 0x30a8 - sizeof(nn::gfx::SwapChain)];
+    // The swap chain's scan buffers and their colour target views, and the one draw acquired.
+    nn::gfx::Texture* m_ScanBuffers[2];                 // 0x36c8
+    nn::gfx::ColorTargetView* m_ScanBufferViews[2];     // 0x36d8
+    nn::gfx::Texture* m_ScanBuffer = nullptr;           // 0x36e8
+    // The colour target of the display, which gfx::FinalObj draws the finished frame into.
+    nn::gfx::ColorTargetView* m_DisplayTarget = nullptr;  // 0x36f0
+    // The queue every command buffer is submitted to.
+    nn::gfx::Queue m_Queue;  // 0x36f8
+    void* m_QueueMemory = nullptr;  // 0x5720: from heap 3
+    // Per frame (m_FrameIndex): the fence and the semaphore the swap chain signals once the scan
+    // buffer is free, and the fence the queue signals once the frame's commands have run.
+    nn::gfx::Fence m_AcquireFences[2];          // 0x5728
+    nn::gfx::Semaphore m_AcquireSemaphores[2];  // 0x57d8
+    nn::gfx::Fence m_SubmitFences[2];           // 0x5888
+    nn::TimeSpan m_FenceTimeout = {};           // 0x5938: how long draw waits for a fence
+    s32 m_FrameIndex = 0;                       // 0x5940: 0 or 1, flipped by draw
+    // A frame was submitted before, so draw also waits for the previous frame's fence.
+    bool m_HasSubmittedFrame = false;           // 0x5944
+    u8 pad_5945[0x5950 - 0x5945];
+    nn::util::Vector3fType m_ClearColor;  // 0x5950
+    // Cleared by calc each frame (use unknown).
+    bool m_HasScreenCapture = false;  // 0x5960
+    u8 pad_5961[0x5968 - 0x5961];
+    /** The viewport and scissor rectangle a draw thread set last. */
+    struct ViewportState {
+        u8 m_Memory[0x08];  // 0x00: handed to m_State
+        nn::gfx::ViewportScissorState m_State;  // 0x08
+    };
+    ViewportState m_ViewportStates[3];  // 0x5968: by getDrawThreadIndex
+    nn::os::ThreadType* m_DrawThreads[3];  // 0x5a58: the threads that fill command buffers
+    // The loaded shader archives, which gfx::Shader looks its archive up in.
+    ShaderLibrary* m_ShaderLibrary = nullptr;  // 0x5a70
+    TextureLibrary* m_TextureLibrary = nullptr;  // 0x5a78
+    GobjManager* m_GobjManager = nullptr;        // 0x5a80
+    Renderer* m_Renderer = nullptr;              // 0x5a88
+    std::unique_ptr<TaskManager> m_TaskManager;  // 0x5a90: made and started by the constructor
+    u8 pad_5a98[0x5aa0 - 0x5a98];
+    /** A shared render target that follows the screen size (createColorBuffer). */
+    template <class T>
+    struct GeneralBuffer {
+        std::string m_Name;                                // 0x00
+        std::unique_ptr<T> m_Buffer;                       // 0x18
+        std::function<void(T*, s32, s32)> m_Resize;        // 0x20
+        std::function<bool(T*, s32, s32, CommandBuffer&, s32)> m_Copy;  // 0x50
+    };
+    static const s32 GENERAL_BUFFER_COUNT = 8;
+    GeneralBuffer<ColorBuffer> m_GeneralColorBuffers[GENERAL_BUFFER_COUNT];  // 0x5aa0
+    GeneralBuffer<DepthBuffer> m_GeneralDepthBuffers[GENERAL_BUFFER_COUNT];  // 0x5ea0
+    /** Which descriptor slots are taken, one bit each. */
+    struct SlotBits {
+        /** A free slot, marked taken; 0 when every slot is taken. */
+        bool tryAcquire(s32* out) {
+            bool found = false;
+            for (s32 i = 0; i < m_Count; i++) {
+                if ((m_Words[i >> 6] & (1ull << (i & 63))) == 0) {
+                    m_Words[i >> 6] |= 1ull << (i & 63);
+                    *out = i;
+                    found = true;
+                    break;
+                }
+            }
+            return found;
+        }
+        /** Takes a free slot and returns its number, or 0 when none is free. */
+        s32 acquire() {
+            s32 index = 0;
+            return tryAcquire(&index) ? index : 0;
+        }
+        /** As above, with the number counted from `base`; `base` itself when none is free. */
+        s32 acquire(const s32& base) {
+            s32 index;
+            return tryAcquire(&index) ? base + index : base;
+        }
+        void release(s32 index) { m_Words[index >> 6] &= ~(1ull << (index & 63)); }
+        void reset() { reinterpret_cast<nn::util::BitArray*>(this)->reset(); }
+
+        u64* m_Words = nullptr;  // 0x00
+        s32 m_Count = 0;         // 0x08
+    };
+    SlotBits m_SamplerSlotBits;  // 0x62a0
+    SlotBits m_TextureSlotBits;  // 0x62b0
+    // The descriptor slot of each registered sampler and texture view.
+    std::unordered_map<NVNsampler*, s32> m_SamplerSlots;                    // 0x62c0
+    std::unordered_map<nn::gfx::TextureView*, s32> m_TextureViewSlots;      // 0x62e8
+    // The words of the two slot bit arrays: 256 sampler slots and 32768 texture slots.
+    static const s32 SAMPLER_SLOT_COUNT = 0x100;
+    static const s32 TEXTURE_SLOT_COUNT = 0x8000;
+    u64 m_SamplerSlotWords[SAMPLER_SLOT_COUNT / 64];  // 0x6310
+    u64 m_TextureSlotWords[TEXTURE_SLOT_COUNT / 64];  // 0x6330
+    s32 m_SamplerSlotBase = 0;              // 0x7330: the first slot of the pool the manager gives out
+    s32 m_TextureSlotBase = 0;              // 0x7334
+    nn::gfx::DescriptorPool m_SamplerPool;  // 0x7338
+    nn::gfx::DescriptorPool m_TexturePool;  // 0x7378
+    // Guards the slot bits, the maps and the pools.
+    nn::os::Mutex m_DescriptorMutex;        // 0x73b8
+    std::vector<Camera*> m_Cameras;  // 0x73d8: every camera created
+    std::vector<GpuMemory*> m_GpuMemories;  // 0x73f0: every GPU memory block created
+    std::vector<CommandBuffer*> m_CommandBuffers;  // 0x7408: every command buffer created
+    /** The delayed work and the count of works queued. */
+    struct DelayQueue {
+        std::list<std::unique_ptr<Delay>> m_List;  // 0x00
+        s64 m_Serial = 0;                          // 0x18
+    };
+
+    DelayQueue m_DelayQueue;                       // 0x7420
+    /**
+     * Asks for the screen size that fits how the console is used, docked or in the hand (the last thing
+     * scene::A_Boot calls).
+     */
+    void startup();
+    bool m_RunsDelay = false;  // 0x7440: set while calc runs the delayed work
+    // Set while wld::GfxObj::finalize tears the scene down.
+    bool m_IsFinalizing = false;  // 0x7441
+    u8 pad_7442[0x7444 - 0x7442];
+    // DRAW_MASK_*: what the renderer draws. gfx::PreHud takes the scenes out during a transition.
+    s32 m_DrawMask = DRAW_MASK_ALL;  // 0x7444
+    // The vertical syncs each frame stays on screen (the queue's Present).
+    s32 m_PresentInterval = 2;  // 0x7448
+    u8 pad_744c[0x7450 - 0x744c];
+    u64 m_UpdateFlags = UPDATE_ALL;  // 0x7450: UPDATE_* switches
+    // The screen is 1920x1080 rather than 1280x720 (Fxaa::calc picks its texel size by it).
+    bool m_IsDocked = false;  // 0x7458
+    std::shared_ptr<LightProbeManager> m_LightProbes;  // 0x7460
+
+    /** The map size preset of the depth shadow for the screen in use. */
+    s32 getShadowMapSizeSet() const { return m_IsDocked ? m_ShadowMapSizeSet : m_ShadowMapSizeSetMobile; }
+    /** Sets the preset for the docked screen, and notes a change of the one in use. */
+    void setShadowMapSizeSet(s32 set) {
+        if (getShadowMapSizeSet() != set) {
+            m_ShadowMapSizeSetChanged = true;
+        }
+        m_ShadowMapSizeSet = set;
+    }
+    /** Sets the preset for the handheld screen the same way. */
+    void setShadowMapSizeSetMobile(s32 set) {
+        if (getShadowMapSizeSet() != set) {
+            m_ShadowMapSizeSetChanged = true;
+        }
+        m_ShadowMapSizeSetMobile = set;
+    }
+
+    /** The size scenes are drawn at: 3840x2160 when the screen has that size, else 1920x1080 or 1280x720. */
+    s32 getScreenWidth() const {
+#if ENCORE
+        s32 largeWidth, largeHeight;
+        if (pce_GetLargeScreen(m_Width, m_Height, &largeWidth, &largeHeight)) {
+            return largeWidth;
+        }
+#endif
+        s32 screenWidth = m_Width;
+        s32 screenHeight = m_Height;
+        bool is4k = screenWidth == 3840 && screenHeight == 2160;
+        s32 width = m_IsDocked ? 1920 : 1280;
+        if (is4k) {
+            width = 3840;
+        }
+        return width;
+    }
+    s32 getScreenHeight() const {
+#if ENCORE
+        s32 largeWidth, largeHeight;
+        if (pce_GetLargeScreen(m_Width, m_Height, &largeWidth, &largeHeight)) {
+            return largeHeight;
+        }
+#endif
+        s32 screenWidth = m_Width;
+        s32 screenHeight = m_Height;
+        bool is4k = screenWidth == 3840 && screenHeight == 2160;
+        s32 height = m_IsDocked ? 1080 : 720;
+        if (is4k) {
+            height = 2160;
+        }
+        return height;
+    }
+};
+static_assert(offsetof(Manager, m_CommandBuffer) == 0x3070, "Manager layout");
+static_assert(offsetof(Manager, m_SwapChain) == 0x30a8, "Manager layout");
+static_assert(offsetof(Manager, m_ScanBuffers) == 0x36c8, "Manager layout");
+static_assert(offsetof(Manager, m_DisplayTarget) == 0x36f0, "Manager layout");
+static_assert(offsetof(Manager, m_AcquireFences) == 0x5728, "Manager layout");
+static_assert(offsetof(Manager, m_AcquireSemaphores) == 0x57d8, "Manager layout");
+static_assert(offsetof(Manager, m_SubmitFences) == 0x5888, "Manager layout");
+static_assert(offsetof(Manager, m_FenceTimeout) == 0x5938, "Manager layout");
+static_assert(offsetof(Manager, m_FrameIndex) == 0x5940, "Manager layout");
+static_assert(offsetof(Manager, m_ClearColor) == 0x5950, "Manager layout");
+static_assert(offsetof(Manager, m_GeneralColorBuffers) == 0x5aa0, "Manager layout");
+static_assert(offsetof(Manager, m_PresentInterval) == 0x7448, "Manager layout");
+static_assert(offsetof(Manager, m_LightProbes) == 0x7460, "Manager layout");
+static_assert(sizeof(Manager::Delay) == 0x20, "Manager::Delay layout");
+static_assert(offsetof(Manager::Delay, m_Serial) == 0x18, "Manager::Delay layout");
+static_assert(sizeof(Manager::ViewportState) == 0x50, "Manager::ViewportState layout");
+static_assert(offsetof(Manager::ViewportState, m_State) == 0x8, "Manager::ViewportState layout");
+static_assert(sizeof(Manager::SlotBits) == 0x10, "Manager::SlotBits layout");
+static_assert(offsetof(Manager::SlotBits, m_Count) == 0x8, "Manager::SlotBits layout");
+static_assert(sizeof(Manager::DelayQueue) == 0x20, "Manager::DelayQueue layout");
+static_assert(offsetof(Manager::DelayQueue, m_Serial) == 0x18, "Manager::DelayQueue layout");
+
+/** The manager in use. */
+extern Manager* g_Manager;
+
+void Manager::setViewport(CommandBuffer& buffer, f32 width, f32 height) {
+    nn::gfx::ViewportScissorState& state = m_ViewportStates[getDrawThreadIndex()].m_State;
+    nn::gfx::ViewportScissorState::Data* data = state.ToData();
+    data->viewport[0] = 0.0f;
+    data->viewport[1] = 0.0f;
+    data->viewport[2] = width;
+    data->viewport[3] = height;
+    data->depthRange[0] = 0.0;
+    data->depthRange[1] = 1.0;
+    data->scissor[0] = 0;
+    data->scissor[1] = 0;
+    data->scissor[2] = static_cast<s32>(width);
+    data->scissor[3] = static_cast<s32>(height);
+    buffer.current().SetViewportScissorState(&state);
+}
+
+void CommandBuffer::reset() {
+    m_Current = (m_Current + 1) % BUFFER_COUNT;
+    current().Reset();
+    Memory& memory = m_Memory[m_Current];
+    memory.m_Used[0] = 0;
+    memory.m_Used[1] = 0;
+    size_t alignment = nn::gfx::CommandBuffer::GetCommandMemoryAlignment(&m_Manager->m_Device);
+    GpuMemory* command = m_Memory[m_Current].m_Commands[0];
+    ptrdiff_t offset = (command->m_Offset + alignment - 1) & -alignment;
+    current().AddCommandMemory(&command->m_Pool, offset, command->m_Size);
+    void* control = m_Memory[m_Current].m_Controls[0].get();
+    current().AddControlMemory(control, m_ControlSize);
+}
+
+bool Renderer::isCachedConstantBuffer(s32 entry, const nn::gfx::GpuAddress& address) {
+    size_t thread = m_Manager->getDrawThreadIndex();
+    if (!m_UsesDrawCache[thread]) {
+        return false;
+    }
+    const void* bound = reinterpret_cast<const void*>(address.ToData()->value);
+    if (m_DrawCaches[thread].m_Bound[entry] == bound) {
+        return true;
+    }
+    m_DrawCaches[thread].m_Bound[entry] = bound;
+    return false;
+}
+
+}  // namespace gfx

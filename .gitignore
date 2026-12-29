@@ -1,0 +1,24 @@
+/build*/
+/local/
+/dist*/
+# Never commit anything that comes from the game, or keys.
+*.keys
+*.nsp
+*.xci
+*.nca
+*.zst
+*.bfres
+*.bntx
+*.bfsha
+*.bfsar
+*.ptcl
+*.msbt
+*.spv
+*.nso
+*.elf
+*.webm
+*.opus
+*.log
+obj/
+bin/
+__pycache__/

@@ -1,0 +1,51 @@
+#pragma once
+
+// gfx::ChangeIblComponent: shapes of a model drawn with image-based lighting textures of their
+// own. Member names are invented.
+
+#include <string>
+#include <vector>
+
+#include "gfx/model_component.h"
+#include "types.h"
+
+namespace gfx {
+
+class EnvObj;
+
+/** Draws chosen shapes of a model with image-based lighting textures of their own. */
+class ChangeIblComponent : public ModelComponent {
+public:
+    static const u16 KIND = 0x21;
+
+    /** Takes the scene's "Environment" render object. */
+    inline void attach(models::DefaultObj* model);
+    /** Gives shape `shapeIndex` the three textures, an empty name for each null one. */
+    void addShape(s32 shapeIndex, const char* specular, const char* diffuse, const char* metalSpecular);
+    /** One shape's textures (0x50 bytes), bound at slots 0xd, 0x1e and 0x1c when named. */
+    struct Shape {
+        s32 m_ShapeIndex;                 // 0x00
+        std::string m_SpecularName;       // 0x08
+        std::string m_DiffuseName;        // 0x20
+        std::string m_MetalSpecularName;  // 0x38
+    };
+
+    // FAKE: defined in src/gfx/change_ibl_component.cpp and not here, so that it is only inlined at the link.
+    ChangeIblComponent();
+    ~ChangeIblComponent() override;
+
+    /** Binds the shape's textures in place of the environment's, and the environment's again after it. */
+    void beginShape(CommandBuffer& buffer, u64 shaderType, ModelShaderType collectType, s32 shapeIndex) override;
+    void endShape(CommandBuffer& buffer, u64 shaderType, ModelShaderType collectType, s32 shapeIndex) override;
+
+    EnvObj* m_Environment = nullptr;  // 0x08: where the default textures come from
+    std::vector<Shape> m_Shapes;  // 0x10
+    bool m_IsDisabled = false;    // 0x28: the textures are not bound while set
+};
+static_assert(sizeof(ChangeIblComponent) == 0x30, "ChangeIblComponent layout");
+static_assert(offsetof(ChangeIblComponent, m_Environment) == 0x8, "ChangeIblComponent layout");
+static_assert(offsetof(ChangeIblComponent, m_IsDisabled) == 0x28, "ChangeIblComponent layout");
+static_assert(sizeof(ChangeIblComponent::Shape) == 0x50, "ChangeIblComponent::Shape layout");
+static_assert(offsetof(ChangeIblComponent::Shape, m_MetalSpecularName) == 0x38, "ChangeIblComponent::Shape layout");
+
+}  // namespace gfx

@@ -1,0 +1,53 @@
+#pragma once
+
+// nn::gfx::util primitive shapes from the NintendoSDK (linked into the game): the vertex and index data
+// of a simple solid, written into buffers the caller made. Only what the game's code calls is declared;
+// the member names are invented (docs/NAME_PROVENANCE.md).
+
+#include "nn/gfx/gfx_Enum.h"
+#include "types.h"
+
+namespace nn {
+namespace gfx {
+namespace util {
+
+/** What a vertex of a shape holds, in this order: the position, the normal, the texture coordinates. */
+enum PrimitiveShapeFormat {
+    PrimitiveShapeFormat_Pos = 1 << 0,     // 12 bytes
+};
+
+class PrimitiveShape {
+public:
+    virtual ~PrimitiveShape();
+
+    /** The bytes of one vertex. */
+    ptrdiff_t GetVertexStride() const;
+    /** The bytes the vertices and the indices take. */
+    ptrdiff_t GetVertexBufferSize() const;
+    ptrdiff_t GetIndexBufferSize() const;
+    /** The topology, the index format and the index count. */
+    PrimitiveTopology GetPrimitiveTopology() const;
+    IndexFormat GetIndexFormat() const;
+    int GetIndexCount() const;
+    /** Writes the vertices and the indices into the memory of the buffers. */
+    void Calculate(void* vertices, ptrdiff_t vertexSize, void* indices, ptrdiff_t indexSize);
+
+private:
+    u8 m_Reserved[0x38];  // 0x08: the format, the counts and the buffers' sizes
+};
+static_assert(sizeof(PrimitiveShape) == 0x40, "PrimitiveShape layout");
+
+/** A cone of `divCount` slices, apex up, base closed. */
+class ConeShape : public PrimitiveShape {
+public:
+    ConeShape(PrimitiveShapeFormat format, PrimitiveTopology topology, s32 divCount);
+    ~ConeShape() override;
+
+private:
+    s32 m_DivCount;  // 0x40
+};
+static_assert(sizeof(ConeShape) == 0x48, "ConeShape layout");
+
+}  // namespace util
+}  // namespace gfx
+}  // namespace nn

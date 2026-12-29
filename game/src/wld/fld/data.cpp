@@ -1,0 +1,194 @@
+// The readers of the field's data modules: the records of the setup tables ("wld::fld::data::s_*") by
+// name, through the index fs::ElfFile::buildLookup made, and the map table "wld::fld::data::s_data".
+// wld::fld::maplink::FindMapLinks of the same unit is in src/wld/fld/maplink/manager.cpp.
+
+#include <string.h>
+
+#include <string>
+#include <string_view>
+
+#include "fs/elf_file.h"
+#include "wld/fld/data.h"
+#include "wld/fld/gmap/gmap.h"
+#include "wld/fld/manager.h"
+#include "wld/fld/npc/npc.h"
+#include "wld/manager.h"
+#include "wld/res/res.h"
+
+namespace wld {
+namespace fld {
+
+namespace {
+
+/**
+ * The record called `id` of the table `symbol` of `file`: the index first, then the table itself
+ * (T records, a null id ending them).
+ */
+template <class T>
+inline const T* FindRecord(fs::ElfFile* file, const char* symbol, const char* id) {
+    const std::unordered_map<std::string_view, void*>& lookup = file->m_Lookup;
+    auto it = lookup.find(std::string_view(id));
+    if (it != lookup.end() && it->second != nullptr) {
+        return static_cast<const T*>(it->second);
+    }
+    const T* record = static_cast<const T*>(file->getSymbol(symbol));
+    if (record == nullptr) {
+        return nullptr;
+    }
+    for (; record->id != nullptr; record++) {
+        if (strcmp(record->id, id) == 0) {
+            return record;
+        }
+    }
+    return nullptr;
+}
+
+/** The same in the data module of `handle`, when it is loaded. */
+template <class T>
+inline const T* FindRecord(const res::ResHandle& handle, const char* symbol, const char* id) {
+    fs::ElfFile* file = handle.getAs<res::ResElf>()->m_File;
+    if (file == nullptr) {
+        return nullptr;
+    }
+    return FindRecord<T>(file, symbol, id);
+}
+
+}  // namespace
+
+namespace data {
+
+/**
+ * The number of entries of the data table "wld::fld::data::s_data" of `file`, from its
+ * "_num" symbol (0 without one).
+ */
+static inline s32 GetNum(const std::string& name, fs::ElfFile* file) {
+    const char* symbol = name.c_str();
+    const s32* num = static_cast<const s32*>(file->getSymbol(symbol));
+    return num != nullptr ? *num : 0;
+}
+
+/** The number of entries of the table "wld::fld::data::s_data" of `file`. */
+s32 GetDataNum(fs::ElfFile* file) {
+    return GetNum(std::string("wld::fld::data::s_data") + std::string("_num"), file);
+}
+
+/** The bounding shape `index` of `file`, or null without the table. */
+const DisposBshape* GetDisposBshape(fs::ElfFile* file, s32 index) {
+    const DisposBshape* records = static_cast<const DisposBshape*>(file->getSymbol("wld::fld::data::s_data"));
+    return records != nullptr ? &records[index] : nullptr;
+}
+
+/** The record of the map object model `id`. */
+const ModelSet* FindModelGobj(const char* id) {
+    return FindRecord<ModelSet>(g_Wld->m_ModelGobjData, "wld::fld::data::s_modelGobj", id);
+}
+
+/** The record of the item model `id`. */
+const ModelSet* FindModelItem(const char* id) {
+    return FindRecord<ModelSet>(g_Wld->m_ModelItemData, "wld::fld::data::s_modelItem", id);
+}
+
+/**
+ * The map's own model modules come first (the map model's, then the test model's), then the
+ * common table.
+ */
+const ModelSet* FindModelMobj(const char* id, bool isAobj) {
+    (void)isAobj;
+    Manager* field = g_Manager;
+    res::ResElf* elf = field->m_MapModelElfs[0].get();
+    if (elf != nullptr && elf->m_File != nullptr) {
+        const ModelSet* record = FindRecord<ModelSet>(elf->m_File, "wld::fld::data::s_modelMobj", id);
+        if (record != nullptr) {
+            return record;
+        }
+        field = g_Manager;
+    }
+    elf = field->m_TestModelElf.get();
+    if (elf != nullptr && elf->m_File != nullptr) {
+        const ModelSet* record = FindRecord<ModelSet>(elf->m_File, "wld::fld::data::s_modelMobj", id);
+        if (record != nullptr) {
+            return record;
+        }
+    }
+    return FindRecord<ModelSet>(g_Wld->m_ModelMobjData, "wld::fld::data::s_modelMobj", id);
+}
+
+/** The record of the NPC model `id` in "wld::fld::data::s_modelNpc". */
+const ModelSet* FindModelNpc(const char* id) {
+    return FindRecord<ModelSet>(g_Wld->m_ModelNpcData, "wld::fld::data::s_modelNpc", id);
+}
+
+/** The record of the player model `id`. */
+const ModelSet* FindModelPlayer(const char* id) {
+    return FindRecord<ModelSet>(g_Wld->m_ModelPlayerData, "wld::fld::data::s_modelPlayer", id);
+}
+
+/** The record of the NPC kind `id` in "wld::fld::data::s_npcData". */
+const npc::NpcData* FindNpcData(const char* id) {
+    return FindRecord<npc::NpcData>(g_Wld->m_NpcData.getAs<res::ResElf>()->m_File, "wld::fld::data::s_npcData", id);
+}
+
+/** The record of the partner `id`. */
+const PartyData* FindPartyData(const char* id) {
+    return FindRecord<PartyData>(g_Wld->m_PartyData.getAs<res::ResElf>()->m_File, "wld::fld::data::s_partyData", id);
+}
+
+}  // namespace data
+
+namespace gmap {
+
+/** The entry whose key is `name` (the id with its variant), or null. */
+const MapData* FindMapDataByName(const char* name) {
+    const MapData* data = static_cast<const MapData*>(
+        g_Wld->m_MapIdData.getAs<res::ResElf>()->getSymbol("wld::fld::data::s_data"));
+    if (data != nullptr) {
+        for (; data->m_Name != nullptr; data++) {
+            if (strcmp(data->m_Name, name) == 0) {
+                return data;
+            }
+        }
+    }
+    return nullptr;
+}
+
+/** "tofu" and "mofu" (the test maps) are one group; an empty group matches any. */
+const MapData* FindMapData(const char* mapId, const char* group) {
+    const MapData* data = static_cast<const MapData*>(
+        g_Wld->m_MapIdData.getAs<res::ResElf>()->getSymbol("wld::fld::data::s_data"));
+    if (data == nullptr) {
+        return nullptr;
+    }
+    if (strcmp(group, "tofu") == 0 || strcmp(group, "mofu") == 0) {
+        for (; data->m_Name != nullptr; data++) {
+            if ((strcmp(data->m_Group, "tofu") == 0 || strcmp(data->m_Group, "mofu") == 0) &&
+                strcmp(data->m_MapId, mapId) == 0) {
+                return data;
+            }
+        }
+        return nullptr;
+    }
+    if (data->m_Name == nullptr) {
+        return nullptr;
+    }
+    if (*group == '\0') {
+        do {
+            if (strcmp(data->m_MapId, mapId) == 0) {
+                return data;
+            }
+            data++;
+        } while (data->m_Name != nullptr);
+        return nullptr;
+    }
+    do {
+        if (strcmp(data->m_Group, group) == 0 && strcmp(data->m_MapId, mapId) == 0) {
+            return data;
+        }
+        data++;
+    } while (data->m_Name != nullptr);
+    return nullptr;
+}
+
+}  // namespace gmap
+
+}  // namespace fld
+}  // namespace wld

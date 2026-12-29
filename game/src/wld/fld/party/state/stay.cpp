@@ -1,0 +1,237 @@
+// A partner's Stay state (wld::fld::party::state::Stay).
+
+// FAKE: sinf and cosf declared const (they set no errno here), which keeps the order of the products below.
+extern "C" float sinf(float) __attribute__((const));
+extern "C" float cosf(float) __attribute__((const));
+
+#include <cmath>
+#include <cstring>
+#include <string_view>
+
+#include "as/manager.h"
+#include "fake.h"
+#include "nn/util/util_MathEst.h"
+#include "nn/util/util_VectorZeroW.h"
+#include "pouch/pouch.h"
+#include "script/game.h"
+#include "sys/system.h"
+#include "wld/fld/manager.h"
+#include "wld/fld/npc/manager.h"
+#include "wld/fld/party/state.h"
+#include "wld/fld/party/state_common.h"
+#include "wld/fld/player/player.h"
+#include "wld/system.h"
+#include "wld/fld/party/manager.h"
+
+namespace wld {
+namespace fld {
+namespace party {
+namespace state {
+
+Stay::Stay(const char* name, s32 id) : PartyState(name, id) {}
+
+/** The steps all partner states share after the collision. */
+void Stay::postCollision(Party* party) {
+    party->postCollisionCommon();
+}
+
+/** Whether Mario rides Yoshi; the partner then keeps its animation. */
+static inline bool IsYoshiRide(player::Player* mario) {
+    return mario != nullptr && mario->isYoshiRide();
+}
+
+/** Stands still, tired when the partner is low on HP. */
+void Stay::enter(Party* party) {
+    bool keepAnime = IsYoshiRide(fld::g_Manager->m_PlayerManager->find("mario"));
+    if (player::Player::isRunning(party->m_DamageEvent)) {
+        keepAnime = true;
+    }
+    if (!keepAnime) {
+        if (!(party->m_StyleFlags & chr::STYLE_SLIT_MODE)) {
+            party->changeAnime(IsTired(party) ? "ヘロヘロ" : "静止", 0, 4.0f, false, false);
+        } else {
+            party->changeAnime("静止", 0, 0.0f, false, false);
+            party->m_SlitModel->setAnime("静止", true);
+        }
+    }
+    party->m_MoveSpeed = 0.0f;
+    StopJump(party);
+    party->m_StayTime = 0;
+    party->m_StatusFlags |= chr::STATUS_GROUND;
+    if (party->m_Data != nullptr && party->m_Data->floating) {
+        party->m_StatusFlags &= ~(chr::STATUS_JUMP | chr::STATUS_FALL);
+    }
+    party->m_StayCount = 0;
+    party->m_Tired = IsTired(party);
+    // Coming from a fall, a walk or a dash the model is squashed; after a walk its frame is not reset.
+    base::State<Party>* prev = party->m_StateManager->m_Prev;
+    if (prev != nullptr) {
+        player::MoveWork& work = player::g_MoveWork;
+        if (prev->m_Id == STATE_FALL || prev->m_Id == STATE_FALL_DIR) {
+            if (party->m_BounceEnabled) {
+                party->m_Bouncing = true;
+                party->m_BounceLoop = work.landBounceLoop;
+                party->m_BounceScaleX = work.landBounceScaleX;
+                party->m_BounceScaleY = work.landBounceScaleY;
+                party->m_BounceFrame = 0.0f;
+                party->m_BounceTime = 0.0f;
+                party->m_BounceSpeed = work.landBounceSpeed;
+            }
+        } else if (prev->m_Id == STATE_WALK) {
+            if (party->m_BounceEnabled) {
+                party->m_Bouncing = true;
+                party->m_BounceLoop = work.walkBounceLoop;
+                party->m_BounceScaleX = work.walkBounceScaleX;
+                party->m_BounceScaleY = work.walkBounceScaleY;
+                party->m_BounceTime = 0.0f;
+                party->m_BounceSpeed = work.walkBounceSpeed;
+            }
+        } else if (prev->m_Id == STATE_DASH) {
+            if (party->m_BounceEnabled) {
+                party->m_Bouncing = true;
+                party->m_BounceLoop = work.dashBounceLoop;
+                party->m_BounceScaleX = work.dashBounceScaleX;
+                party->m_BounceScaleY = work.dashBounceScaleY;
+                party->m_BounceFrame = 0.0f;
+                party->m_BounceTime = 0.0f;
+                party->m_BounceSpeed = work.dashBounceSpeed;
+            }
+        }
+    }
+    party->startStayEvent();
+    if (sys::GetActiveSystemFlags() & (sys::SYSTEM_FLAG_MENU | sys::SYSTEM_FLAG_BERO)) {
+        party->m_Tired = false;
+    }
+}
+
+/** Whether the segment from the partner to Mario, both moved by `offset`, hits the map. */
+static bool HitsToMario(Party* party, player::Player* mario, const math::Vec3& offset) {
+    CollisionSegment seg;
+    seg.m_Start = party->m_Position + offset;
+    seg.m_End = mario->m_Position + offset;
+    CollisionResult result;
+    return g_CollisionScene->checkSegment(&result, seg, nullptr, FOLLOW_COLLISION_MASK);
+}
+
+/** HitsToMario for an offset to the side; the vectors' unused fourth part is cleared. */
+static bool HitsToMarioSide(Party* party, player::Player* mario, const math::Vec3& offset) {
+    CollisionSegment seg;
+    seg.m_Start = math::Vec3(nn::util::neon::VectorZeroW((party->m_Position + offset)._v));
+    seg.m_End = math::Vec3(nn::util::neon::VectorZeroW((mario->m_Position + offset)._v));
+    CollisionResult result;
+    return g_CollisionScene->checkSegment(&result, seg, nullptr, FOLLOW_COLLISION_MASK);
+}
+
+/** Follows again once the target has gone far enough. */
+static inline void FollowWhenFar(Party*& party, bool canFollow) {
+    if (canFollow && party->m_FollowReset.get() && party->m_LostLevel != LOST_LEVEL_LOST &&
+        party->m_TargetDistance > party->m_FollowMinDistance) {
+        f32 distance = party->m_TargetDistance;
+        bool nearFollow = party->m_NearFollow;
+        f32 radius = FollowRadius(party);
+        if (!nearFollow) {
+            if (distance >= radius + 1.5f) {
+                party->changeState(STATE_DASH, false);
+            } else if (distance >= FollowRadius(party) + 1.0f) {
+                // FAKE: keeps this case apart; it decides where Stay::update reads the name "静止".
+                FAKE_BARRIER();
+                party->changeState(STATE_WALK, false);
+            }
+        } else if (distance >= radius + 0.0f) {
+            party->changeState(STATE_DASH, false);
+        }
+    }
+}
+
+/** Starts to walk, run or jump after Mario, or the event for standing a while. */
+void Stay::update(Party* party) {
+    player::Player* mario = fld::g_Manager->m_PlayerManager->find("mario");
+    u32 flags = sys::GetActiveSystemFlags();
+    bool yoshiRide;
+    bool noMario;
+    if (!(flags & (sys::SYSTEM_FLAG_MENU | sys::SYSTEM_FLAG_BERO))) {
+        noMario = mario == nullptr;
+        yoshiRide = IsYoshiRide(mario);
+    } else {
+        // In the menu or through a map exit only while Mario has the event flag EVENT_EXIT.
+        if (!(flags & sys::SYSTEM_FLAG_BERO) || mario == nullptr || !(mario->m_Flags->event & player::EVENT_EXIT)) {
+            return;
+        }
+        noMario = false;
+        yoshiRide = IsYoshiRide(mario);
+    }
+
+    // The tired look follows the partner's HP.
+    if (party->m_Tired != IsTired(party)) {
+        party->m_Tired = IsTired(party);
+        if (!yoshiRide) {
+            if (!(party->m_StyleFlags & chr::STYLE_SLIT_MODE)) {
+                party->changeAnime(IsTired(party) ? "ヘロヘロ" : "静止", 0, 4.0f, false, false);
+            } else {
+                party->changeAnime("静止", 0, 0.0f, false, false);
+                party->m_SlitModel->setAnime("静止", true);
+            }
+        }
+    }
+
+    // The lost distance fades while nothing lies between the partner and Mario.
+    if (party->m_FollowMinDistance > 0.0f) {
+        bool hit0 = HitsToMario(party, mario, math::Vec3(0.0f, 1.0f, 0.0f));
+        f32 rad = GetCamDir() * (nn::util::detail::FloatPi / nn::util::detail::FloatDegree180);
+        f32 sin = std::sin(rad);
+        f32 cos = std::cos(rad);
+        math::Vec3 offset(0.0f, 1.0f, 0.0f);
+        offset.set_x(cos * 0.0f + sin * 0.5f);
+        offset.set_z(sin * 0.0f - cos * 0.5f);
+        bool hit1 = HitsToMarioSide(party, mario, offset);
+        rad = GetCamDir() * (nn::util::detail::FloatPi / nn::util::detail::FloatDegree180);
+        sin = std::sin(rad);
+        cos = std::cos(rad);
+        math::Vec3 offset2(0.0f, 1.0f, 0.0f);
+        offset2.set_x(cos * 0.0f - sin * 0.5f);
+        offset2.set_z(sin * 0.0f + cos * 0.5f);
+        bool hit2 = HitsToMarioSide(party, mario, offset2);
+        if (!hit0 && !hit1 && !hit2) {
+            party->m_FollowMinDistance *= 0.9f;
+        }
+    }
+
+    // Follow again once the target has gone far enough.
+    bool canFollow;
+    if (!noMario) {
+        // FAKE: always true; it makes no code and keeps the first reads of the two cases apart.
+        __builtin_assume(mario->m_StatusFlags != 0xffffffff);
+        fld::Manager* manager = fld::g_Manager;
+        canFollow = !manager->m_InBattle &&
+                    static_cast<s32>(manager->m_NpcManager->m_BattleEntries.size()) <= 0 &&
+                    !manager->m_BattleStarting && !(mario->m_InDamageEvent | pouch::g_PouchData->inBattle) &&
+                    !player::Player::isRunning(mario->m_DamageEvent) &&
+                    !player::Player::isRunning(mario->m_SystemCtrlEvent) && !mario->m_PartyNoFollowArea;
+    } else {
+        fld::Manager* manager = fld::g_Manager;
+        canFollow = !manager->m_InBattle &&
+                    static_cast<s32>(manager->m_NpcManager->m_BattleEntries.size()) <= 0 &&
+                    !manager->m_BattleStarting && !pouch::g_PouchData->inBattle;
+    }
+    FollowWhenFar(party, canFollow);
+    if (party->m_FollowJump) {
+        party->changeState(STATE_JUMP);
+    }
+    party->m_StayCount++;
+    party->checkSlitMode();
+}
+
+/** Stops the event for standing a while. */
+void Stay::exit(Party* party) {
+    party->m_StayCount = 0;
+    party->m_ReturnCount = 0;
+    if (player::Player::isRunning(party->m_StayEvent)) {
+        as::g_Manager->stopContext(party->m_StayEvent, true);
+        party->m_StayEvent.reset();
+    }
+}
+
+}  // namespace state
+}  // namespace party
+}  // namespace fld
+}  // namespace wld

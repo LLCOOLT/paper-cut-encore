@@ -1,0 +1,10 @@
+# Windows x86-64 with llvm-mingw: Clang, libc++ and the Itanium C++ ABI, which the game's class layouts need.
+set(CMAKE_SYSTEM_NAME Windows)
+set(CMAKE_SYSTEM_PROCESSOR x86_64)
+if(NOT PCE_MINGW)
+  set(PCE_MINGW "$ENV{PCE_MINGW}")
+endif()
+set(CMAKE_TRY_COMPILE_PLATFORM_VARIABLES PCE_MINGW)
+set(CMAKE_C_COMPILER "${PCE_MINGW}/bin/x86_64-w64-mingw32-clang.exe")
+set(CMAKE_CXX_COMPILER "${PCE_MINGW}/bin/x86_64-w64-mingw32-clang++.exe")
+set(CMAKE_RC_COMPILER "${PCE_MINGW}/bin/x86_64-w64-mingw32-windres.exe")

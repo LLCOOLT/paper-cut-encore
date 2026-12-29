@@ -1,0 +1,69 @@
+#pragma once
+
+// Handles to messages. RTTI: msg::HandlePtr derives from util::HandlePtr, the base of every object
+// that util::Handle<T> can refer to; msg::Handle<T> derives from util::Handle<T>.
+
+#include "fake.h"
+#include "util/handle.h"
+
+namespace msg {
+
+/** The handle table of messages. */
+const u32 HANDLE_TYPE_MESSAGE = 3;
+
+/** The base of the objects a msg::Handle can refer to. */
+class HandlePtr : public util::HandlePtr {
+public:
+    HandlePtr() : util::HandlePtr(HANDLE_TYPE_MESSAGE) {}
+};
+
+/**
+ * A handle to a message window (RTTI msg::Handle<msg::Message>, msg::Handle<msg::SelectMessage>; script type
+ * msg::MessageHandle).
+ */
+template <class T>
+class Handle : public util::Handle<T> {
+public:
+    Handle() = default;
+    Handle(const Handle& other) = default;
+    // A handle to `object` (through its private msg::HandlePtr base; T makes Handle a friend).
+    explicit Handle(T* object)
+        : util::Handle<T>(static_cast<msg::HandlePtr*>(object), typename util::Handle<T>::PtrTag()) {}
+    // Makes an empty handle refer to `object`.
+    // FAKE: the same as Handle(T*), but done after the handle is built, as in the original.
+    void link(T* object) { this->setLink(static_cast<msg::HandlePtr*>(object)); }
+
+    // The script's MessageHandle::opAssign (member-wise; defaulted in src/script/msg.cpp).
+    // Kept (possibly original): hidden visibility, as in the original.
+    __attribute__((visibility("hidden"))) Handle& operator=(const Handle& other);
+
+    // The message, or null when it is gone.
+    T* get() const { return static_cast<T*>(static_cast<msg::HandlePtr*>(util::HandleBase::get())); }
+
+    // operator-> again, for script::WaitMessage's read of the choice.
+    // FAKE: the slot's object is read as a 64-bit word, so that it is read again here, as in the original,
+    // although the earlier operator-> has it already.
+    T* getSetWord() const {
+        u32 index = this->m_Index;
+        util::HandleSlot& slot = util::g_HandleSlots[this->m_Type][index];
+#if MATCHING
+        u64 object = *reinterpret_cast<const u64*>(&slot.object);
+        return slot.serial == this->m_Serial ? reinterpret_cast<T*>(object) : nullptr;
+#else
+        T* object = static_cast<T*>(static_cast<msg::HandlePtr*>(slot.object));
+        return slot.serial == this->m_Serial ? object : nullptr;
+#endif
+    }
+
+    // The object, or null when it is gone, for a handle known to be set (an empty one is not tested for).
+    T* operator->() const {
+        u32 index = this->m_Index;
+        util::HandleSlot& slot = util::g_HandleSlots[this->m_Type][index];
+        T* object = static_cast<T*>(static_cast<msg::HandlePtr*>(slot.object));
+        return slot.serial == this->m_Serial ? object : nullptr;
+    }
+};
+
+class Message;
+
+}  // namespace msg

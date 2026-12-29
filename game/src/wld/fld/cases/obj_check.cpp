@@ -1,0 +1,259 @@
+// The condition of a field case: wld::fld::cases::ObjCheck, the base of the Check_* classes.
+// The player's contacts of the frame come from the relay table (collision::hit::GetRelayTable).
+
+#include <string.h>
+
+#include <functional>
+#include <string>
+#include <string_view>
+
+#include "as/context.h"
+#include "as/string.h"
+#include "collision/hit/relay_point.h"
+#include "wld/fld/cases/check_hit.h"
+#include "wld/fld/cases/obj.h"
+#include "wld/fld/manager.h"
+#include "wld/fld/mobj/mobj.h"
+#include "wld/fld/player/manager.h"
+#include "wld/manager.h"
+
+namespace wld {
+namespace fld {
+namespace cases {
+
+namespace {
+
+/** A contact with a map object that is hidden or in a house does not count. */
+inline bool IsHiddenMobj(const collision::hit::RelayPoint* point) {
+    mobj::Mobj* mobj = chr::DynamicCast<mobj::Mobj>(ContactChr(point));
+    return mobj != nullptr && (!mobj->isVisible() || !mobj->isHouseOut());
+}
+
+/**
+ * The next contact at the hit place `place` after `prev`, or the first when `prev` is null: findNext
+ * without a path.
+ */
+inline collision::hit::RelayPoint* NextOfGroup(collision::hit::RelayTable& table,
+                                               const collision::hit::RelayPoint* prev, u32 place) {
+    collision::hit::RelayPoint* const* first = prev != nullptr ? &prev->m_Next : &table.m_Lists[place];
+    collision::hit::RelayPoint* found = nullptr;
+    for (collision::hit::RelayPoint* point = *first; point != nullptr; point = point->m_Next) {
+        if (point->m_Info->m_Place == place) {
+            found = point;
+            if ((point->m_Flags & collision::hit::RELAY_FLAG_STAY) != 0) {
+                break;
+            }
+        }
+    }
+    return found;
+}
+
+/** The first contact at one of the hit places in `placeMask` that `path` names. */
+inline collision::hit::RelayPoint* FindInGroups(u32 placeMask, const char* path) {
+    collision::hit::RelayTable& table = collision::hit::GetRelayTable();
+    // FAKE: not set, as in the original: find does not use its character.
+    const chr::Chr* chr;
+    for (u32 i = 0; i < collision::hit::RelayTable::PLACE_MAX; i++) {
+        if ((placeMask >> i) & 1) {
+            collision::hit::RelayPoint* point = table.find(i, chr, path);
+            if (point != nullptr) {
+                return point;
+            }
+        }
+    }
+    return nullptr;
+}
+
+}  // namespace
+
+/**
+ * The case's locator names the contact: a hit object, "<name>/<mesh>", or "map/<branch>" for
+ * a mesh of the map model.
+ */
+collision::hit::RelayPoint* ObjCheck::_isHit(Obj* obj, chr::Chr* chr) {
+    const char* locate = obj->m_Locate;
+    const char* mapSlash = strstr(locate, "map/");
+    collision::hit::RelayPoint* found = nullptr;
+    u32 mask = obj->m_CaseType == collision::hit::HIT_PLACE_NONE ? ~0u : ~(1u << (obj->m_CaseType & 0x1f));
+    u32 typeMask = obj->m_TypeMask;
+    // The contact the case takes; found itself is captured by the visitors below.
+    collision::hit::RelayPoint* hit;
+    if ((mask & typeMask) != 0) {
+        found = FindInGroups(typeMask, locate);
+        if (found == nullptr) {
+            if (obj->m_Flags & Obj::FLG_CONTAINS_CHILD) {
+                collision::hit::ForEachRelayPoint(typeMask, chr, [&found, locate](collision::hit::RelayPoint* point) {
+                    if (point == nullptr || point->isHit(locate) || IsHiddenMobj(point)) {
+                        return;
+                    }
+                    const char* node = point->m_Info->getMeshName().c_str();
+                    std::string path(locate);
+                    size_t slash = path.rfind('/');
+                    if (slash == std::string::npos) {
+                        if (collision::hit::CheckBranch(ContactChr(point), locate, node)) {
+                            found = point;
+                        }
+                        return;
+                    }
+                    std::string name = path.substr(0, slash);
+                    std::string branch = path.substr(slash + 1);
+                    if (ContactChr(point) != nullptr && name == ContactChr(point)->m_Name &&
+                        collision::hit::CheckBranch(ContactChr(point), branch.c_str(), node)) {
+                        found = point;
+                    }
+                });
+            } else if (obj->m_Flags & Obj::FLG_BEGIN_MATCH) {
+                collision::hit::ForEachRelayPoint(typeMask, chr, [&found, locate](collision::hit::RelayPoint* point) {
+                    if (point == nullptr || IsHiddenMobj(point)) {
+                        return;
+                    }
+                    std::string path = point->getPath();
+                    if (strncmp(path.c_str(), locate, strlen(locate)) == 0) {
+                        found = point;
+                    }
+                });
+            }
+        }
+        hit = found;
+    } else {
+        const collision::hit::RelayPoint* prev;
+        while (true) {
+            prev = found;
+            if (obj->m_Flags & Obj::FLG_CONTAINS_CHILD) {
+                u32 place = obj->m_CaseType;
+                found = NextOfGroup(collision::hit::GetRelayTable(), prev, place);
+            } else if (obj->m_Flags & Obj::FLG_BEGIN_MATCH) {
+                u32 place = obj->m_CaseType;
+                found = NextOfGroup(collision::hit::GetRelayTable(), prev, place);
+            } else {
+                u32 place = obj->m_CaseType;
+                found = collision::hit::GetRelayTable().findNext(prev, place, chr, locate);
+            }
+            if (found == nullptr) {
+                return nullptr;
+            }
+            if (IsHiddenMobj(found)) {
+                continue;
+            }
+            if (!found->isHit(locate)) {
+                if (obj->m_Flags & Obj::FLG_CONTAINS_CHILD) {
+                    std::string path(locate);
+                    std::string branch(path);
+                    size_t slash = path.rfind('/');
+                    if (slash != std::string::npos) {
+                        std::string name = path.substr(0, slash);
+                        branch = path.substr(slash + 1);
+                        if (name == "map") {
+                            if (found->getObjType() != collision::hit::HITOBJTYPE_MAP) {
+                                continue;
+                            }
+                        } else if (ContactChr(found) == nullptr || name != ContactChr(found)->m_Name) {
+                            continue;
+                        }
+                    }
+                    const char* node = found->m_Info->getMeshName().c_str();
+                    if (!collision::hit::CheckBranch(ContactChr(found), branch.c_str(), node)) {
+                        continue;
+                    }
+                } else if (obj->m_Flags & Obj::FLG_BEGIN_MATCH) {
+                    std::string path = found->getPath();
+                    if (strncmp(path.c_str(), locate, strlen(locate)) != 0) {
+                        continue;
+                    }
+                }
+            }
+            if (mapSlash == nullptr) {
+                hit = found;
+                if (hit->getObjType() != collision::hit::HITOBJTYPE_MAP) {
+                    break;
+                }
+            } else {
+                hit = found;
+                if (hit->getObjType() == collision::hit::HITOBJTYPE_MAP) {
+                    break;
+                }
+            }
+        }
+    }
+    if (hit != nullptr) {
+        found->getObjType();
+    }
+    return found;
+}
+
+void ObjCheck::run(Obj* obj, chr::Chr* chr) {
+    if (obj->m_Running.get() == nullptr) {
+        return;
+    }
+    obj->m_Running.get()->m_LocalWork[0] = as::string(obj->m_Name);
+    obj->m_Running.get()->m_LocalWork[1] = as::string(obj->m_Locate);
+}
+
+/** The player's access request; the parameter is read after the arguments. */
+static inline void RequestAccess(std::string_view name, std::string_view locate, s32 balloon, const math::Vec3* pos,
+                                 const math::Vec3* prevPos, std::string_view text) {
+    g_Wld->m_FldManager->m_PlayerManager->m_Param->requestAccess(name, locate, balloon, pos, prevPos, text);
+}
+
+void ObjCheck::_checkAccess(Obj* obj, chr::Chr* chr, s32 balloon, bool touch) {
+    if (!touch) {
+        // Only while the player's access names the case's locator.
+        const char* locate = obj->m_Locate;
+        const std::string& current = player::g_Manager->m_Param->m_AccessName;
+        bool empty = current.empty();
+        const char* cur = current.c_str();
+        if (empty || cur == nullptr) {
+            return;
+        }
+        if (std::string_view(cur) != std::string_view(locate)) {
+            return;
+        }
+        player::CancelAccess(std::string_view(obj->m_Name), std::string_view(locate));
+        return;
+    }
+    collision::hit::RelayPoint* point = _isHit(obj, chr);
+    if (point != nullptr) {
+        u32 flags = point->m_Flags;
+        u32 stay;
+        u32 leave;
+        if ((obj->m_Flags & Obj::FLG_NEAREST_CHECK) != 0 && point->getObjType() != collision::hit::HITOBJTYPE_AREA &&
+            ((1u << (point->m_Info->m_Place & 0x1f)) & RANGE_HIT_PLACES) == 0) {
+            stay = collision::hit::RELAY_FLAG_FIRST_STAY;
+            leave = collision::hit::RELAY_FLAG_FIRST_LEAVE;
+        } else {
+            stay = collision::hit::RELAY_FLAG_STAY;
+            leave = collision::hit::RELAY_FLAG_LEAVE;
+        }
+        player::PlayerParam* param = player::g_Manager->m_Param.get();
+        bool empty = param->m_AccessName.empty();
+        const char* cur = param->m_AccessName.c_str();
+        if ((empty || cur == nullptr) && param->canAccess(balloon)) {
+            if ((stay & flags) == 0) {
+                return;
+            }
+            bool hasPos = obj->m_HasPos;
+            std::string_view name(obj->m_Name);
+            std::string_view locate(obj->m_Locate);
+            if (hasPos) {
+                RequestAccess(name, locate, balloon, &obj->m_Pos, &obj->m_PrevPos, obj->m_Text);
+            } else {
+                RequestAccess(name, locate, balloon, &obj->m_Pos, nullptr, obj->m_Text);
+            }
+            return;
+        }
+        if ((leave & flags) == 0 && player::g_Manager->m_Param->canAccess(balloon)) {
+            return;
+        }
+    }
+    player::CancelAccess(std::string_view(obj->m_Name), std::string_view(obj->m_Locate));
+}
+
+void ObjCheck::onEntry(Obj* obj) {}
+
+void ObjCheck::onCancel(Obj* obj) {}
+
+void ObjCheck::onUncancel(Obj* obj) {}
+
+}  // namespace cases
+}  // namespace fld
+}  // namespace wld

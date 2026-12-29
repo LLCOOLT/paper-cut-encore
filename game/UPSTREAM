@@ -1,0 +1,3 @@
+source: https://github.com/LLCOOLT/ttyd-nx
+commit: 2eaac73fff098369466930fdaee1a628d9db6e5f
+paths: src include lib LICENSE

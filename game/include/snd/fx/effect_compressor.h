@@ -1,0 +1,61 @@
+#pragma once
+
+// nn::atk::EffectCompressor: the sound library's compressor for the audio renderer (class name
+// from RTTI; the library puts it in the audio toolkit's namespace).
+
+#include <atomic>
+
+#include "nn/atk/atk_EffectBase.h"
+#include "nn/atk/atk_SoundArchivePlayer.h"
+#include "nn/audio/audio_Compressor.h"
+#include "nn/os/os_Tick.h"
+
+namespace nn {
+namespace atk {
+
+class EffectCompressor : public EffectBase {
+public:
+    EffectCompressor();
+    ~EffectCompressor() override;
+
+    size_t GetRequiredMemSize() const override;
+    bool AddEffect(void* config, void* mixer) override;
+    void SetEffectInputOutput(const int8_t* input, const int8_t* output, int input_count,
+                              int output_count) override;
+    void RemoveEffect(void* config, void* mixer) override;
+    bool IsRemovable() const override;
+    void GetChannelIndices(int* out) const override;
+    int GetEffectType() const override;
+
+    /** Fails (false) while the effect is on a bus. */
+    bool SetChannelMode(ChannelMode mode);
+    /**
+     * Each setter clamps its value, keeps it, and passes it to the renderer if the effect is on a
+     * bus.
+     */
+    void SetAttackTime(TimeSpan time);
+    void SetReleaseTime(TimeSpan time);
+    void SetThreshold(float threshold);
+    void SetRatio(float ratio);
+    void SetOutGain(float gain);
+    void SetMakeupGainEnabled(bool enabled);
+    bool IsEnabled() const;
+    void SetEnabled(bool enabled);
+
+    uint8_t pad_20[0x30 - 0x20];
+    TimeSpan m_AttackTime;
+    TimeSpan m_ReleaseTime;
+    float m_Threshold;
+    float m_Ratio;
+    float m_OutGain;
+    bool m_IsMakeupGainEnabled;
+    bool m_IsEnabled;
+    // The audio frame the effect was added in (snd::target::AudioSystem's frame count).
+    std::atomic<uint64_t> m_AddedFrame;
+    nn::audio::CompressorType m_Compressor;
+    ChannelMode m_ChannelMode;
+    unsigned int m_Channels[6];
+};
+
+}  // namespace atk
+}  // namespace nn
