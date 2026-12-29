@@ -14,6 +14,7 @@
 #include "as/manager.h"
 #include "encore/open_world.h"
 #include "encore/story.h"
+#include "encore/texts.h"
 #include "framework/kit.h"
 #include "framework/package.h"
 #include "framework/scripts.h"
@@ -63,16 +64,20 @@ const char SAYS[] = "PCE_OPEN_SAYS";
 std::string s_SaysLabel = SAYS;
 bool s_IsSaying = false;
 
-pce_CallAnswer SayInstead(const original::Call& call) {
+pce_CallAnswer SayInstead(const original::Call& call, u32 argument) {
     if (s_IsSaying && call.isFirst()) {
         static as::string s_Label;
         s_Label = s_SaysLabel.c_str();
         s_IsSaying = false;
-        call.set<const as::string*>(0, &s_Label);
+        call.set<const as::string*>(argument, &s_Label);
     }
     return PCE_CALL_RUN;
 }
-original::OnCall s_PrintAdd(original::OPEN_WORLD, "msg::pm2::PrintAdd", SayInstead);
+original::OnCall s_PrintAdd(original::OPEN_WORLD, "msg::pm2::PrintAdd", [](const original::Call& call) { return SayInstead(call, 0); });
+// The mayor of Fahr Outpost asks nothing first: his is a line of its own, which names its speaker before the text.
+original::OnCall s_Print(original::OPEN_WORLD, "msg::pm2::Print", [](const original::Call& call) {
+    return call.isBy("_talk_soncho") ? SayInstead(call, 1) : PCE_CALL_RUN;
+});
 
 // ---- the pedestal ----
 
@@ -333,8 +338,60 @@ features::EachFrame s_Frame([] {
 namespace pce {
 namespace paper_cut {
 
+/** The lines of a text for a bubble, which breaks none itself: at most three to a page. */
+std::string BreakLines(const std::string& text) {
+    const int WIDTH = 32, LINES = 3;  // in letters; one of Chinese, Japanese or Korean counts as two
+    std::string out;
+    int width = 0, lines = 1;
+    size_t gap = std::string::npos;  // of the last space on this line, in `out`
+    int afterGap = 0;
+    const auto breakAt = [&](size_t place, size_t length) {
+        const std::string mark = lines < LINES ? "\n" : "<p>";
+        lines = lines < LINES ? lines + 1 : 1;
+        out.replace(place, length, mark);
+        gap = std::string::npos;
+    };
+    for (size_t i = 0; i < text.size();) {
+        if (text[i] == '<' || text[i] == '\n') {
+            const size_t end = text[i] == '<' ? text.find('>', i) : i;
+            const std::string mark = text.substr(i, end == std::string::npos ? end : end - i + 1);
+            lines = mark == "<p>" ? 1 : mark == "\n" ? lines + 1 : lines;
+            if (mark == "<p>" || mark == "\n") {
+                width = afterGap = 0;
+                gap = std::string::npos;
+            }
+            out += mark;
+            i += mark.size();
+            continue;
+        }
+        const unsigned char first = text[i];
+        const size_t length = first < 0x80 ? 1 : first < 0xe0 ? 2 : first < 0xf0 ? 3 : 4;
+        const int own = length >= 3 && first >= 0xe3 ? 2 : 1;
+        if (width + own > WIDTH && first != ' ') {
+            if (gap != std::string::npos) {
+                breakAt(gap, 1);
+                width = afterGap;
+            } else {
+                breakAt(out.size(), 0);
+                width = 0;
+            }
+        }
+        if (first == ' ') {
+            gap = out.size();
+            afterGap = 0;
+        } else {
+            afterGap += own;
+        }
+        width += own;
+        out += text.substr(i, length);
+        i += length;
+    }
+    return out;
+}
+
 void SayNext(const char* text) {
-    features::SetText(SAYS, ToGameText(text));
+    features::SetText(SAYS, ToGameText(BreakLines(text).c_str()));
+    pce_IsSpokenText(SAYS);  // (a line that opens its window would come in the game's own box)
     SayNextLine(SAYS);
 }
 

@@ -223,7 +223,11 @@ void CountDownMain() {
     static s32 s_PrevSec = 0;
     static s32 s_PrevMsec = 0;
     bool half = s_PrevMsec > 500 && msec < 501;
+#if ENCORE
+    if ((s_PrevSec != sec || half) && ui::g_Manager != nullptr && ui::g_Manager->m_Timer != nullptr) {  // (gone as a game over begins)
+#else
     if (s_PrevSec != sec || half) {
+#endif
         ui::hud::Timer* timer = ui::g_Manager->m_Timer;
         if (!timer->m_Layer.m_Parts.empty()) {
             gfx::ModelAnim* anim = timer->m_Layer.m_Model->m_Obj->m_AnimSet->m_Anims[0].get();

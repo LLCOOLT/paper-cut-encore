@@ -7,6 +7,7 @@
 #include <vector>
 
 #include "encore/open_world.h"
+#include "encore/story.h"
 #include "framework/kit.h"
 #include "framework/mode.h"
 #include "framework/package.h"
@@ -28,6 +29,7 @@
 #include "tool_kit/world.h"
 #include "travel/travel.h"
 #include "ui/hud/win_root.h"
+#include "world_open.h"
 
 namespace {
 
@@ -42,6 +44,51 @@ bool IsSet(const char* key) {
 
 // In an open world a way can lead where no way leads back from: the map always takes Mario home.
 bool IsHomeOffered() { return (IsSet("travel_home") && portLabOn("warp_home")) || portOpenWayHome() != 0; }
+
+// An open world's rides that go only once. The map takes Mario home from their far end too, so it takes him there again.
+struct Shore {
+    int chapter;
+    const char *from, *to;  // the steps of its story in which nothing else leads there
+    const char *room, *entrance;
+};
+const Shore SHORES[] = {
+    {5, "STG5_10", "STG5_58", "muj_00", "e_bero"},  // Flavio's ship is wrecked
+    {7, "STG7_06", "STG7_26", "moo_00", "w_bero"},  // the cannon was fired
+};
+
+/** Those Mario can go back to: he is in Rogueport, and their story is under way. */
+std::vector<const Shore*> GetShoresLeft() {
+    std::vector<const Shore*> shores;
+    if (portOpenWayHome() == 0 || travel::GetArea(travel::GetRoom()) != "gor") {
+        return shores;
+    }
+    const auto getStep = [](const char* event) { return paper_cut::GetStoryStep(pouch::pce_FindStoryEvent(event)); };
+    for (const Shore& shore : SHORES) {
+        const int story = portOpenChapterStory(shore.chapter);
+        if (story >= getStep(shore.from) && story < getStep(shore.to)) {
+            shores.push_back(&shore);
+        }
+    }
+    return shores;
+}
+
+void GoBack() {
+    const std::vector<const Shore*> shores = GetShoresLeft();
+    if (shores.size() == 1) {
+        travel::RequestTravel(shores[0]->room, shores[0]->entrance);
+        return;
+    }
+    features::Page page;
+    page.text = [] { return hud::GetText("TRAVEL_TITLE"); };
+    page.rows = [shores] {
+        std::vector<features::Page::Row> rows;
+        for (const Shore* const shore : shores) {
+            rows.push_back({travel::GetAreaName(shore->room), [shore] { travel::RequestTravel(shore->room, shore->entrance); }});
+        }
+        return rows;
+    };
+    features::OpenPage(page);
+}
 
 bool HasSpecialPlaces() {
     for (int i = 0; i < portSpecialCount(); i++) {
@@ -112,16 +159,17 @@ u32 pce_JournalMapKeys(u32 trigger) {
     if (isFree && HasSpecialPlaces()) {
         show(sheet_keys::LEFT_BOTTOM, "TRAVEL_KEY_SPECIAL", ui::hud::WIN_KEY_X);
     }
-    if (IsHomeOffered()) {
-        show(sheet_keys::RIGHT_TOP, "TRAVEL_KEY_HOME", ui::hud::WIN_KEY_R);
+    const bool isBack = !GetShoresLeft().empty();  // in Rogueport, so the key has nothing else to do
+    if (isBack || IsHomeOffered()) {
+        show(sheet_keys::RIGHT_TOP, isBack ? "TRAVEL_KEY_BACK" : "TRAVEL_KEY_HOME", ui::hud::WIN_KEY_R);
     }
     const bool isGo = isFree && (trigger & ui::hud::WIN_KEY_A) != 0;
     const bool isSpecial = isFree && !isGo && (trigger & ui::hud::WIN_KEY_X) != 0 && HasSpecialPlaces();
-    const bool isHome = !isGo && !isSpecial && (trigger & ui::hud::WIN_KEY_R) != 0 && IsHomeOffered();
+    const bool isHome = !isGo && !isSpecial && (trigger & ui::hud::WIN_KEY_R) != 0 && (isBack || IsHomeOffered());
     if (!isGo && !isSpecial && !isHome) {
         return trigger;
     }
-    const char* const why = isHome ? portTravelHomeRequest() : portTravelDepartRefusal();
+    const char* const why = isHome && !isBack ? portTravelHomeRequest() : portTravelDepartRefusal();
     if (why != nullptr) {
         tools::Notify(features::ToWide(portTr(why)));
         return 0;
@@ -138,6 +186,8 @@ u32 pce_JournalMapKeys(u32 trigger) {
         tools::WhenFree([] { travel::OpenPlace(s_Under); });
     } else if (isSpecial) {
         tools::WhenFree(OpenSpecialPlaces);
+    } else if (isBack) {
+        tools::WhenFree(GoBack);
     }
     return ui::hud::WIN_KEY_CLOSE;
 }

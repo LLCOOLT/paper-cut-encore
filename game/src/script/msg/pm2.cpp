@@ -8,6 +8,7 @@
 #include "encore/gifts.h"
 #endif
 #include "encore/alone.h"
+#include "encore/open_world.h"
 #include "encore/tattles.h"
 
 bool pce_AsksHowMany(s32* choice);  // features/shopping
@@ -718,7 +719,7 @@ static inline s32 EndSelect(s32 chosen, const s32& result) {
         return -1;
     }
     context->done();
-    return choice;
+    return pce_AnswerOpenChoice(choice);
 #else
     context->done();
     return result;

@@ -64,7 +64,6 @@ int s_Hold = 0, s_Scene = 0, s_Hint = 0, s_TextHold = 0;
 bool s_IsSkipping = false;
 bool s_IsStopped = false;  // by B: the rest of the scene plays
 bool s_IsRacingText = false;
-bool s_WasMuted = false;
 int s_Listening = 0, s_Over = 0, s_Grace = 0, s_Skipped = 0;
 float s_Shade = 0.0f;
 bool s_IsPaused = false;
@@ -163,12 +162,6 @@ void SetSkipping(bool isSkipping) {
     s_IsSkipping = isSkipping;
     s_Over = s_Grace = s_Skipped = 0;
     pce_TimeProcesses(isSkipping, frames);
-    if (isSkipping) {
-        s_WasMuted = audio::IsMuted();
-        audio::SetMuted(true);
-    } else {
-        audio::SetMuted(s_WasMuted);
-    }
     if (isSkipping) {
         s_SkipBegan = std::chrono::steady_clock::now();
         fprintf(stderr, "[scene skip] begins in %s\n", pouch::g_PouchData->mapName.c_str());

@@ -17,6 +17,8 @@
 #include "port/tr.h"
 #include "pouch/pouch.h"
 #include "pouch/switch.h"
+#include "tool_kit/tools.h"
+#include "tool_kit/world.h"
 #include "world_numbers.h"
 #include "world_open_scenes.h"
 
@@ -141,6 +143,13 @@ bool AnswerRoom(int step, pce_StoryQuestion question, int* story) {
         *story = step - 1;  // as before the first match the guard steps aside and lets Mario in
         return true;
     }
+    if (question == PCE_STORY_PAST && IsRoom("pik_00") && IsIn("start") && step == GetStepOf("STG6_54") && *story < GetStepOf("STG6_00") &&
+        portOpenStationSays() != nullptr) {
+        // The platform's door leads straight into the train. While Mario may not ride yet, the attendant is asked at the door, as
+        // after the chapter, and says why (pce_AnswerOpenChoice).
+        *story = step;
+        return true;
+    }
     return false;
 }
 
@@ -206,11 +215,13 @@ s32 pce_AnswerOpenChoice(s32 choice) {
         // The train back can be boarded before its chapter has begun: the attendant asks for what the way there needs.
         const char* const says = portOpenStationSays();
         if (says != nullptr) {
-            if (strcmp(says, "pc_open_trip_train") == 0) {
-                pce::paper_cut::SayNext(portTr(RIDES[0].text));
-            } else {
-                pce::paper_cut::SayNextLine("train_08");  // (without a ticket, as at Rogueport's station)
-            }
+            // Without a ticket too: this area has no line about one, and the ticket is among what he will need.
+            pce::paper_cut::SayNext(portTr(RIDES[0].text));
+            return 1;
+        }
+        if (portOpenChapterStory(6) < GetStepOf("STG6_00")) {
+            // What was missing has come meanwhile. This ride goes home and would pass the chapter by: the door is the way in.
+            pce::tools::WhenFree([] { pce::tools::Warp("pik_00", "n_bero", nullptr); });
             return 1;
         }
     }

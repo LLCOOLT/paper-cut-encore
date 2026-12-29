@@ -1,6 +1,7 @@
 // What Paper Cut's sound code (port/audio_mix.h, port/platform.h) asks of the mixer. Its own sounds are made in stereo at
 // 32000 a second, as the GameCube mixes; here they are brought to this game's 48000 and added to each block.
 #include "device_mixer.h"
+#include "field_scenes.h"
 
 #include <math.h>
 #include <string.h>
@@ -117,7 +118,7 @@ void UpdateMixer() {
         portAudioMixUpdate();
     }
     audio::SetLoudness(GetMasterGain());
-    audio::SetMuted(s_IsSilent);
+    audio::SetMuted(s_IsSilent || field::IsSkippingScene());  // (each frame: nobody else may set it)
     audio::SetMutedInBackground(portSettings()->muteUnfocused != 0);
     // The game mixes six channels. With 7.1 the rear pair sounds from the sides, too; a device with fewer speakers gets what it can play.
     audio::SetSpeakers(*s_Speakers == 0 ? audio::Speakers_Stereo : *s_Speakers == 3 ? audio::Speakers_Headphones : *s_Speakers == 2 ? audio::Speakers_Sides : audio::Speakers_Device);
