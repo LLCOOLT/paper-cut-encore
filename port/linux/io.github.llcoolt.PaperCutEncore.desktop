@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Paper Cut Encore
+GenericName=Paper Mario: The Thousand-Year Door (Switch), native
+Comment=Play your own copy of Paper Mario: The Thousand-Year Door for the Nintendo Switch natively
+Exec=paper-cut-encore %u
+Icon=io.github.llcoolt.PaperCutEncore
+Terminal=false
+Categories=Game;
+Keywords=paper;mario;ttyd;thousand-year door;switch;
+MimeType=x-scheme-handler/papercut;
+StartupWMClass=paper-cut-encore
+PrefersNonDefaultGPU=true

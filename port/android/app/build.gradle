@@ -1,0 +1,201 @@
+plugins {
+    id 'com.android.application'
+}
+
+def pceAssetsOutDir = layout.buildDirectory.dir('generated/pceAssets')
+def pceAssetsMarkerFile = layout.buildDirectory.file('generated/pceAssetsMarker/pce_assets_version.txt')
+def pceCoreAssetsDir = file('../../../extern/core/assets')
+def pceFeaturesDir = file('../../../features')
+def pcePaperCutAssetsDir = file('../../../extern/paper_cut/assets')
+
+// The version stands in one place for all systems. The number that Android compares grows with it: 1.2.3 is 10203.
+def pceVersion = (file('../../../game/include/encore/version.h').text =~ /PCE_VERSION "([0-9.]+)"/)[0][1]
+def pceVersionCode = pceVersion.tokenize('.').inject(0) { all, part -> all * 100 + part.toInteger() }
+
+// SDL's Java side with Paper Cut's two changes (sdl_patches), made on a copy: extern/SDL stays as it is.
+def sdlSource = file('../../../extern/SDL')
+def sdlCopy = new File(layout.buildDirectory.get().asFile, 'sdl')
+def sdlPatches = fileTree('../sdl_patches').files.sort()
+
+interface PceOps {
+    @javax.inject.Inject FileSystemOperations getFs()
+    @javax.inject.Inject ExecOperations getExec()
+}
+def pceOps = objects.newInstance(PceOps)
+def prepareSdlJava = tasks.register('prepareSdlJava') {
+    inputs.dir(new File(sdlSource, 'android-project/app/src/main/java'))
+    inputs.files(sdlPatches)
+    outputs.dir(sdlCopy)
+    doLast {
+        pceOps.fs.delete { delete sdlCopy }
+        pceOps.fs.copy {
+            from new File(sdlSource, 'android-project/app/src/main/java')
+            into new File(sdlCopy, 'android-project/app/src/main/java')
+        }
+        sdlPatches.each { patch ->
+            pceOps.exec.exec { commandLine System.getenv('PCE_CMAKE') ?: 'cmake', "-DSDL_SOURCE_DIR=${sdlCopy}", '-P', patch.path }
+        }
+    }
+}
+
+// The processor: arm64-v8a, which phones, tablets and headsets have, or -Ppce.abi=x86_64 for Chromebooks and emulators. Each is an
+// app of its own, half as large as one with both.
+def abi = project.findProperty('pce.abi') ?: 'arm64-v8a'
+def isArm = abi == 'arm64-v8a'
+def shaderRid = isArm ? 'linux-bionic-arm64' : 'linux-bionic-x64'
+
+// The shader tool of tools/shaders (native.sh linux-bionic-arm64), a program under a library's name: Android starts nothing
+// else that came with an app (host/src/prepare.cpp).
+def shaderTool = file(project.findProperty('pce.shaderTool') ?: "../../../local/shaders/native/${shaderRid}")
+def shaderToolLibs = new File(layout.buildDirectory.get().asFile, 'generated/shaderTool-' + abi)
+def linkShaderTool = tasks.register('linkShaderTool') {
+    inputs.dir(shaderTool)
+    inputs.file('../../../tools/shaders/link.sh')
+    outputs.dir(shaderToolLibs)
+    doLast {
+        def out = new File(shaderToolLibs, abi)
+        out.mkdirs()
+        def host = System.getProperty('os.name').toLowerCase().contains('mac') ? 'darwin-x86_64' : 'linux-x86_64'
+        pceOps.exec.exec {
+            environment 'CC', new File(android.ndkDirectory, "toolchains/llvm/prebuilt/${host}/bin/clang").path
+            commandLine 'sh', file('../../../tools/shaders/link.sh').path, shaderTool.path, new File(out, 'libshader-tool.so').path
+        }
+    }
+}
+
+// Who signs a release: a file outside the repository, named by PCE_ANDROID_SIGNING or -Ppce.signing (docs/RELEASING.md).
+def signingFile = System.getenv('PCE_ANDROID_SIGNING') ?: project.findProperty('pce.signing')
+def signing = new Properties()
+if (signingFile) {
+    file(signingFile).withInputStream { signing.load(it) }
+}
+
+android {
+    namespace 'io.github.papercutencore'
+    compileSdk 35
+    ndkVersion '27.2.12479018'
+
+    defaultConfig {
+        applicationId 'io.github.papercutencore'
+        minSdk 28
+        targetSdk 35
+        versionCode pceVersionCode
+        versionName pceVersion
+
+        ndk {
+            abiFilters abi
+        }
+
+        externalNativeBuild {
+            cmake {
+                arguments '-DANDROID_STL=c++_static', '-DCMAKE_BUILD_TYPE=RelWithDebInfo',
+                    // newer phones have memory pages of 16 KB
+                    '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON'
+                if (project.hasProperty('pce.jobs')) {
+                    arguments "-DCMAKE_JOB_POOLS=pce=${project.property('pce.jobs')}", '-DCMAKE_JOB_POOL_COMPILE=pce'
+                }
+                // and libadrenotools with its hooks, for a graphics driver of the player's own (host/src/android_driver.c)
+                targets 'main'
+                if (isArm) {
+                    targets 'adrenotools', 'hook_impl', 'main_hook', 'file_redirect_hook', 'gsl_alloc_hook'
+                }
+            }
+        }
+    }
+
+    sourceSets {
+        main {
+            // SDL3's Java activity/audio/controller support classes.
+            java.srcDirs += [new File(sdlCopy, 'android-project/app/src/main/java')]
+            jniLibs.srcDirs += [shaderToolLibs]
+            assets.srcDir(pceAssetsOutDir.get().asFile)
+        }
+    }
+
+    externalNativeBuild {
+        cmake {
+            path file('../../../CMakeLists.txt')
+            version '3.25.0+'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    signingConfigs {
+        if (signingFile) {
+            player {
+                storeFile file(signing.getProperty('storeFile'))
+                storePassword signing.getProperty('storePassword')
+                keyAlias signing.getProperty('keyAlias')
+                keyPassword signing.getProperty('keyPassword')
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+            if (signingFile) {
+                signingConfig signingConfigs.player
+            }
+        }
+    }
+
+    packagingOptions {
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+}
+
+def pceBundleVersion = "${android.defaultConfig.versionCode}-${android.defaultConfig.versionName}"
+
+def writePceAssetsMarker = tasks.register('writePceAssetsMarker') {
+    description = 'Writes the bundled asset version marker for incremental extraction.'
+    inputs.property('pceBundleVersion', pceBundleVersion)
+    outputs.file(pceAssetsMarkerFile)
+    doLast {
+        def marker = pceAssetsMarkerFile.get().asFile
+        marker.parentFile.mkdirs()
+        marker.setText("${pceBundleVersion}\n", 'UTF-8')
+    }
+}
+
+def stagePceAssets = tasks.register('stagePceAssets', Sync) {
+    description = 'Stages core assets and feature text files into APK assets.'
+    dependsOn(writePceAssetsMarker)
+    into pceAssetsOutDir
+    includeEmptyDirs = false
+
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE  // (Paper Cut's own come last)
+    from(pceCoreAssetsDir) {
+        into 'assets'
+    }
+    from(pcePaperCutAssetsDir) {
+        into 'assets'
+    }
+    from(pceFeaturesDir) {
+        include '**/*.txt', '**/*.as'
+        into 'features'
+    }
+    from(writePceAssetsMarker)
+}
+
+tasks.matching { it.name == 'preBuild' }.configureEach {
+    dependsOn(stagePceAssets, prepareSdlJava, linkShaderTool)
+}
+
+// A release that nobody can install helps nobody.
+tasks.matching { it.name == 'assembleRelease' }.configureEach {
+    doFirst {
+        if (!signingFile) {
+            throw new GradleException('assembleRelease: name the signing file with PCE_ANDROID_SIGNING (docs/RELEASING.md)')
+        }
+    }
+}

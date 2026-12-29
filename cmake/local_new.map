@@ -1,0 +1,10 @@
+# Keep the game's custom operator new/delete (and static libc++abi's overloads) strictly local to the
+# executable/library so dlopen'd system libraries (Mesa/LLVM Vulkan drivers, PipeWire, PulseAudio, etc.)
+# never interpose their allocations onto the game's mem::Manager heap.
+{
+  local:
+    _Znwm*;
+    _Znam*;
+    _ZdlPv*;
+    _ZdaPv*;
+};

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android's backups up to Android 11 (the manifest's android:fullBackupContent).
+     The saves and settings only. What the app makes again by itself stays out: the shaders alone are 800 MB, and Android
+     copies nothing of an app that is over its limit of 25 MB. So do the keys and secrets of online play and of a stream's chat. -->
+<full-backup-content>
+    <exclude domain="file" path="save/crowd_rumble.txt" />
+    <exclude domain="file" path="save/crowd_ssn.txt" />
+    <exclude domain="file" path="save/crowd_youtube_key.txt" />
+    <exclude domain="file" path="save/friends_private/" />
+    <exclude domain="file" path="save/letters_box.txt" />
+    <exclude domain="file" path="save/online_resume.txt" />
+    <exclude domain="file" path="shaders/" />
+    <exclude domain="file" path="shaders.new/" />
+    <exclude domain="file" path="logs/" />
+    <exclude domain="file" path="assets/" />
+    <exclude domain="file" path="features/" />
+    <exclude domain="file" path="custom_driver/" />
+    <exclude domain="file" path="picked/" />
+    <exclude domain="file" path="pipeline.cache" />
+    <exclude domain="file" path=".pce_assets_version" />
+    <exclude domain="file" path="next_start.txt" />
+</full-backup-content>
