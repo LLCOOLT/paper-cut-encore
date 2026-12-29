@@ -1,0 +1,8 @@
+PAPER_CUT_TITLE = Paper Cut's settings
+
+PAPER_CUT_SETTINGS = Paper Cut's settings
+PAPER_CUT_SETTINGS_ABOUT = The settings of the features that come\nfrom Paper Cut, on the pages it has for them.
+PAPER_CUT_LETTERS_KEY = {Y} Letters from friends
+PAPER_CUT_LETTERS_NEW = {Y} Letters from friends ({0} new)
+PAPER_CUT_LETTER_DAYS = Kept for {0} more days.
+PAPER_CUT_LETTER_THROW = Throw it away

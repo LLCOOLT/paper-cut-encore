@@ -1,0 +1,26 @@
+# DRAFT, review: pending. Machine-assisted Dutch for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, nl/GLOSSARY.md).
+# Tayce T.'s recipes: Paper Mario 64's dishes at Zess T.'s (docs/ROM_EXTRAS.md)
+
+Tayce T.'s recipes
+De recepten van Tayce T.
+
+With your Paper Mario ROM linked: Zess T. cooks Paper Mario's dishes from its recipes too. Their icons and effects come from your ROM, and so do their names and descriptions if it has the game's language; if not, they are Paper Cut's own. Rowf (Star Haven corner, Rogueport's plaza) sells the Paper Mario ingredients they need. In the Start menu's recipe book. Online only when every player has a ROM linked.
+Met je Paper Mario-ROM gekoppeld: Zess T. kookt ook de gerechten uit Paper Mario volgens de recepten daarvan. Hun iconen en effecten komen uit je ROM, en hun namen en beschrijvingen ook als de taal van het spel erin staat; anders zijn ze van Paper Cut. Rowf (hoek van Sterrenhaven, plein van Boevechem) verkoopt de benodigde ingrediënten uit Paper Mario. In het receptenboek van het Startmenu. Online alleen als elke speler een ROM heeft gekoppeld.
+
+You can't carry\nany more items!<k>
+Je kunt niet nog\nmeer voorwerpen dragen!<k>
+
+Throw it to damage an enemy.
+Gooi het om een vijand schade te doen.
+
+Electrifies you, hides you or puts you to sleep.
+Laadt je op met stroom, verbergt je of laat je in slaap vallen.
+
+Restores %d HP and %d FP.
+Herstelt %d HP en %d FP.
+
+Restores %d HP.
+Herstelt %d HP.
+
+Restores %d FP.
+Herstelt %d FP.

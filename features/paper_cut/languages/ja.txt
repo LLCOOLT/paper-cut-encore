@@ -1,0 +1,2089 @@
+# What this game says in words of its own (words.inc): as in extern/paper_cut/assets/lang, the English text and its translation
+
+The game as it was released: every setting that changes play goes back to the game's own and is locked, with Text speed, Menu speed and Rewind. Turned off, your settings come back as they were. Races and leaderboards can require it.
+発売時のままのゲームです。遊びかたを変える設定はすべて元にもどってロックされ、文字の速さ、メニューの速さ、巻き戻しも同じです。オフにすると設定は元どおりになります。レースやランキングで必要なことがあります。
+
+The game as it was released. Every extra off.
+発売時のままのゲーム。追加はすべてオフ。
+
+Easier fights and every helper.
+やさしいバトルとすべてのお助け。
+
+Easy battles and every helper: fast travel, a bigger bag, revives and retries.
+やさしいバトルとすべてのお助け：ファストトラベル、大きいバッグ、復活、やり直し。
+
+Fast travel, a walking boost, shortcut pipes and storage at every Save Block.
+ファストトラベル、早歩き、近道の土管、セーブブロックでのあずかり所。
+
+Mods made for the Switch game work: a folder or an archive with a romfs folder in it. Its texts, rooms, pictures, models and sounds play; changes to the program (exefs) don't.
+Switch版のMODが使えます：romfsフォルダが入ったフォルダか圧縮ファイル。文章、部屋、画像、モデル、音は使われ、プログラムの変更(exefs)は使われません。
+
+Also a .7z or .rar of a mod.
+MODの.7zや.rarも使えます。
+
+a mod of game files
+ファイルのMOD
+
+Hold {Z} in the field (or the Item wheel key in Bindings) for a ring of your items: point at one and let go, or click or tap it.
+フィールドで{Z}（またはボタン設定のアイテムホイール）を押し続けるとアイテムの輪が出ます。指してはなすか、クリックかタップ。
+
+Hold {Z} in the field for the item wheel: point at an item and let go.
+フィールドで{Z}を押し続けるとアイテムホイール。指してはなします。
+
+Everything on one half of the controller. Left hand: the stick moves, the D-pad is {A}, {B}, {X} and {Y}, the bumper {L}, the trigger {ZR}, the stick pressed in {Z}, Back {START}. Right hand: the right stick moves, the face buttons are as they are, bumper, trigger and stick press as on the left. {R}, {MINUS} and the D-pad's shortcuts have no button: they are in the menu. Change any button afterwards under Bindings; Reset all there undoes it.
+コントローラーの片側だけで遊べます。左手：スティックで移動、十字ボタンが{A}{B}{X}{Y}、LBが{L}、LTが{ZR}、スティック押しこみが{Z}、Backが{START}。右手：右スティックで移動、4つのボタンはそのまま、ほかは左手と同じ。{R}、{MINUS}と十字ボタンの近道はメニューにあります。あとからボタン設定で変えられ、すべてリセットで元にもどります。
+
+The D-pad is {A}{B}{X}{Y}, LB {L}, LT {ZR}, LS {Z}.
+十字：{A}{B}{X}{Y}、LB {L}、LT {ZR}、LS {Z}。
+
+The right stick moves; RB is {L}, RT {ZR}, RS {Z}.
+右スティックで移動。RB {L}、RT {ZR}、RS {Z}。
+
+the bottom face button
+下のボタン
+
+the right shoulder button
+右のショルダーボタン
+
+the left trigger
+左トリガー
+
+the right trigger
+右トリガー
+
+Triggers click at a point
+トリガーが途中で反応
+
+Starts the game without the launcher. It still shows after a crash or when you go Back to the launcher.
+ランチャーを出さずにゲームを始めます。異常終了のあとや「ランチャーにもどる」では出ます。
+
+Starts the game without the launcher.
+ランチャーを出さずにゲームを始めます。
+
+Opens the folder with your saves and settings.txt.
+セーブとsettings.txtのフォルダを開きます。
+
+Skip this screen next time. To see it again: Settings > General in the game.
+次からこの画面を出さない。もどすにはゲームの設定 > 一般。
+
+Skip this next time
+次から出さない
+
+File %d has changed since you left off here. Continue goes back to where you left off, and your next save then replaces the changed file.
+ファイル%dは、前にやめたときから変わっています。「つづき」はやめた所にもどり、次のセーブで変わったファイルに上書きします。
+
+How high level-ups can raise Mario's HP, FP and BP; with Enemies match your level on, enemies grow to match. Changes saves.
+レベルアップで上がるHP、FP、BPの上限。「敵をレベルに合わせる」がオンなら敵も強くなります。セーブが変わります。
+
+
+
+
+Mario carries up to 9,999 coins (a fourth digit on the screen), and a battle with Money Money pays up to 99.
+マリオはコインを9999枚まで持てます（画面に4桁目）。ザックザクコインのバトルは最大99枚。
+
+After chapter 3, the Glitz Pit's guards let the champion into every room but the ring: every locker room, the champion's room and the office.
+3章のあと、とうぎ場のガードマンがチャンピオンをリング以外のすべての部屋に通します：すべてのロッカールーム、チャンピオンの部屋、事務所。
+
+After the ending, Toadsworth no longer stands in Rogueport's inn. Off, he stays there.
+エンディング後、キノじいは宿屋にいなくなります。オフなら、いるままです。
+
+Back in an area, its music picks up where it left off instead of starting over.
+エリアにもどると、音楽が最初からではなく止まったところから続きます。
+
+HP and FP at the left edge; Star Power, Star Points and coins at the right, in the field and in battle. Off: the 16:9 middle.
+HPとFPを左端に、スターパワー・スターポイント・コインを右端に。フィールドでもバトルでも。オフ:16:9の中央。
+
+Wider shows more of the sides of each scene; the game was built for 16:9, so rooms and scenes can end before the screen's edges.
+広いほど左右が多く見えます。ゲームは16:9用なので、部屋や場面が画面の端より手前で終わることがあります。
+
+The status bar, message windows and battle menus, larger or smaller than the game's. The status bar grows only while it fits the screen's width. The menu keeps its size.
+ステータス、メッセージ、バトルメニューの大きさ。ステータスは画面の幅に入るまで大きくなります。メニューの大きさは変わりません。
+
+Your games don't match.
+ゲームが一致しません。
+
+Can't join: that room's game differs from yours (version, mods). Yours: %s
+参加できません：そのルームのゲームとちがいます（バージョン、MOD）。あなたの：%s
+
+Different game version (yours %s, your friend's %s): both need the same one.
+ゲームのバージョンがちがいます（あなた%s、相手%s）。
+
+A text pack changes the game's own messages (dialogue, names, items, menus) in any language: a mod with a messages folder. This writes every message of your game into the mods folder as a pack's starting point.
+テキストパックはゲームの文章（会話、名前、アイテム、メニュー）を変えます。messagesフォルダのあるMODです。これは、あなたのゲームの全文章をパックのもととしてMODフォルダに書き出します。
+
+Start the game to write the template: it reads the game's messages.
+ひな形を書くにはゲームを始めてください。文章を読みます。
+
+Every message of your game, into the mods folder (text-pack-template), off until you turn it on.
+ゲームの全文章をMODフォルダ（text-pack-template）へ。オンにするまでオフです。
+
+The game's message files couldn't be read.
+文章ファイルを読めませんでした。
+
+The launcher's stage builds like a pop-up book as it opens: the curtains part, the title unfolds and Mario and his partners spring up (once the game has run). Any button skips it.
+ランチャーの舞台が飛び出す絵本のように開きます：幕が開き、タイトルが広がり、マリオと仲間が立ち上がります（一度ゲームを動かしたあと）。どのボタンでも飛ばせます。
+
+Where the picture has bars, a paper theatre's curtains and footlights stand in them instead of black. Made from the game's own stage curtain.
+画面に黒い帯があるところに、紙の劇場の幕とフットライトが出ます。ゲームの舞台の幕から作ります。
+
+Starts the game again; quick resume brings you back here.
+ゲームを再起動します。クイック再開でここにもどります。
+
+This is read as the game starts.
+ゲームの開始時に読みます。
+
+The area's name each time you walk into one, not only the first: the big banner, or a small sign at the edge.
+エリアに入るたびに名前が出ます（最初だけではありません）：大きい表示か、端の小さい表示。
+
+The area's name on every area entry.
+エリアに入るたびに名前が出ます。
+
+Item and badge descriptions gain their numbers: damage, targets, turns, Attack +1 and whether it stacks. In menus, shops and battle, with Balanced badges as it is set.
+アイテムとバッジの説明に数字がつきます：ダメージ、対象、ターン、こうげき+1、重ねがけ。メニュー、店、バトルで、「バランス調整バッジ」の設定どおり。
+
+Mario dashes forward spinning, with the Spin Dash key or button in Bindings. With your Paper Mario ROM linked and its sounds on, it's Paper Mario's spin; with Paper Mario 64 badges on, Rowf sells badges that improve it.
+マリオが回転しながらダッシュします（ボタン設定のスピンダッシュ）。マリオストーリーのROMをつなぎ音をオンにすると、その回転になります。マリオストーリーのバッジがオンなら、強化バッジも売られます。
+
+Which tracks the Jukebox lists: those heard on this file; also a chapter's once it's done and all its Shine Sprites are found; or every track.
+ジュークボックスの曲：このファイルで聞いた曲。クリアしてシャインを全部見つけた章の曲も。またはすべて。
+
+Choose Paper Mario 64's or Super Paper Mario's soundtrack above first: its places are listed here.
+先に上でマリオストーリーかスーパーペーパーマリオの曲を選ぶと、その場所がここに出ます。
+
+Choose Paper Mario 64's or Super Paper Mario's soundtrack first.
+先にマリオストーリーかスーパーペーパーマリオの曲を選んでください。
+
+Places' music lists the places of Paper Mario 64's or Super Paper Mario's soundtrack, whichever is chosen above.
+場所の音楽には、上で選んだマリオストーリーかスーパーペーパーマリオの場所が出ます。
+
+The music of the usual battles here, from the game's own battle tracks. A pick here stays when the music is shuffled.
+ここのふつうのバトルの曲を、ゲームのバトル曲から選びます。曲をシャッフルしても変わりません。
+
+R-stick
+Rスティック
+
+R-stick up
+Rスティック上
+
+R-stick down
+Rスティック下
+
+R-stick left
+Rスティック左
+
+R-stick right
+Rスティック右
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it.
+じぶんの音楽：musicフォルダのファイルが、同じ名前の曲の代わりに流れます。シャッフル：部屋ごとの音楽がゲームの別の曲になります（フィールドはフィールド、バトルはバトル）。イベント・ジングル・ファンファーレはそのままです。じぶんのと一緒なら、フォルダのファイルも加わります。マリオストーリーの：マリオストーリーのROMをリンクしていれば（ゲームとMOD）、場所やバトルごとに合ったマリオストーリーの曲が、すべてのエリアか約半分のエリアで流れます。スーパーペーパーマリオの：自分のディスクをリンクしていれば（ゲームとMOD > スーパーペーパーマリオ）。聞こえるのはあなただけです。
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Only you hear it.
+じぶんの音楽：musicフォルダのファイルが、同じ名前の曲の代わりに流れます。シャッフル：部屋ごとの音楽がゲームの別の曲になります（フィールドはフィールド、バトルはバトル）。イベント・ジングル・ファンファーレはそのままです。じぶんのと一緒なら、フォルダのファイルも加わります。マリオストーリーの：マリオストーリーのROMをリンクしていれば（ゲームとMOD）、場所やバトルごとに合ったマリオストーリーの曲が、すべてのエリアか約半分のエリアで流れます。聞こえるのはあなただけです。
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it. Color Splash's, The Origami King's or Sticker Star's: Other soundtracks, below.
+じぶんの音楽：musicフォルダのファイルが、同じ名前の曲の代わりに流れます。シャッフル：部屋ごとの音楽がゲームの別の曲になります（フィールドはフィールド、バトルはバトル）。イベント・ジングル・ファンファーレはそのままです。じぶんのと一緒なら、フォルダのファイルも加わります。マリオストーリーの：マリオストーリーのROMをリンクしていれば（ゲームとMOD）、場所やバトルごとに合ったマリオストーリーの曲が、すべてのエリアか約半分のエリアで流れます。スーパーペーパーマリオの：自分のディスクをリンクしていれば（ゲームとMOD > スーパーペーパーマリオ）。聞こえるのはあなただけです。カラースプラッシュ、オリガミキング、スーパーシールの曲：下のほかのサウンドトラック。
+
+With Paper Mario 64's or Super Paper Mario's soundtrack chosen: each place and the track it plays, any one changed to another of its tracks or the game's own, and shared as a code.
+マリオストーリーかスーパーペーパーマリオの曲を選ぶと：場所ごとの曲を別の曲やゲームの曲に変えられ、コードで共有できます。
+
+GameCube: 10, 20 with the Strange Sack
+GameCube：10、ふしぎなふくろで20
+
+Normal: 15, 20 with the Strange Sack
+ふつう：15、ふしぎなふくろで20
+
+Game rules
+ゲームのルール
+
+The world flipped left to right, with the stick turned around to match while Mario walks. Menus and messages stay readable.
+世界を左右反転し、マリオが歩くあいだはスティックも合わせて反転します。メニューとメッセージはそのまま読めます。
+
+The game held where it is, the camera all the way round Mario, up and down, in and out, the HUD hidden or not, a filter, a frame and depth of field, and a picture taken. {PHOTO}; then the sticks move the camera, {OK:Return} takes the picture, {CLEAR:1} changes the filter, {LB:2} the depth of field, {RB:3} the frame, {NORTH:H} hides the HUD, {BACK:Escape} goes back. The pictures go to the photos folder; the Journal's Photos show them.
+ゲームをその場で止め、カメラはマリオのまわりを一周、上下、寄り引き。HUDの表示・非表示、フィルター、フレーム、ぼかし、そして撮影。{PHOTO}で開始。スティックでカメラ、{OK:Return}で撮影、{CLEAR:1}でフィルター、{LB:2}でぼかし、{RB:3}でフレーム、{NORTH:H}でHUDを消す、{BACK:Escape}でもどる。写真はphotosフォルダに入り、きろくの「写真」で見られます。
+
+No mods yet. A mod is a folder or a .zip file with a romfs folder; Add a mod or drop one here.
+MODはまだありません。MODはromfsフォルダの入ったフォルダか.zipです。追加するか、ここに落としてください。
+
+On the moon, blast all eleven rocks round its craters with Bobbery.
+月で、クレーターのまわりの岩11こをバレルでぜんぶばくはしよう。
+
+On the Journal's map, {R} or its key takes Mario straight to Rogueport's plaza, when fast travel could.
+きろくのマップで{R}かそのキーを押すと、ファストトラベルできるとき、マリオがゴロツキタウンの広場へすぐ行きます。
+
+Places with no name banner of their own get one the first time you walk in: Rogueport Underground, the Pit of 100 Trials, the Excess Express, Flurrie's House and more.
+地名の看板がない場所でも、初めて入ったときに表示します：ゴロツキタウンの地下、１００階ダンジョン、リッチリッチエクスプレス、クラウダの家など。
+
+Moon
+月
+
+Party games, battles, runs, the story's extras and the daily ones: every mode, each on its own page.
+パーティーゲーム、バトル、ラン、ストーリーのおまけ、デイリー。すべてのモードがそれぞれのページにあります。
+
+Only what you ticked is added to the world. Modes and Multiplayer: in the Start menu's Settings.
+世界に加わるのはチェックしたものだけ。モードとマルチプレイはスタートメニューの設定にあります。
+
+Only what you ticked is added to the world. Modes: in the Start menu's Settings.
+世界に加わるのはチェックしたものだけ。モードはスタートメニューの設定にあります。
+
+Only what you ticked is added. Multiplayer: in the Start menu's Settings.
+加わるのはチェックしたものだけ。マルチプレイはスタートメニューの設定にあります。
+
+Only what you ticked is added.
+加わるのはチェックしたものだけ。
+
+Nothing is added: Rogueport is as it was.
+何も加わりません。ゴロツキタウンは元のまま。
+
+Quit Paper Cut Encore?
+Paper Cut Encoreを終了しますか？
+
+Paper Cut Encore closes. Your settings are kept.
+Paper Cut Encoreを終了します。設定はそのまま残ります。
+
+Not a reset: the Japanese release's content, on or off together: the screen flashes (warning: rapid flashing light), the 1000 X-Nauts, the bad ending and the Trial Stew. Each one is also below, to change on its own.
+リセットではありません。日本版の内容を、まとめてオン・オフします：画面フラッシュ（注意：激しい点滅）、１０００人のメガバッテン、バッドエンド、しれんのナベ。それぞれ下で一つずつ変えることもできます。
+
+Your game
+あなたのゲーム
+
+the Nintendo Switch remake
+Nintendo Switchのリメイク版
+
+The GameCube game
+ゲームキューブ版
+
+A file...
+ファイル...
+
+Missing folder
+フォルダーがありません
+
+None yet. Add the folder that you extracted from your own copy of the game.
+まだありません。自分のゲームから取り出したフォルダーを追加してください。
+
+Add the folder of your copy of the game to play.
+遊ぶには、自分のゲームのフォルダーを追加してください。
+
+Or drop the game's folder on this window.
+または、ゲームのフォルダーをこのウィンドウにドロップしてください。
+
+Close the menu: it begins as soon as Mario can walk.
+メニューを閉じてください。マリオが歩けるようになると始まります。
+
+In Riverside Station, blow all the posters off the walls with Flurrie's gust, layer by layer.
+リバーサイド駅で、クラウダの息でかべのポスターを1まいずつ下までぜんぶふきとばそう。
+
+In Petal Meadows, find the three Star Pieces and the pipe hidden there with Ms. Mowz.
+ハナハナ平原で、チュチュリーナといっしょに、かくれた3つのほしのかけらと土管を見つけよう。
+
+Smooths jagged edges in the finished picture; costs a little graphics card time.
+完成した画面のギザギザをなめらかにします。グラフィックカードの時間を少し使います。
+
+Saved to Pictures/Paper Cut Encore and to the Journal's Photos book. {SCREENSHOT} takes one from anywhere.
+「ピクチャ/Paper Cut Encore」と日誌の写真アルバムに保存しました。{SCREENSHOT}でいつでも撮れます。
+
+Needs a display with HDR turned on (on Windows: Settings, System, Display, Use HDR) and a graphics driver that offers it to this game.
+HDRがオンのディスプレイ(Windowsでは設定、システム、ディスプレイ、HDRを使用する)と、このゲームにHDRを提供するグラフィックドライバーが必要です。
+
+Not available here: needs a display with HDR turned on and a graphics driver that offers it to this game.
+ここでは使えません。HDRがオンのディスプレイと、このゲームにHDRを提供するグラフィックドライバーが必要です。
+
+This save is in use by another program. It loads once it is free.
+ほかのプログラムがこのセーブデータを使っています。空きしだい読みこみます。
+
+The game's own names: those Paper Cut knows, and all others that this file has set.
+ゲーム自身の名前です。Paper Cutが知っているものと、このファイルで設定されたほかのすべて。
+
+How large the picture's window is; left and right change it. You can also drag its edges.
+画面のウィンドウの大きさです。左右で変わります。ウィンドウの端をドラッグしても変えられます。
+
+%s (%d coins)
+%s（%dコイン）
+
+A race is on: hold L and R to stop it.
+レース中です。やめるにはLとRを長押しします。
+
+A thing for another world
+ほかの世界のもの
+
+After a turn of Stylish moves, Superguards or a big finish, Replay shows its last seconds again; Save keeps them here until the game closes.
+スタイリッシュやスーパーガード、大技で決めたターンのあと、「リプレイ」で最後の数秒をもう一度見られます。「保存」するとゲームを閉じるまでここに残ります。
+
+Battle Trunk Pack
+Battle Trunkパック
+
+Courage Shell Pack
+Courage Shellパック
+
+Egg
+タマゴ
+
+Every room of the world: pick an area, then a room, then a way in.
+世界のすべての部屋。エリア、部屋、入り口の順にえらびます。
+
+Exhibit
+展示品
+
+Exhibits
+展示品
+
+Guest
+ゲスト
+
+It begins once this page is closed. Hold L and press + to stop and save it.
+このページを閉じると始まります。Lを押しながら+で止めて保存します。
+
+Its character is there from the next start.
+キャラクターは次に起動したときから使えます。
+
+Its code part is left out: it changes the console's program, which can't work here.
+コードの部分は入れません。本体用のプログラムを変えるもので、ここでは動かないためです。
+
+Joy-Con colours
+Joy-Conの色
+
+Key
+キー
+
+Linking the game
+ゲームを連携中
+
+Loose pictures
+単独の画像
+
+Mario is there already.
+マリオはもうそこにいます。
+
+None is left to be found.
+もう残っていません。
+
+Notes in this room
+この部屋のメモ
+
+Older saves
+以前のセーブ
+
+One-handed
+片手
+
+Our fortress|Bowser's Castle|Not now
+われらのとりで|クッパじょう|いまはいい
+
+Paper Cut Encore is under the MIT licence. It has parts of other people's work in it:
+Paper Cut EncoreはMITライセンスです。ほかの人の成果物もふくまれています：
+
+Paper Cut's own
+Paper Cut独自
+
+Paper Cut's settings page, at this place.
+Paper Cutの設定ページの、この場所。
+
+Pin
+ピン留め
+
+Players 2 to 4 pick theirs here while they play.
+プレイヤー2～4は、プレイ中にここで自分のものをえらびます。
+
+Pose
+ポーズ
+
+Previous
+前へ
+
+Put the card or the drive back, then try again with OK. Cancel quits; what wasn't saved is lost.
+カードかドライブを戻して、OKでもう一度ためしてください。キャンセルすると終了し、保存していない分は失われます。
+
+Record a way of your own, then race it: its Mario runs beside you in the same rooms. Each room is a split: how far ahead or behind the ghost you are there. A faster run takes the ghost's place.
+自分の道のりを記録して、それと競走します。記録のマリオが同じ部屋をとなりで走ります。部屋ごとに、ゴーストとの差が出ます。より速く走ると、それが新しいゴーストになります。
+
+Swap sticks
+スティックを入れかえる
+
+Thanks! Anything else?
+まいど！ ほかには？
+
+The app closes now. Open it again: it begins with the launcher.
+アプリを閉じます。もう一度開くと、ランチャーから始まります。
+
+The file can't be read, or it is too large.
+ファイルが読めないか、大きすぎます。
+
+The game's files can't be read any more:
+ゲームのファイルが読めなくなりました：
+
+The graphics card stopped twice in a few minutes.
+数分のあいだにグラフィックカードが2回止まりました。
+
+The graphics card stopped, so Paper Cut has to close. Open it again to go on.
+グラフィックカードが止まったため、Paper Cutを閉じます。もう一度開くと続けられます。
+
+The key fits, but this door isn't meant to open yet. Win more matches first!
+カギは合いますが、このとびらはまだ開かないようです。もっと試合に勝ちましょう！
+
+The lid won't budge. Maybe it will open once things around here have settled down.
+フタはびくともしません。このあたりが落ち着いたら開くかもしれません。
+
+The list opens once this page is closed.
+このページを閉じると一覧が開きます。
+
+The replay can't be played here.
+ここではリプレイを再生できません。
+
+The way in that Mario arrives by.
+マリオが入ってくる入り口。
+
+Their full texts are in THIRD_PARTY.txt beside the program.
+全文はプログラムと同じ場所のTHIRD_PARTY.txtにあります。
+
+This picture can't be read.
+この画像は読めません。
+
+Using the host's settings
+ホストの設定を使用中
+
+Where you were is kept.
+いた場所は残っています。
+
+You have a bad feeling about this... Something you'll need after this fight isn't with you yet!
+いやな予感がします……。この戦いのあとに必要なものを、まだ持っていません！
+
+You play in the host's game now.
+ホストのゲームでプレイしています。
+
+not read
+読めません
+
+not written
+書けません
+
+Your friend scans it with their phone, and Paper Cut Encore opens on this room.
+フレンドがスマホで読みとると、Paper Cut Encoreがこのルームでひらきます。
+
+Lists the rooms you host on other Paper Cut Encore games on your home network, to join without a code. Only your network hears it, never the internet.
+自分が開いたルームを、家のネットワークにあるほかのPaper Cut Encoreに表示し、コードなしで参加できるようにします。届くのは自分のネットワークだけで、インターネットには出ません。
+
+Your friend has a newer Paper Cut Encore.
+友だちの Paper Cut Encore のほうが新しいです。
+
+Your friend has an older Paper Cut Encore.
+友だちの Paper Cut Encore のほうが古いです。
+
+Online play goes through Paper Cut Encore's relay or a faster route, both on Cloudflare. A room's play is sealed. Neither can read it, unless you list the room: then the relay knows its code. Your internet address is kept only as a salted hash, for limits. Your name shows with listed rooms, board times, bingo and hubs; board times can't be removed. Paper notes have no time limit (you can take yours back), echoes show for 14 days, and letters go once collected or after 7 days. In a room, other players see your internet address only if you both allow Direct connection. Play by address always shows it. Nothing is sold or shared.
+オンラインプレイは Paper Cut Encore のリレーか、より速い経路を通ります。どちらも Cloudflare 上にあります。ルーム内のプレイは封印されています。ルームを一覧にのせないかぎり、どちらにも読めません。のせると、リレーはそのコードを知ります。インターネットのアドレスは、制限のためにソルト付きハッシュとしてだけ保存されます。名前は公開ルーム、ランキングのタイム、ビンゴ、ロビーに表示され、ランキングのタイムは消せません。かみのメモに期限はなく（自分のものは取り消せます）、かみのエコーは14日間表示され、手紙は受け取ると、または7日後に消えます。ルームでは、ほかのプレイヤーにあなたのインターネットアドレスが見えるのは、お互いがダイレクト接続を許可したときだけです。アドレスでの接続では、いつも見えます。何も売ったり共有したりしません。
+
+Copied: send the link, and a click on it opens Paper Cut Encore on this room.
+コピーしました：リンクを送ってください。クリックするとこのルームでPaper Cut Encoreが開きます。
+
+That isn't Paper Cut Encore's relay.
+それはPaper Cut Encoreの中継サーバーではありません。
+
+The relay sent something that isn't Paper Cut Encore's.
+中継サーバーからPaper Cut Encoreのものでないデータが届きました。
+
+Another version of Paper Cut Encore or of the game: it can't be joined from here.
+ちがうバージョンのPaper Cut Encoreかゲームです：ここからは参加できません。
+
+That's %s, from Paper Mario.\n\nMax HP is %d.
+『ペーパーマリオ』の %s だ。\n\n最大HPは %d。
+
+The host started a battle puzzle: you solve it together.
+ホストがバトルパズルをはじめました。いっしょに解きましょう。
+
+The file picker didn't open (%s). Put the game's folder in this folder, then press Add again: %s
+ファイル選択が開けません(%s)。ゲームのフォルダをこのフォルダに入れて、もう一度「追加」を押してください: %s
+
+Original look and HD
+オリジナルの見た目とHD
+
+Hold {B} with the Super Hammer, {A} for a Spring Jump or {ZR} in Paper Mode with Tube Mode, and let go of the stick: after a second it spins for you. {SPIN} spins it while held.
+かいてんハンマーは{B}、ジャバラジャンプは{A}、ロールモードのペーパーモードは{ZR}を押してスティックを離すと、1秒後に自動で回ります。押している間は{SPIN}で回せます。
+
+Paper Cut's own world
+Paper Cut独自の世界
+
+Slots of the game "Paper Cut" play here: achievements and Paper Cut's own places. The game's own places need the open world, which this game hasn't got.
+ゲーム「Paper Cut」のスロットがここで遊べます: 実績とPaper Cut独自の場所。ゲーム本来の場所にはオープンワールドが必要で、このゲームにはありません。
+
+%s: no room for %d. Remove some of yours, and they join at the next start.
+%s: %d個は入りません。自分の物を削除すると、次の起動で加わります。
+
+What's new in Paper Cut Encore %s
+Paper Cut Encore %sの新着情報
+
+Pick WAV, OGG, OPUS, MP3 or FLAC files to copy into the music folder.
+音楽フォルダにコピーするWAV、OGG、OPUS、MP3、FLACファイルを選んでください。
+
+The game's own enemy and boss models, turning round, chapter by chapter, on the Start menu's Settings tab (Modes, Story, Trophy room). A chapter opens once its story is done and half the Star Pieces of its areas are found. Your own pictures are in the Journal's Photos book.
+スタートメニューの設定タブ(モード、ストーリー、トロフィールーム)で、敵とボスのモデルをステージごとに回して見られます。ステージの物語をクリアし、エリアのほしのかけらを半分見つけると開きます。自分の写真はたびのきろくの「写真」にあります。
+
+Everyone speaks with the message window's plain blip, as in the original, and not with a voice of their own.
+みんな固有の声ではなく、オリジナルと同じ素朴な音で話します。
+
+Vivian's lines as in this game
+このゲームのビビアンのせりふ
+
+The lines about Vivian as this game wrote them, which present her as a trans woman, as the Japanese original does: the first meeting with the Three Shadows, Goombella's Tattle, the Tattle Log, the party menu, Twilight Town and the epilogue. Off: as the GameCube game has them in your language, from your linked disc of it.
+ビビアンについて、このゲームで書かれた、日本語原作と同じくトランス女性として描くせりふです: カゲ三人組との出会い、クリスチーヌのものしり、ものしりリスト、なかまメニュー、ウスグラ村、エピローグ。オフ: リンクしたディスクの、あなたの言語のゲームキューブ版の表現。
+
+Corrects a slip in the English of your linked Paper Mario 64: Bow's home in Forever Forest is a mansion, not a castle.
+リンクしたマリオストーリーの英語の誤りを直します: まよいの森のレサレサの家は城ではなく屋敷です。
+
+AltStore and SideStore update Paper Cut Encore from its source: add it once.
+AltStoreとSideStoreは配信元からPaper Cut Encoreを更新します。一度追加してください。
+
+Updated to Paper Cut Encore %s.
+Paper Cut Encore %sに更新しました。
+
+Paper Cut Encore %s is out
+Paper Cut Encore %sが公開中
+
+At start, checks online whether a newer Paper Cut Encore is out.
+起動時に、新しいPaper Cut Encoreがあるかオンラインで確認します。
+
+Arrow up
+上矢印
+
+Arrow down
+下矢印
+
+Arrow left
+左矢印
+
+Arrow right
+右矢印
+
+Right Ctrl
+右Ctrl
+
+Page up
+Page Up
+
+Page down
+Page Down
+
+Left stick pressed in
+左スティック押し込み
+
+Right stick pressed in
+右スティック押し込み
+
+Start (Options)
+Start (Options)
+
+Back (Create)
+Back (Create)
+
+Number pad 
+テンキー 
+
+Leave the room first.
+先に部屋を出てください。
+
+{A}: raise the curtain. {X}: the kit. {Y}: the next chapter. {B}: back.
+{A}: 開幕 {X}: 道具 {Y}: 次の章 {B}: 戻る
+
+Lua can't be started
+Luaを起動できません
+
+Turn on Party modes from Lua mods first.
+先に「Luaモッドのパーティー」をオンに。
+
+Host a room first.
+先にルームを開いてね。
+
+Another one is running.
+ほかのが実行中です。
+
+It needs more players in the room.
+ルームの人数が足りません。
+
+Mod party modes
+Modのパーティーモード
+
+Only the host can stop it.
+やめられるのはホストだけです。
+
+None of your mods has one.
+どのModにもありません。
+
+Bowser's minions: {L} or {R} picks another.
+クッパの手下: {L}か{R}で別の手下。
+
+Hologram Peach
+ホログラムのピーチ
+
+Player 2 joined: their stick walks a hologram Peach.
+プレイヤー2が参加: スティックでホログラムのピーチが歩きます。
+
+Player 2 joined: their stick walks one of Bowser's minions.
+プレイヤー2が参加: スティックでクッパの手下が歩きます。
+
+Builds up attack power. With several badges, more than Charge.
+こうげき力をためます。バッジが複数あればチャージ以上。
+
+Content the game still has but never uses, put back: cut badges sold for coins in Rogueport's plaza, Boggly Woods' other enemies and three battles nothing starts. Each has a page in the Director's Cut journal below. Its enemies and battles from the next room.
+ゲーム内に残る未使用の内容を復活: ゴロツキタウン広場でコイン販売される没バッジ、ふしぎの森のもうひとつの敵、起こらない3つのバトル。下の日誌に1ページずつ。敵とバトルは次の部屋から。
+
+Wear this to use Super Charge. The first badge builds up as much as Charge, each further one twice as much. A move cut from the original game.
+装備するとスーパーチャージが使えます。1枚目はチャージと同じ、以降は2倍ずつためます。原作で削られたワザです。
+
+Wear this to let your partner use Super Charge, which builds up more than Charge once several are worn. A move cut from the original game.
+装備すると仲間がスーパーチャージを使えます。数枚つけるとチャージ以上にたまります。原作で削られたワザです。
+
+Boggly Woods has a second set of enemy groups in its data, chosen by a flag nothing in the game ever sets. With Director's Cut its field enemies draw from that set.
+ふしぎの森のデータには、どこからも使われないフラグで選ぶ別の敵の組があります。ディレクターズカットでは敵がそこから出ます。
+
+Three lost battles
+失われた3つのバトル
+
+The Rogueport sewers, Pirate's Grotto and the X-Naut Fortress each have a battle in their data that no enemy leads to: three Spanias, a Bill Blaster with a Bulky Bob-omb, and four X-Nauts with a scientist. With Director's Cut an enemy of the same area sometimes does.
+ゴロツキタウンの地下、海ぞくのどうくつ、メガバッテンのアジトのデータには、どの敵からも始まらないバトルがあります: ハンニャー3体、キラー大砲とヘビーボム、ぐんだん員4人と科学者。ディレクターズカットでは同じエリアの敵がときどき起こします。
+
+{A} is Mario's, {B} Luigi's: press as he lands, or let go at the mark!
+{A}はマリオ、{B}はルイージ: 着地か合図で！
+
+Press {A} as your brother lands, or let go at the meter's mark!
+兄弟の着地に合わせて{A}、またはゲージの印で離そう！
+
+A fire attack
+炎の攻撃
+
+An ice attack
+氷の攻撃
+
+An explosion
+爆発
+
+An electric attack
+電気の攻撃
+
+A spell
+まほう
+
+An attack
+攻撃
+
+Can't be guarded
+ガード不可
+
+Guard only: no Superguard
+ガードのみ(スーパーガード不可)
+
+Superguard: hits it back
+スーパーガード: 打ち返す
+
+Superguard: blocks it
+スーパーガード: 防ぐ
+
+Here you go! You're wearing the title %s now.
+どうぞ！称号「%s」を身につけました。
+
+Here you go! %s is in your bag.
+どうぞ！%sを持ち物に入れました。
+
+There's nothing at the counter for you right now. Come back with more tickets!
+今カウンターにお渡しできる物はありません。チケットを増やしてまた来てね！
+
+Here's what's at the counter today.
+本日のカウンターの品です。
+
+Enjoy the show!
+お楽しみください！
+
+No save of the game in that file.
+そのファイルにゲームのセーブはありません。
+
+That save's room isn't in this game.
+そのセーブの部屋はこのゲームにありません。
+
+That save couldn't be loaded here.
+そのセーブはここで読み込めません。
+
+Linked: 
+リンク済み: 
+
+File or folder not found — choose it again or unlink.
+ファイルかフォルダがありません。選び直すか解除してください。
+
+Pick your own disc image of the GameCube game (.iso or .gcm), or the folder with its files, to hear its music and its sounds, to read its texts, and to have its look over this game's, each with a switch of its own in the settings.
+ゲームキューブ版の自分のディスクイメージ(.isoか.gcm)かファイルのフォルダを選ぶと、音楽や音、テキスト、見た目をこのゲームに使えます。それぞれ設定で切り替えます。
+
+Color Splash Soundtrack
+カラースプラッシュのサントラ
+
+Folder not found — choose it again or unlink.
+フォルダがありません。選び直すか解除してください。
+
+Pick a folder of audio files extracted from your own copy of Paper Mario: Color Splash.
+自分のペーパーマリオ カラースプラッシュから取り出した音声ファイルのフォルダを選んでください。
+
+The Origami King Soundtrack
+オリガミキングのサントラ
+
+Pick a folder of audio files extracted from your own copy of Paper Mario: The Origami King.
+自分のペーパーマリオ オリガミキングから取り出した音声ファイルのフォルダを選んでください。
+
+No supported audio files (.mp3, .flac, .wav, .m4a, .ogg, .opus, .bfstm, .bcstm, .brstm, .dsp, .stm) found in that folder.
+そのフォルダに対応する音声ファイル(.mp3, .flac, .wav, .m4a, .ogg, .opus, .bfstm, .bcstm, .brstm, .dsp, .stm)がありません。
+
+Unknown game id.
+不明なゲームIDです。
+
+Signature cards
+お気に入りカード
+
+It holds more than a mod can.
+Modに入る量を超えています。
+
+There isn't enough room for it.
+空き容量が足りません。
+
+There is no mod for this game in it.
+このゲーム用のModは入っていません。
+
+It holds several mods: add it on the Mods page, which takes each of them.
+複数のModが入っています。Modページで追加すると、すべて取り込みます。
+
+Paper Cut Encore mods:
+Paper Cut EncoreのMod:
+
+Paper notes are off
+かみのメモはオフです
+
+Switch them on in the row above.
+上の行でオンにしてください。
+
+Left and right choose the phrase.
+左右で言い回しを選びます。
+
+It is left where Mario stands: three of yours a room, ten a day in an area.
+マリオの位置に残ります: 1部屋に3つ、1エリアで1日10個まで。
+
+Left and right choose the word.
+左右で言葉を選びます。
+
+The other game isn't this version's online play: both need the same version.
+相手のオンラインの版が違います。同じ版が必要です。
+
+Your friend has a newer Paper Cut Encore: update this one.
+友だちのPaper Cut Encoreが新しいです。こちらを更新してください。
+
+Your friend has an older Paper Cut Encore: they have to update.
+友だちのPaper Cut Encoreが古いです。相手に更新してもらってください。
+
+The relay isn't answering right now: try again later.
+中継サーバーが応答しません。あとでもう一度。
+
+ABC / abc
+ABC / abc
+
+Paper Cut Encore
+Paper Cut Encore
+
+This key can't be one of the game's.
+このキーはゲームには使えません。
+
+One button, or two that aren't triggers.
+ボタン1つか、トリガー以外の2つ。
+
+Choose, then press the key or button. Right-click or Delete: none.
+選んでからキーやボタンを押します。右クリックかDelete: なし。
+
+A key or button that also plays the game does nothing here: hold two buttons, or take a free one.
+ゲームでも使うキーやボタンはここでは動きません。2つ同時押しか空いた物にしてください。
+
+Copies all your saves and what is kept beside them into a dated folder, and puts one of those copies back.
+すべてのセーブと付属データを日付つきのフォルダにコピーし、そのコピーから戻せます。
+
+Takes a save of the GameCube game, of Paper Cut, or of this game on a console or in an emulator. What it replaces is backed up first.
+ゲームキューブ版、Paper Cut、本体やエミュレーターの本ゲームのセーブを取り込みます。置き換える物は先にバックアップします。
+
+Copies your saves into a folder, for this game on a console or in an emulator, or carries the file you are playing over into a save of the GameCube game (Paper Cut's, or one from an emulator).
+本体やエミュレーター用にセーブをフォルダにコピーするか、今のファイルをゲームキューブ版のセーブ(Paper Cutやエミュレーター)に移します。
+
+Brings the settings, the saves and what is kept with them from the save folder of another copy of Paper Cut Encore. The older folder stays as it is.
+別のPaper Cut Encoreのセーブフォルダから、設定、セーブ、付属データを取り込みます。元のフォルダはそのままです。
+
+The files kept beside the four of the title screen: play one again, name it or delete it.
+タイトル画面の4つとは別に保管するファイルです。遊ぶ、名前をつける、削除ができます。
+
+It begins on the title screen, once the menu is closed.
+メニューを閉じると、タイトル画面で始まります。
+
+Test controller
+コントローラーのテスト
+
+Test controller without a number
+番号なしでテスト
+
+A friend's code, pasted or typed, in this loadout's place.
+友だちのコードを貼るか入力して、この装備セットに入れます。
+
+The graphics card stopped, so Paper Cut Encore has to close. Open it again to go on.
+グラフィックカードが停止したため、Paper Cut Encoreを閉じます。もう一度開いてください。
+
+Couldn't install %s: %s
+%sを導入できませんでした: %s
+
+Updated %s from %s to %s.
+%sを%sから%sに更新しました。
+
+Updated %s.
+%sを更新しました。
+
+Put %s into the textures folder.
+%sをtexturesフォルダに入れました。
+
+%s only changes the console's program. Such mods can't work here.
+%sは本体のプログラムを変えるだけです。そのようなModはここでは使えません。
+
+%s is for the GameCube version. This game is another program, so it can't work here.
+%sはゲームキューブ版用です。このゲームは別のプログラムなので使えません。
+
+%s: no mod for this game in it
+%s: このゲーム用のModなし
+
+Installed %s: a texture pack for %s
+インストール: %s(%s用テクスチャ)
+
+Mods (.zip, .ttydmod, .7z, .rar, .lua, .png, .dds, .json)
+Mod (.zip、.ttydmod、.7z、.rar、.lua、.png、.dds、.json)
+
+Show the hello line
+あいさつの行を表示
+
+My Mushroom
+ぼくのキノコ
+
+Put a WAV here named as one of the game's sounds (SE_SYS_Menu_Cursor.wav: the hand in the menus) to play it in its place.\n
+ゲームの音の名前をつけたWAVをここに入れると(SE_SYS_Menu_Cursor.wav: メニューの手の音)、代わりに鳴ります。\n
+
+Original characters
+オリジナルのキャラ
+
+Mario, partners, everyone you meet and the enemies as the GameCube game's paper figures.
+マリオ、仲間、出会う人や敵を、ゲームキューブ版の紙の人形にします。
+
+Original look
+オリジナルの見た目
+
+The GameCube game's look over this one, from your linked disc of it: its pictures and figures take the place of this game's, part by part. Nothing changes but what you see.
+リンクしたディスクから、ゲームキューブ版の見た目を使います。絵や人形が部分ごとに置き換わります。変わるのは見た目だけです。
+
+Original icons
+オリジナルのアイコン
+
+Items, badges and the small pictures of the bar and of battles.
+アイテム、バッジ、バーやバトルの小さな絵。
+
+Original menus
+オリジナルのメニュー
+
+Speech balloons, windows, bars, cursors, counters and the letters' pictures. What has words painted into it stays this game's.
+吹き出し、ウィンドウ、バー、カーソル、カウンター、手紙の絵。文字が描かれた物はこのゲームのままです。
+
+Original titles and signs
+オリジナルのタイトルと看板
+
+The title's logo and the banner with the name of a place.
+タイトルロゴと地名の看板。
+
+Nintendo logo
+Nintendoロゴ
+
+Systems logo
+Systemsロゴ
+
+GameCube sounds
+ゲームキューブの効果音
+
+The short sounds of the GameCube game, from your linked disc of it, in the place of this game's.
+リンクしたディスクの、ゲームキューブ版の短い音を代わりに使います。
+
+Original Tattle pictures
+オリジナルのガイド画像
+
+The Tattle Log and the Tattle card show the enemies as the GameCube game does.
+ものしりリストとものしりカードの敵を、ゲームキューブ版と同じ見せ方にします。
+
+Text from the original
+オリジナルのテキスト
+
+The words of the GameCube game, from your linked disc of it, wherever both games have the same text. A European disc has five languages; the one that the game's text is in now is taken.
+両方のゲームで同じ文は、リンクしたディスクのゲームキューブ版の言葉にします。ヨーロッパ版は5言語入りで、今のゲームの言語を使います。
+
+Mario is not free
+マリオは今動けません
+
+Drop held items down to 15 first.
+先に持ち物を15個以下にしてください。
+
+It isn't in this game yet.
+まだこのゲームにはありません。
+
+Their spikes hurt whoever touches them, and a hammer does. Earth Tremor doesn't.
+トゲは触れた者やハンマーを傷つけます。デッカクドッカンには効きません。
+
+Spikes on both, so Goombella can't touch them: Mario's hammer, one each turn.
+両方にトゲがありクリスチーヌは触れません。マリオのハンマーを毎ターン1回。
+
+The boss can't make that attack yet: it comes later in the fight.
+ボスはまだその攻撃ができません。戦いの後半で使います。
+
+It has enemies from the Enemy maker: play it from the settings, Modes, Battle maker.
+敵メーカーの敵がいます。設定、モード、バトルメーカーから遊んでください。
+
+One of its enemies isn't met in that place in this game.
+敵の1体は、このゲームではその場所に出ません。
+
+This game doesn't have one of its badges.
+このゲームにないバッジがあります。
+
+This game doesn't have one of its items.
+このゲームにないアイテムがあります。
+
+Nintendo Switch, version 1.0.0 or 1.0.1
+Nintendo Switch版 1.0.0か1.0.1
+
+Nintendo Switch, 1.0.1
+Nintendo Switch版 1.0.1
+
+Nintendo Switch, 1.0.0
+Nintendo Switch版 1.0.0
+
+Looking for your game's files.
+ゲームのファイルを探しています。
+
+Reading your own files, on this device only.
+自分のファイルをこのデバイス内で読み込み中です。
+
+Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.
+Paper Cut Encoreは、ペーパーマリオRPGをエミュレーターなしでネイティブに動かします。自分のNintendo Switch版(1.0.0か1.0.1)から取り出したフォルダが必要です。
+
+Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.
+リメイク版にPaper Cutの設定、モード、おまけを追加。何も変えなければ、ゲームはいつものままです。
+
+Any shape of picture, larger pictures and up to 240 of them a second.
+好きな画面の形、より大きな画面、毎秒240コマまで。
+
+Keyboard, mouse, touch and controllers, with every key and button yours to choose.
+キーボード、マウス、タッチ、コントローラー対応。キーとボタンは自由に設定。
+
+Co-op and versus, at home and online.
+協力と対戦、自宅でもオンラインでも。
+
+Mods made for the Switch game work: put them into the folder "mods".
+Switch版向けのModが使えます。「mods」フォルダに入れてください。
+
+Bring saves from a Switch or an emulator, and take them back.
+Switchやエミュレーターのセーブを取り込み、書き戻せます。
+
+%s is linked.
+%sをリンクしました。
+
+Only a part of the folder could be read (%d files).
+フォルダの一部しか読めませんでした(%dファイル)。
+
+A game: disc image or ROM
+ゲーム: ディスクイメージかROM
+
+A disc image
+ディスクイメージ
+
+Color Splash music
+カラースプラッシュの音楽
+
+Origami King music
+オリガミキングの音楽
+
+It was moved or deleted. Pick it again.
+移動か削除されました。選び直してください。
+
+Only the first time: the game's shaders are made for your graphics card. That takes a few minutes and 1 GB of room.
+初回のみ: グラフィックカード用にシェーダーを作ります。数分と1GBの空きが必要です。
+
+The launcher's window can't be opened.
+ランチャーのウィンドウを開けません。
+
+Pyro Guy
+ファイアヘイホー
+
+Medi Guy
+ナースヘイホー
+
+Sushie swims only with Field abilities set to Full.
+おプクはフィールド能力が「フル」の時だけ泳げます。
+
+Sushie can't swim here.
+おプクはここでは泳げません。
+
+Sushie swims in deep water: stand at its edge, with no fence in the way.
+おプクは深い水で泳ぎます。柵のない水辺に立ってください。
+
+Light Bulb
+でんきゅう
+
+Shy Stack
+ヘイホーの塔
+
+GameCube music
+ゲームキューブの音楽
+
+The GameCube game's own music, from your linked disc of it, wherever this game plays the same piece. In about half the areas: the rest keep this game's.
+このゲームと同じ曲の所で、リンクしたディスクのゲームキューブ版の音楽が流れます。「約半分のエリア」では残りはこのゲームの音楽のままです。
+
+This isn't a disc of the GameCube game: pick its image (.iso or .gcm) or the folder with its files.
+ゲームキューブ版のディスクではありません。イメージ(.isoか.gcm)かファイルのフォルダを選んでください。
+
+Thank you! Anything else?
+ありがとう！ほかには？
+
+Oh, you don't have\nenough coins.
+おや、コインが\n足りないね。
+
+You can't carry\nany more items!
+アイテムはもう\n持てないよ！
+
+You can't carry\nany more badges!
+バッジはもう\n持てないよ！
+
+The bar in Rogueport
+ゴロツキタウンの酒場
+
+The developer view is in Labs.
+開発者ビューはラボにあります。
+
+Pictures in place of the game's: put a pack's folder in the textures folder, or in a mod's textures folder. Each is named after the texture it replaces, as Dump textures writes them: .dds or .png, larger ones too.
+ゲームの画像を差し替えるには、パックのフォルダをtexturesフォルダか、Modのtexturesフォルダに入れます。名前は置き換える画像に合わせます(「テクスチャを書き出す」の名前)。.ddsか.png、大きくてもOK。
+
+The mod 
+Mod 
+
+The game's own file is used instead of a damaged one: romfs/
+破損ファイルの代わりにゲーム本来のを使います: romfs/
+
+It has patches for the console's program, which do nothing here.
+本体プログラム用のパッチは、ここでは効きません。
+
+The list of your mods can't be read now, so none is used. Reload tries again.
+Modの一覧が読めないため、どれも使いません。再読み込みでもう一度試します。
+
+Mods are switched off as a whole, so it isn't used.
+Mod全体がオフなので使われません。
+
+Its library doesn't start: switch on Native mods in Settings, General, Encore's own options, Tools.
+ライブラリが起動しません。設定、一般、Encore独自のオプション、ツールで「ネイティブMod」をオンに。
+
+Another mod has the same id (
+同じIDのModがあります(
+
+There is no such mod.
+そのModはありません。
+
+Its library is running: turn it off and start the game again first.
+ライブラリが動作中です。先にオフにしてゲームを再起動してください。
+
+It couldn't be moved (is a file of it open?): 
+移動できませんでした(ファイルが開かれている？): 
+
+Use mods
+Modを使う
+
+Run Lua mods
+Luaモッドを動かす
+
+Runs the Lua scripts of your mods. A script can't touch your files or the network.
+ModのLuaスクリプトを実行します。スクリプトはファイルやネットワークに触れません。
+
+Mods with libraries
+ライブラリ入りMod
+
+Starts the programs that are in your mods. They can do anything on your computer, so turn this on only for mods from people you trust. They start with the game's next start.
+Mod内のプログラムを起動します。パソコンで何でもできるので、信頼できる人のModだけでオンにしてください。次の起動から動きます。
+
+Type part of a name, or pick its first letter with left and right.
+名前の一部を入力するか、左右で頭文字を選びます。
+
+On a badge, left and right give it a star or take it off.
+バッジの上で左右を押すと、星をつけたり外したりします。
+
+The button that chooses in every menu. Picking the other row's button swaps the two.
+どのメニューでも決定するボタンです。もう一方の行のボタンを選ぶと入れ替わります。
+
+The button that goes back in every menu. Picking the other row's button swaps the two.
+どのメニューでも戻るボタンです。もう一方の行のボタンを選ぶと入れ替わります。
+
+It takes the place of the file you are playing as soon as you save.
+セーブすると今のファイルと置き換わります。
+
+Join by code
+コードで参加
+
+Type your friend's code.
+友だちのコードを入力してください。
+
+Paste the code
+コードを貼り付け
+
+A room's code or link from the clipboard.
+クリップボードのルームコードかリンク。
+
+Open rooms...
+参加できるルーム…
+
+Rooms anyone can join, and those on this network.
+誰でも参加できるルームと、このネットワークのルーム。
+
+Your friends, and those you have played with.
+フレンドと、遊んだことのある人。
+
+Your name, the room list and what others see.
+名前、ルーム一覧、ほかの人に見える内容。
+
+The same room comes back by itself: your friends keep their seats.
+同じルームが自動で戻ります。友だちの席はそのまま。
+
+This one is given up: your friends need the new code.
+このルームは終了。友だちには新しいコードが必要です。
+
+Copies it: send it to your friends (Online, Join by code).
+コピーします。友だちに送ってください(オンライン、コードで参加)。
+
+Send the link: a click on it opens the game on this room.
+リンクを送ると、クリックでこのルームが開きます。
+
+Who is here: call them, mute them, make friends.
+ここにいる人: 呼ぶ、ミュート、フレンドになる。
+
+Play along
+一緒に遊ぶ
+
+The host shares his adventure: yours waits for you meanwhile.
+ホストが自分の冒険を共有します。あなたの冒険は待っています。
+
+Who you play in the host's game.
+ホストのゲームで操作する役。
+
+They asked: add as friend
+申請が来ました: フレンドに追加
+
+It's done once they say yes too.
+相手も承認すると完了です。
+
+Stop watching
+観戦をやめる
+
+Swap seats
+席を交代
+
+You play who they play, and they play yours.
+相手の役を操作し、相手はあなたの役を操作します。
+
+They host from here.
+ここからは相手がホストです。
+
+A Mario of my own
+自分のマリオ
+
+The host's Mario (the host is asked)
+ホストのマリオ(ホストに確認)
+
+The partner, or Luigi
+仲間かルイージ
+
+Player 3's companion
+プレイヤー3の仲間
+
+Player 4's companion
+プレイヤー4の仲間
+
+Nobody: only watch
+なし: 観戦だけ
+
+In the host's game you see it with the host's camera, and what you do is done there.
+ホストのゲームではホストのカメラで見て、操作はホスト側で行われます。
+
+Look for open rooms
+参加できるルームを探す
+
+No open rooms right now
+今は参加できるルームがありません
+
+Host one with List my room on.
+「ルームを一覧にのせる」をオンにして開こう。
+
+No friends yet
+フレンドはまだいません
+
+In a room: Players, choose them, then Add as friend.
+ルーム内の「プレイヤー」で相手を選び、「フレンドに追加」。
+
+Keep new players out
+新しい人を入れない
+
+Only those who have been in this room can come in. Those who are here stay.
+このルームにいたことのある人だけ入れます。今いる人はそのまま。
+
+This build has no online service.
+この版にはオンライン機能がありません。
+
+Relay playthrough...
+リレープレイ…
+
+Who played which part of this file.
+このファイルのどこを誰が遊んだか。
+
+Not now: once everyone can walk again.
+今は不可: 全員が歩けるようになったら。
+
+Load a file first: the others play your adventure with you.
+先にファイルを読み込んでください。ほかの人があなたの冒険を一緒に遊びます。
+
+There's no code on the clipboard.
+クリップボードにコードがありません。
+
+QR code
+QRコード
+
+Host a room or join one: by code, from the room list, or with a friend. Guests play the host's adventure together, or each their own.
+ルームを開くか、コード、ルーム一覧、フレンドから参加します。ゲストはホストの冒険を一緒に遊ぶか、各自の冒険を遊びます。
+
+Someone of that name is on your list already. Is it the same person?
+その名前の人がすでに一覧にいます。同じ人ですか？
+
+Who I play
+操作する役
+
+Host a room here: you get a code to read out.
+ここでルームを開き、相手に伝えるコードを受け取ります。
+
+Join by code: type your friend's code.
+コードで参加: 友だちのコードを入力します。
+
+You watch the host's game now.
+ホストのゲームを観戦中です。
+
+Goombella, Koops, Bobbery, Yoshi, Flurrie, Vivian and Ms. Mowz
+クリスチーヌ、ノコタロウ、バレル、チビヨッシー、クラウダ、ビビアン、チュチュリーナ
+
+Player 2 has to join first: {START} on a second controller.
+先にプレイヤー2の参加が必要です: 2つ目のコントローラーで{START}。
+
+This isn't in this game yet.
+これはまだこのゲームにありません。
+
+On plays by the GameCube game's rules where they can be told apart from this game's. Custom shows them by kind and one by one. How the game looks and sounds stays as it is.
+オンにすると、違いがわかる所はゲームキューブ版のルールで遊びます。カスタムは種類ごとや1つずつ表示します。見た目と音はそのままです。
+
+One by one
+1つずつ
+
+Original: Field
+原作: フィールド
+
+The original's moves and rules on the field.
+フィールドでの原作のワザとルール。
+
+Original: Battles
+原作: バトル
+
+The original's battle rules, for what you see in a battle and for what happens there.
+バトルの見え方と中身の、原作のバトルルール。
+
+Original: Enemies and bosses
+原作: 敵とボス
+
+Enemies and bosses as the original has them.
+敵とボスを原作どおりにします。
+
+Original: Maps and places
+原作: マップと場所
+
+The original's rooms: without the ways, blocks, fights and shops that this game added.
+原作の部屋: このゲームで追加された道、ブロック、戦い、店がありません。
+
+Original: Items and coins
+原作: アイテムとコイン
+
+Items, badges, shops and coins as the original has them.
+アイテム、バッジ、店、コインを原作どおりに。
+
+Original: Comforts
+原作: 快適機能
+
+Without the small helps that this game added.
+このゲームで追加された小さな手助けなし。
+
+Original: Scenes and words
+原作: 場面と言葉
+
+The original's way of telling some things.
+いくつかの事の伝え方が原作どおりに。
+
+Play it like the original
+原作どおりに遊ぶ
+
+Hints for coins in the Journal
+たびのきろくでコインを払うヒント
+
+Original: no stagehands
+原作: 裏方なし
+
+Nobody carries a partner who can't move off the stage before Mario shakes it.
+動けない仲間を、マリオが揺する前に舞台から運び出す裏方がいません。
+
+Original: no sound before the Spring Jump lands
+原作: ジャバラジャンプの着地前の音なし
+
+No sound tells when to press {A} as Mario comes down.
+マリオが降りるとき、{A}を押す合図の音がありません。
+
+Original: no sign for a failed condition
+原作: 効かなかった表示なし
+
+Nothing shows that sleep, poison and the like didn't take hold of someone.
+ねむりや毒などが効かなかったことを示す表示がありません。
+
+Original: no guard stance
+原作: ガード姿勢なし
+
+Mario and his partner don't brace themselves when {A} or {B} is pressed before a hit.
+攻撃の前に{A}や{B}を押しても、マリオと仲間は身構えません。
+
+Original: no wait for Star Power
+原作: スターパワーの待ちなし
+
+The next one acts while the Star Power of the last move still comes in.
+前のワザのスターパワーがたまる間に、次の人が行動します。
+
+Original: Star Power and moves
+原作: スターパワーとワザ
+
+Danger, Peril and BINGO bring much more Star Power, a move without its command less, and Appeal starts from less. First Attack costs 1 BP. Hammer Throw stops at defense and grows with the hammer.
+ピンチ、大ピンチ、BINGOでスターパワーが大きく増え、コマンドなしのワザは少なく、アピールも少なめです。ヤッツケアタックはBP1。ハンマーナゲールはぼうぎょで止まり、ハンマーで強くなります。
+
+Original: status turns
+原作: 状態のターン数
+
+Poison from an enemy lasts 10 turns, sleep from a Dayzee or Bonetail 5, the stop from X-Yux's rings 3.
+敵の毒は10ターン、パンジーさんやゾンババのねむりは5ターン、バリアーンXXの輪のストップは3ターンです。
+
+Original: audience gifts
+原作: 観客のさし入れ
+
+The audience throws things more often, up to three in a turn, but the best things less often. Luigi throws a rock now and then.
+観客はよく物を投げます(1ターンに3回まで)が、良い物は少なめ。ルイージはときどき石を投げます。
+
+Original: no Tattle list
+原作: ものしり一覧なし
+
+The list of the Tattles so far can't be read in a battle: to hear one again, Goombella uses her turn.
+バトル中にこれまでのものしりは読めません。聞き直すにはクリスチーヌのターンを使います。
+
+Original: stage hazards
+原作: 舞台の仕掛け
+
+Defense helps against what the stage does to you: fire jets, falling scenery, fog and the like.
+ぼうぎょ力は、炎の噴射、倒れる大道具、霧などの舞台の仕掛けにも効きます。
+
+Original: light sleep
+原作: 浅いねむり
+
+Any hit wakes a sleeper half of the time, whoever hits and however hard.
+だれがどんな強さで叩いても、半分の確率で起きます。
+
+Original: no mercy for a hurt Mario
+原作: 弱ったマリオに容赦なし
+
+The audience and the stage don't go easier on Mario when he is low on HP, asleep or ill.
+HPが少ないとき、ねむり、病気でも、観客や舞台は手加減しません。
+
+Original: running away again
+原作: 逃げにくさ
+
+Running away is as hard as ever, however many battles you ran from before.
+何度逃げていても、逃げる難しさは変わりません。
+
+Original: Glitz Pit confusion
+原作: とうぎ場の混乱
+
+Mario and his partner can be confused in a Glitz Pit match with a condition, too.
+条件つきの試合でも、マリオと仲間は混乱します。
+
+Original: no Prince Mush
+原作: プリンス・マッシュなし
+
+The old champion doesn't come back to the Glitz Pit.
+元チャンピオンはとうぎ場に戻ってきません。
+
+Original: enemy levels
+原作: 敵のレベル
+
+Some strong enemies, such as Koopatrols and Chain Chomps, have a lower level and give fewer Star Points.
+トゲノコやワンワンなど一部の強敵はレベルが低く、スターポイントが少なめです。
+
+Original: Swoopulas
+原作: バサバサチュルル
+
+Swoopulas always bite and drain, as often as they like.
+バサバサチュルルは何度でも必ずかみついて吸います。
+
+Original: hopping Chain Chomps
+原作: 跳ねるワンワン
+
+Chain Chomps go on hopping while a jump is aimed at them.
+ジャンプで狙われている間もワンワンは跳ね続けます。
+
+Original: Flower Fuzzies
+原作: フラワーチョロボン
+
+Flower Fuzzies jump at the partner too to drain FP.
+フラワーチョロボンは仲間にも飛びついてFPを吸います。
+
+Original: Doopliss
+原作: ランペル
+
+Running from the Doopliss who can't be hurt is as hard as from others. Beaten a second time, he stays down, also before Vivian has come.
+傷つかないランペルからも逃げにくいです。2回目に倒すと、ビビアンが来る前でも起き上がりません。
+
+Original: second fights show HP
+原作: 再戦でHP表示
+
+A boss who was tattled once shows his HP in a later fight, whatever his form.
+一度ものしりしたボスは、後の戦いで姿が違ってもHPが表示されます。
+
+Original: second-fight Tattles
+原作: 再戦のものしり
+
+Doopliss in his second fight and the Shadow Queen in her true form can't be tattled.
+2回目のランペルと真の姿のカゲの女王は、ものしりできません。
+
+Original: Glitz Pit conditions
+原作: とうぎ場の条件
+
+Any condition can come at any time, the Iron Adonises ask for no partner's move, and Rawk Hawk's match for a Special Move. The first cake fills the Star Power too.
+どの条件もいつでも出ます。こうてつウォリアーズは仲間のワザを求めず、ゴールド・ホーク戦はスペシャルワザも求めません。最初のケーキはスターパワーも満タンにします。
+
+Original: Buzzies and blasts
+原作: メットと爆発
+
+Explosions hurt Buzzy Beetles, Spike Tops and their kin.
+爆発はメット、トゲメットなどにも効きます。
+
+Original: a full bag
+原作: 持ち物がいっぱい
+
+What doesn't fit in the bag can't be used on the spot: something has to be thrown away.
+持ちきれない物はその場で使えません。何かを捨てる必要があります。
+
+Original: plain shops
+原作: シンプルなお店
+
+Shops don't show how many of an item Mario has and stores, nor his points, beside the goods. After each sale the shopkeeper asks again what Mario wants.
+お店では持っている数や預けた数、ポイントが表示されません。買うたびに店員がまた聞いてきます。
+
+Original: Merluvlee's hints
+原作: メルルンのヒント
+
+Merluvlee may tell of the same Star Piece or Shine Sprite again after Mario has left her room.
+部屋を出たあと、メルルンは同じほしのかけらやシャインをまた教えることがあります。
+
+Original: no Japanese recipe
+原作: 日本版レシピなし
+
+Zess T. makes no Trial Stew from a Thunder Rage and a Thunder Bolt.
+ナンシーは、かみなりドッカンとかみなりゴロゴロからしれんのナベを作りません。
+
+Original: badge prices
+原作: バッジの値段
+
+Most badges are cheaper, and some sell for less.
+ほとんどのバッジが安くなり、売値が下がる物もあります。
+
+Original: Mystery
+原作: なにがおこるかな
+
+Mystery picks from thirteen items, all as likely, whatever Mario's level.
+なにがおこるかなは、レベルに関係なく13種類から同じ確率で選ばれます。
+
+Original: lottery prizes
+原作: くじの景品
+
+The lottery's first prize is Power Plus, the second Lucky Day. From the next time Mario comes in.
+くじの1等はパワープラス、2等はケッコウラッキー。次にマリオが入った時から。
+
+Original: Pit shop
+原作: ダンジョンの店
+
+Charlieton in the Pit of 100 Trials sells Super Shrooms and Maple Syrups, no Ultra Shrooms and Jammin' Jellies, at prices that go by the floor.
+100階ダンジョンのチャーリトンは、スーパーキノコとメイプルシロップを売り、ウルトラキノコとローヤルゼリーは売りません。値段は階で変わります。
+
+Original: Trouble rewards
+原作: おなやみのお礼
+
+Six Troubles pay 20 coins, not 30, and one 60, not 50.
+6つの依頼が30ではなく20コイン、1つは50ではなく60コインです。
+
+Original: no bounty
+原作: 賞金なし
+
+Bosses and the fights in the Pit of 100 Trials bring no coins of their own.
+ボスや100階ダンジョンの戦いでは、専用のコインがありません。
+
+Original: Glitz Pit pay
+原作: とうぎ場の賞金
+
+A Glitz Pit match pays by Mario's own rank, and nothing more for its condition.
+試合の賞金はマリオの順位で決まり、条件による追加はありません。
+
+Original: coins lost when fleeing
+原作: 逃げるとコインを落とす
+
+Mario drops coins for three seconds after he ran away from a battle.
+バトルから逃げると、3秒間コインを落とします。
+
+Original: 999 coins
+原作: コイン999
+
+Mario carries up to 999 coins, not 9,999. Coins he has already stay his.
+持てるコインは9999ではなく999です。すでに持っている分はそのままです。
+
+Original: Sleepy Sheep
+原作: ねむれよいこよ
+
+Sleepy Sheep's sleep lasts 5 turns, not 3.
+ねむれよいこよのねむりは3ではなく5ターンです。
+
+Original: Power Lift
+原作: ムキムキボディ
+
+Power Lift raises Attack or Defense by 1 for every 5 arrows hit, not for every 4.
+ムキムキボディは、矢印4つでなく5つごとに、こうげきかぼうぎょが1上がります。
+
+Original: Sweet Treat
+原作: ゲンキゲンキ！
+
+Sweet Treat drops 3 Poison Mushrooms, not 2.
+ゲンキゲンキ！はどくキノコを2個ではなく3個落とします。
+
+Original: Merlee at level 99
+原作: レベル99のサンデール
+
+Merlee's charm can still pick the extra Star Points at level 99, where they do nothing.
+サンデールのまほうは、レベル99でも意味のないスターポイント追加を選ぶことがあります。
+
+Original: level up with the stick
+原作: レベルアップはスティック
+
+On the level-up screen only the stick chooses HP, FP or BP, not the +Control Pad.
+レベルアップ画面では十字ボタンでなくスティックだけでHP、FP、BPを選びます。
+
+Original: plain file cards
+原作: シンプルなファイル表示
+
+The file screen doesn't show the partner.
+ファイル画面に仲間が表示されません。
+
+Original: no retry in Bowser's stages
+原作: クッパのステージは再挑戦なし
+
+Bowser's stages can't be started again from their pause screen.
+クッパのステージはポーズ画面からやり直せません。
+
+Original: no galleries
+原作: ギャラリーなし
+
+The Journal's art and sound galleries are closed.
+たびのきろくのイラストと音のギャラリーは閉じています。
+
+Original: no hint from the partner
+原作: 仲間のヒントなし
+
+The partner has no advice about where to go.
+仲間は行き先を教えてくれません。
+
+Original: no partner ring
+原作: 仲間リングなし
+
+Partners are chosen in the menu, not in a ring.
+仲間はリングではなくメニューで選びます。
+
+Original: mail rings
+原作: 手紙の着信
+
+New mail stops Mario: the Mailbox SP rings until {A} is pressed, and the mail opens.
+新着の手紙があるとマリオは止まり、{A}を押すまでメールじゅしんきが鳴って手紙が開きます。
+
+Original: fewer balloons
+原作: 少ない吹き出し
+
+The balloon over Mario shows for people and things to look at, not for doors, chests, pipes and ways.
+マリオの上の吹き出しは、人や調べる物だけに出ます。扉、宝箱、土管、道には出ません。
+
+Original: level-ups heal who fights
+原作: レベルアップで出場者回復
+
+Original: enemies' eyes
+原作: 敵の視線
+
+Enemies look straight left or right, notice Mario through walls and all round when he is near, and give up once he is far enough away.
+敵はまっすぐ左右を見て、近くなら壁越しでも全方向で気づき、遠く離れるとあきらめます。
+
+Original: what enemies throw
+原作: 敵の投げる物
+
+A bone, a hammer or a spell that an enemy sends at Mario on the field starts the battle, and doesn't take HP there.
+敵がフィールドで投げる骨、ハンマー、まほうはバトルになり、そこでHPは減りません。
+
+Original: pipes with the stick
+原作: スティックで土管
+
+Mario goes down a pipe when the stick is held down on it. There is no balloon, and {A} does nothing.
+土管の上でスティックを下に入れると入ります。吹き出しはなく、{A}は何もしません。
+
+Original: field hammer
+原作: フィールドのハンマー
+
+The hammer on the field hits nothing behind Mario, and shakes and uncovers only what it hits. Cockroaches leave no coin.
+フィールドのハンマーは後ろに当たらず、当たった物だけを揺らして出します。ゴキブリはコインを落としません。
+
+Original: Koops' aim
+原作: ノコタロウのねらい
+
+No mark stays on the ground where Koops was kicked from.
+ノコタロウを蹴り出した場所の印が地面に残りません。
+
+Original: Yoshi rides
+原作: ヨッシーの背中
+
+On Yoshi, {A} neither talks to people nor opens doors, and a spring throws Mario off him.
+チビヨッシーに乗っていると、{A}で話したり扉を開けたりできず、ジャンプ台で振り落とされます。
+
+Original: spiders are harder to strike
+原作: クモは叩きにくい
+
+Piders and Arantulas on the field have to be hit where they hang: the hammer reaches less far around them.
+フィールドのパイダースやチュランタラーは、ぶら下がる場所を叩く必要があります。ハンマーの届く範囲が狭めです。
+
+Original: one batch of crane prizes
+原作: クレーン景品は1回
+
+The crane game in the X-Naut Fortress has its prizes once.
+メガバッテンのアジトのクレーンゲームの景品は1回だけです。
+
+Original: fewer blocks
+原作: 少ないブロック
+
+The Save Blocks and Heart Blocks that this game added are gone.
+このゲームで追加されたセーブブロックと回復ブロックはありません。
+
+Original: no shortcut pipes
+原作: 近道の土管なし
+
+Without the pipes between Creepy Steeple and Twilight Town, in Hooktail Castle's stair hall, and between the Palace of Shadow's gate and its last hall.
+オドロンじいんとウスグラ村の間、ゴンババ城の階段の間、やみのきゅうでんの門と最後の広間の間の土管がありません。
+
+Original: no pipe room
+原作: 土管の部屋なし
+
+The towns' pipes to the room of pipes under Rogueport are gone.
+各町からゴロツキタウンの地下の土管の部屋への土管がありません。
+
+Original: Riverside again
+原作: リバーサイド再訪
+
+The Excess Express never passes Riverside Station by: the bed only asks whether Mario wants to rest.
+リッチリッチエクスプレスはリバーサイド駅を通過せず、ベッドは休むかを聞くだけです。
+
+Original: Keelhaul Key
+原作: トロピコアイランド
+
+No spring comes down from the jungle's west ledge.
+ジャングルの西の段からジャンプ台が下りてきません。
+
+Original: no ambushes
+原作: 待ち伏せなし
+
+No Koopa Troopa leaps out of the bush in Petal Meadows, and no Bulky Bob-omb falls in the Pirate's Grotto.
+ドラドラ平原の茂みからノコノコは飛び出さず、海ぞくのどうくつにヘビーボムは落ちません。
+
+Original: fewer merchants
+原作: 少ない商人
+
+Charlieton isn't in Boggly Woods, and no Toad sells anything in the Pirate's Grotto and at the hidden dock behind it.
+ふしぎの森にチャーリトンはおらず、海ぞくのどうくつと裏の隠し港でキノピオは何も売りません。
+
+Original: Great Tree music
+原作: 大樹の音楽
+
+After chapter 2 the Great Tree has the Punies' music, not its own.
+ステージ2のあと、大樹は専用の曲ではなくプニ族の曲です。
+
+Original: no jumps over railings
+原作: 手すりを跳び越えない
+
+In Creepy Steeple Mario can't jump over the railings of the balconies and the stairs.
+オドロンじいんでは、バルコニーや階段の手すりを跳び越えられません。
+
+Original: no Whacka in the Pit
+原作: ダンジョンにコブロンなし
+
+Whacka doesn't show up in the Pit of 100 Trials.
+100階ダンジョンにコブロンは出ません。
+
+Original: no Pit Mover
+原作: ダンジョンエレベーターなし
+
+Nobody takes Mario down the Pit of 100 Trials for coins.
+コインで100階ダンジョンを下ろしてくれる人がいません。
+
+Original: place names
+原作: 地名
+
+Places that this game calls otherwise have their old names in the English texts: Rogueport Underground is Rogueport Sewers.
+このゲームで名前が変わった場所は、英語テキストでは旧名です: Rogueport UndergroundはRogueport Sewers。
+
+Original: the bad ending
+原作: バッドエンド
+
+Mario isn't shown as the Shadow Queen's servant.
+マリオがカゲの女王の手下になる姿は見せません。
+
+The game's smaller textures at two or four times their size, made on this device from your own copy. Smooth: with smooth edges, as a room loads. HD: redrawn sharper by a small neural network while you play. That takes minutes for a new room and keeps the processor busy; what is done is kept, 2 GB at most.
+自分のコピーから、このデバイスで作る2倍や4倍のテクスチャ。なめらか: 輪郭をなめらかに、部屋の読み込み時に作成。HD: 小さなニューラルネットがプレイ中に鮮明に描き直します。新しい部屋では数分かかりCPUを使います。結果は保存(最大2GB)。
+
+2x smooth
+2倍なめらか
+
+4x smooth
+4倍なめらか
+
+More Save and Heart Blocks
+セーブと回復ブロックを追加
+
+Some where neither game has one: Boggly Woods, Twilight Trail, Creepy Steeple, Pirate's Grotto, the Excess Express, Riverside Station, the X-Naut Fortress and the Palace of Shadow.
+どちらのゲームにもない場所に追加: ふしぎの森、ウスグラの道、オドロンじいん、海ぞくのどうくつ、リッチリッチエクスプレス、リバーサイド駅、メガバッテンのアジト、やみのきゅうでん。
+
+More shortcut pipes
+近道の土管を追加
+
+Pipes that neither game has: from Hooktail Castle down to its gate, between Twilight Town and the end of Twilight Trail, and from the Palace of Shadow's halls to its gate.
+どちらのゲームにもない土管: ゴンババ城から下の門へ、ウスグラ村とウスグラの道の終わり、やみのきゅうでんの広間から門へ。
+
+Keelhaul Key: jump stands
+トロピコアイランドのジャンプ台
+
+Once Bobbery is with Mario, a stand at Skull Rock throws him over to the castaways' camp. From then on one there throws him back.
+バレルが仲間になると、ドクロ岩の台が漂着者のキャンプへ投げてくれます。その後は向こうの台が戻してくれます。
+
+More enemies on the way
+道中の敵を追加
+
+A Paragoomba more on the last field before Shhwonk Fortress, and an Ember more in the Pirate's Grotto's water room.
+スットンとりで前の最後の野原にパタクリボー、海ぞくのどうくつの水の部屋にエルモスを1匹追加。
+
+Yoshi flutters longer
+ヨッシーの滞空を長く
+
+Yoshi stays in the air nearly half as long again while {A} is held.
+{A}を押している間、チビヨッシーは約1.5倍長く空中にいます。
+
+Keelhaul Key: the sea cave
+トロピコアイランドの海の洞窟
+
+After chapter 5 the way that the Black Skull sailed out by is open: from the hidden dock behind the Pirate's Grotto to Keelhaul Key's beach and back, by water on Sushie's back (Paper Mario 64 linked).
+ステージ5のあと、ブラック・スカル号の出た道が開きます: 海ぞくのどうくつ裏の隠し港からトロピコアイランドの浜へ、おプクに乗って水上を往復(要マリオストーリー)。
+
+Android didn't start it
+Androidが起動しませんでした
+
+Gold Fuzzy
+ゴールドチョロボン
+
+Record a replay
+リプレイを記録
+
+Open the replays folder
+リプレイフォルダを開く
+
+Choose a race
+レースを選ぶ
+
+It begins once the menu is closed. Hold L and press + to stop and save it.
+メニューを閉じると始まります。L長押しで+を押すと終了して保存。
+
+Play one again, make a video of it, or delete it.
+再生、動画化、削除ができます。
+
+Record a way of your own, or race the ghost of one.
+自分の道を記録するか、ゴーストと競走。
+
+Record what you press, and let the game play it again.
+操作を記録して、ゲームに再生させます。
+
+The list opens once the menu is closed.
+メニューを閉じると一覧が開きます。
+
+Screenshot saved
+撮影を保存しました
+
+The screenshot could not be saved
+スクリーンショットを保存できません
+
+Its rows are on the right page
+項目は右のページにあります
+
+{A} shows its rows, {B} comes back.
+{A}で項目を表示、{B}で戻ります。
+
+Not in Encore yet.
+Encoreにはまだありません。
+
+Close the menu
+メニューを閉じる
+
+Try the stick: {A} saves, {B} cancels.
+スティックを試そう: {A}で保存、{B}で中止。
+
+Couldn't save
+保存できません
+
+Ch. 1: The flip bridge
+1章:ひっくり返る橋
+
+Ch. 1: Hooktail Castle
+1章:ゴンババ城
+
+Ch. 1: The paper bridge
+1章:紙の橋
+
+Ch. 1: Hooktail
+1章:ゴンババ
+
+Ch. 2: The blimp ticket
+2章:飛行船のチケット
+
+Ch. 3: The arena
+3章:闘技場
+
+Ch. 4: Doopliss
+4章:ランペル
+
+Ch. 5: Bobbery's bridge
+5章:バレルの橋
+
+Ch. 6: Smorg
+6章:モアモア
+
+Ch. 6: Away from the Smorgs
+6章:モアモアから離れる
+
+Ch. 8: The palace garden
+8章:きゅうでんの庭
+
+Ch. 8: Gloomtail
+8章:ブンババ
+
+This game has only the letters of its own language, and Japanese has others.
+このゲームには自分の言語の文字しかなく、日本語には別の文字があります。
+
+My spot
+自分の地点
+
+The packs in your textures folder one by one: a folder or a .zip is a pack, and a pack.json in it may give its name, author, description and picture ("thumbnail"). Where two have the same picture the upper one counts.
+texturesフォルダのパックを1つずつ: フォルダや.zipがパックで、中のpack.jsonに名前、作者、説明、画像("thumbnail")を書けます。同じ画像は上が優先です。
+
+Chinese (simplified)
+中国語(簡体)
+
+Chinese (traditional)
+中国語(繁体)
+
+The on-screen controls in the colours of a pair of Joy-Con: neon blue on the left, neon red on the right. In place of GameCube colours, while those are on.
+画面のコントローラーをJoy-Conの色に: 左はネオンブルー、右はネオンレッド。ゲームキューブの色がオンなら、その代わりです。
+
+A, B, X and Y
+A、B、X、Y
+
+Right stick
+右スティック
+
+The on-screen controls in the GameCube controller's colours: a green A, a red B, a purple ZL and ZR, a yellow right stick. Off: all white.
+画面のコントローラーをゲームキューブの色に: Aは緑、Bは赤、ZLとZRは紫、右スティックは黄。オフ: すべて白。
+
+Paper Cut's settings, modes and extras in the remake itself.
+リメイク版にPaper Cutの設定、モード、おまけを追加。
+
+As long as you change none, the game is as it always was.
+何も変えなければ、ゲームはいつものままです。
+
+Picture and controls
+画面と操作
+
+Boss Rush and others are under Modes in the Start menu's Settings tab.
+ボスラッシュなどは、スタートメニューの設定タブの「モード」にあります。
+
+Your game goes on afterwards as it was.
+終わるとゲームは元のまま続きます。
+
+Bring saves from a Switch or an emulator, and take them back. Backups are in Settings, Saves.
+Switchやエミュレーターのセーブを取り込み、書き戻せます。バックアップは設定の「セーブ」にあります。
+
+One lies here: %s
+ここにあります: %s
+
+What L opens. The ring turns left and right. On the wheel the stick points at a partner, and {Y} turns to the partners of the next linked game.
+Lで開くもの。リングは左右に回ります。ホイールはスティックで仲間を指し、{Y}で次のリンクしたゲームの仲間に切り替えます。
+
+This game's ring
+このゲームのリング
+
+Paper Cut's wheel
+Paper Cutのホイール
+
+The launcher's screen, without closing Paper Cut (even if you skip the launcher at start).
+Paper Cutを閉じずにランチャー画面へ(起動時にランチャーを省く設定でも)。
+
+Encore's own options
+Encore独自のオプション
+
+What Paper Cut has no setting for: only this game has these.
+Paper Cutに設定がないもの。このゲームだけです。
+
+Every mode
+すべてのモード
+
+All modes that are shown, by their kinds. One begins as soon as the menu is closed.
+表示中の全モードを種類別に。メニューを閉じるとすぐ始まります。
+
+Not in a hardcore file.
+ハードコアではできません。
+
+The least the graphics card is asked for, for a device whose screen slows right down or that restarts while playing: no anti-aliasing, filters or effects, and the picture at 540 lines. Off gives your own settings back.
+画面がとても遅くなったり再起動したりする機器向けに、負担を最小に: アンチエイリアス、フィルター、効果なし、540ライン。オフで自分の設定に戻ります。
+
+Paper Cut Encore keeps everything in the folder data beside this file.
+Paper Cut Encoreはすべてをこのファイルの横のdataフォルダに保存します。
+
+The save couldn't be written. Is there room on the disk? Save again.
+セーブを書き込めませんでした。ディスクに空きはありますか？もう一度セーブしてください。
+
+For five minutes, another device on your network can fetch your saves: this game there with Receive saves, or any browser.
+5分間、同じネットワークの別のデバイスがセーブを取得できます: 本ゲームの「セーブを受け取る」か、ブラウザで。
+
+Fetches the saves that another device sends. Back in the game, you choose which of your files they replace.
+別のデバイスが送るセーブを受信します。ゲームに戻って、置き換えるファイルを選びます。
+
+Fetches from the address that was copied.
+コピーしたアドレスから受信します。
+
+Stop sending
+送信をやめる
+
+Receive
+受信
+
+Playing as Bowser
+クッパでプレイ中
+
+Picture size
+画面の解像度
+
+How sharp the picture of the world is. More lines are crisper and work the graphics card harder. More lines than the screen has make smoother edges (supersampling). 1440 lines and more are there from the next start on.
+世界の画面の鮮明さ。ライン数が多いほどくっきりし、グラフィックカードの負担が増えます。画面より多いと輪郭がなめらかに(スーパーサンプリング)。1440ライン以上は次の起動から。
+
+The game's (900 lines)
+ゲームのまま(900ライン)
+
+540 lines
+540ライン
+
+720 lines
+720ライン
+
+1080 lines
+1080ライン
+
+4K (2160 lines)
+4K (2160ライン)
+
+1440 lines
+1440ライン
+
+6K (3240 lines)
+6K (3240ライン)
+
+Side bar counters
+サイドバーのカウンター
+
+Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, Tattles and recipes too.
+画面の横に帯があると、見つけたほしのかけらとシャインを数えます。「ゲーム全体」はバッジ、ものしり、レシピも数えます。
+
+Tracker counts
+トラッカーの対象
+
+What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.
+ほしのかけらとシャインのトラッカーが数える対象。「ゲーム全体」はバッジとものしりも数えます。
+
+Whole game
+ゲーム全体
+
+Pictures a second
+毎秒のコマ数
+
+Smoother motion on faster screens: more pictures are drawn between the game's 30. They reach the screen a moment later, and the graphics card works harder. Not with Battery saver.
+速い画面でより滑らかに: ゲームの30コマの間にコマを追加します。表示が少し遅れ、グラフィックカードの負担が増えます。バッテリーセーバーとは併用不可。
+
+30 (the game's)
+30 (ゲームのまま)
+
+The display's
+画面に合わせる
+
+The names a music file can take. Put a file into this folder (WAV, OGG, OPUS, MP3 or FLAC) and it plays in place of\nthe track it is named after: BGM_FLD_Plain_S1.ogg, for example. The names behind a track work too.\nA file loops at its LOOPSTART and LOOPLENGTH tags, at those of a .loop file of the same name, or as a whole.\nSoundtrack "Yours and the game's, shuffled" also picks files with other names.\n\n
+音楽ファイルに使える名前です。このフォルダにファイル(WAV、OGG、OPUS、MP3、FLAC)を入れると、\n同じ名前の曲の代わりに流れます: 例 BGM_FLD_Plain_S1.ogg。曲の後ろの名前も使えます。\nファイルはLOOPSTARTとLOOPLENGTHタグ、同名の.loopファイルのタグ、または全体でループします。\nサントラ「自分とゲームの曲をシャッフル」では、ほかの名前のファイルも選ばれます。\n\n
+
+Turn on Atomic Dark Boo first.
+先にアトミックダークテレサをオンに。
+
+After the story, once the Atomic Boo is beaten.
+クリア後、アトミックテレサを倒してから。
+
+Stylish x%d
+アクロバット技 x%d
+
+Superguard x%d
+スーパーガード x%d
+
+Card duels aren't in this version yet.
+カード対戦はこの版にはまだありません。
+
+Too early
+はやすぎ
+
+Too late
+おそすぎ
+
+Mario can't go there now.
+今はそこへ行けません。
+
+Not yet: a match is booked. Go with the guard.
+まだです: 試合の予約があります。ガードと一緒に行こう。
+
+The game's (16:9)
+ゲームのまま(16:9)
+
+Paper Cut Encore could not start
+Paper Cut Encoreを起動できませんでした
+
+That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your own copy into a folder first, and choose that folder.
+これはゲームのパッケージです。Paper Cut Encoreはパッケージを開けません。先に自分のゲームのファイル（RomFS）をフォルダーに展開して、そのフォルダーを選んでください。
+
+The game isn't in that folder. Choose the folder you extracted from your own copy of the game: sound, ui, character and map are right inside it.
+そのフォルダーにゲームがありません。自分のゲームから展開したフォルダーを選んでください。sound、ui、character、mapがその直下にあるフォルダーです。
+
+This version of the game isn't supported. Paper Cut Encore needs version 1.0.0 or 1.0.1.
+このバージョンのゲームには対応していません。Paper Cut Encoreにはバージョン1.0.0か1.0.1が必要です。
+
+This device's graphics chip can't draw all of the game: characters and objects will be missing.
+この端末のグラフィックチップではゲームのすべてを描画できません。キャラクターや物が表示されません。

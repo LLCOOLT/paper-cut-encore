@@ -1,0 +1,2101 @@
+# What this game says in words of its own (words.inc): as in extern/paper_cut/assets/lang, the English text and its translation
+
+The game as it was released: every setting that changes play goes back to the game's own and is locked, with Text speed, Menu speed and Rewind. Turned off, your settings come back as they were. Races and leaderboards can require it.
+游戏发售时的样子：所有影响玩法的设置都恢复原样并锁定，包括文字速度、菜单速度和倒带。关闭后，你的设置会恢复。竞速和排行榜可能要求开启。
+
+The game as it was released. Every extra off.
+游戏发售时的样子。所有附加内容关闭。
+
+Easier fights and every helper.
+战斗更简单，开启所有辅助。
+
+Easy battles and every helper: fast travel, a bigger bag, revives and retries.
+简单的战斗和所有辅助：快速旅行、更大的背包、复活和重试。
+
+Fast travel, a walking boost, shortcut pipes and storage at every Save Block.
+快速旅行、快步走、捷径水管，每个存档方块都能存取物品。
+
+Mods made for the Switch game work: a folder or an archive with a romfs folder in it. Its texts, rooms, pictures, models and sounds play; changes to the program (exefs) don't.
+可以使用为Switch版制作的模组：含有romfs文件夹的文件夹或压缩包。文字、房间、图片、模型和声音有效，程序改动(exefs)无效。
+
+Also a .7z or .rar of a mod.
+模组的.7z或.rar也可以。
+
+a mod of game files
+游戏文件模组
+
+Hold {Z} in the field (or the Item wheel key in Bindings) for a ring of your items: point at one and let go, or click or tap it.
+在场景中按住{Z}（或按键设置里的道具轮盘键）显示道具环：指向一个后松开，或点击、点按它。
+
+Hold {Z} in the field for the item wheel: point at an item and let go.
+在场景中按住{Z}打开道具轮盘：指向道具后松开。
+
+Everything on one half of the controller. Left hand: the stick moves, the D-pad is {A}, {B}, {X} and {Y}, the bumper {L}, the trigger {ZR}, the stick pressed in {Z}, Back {START}. Right hand: the right stick moves, the face buttons are as they are, bumper, trigger and stick press as on the left. {R}, {MINUS} and the D-pad's shortcuts have no button: they are in the menu. Change any button afterwards under Bindings; Reset all there undoes it.
+只用手柄的一半操作。左手：摇杆移动，十字键为{A}、{B}、{X}、{Y}，LB为{L}，LT为{ZR}，按下摇杆为{Z}，Back为{START}。右手：右摇杆移动，四个按键不变，其余与左手相同。{R}、{MINUS}和十字键的快捷功能没有按键，可在菜单中使用。之后可在按键设置中更改，全部重置可撤销。
+
+The D-pad is {A}{B}{X}{Y}, LB {L}, LT {ZR}, LS {Z}.
+十字键：{A}{B}{X}{Y}，LB {L}，LT {ZR}，LS {Z}。
+
+The right stick moves; RB is {L}, RT {ZR}, RS {Z}.
+右摇杆移动；RB {L}，RT {ZR}，RS {Z}。
+
+the bottom face button
+下方按键
+
+the right shoulder button
+右肩键
+
+the left trigger
+左扳机
+
+the right trigger
+右扳机
+
+Triggers click at a point
+扳机在某点触发
+
+Starts the game without the launcher. It still shows after a crash or when you go Back to the launcher.
+不经启动器直接开始游戏。崩溃后或选择返回启动器时仍会显示。
+
+Starts the game without the launcher.
+不经启动器直接开始游戏。
+
+Opens the folder with your saves and settings.txt.
+打开存档和settings.txt所在的文件夹。
+
+Skip this screen next time. To see it again: Settings > General in the game.
+下次跳过此画面。再次显示：游戏内 设置 > 常规。
+
+Skip this next time
+下次跳过
+
+File %d has changed since you left off here. Continue goes back to where you left off, and your next save then replaces the changed file.
+文件%d在你离开后有变化。继续会回到离开的地方，下次存档会覆盖已变化的文件。
+
+How high level-ups can raise Mario's HP, FP and BP; with Enemies match your level on, enemies grow to match. Changes saves.
+升级时马力欧HP、FP、BP的上限；开启敌人随等级变化时，敌人也会变强。会改变存档。
+
+
+
+
+Mario carries up to 9,999 coins (a fourth digit on the screen), and a battle with Money Money pays up to 99.
+马力欧最多可携带9,999金币（屏幕上多一位数），装备 Money Money 的战斗最多得到99金币。
+
+After chapter 3, the Glitz Pit's guards let the champion into every room but the ring: every locker room, the champion's room and the office.
+第3章之后，斗技场的守卫让冠军进入擂台以外的所有房间：每间更衣室、冠军室和办公室。
+
+After the ending, Toadsworth no longer stands in Rogueport's inn. Off, he stays there.
+结局后，奇诺老爹不再待在旅馆。关闭时他会留在那里。
+
+Back in an area, its music picks up where it left off instead of starting over.
+回到一个区域时，它的音乐从停下的地方接着放，而不是从头开始。
+
+HP and FP at the left edge; Star Power, Star Points and coins at the right, in the field and in battle. Off: the 16:9 middle.
+HP 和 FP 在左边缘； Star Power、Star Points 和金币在右边，场景和战斗中都是。关：16:9 居中。
+
+Wider shows more of the sides of each scene; the game was built for 16:9, so rooms and scenes can end before the screen's edges.
+更宽可以看到更多两侧；游戏为16:9制作，房间和场景可能在屏幕边缘前结束。
+
+The status bar, message windows and battle menus, larger or smaller than the game's. The status bar grows only while it fits the screen's width. The menu keeps its size.
+状态栏、对话框和战斗菜单的大小。状态栏只会放大到屏幕宽度容得下为止。菜单大小不变。
+
+Your games don't match.
+你们的游戏不一致。
+
+Can't join: that room's game differs from yours (version, mods). Yours: %s
+无法加入：该房间的游戏与你的不同（版本、模组）。你的：%s
+
+Different game version (yours %s, your friend's %s): both need the same one.
+游戏版本不同（你%s，朋友%s）：需要相同版本。
+
+A text pack changes the game's own messages (dialogue, names, items, menus) in any language: a mod with a messages folder. This writes every message of your game into the mods folder as a pack's starting point.
+文本包可以更改游戏的文字（对话、名称、道具、菜单），支持任何语言：即含有messages文件夹的模组。这会把你游戏的全部文字写入模组文件夹，作为起点。
+
+Start the game to write the template: it reads the game's messages.
+启动游戏以写出模板：它会读取文字。
+
+Every message of your game, into the mods folder (text-pack-template), off until you turn it on.
+把游戏的全部文字写入模组文件夹（text-pack-template），开启前不生效。
+
+The game's message files couldn't be read.
+无法读取文字文件。
+
+The launcher's stage builds like a pop-up book as it opens: the curtains part, the title unfolds and Mario and his partners spring up (once the game has run). Any button skips it.
+启动器的舞台像立体书一样展开：幕布拉开，标题展开，马力欧和伙伴们跃起（游戏运行过一次后）。按任意键跳过。
+
+Where the picture has bars, a paper theatre's curtains and footlights stand in them instead of black. Made from the game's own stage curtain.
+画面有黑边的地方，用纸剧场的幕布和脚灯代替黑色。取自游戏自己的舞台幕布。
+
+Starts the game again; quick resume brings you back here.
+重新启动游戏；快速继续会带你回到这里。
+
+This is read as the game starts.
+在游戏启动时读取。
+
+The area's name each time you walk into one, not only the first: the big banner, or a small sign at the edge.
+每次进入区域都显示名称，不只第一次：大横幅或边缘的小牌子。
+
+The area's name on every area entry.
+每次进入区域都显示名称。
+
+Item and badge descriptions gain their numbers: damage, targets, turns, Attack +1 and whether it stacks. In menus, shops and battle, with Balanced badges as it is set.
+道具和徽章说明显示数值：伤害、目标、回合、攻击+1、能否叠加。菜单、商店和战斗中都有，按平衡徽章的设置。
+
+Mario dashes forward spinning, with the Spin Dash key or button in Bindings. With your Paper Mario ROM linked and its sounds on, it's Paper Mario's spin; with Paper Mario 64 badges on, Rowf sells badges that improve it.
+马力欧旋转着向前冲（按键设置中的旋转冲刺）。连接你的纸片马力欧ROM并开启其声音后，就是那款的旋转；开启纸片马力欧64徽章后，还会出售强化徽章。
+
+Which tracks the Jukebox lists: those heard on this file; also a chapter's once it's done and all its Shine Sprites are found; or every track.
+点唱机的曲目：本存档听过的；以及已完成并找齐太阳之子的章节的；或全部。
+
+Choose Paper Mario 64's or Super Paper Mario's soundtrack above first: its places are listed here.
+请先在上方选择纸片马力欧64或超级纸片马力欧的配乐：其地点会列在这里。
+
+Choose Paper Mario 64's or Super Paper Mario's soundtrack first.
+请先选择纸片马力欧64或超级纸片马力欧的配乐。
+
+Places' music lists the places of Paper Mario 64's or Super Paper Mario's soundtrack, whichever is chosen above.
+地点音乐列出上方所选配乐的地点：纸片马力欧64或超级纸片马力欧。
+
+The music of the usual battles here, from the game's own battle tracks. A pick here stays when the music is shuffled.
+这里普通战斗的音乐，选自游戏自己的战斗曲。打乱音乐时仍保留所选。
+
+R-stick
+R 摇杆
+
+R-stick up
+R摇杆上
+
+R-stick down
+R摇杆下
+
+R-stick left
+R摇杆左
+
+R-stick right
+R摇杆右
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it.
+你的音乐：音乐文件夹中的文件会替换同名的曲目。打乱：每个房间的音乐换成游戏中的另一首，场景音乐换场景音乐，战斗音乐换战斗音乐；过场、短曲和号角保持不变。选你的音乐时，文件夹中的文件也会加入。Paper Mario64的：关联 Paper Mario ROM 后（游戏与模组），每个地点和战斗都会播放一首合适的 Paper Mario 曲目，可以是所有区域，也可以是约一半区域。Super Paper Mario的：关联你自己的光盘后（游戏与模组 > Super Paper Mario）。只有你能听到。
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Only you hear it.
+你的音乐：音乐文件夹中的文件会替换同名的曲目。打乱：每个房间的音乐换成游戏中的另一首，场景音乐换场景音乐，战斗音乐换战斗音乐；过场、短曲和号角保持不变。选你的音乐时，文件夹中的文件也会加入。Paper Mario64的：关联 Paper Mario ROM 后（游戏与模组），每个地点和战斗都会播放一首合适的 Paper Mario 曲目，可以是所有区域，也可以是约一半区域。只有你能听到。
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it. Color Splash's, The Origami King's or Sticker Star's: Other soundtracks, below.
+你的音乐：音乐文件夹中的文件会替换同名的曲目。打乱：每个房间的音乐换成游戏中的另一首，场景音乐换场景音乐，战斗音乐换战斗音乐；过场、短曲和号角保持不变。选你的音乐时，文件夹中的文件也会加入。Paper Mario64的：关联 Paper Mario ROM 后（游戏与模组），每个地点和战斗都会播放一首合适的 Paper Mario 曲目，可以是所有区域，也可以是约一半区域。Super Paper Mario的：关联你自己的光盘后（游戏与模组 > Super Paper Mario）。只有你能听到。Color Splash、The Origami King 或 Sticker Star 的：下方的其他原声。
+
+With Paper Mario 64's or Super Paper Mario's soundtrack chosen: each place and the track it plays, any one changed to another of its tracks or the game's own, and shared as a code.
+选用纸片马力欧64或超级纸片马力欧的配乐时：每个地点的曲子都可换成其他曲子或游戏原曲，并可用代码分享。
+
+GameCube: 10, 20 with the Strange Sack
+GameCube：10，有 Strange Sack 时20
+
+Normal: 15, 20 with the Strange Sack
+普通：15，有 Strange Sack 时20
+
+Game rules
+游戏规则
+
+The world flipped left to right, with the stick turned around to match while Mario walks. Menus and messages stay readable.
+世界左右翻转，马力欧行走时摇杆也相应反转。菜单和消息保持可读。
+
+The game held where it is, the camera all the way round Mario, up and down, in and out, the HUD hidden or not, a filter, a frame and depth of field, and a picture taken. {PHOTO}; then the sticks move the camera, {OK:Return} takes the picture, {CLEAR:1} changes the filter, {LB:2} the depth of field, {RB:3} the frame, {NORTH:H} hides the HUD, {BACK:Escape} goes back. The pictures go to the photos folder; the Journal's Photos show them.
+游戏定格在当前位置，镜头可绕马力欧一圈、上下移动、拉近拉远，可隐藏或显示 HUD，加上滤镜、边框和景深，然后拍下照片。{PHOTO}；之后用摇杆移动镜头，{OK:Return} 拍照，{CLEAR:1} 切换滤镜，{LB:2} 调整景深，{RB:3} 切换边框，{NORTH:H} 隐藏 HUD，{BACK:Escape} 返回。照片保存在photos文件夹；旅行记录的「照片」可以查看。
+
+No mods yet. A mod is a folder or a .zip file with a romfs folder; Add a mod or drop one here.
+还没有模组。模组是含有romfs文件夹的文件夹或.zip；请添加或拖到这里。
+
+On the moon, blast all eleven rocks round its craters with Bobbery.
+在月球上，用 Bobbery 炸掉陨石坑周围的全部十一块岩石。
+
+On the Journal's map, {R} or its key takes Mario straight to Rogueport's plaza, when fast travel could.
+在旅行记录的地图上，按 {R} 或点它的按键，只要能快速移动，马力欧就会直接回到恶棍镇的广场。
+
+Places with no name banner of their own get one the first time you walk in: Rogueport Underground, the Pit of 100 Trials, the Excess Express, Flurrie's House and more.
+没有地名横幅的地方，在你第一次进入时也会显示：下水道、100层地下城、豪华高速列车、Flurrie 的家等。
+
+Moon
+月球
+
+Party games, battles, runs, the story's extras and the daily ones: every mode, each on its own page.
+派对游戏、战斗、闯关、故事附加内容和每日内容：每个模式都有自己的页面。
+
+Only what you ticked is added to the world. Modes and Multiplayer: in the Start menu's Settings.
+只有你勾选的内容会加入世界。模式和多人：在开始菜单的设置里。
+
+Only what you ticked is added to the world. Modes: in the Start menu's Settings.
+只有你勾选的内容会加入世界。模式：在开始菜单的设置里。
+
+Only what you ticked is added. Multiplayer: in the Start menu's Settings.
+只会加入你勾选的内容。多人：在开始菜单的设置里。
+
+Only what you ticked is added.
+只会加入你勾选的内容。
+
+Nothing is added: Rogueport is as it was.
+什么都不加：恶棍镇和原来一样。
+
+Quit Paper Cut Encore?
+要退出 Paper Cut Encore 吗？
+
+Paper Cut Encore closes. Your settings are kept.
+Paper Cut Encore 将关闭。你的设置会保留。
+
+Not a reset: the Japanese release's content, on or off together: the screen flashes (warning: rapid flashing light), the 1000 X-Nauts, the bad ending and the Trial Stew. Each one is also below, to change on its own.
+不是重置：日版的内容，一起开或关：画面闪光（警告：快速闪烁的光）、1000名 X-Naut、坏结局和 Trial Stew。每一项也在下方，可单独更改。
+
+Your game
+你的游戏
+
+the Nintendo Switch remake
+Nintendo Switch 重制版
+
+The GameCube game
+GameCube 原版
+
+A file...
+文件...
+
+Missing folder
+文件夹不存在
+
+None yet. Add the folder that you extracted from your own copy of the game.
+还没有。请添加从你自己的游戏中提取的文件夹。
+
+Add the folder of your copy of the game to play.
+添加你的游戏文件夹即可开始游玩。
+
+Or drop the game's folder on this window.
+或者把游戏文件夹拖到此窗口。
+
+Close the menu: it begins as soon as Mario can walk.
+关闭菜单：马力欧能走动时就会开始。
+
+In Riverside Station, blow all the posters off the walls with Flurrie's gust, layer by layer.
+在河畔车站，用 Flurrie 的狂风把墙上的海报一层一层全部吹掉。
+
+In Petal Meadows, find the three Star Pieces and the pipe hidden there with Ms. Mowz.
+在朵拉朵拉平原，和 Ms. Mowz 一起找出藏在那里的三个 Star Pieces 和水管。
+
+Smooths jagged edges in the finished picture; costs a little graphics card time.
+使最终画面中的锯齿边缘变得平滑;会占用少量显卡时间。
+
+Saved to Pictures/Paper Cut Encore and to the Journal's Photos book. {SCREENSHOT} takes one from anywhere.
+已保存到“图片/Paper Cut Encore”和日志的相册中。{SCREENSHOT}可随时拍照。
+
+Needs a display with HDR turned on (on Windows: Settings, System, Display, Use HDR) and a graphics driver that offers it to this game.
+需要已开启HDR的显示器(Windows:设置、系统、屏幕、使用HDR)以及向本游戏提供HDR的显卡驱动程序。
+
+Not available here: needs a display with HDR turned on and a graphics driver that offers it to this game.
+此处不可用:需要已开启HDR的显示器以及向本游戏提供HDR的显卡驱动程序。
+
+This save is in use by another program. It loads once it is free.
+其他程序正在使用此存档：一旦空闲就会载入。
+
+The game's own names: those Paper Cut knows, and all others that this file has set.
+游戏自身的名称：Paper Cut 已知的，以及此存档设置过的所有其他名称。
+
+How large the picture's window is; left and right change it. You can also drag its edges.
+画面窗口的大小;用左右键更改。也可以拖动窗口边缘。
+
+%s (%d coins)
+%s（%d金币）
+
+A race is on: hold L and R to stop it.
+正在比赛：按住L和R可停止。
+
+A thing for another world
+属于另一个世界的物品
+
+After a turn of Stylish moves, Superguards or a big finish, Replay shows its last seconds again; Save keeps them here until the game closes.
+在使出华丽动作、超级防御或漂亮收尾的回合之后，“重放”会再次显示最后几秒；“保存”会把它们留在这里，直到游戏关闭。
+
+Battle Trunk Pack
+Battle Trunk包
+
+Courage Shell Pack
+Courage Shell包
+
+Egg
+蛋
+
+Every room of the world: pick an area, then a room, then a way in.
+世界中的每个房间：先选区域，再选房间，再选入口。
+
+Exhibit
+展品
+
+Exhibits
+展品
+
+Guest
+客人
+
+It begins once this page is closed. Hold L and press + to stop and save it.
+关闭此页后开始。按住L再按+可停止并保存。
+
+Its character is there from the next start.
+角色将在下次启动时出现。
+
+Its code part is left out: it changes the console's program, which can't work here.
+代码部分已略去：它修改的是主机上的程序，在这里无法使用。
+
+Joy-Con colours
+Joy-Con颜色
+
+Key
+按键
+
+Linking the game
+正在关联游戏
+
+Loose pictures
+单独的图片
+
+Mario is there already.
+马力欧已经在那里了。
+
+None is left to be found.
+没有剩下可找的了。
+
+Notes in this room
+这个房间里的留言
+
+Older saves
+较早的存档
+
+One-handed
+单手
+
+Our fortress|Bowser's Castle|Not now
+我们的要塞|酷霸王城|现在不去
+
+Paper Cut Encore is under the MIT licence. It has parts of other people's work in it:
+Paper Cut Encore采用MIT许可证，其中包含他人作品的部分内容：
+
+Paper Cut's own
+Paper Cut自有
+
+Paper Cut's settings page, at this place.
+Paper Cut的设置页面，直接到此处。
+
+Pin
+固定
+
+Players 2 to 4 pick theirs here while they play.
+玩家2至4在游玩时于此选择自己的。
+
+Pose
+姿势
+
+Previous
+上一个
+
+Put the card or the drive back, then try again with OK. Cancel quits; what wasn't saved is lost.
+请把存储卡或硬盘接回，再按“确定”重试。“取消”会退出；未保存的内容将丢失。
+
+Record a way of your own, then race it: its Mario runs beside you in the same rooms. Each room is a split: how far ahead or behind the ghost you are there. A faster run takes the ghost's place.
+先录下自己的路线，再与它比赛：录像里的马力欧会在同样的房间里跑在你身边。每个房间都会计一次分段，显示你领先或落后幽灵多少。跑得更快时，新记录会取代幽灵。
+
+Swap sticks
+交换摇杆
+
+Thanks! Anything else?
+谢谢！还要别的吗？
+
+The app closes now. Open it again: it begins with the launcher.
+应用即将关闭。重新打开后会从启动器开始。
+
+The file can't be read, or it is too large.
+文件无法读取，或者太大。
+
+The game's files can't be read any more:
+无法再读取游戏文件：
+
+The graphics card stopped twice in a few minutes.
+显卡在几分钟内停止了两次。
+
+The graphics card stopped, so Paper Cut has to close. Open it again to go on.
+显卡已停止，Paper Cut必须关闭。重新打开即可继续。
+
+The key fits, but this door isn't meant to open yet. Win more matches first!
+钥匙合适，但这扇门现在还不该打开。先多赢几场比赛吧！
+
+The lid won't budge. Maybe it will open once things around here have settled down.
+盖子纹丝不动。也许等这里平静下来就能打开了。
+
+The list opens once this page is closed.
+关闭此页后会打开列表。
+
+The replay can't be played here.
+无法在此播放回放。
+
+The way in that Mario arrives by.
+马力欧到达时所走的入口。
+
+Their full texts are in THIRD_PARTY.txt beside the program.
+完整文本见程序旁的THIRD_PARTY.txt。
+
+This picture can't be read.
+无法读取这张图片。
+
+Using the host's settings
+正在使用房主的设置
+
+Where you were is kept.
+你所在的位置已保留。
+
+You have a bad feeling about this... Something you'll need after this fight isn't with you yet!
+你有种不祥的预感……这场战斗之后需要的东西，你还没有带上！
+
+You play in the host's game now.
+你现在正在房主的游戏中游玩。
+
+not read
+未读取
+
+not written
+未写入
+
+Your friend scans it with their phone, and Paper Cut Encore opens on this room.
+好友用手机扫描后，Paper Cut Encore 会打开这个房间。
+
+Lists the rooms you host on other Paper Cut Encore games on your home network, to join without a code. Only your network hears it, never the internet.
+将你创建的房间列在你家庭网络中其他 Paper Cut Encore 游戏上，无需代码即可加入。只有你的网络能收到，绝不会发到互联网。
+
+Your friend has a newer Paper Cut Encore.
+你朋友的 Paper Cut Encore 版本更新。
+
+Your friend has an older Paper Cut Encore.
+你朋友的 Paper Cut Encore 版本更旧。
+
+Online play goes through Paper Cut Encore's relay or a faster route, both on Cloudflare. A room's play is sealed. Neither can read it, unless you list the room: then the relay knows its code. Your internet address is kept only as a salted hash, for limits. Your name shows with listed rooms, board times, bingo and hubs; board times can't be removed. Paper notes have no time limit (you can take yours back), echoes show for 14 days, and letters go once collected or after 7 days. In a room, other players see your internet address only if you both allow Direct connection. Play by address always shows it. Nothing is sold or shared.
+联机游戏经过 Paper Cut Encore 的中继服务器或更快的线路，两者都在 Cloudflare 上。房间内的游戏是密封的。两者都无法读取，除非你公开房间：那时中继服务器就知道房间代码。你的网络地址只以加盐哈希保存，用于次数限制。你的名字会显示在公开的房间、排行榜成绩、宾果和聚集地大厅中；排行榜成绩无法删除。纸片留言没有时间限制（你可以收回自己的），纸片回响显示 14 天，信件在领取后或 7 天后删除。在房间中，只有双方都允许直接连接时，其他玩家才能看到你的互联网地址。通过地址连接则始终会显示它。不出售也不分享任何信息。
+
+Copied: send the link, and a click on it opens Paper Cut Encore on this room.
+已复制：发送链接，对方点击即可打开 Paper Cut Encore 并进入这个房间。
+
+That isn't Paper Cut Encore's relay.
+那不是 Paper Cut Encore 的中继服务器。
+
+The relay sent something that isn't Paper Cut Encore's.
+中继服务器发来了不属于 Paper Cut Encore 的数据。
+
+Another version of Paper Cut Encore or of the game: it can't be joined from here.
+不同版本的 Paper Cut Encore 或游戏：无法从这里加入。
+
+That's %s, from Paper Mario.\n\nMax HP is %d.
+这是来自《纸片马力欧》的%s。\n\n最大HP为%d。
+
+Luigi's friends are waiting in Rogueport.
+路易吉的朋友们正在恶棍镇等着。
+
+Talk to them to bring them along.
+和他们交谈就能带上他们。
+
+The host started a battle puzzle: you solve it together.
+房主开始了战斗谜题：大家一起解开它。
+
+The file picker didn't open (%s). Put the game's folder in this folder, then press Add again: %s
+文件选择器打不开（%s）。请把游戏文件夹放进此文件夹，再按一次添加：%s
+
+Original look and HD
+原版外观与高清
+
+Hold {B} with the Super Hammer, {A} for a Spring Jump or {ZR} in Paper Mode with Tube Mode, and let go of the stick: after a second it spins for you. {SPIN} spins it while held.
+用回转锤子时按住 {B}、折纸跳跃按住 {A}，或卷筒模式的纸片模式按住 {ZR}，然后松开摇杆：一秒后自动帮你转。按住 {SPIN} 也会转。
+
+Paper Cut's own world
+Paper Cut 自有世界
+
+Slots of the game "Paper Cut" play here: achievements and Paper Cut's own places. The game's own places need the open world, which this game hasn't got.
+游戏 "Paper Cut" 的栏位在此游玩：成就和 Paper Cut 自有地点。游戏原有地点需要开放世界，本作没有。
+
+%s: no room for %d. Remove some of yours, and they join at the next start.
+%s：放不下%d个。删掉一些你自己的，下次启动时加入。
+
+What's new in Paper Cut Encore %s
+Paper Cut Encore %s 的新内容
+
+Pick WAV, OGG, OPUS, MP3 or FLAC files to copy into the music folder.
+选择要复制到 music 文件夹的 WAV、OGG、OPUS、MP3 或 FLAC 文件。
+
+The game's own enemy and boss models, turning round, chapter by chapter, on the Start menu's Settings tab (Modes, Story, Trophy room). A chapter opens once its story is done and half the Star Pieces of its areas are found. Your own pictures are in the Journal's Photos book.
+游戏中敌人和头目的模型按关卡轮流展示，位于 START 菜单的设置页（模式、剧情、奖杯室）。关卡剧情完成且该区域星星碎片找到一半后开放。你拍的照片在旅行记录的照片册里。
+
+Everyone speaks with the message window's plain blip, as in the original, and not with a voice of their own.
+所有人都用原版那种对话框的简单提示音说话，没有各自的声音。
+
+Vivian's lines as in this game
+本作版本的薇薇安台词
+
+The lines about Vivian as this game wrote them, which present her as a trans woman, as the Japanese original does: the first meeting with the Three Shadows, Goombella's Tattle, the Tattle Log, the party menu, Twilight Town and the epilogue. Off: as the GameCube game has them in your language, from your linked disc of it.
+本作撰写的关于薇薇安的台词，和日文原版一样把她描写为跨性别女性：与影子三人组初次相遇、克栗斯汀的百科知识、百科知识一览、同伴菜单、阴暗村和尾声。关闭：使用关联光盘中 GameCube 版的你的语言台词。
+
+Corrects a slip in the English of your linked Paper Mario 64: Bow's home in Forever Forest is a mansion, not a castle.
+修正所关联 Paper Mario 64 英文版的一处笔误：羞羞在永恒森林的家是宅邸，不是城堡。
+
+AltStore and SideStore update Paper Cut Encore from its source: add it once.
+AltStore 和 SideStore 通过源更新 Paper Cut Encore：添加一次即可。
+
+Updated to Paper Cut Encore %s.
+已更新到 Paper Cut Encore %s。
+
+Paper Cut Encore %s is out
+Paper Cut Encore %s 已发布
+
+At start, checks online whether a newer Paper Cut Encore is out.
+启动时联网检查是否有新版 Paper Cut Encore。
+
+Arrow up
+上方向键
+
+Arrow down
+下方向键
+
+Arrow left
+左方向键
+
+Arrow right
+右方向键
+
+Right Ctrl
+右 Ctrl
+
+Page up
+Page Up
+
+Page down
+Page Down
+
+Left stick pressed in
+按下左摇杆
+
+Right stick pressed in
+按下右摇杆
+
+Start (Options)
+Start（Options）
+
+Back (Create)
+Back（Create）
+
+Number pad 
+数字键盘 
+
+Leave the room first.
+请先离开房间。
+
+{A}: raise the curtain. {X}: the kit. {Y}: the next chapter. {B}: back.
+{A}：拉开幕布。{X}：配装。{Y}：下一章节。{B}：返回。
+
+Lua can't be started
+无法启动 Lua
+
+Turn on Party modes from Lua mods first.
+请先开启 Lua 模组的派对模式。
+
+Host a room first.
+请先创建房间。
+
+Another one is running.
+另一个正在运行。
+
+It needs more players in the room.
+房间里需要更多玩家。
+
+Mod party modes
+模组派对模式
+
+Only the host can stop it.
+只有房主能停止。
+
+None of your mods has one.
+你的模组都没有这个。
+
+Bowser's minions: {L} or {R} picks another.
+酷霸王的手下：{L}或{R}换另一个。
+
+Hologram Peach
+全息碧姬
+
+Player 2 joined: their stick walks a hologram Peach.
+玩家2加入：用摇杆操控全息碧姬行走。
+
+Player 2 joined: their stick walks one of Bowser's minions.
+玩家2加入：用摇杆操控酷霸王的手下行走。
+
+Builds up attack power. With several badges, more than Charge.
+积蓄攻击力。佩戴多个时比蓄力更强。
+
+Content the game still has but never uses, put back: cut badges sold for coins in Rogueport's plaza, Boggly Woods' other enemies and three battles nothing starts. Each has a page in the Director's Cut journal below. Its enemies and battles from the next room.
+复原游戏中仍在却从未使用的内容：恶棍镇广场用金币出售的废弃徽章、神秘森林的另一组敌人，以及三场从不触发的战斗。下面导演剪辑版日志中各有一页。敌人和战斗从下个房间起出现。
+
+Wear this to use Super Charge. The first badge builds up as much as Charge, each further one twice as much. A move cut from the original game.
+佩戴后可使用超级蓄力。第一个徽章的蓄力与蓄力相同，之后每个是两倍。原版删掉的招式。
+
+Wear this to let your partner use Super Charge, which builds up more than Charge once several are worn. A move cut from the original game.
+佩戴后同伴可使用超级蓄力，佩戴多个时比蓄力更强。原版删掉的招式。
+
+Boggly Woods has a second set of enemy groups in its data, chosen by a flag nothing in the game ever sets. With Director's Cut its field enemies draw from that set.
+神秘森林的数据里有第二套敌人组合，由游戏从不设置的标记选择。开启导演剪辑版后，场上敌人从中抽取。
+
+Three lost battles
+三场失落的战斗
+
+The Rogueport sewers, Pirate's Grotto and the X-Naut Fortress each have a battle in their data that no enemy leads to: three Spanias, a Bill Blaster with a Bulky Bob-omb, and four X-Nauts with a scientist. With Director's Cut an enemy of the same area sometimes does.
+恶棍镇下水道、海盗洞窟和Ｘ军团根据地的数据中各有一场没有敌人通向的战斗：三只板喵、炮弹刺客大炮与重型炸弹兵、四名军团成员与科学家。开启导演剪辑版后，同区域的敌人偶尔会引出。
+
+{A} is Mario's, {B} Luigi's: press as he lands, or let go at the mark!
+{A}归马力欧，{B}归路易吉：落下时按，或在标记处松开！
+
+Press {A} as your brother lands, or let go at the meter's mark!
+兄弟落下时按 {A}，或在计量条标记处松开！
+
+A fire attack
+火焰攻击
+
+An ice attack
+冰冻攻击
+
+An explosion
+爆炸
+
+An electric attack
+电击
+
+A spell
+魔法
+
+An attack
+攻击
+
+Can't be guarded
+无法格挡
+
+Guard only: no Superguard
+只能格挡：不能超级格挡
+
+Superguard: hits it back
+超级格挡：反击回去
+
+Superguard: blocks it
+超级格挡：挡下
+
+Here you go! You're wearing the title %s now.
+给你！你现在戴着%s的称号了。
+
+Here you go! %s is in your bag.
+给你！%s已放进包里。
+
+There's nothing at the counter for you right now. Come back with more tickets!
+现在柜台没有你的东西。攒些门票再来吧！
+
+Here's what's at the counter today.
+今天柜台有这些。
+
+Enjoy the show!
+请欣赏演出！
+
+No save of the game in that file.
+该文件中没有本游戏的存档。
+
+That save's room isn't in this game.
+该存档所在的房间本游戏没有。
+
+That save couldn't be loaded here.
+该存档无法在此读取。
+
+Linked: 
+已关联： 
+
+File or folder not found — choose it again or unlink.
+找不到文件或文件夹——请重新选择或取消关联。
+
+Pick your own disc image of the GameCube game (.iso or .gcm), or the folder with its files, to hear its music and its sounds, to read its texts, and to have its look over this game's, each with a switch of its own in the settings.
+选择你自己的 GameCube 版光盘镜像（.iso 或 .gcm）或其文件夹，即可听音乐和音效、读取文本、把它的外观套到本作上，设置中各有开关。
+
+Color Splash Soundtrack
+色彩喷绘配乐
+
+Folder not found — choose it again or unlink.
+找不到文件夹——请重新选择或取消关联。
+
+Pick a folder of audio files extracted from your own copy of Paper Mario: Color Splash.
+选择从你自己的 Paper Mario: Color Splash 中提取的音频文件夹。
+
+The Origami King Soundtrack
+折纸国王配乐
+
+Pick a folder of audio files extracted from your own copy of Paper Mario: The Origami King.
+选择从你自己的 Paper Mario: The Origami King 中提取的音频文件夹。
+
+No supported audio files (.mp3, .flac, .wav, .m4a, .ogg, .opus, .bfstm, .bcstm, .brstm, .dsp, .stm) found in that folder.
+该文件夹中没有支持的音频文件（.mp3、.flac、.wav、.m4a、.ogg、.opus、.bfstm、.bcstm、.brstm、.dsp、.stm）。
+
+Unknown game id.
+未知的游戏 ID。
+
+Signature cards
+招牌卡
+
+It holds more than a mod can.
+它的内容超出模组能容纳的量。
+
+There isn't enough room for it.
+空间不足。
+
+There is no mod for this game in it.
+里面没有本游戏的模组。
+
+It holds several mods: add it on the Mods page, which takes each of them.
+里面有多个模组：请在模组页面添加，会逐个收下。
+
+Paper Cut Encore mods:
+Paper Cut Encore 模组：
+
+Paper notes are off
+纸片留言已关闭
+
+Switch them on in the row above.
+在上面一行开启。
+
+Left and right choose the phrase.
+左右选择短语。
+
+It is left where Mario stands: three of yours a room, ten a day in an area.
+留在马力欧站的位置：每个房间三条，每个区域每天十条。
+
+Left and right choose the word.
+左右选择词语。
+
+The other game isn't this version's online play: both need the same version.
+对方游戏的联机版本不同：双方需要同一版本。
+
+Your friend has a newer Paper Cut Encore: update this one.
+好友的 Paper Cut Encore 更新：请更新本机。
+
+Your friend has an older Paper Cut Encore: they have to update.
+好友的 Paper Cut Encore 较旧：需要对方更新。
+
+The relay isn't answering right now: try again later.
+中继服务器暂时没有响应：请稍后再试。
+
+ABC / abc
+拼音 / abc
+
+Paper Cut Encore
+Paper Cut Encore
+
+This key can't be one of the game's.
+这个按键不能用作游戏按键。
+
+One button, or two that aren't triggers.
+一个按钮，或两个非扳机按钮。
+
+Choose, then press the key or button. Right-click or Delete: none.
+选择后按下按键或按钮。右键或 Delete：无。
+
+A key or button that also plays the game does nothing here: hold two buttons, or take a free one.
+同时用于游玩的按键在这里无效：请同时按两个按钮，或用空闲的。
+
+Copies all your saves and what is kept beside them into a dated folder, and puts one of those copies back.
+把全部存档和附带内容复制到带日期的文件夹，并可还原其中一份。
+
+Takes a save of the GameCube game, of Paper Cut, or of this game on a console or in an emulator. What it replaces is backed up first.
+读取 GameCube 版、Paper Cut，或本作在主机或模拟器上的存档。被替换的内容会先备份。
+
+Copies your saves into a folder, for this game on a console or in an emulator, or carries the file you are playing over into a save of the GameCube game (Paper Cut's, or one from an emulator).
+把存档复制到文件夹供主机或模拟器上的本作使用，或把正在玩的存档转为 GameCube 版存档（Paper Cut 或模拟器的）。
+
+Brings the settings, the saves and what is kept with them from the save folder of another copy of Paper Cut Encore. The older folder stays as it is.
+从另一份 Paper Cut Encore 的存档文件夹带入设置、存档和附带内容。旧文件夹保持原样。
+
+The files kept beside the four of the title screen: play one again, name it or delete it.
+标题画面四个以外保留的存档：可重玩、命名或删除。
+
+It begins on the title screen, once the menu is closed.
+关闭菜单后在标题画面开始。
+
+Test controller
+测试手柄
+
+Test controller without a number
+测试无编号手柄
+
+A friend's code, pasted or typed, in this loadout's place.
+好友的代码，粘贴或输入到这个配装位置。
+
+The graphics card stopped, so Paper Cut Encore has to close. Open it again to go on.
+显卡停止工作，Paper Cut Encore 必须关闭。请重新打开继续。
+
+Couldn't install %s: %s
+无法安装%s：%s
+
+Updated %s from %s to %s.
+已将%s从%s更新到%s。
+
+Updated %s.
+已更新%s。
+
+Put %s into the textures folder.
+已将%s放入 textures 文件夹。
+
+%s only changes the console's program. Such mods can't work here.
+%s只改动主机程序，这类模组在此无法使用。
+
+%s is for the GameCube version. This game is another program, so it can't work here.
+%s是给 GameCube 版的。本作是另一个程序，无法使用。
+
+%s: no mod for this game in it
+%s：里面没有本游戏的模组
+
+Installed %s: a texture pack for %s
+已安装%s：%s的纹理包
+
+Mods (.zip, .ttydmod, .7z, .rar, .lua, .png, .dds, .json)
+模组（.zip、.ttydmod、.7z、.rar、.lua、.png、.dds、.json）
+
+Show the hello line
+显示问候语
+
+My Mushroom
+我的蘑菇
+
+Put a WAV here named as one of the game's sounds (SE_SYS_Menu_Cursor.wav: the hand in the menus) to play it in its place.\n
+把与游戏音效同名的 WAV 放在这里（SE_SYS_Menu_Cursor.wav：菜单中的手）即可替换播放。\n
+
+Original characters
+原版角色
+
+Mario, partners, everyone you meet and the enemies as the GameCube game's paper figures.
+马力欧、同伴、遇到的所有人和敌人都用 GameCube 版的纸偶。
+
+Original look
+原版外观
+
+The GameCube game's look over this one, from your linked disc of it: its pictures and figures take the place of this game's, part by part. Nothing changes but what you see.
+把关联光盘中 GameCube 版的外观套到本作上：图片和纸偶逐部分替换。只改变画面。
+
+Original icons
+原版图标
+
+Items, badges and the small pictures of the bar and of battles.
+道具、徽章，以及状态栏和战斗中的小图。
+
+Original menus
+原版菜单
+
+Speech balloons, windows, bars, cursors, counters and the letters' pictures. What has words painted into it stays this game's.
+对话框、窗口、状态栏、光标、计数器和信件图片。画有文字的仍用本作的。
+
+Original titles and signs
+原版标题与招牌
+
+The title's logo and the banner with the name of a place.
+标题标志和地点名称横幅。
+
+Nintendo logo
+Nintendo 标志
+
+Systems logo
+Systems 标志
+
+GameCube sounds
+GameCube 音效
+
+The short sounds of the GameCube game, from your linked disc of it, in the place of this game's.
+用关联光盘中 GameCube 版的短音效替换本作的。
+
+Original Tattle pictures
+原版百科知识图片
+
+The Tattle Log and the Tattle card show the enemies as the GameCube game does.
+百科知识一览和 Tattle 卡中的敌人按 GameCube 版显示。
+
+Text from the original
+原版文本
+
+The words of the GameCube game, from your linked disc of it, wherever both games have the same text. A European disc has five languages; the one that the game's text is in now is taken.
+两作文本相同之处，用关联光盘中 GameCube 版的文字。欧版光盘有五种语言，取游戏当前所用语言。
+
+Mario is not free
+马力欧现在无法行动
+
+Drop held items down to 15 first.
+请先把持有道具减到15个。
+
+It isn't in this game yet.
+本作中还没有。
+
+Their spikes hurt whoever touches them, and a hammer does. Earth Tremor doesn't.
+它们的刺会伤到接触者，锤子也一样。剧烈摇晃不会。
+
+Spikes on both, so Goombella can't touch them: Mario's hammer, one each turn.
+两个都带刺，克栗斯汀碰不得：用马力欧的锤子，每回合一个。
+
+The boss can't make that attack yet: it comes later in the fight.
+头目还不能用那招：战斗后期才会出现。
+
+It has enemies from the Enemy maker: play it from the settings, Modes, Battle maker.
+里面有敌人制作器的敌人：请从设置的模式、战斗编辑器游玩。
+
+One of its enemies isn't met in that place in this game.
+本作中那个地点遇不到它的某个敌人。
+
+This game doesn't have one of its badges.
+本作没有它的某个徽章。
+
+This game doesn't have one of its items.
+本作没有它的某个道具。
+
+Nintendo Switch, version 1.0.0 or 1.0.1
+Nintendo Switch，版本 1.0.0 或 1.0.1
+
+Nintendo Switch, 1.0.1
+Nintendo Switch，1.0.1
+
+Nintendo Switch, 1.0.0
+Nintendo Switch，1.0.0
+
+Looking for your game's files.
+正在查找你的游戏文件。
+
+Reading your own files, on this device only.
+读取你自己的文件，仅在本机。
+
+Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.
+Paper Cut Encore 以原生程序运行 Paper Mario: The Thousand-Year Door，无需模拟器。你需要自己的 Nintendo Switch 版（1.0.0 或 1.0.1）解包出的文件夹。
+
+Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.
+在重制版中加入 Paper Cut 的设置、模式和附加内容。只要不改动，游戏就和原来一样。
+
+Any shape of picture, larger pictures and up to 240 of them a second.
+任意画面比例、更大的画面，每秒最多240帧。
+
+Keyboard, mouse, touch and controllers, with every key and button yours to choose.
+键盘、鼠标、触屏和手柄，每个按键和按钮都能自选。
+
+Co-op and versus, at home and online.
+合作与对战，本地与联机。
+
+Mods made for the Switch game work: put them into the folder "mods".
+为 Switch 版制作的模组可用：放进 "mods" 文件夹。
+
+Bring saves from a Switch or an emulator, and take them back.
+从 Switch 或模拟器带入存档，也能带回去。
+
+%s is linked.
+已关联%s。
+
+Only a part of the folder could be read (%d files).
+只能读取文件夹的一部分（%d个文件）。
+
+A game: disc image or ROM
+一款游戏：光盘镜像或 ROM
+
+A disc image
+光盘镜像
+
+Color Splash music
+色彩喷绘音乐
+
+Origami King music
+折纸国王音乐
+
+It was moved or deleted. Pick it again.
+它被移动或删除了。请重新选择。
+
+Only the first time: the game's shaders are made for your graphics card. That takes a few minutes and 1 GB of room.
+仅首次：为你的显卡生成游戏着色器。需要几分钟和 1 GB 空间。
+
+The launcher's window can't be opened.
+无法打开启动器窗口。
+
+Pyro Guy
+火焰嘿呵
+
+Medi Guy
+医疗嘿呵
+
+Sushie swims only with Field abilities set to Full.
+寿喜仅在场景能力设为完整时才能游泳。
+
+Sushie can't swim here.
+寿喜不能在这里游泳。
+
+Sushie swims in deep water: stand at its edge, with no fence in the way.
+寿喜在深水中游泳：站在没有栏杆的水边。
+
+Light Bulb
+灯泡
+
+Shy Stack
+嘿呵叠叠
+
+GameCube music
+GameCube 音乐
+
+The GameCube game's own music, from your linked disc of it, wherever this game plays the same piece. In about half the areas: the rest keep this game's.
+本作播放同一曲目时，改用关联光盘中 GameCube 版的原声音乐。“约一半区域”：其余区域保留本作的音乐。
+
+This isn't a disc of the GameCube game: pick its image (.iso or .gcm) or the folder with its files.
+这不是 GameCube 版光盘：请选择镜像（.iso 或 .gcm）或其文件夹。
+
+Thank you! Anything else?
+谢谢！还要别的吗？
+
+Oh, you don't have\nenough coins.
+哎呀，你的\n金币不够。
+
+You can't carry\nany more items!
+你拿不下\n更多道具了！
+
+You can't carry\nany more badges!
+你拿不下\n更多徽章了！
+
+The bar in Rogueport
+恶棍镇的酒吧
+
+Rogueport Harbor
+恶棍镇 港口
+
+Rogueport Station
+恶棍镇车站
+
+The developer view is in Labs.
+开发者视图在实验室中。
+
+Pictures in place of the game's: put a pack's folder in the textures folder, or in a mod's textures folder. Each is named after the texture it replaces, as Dump textures writes them: .dds or .png, larger ones too.
+替换游戏图片：把纹理包文件夹放进 textures 文件夹，或模组的 textures 文件夹。按导出纹理写出的名称命名为要替换的纹理：.dds 或 .png，更大的也行。
+
+The mod 
+模组 
+
+The game's own file is used instead of a damaged one: romfs/
+损坏的文件改用游戏原有文件：romfs/
+
+It has patches for the console's program, which do nothing here.
+它含有主机程序补丁，在此无效。
+
+The list of your mods can't be read now, so none is used. Reload tries again.
+现在无法读取模组列表，因此全部不用。重新加载会再试。
+
+Mods are switched off as a whole, so it isn't used.
+模组整体已关闭，因此未使用。
+
+Its library doesn't start: switch on Native mods in Settings, General, Encore's own options, Tools.
+它的库无法启动：请在设置的常规、Encore 专属选项、工具中开启原生模组。
+
+Another mod has the same id (
+另一个模组的 ID 相同（
+
+There is no such mod.
+没有这个模组。
+
+Its library is running: turn it off and start the game again first.
+它的库正在运行：请先关闭并重启游戏。
+
+It couldn't be moved (is a file of it open?): 
+无法移动（是否有文件正打开？）： 
+
+Use mods
+使用模组
+
+Run Lua mods
+运行 Lua 模组
+
+Runs the Lua scripts of your mods. A script can't touch your files or the network.
+运行模组的 Lua 脚本。脚本无法访问你的文件或网络。
+
+Mods with libraries
+带库的模组
+
+Starts the programs that are in your mods. They can do anything on your computer, so turn this on only for mods from people you trust. They start with the game's next start.
+启动模组中的程序。它们能在电脑上做任何事，请只对可信的人的模组开启。下次启动游戏时生效。
+
+Type part of a name, or pick its first letter with left and right.
+输入名称的一部分，或用左右选首字母。
+
+On a badge, left and right give it a star or take it off.
+在徽章上按左右，添加或取消星标。
+
+The button that chooses in every menu. Picking the other row's button swaps the two.
+所有菜单中的确定按钮。选另一行的按钮会互换两者。
+
+The button that goes back in every menu. Picking the other row's button swaps the two.
+所有菜单中的返回按钮。选另一行的按钮会互换两者。
+
+It takes the place of the file you are playing as soon as you save.
+一旦保存，它就会取代你正在玩的存档。
+
+Join by code
+用代码加入
+
+Type your friend's code.
+输入好友的代码。
+
+Paste the code
+粘贴代码
+
+A room's code or link from the clipboard.
+从剪贴板读取房间代码或链接。
+
+Open rooms...
+开放的房间……
+
+Rooms anyone can join, and those on this network.
+任何人可加入的房间，以及本网络中的房间。
+
+Your friends, and those you have played with.
+好友，以及一起玩过的人。
+
+Your name, the room list and what others see.
+你的名字、房间列表和他人所见内容。
+
+The same room comes back by itself: your friends keep their seats.
+同一房间会重新开启：好友保留座位。
+
+This one is given up: your friends need the new code.
+放弃这个房间：好友需要新代码。
+
+Copies it: send it to your friends (Online, Join by code).
+复制后发给好友（联机、用代码加入）。
+
+Send the link: a click on it opens the game on this room.
+发送链接：点击即可打开游戏进入此房间。
+
+Who is here: call them, mute them, make friends.
+在场的人：呼叫、静音、加好友。
+
+Play along
+一起玩
+
+The host shares his adventure: yours waits for you meanwhile.
+房主分享他的冒险：你的冒险暂时等着。
+
+Who you play in the host's game.
+你在房主游戏中扮演谁。
+
+They asked: add as friend
+对方请求：加为好友
+
+It's done once they say yes too.
+对方也同意后即完成。
+
+Stop watching
+停止观战
+
+Swap seats
+交换座位
+
+You play who they play, and they play yours.
+你扮演对方的角色，对方扮演你的。
+
+They host from here.
+之后由对方担任房主。
+
+A Mario of my own
+我自己的马力欧
+
+The host's Mario (the host is asked)
+房主的马力欧（需询问房主）
+
+The partner, or Luigi
+同伴或路易吉
+
+Player 3's companion
+玩家3的伙伴
+
+Player 4's companion
+玩家4的伙伴
+
+Nobody: only watch
+无：只观战
+
+In the host's game you see it with the host's camera, and what you do is done there.
+在房主游戏中用房主的视角观看，你的操作也在那里进行。
+
+Look for open rooms
+寻找开放房间
+
+No open rooms right now
+现在没有开放房间
+
+Host one with List my room on.
+开启“公开我的房间”创建一个。
+
+No friends yet
+还没有好友
+
+In a room: Players, choose them, then Add as friend.
+在房间中：玩家、选中对方、加为好友。
+
+Keep new players out
+拒绝新玩家
+
+Only those who have been in this room can come in. Those who are here stay.
+只有进过本房间的人能进。已在的人留下。
+
+This build has no online service.
+此版本没有联机服务。
+
+Relay playthrough...
+接力通关……
+
+Who played which part of this file.
+此存档的哪部分由谁玩。
+
+Not now: once everyone can walk again.
+现在不行：等所有人能行走时。
+
+Load a file first: the others play your adventure with you.
+请先读取存档：其他人和你一起冒险。
+
+There's no code on the clipboard.
+剪贴板里没有代码。
+
+QR code
+二维码
+
+Host a room or join one: by code, from the room list, or with a friend. Guests play the host's adventure together, or each their own.
+创建或加入房间：用代码、房间列表或找好友。客人一起玩房主的冒险，或各玩各的。
+
+Someone of that name is on your list already. Is it the same person?
+列表中已有同名的人。是同一个人吗？
+
+Who I play
+我扮演谁
+
+Host a room here: you get a code to read out.
+在此创建房间：获得可念给对方的代码。
+
+Join by code: type your friend's code.
+用代码加入：输入好友的代码。
+
+You watch the host's game now.
+现在你在观看房主的游戏。
+
+Goombella, Koops, Bobbery, Yoshi, Flurrie, Vivian and Ms. Mowz
+克栗斯汀、慢慢太郎、巴列尔、耀西、库萝妲、薇薇安和吱吱莉娜
+
+Player 2 has to join first: {START} on a second controller.
+玩家2须先加入：在第二个手柄上按 {START}。
+
+This isn't in this game yet.
+本作中还没有。
+
+On plays by the GameCube game's rules where they can be told apart from this game's. Custom shows them by kind and one by one. How the game looks and sounds stays as it is.
+开启后，凡与本作可区分之处按 GameCube 版规则。自定义按类别和逐项显示。画面和声音保持不变。
+
+One by one
+逐项设置
+
+Original: Field
+原版：场上
+
+The original's moves and rules on the field.
+场上使用原版的招式和规则。
+
+Original: Battles
+原版：战斗
+
+The original's battle rules, for what you see in a battle and for what happens there.
+原版的战斗规则：包括所见和所发生的。
+
+Original: Enemies and bosses
+原版：敌人和头目
+
+Enemies and bosses as the original has them.
+敌人和头目按原版。
+
+Original: Maps and places
+原版：地图和地点
+
+The original's rooms: without the ways, blocks, fights and shops that this game added.
+原版的房间：没有本作增加的路、方块、战斗和商店。
+
+Original: Items and coins
+原版：道具和金币
+
+Items, badges, shops and coins as the original has them.
+道具、徽章、商店和金币按原版。
+
+Original: Comforts
+原版：便利功能
+
+Without the small helps that this game added.
+去掉本作增加的小帮助。
+
+Original: Scenes and words
+原版：场景和文字
+
+The original's way of telling some things.
+某些内容按原版的方式讲述。
+
+Play it like the original
+按原版游玩
+
+Hints for coins in the Journal
+旅行记录中花金币买提示
+
+Original: no stagehands
+原版：没有舞台人员
+
+Nobody carries a partner who can't move off the stage before Mario shakes it.
+马力欧晃开前，没人把动不了的同伴搬下舞台。
+
+Original: no sound before the Spring Jump lands
+原版：折纸跳跃落地前无提示音
+
+No sound tells when to press {A} as Mario comes down.
+马力欧落下时，没有声音提示何时按 {A}。
+
+Original: no sign for a failed condition
+原版：条件失败无标记
+
+Nothing shows that sleep, poison and the like didn't take hold of someone.
+睡眠、中毒等未生效时没有任何显示。
+
+Original: no guard stance
+原版：没有格挡架势
+
+Mario and his partner don't brace themselves when {A} or {B} is pressed before a hit.
+受击前按 {A} 或 {B} 时，马力欧和同伴不摆架势。
+
+Original: no wait for Star Power
+原版：不等星之力量
+
+The next one acts while the Star Power of the last move still comes in.
+上一招的星之力量还在涨时，下一位就行动。
+
+Original: Star Power and moves
+原版：星之力量与招式
+
+Danger, Peril and BINGO bring much more Star Power, a move without its command less, and Appeal starts from less. First Attack costs 1 BP. Hammer Throw stops at defense and grows with the hammer.
+危险、濒危和宾果带来更多星之力量，指令失败的招式较少，展现魅力起点更低。火速歼灭徽章需1ＢＰ。投掷锤子受防御阻挡，随锤子变强。
+
+Original: status turns
+原版：状态回合
+
+Poison from an enemy lasts 10 turns, sleep from a Dayzee or Bonetail 5, the stop from X-Yux's rings 3.
+敌人的中毒持续10回合，三色花或尸骨巴巴的睡眠5回合，巴利昂ＸＸ光环的停止3回合。
+
+Original: audience gifts
+原版：观众赠礼
+
+The audience throws things more often, up to three in a turn, but the best things less often. Luigi throws a rock now and then.
+观众更常扔东西，每回合最多三个，但好东西更少。路易吉偶尔扔石头。
+
+Original: no Tattle list
+原版：没有百科知识列表
+
+The list of the Tattles so far can't be read in a battle: to hear one again, Goombella uses her turn.
+战斗中无法查看已调查列表：想再听一次，克栗斯汀要用掉回合。
+
+Original: stage hazards
+原版：舞台机关
+
+Defense helps against what the stage does to you: fire jets, falling scenery, fog and the like.
+防御力也能抵挡舞台机关：火焰喷射、掉落布景、雾气等。
+
+Original: light sleep
+原版：浅睡
+
+Any hit wakes a sleeper half of the time, whoever hits and however hard.
+无论谁打、打多重，任何攻击都有一半几率唤醒睡眠者。
+
+Original: no mercy for a hurt Mario
+原版：不照顾受伤的马力欧
+
+The audience and the stage don't go easier on Mario when he is low on HP, asleep or ill.
+马力欧ＨＰ低、睡眠或异常时，观众和舞台不会手下留情。
+
+Original: running away again
+原版：逃跑难度不变
+
+Running away is as hard as ever, however many battles you ran from before.
+无论之前逃过几次，逃跑一样难。
+
+Original: Glitz Pit confusion
+原版：斗技场混乱
+
+Mario and his partner can be confused in a Glitz Pit match with a condition, too.
+有条件的斗技场比赛中，马力欧和同伴也会混乱。
+
+Original: no Prince Mush
+原版：没有蘑力王子
+
+The old champion doesn't come back to the Glitz Pit.
+前冠军不会回到斗技场。
+
+Original: enemy levels
+原版：敌人等级
+
+Some strong enemies, such as Koopatrols and Chain Chomps, have a lower level and give fewer Star Points.
+一些强敌（如尖刺慢慢龟、汪汪）等级较低，给的星星点数更少。
+
+Original: Swoopulas
+原版：吸血啪沙啪沙蝙蝠
+
+Swoopulas always bite and drain, as often as they like.
+吸血啪沙啪沙蝙蝠总是想咬就咬、想吸就吸。
+
+Original: hopping Chain Chomps
+原版：跳动的汪汪
+
+Chain Chomps go on hopping while a jump is aimed at them.
+瞄准汪汪跳跃时，它仍不停跳。
+
+Original: Flower Fuzzies
+原版：花刺毛怪
+
+Flower Fuzzies jump at the partner too to drain FP.
+花刺毛怪也会扑向同伴吸取ＦＰ。
+
+Original: Doopliss
+原版：蓝培尔
+
+Running from the Doopliss who can't be hurt is as hard as from others. Beaten a second time, he stays down, also before Vivian has come.
+从无敌的蓝培尔处逃跑和其他敌人一样难。第二次打败后他不再起身，即使薇薇安还没来。
+
+Original: second fights show HP
+原版：二战显示ＨＰ
+
+A boss who was tattled once shows his HP in a later fight, whatever his form.
+调查过一次的头目，后续战斗中无论何种形态都显示ＨＰ。
+
+Original: second-fight Tattles
+原版：二战调查
+
+Doopliss in his second fight and the Shadow Queen in her true form can't be tattled.
+第二场的蓝培尔和真身的影子女王无法调查。
+
+Original: Glitz Pit conditions
+原版：斗技场条件
+
+Any condition can come at any time, the Iron Adonises ask for no partner's move, and Rawk Hawk's match for a Special Move. The first cake fills the Star Power too.
+任何条件随时可能出现，钢铁勇士不要求同伴招式，金色霍克战也不要求特殊招式。第一个蛋糕还会充满星之力量。
+
+Original: Buzzies and blasts
+原版：钢盔龟与爆炸
+
+Explosions hurt Buzzy Beetles, Spike Tops and their kin.
+爆炸会伤到钢盔龟、尖刺钢盔龟及其同类。
+
+Original: a full bag
+原版：包满时
+
+What doesn't fit in the bag can't be used on the spot: something has to be thrown away.
+包里装不下的东西不能当场使用：得扔掉点什么。
+
+Original: plain shops
+原版：朴素商店
+
+Shops don't show how many of an item Mario has and stores, nor his points, beside the goods. After each sale the shopkeeper asks again what Mario wants.
+商品旁不显示持有和寄存数量，也不显示点数。每次买完，店主会再问要什么。
+
+Original: Merluvlee's hints
+原版：米斯特儿的提示
+
+Merluvlee may tell of the same Star Piece or Shine Sprite again after Mario has left her room.
+马力欧离开房间后，米斯特儿可能再次说起同一个星星碎片或太阳之力。
+
+Original: no Japanese recipe
+原版：没有日版食谱
+
+Zess T. makes no Trial Stew from a Thunder Rage and a Thunder Bolt.
+南希不会用轰天雷和闪电做试炼火锅。
+
+Original: badge prices
+原版：徽章价格
+
+Most badges are cheaper, and some sell for less.
+大多数徽章更便宜，有些售价更低。
+
+Original: Mystery
+原版：会发生什么事呢
+
+Mystery picks from thirteen items, all as likely, whatever Mario's level.
+“会发生什么事呢”从十三种道具中等概率抽取，与马力欧的等级无关。
+
+Original: lottery prizes
+原版：抽奖奖品
+
+The lottery's first prize is Power Plus, the second Lucky Day. From the next time Mario comes in.
+抽奖一等奖是力量提升徽章，二等奖是十分幸运徽章。下次进店起生效。
+
+Original: Pit shop
+原版：迷宫商店
+
+Charlieton in the Pit of 100 Trials sells Super Shrooms and Maple Syrups, no Ultra Shrooms and Jammin' Jellies, at prices that go by the floor.
+１００层地下城的达玛斯卖超级蘑菇和枫糖浆，不卖究极蘑菇和皇家果冻，价格随楼层变化。
+
+Original: Trouble rewards
+原版：委托奖励
+
+Six Troubles pay 20 coins, not 30, and one 60, not 50.
+六个委托付20金币而非30，一个付60而非50。
+
+Original: no bounty
+原版：没有赏金
+
+Bosses and the fights in the Pit of 100 Trials bring no coins of their own.
+头目和１００层地下城的战斗不另给金币。
+
+Original: Glitz Pit pay
+原版：斗技场报酬
+
+A Glitz Pit match pays by Mario's own rank, and nothing more for its condition.
+斗技场比赛按马力欧的名次付钱，达成条件没有额外报酬。
+
+Original: coins lost when fleeing
+原版：逃跑掉金币
+
+Mario drops coins for three seconds after he ran away from a battle.
+马力欧逃出战斗后，三秒内会掉金币。
+
+Original: 999 coins
+原版：999金币
+
+Mario carries up to 999 coins, not 9,999. Coins he has already stay his.
+马力欧最多带999金币，而非9,999。已有的金币仍归他。
+
+Original: Sleepy Sheep
+原版：好孩子快入睡
+
+Sleepy Sheep's sleep lasts 5 turns, not 3.
+“好孩子快入睡”的睡眠持续5回合而非3回合。
+
+Original: Power Lift
+原版：强健身体
+
+Power Lift raises Attack or Defense by 1 for every 5 arrows hit, not for every 4.
+强健身体每按中5个箭头（而非4个）攻击或防御加1。
+
+Original: Sweet Treat
+原版：精神百倍！
+
+Sweet Treat drops 3 Poison Mushrooms, not 2.
+精神百倍！会掉3个毒蘑菇而非2个。
+
+Original: Merlee at level 99
+原版：99级的桑黛儿
+
+Merlee's charm can still pick the extra Star Points at level 99, where they do nothing.
+99级时桑黛儿的魔咒仍可能选中无用的额外星星点数。
+
+Original: level up with the stick
+原版：用摇杆升级
+
+On the level-up screen only the stick chooses HP, FP or BP, not the +Control Pad.
+升级画面中只能用摇杆选ＨＰ、ＦＰ或ＢＰ，不能用十字键。
+
+Original: plain file cards
+原版：朴素存档卡
+
+The file screen doesn't show the partner.
+存档画面不显示同伴。
+
+Original: no retry in Bowser's stages
+原版：酷霸王关卡不可重试
+
+Bowser's stages can't be started again from their pause screen.
+酷霸王关卡无法从暂停画面重新开始。
+
+Original: no galleries
+原版：没有图鉴室
+
+The Journal's art and sound galleries are closed.
+旅行记录的美术和音乐鉴赏关闭。
+
+Original: no hint from the partner
+原版：同伴不给提示
+
+The partner has no advice about where to go.
+同伴不会建议该去哪里。
+
+Original: no partner ring
+原版：没有同伴环
+
+Partners are chosen in the menu, not in a ring.
+同伴在菜单中选择，而非环形菜单。
+
+Original: mail rings
+原版：邮件铃声
+
+New mail stops Mario: the Mailbox SP rings until {A} is pressed, and the mail opens.
+新邮件会让马力欧停下：邮件接收机一直响到按 {A}，然后打开邮件。
+
+Original: fewer balloons
+原版：更少气泡
+
+The balloon over Mario shows for people and things to look at, not for doors, chests, pipes and ways.
+马力欧头上的气泡只对人和可查看之物出现，门、宝箱、水管和路口没有。
+
+Original: level-ups heal who fights
+原版：升级只回复参战者
+
+Original: enemies' eyes
+原版：敌人的视线
+
+Enemies look straight left or right, notice Mario through walls and all round when he is near, and give up once he is far enough away.
+敌人只直直看向左右，马力欧靠近时能隔墙和从任意方向察觉，离得够远就放弃。
+
+Original: what enemies throw
+原版：敌人投掷物
+
+A bone, a hammer or a spell that an enemy sends at Mario on the field starts the battle, and doesn't take HP there.
+场上敌人向马力欧扔的骨头、锤子或魔法会开启战斗，不在场上扣ＨＰ。
+
+Original: pipes with the stick
+原版：用摇杆进水管
+
+Mario goes down a pipe when the stick is held down on it. There is no balloon, and {A} does nothing.
+在水管上按住摇杆下即可钻入。没有气泡，{A} 无作用。
+
+Original: field hammer
+原版：场上锤子
+
+The hammer on the field hits nothing behind Mario, and shakes and uncovers only what it hits. Cockroaches leave no coin.
+场上的锤子打不到马力欧身后，只震动和揭开打中的东西。蟑螂不掉金币。
+
+Original: Koops' aim
+原版：慢慢太郎的瞄准
+
+No mark stays on the ground where Koops was kicked from.
+踢出慢慢太郎的位置，地上不留标记。
+
+Original: Yoshi rides
+原版：骑耀西
+
+On Yoshi, {A} neither talks to people nor opens doors, and a spring throws Mario off him.
+骑着耀西时，{A} 不能对话或开门，弹簧会把马力欧从它身上弹下。
+
+Original: spiders are harder to strike
+原版：蜘蛛更难打
+
+Piders and Arantulas on the field have to be hit where they hang: the hammer reaches less far around them.
+场上的黑蜘蛛和裘拉狼蛛要打中悬挂处：锤子在周围够到的范围更小。
+
+Original: one batch of crane prizes
+原版：抓娃娃奖品仅一批
+
+The crane game in the X-Naut Fortress has its prizes once.
+Ｘ军团根据地的抓娃娃机奖品只有一次。
+
+Original: fewer blocks
+原版：方块更少
+
+The Save Blocks and Heart Blocks that this game added are gone.
+本作增加的存档方块和爱心方块没有了。
+
+Original: no shortcut pipes
+原版：没有捷径水管
+
+Without the pipes between Creepy Steeple and Twilight Town, in Hooktail Castle's stair hall, and between the Palace of Shadow's gate and its last hall.
+没有惊魂寺院与阴暗村之间、轰巴巴城堡楼梯厅内、黑暗宫殿大门与最后大厅之间的水管。
+
+Original: no pipe room
+原版：没有水管房
+
+The towns' pipes to the room of pipes under Rogueport are gone.
+城镇通往恶棍镇地下水管房的水管没有了。
+
+Original: Riverside again
+原版：再到河畔车站
+
+The Excess Express never passes Riverside Station by: the bed only asks whether Mario wants to rest.
+豪华高速列车绝不会驶过河畔车站：床铺只问马力欧要不要休息。
+
+Original: Keelhaul Key
+原版：热带小岛
+
+No spring comes down from the jungle's west ledge.
+丛林西侧岩壁不会降下弹簧。
+
+Original: no ambushes
+原版：没有伏击
+
+No Koopa Troopa leaps out of the bush in Petal Meadows, and no Bulky Bob-omb falls in the Pirate's Grotto.
+朵拉朵拉平原的草丛不会跳出慢慢龟，海盗洞窟也不会掉下重型炸弹兵。
+
+Original: fewer merchants
+原版：商人更少
+
+Charlieton isn't in Boggly Woods, and no Toad sells anything in the Pirate's Grotto and at the hidden dock behind it.
+神秘森林里没有达玛斯，海盗洞窟及其后的隐秘码头没有奇诺比奥卖东西。
+
+Original: Great Tree music
+原版：大树音乐
+
+After chapter 2 the Great Tree has the Punies' music, not its own.
+关卡２之后大树播放普尼的音乐，而非自己的。
+
+Original: no jumps over railings
+原版：不能跳过栏杆
+
+In Creepy Steeple Mario can't jump over the railings of the balconies and the stairs.
+在惊魂寺院，马力欧不能跳过阳台和楼梯的栏杆。
+
+Original: no Whacka in the Pit
+原版：迷宫没有克布隆
+
+Whacka doesn't show up in the Pit of 100 Trials.
+克布隆不会出现在１００层地下城。
+
+Original: no Pit Mover
+原版：没有迷宫传送者
+
+Nobody takes Mario down the Pit of 100 Trials for coins.
+没有人收金币带马力欧下１００层地下城。
+
+Original: place names
+原版：地名
+
+Places that this game calls otherwise have their old names in the English texts: Rogueport Underground is Rogueport Sewers.
+本作改称的地方在英文文本中用旧名：Rogueport Underground 为 Rogueport Sewers。
+
+Original: the bad ending
+原版：坏结局
+
+Mario isn't shown as the Shadow Queen's servant.
+不会展示马力欧成为影子女王的仆从。
+
+The game's smaller textures at two or four times their size, made on this device from your own copy. Smooth: with smooth edges, as a room loads. HD: redrawn sharper by a small neural network while you play. That takes minutes for a new room and keeps the processor busy; what is done is kept, 2 GB at most.
+把游戏的小纹理放大两倍或四倍，由本机用你自己的副本生成。平滑：房间加载时做成平滑边缘。高清：游玩时由小型神经网络重绘得更锐利。新房间需几分钟并占用处理器；成果会保留，最多 2 GB。
+
+2x smooth
+2倍平滑
+
+4x smooth
+4倍平滑
+
+More Save and Heart Blocks
+更多存档和爱心方块
+
+Some where neither game has one: Boggly Woods, Twilight Trail, Creepy Steeple, Pirate's Grotto, the Excess Express, Riverside Station, the X-Naut Fortress and the Palace of Shadow.
+两作都没有的地方：神秘森林、阴暗小径、惊魂寺院、海盗洞窟、豪华高速列车、河畔车站、Ｘ军团根据地和黑暗宫殿。
+
+More shortcut pipes
+更多捷径水管
+
+Pipes that neither game has: from Hooktail Castle down to its gate, between Twilight Town and the end of Twilight Trail, and from the Palace of Shadow's halls to its gate.
+两作都没有的水管：从轰巴巴城堡下到大门、阴暗村与阴暗小径尽头之间、黑暗宫殿大厅到大门。
+
+Keelhaul Key: jump stands
+热带小岛：跳台
+
+Once Bobbery is with Mario, a stand at Skull Rock throws him over to the castaways' camp. From then on one there throws him back.
+巴列尔同行后，骷髅岩石的跳台能把他抛到遇难者营地。之后那边的跳台把他抛回。
+
+More enemies on the way
+途中更多敌人
+
+A Paragoomba more on the last field before Shhwonk Fortress, and an Ember more in the Pirate's Grotto's water room.
+石咚城寨前最后一处场地多一只飞行栗宝宝，海盗洞窟水房多一只埃莫斯。
+
+Yoshi flutters longer
+耀西扑腾更久
+
+Yoshi stays in the air nearly half as long again while {A} is held.
+按住 {A} 时耀西滞空时间延长近一半。
+
+Keelhaul Key: the sea cave
+热带小岛：海蚀洞
+
+After chapter 5 the way that the Black Skull sailed out by is open: from the hidden dock behind the Pirate's Grotto to Keelhaul Key's beach and back, by water on Sushie's back (Paper Mario 64 linked).
+关卡５之后，黑骷髅号驶出的水路开放：从海盗洞窟后的隐秘码头到热带小岛海滩往返，骑寿喜走水路（需关联 Paper Mario 64）。
+
+Android didn't start it
+Android 没有启动它
+
+Gold Fuzzy
+金色刺毛怪
+
+Record a replay
+录制回放
+
+Open the replays folder
+打开回放文件夹
+
+Choose a race
+选择竞速
+
+It begins once the menu is closed. Hold L and press + to stop and save it.
+关闭菜单后开始。按住 L 按 + 停止并保存。
+
+Play one again, make a video of it, or delete it.
+重播、制作视频或删除。
+
+Record a way of your own, or race the ghost of one.
+记录自己的路线，或与幽灵比赛。
+
+Record what you press, and let the game play it again.
+记录你的操作，让游戏重放。
+
+The list opens once the menu is closed.
+关闭菜单后打开列表。
+
+Screenshot saved
+截图已保存
+
+The screenshot could not be saved
+截图保存失败
+
+Its rows are on the right page
+它的项目在右侧页面
+
+{A} shows its rows, {B} comes back.
+{A} 显示项目，{B} 返回。
+
+Not in Encore yet.
+Encore 中还没有。
+
+Close the menu
+关闭菜单
+
+Try the stick: {A} saves, {B} cancels.
+试试摇杆：{A} 保存，{B} 取消。
+
+Couldn't save
+无法保存
+
+Ch. 1: The flip bridge
+第1章：翻转桥
+
+Ch. 1: Hooktail Castle
+第1章：轰巴巴城堡
+
+Ch. 1: The paper bridge
+第1章：纸桥
+
+Ch. 1: Hooktail
+第1章：轰巴巴
+
+Ch. 2: The blimp ticket
+第2章：飞艇票
+
+Ch. 3: The arena
+第3章：竞技场
+
+Ch. 4: Doopliss
+第4章：蓝培尔
+
+Ch. 5: Bobbery's bridge
+第5章：巴列尔的桥
+
+Ch. 6: Smorg
+第6章：摩亚摩亚
+
+Ch. 6: Away from the Smorgs
+第6章：逃离摩亚摩亚
+
+Ch. 8: The palace garden
+第8章：宫殿花园
+
+Ch. 8: Gloomtail
+第8章：蹦巴巴
+
+This game has only the letters of its own language, and Japanese has others.
+本作只有自身语言的文字，日语用的是别的文字。
+
+My spot
+我的位置
+
+The packs in your textures folder one by one: a folder or a .zip is a pack, and a pack.json in it may give its name, author, description and picture ("thumbnail"). Where two have the same picture the upper one counts.
+textures 文件夹中的纹理包：一个文件夹或 .zip 为一个包，其中的 pack.json 可写名称、作者、说明和图片（"thumbnail"）。两个包有同一图片时以上面的为准。
+
+Chinese (simplified)
+中文（简体）
+
+Chinese (traditional)
+中文（繁体）
+
+The on-screen controls in the colours of a pair of Joy-Con: neon blue on the left, neon red on the right. In place of GameCube colours, while those are on.
+以一对 Joy-Con 的颜色显示屏幕按键：左为霓虹蓝，右为霓虹红。在开启 GameCube 配色时取代之。
+
+A, B, X and Y
+A、B、X 和 Y
+
+Right stick
+右摇杆
+
+The on-screen controls in the GameCube controller's colours: a green A, a red B, a purple ZL and ZR, a yellow right stick. Off: all white.
+屏幕按键用 GameCube 手柄配色：绿色 A、红色 B、紫色 ZL 和 ZR、黄色右摇杆。关闭：全白。
+
+Paper Cut's settings, modes and extras in the remake itself.
+在重制版中加入 Paper Cut 的设置、模式和附加内容。
+
+As long as you change none, the game is as it always was.
+只要不改动，游戏就和原来一样。
+
+Picture and controls
+画面与操作
+
+Boss Rush and others are under Modes in the Start menu's Settings tab.
+头目连战等位于 START 菜单设置页的“模式”中。
+
+Your game goes on afterwards as it was.
+之后你的游戏照常继续。
+
+Bring saves from a Switch or an emulator, and take them back. Backups are in Settings, Saves.
+从 Switch 或模拟器带入存档，也能带回去。备份在设置的“存档”中。
+
+One lies here: %s
+这里有一个：%s
+
+What L opens. The ring turns left and right. On the wheel the stick points at a partner, and {Y} turns to the partners of the next linked game.
+L 打开什么。环形菜单左右转动；轮盘用摇杆指向同伴，{Y} 切换到下一个关联游戏的同伴。
+
+This game's ring
+本作的环形菜单
+
+Paper Cut's wheel
+Paper Cut 的轮盘
+
+The launcher's screen, without closing Paper Cut (even if you skip the launcher at start).
+返回启动器画面，不关闭 Paper Cut（即使启动时跳过启动器）。
+
+Encore's own options
+Encore 专属选项
+
+What Paper Cut has no setting for: only this game has these.
+Paper Cut 没有对应设置的项目：只有本作才有。
+
+Every mode
+全部模式
+
+All modes that are shown, by their kinds. One begins as soon as the menu is closed.
+按类别显示所有可见模式。关闭菜单后立即开始。
+
+Not in a hardcore file.
+硬核存档中不可用。
+
+The least the graphics card is asked for, for a device whose screen slows right down or that restarts while playing: no anti-aliasing, filters or effects, and the picture at 540 lines. Off gives your own settings back.
+让显卡负担降到最低，适合画面严重变慢或游玩中重启的设备：无抗锯齿、滤镜和特效，画面540线。关闭即恢复你的设置。
+
+Paper Cut Encore keeps everything in the folder data beside this file.
+Paper Cut Encore 把一切保存在此文件旁的 data 文件夹中。
+
+The save couldn't be written. Is there room on the disk? Save again.
+存档写入失败。磁盘还有空间吗？请再保存一次。
+
+For five minutes, another device on your network can fetch your saves: this game there with Receive saves, or any browser.
+五分钟内，同一网络的其他设备可获取你的存档：用那边游戏的“接收存档”或任意浏览器。
+
+Fetches the saves that another device sends. Back in the game, you choose which of your files they replace.
+获取另一设备发送的存档。回到游戏后选择替换哪些存档。
+
+Fetches from the address that was copied.
+从复制的地址获取。
+
+Stop sending
+停止发送
+
+Receive
+接收
+
+Playing as Bowser
+正在扮演酷霸王
+
+Picture size
+画面尺寸
+
+How sharp the picture of the world is. More lines are crisper and work the graphics card harder. More lines than the screen has make smoother edges (supersampling). 1440 lines and more are there from the next start on.
+世界画面的清晰度。线数越多越清晰，显卡负担越大。超过屏幕线数可让边缘更平滑（超级采样）。1440线及以上从下次启动起生效。
+
+The game's (900 lines)
+游戏原版（900线）
+
+540 lines
+540线
+
+720 lines
+720线
+
+1080 lines
+1080线
+
+4K (2160 lines)
+4K（2160线）
+
+1440 lines
+1440线
+
+6K (3240 lines)
+6K（3240线）
+
+Side bar counters
+侧边栏计数
+
+Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, Tattles and recipes too.
+画面两侧有边栏时，显示已找到的星星碎片和太阳之力。整个游戏还包括徽章、百科知识和食谱。
+
+Tracker counts
+追踪器计数
+
+What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.
+星星碎片和太阳之力追踪器统计什么。整个游戏还包括徽章和百科知识。
+
+Whole game
+整个游戏
+
+Pictures a second
+每秒画面数
+
+Smoother motion on faster screens: more pictures are drawn between the game's 30. They reach the screen a moment later, and the graphics card works harder. Not with Battery saver.
+在高速屏幕上更流畅：在游戏的30帧之间多画画面。画面稍有延迟，显卡负担更大。不能与省电模式并用。
+
+30 (the game's)
+30（游戏原版）
+
+The display's
+跟随显示器
+
+The names a music file can take. Put a file into this folder (WAV, OGG, OPUS, MP3 or FLAC) and it plays in place of\nthe track it is named after: BGM_FLD_Plain_S1.ogg, for example. The names behind a track work too.\nA file loops at its LOOPSTART and LOOPLENGTH tags, at those of a .loop file of the same name, or as a whole.\nSoundtrack "Yours and the game's, shuffled" also picks files with other names.\n\n
+音乐文件可用的名称。把文件（WAV、OGG、OPUS、MP3 或 FLAC）放进此文件夹，\n就会替换同名曲目：例如 BGM_FLD_Plain_S1.ogg。曲目后的名称也可用。\n文件按 LOOPSTART、LOOPLENGTH 标签、同名 .loop 文件的标签或整首循环。\n配乐“你的与游戏的随机混合”也会选用其他名称的文件。\n\n
+
+Turn on Atomic Dark Boo first.
+请先开启强力暗色害羞幽灵。
+
+After the story, once the Atomic Boo is beaten.
+通关后，打败强力害羞幽灵之后。
+
+Stylish x%d
+华丽动作 x%d
+
+Superguard x%d
+超级格挡 x%d
+
+Card duels aren't in this version yet.
+本版本还没有卡牌对决。
+
+Too early
+太早了
+
+Too late
+太晚了
+
+Mario can't go there now.
+马力欧现在去不了那里。
+
+Not yet: a match is booked. Go with the guard.
+还不行：已约好比赛。跟警卫走吧。
+
+The game's (16:9)
+游戏原版（16:9）
+
+Paper Cut Encore could not start
+Paper Cut Encore 无法启动
+
+That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your own copy into a folder first, and choose that folder.
+这是游戏的安装包。Paper Cut Encore无法打开安装包：请先从你自己的游戏中将文件（RomFS）提取到文件夹，再选择该文件夹。
+
+The game isn't in that folder. Choose the folder you extracted from your own copy of the game: sound, ui, character and map are right inside it.
+该文件夹中没有游戏。请选择从你自己的游戏中提取的文件夹：sound、ui、character和map应直接位于其中。
+
+This version of the game isn't supported. Paper Cut Encore needs version 1.0.0 or 1.0.1.
+不支持此版本的游戏。Paper Cut Encore需要1.0.0或1.0.1版。
+
+This device's graphics chip can't draw all of the game: characters and objects will be missing.
+此设备的图形芯片无法绘制整个游戏：角色和物体将不会显示。

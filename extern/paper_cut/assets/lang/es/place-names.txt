@@ -1,0 +1,19 @@
+# Place names (port/settings/features/place_names.cpp, port/src/aurora/place_names_aurora.c, port/src/common/place_names_pc.c; GitHub #84): an English line, then its translation, then a blank line.
+
+Place name on every area entry
+Nombre del lugar al entrar en cada zona
+
+Remake place names
+Nombres de lugares del remake
+
+The Rogueport Sewers are called Rogueport Underground, as in the remake. With your own remake linked, every place it renamed goes by its name.
+Las Rogueport Sewers se llaman Rogueport Underground, como en el remake (en español ya son el Subsuelo de Villa Viciosa). Con tu propio remake vinculado, cada lugar que renombró usa su nombre.
+
+Rogueport Underground
+Subsuelo de Villa Viciosa
+
+Place names
+Nombres de lugares
+
+The area's name on every area entry, and the remake's names for places.
+El nombre de la zona al entrar en cada una, y los nombres de lugares del remake.

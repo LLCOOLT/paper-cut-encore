@@ -1,0 +1,24 @@
+# online-direct: Paper Cut's own menus in Português do Brasil (see ../pt-br.txt)
+
+Direct connection
+Conexão direta
+
+Online play's direct connection uses libjuice (Mozilla Public License 2.0, one file changed; its source: github.com/paullouisageneau/libjuice, the changed file: github.com/LLCOOLT/paper-cut).
+A conexão direta do jogo online usa libjuice (Mozilla Public License 2.0, um arquivo alterado; o código-fonte: github.com/paullouisageneau/libjuice, o arquivo alterado: github.com/LLCOOLT/paper-cut).
+
+relay
+relay
+
+# The Players page's link line: how a player's messages go (both when some go direct, some by the relay)
+Relay
+Relay
+
+Direct + Relay
+Direta + relay
+
+# The way a player's messages go: UDP by a relay, or the slow way (UDP blocked)
+Relayed
+Por relay
+
+Relayed (slow network)
+Por relay (rede lenta)

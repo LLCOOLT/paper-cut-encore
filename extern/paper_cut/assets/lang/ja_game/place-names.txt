@@ -1,0 +1,19 @@
+# Place names (port/settings/features/place_names.cpp, port/src/aurora/place_names_aurora.c, port/src/common/place_names_pc.c; GitHub #84): an English line, then its translation, then a blank line.
+
+Place name on every area entry
+エリアに　入るたびに　ちめいを　ひょうじ
+
+Remake place names
+リメイクの　ちめい
+
+The Rogueport Sewers are called Rogueport Underground, as in the remake. With your own remake linked, every place it renamed goes by its name.
+リメイクで　名前が　かわった　ばしょは　その　名前に　なります
+
+Rogueport Underground
+ゴロツキタウンの地下
+
+Place names
+ちめい
+
+The area's name on every area entry, and the remake's names for places.
+エリアに　入るたびの　ちめいと　リメイクの　ちめい

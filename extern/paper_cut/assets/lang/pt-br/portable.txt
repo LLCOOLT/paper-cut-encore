@@ -1,0 +1,43 @@
+# portable: Paper Cut's own menus in Português do Brasil (see ../pt-br.txt)
+
+Portable mode
+Modo portátil
+
+Settings and saves are in %s
+Configurações e saves ficam em %s
+
+This copy is portable: portable.txt beside the program keeps its settings, saves and mods in its own User folder.
+Esta cópia é portátil: portable.txt ao lado do programa mantém configurações, saves e mods na própria pasta User.
+
+Leave portable mode (User stays beside the program)
+Sair do modo portátil (User fica ao lado do programa)
+
+Leave portable mode
+Sair do modo portátil
+
+From the next start, the system's folder is used again.
+A partir da próxima inicialização, a pasta do sistema volta a ser usada.
+
+Portable mode keeps everything beside the program (a USB stick, a folder of its own): the settings, saves and mods are copied to User there.
+O modo portátil mantém tudo ao lado do programa (um pen drive, uma pasta própria): as configurações, saves e mods são copiados para User lá.
+
+Copy everything and make this copy portable
+Copiar tudo e tornar esta cópia portátil
+
+Make this copy portable
+Tornar esta cópia portátil
+
+Done: it applies from the next start.
+Pronto: vale a partir da próxima inicialização.
+
+Could not remove portable.txt: 
+Não foi possível remover portable.txt:
+
+Could not write it: 
+Não foi possível gravar:
+
+There is a User folder beside the program already, with saves and settings of its own. It is kept whole, under a name with today's date. To use that one again instead: close the game and put an empty file named portable.txt beside the program.
+Já existe uma pasta User ao lado do programa, com seus próprios jogos salvos e configurações. Ela é mantida inteira, com um nome que leva a data de hoje. Para usar aquela de novo: feche o jogo e coloque um arquivo vazio chamado portable.txt ao lado do programa.
+
+The User folder that was there is kept whole beside it: %s. To go back to it: close the game, rename User, then name that folder User.
+A pasta User que estava lá foi mantida inteira ao lado: %s. Para voltar a ela: feche o jogo, renomeie User e depois dê o nome User a essa pasta.

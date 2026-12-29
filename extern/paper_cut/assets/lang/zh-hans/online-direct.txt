@@ -1,0 +1,26 @@
+# DRAFT, review: pending. Machine-assisted Simplified Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hans/GLOSSARY.md).
+# Direct connection (port/src/common/online_ice_pc.c, port/settings/features/online_direct.cpp), in Deutsch: an English line, then its translation, then a blank line.
+# The Players page: a player's messages go by the relay ("direct" when the direct connection is up)
+
+Direct connection
+直接连接
+
+Online play's direct connection uses libjuice (Mozilla Public License 2.0, one file changed; its source: github.com/paullouisageneau/libjuice, the changed file: github.com/LLCOOLT/paper-cut).
+联机游玩的直接连接使用 libjuice（Mozilla Public License 2.0，修改了一个文件；源码：github.com/paullouisageneau/libjuice，修改的文件：github.com/LLCOOLT/paper-cut）。
+
+relay
+中继
+
+# The Players page's link line: how a player's messages go (both when some go direct, some by the relay)
+Relay
+中继
+
+Direct + Relay
+直连 + 中继
+
+# The way a player's messages go: UDP by a relay, or the slow way (UDP blocked)
+Relayed
+经中继
+
+Relayed (slow network)
+经中继（慢速网络）

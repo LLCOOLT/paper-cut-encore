@@ -1,0 +1,25 @@
+# Direct connection (port/src/common/online_ice_pc.c, port/settings/features/online_direct.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Direct connection
+Direktverbindung
+
+Online play's direct connection uses libjuice (Mozilla Public License 2.0, one file changed; its source: github.com/paullouisageneau/libjuice, the changed file: github.com/LLCOOLT/paper-cut).
+Die Direktverbindung des Online-Spiels nutzt libjuice (Mozilla Public License 2.0, eine Datei geändert; Quelltext: github.com/paullouisageneau/libjuice, die geänderte Datei: github.com/LLCOOLT/paper-cut).
+
+# The Players page: a player's messages go by the relay ("direct" when the direct connection is up)
+relay
+Relay
+
+# The Players page's link line: how a player's messages go (both when some go direct, some by the relay)
+Relay
+Relay
+
+Direct + Relay
+Direkt + Relay
+
+# The way a player's messages go: UDP by a relay, or the slow way (UDP blocked)
+Relayed
+Über Relay
+
+Relayed (slow network)
+Über Relay (langsames Netz)

@@ -1,0 +1,18 @@
+# Direct connection in Japanese for the JP release's own font: an English line, then its translation, then a blank line.
+
+Direct connection
+ダイレクトせつぞく
+
+Online play's direct connection uses libjuice (Mozilla Public License 2.0, one file changed; its source: github.com/paullouisageneau/libjuice, the changed file: github.com/LLCOOLT/paper-cut).
+オンラインプレイの　ダイレクトせつぞくには　libjuice（Mozilla Public License 2.0　1ファイルを　かいへん　ソース：github.com/paullouisageneau/libjuice　かいへんした　ファイル：github.com/LLCOOLT/paper-cut）を　つかっています
+
+# The Players page: a player's messages go by the relay ("direct" when the direct connection is up)
+relay
+リレー
+
+# The way a player's messages go: UDP by a relay, or the slow way (UDP blocked)
+Relayed
+リレーけいゆ
+
+Relayed (slow network)
+リレーけいゆ（おそいかいせん）

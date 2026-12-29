@@ -1,0 +1,19 @@
+# Place names (port/settings/features/place_names.cpp, port/src/aurora/place_names_aurora.c, port/src/common/place_names_pc.c; GitHub #84): an English line, then its translation, then a blank line.
+
+Place name on every area entry
+Название места при каждом входе в область
+
+Remake place names
+Названия мест из ремейка
+
+The Rogueport Sewers are called Rogueport Underground, as in the remake. With your own remake linked, every place it renamed goes by its name.
+Rogueport Sewers называется «Подземелье Rogueport», как в ремейке. Если подключить свой ремейк, каждое переименованное в нём место носит его название.
+
+Rogueport Underground
+Подземелье Rogueport
+
+Place names
+Названия мест
+
+The area's name on every area entry, and the remake's names for places.
+Название области при каждом входе и названия мест из ремейка.

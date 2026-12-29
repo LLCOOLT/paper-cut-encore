@@ -1,0 +1,2101 @@
+# What this game says in words of its own (words.inc): as in extern/paper_cut/assets/lang, the English text and its translation
+
+The game as it was released: every setting that changes play goes back to the game's own and is locked, with Text speed, Menu speed and Rewind. Turned off, your settings come back as they were. Races and leaderboards can require it.
+Игра в том виде, в каком вышла: все настройки, меняющие игру, возвращаются к исходным и блокируются, как и скорость текста, меню и перемотка. После выключения твои настройки вернутся. Гонки и рекорды могут требовать этот режим.
+
+The game as it was released. Every extra off.
+Игра, какой она вышла. Без дополнений.
+
+Easier fights and every helper.
+Бои легче и вся помощь.
+
+Easy battles and every helper: fast travel, a bigger bag, revives and retries.
+Лёгкие бои и вся помощь: быстрые переходы, сумка больше, воскрешения и повторы.
+
+Fast travel, a walking boost, shortcut pipes and storage at every Save Block.
+Быстрые переходы, быстрый шаг, трубы-короткие пути и склад у каждого блока сохранения.
+
+Mods made for the Switch game work: a folder or an archive with a romfs folder in it. Its texts, rooms, pictures, models and sounds play; changes to the program (exefs) don't.
+Моды для игры на Switch работают: папка или архив с папкой romfs. Тексты, комнаты, картинки, модели и звуки действуют, изменения программы (exefs) нет.
+
+Also a .7z or .rar of a mod.
+Также .7z или .rar с модом.
+
+a mod of game files
+мод из файлов
+
+Hold {Z} in the field (or the Item wheel key in Bindings) for a ring of your items: point at one and let go, or click or tap it.
+Удерживай {Z} на поле (или клавишу колеса предметов) - появится кольцо предметов: укажи и отпусти, щёлкни или коснись.
+
+Hold {Z} in the field for the item wheel: point at an item and let go.
+Удерживай {Z} на поле: колесо предметов. Укажи и отпусти.
+
+Everything on one half of the controller. Left hand: the stick moves, the D-pad is {A}, {B}, {X} and {Y}, the bumper {L}, the trigger {ZR}, the stick pressed in {Z}, Back {START}. Right hand: the right stick moves, the face buttons are as they are, bumper, trigger and stick press as on the left. {R}, {MINUS} and the D-pad's shortcuts have no button: they are in the menu. Change any button afterwards under Bindings; Reset all there undoes it.
+Всё на одной половине геймпада. Левая рука: стик - движение, крестовина - {A}, {B}, {X} и {Y}, бампер - {L}, курок - {ZR}, нажатие стика - {Z}, Back - {START}. Правая рука: движение правым стиком, четыре кнопки как есть, остальное как слева. {R}, {MINUS} и быстрые кнопки крестовины не назначены: они есть в меню. Потом всё можно сменить в управлении; «Сбросить всё» отменяет.
+
+The D-pad is {A}{B}{X}{Y}, LB {L}, LT {ZR}, LS {Z}.
+Крестовина: {A}{B}{X}{Y}, LB {L}, LT {ZR}, LS {Z}.
+
+The right stick moves; RB is {L}, RT {ZR}, RS {Z}.
+Движение правым стиком; RB {L}, RT {ZR}, RS {Z}.
+
+the bottom face button
+нижняя кнопка
+
+the right shoulder button
+правый бампер
+
+the left trigger
+левый курок
+
+the right trigger
+правый курок
+
+Triggers click at a point
+Курки срабатывают в точке
+
+Starts the game without the launcher. It still shows after a crash or when you go Back to the launcher.
+Запускает игру без лаунчера. Он появится после сбоя или по «Назад в лаунчер».
+
+Starts the game without the launcher.
+Запускает игру без лаунчера.
+
+Opens the folder with your saves and settings.txt.
+Открывает папку с сохранениями и settings.txt.
+
+Skip this screen next time. To see it again: Settings > General in the game.
+В следующий раз пропустить. Вернуть: Настройки > Общие в игре.
+
+Skip this next time
+Пропустить в другой раз
+
+File %d has changed since you left off here. Continue goes back to where you left off, and your next save then replaces the changed file.
+Файл %d изменился после твоего выхода. «Продолжить» вернёт тебя туда, а следующее сохранение заменит изменённый файл.
+
+How high level-ups can raise Mario's HP, FP and BP; with Enemies match your level on, enemies grow to match. Changes saves.
+Предел роста HP, FP и BP Марио; если враги подстраиваются под уровень, они растут тоже. Меняет сохранения.
+
+
+
+
+Mario carries up to 9,999 coins (a fourth digit on the screen), and a battle with Money Money pays up to 99.
+Марио носит до 9 999 монет (четвёртая цифра на экране), а бой с Money Money приносит до 99.
+
+After chapter 3, the Glitz Pit's guards let the champion into every room but the ring: every locker room, the champion's room and the office.
+После главы 3 охрана Glitz Pit пускает чемпиона в любую комнату, кроме ринга: во все раздевалки, комнату чемпиона и кабинет.
+
+After the ending, Toadsworth no longer stands in Rogueport's inn. Off, he stays there.
+После финала Тоадсворт уходит из гостиницы. Выкл.: он остаётся.
+
+Back in an area, its music picks up where it left off instead of starting over.
+Когда вы возвращаетесь в область, её музыка играет с того места, где остановилась, а не сначала.
+
+HP and FP at the left edge; Star Power, Star Points and coins at the right, in the field and in battle. Off: the 16:9 middle.
+HP и FP у левого края; Star Power, Star Points и монеты у правого, на карте и в бою. Выкл.: середина 16:9.
+
+Wider shows more of the sides of each scene; the game was built for 16:9, so rooms and scenes can end before the screen's edges.
+Шире - видно больше по бокам; игра сделана для 16:9, и комнаты и сцены могут кончаться раньше края экрана.
+
+The status bar, message windows and battle menus, larger or smaller than the game's. The status bar grows only while it fits the screen's width. The menu keeps its size.
+Строка состояния, окна текста и меню боя крупнее или мельче. Строка растёт, пока входит по ширине. Меню остаётся прежним.
+
+Your games don't match.
+Ваши игры не совпадают.
+
+Can't join: that room's game differs from yours (version, mods). Yours: %s
+Не войти: игра в той комнате другая (версия, моды). Твоя: %s
+
+Different game version (yours %s, your friend's %s): both need the same one.
+Разные версии игры (твоя %s, у друга %s): нужна одинаковая.
+
+A text pack changes the game's own messages (dialogue, names, items, menus) in any language: a mod with a messages folder. This writes every message of your game into the mods folder as a pack's starting point.
+Пакет текстов меняет сообщения игры (диалоги, имена, предметы, меню) на любом языке: мод с папкой messages. Здесь все сообщения твоей игры записываются в папку модов как основа пакета.
+
+Start the game to write the template: it reads the game's messages.
+Запусти игру, чтобы записать шаблон: она прочтёт тексты.
+
+Every message of your game, into the mods folder (text-pack-template), off until you turn it on.
+Все сообщения игры в папку модов (text-pack-template), выключено, пока не включишь.
+
+The game's message files couldn't be read.
+Файлы текстов не читаются.
+
+The launcher's stage builds like a pop-up book as it opens: the curtains part, the title unfolds and Mario and his partners spring up (once the game has run). Any button skips it.
+Сцена лаунчера раскрывается, как книжка-раскладушка: занавес, заголовок, Марио и напарники (когда игра уже запускалась). Любая кнопка пропускает.
+
+Where the picture has bars, a paper theatre's curtains and footlights stand in them instead of black. Made from the game's own stage curtain.
+Где у картинки полосы, вместо чёрного - занавес и рампа бумажного театра. Сделано из занавеса игры.
+
+Starts the game again; quick resume brings you back here.
+Перезапускает игру; быстрое продолжение вернёт тебя сюда.
+
+This is read as the game starts.
+Читается при запуске игры.
+
+The area's name each time you walk into one, not only the first: the big banner, or a small sign at the edge.
+Название места при каждом входе, а не только в первый раз: большая надпись или табличка у края.
+
+The area's name on every area entry.
+Название места при каждом входе.
+
+Item and badge descriptions gain their numbers: damage, targets, turns, Attack +1 and whether it stacks. In menus, shops and battle, with Balanced badges as it is set.
+В описаниях предметов и значков есть числа: урон, цели, ходы, Атака +1, сложение. В меню, магазинах и бою, с учётом сбалансированных значков.
+
+Mario dashes forward spinning, with the Spin Dash key or button in Bindings. With your Paper Mario ROM linked and its sounds on, it's Paper Mario's spin; with Paper Mario 64 badges on, Rowf sells badges that improve it.
+Марио мчится вперёд волчком - кнопка рывка в управлении. С твоим ROM Paper Mario и его звуками это вихрь из Paper Mario; со значками Paper Mario 64 Роуф продаёт улучшения.
+
+Which tracks the Jukebox lists: those heard on this file; also a chapter's once it's done and all its Shine Sprites are found; or every track.
+Мелодии музыкального автомата: услышанные в этом файле; также из главы, где найдены все Сияния; или все.
+
+Choose Paper Mario 64's or Super Paper Mario's soundtrack above first: its places are listed here.
+Сначала выбери выше музыку Paper Mario 64 или Super Paper Mario: её места будут здесь.
+
+Choose Paper Mario 64's or Super Paper Mario's soundtrack first.
+Сначала выбери музыку Paper Mario 64 или Super Paper Mario.
+
+Places' music lists the places of Paper Mario 64's or Super Paper Mario's soundtrack, whichever is chosen above.
+Музыка мест показывает места выбранной выше музыки: Paper Mario 64 или Super Paper Mario.
+
+The music of the usual battles here, from the game's own battle tracks. A pick here stays when the music is shuffled.
+Музыка обычных боёв здесь, из боевых мелодий игры. Выбор остаётся, когда музыка перемешана.
+
+R-stick
+R-стик
+
+R-stick up
+R-стик вверх
+
+R-stick down
+R-стик вниз
+
+R-stick left
+R-стик влево
+
+R-stick right
+R-стик вправо
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it.
+Твоя музыка: файлы из папки music звучат вместо треков, по которым они названы. Вперемешку: музыка каждой комнаты — другая из игры, полевая вместо полевой, боевая вместо боевой; сцены, джинглы и фанфары не меняются. С твоей музыкой к ним добавляются файлы из папки. Из Paper Mario 64: с привязанным ROM Paper Mario (Игры и моды) в каждом месте и бою звучит подходящая песня Paper Mario, везде или примерно в половине областей. Из Super Paper Mario: с привязанным собственным диском («Игры и моды» > Super Paper Mario). Слышишь только ты.
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Only you hear it.
+Твоя музыка: файлы из папки music звучат вместо треков, по которым они названы. Вперемешку: музыка каждой комнаты — другая из игры, полевая вместо полевой, боевая вместо боевой; сцены, джинглы и фанфары не меняются. С твоей музыкой к ним добавляются файлы из папки. Из Paper Mario 64: с привязанным ROM Paper Mario (Игры и моды) в каждом месте и бою звучит подходящая песня Paper Mario, везде или примерно в половине областей. Слышишь только ты.
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it. Color Splash's, The Origami King's or Sticker Star's: Other soundtracks, below.
+Твоя музыка: файлы из папки music звучат вместо треков, по которым они названы. Вперемешку: музыка каждой комнаты — другая из игры, полевая вместо полевой, боевая вместо боевой; сцены, джинглы и фанфары не меняются. С твоей музыкой к ним добавляются файлы из папки. Из Paper Mario 64: с привязанным ROM Paper Mario (Игры и моды) в каждом месте и бою звучит подходящая песня Paper Mario, везде или примерно в половине областей. Из Super Paper Mario: с привязанным собственным диском («Игры и моды» > Super Paper Mario). Слышишь только ты. Из Color Splash, The Origami King или Sticker Star: Другие саундтреки, ниже.
+
+With Paper Mario 64's or Super Paper Mario's soundtrack chosen: each place and the track it plays, any one changed to another of its tracks or the game's own, and shared as a code.
+С музыкой Paper Mario 64 или Super Paper Mario: каждое место и его мелодия, её можно сменить на другую или на игровую и передать кодом.
+
+GameCube: 10, 20 with the Strange Sack
+GameCube: 10, 20 со Strange Sack
+
+Normal: 15, 20 with the Strange Sack
+Обычно: 15, 20 со Strange Sack
+
+Game rules
+Правила игры
+
+The world flipped left to right, with the stick turned around to match while Mario walks. Menus and messages stay readable.
+Мир отражён слева направо, а стик развёрнут под стать, пока Марио идёт. Меню и сообщения остаются читаемыми.
+
+The game held where it is, the camera all the way round Mario, up and down, in and out, the HUD hidden or not, a filter, a frame and depth of field, and a picture taken. {PHOTO}; then the sticks move the camera, {OK:Return} takes the picture, {CLEAR:1} changes the filter, {LB:2} the depth of field, {RB:3} the frame, {NORTH:H} hides the HUD, {BACK:Escape} goes back. The pictures go to the photos folder; the Journal's Photos show them.
+Игра замирает на месте, камера — вокруг Марио со всех сторон, вверх и вниз, ближе и дальше, HUD скрыт или нет, фильтр, рамка и глубина резкости — и снимок. {PHOTO}; затем стики двигают камеру, {OK:Return} делает снимок, {CLEAR:1} меняет фильтр, {LB:2} — глубину резкости, {RB:3} — рамку, {NORTH:H} скрывает HUD, {BACK:Escape} — назад. Снимки попадают в папку photos; их показывает раздел «Фото» в журнале.
+
+No mods yet. A mod is a folder or a .zip file with a romfs folder; Add a mod or drop one here.
+Модов пока нет. Мод - папка или .zip с папкой romfs; добавь мод или брось его сюда.
+
+On the moon, blast all eleven rocks round its craters with Bobbery.
+На луне взорви с Bobbery все одиннадцать скал вокруг кратеров.
+
+On the Journal's map, {R} or its key takes Mario straight to Rogueport's plaza, when fast travel could.
+На карте Журнала {R} или её кнопка сразу переносит Марио на площадь Rogueport, когда быстрое перемещение могло бы.
+
+Places with no name banner of their own get one the first time you walk in: Rogueport Underground, the Pit of 100 Trials, the Excess Express, Flurrie's House and more.
+Места, для которых игра не показывает табличку с названием, получают её при первом входе: канализация, Pit of 100 Trials, Excess Express, дом Флёрри и другие.
+
+Moon
+Луна
+
+Party games, battles, runs, the story's extras and the daily ones: every mode, each on its own page.
+Игры для компании, битвы, забеги, дополнения к сюжету и ежедневные режимы: каждый режим на своей странице.
+
+Only what you ticked is added to the world. Modes and Multiplayer: in the Start menu's Settings.
+В мир добавится только отмеченное. Режимы и Мультиплеер: в настройках меню «Старт».
+
+Only what you ticked is added to the world. Modes: in the Start menu's Settings.
+В мир добавится только отмеченное. Режимы: в настройках меню «Старт».
+
+Only what you ticked is added. Multiplayer: in the Start menu's Settings.
+Добавится только отмеченное. Мультиплеер: в настройках меню «Старт».
+
+Only what you ticked is added.
+Добавится только отмеченное.
+
+Nothing is added: Rogueport is as it was.
+Ничего не добавляется: Rogueport как прежде.
+
+Quit Paper Cut Encore?
+Выйти из Paper Cut Encore?
+
+Paper Cut Encore closes. Your settings are kept.
+Paper Cut Encore закроется. Настройки сохранятся.
+
+Not a reset: the Japanese release's content, on or off together: the screen flashes (warning: rapid flashing light), the 1000 X-Nauts, the bad ending and the Trial Stew. Each one is also below, to change on its own.
+Не сброс: содержимое японской версии, вкл. или выкл. вместе: вспышки экрана (внимание: быстрые вспышки света), 1000 X-Nauts, плохая концовка и Trial Stew. Каждое есть и ниже, чтобы менять по отдельности.
+
+Your game
+Ваша игра
+
+the Nintendo Switch remake
+Ремейк для Nintendo Switch
+
+The GameCube game
+Игра для GameCube
+
+A file...
+Файл...
+
+Missing folder
+Папка не найдена
+
+None yet. Add the folder that you extracted from your own copy of the game.
+Пока нет. Добавьте папку, извлечённую из вашей собственной копии игры.
+
+Add the folder of your copy of the game to play.
+Добавьте папку вашей копии игры, чтобы играть.
+
+Or drop the game's folder on this window.
+Или перетащите папку игры в это окно.
+
+Close the menu: it begins as soon as Mario can walk.
+Закройте меню: начнётся, как только Марио сможет идти.
+
+In Riverside Station, blow all the posters off the walls with Flurrie's gust, layer by layer.
+На Riverside Station сдуй порывом Flurrie все плакаты со стен, слой за слоем.
+
+In Petal Meadows, find the three Star Pieces and the pipe hidden there with Ms. Mowz.
+В Petal Meadows найди с Ms. Mowz три спрятанных там Star Pieces и трубу.
+
+Smooths jagged edges in the finished picture; costs a little graphics card time.
+Сглаживает зубчатые края готовой картинки; требует немного времени видеокарты.
+
+Saved to Pictures/Paper Cut Encore and to the Journal's Photos book. {SCREENSHOT} takes one from anywhere.
+Сохранено в «Изображения/Paper Cut Encore» и в фотоальбоме журнала. {SCREENSHOT} делает снимок в любой момент.
+
+Needs a display with HDR turned on (on Windows: Settings, System, Display, Use HDR) and a graphics driver that offers it to this game.
+Нужен экран с включённым HDR (в Windows: Параметры, Система, Дисплей, Использовать HDR) и драйвер видеокарты, который предлагает его этой игре.
+
+Not available here: needs a display with HDR turned on and a graphics driver that offers it to this game.
+Здесь недоступно: нужен экран с включённым HDR и драйвер видеокарты, который предлагает его этой игре.
+
+This save is in use by another program. It loads once it is free.
+Это сохранение занято другой программой: оно загрузится, как только освободится.
+
+The game's own names: those Paper Cut knows, and all others that this file has set.
+Собственные названия игры: известные Paper Cut и все остальные, заданные в этом файле.
+
+How large the picture's window is; left and right change it. You can also drag its edges.
+Размер окна с картинкой; меняется влево и вправо. Можно также тянуть за края окна.
+
+%s (%d coins)
+%s (монет: %d)
+
+A race is on: hold L and R to stop it.
+Идёт гонка: удерживайте L и R, чтобы остановить её.
+
+A thing for another world
+Вещь для другого мира
+
+After a turn of Stylish moves, Superguards or a big finish, Replay shows its last seconds again; Save keeps them here until the game closes.
+После хода со стильными приёмами, суперзащитой или эффектным финалом «Повтор» снова показывает последние секунды; «Сохранить» хранит их здесь до закрытия игры.
+
+Battle Trunk Pack
+Набор Battle Trunk
+
+Courage Shell Pack
+Набор Courage Shell
+
+Egg
+Яйцо
+
+Every room of the world: pick an area, then a room, then a way in.
+Все комнаты мира: выберите область, затем комнату, затем вход.
+
+Exhibit
+Экспонат
+
+Exhibits
+Экспонаты
+
+Guest
+Гость
+
+It begins once this page is closed. Hold L and press + to stop and save it.
+Начнётся, когда эта страница закроется. Удерживая L, нажмите +, чтобы остановить и сохранить.
+
+Its character is there from the next start.
+Персонаж появится при следующем запуске.
+
+Its code part is left out: it changes the console's program, which can't work here.
+Часть с кодом пропущена: она меняет программу консоли, а здесь это не работает.
+
+Joy-Con colours
+Цвета Joy-Con
+
+Key
+Клавиша
+
+Linking the game
+Подключение игры
+
+Loose pictures
+Отдельные картинки
+
+Mario is there already.
+Марио уже там.
+
+None is left to be found.
+Больше искать нечего.
+
+Notes in this room
+Записки в этой комнате
+
+Older saves
+Более старые сохранения
+
+One-handed
+Одной рукой
+
+Our fortress|Bowser's Castle|Not now
+Наша крепость|Замок Боузера|Не сейчас
+
+Paper Cut Encore is under the MIT licence. It has parts of other people's work in it:
+Paper Cut Encore распространяется по лицензии MIT. В нём есть части чужих работ:
+
+Paper Cut's own
+Собственные Paper Cut
+
+Paper Cut's settings page, at this place.
+Страница настроек Paper Cut, на этом месте.
+
+Pin
+Закрепить
+
+Players 2 to 4 pick theirs here while they play.
+Игроки 2–4 выбирают здесь своё во время игры.
+
+Pose
+Поза
+
+Previous
+Назад
+
+Put the card or the drive back, then try again with OK. Cancel quits; what wasn't saved is lost.
+Верните карту или диск и повторите попытку кнопкой «ОК». «Отмена» закроет игру; несохранённое пропадёт.
+
+Record a way of your own, then race it: its Mario runs beside you in the same rooms. Each room is a split: how far ahead or behind the ghost you are there. A faster run takes the ghost's place.
+Запишите собственный путь, а затем соревнуйтесь с ним: его Марио бежит рядом в тех же комнатах. Каждая комната — промежуточный результат: насколько вы впереди призрака или позади. Более быстрый забег занимает место призрака.
+
+Swap sticks
+Поменять стики местами
+
+Thanks! Anything else?
+Спасибо! Что-нибудь ещё?
+
+The app closes now. Open it again: it begins with the launcher.
+Приложение сейчас закроется. Откройте его снова: оно начнётся с лаунчера.
+
+The file can't be read, or it is too large.
+Файл не читается или слишком велик.
+
+The game's files can't be read any more:
+Файлы игры больше не читаются:
+
+The graphics card stopped twice in a few minutes.
+Видеокарта дважды остановилась за несколько минут.
+
+The graphics card stopped, so Paper Cut has to close. Open it again to go on.
+Видеокарта остановилась, и Paper Cut нужно закрыть. Откройте его снова, чтобы продолжить.
+
+The key fits, but this door isn't meant to open yet. Win more matches first!
+Ключ подходит, но эта дверь пока не должна открываться. Сначала выиграйте больше боёв!
+
+The lid won't budge. Maybe it will open once things around here have settled down.
+Крышка не поддаётся. Может, она откроется, когда здесь всё уляжется.
+
+The list opens once this page is closed.
+Список откроется, когда эта страница закроется.
+
+The replay can't be played here.
+Здесь нельзя воспроизвести повтор.
+
+The way in that Mario arrives by.
+Вход, через который приходит Марио.
+
+Their full texts are in THIRD_PARTY.txt beside the program.
+Полные тексты — в файле THIRD_PARTY.txt рядом с программой.
+
+This picture can't be read.
+Эту картинку не удаётся прочитать.
+
+Using the host's settings
+С настройками хоста
+
+Where you were is kept.
+Место, где вы были, сохранено.
+
+You have a bad feeling about this... Something you'll need after this fight isn't with you yet!
+У вас дурное предчувствие... При вас ещё нет того, что понадобится после этого боя!
+
+You play in the host's game now.
+Теперь вы играете в игре хоста.
+
+not read
+не прочитано
+
+not written
+не записано
+
+Your friend scans it with their phone, and Paper Cut Encore opens on this room.
+Друг сканирует его телефоном, и Paper Cut Encore открывается в этой комнате.
+
+Lists the rooms you host on other Paper Cut Encore games on your home network, to join without a code. Only your network hears it, never the internet.
+Показывает комнаты, которые ты хостишь, в других копиях Paper Cut Encore в твоей домашней сети, чтобы к ним можно было присоединиться без кода. Слышит только твоя сеть, не интернет.
+
+Your friend has a newer Paper Cut Encore.
+У друга более новая версия Paper Cut Encore.
+
+Your friend has an older Paper Cut Encore.
+У друга более старая версия Paper Cut Encore.
+
+Online play goes through Paper Cut Encore's relay or a faster route, both on Cloudflare. A room's play is sealed. Neither can read it, unless you list the room: then the relay knows its code. Your internet address is kept only as a salted hash, for limits. Your name shows with listed rooms, board times, bingo and hubs; board times can't be removed. Paper notes have no time limit (you can take yours back), echoes show for 14 days, and letters go once collected or after 7 days. In a room, other players see your internet address only if you both allow Direct connection. Play by address always shows it. Nothing is sold or shared.
+Онлайн-игра идёт через ретранслятор Paper Cut Encore или более быстрый маршрут, оба в Cloudflare. Игра в комнате запечатана. Ни там, ни там её не могут прочитать, если только ты не показываешь комнату в списке: тогда ретранслятор знает её код. Твой интернет-адрес хранится только как хеш с солью, для лимитов. Твоё имя видно в открытых комнатах, временах в таблицах рекордов, бинго и хабах; времена в таблицах рекордов удалить нельзя. У бумажных записок нет срока (свои можно забрать), эхо видно 14 дней, а письма удаляются, когда их забрали, или через 7 дней. В комнате другие игроки видят твой интернет-адрес, только если вы оба разрешили прямое подключение. Игра по адресу всегда его показывает. Ничего не продаётся и не передаётся.
+
+Copied: send the link, and a click on it opens Paper Cut Encore on this room.
+Скопировано: отправь ссылку — по клику на неё Paper Cut Encore откроется в этой комнате.
+
+That isn't Paper Cut Encore's relay.
+Это не ретранслятор Paper Cut Encore.
+
+The relay sent something that isn't Paper Cut Encore's.
+Ретранслятор прислал что-то не от Paper Cut Encore.
+
+Another version of Paper Cut Encore or of the game: it can't be joined from here.
+Другая версия Paper Cut Encore или игры: отсюда к ней не присоединиться.
+
+That's %s, from Paper Mario.\n\nMax HP is %d.
+Это %s из Paper Mario.\n\nМакс. HP: %d.
+
+Luigi's friends are waiting in Rogueport.
+Друзья Луиджи ждут в Rogueport.
+
+Talk to them to bring them along.
+Поговорите с ними, чтобы взять их с собой.
+
+The host started a battle puzzle: you solve it together.
+Хост начал боевую головоломку: вы решаете её вместе.
+
+The file picker didn't open (%s). Put the game's folder in this folder, then press Add again: %s
+Окно выбора файла не открылось (%s). Положи папку игры в эту папку и нажми «Добавить» снова: %s
+
+Original look and HD
+Оригинальный вид и HD
+
+Hold {B} with the Super Hammer, {A} for a Spring Jump or {ZR} in Paper Mode with Tube Mode, and let go of the stick: after a second it spins for you. {SPIN} spins it while held.
+Держи {B} с Super Hammer, {A} для Spring Jump или {ZR} в режиме бумаги с Tube Mode и отпусти стик: через секунду он крутится за тебя. {SPIN} крутит, пока держишь.
+
+Paper Cut's own world
+Собственный мир Paper Cut
+
+Slots of the game "Paper Cut" play here: achievements and Paper Cut's own places. The game's own places need the open world, which this game hasn't got.
+Здесь играют слоты игры "Paper Cut": достижения и собственные места Paper Cut. Местам самой игры нужен открытый мир, которого здесь нет.
+
+%s: no room for %d. Remove some of yours, and they join at the next start.
+%s: нет места для %d. Убери что-то из своих, и они войдут при следующем запуске.
+
+What's new in Paper Cut Encore %s
+Что нового в Paper Cut Encore %s
+
+Pick WAV, OGG, OPUS, MP3 or FLAC files to copy into the music folder.
+Выбери файлы WAV, OGG, OPUS, MP3 или FLAC, чтобы скопировать в папку музыки.
+
+The game's own enemy and boss models, turning round, chapter by chapter, on the Start menu's Settings tab (Modes, Story, Trophy room). A chapter opens once its story is done and half the Star Pieces of its areas are found. Your own pictures are in the Journal's Photos book.
+Модели врагов и боссов из самой игры, вращающиеся, по главам, во вкладке «Опции» меню Start (Режимы, Сюжет, Зал трофеев). Глава открывается, когда её сюжет пройден и найдена половина Star Piece её областей. Твои снимки — в книге «Фото» в Журнале.
+
+Everyone speaks with the message window's plain blip, as in the original, and not with a voice of their own.
+Все говорят простым писком окна сообщений, как в оригинале, а не своими голосами.
+
+Vivian's lines as in this game
+Реплики Vivian как в этой игре
+
+The lines about Vivian as this game wrote them, which present her as a trans woman, as the Japanese original does: the first meeting with the Three Shadows, Goombella's Tattle, the Tattle Log, the party menu, Twilight Town and the epilogue. Off: as the GameCube game has them in your language, from your linked disc of it.
+Реплики о Vivian, как их написала эта игра: она представлена как трансженщина, как в японском оригинале: первая встреча с Three Shadows, Tattle от Goombella, Журнал Tattle, меню отряда, Twilight Town и эпилог. Выкл.: как в игре GameCube на твоём языке, с привязанного диска.
+
+Corrects a slip in the English of your linked Paper Mario 64: Bow's home in Forever Forest is a mansion, not a castle.
+Исправляет ошибку в английском тексте привязанной Paper Mario 64: дом Bow в Forever Forest — особняк, а не замок.
+
+AltStore and SideStore update Paper Cut Encore from its source: add it once.
+AltStore и SideStore обновляют Paper Cut Encore из его источника: добавь его один раз.
+
+Updated to Paper Cut Encore %s.
+Обновлено до Paper Cut Encore %s.
+
+Paper Cut Encore %s is out
+Вышла Paper Cut Encore %s
+
+At start, checks online whether a newer Paper Cut Encore is out.
+При запуске проверяет в сети, нет ли новой Paper Cut Encore.
+
+Arrow up
+Стрелка вверх
+
+Arrow down
+Стрелка вниз
+
+Arrow left
+Стрелка влево
+
+Arrow right
+Стрелка вправо
+
+Right Ctrl
+Правый Ctrl
+
+Page up
+Page up
+
+Page down
+Page down
+
+Left stick pressed in
+Нажатие левого стика
+
+Right stick pressed in
+Нажатие правого стика
+
+Start (Options)
+Start (Options)
+
+Back (Create)
+Назад (Create)
+
+Number pad 
+Num 
+
+Leave the room first.
+Сначала покинь комнату.
+
+{A}: raise the curtain. {X}: the kit. {Y}: the next chapter. {B}: back.
+{A}: поднять занавес. {X}: набор. {Y}: следующая глава. {B}: назад.
+
+Lua can't be started
+Lua не запускается
+
+Turn on Party modes from Lua mods first.
+Сначала включи вечеринки из Lua-модов.
+
+Host a room first.
+Сначала создай комнату.
+
+Another one is running.
+Уже идёт другой.
+
+It needs more players in the room.
+Нужно больше игроков в комнате.
+
+Mod party modes
+Вечеринки из модов
+
+Only the host can stop it.
+Остановить может только хост.
+
+None of your mods has one.
+Ни в одном твоём моде такого нет.
+
+Bowser's minions: {L} or {R} picks another.
+Прислужники Боузера: {L} или {R} выберет другого.
+
+Hologram Peach
+Голограмма Пич
+
+Player 2 joined: their stick walks a hologram Peach.
+Игрок 2 вошёл: его стик водит голограмму Пич.
+
+Player 2 joined: their stick walks one of Bowser's minions.
+Игрок 2 вошёл: его стик водит прислужника Боузера.
+
+Builds up attack power. With several badges, more than Charge.
+Копит силу атаки. С несколькими значками — больше, чем «Накопить силу».
+
+Content the game still has but never uses, put back: cut badges sold for coins in Rogueport's plaza, Boggly Woods' other enemies and three battles nothing starts. Each has a page in the Director's Cut journal below. Its enemies and battles from the next room.
+То, что есть в игре, но не используется, возвращено: вырезанные значки за монеты на площади Rogueport, другие враги Boggly Woods и три боя, которые ничто не запускает. У каждого страница в журнале режиссёрской версии ниже. Враги и бои — со следующей комнаты.
+
+Wear this to use Super Charge. The first badge builds up as much as Charge, each further one twice as much. A move cut from the original game.
+Надень, чтобы использовать Super Charge. Первый значок копит как «Накопить силу», каждый следующий — вдвое. Приём, вырезанный из оригинальной игры.
+
+Wear this to let your partner use Super Charge, which builds up more than Charge once several are worn. A move cut from the original game.
+Надень, чтобы напарник использовал Super Charge, который с несколькими значками копит больше, чем «Накопить силу». Приём, вырезанный из оригинальной игры.
+
+Boggly Woods has a second set of enemy groups in its data, chosen by a flag nothing in the game ever sets. With Director's Cut its field enemies draw from that set.
+В данных Boggly Woods есть второй набор групп врагов, выбираемый флагом, который в игре никогда не ставится. С режиссёрской версией враги на поле берутся из него.
+
+Three lost battles
+Три потерянных боя
+
+The Rogueport sewers, Pirate's Grotto and the X-Naut Fortress each have a battle in their data that no enemy leads to: three Spanias, a Bill Blaster with a Bulky Bob-omb, and four X-Nauts with a scientist. With Director's Cut an enemy of the same area sometimes does.
+В канализации Rogueport, Pirate's Grotto и X-Naut Fortress в данных есть по бою, к которому не ведёт ни один враг: три Spania, Bill Blaster с Bulky Bob-omb и четыре Икс-наута с учёным. С режиссёрской версией враг из той же области иногда ведёт к нему.
+
+{A} is Mario's, {B} Luigi's: press as he lands, or let go at the mark!
+{A} — Марио, {B} — Луиджи: жми, когда он приземляется, или отпусти на метке!
+
+Press {A} as your brother lands, or let go at the meter's mark!
+Нажми {A}, когда брат приземлится, или отпусти на метке шкалы!
+
+A fire attack
+Атака огнём
+
+An ice attack
+Атака льдом
+
+An explosion
+Взрыв
+
+An electric attack
+Электрическая атака
+
+A spell
+Заклинание
+
+An attack
+Атака
+
+Can't be guarded
+Защититься нельзя
+
+Guard only: no Superguard
+Только защита: без суперзащиты
+
+Superguard: hits it back
+Суперзащита: даёт сдачи
+
+Superguard: blocks it
+Суперзащита: блокирует
+
+Here you go! You're wearing the title %s now.
+Держи! Теперь у тебя звание %s.
+
+Here you go! %s is in your bag.
+Держи! %s в твоей сумке.
+
+There's nothing at the counter for you right now. Come back with more tickets!
+Сейчас на стойке для тебя ничего нет. Приходи с большим числом билетов!
+
+Here's what's at the counter today.
+Вот что сегодня на стойке.
+
+Enjoy the show!
+Приятного сеанса!
+
+No save of the game in that file.
+В этом файле нет сохранения игры.
+
+That save's room isn't in this game.
+Комнаты из этого сохранения нет в этой игре.
+
+That save couldn't be loaded here.
+Это сохранение здесь не удалось загрузить.
+
+Linked: 
+Привязано: 
+
+File or folder not found — choose it again or unlink.
+Файл или папка не найдены — выбери снова или отвяжи.
+
+Pick your own disc image of the GameCube game (.iso or .gcm), or the folder with its files, to hear its music and its sounds, to read its texts, and to have its look over this game's, each with a switch of its own in the settings.
+Выбери свой образ диска игры GameCube (.iso или .gcm) или папку с её файлами, чтобы слышать её музыку и звуки, читать её тексты и накладывать её вид на эту игру — у каждого свой переключатель в настройках.
+
+Color Splash Soundtrack
+Саундтрек Color Splash
+
+Folder not found — choose it again or unlink.
+Папка не найдена — выбери снова или отвяжи.
+
+Pick a folder of audio files extracted from your own copy of Paper Mario: Color Splash.
+Выбери папку с аудиофайлами, извлечёнными из твоей копии Paper Mario: Color Splash.
+
+The Origami King Soundtrack
+Саундтрек The Origami King
+
+Pick a folder of audio files extracted from your own copy of Paper Mario: The Origami King.
+Выбери папку с аудиофайлами, извлечёнными из твоей копии Paper Mario: The Origami King.
+
+No supported audio files (.mp3, .flac, .wav, .m4a, .ogg, .opus, .bfstm, .bcstm, .brstm, .dsp, .stm) found in that folder.
+В этой папке нет поддерживаемых аудиофайлов (.mp3, .flac, .wav, .m4a, .ogg, .opus, .bfstm, .bcstm, .brstm, .dsp, .stm).
+
+Unknown game id.
+Неизвестный id игры.
+
+Signature cards
+Фирменные карты
+
+It holds more than a mod can.
+Там больше, чем может быть в моде.
+
+There isn't enough room for it.
+Для этого не хватает места.
+
+There is no mod for this game in it.
+Там нет мода для этой игры.
+
+It holds several mods: add it on the Mods page, which takes each of them.
+Там несколько модов: добавь на странице «Моды», она возьмёт каждый.
+
+Paper Cut Encore mods:
+Моды Paper Cut Encore:
+
+Paper notes are off
+Записки выключены
+
+Switch them on in the row above.
+Включи их в строке выше.
+
+Left and right choose the phrase.
+Влево и вправо выбирают фразу.
+
+It is left where Mario stands: three of yours a room, ten a day in an area.
+Остаётся там, где стоит Марио: три твоих на комнату, десять в день в области.
+
+Left and right choose the word.
+Влево и вправо выбирают слово.
+
+The other game isn't this version's online play: both need the same version.
+Другая игра — не сетевая игра этой версии: версии должны совпадать.
+
+Your friend has a newer Paper Cut Encore: update this one.
+У друга новее Paper Cut Encore: обнови свою.
+
+Your friend has an older Paper Cut Encore: they have to update.
+У друга старее Paper Cut Encore: ему нужно обновить.
+
+The relay isn't answering right now: try again later.
+Ретранслятор не отвечает: попробуй позже.
+
+ABC / abc
+ABC / abc
+
+Paper Cut Encore
+Paper Cut Encore
+
+This key can't be one of the game's.
+Эту клавишу в игре использовать нельзя.
+
+One button, or two that aren't triggers.
+Одна кнопка или две, но не курки.
+
+Choose, then press the key or button. Right-click or Delete: none.
+Выбери, затем нажми клавишу или кнопку. Правый клик или Delete: нет.
+
+A key or button that also plays the game does nothing here: hold two buttons, or take a free one.
+Клавиша или кнопка, что играет в игре, тут ничего не делает: зажми две или возьми свободную.
+
+Copies all your saves and what is kept beside them into a dated folder, and puts one of those copies back.
+Копирует все сохранения и то, что при них, в папку с датой и возвращает одну из таких копий.
+
+Takes a save of the GameCube game, of Paper Cut, or of this game on a console or in an emulator. What it replaces is backed up first.
+Берёт сохранение игры GameCube, Paper Cut или этой игры на консоли или в эмуляторе. То, что заменяется, сначала уходит в копии.
+
+Copies your saves into a folder, for this game on a console or in an emulator, or carries the file you are playing over into a save of the GameCube game (Paper Cut's, or one from an emulator).
+Копирует сохранения в папку для этой игры на консоли или в эмуляторе, или переносит текущий файл в сохранение игры GameCube (из Paper Cut или эмулятора).
+
+Brings the settings, the saves and what is kept with them from the save folder of another copy of Paper Cut Encore. The older folder stays as it is.
+Переносит настройки, сохранения и всё при них из папки сохранений другой копии Paper Cut Encore. Старая папка остаётся как есть.
+
+The files kept beside the four of the title screen: play one again, name it or delete it.
+Файлы, что хранятся рядом с четырьмя на титульном экране: играй снова, называй или удаляй.
+
+It begins on the title screen, once the menu is closed.
+Начнётся на титульном экране после закрытия меню.
+
+Test controller
+Тестовый контроллер
+
+Test controller without a number
+Тестовый контроллер без номера
+
+A friend's code, pasted or typed, in this loadout's place.
+Код друга, вставленный или набранный, вместо этого набора.
+
+The graphics card stopped, so Paper Cut Encore has to close. Open it again to go on.
+Видеокарта остановилась, и Paper Cut Encore должен закрыться. Открой снова, чтобы продолжить.
+
+Couldn't install %s: %s
+Не удалось установить %s: %s
+
+Updated %s from %s to %s.
+Обновлён %s с %s до %s.
+
+Updated %s.
+Обновлён %s.
+
+Put %s into the textures folder.
+%s помещён в папку текстур.
+
+%s only changes the console's program. Such mods can't work here.
+%s меняет только программу консоли. Такие моды здесь не работают.
+
+%s is for the GameCube version. This game is another program, so it can't work here.
+%s для версии GameCube. Эта игра — другая программа, здесь он не работает.
+
+%s: no mod for this game in it
+%s: в нём нет мода для этой игры
+
+Installed %s: a texture pack for %s
+Установлен %s: пак текстур для %s
+
+Mods (.zip, .ttydmod, .7z, .rar, .lua, .png, .dds, .json)
+Моды (.zip, .ttydmod, .7z, .rar, .lua, .png, .dds, .json)
+
+Show the hello line
+Показывать приветствие
+
+My Mushroom
+Мой Mushroom
+
+Put a WAV here named as one of the game's sounds (SE_SYS_Menu_Cursor.wav: the hand in the menus) to play it in its place.\n
+Положи сюда WAV с именем одного из звуков игры (SE_SYS_Menu_Cursor.wav: рука в меню), и он будет играть вместо него.\n
+
+Original characters
+Оригинальные персонажи
+
+Mario, partners, everyone you meet and the enemies as the GameCube game's paper figures.
+Марио, напарники, все встречные и враги как бумажные фигурки игры GameCube.
+
+Original look
+Оригинальный вид
+
+The GameCube game's look over this one, from your linked disc of it: its pictures and figures take the place of this game's, part by part. Nothing changes but what you see.
+Вид игры GameCube поверх этой, с привязанного диска: её картинки и фигурки заменяют здешние по частям. Меняется только то, что видно.
+
+Original icons
+Оригинальные иконки
+
+Items, badges and the small pictures of the bar and of battles.
+Предметы, значки и маленькие картинки панели и боёв.
+
+Original menus
+Оригинальные меню
+
+Speech balloons, windows, bars, cursors, counters and the letters' pictures. What has words painted into it stays this game's.
+Пузыри, окна, панели, курсоры, счётчики и картинки букв. То, где нарисованы слова, остаётся из этой игры.
+
+Original titles and signs
+Оригинальные заголовки и вывески
+
+The title's logo and the banner with the name of a place.
+Логотип на титуле и плашка с названием места.
+
+Nintendo logo
+Логотип Nintendo
+
+Systems logo
+Логотип систем
+
+GameCube sounds
+Звуки GameCube
+
+The short sounds of the GameCube game, from your linked disc of it, in the place of this game's.
+Короткие звуки игры GameCube с привязанного диска вместо здешних.
+
+Original Tattle pictures
+Оригинальные картинки Tattle
+
+The Tattle Log and the Tattle card show the enemies as the GameCube game does.
+Журнал Tattle и карточка Tattle показывают врагов так же, как игра GameCube.
+
+Text from the original
+Текст из оригинала
+
+The words of the GameCube game, from your linked disc of it, wherever both games have the same text. A European disc has five languages; the one that the game's text is in now is taken.
+Слова игры GameCube с привязанного диска везде, где у обеих игр один текст. На европейском диске пять языков; берётся тот, на котором сейчас текст игры.
+
+Mario is not free
+Марио занят
+
+Drop held items down to 15 first.
+Сначала оставь не больше 15 предметов.
+
+It isn't in this game yet.
+Этого в игре пока нет.
+
+Their spikes hurt whoever touches them, and a hammer does. Earth Tremor doesn't.
+Их шипы ранят любого, кто тронет, и молот тоже. Earth Tremor — нет.
+
+Spikes on both, so Goombella can't touch them: Mario's hammer, one each turn.
+Шипы у обоих, Goombella их не тронет: молот Марио, по одному за ход.
+
+The boss can't make that attack yet: it comes later in the fight.
+Босс пока не может так атаковать: это будет позже в бою.
+
+It has enemies from the Enemy maker: play it from the settings, Modes, Battle maker.
+Там враги из Конструктора врагов: играй из настроек, Режимы, Конструктор боёв.
+
+One of its enemies isn't met in that place in this game.
+Один из его врагов в этой игре в том месте не встречается.
+
+This game doesn't have one of its badges.
+Одного из его значков в этой игре нет.
+
+This game doesn't have one of its items.
+Одного из его предметов в этой игре нет.
+
+Nintendo Switch, version 1.0.0 or 1.0.1
+Nintendo Switch, версия 1.0.0 или 1.0.1
+
+Nintendo Switch, 1.0.1
+Nintendo Switch, 1.0.1
+
+Nintendo Switch, 1.0.0
+Nintendo Switch, 1.0.0
+
+Looking for your game's files.
+Ищу файлы твоей игры.
+
+Reading your own files, on this device only.
+Читаю твои файлы только на этом устройстве.
+
+Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.
+Paper Cut Encore запускает Paper Mario: The Thousand-Year Door как обычную программу, без эмулятора. Нужна твоя копия игры для Nintendo Switch, версии 1.0.0 или 1.0.1: папка, извлечённая из неё.
+
+Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.
+Настройки, режимы и добавки Paper Cut прямо в ремейке. Пока ничего не меняешь, игра такая же, как всегда.
+
+Any shape of picture, larger pictures and up to 240 of them a second.
+Любая форма картинки, большие картинки и до 240 кадров в секунду.
+
+Keyboard, mouse, touch and controllers, with every key and button yours to choose.
+Клавиатура, мышь, касания и контроллеры — любые клавиши и кнопки на выбор.
+
+Co-op and versus, at home and online.
+Кооператив и versus, дома и онлайн.
+
+Mods made for the Switch game work: put them into the folder "mods".
+Моды для игры на Switch работают: положи их в папку "mods".
+
+Bring saves from a Switch or an emulator, and take them back.
+Приноси сохранения со Switch или эмулятора и забирай обратно.
+
+%s is linked.
+%s привязан.
+
+Only a part of the folder could be read (%d files).
+Удалось прочитать лишь часть папки (файлов: %d).
+
+A game: disc image or ROM
+Игра: образ диска или ROM
+
+A disc image
+Образ диска
+
+Color Splash music
+Музыка Color Splash
+
+Origami King music
+Музыка Origami King
+
+It was moved or deleted. Pick it again.
+Его переместили или удалили. Выбери снова.
+
+Only the first time: the game's shaders are made for your graphics card. That takes a few minutes and 1 GB of room.
+Только в первый раз: создаются шейдеры игры для твоей видеокарты. Это несколько минут и 1 ГБ места.
+
+The launcher's window can't be opened.
+Не удаётся открыть окно лаунчера.
+
+Pyro Guy
+Pyro Guy
+
+Medi Guy
+Medi Guy
+
+Sushie swims only with Field abilities set to Full.
+Sushie плавает, только если «Способности на поле» стоят на «Полностью».
+
+Sushie can't swim here.
+Sushie здесь не может плыть.
+
+Sushie swims in deep water: stand at its edge, with no fence in the way.
+Sushie плавает в глубокой воде: встань у края, без забора на пути.
+
+Light Bulb
+Light Bulb
+
+Shy Stack
+Shy Stack
+
+GameCube music
+Музыка GameCube
+
+The GameCube game's own music, from your linked disc of it, wherever this game plays the same piece. In about half the areas: the rest keep this game's.
+Музыка игры GameCube с привязанного диска везде, где эта игра играет ту же вещь. Примерно в половине областей: в остальных музыка этой игры.
+
+This isn't a disc of the GameCube game: pick its image (.iso or .gcm) or the folder with its files.
+Это не диск игры GameCube: выбери образ (.iso или .gcm) или папку с её файлами.
+
+Thank you! Anything else?
+Спасибо! Что-нибудь ещё?
+
+Oh, you don't have\nenough coins.
+Ой, у тебя не\nхватает монет.
+
+You can't carry\nany more items!
+Больше предметов\nне унести!
+
+You can't carry\nany more badges!
+Больше значков\nне унести!
+
+The bar in Rogueport
+Бар в Rogueport
+
+Rogueport Harbor
+Гавань Rogueport
+
+Rogueport Station
+Станция Rogueport
+
+The developer view is in Labs.
+Вид разработчика находится в Labs.
+
+Pictures in place of the game's: put a pack's folder in the textures folder, or in a mod's textures folder. Each is named after the texture it replaces, as Dump textures writes them: .dds or .png, larger ones too.
+Картинки вместо игровых: положи папку пака в папку текстур или в папку текстур мода. Каждая названа по текстуре, которую заменяет, как их пишет «Дамп текстур»: .dds или .png, можно и крупнее.
+
+The mod 
+Мод 
+
+The game's own file is used instead of a damaged one: romfs/
+Вместо повреждённого берётся файл самой игры: romfs/
+
+It has patches for the console's program, which do nothing here.
+В нём патчи для программы консоли, здесь они ничего не делают.
+
+The list of your mods can't be read now, so none is used. Reload tries again.
+Список модов сейчас не читается, и ни один не действует. «Перезагрузить» попробует снова.
+
+Mods are switched off as a whole, so it isn't used.
+Моды выключены целиком, поэтому он не действует.
+
+Its library doesn't start: switch on Native mods in Settings, General, Encore's own options, Tools.
+Его библиотека не запускается: включи нативные моды в Настройки, Общее, Параметры самой Encore, Инструменты.
+
+Another mod has the same id (
+У другого мода тот же id (
+
+There is no such mod.
+Такого мода нет.
+
+Its library is running: turn it off and start the game again first.
+Его библиотека работает: выключи его и сначала перезапусти игру.
+
+It couldn't be moved (is a file of it open?): 
+Переместить не удалось (не открыт ли какой-то его файл?): 
+
+Use mods
+Включить моды
+
+Run Lua mods
+Запускать Lua-моды
+
+Runs the Lua scripts of your mods. A script can't touch your files or the network.
+Запускает Lua-скрипты твоих модов. Скрипт не тронет твои файлы и сеть.
+
+Mods with libraries
+Моды с библиотеками
+
+Starts the programs that are in your mods. They can do anything on your computer, so turn this on only for mods from people you trust. They start with the game's next start.
+Запускает программы из твоих модов. Они могут сделать на компьютере что угодно, так что включай только для модов от тех, кому доверяешь. Заработают со следующего запуска игры.
+
+Type part of a name, or pick its first letter with left and right.
+Набери часть имени или выбери первую букву влево и вправо.
+
+On a badge, left and right give it a star or take it off.
+На значке влево и вправо ставят ему звезду или снимают.
+
+The button that chooses in every menu. Picking the other row's button swaps the two.
+Кнопка выбора во всех меню. Выбор кнопки из другой строки меняет их местами.
+
+The button that goes back in every menu. Picking the other row's button swaps the two.
+Кнопка «назад» во всех меню. Выбор кнопки из другой строки меняет их местами.
+
+It takes the place of the file you are playing as soon as you save.
+Он заменит файл, в который ты играешь, как только ты сохранишься.
+
+Join by code
+Войти по коду
+
+Type your friend's code.
+Введи код друга.
+
+Paste the code
+Вставить код
+
+A room's code or link from the clipboard.
+Код или ссылка комнаты из буфера.
+
+Open rooms...
+Открытые комнаты...
+
+Rooms anyone can join, and those on this network.
+Комнаты для всех и те, что в этой сети.
+
+Your friends, and those you have played with.
+Твои друзья и те, с кем ты играл.
+
+Your name, the room list and what others see.
+Твоё имя, список комнат и что видят другие.
+
+The same room comes back by itself: your friends keep their seats.
+Та же комната возвращается сама: друзья сохраняют места.
+
+This one is given up: your friends need the new code.
+Эта комната брошена: друзьям нужен новый код.
+
+Copies it: send it to your friends (Online, Join by code).
+Копирует его: отправь друзьям (Онлайн, Войти по коду).
+
+Send the link: a click on it opens the game on this room.
+Отправь ссылку: клик по ней откроет игру в этой комнате.
+
+Who is here: call them, mute them, make friends.
+Кто здесь: позови, заглуши, добавь в друзья.
+
+Play along
+Играть вместе
+
+The host shares his adventure: yours waits for you meanwhile.
+Хост делится своим приключением: твоё пока ждёт.
+
+Who you play in the host's game.
+Кем играть в игре хоста.
+
+They asked: add as friend
+Есть просьба: добавить в друзья
+
+It's done once they say yes too.
+Готово, когда согласятся и там.
+
+Stop watching
+Перестать смотреть
+
+Swap seats
+Поменяться местами
+
+You play who they play, and they play yours.
+Ты играешь за того, кем играл другой, а он — за твоего.
+
+They host from here.
+Теперь хост — этот игрок.
+
+A Mario of my own
+Свой Марио
+
+The host's Mario (the host is asked)
+Марио хоста (спросим хоста)
+
+The partner, or Luigi
+Напарник или Луиджи
+
+Player 3's companion
+Спутник игрока 3
+
+Player 4's companion
+Спутник игрока 4
+
+Nobody: only watch
+Никто: только смотреть
+
+In the host's game you see it with the host's camera, and what you do is done there.
+В игре хоста ты видишь всё его камерой, а твои действия происходят там.
+
+Look for open rooms
+Искать открытые комнаты
+
+No open rooms right now
+Открытых комнат сейчас нет
+
+Host one with List my room on.
+Создай с «Показывать мою комнату».
+
+No friends yet
+Друзей пока нет
+
+In a room: Players, choose them, then Add as friend.
+В комнате: «Игроки», выбери их, потом «Добавить в друзья».
+
+Keep new players out
+Не пускать новых
+
+Only those who have been in this room can come in. Those who are here stay.
+Войти смогут лишь те, кто уже был в этой комнате. Те, кто здесь, остаются.
+
+This build has no online service.
+В этой сборке нет онлайн-сервиса.
+
+Relay playthrough...
+Эстафетное прохождение...
+
+Who played which part of this file.
+Кто какую часть этого файла прошёл.
+
+Not now: once everyone can walk again.
+Не сейчас: когда все снова смогут ходить.
+
+Load a file first: the others play your adventure with you.
+Сначала загрузи файл: другие играют в твоё приключение вместе с тобой.
+
+There's no code on the clipboard.
+В буфере нет кода.
+
+QR code
+QR-код
+
+Host a room or join one: by code, from the room list, or with a friend. Guests play the host's adventure together, or each their own.
+Создай комнату или войди: по коду, из списка или к другу. Гости играют в приключение хоста вместе или каждый в своё.
+
+Someone of that name is on your list already. Is it the same person?
+Кто-то с таким именем уже в твоём списке. Это тот же человек?
+
+Who I play
+За кого играю
+
+Host a room here: you get a code to read out.
+Создай здесь комнату: получишь код, чтобы продиктовать.
+
+Join by code: type your friend's code.
+Войти по коду: введи код друга.
+
+You watch the host's game now.
+Теперь ты смотришь игру хоста.
+
+Goombella, Koops, Bobbery, Yoshi, Flurrie, Vivian and Ms. Mowz
+Goombella, Koops, Bobbery, Йоши, Flurrie, Vivian и Ms. Mowz
+
+Player 2 has to join first: {START} on a second controller.
+Сначала пусть войдёт игрок 2: {START} на втором контроллере.
+
+This isn't in this game yet.
+Этого в игре пока нет.
+
+On plays by the GameCube game's rules where they can be told apart from this game's. Custom shows them by kind and one by one. How the game looks and sounds stays as it is.
+«Вкл.» играет по правилам игры GameCube там, где их можно отличить от здешних. «Своё» показывает их по видам и по одному. Вид и звук игры не меняются.
+
+One by one
+По одному
+
+Original: Field
+Оригинал: поле
+
+The original's moves and rules on the field.
+Приёмы и правила поля из оригинала.
+
+Original: Battles
+Оригинал: бои
+
+The original's battle rules, for what you see in a battle and for what happens there.
+Боевые правила оригинала: то, что видно в бою, и то, что там происходит.
+
+Original: Enemies and bosses
+Оригинал: враги и боссы
+
+Enemies and bosses as the original has them.
+Враги и боссы как в оригинале.
+
+Original: Maps and places
+Оригинал: карты и места
+
+The original's rooms: without the ways, blocks, fights and shops that this game added.
+Комнаты оригинала: без путей, блоков, боёв и лавок, добавленных этой игрой.
+
+Original: Items and coins
+Оригинал: предметы и монеты
+
+Items, badges, shops and coins as the original has them.
+Предметы, значки, лавки и монеты как в оригинале.
+
+Original: Comforts
+Оригинал: удобства
+
+Without the small helps that this game added.
+Без мелкой помощи, добавленной этой игрой.
+
+Original: Scenes and words
+Оригинал: сцены и слова
+
+The original's way of telling some things.
+Как оригинал рассказывает некоторые вещи.
+
+Play it like the original
+Играть как в оригинале
+
+Hints for coins in the Journal
+Подсказки за монеты в Журнале
+
+Original: no stagehands
+Оригинал: без рабочих сцены
+
+Nobody carries a partner who can't move off the stage before Mario shakes it.
+Никто не уносит со сцены напарника, что не может двигаться, пока Марио не встряхнёт сцену.
+
+Original: no sound before the Spring Jump lands
+Оригинал: без звука перед приземлением Spring Jump
+
+No sound tells when to press {A} as Mario comes down.
+Никакой звук не подскажет, когда жать {A}, пока Марио падает.
+
+Original: no sign for a failed condition
+Оригинал: без знака о невыполнении
+
+Nothing shows that sleep, poison and the like didn't take hold of someone.
+Ничто не показывает, что сон, яд и тому подобное на кого-то не подействовали.
+
+Original: no guard stance
+Оригинал: без защитной стойки
+
+Mario and his partner don't brace themselves when {A} or {B} is pressed before a hit.
+Марио и напарник не группируются, когда перед ударом нажаты {A} или {B}.
+
+Original: no wait for Star Power
+Оригинал: без ожидания Star Power
+
+The next one acts while the Star Power of the last move still comes in.
+Следующий действует, пока Star Power прошлого приёма ещё поступает.
+
+Original: Star Power and moves
+Оригинал: Star Power и приёмы
+
+Danger, Peril and BINGO bring much more Star Power, a move without its command less, and Appeal starts from less. First Attack costs 1 BP. Hammer Throw stops at defense and grows with the hammer.
+Danger, Peril и BINGO дают намного больше Star Power, приём без команды меньше, а Appeal начинает с меньшего. First Attack стоит 1 BP. Hammer Throw останавливается защитой и растёт с молотом.
+
+Original: status turns
+Оригинал: ходы состояний
+
+Poison from an enemy lasts 10 turns, sleep from a Dayzee or Bonetail 5, the stop from X-Yux's rings 3.
+Яд от врага длится 10 ходов, сон от Dayzee или Bonetail 5, остановка от колец X-Yux 3.
+
+Original: audience gifts
+Оригинал: дары зрителей
+
+The audience throws things more often, up to three in a turn, but the best things less often. Luigi throws a rock now and then.
+Зрители чаще кидают вещи, до трёх за ход, но лучшие — реже. Луиджи иногда кидает камень.
+
+Original: no Tattle list
+Оригинал: без списка Tattle
+
+The list of the Tattles so far can't be read in a battle: to hear one again, Goombella uses her turn.
+Список прошлых Tattle в бою не прочитать: чтобы услышать снова, Goombella тратит ход.
+
+Original: stage hazards
+Оригинал: опасности сцены
+
+Defense helps against what the stage does to you: fire jets, falling scenery, fog and the like.
+Защита помогает против того, что делает с тобой сцена: струи огня, падающие декорации, туман и прочее.
+
+Original: light sleep
+Оригинал: чуткий сон
+
+Any hit wakes a sleeper half of the time, whoever hits and however hard.
+Любой удар будит спящего в половине случаев, кто бы и как бы сильно ни бил.
+
+Original: no mercy for a hurt Mario
+Оригинал: без пощады раненому Марио
+
+The audience and the stage don't go easier on Mario when he is low on HP, asleep or ill.
+Зрители и сцена не щадят Марио, когда у него мало HP, он спит или болен.
+
+Original: running away again
+Оригинал: побег как впервые
+
+Running away is as hard as ever, however many battles you ran from before.
+Убежать всегда одинаково трудно, сколько бы раз ты уже ни убегал.
+
+Original: Glitz Pit confusion
+Оригинал: замешательство в Glitz Pit
+
+Mario and his partner can be confused in a Glitz Pit match with a condition, too.
+Марио и напарника можно запутать и в бою Glitz Pit с условием.
+
+Original: no Prince Mush
+Оригинал: без Принца Маша
+
+The old champion doesn't come back to the Glitz Pit.
+Старый чемпион не возвращается в Glitz Pit.
+
+Original: enemy levels
+Оригинал: уровни врагов
+
+Some strong enemies, such as Koopatrols and Chain Chomps, have a lower level and give fewer Star Points.
+У некоторых сильных врагов, например Koopatrol и Chain Chomp, уровень ниже, и Star Points они дают меньше.
+
+Original: Swoopulas
+Оригинал: Swoopula
+
+Swoopulas always bite and drain, as often as they like.
+Swoopula всегда кусают и высасывают, сколько захотят.
+
+Original: hopping Chain Chomps
+Оригинал: прыгающие Chain Chomp
+
+Chain Chomps go on hopping while a jump is aimed at them.
+Chain Chomp продолжают прыгать, пока в них целят прыжком.
+
+Original: Flower Fuzzies
+Оригинал: Flower Fuzzy
+
+Flower Fuzzies jump at the partner too to drain FP.
+Flower Fuzzy прыгают и на напарника, чтобы высосать FP.
+
+Original: Doopliss
+Оригинал: Doopliss
+
+Running from the Doopliss who can't be hurt is as hard as from others. Beaten a second time, he stays down, also before Vivian has come.
+От Doopliss, которого нельзя ранить, убежать так же трудно, как от других. Побеждённый во второй раз остаётся лежать, даже до прихода Vivian.
+
+Original: second fights show HP
+Оригинал: HP во вторых боях
+
+A boss who was tattled once shows his HP in a later fight, whatever his form.
+Босс, на которого раз применили Tattle, показывает HP в позднем бою в любом облике.
+
+Original: second-fight Tattles
+Оригинал: Tattle во вторых боях
+
+Doopliss in his second fight and the Shadow Queen in her true form can't be tattled.
+На Doopliss во втором бою и на Shadow Queen в истинном облике Tattle не применить.
+
+Original: Glitz Pit conditions
+Оригинал: условия Glitz Pit
+
+Any condition can come at any time, the Iron Adonises ask for no partner's move, and Rawk Hawk's match for a Special Move. The first cake fills the Star Power too.
+Любое условие может выпасть когда угодно, Iron Adonises требуют без приёмов напарника, а бой с Rawk Hawk — особый приём. Первый торт тоже наполняет Star Power.
+
+Original: Buzzies and blasts
+Оригинал: Buzzy и взрывы
+
+Explosions hurt Buzzy Beetles, Spike Tops and their kin.
+Взрывы ранят Buzzy Beetle, Spike Top и их родню.
+
+Original: a full bag
+Оригинал: полная сумка
+
+What doesn't fit in the bag can't be used on the spot: something has to be thrown away.
+То, что не влезает в сумку, нельзя использовать на месте: что-то придётся выбросить.
+
+Original: plain shops
+Оригинал: простые лавки
+
+Shops don't show how many of an item Mario has and stores, nor his points, beside the goods. After each sale the shopkeeper asks again what Mario wants.
+Лавки не показывают рядом с товаром, сколько его у Марио и на складе, и его очки. После каждой продажи торговец снова спрашивает, чего хочет Марио.
+
+Original: Merluvlee's hints
+Оригинал: подсказки Merluvlee
+
+Merluvlee may tell of the same Star Piece or Shine Sprite again after Mario has left her room.
+Merluvlee может снова говорить о том же Star Piece или Shine Sprite, когда Марио вышел из её комнаты.
+
+Original: no Japanese recipe
+Оригинал: без японского рецепта
+
+Zess T. makes no Trial Stew from a Thunder Rage and a Thunder Bolt.
+Zess T. не готовит Trial Stew из Thunder Rage и Thunder Bolt.
+
+Original: badge prices
+Оригинал: цены значков
+
+Most badges are cheaper, and some sell for less.
+Большинство значков дешевле, а некоторые и продаются за меньше.
+
+Original: Mystery
+Оригинал: Mystery
+
+Mystery picks from thirteen items, all as likely, whatever Mario's level.
+Mystery выбирает из тринадцати предметов с равным шансом, каков бы ни был уровень Марио.
+
+Original: lottery prizes
+Оригинал: призы лотереи
+
+The lottery's first prize is Power Plus, the second Lucky Day. From the next time Mario comes in.
+Первый приз лотереи — Power Plus, второй — Lucky Day. Со следующего прихода Марио.
+
+Original: Pit shop
+Оригинал: лавка в Яме
+
+Charlieton in the Pit of 100 Trials sells Super Shrooms and Maple Syrups, no Ultra Shrooms and Jammin' Jellies, at prices that go by the floor.
+Charlieton в Pit of 100 Trials продаёт Super Shroom и Maple Syrup, без Ultra Shroom и Jammin' Jelly, по ценам в зависимости от этажа.
+
+Original: Trouble rewards
+Оригинал: награды за troubles
+
+Six Troubles pay 20 coins, not 30, and one 60, not 50.
+Шесть Troubles платят 20 монет, а не 30, и один — 60, а не 50.
+
+Original: no bounty
+Оригинал: без наград за бои
+
+Bosses and the fights in the Pit of 100 Trials bring no coins of their own.
+Боссы и бои в Pit of 100 Trials не дают своих монет.
+
+Original: Glitz Pit pay
+Оригинал: плата в Glitz Pit
+
+A Glitz Pit match pays by Mario's own rank, and nothing more for its condition.
+Бой в Glitz Pit платит по рангу Марио и ничего сверх за условие.
+
+Original: coins lost when fleeing
+Оригинал: монеты при побеге
+
+Mario drops coins for three seconds after he ran away from a battle.
+После побега из боя Марио три секунды роняет монеты.
+
+Original: 999 coins
+Оригинал: 999 монет
+
+Mario carries up to 999 coins, not 9,999. Coins he has already stay his.
+Марио носит до 999 монет, а не 9999. Уже имеющиеся остаются.
+
+Original: Sleepy Sheep
+Оригинал: Sleepy Sheep
+
+Sleepy Sheep's sleep lasts 5 turns, not 3.
+Сон от Sleepy Sheep длится 5 ходов, а не 3.
+
+Original: Power Lift
+Оригинал: Power Lift
+
+Power Lift raises Attack or Defense by 1 for every 5 arrows hit, not for every 4.
+Power Lift поднимает Атаку или Защиту на 1 за каждые 5 попаданий по стрелкам, а не за 4.
+
+Original: Sweet Treat
+Оригинал: Sweet Treat
+
+Sweet Treat drops 3 Poison Mushrooms, not 2.
+Sweet Treat роняет 3 Poison Mushroom, а не 2.
+
+Original: Merlee at level 99
+Оригинал: Merlee на 99 уровне
+
+Merlee's charm can still pick the extra Star Points at level 99, where they do nothing.
+Чары Merlee могут и на 99 уровне выбрать доп. Star Points, что там ничего не дают.
+
+Original: level up with the stick
+Оригинал: уровень стиком
+
+On the level-up screen only the stick chooses HP, FP or BP, not the +Control Pad.
+На экране повышения уровня HP, FP и BP выбирает только стик, а не +крестовина.
+
+Original: plain file cards
+Оригинал: простые карточки файлов
+
+The file screen doesn't show the partner.
+Экран файлов не показывает напарника.
+
+Original: no retry in Bowser's stages
+Оригинал: без повтора у Боузера
+
+Bowser's stages can't be started again from their pause screen.
+Уровни Боузера нельзя начать заново из меню паузы.
+
+Original: no galleries
+Оригинал: без галерей
+
+The Journal's art and sound galleries are closed.
+Галереи рисунков и звуков в Журнале закрыты.
+
+Original: no hint from the partner
+Оригинал: без совета напарника
+
+The partner has no advice about where to go.
+Напарник не советует, куда идти.
+
+Original: no partner ring
+Оригинал: без кольца напарников
+
+Partners are chosen in the menu, not in a ring.
+Напарников выбирают в меню, а не в кольце.
+
+Original: mail rings
+Оригинал: почта звенит
+
+New mail stops Mario: the Mailbox SP rings until {A} is pressed, and the mail opens.
+Новая почта останавливает Марио: Mailbox SP звенит, пока не нажмут {A}, и письмо открывается.
+
+Original: fewer balloons
+Оригинал: меньше пузырей
+
+The balloon over Mario shows for people and things to look at, not for doors, chests, pipes and ways.
+Пузырь над Марио виден у людей и вещей для осмотра, а не у дверей, сундуков, труб и проходов.
+
+Original: level-ups heal who fights
+Оригинал: уровень лечит бойцов
+
+Original: enemies' eyes
+Оригинал: глаза врагов
+
+Enemies look straight left or right, notice Mario through walls and all round when he is near, and give up once he is far enough away.
+Враги смотрят строго влево или вправо, видят Марио сквозь стены и кругом, когда он близко, и отстают, когда он достаточно далеко.
+
+Original: what enemies throw
+Оригинал: что кидают враги
+
+A bone, a hammer or a spell that an enemy sends at Mario on the field starts the battle, and doesn't take HP there.
+Кость, молот или чары врага, летящие в Марио на поле, начинают бой и там HP не отнимают.
+
+Original: pipes with the stick
+Оригинал: трубы стиком
+
+Mario goes down a pipe when the stick is held down on it. There is no balloon, and {A} does nothing.
+Марио уходит в трубу, когда на ней держат стик вниз. Пузыря нет, а {A} ничего не делает.
+
+Original: field hammer
+Оригинал: молот на поле
+
+The hammer on the field hits nothing behind Mario, and shakes and uncovers only what it hits. Cockroaches leave no coin.
+Молот на поле не бьёт позади Марио и трясёт и открывает только то, по чему попал. Тараканы монет не оставляют.
+
+Original: Koops' aim
+Оригинал: прицел Koops
+
+No mark stays on the ground where Koops was kicked from.
+На земле не остаётся метки, откуда пнули Koops.
+
+Original: Yoshi rides
+Оригинал: езда на Йоши
+
+On Yoshi, {A} neither talks to people nor opens doors, and a spring throws Mario off him.
+Верхом на Йоши {A} не говорит с людьми и не открывает двери, а пружина сбрасывает Марио.
+
+Original: spiders are harder to strike
+Оригинал: пауков труднее бить
+
+Piders and Arantulas on the field have to be hit where they hang: the hammer reaches less far around them.
+Пидеров и Арантул на поле надо бить там, где они висят: вокруг них молот достаёт хуже.
+
+Original: one batch of crane prizes
+Оригинал: одна партия призов крана
+
+The crane game in the X-Naut Fortress has its prizes once.
+В кране X-Naut Fortress призы лежат лишь раз.
+
+Original: fewer blocks
+Оригинал: меньше блоков
+
+The Save Blocks and Heart Blocks that this game added are gone.
+Добавленных этой игрой Save Block и Heart Block нет.
+
+Original: no shortcut pipes
+Оригинал: без труб-срезок
+
+Without the pipes between Creepy Steeple and Twilight Town, in Hooktail Castle's stair hall, and between the Palace of Shadow's gate and its last hall.
+Без труб между Creepy Steeple и Twilight Town, в зале лестниц Hooktail Castle и между воротами и последним залом Palace of Shadow.
+
+Original: no pipe room
+Оригинал: без комнаты труб
+
+The towns' pipes to the room of pipes under Rogueport are gone.
+Труб из городов в комнату труб под Rogueport нет.
+
+Original: Riverside again
+Оригинал: снова Riverside
+
+The Excess Express never passes Riverside Station by: the bed only asks whether Mario wants to rest.
+Excess Express никогда не проезжает Riverside Station мимо: кровать лишь спрашивает, хочет ли Марио отдохнуть.
+
+Original: Keelhaul Key
+Оригинал: Keelhaul Key
+
+No spring comes down from the jungle's west ledge.
+С западного уступа джунглей не спускается пружина.
+
+Original: no ambushes
+Оригинал: без засад
+
+No Koopa Troopa leaps out of the bush in Petal Meadows, and no Bulky Bob-omb falls in the Pirate's Grotto.
+Koopa Troopa не выпрыгивает из куста в Petal Meadows, а Bulky Bob-omb не падает в Pirate's Grotto.
+
+Original: fewer merchants
+Оригинал: меньше торговцев
+
+Charlieton isn't in Boggly Woods, and no Toad sells anything in the Pirate's Grotto and at the hidden dock behind it.
+Charlieton нет в Boggly Woods, и ни один Тоад не торгует в Pirate's Grotto и у тайной пристани за ней.
+
+Original: Great Tree music
+Оригинал: музыка Great Tree
+
+After chapter 2 the Great Tree has the Punies' music, not its own.
+После главы 2 в Great Tree музыка Punies, а не своя.
+
+Original: no jumps over railings
+Оригинал: без прыжков через перила
+
+In Creepy Steeple Mario can't jump over the railings of the balconies and the stairs.
+В Creepy Steeple Марио не перепрыгнет перила балконов и лестниц.
+
+Original: no Whacka in the Pit
+Оригинал: без Whacka в Pit
+
+Whacka doesn't show up in the Pit of 100 Trials.
+Whacka не появляется в Pit of 100 Trials.
+
+Original: no Pit Mover
+Оригинал: без Pit Mover
+
+Nobody takes Mario down the Pit of 100 Trials for coins.
+Никто не спускает Марио по Pit of 100 Trials за монеты.
+
+Original: place names
+Оригинал: названия мест
+
+Places that this game calls otherwise have their old names in the English texts: Rogueport Underground is Rogueport Sewers.
+Места, названные в этой игре иначе, в английских текстах зовутся по-старому: Rogueport Underground — это Rogueport Sewers.
+
+Original: the bad ending
+Оригинал: плохая концовка
+
+Mario isn't shown as the Shadow Queen's servant.
+Марио не показан слугой Shadow Queen.
+
+The game's smaller textures at two or four times their size, made on this device from your own copy. Smooth: with smooth edges, as a room loads. HD: redrawn sharper by a small neural network while you play. That takes minutes for a new room and keeps the processor busy; what is done is kept, 2 GB at most.
+Мелкие текстуры игры в два или четыре раза крупнее, сделанные на этом устройстве из твоей копии. Сглаженные: с гладкими краями, при загрузке комнаты. HD: дорисовываются чётче небольшой нейросетью во время игры. Для новой комнаты это минуты и нагрузка на процессор; готовое хранится, не больше 2 ГБ.
+
+2x smooth
+2x сглаженные
+
+4x smooth
+4x сглаженные
+
+More Save and Heart Blocks
+Больше Save и Heart Block
+
+Some where neither game has one: Boggly Woods, Twilight Trail, Creepy Steeple, Pirate's Grotto, the Excess Express, Riverside Station, the X-Naut Fortress and the Palace of Shadow.
+Несколько там, где их нет ни в одной игре: Boggly Woods, Twilight Trail, Creepy Steeple, Pirate's Grotto, Excess Express, Riverside Station, X-Naut Fortress и Palace of Shadow.
+
+More shortcut pipes
+Больше труб-срезок
+
+Pipes that neither game has: from Hooktail Castle down to its gate, between Twilight Town and the end of Twilight Trail, and from the Palace of Shadow's halls to its gate.
+Трубы, которых нет ни в одной игре: из Hooktail Castle вниз к воротам, между Twilight Town и концом Twilight Trail и из залов Palace of Shadow к воротам.
+
+Keelhaul Key: jump stands
+Keelhaul Key: трамплины
+
+Once Bobbery is with Mario, a stand at Skull Rock throws him over to the castaways' camp. From then on one there throws him back.
+Когда Bobbery с Марио, площадка у Skull Rock перебрасывает его в лагерь потерпевших кораблекрушение. С тех пор тамошняя бросает обратно.
+
+More enemies on the way
+Больше врагов по пути
+
+A Paragoomba more on the last field before Shhwonk Fortress, and an Ember more in the Pirate's Grotto's water room.
+Ещё одна Paragoomba на последнем поле перед Shhwonk Fortress и ещё один Ember в водной комнате Pirate's Grotto.
+
+Yoshi flutters longer
+Йоши дольше порхает
+
+Yoshi stays in the air nearly half as long again while {A} is held.
+Пока держишь {A}, Йоши остаётся в воздухе почти в полтора раза дольше.
+
+Keelhaul Key: the sea cave
+Keelhaul Key: морская пещера
+
+After chapter 5 the way that the Black Skull sailed out by is open: from the hidden dock behind the Pirate's Grotto to Keelhaul Key's beach and back, by water on Sushie's back (Paper Mario 64 linked).
+После главы 5 открыт путь, которым уплыл Black Skull: от тайной пристани за Pirate's Grotto на пляж Keelhaul Key и обратно, по воде на спине Sushie (привязана Paper Mario 64).
+
+Android didn't start it
+Android не запустил это
+
+Gold Fuzzy
+Gold Fuzzy
+
+Record a replay
+Записать повтор
+
+Open the replays folder
+Открыть папку повторов
+
+Choose a race
+Выбрать гонку
+
+It begins once the menu is closed. Hold L and press + to stop and save it.
+Начнётся после закрытия меню. Зажми L и нажми +, чтобы остановить и сохранить.
+
+Play one again, make a video of it, or delete it.
+Посмотри снова, сделай видео или удали.
+
+Record a way of your own, or race the ghost of one.
+Запиши свой путь или гоняйся с призраком.
+
+Record what you press, and let the game play it again.
+Запиши свои нажатия и дай игре повторить их.
+
+The list opens once the menu is closed.
+Список откроется после закрытия меню.
+
+Screenshot saved
+Снимок экрана сохранён
+
+The screenshot could not be saved
+Снимок экрана не удалось сохранить
+
+Its rows are on the right page
+Его строки на нужной странице
+
+{A} shows its rows, {B} comes back.
+{A} показывает его строки, {B} возвращает.
+
+Not in Encore yet.
+В Encore пока нет.
+
+Close the menu
+Закрыть меню
+
+Try the stick: {A} saves, {B} cancels.
+Проверь стик: {A} сохраняет, {B} отменяет.
+
+Couldn't save
+Не удалось сохранить
+
+Ch. 1: The flip bridge
+Гл. 1: Поворотный мост
+
+Ch. 1: Hooktail Castle
+Гл. 1: Hooktail Castle
+
+Ch. 1: The paper bridge
+Гл. 1: Бумажный мост
+
+Ch. 1: Hooktail
+Гл. 1: Hooktail
+
+Ch. 2: The blimp ticket
+Гл. 2: Билет на дирижабль
+
+Ch. 3: The arena
+Гл. 3: Арена
+
+Ch. 4: Doopliss
+Гл. 4: Doopliss
+
+Ch. 5: Bobbery's bridge
+Гл. 5: Мост Bobbery
+
+Ch. 6: Smorg
+Гл. 6: Smorg
+
+Ch. 6: Away from the Smorgs
+Гл. 6: Прочь от Smorg
+
+Ch. 8: The palace garden
+Гл. 8: Дворцовый сад
+
+Ch. 8: Gloomtail
+Гл. 8: Gloomtail
+
+This game has only the letters of its own language, and Japanese has others.
+В этой игре только буквы своего языка, а в японском другие.
+
+My spot
+Моё место
+
+The packs in your textures folder one by one: a folder or a .zip is a pack, and a pack.json in it may give its name, author, description and picture ("thumbnail"). Where two have the same picture the upper one counts.
+Паки из твоей папки текстур по одному: папка или .zip — это пак, а pack.json в нём может дать имя, автора, описание и картинку ("thumbnail"). Где у двух одна картинка, важнее верхний.
+
+Chinese (simplified)
+Китайский (упрощённый)
+
+Chinese (traditional)
+Китайский (традиционный)
+
+The on-screen controls in the colours of a pair of Joy-Con: neon blue on the left, neon red on the right. In place of GameCube colours, while those are on.
+Экранные кнопки в цветах пары Joy-Con: неоновый синий слева, неоновый красный справа. Вместо цветов GameCube, пока те включены.
+
+A, B, X and Y
+A, B, X и Y
+
+Right stick
+Правый стик
+
+The on-screen controls in the GameCube controller's colours: a green A, a red B, a purple ZL and ZR, a yellow right stick. Off: all white.
+Экранные кнопки в цветах контроллера GameCube: зелёная A, красная B, фиолетовые ZL и ZR, жёлтый правый стик. Выкл.: всё белое.
+
+Paper Cut's settings, modes and extras in the remake itself.
+Настройки, режимы и добавки Paper Cut прямо в ремейке.
+
+As long as you change none, the game is as it always was.
+Пока ничего не меняешь, игра такая же, как всегда.
+
+Picture and controls
+Картинка и управление
+
+Boss Rush and others are under Modes in the Start menu's Settings tab.
+Босс-раш и другое — в «Режимах» во вкладке «Опции» меню Start.
+
+Your game goes on afterwards as it was.
+Потом твоя игра идёт дальше как была.
+
+Bring saves from a Switch or an emulator, and take them back. Backups are in Settings, Saves.
+Приноси сохранения со Switch или эмулятора и забирай обратно. Копии — в Настройки, Сохранения.
+
+One lies here: %s
+Здесь лежит: %s
+
+What L opens. The ring turns left and right. On the wheel the stick points at a partner, and {Y} turns to the partners of the next linked game.
+Что открывает L. Кольцо крутится влево и вправо. На колесе стик указывает на напарника, а {Y} переключает на напарников следующей привязанной игры.
+
+This game's ring
+Кольцо этой игры
+
+Paper Cut's wheel
+Колесо Paper Cut
+
+The launcher's screen, without closing Paper Cut (even if you skip the launcher at start).
+Экран лаунчера без закрытия Paper Cut (даже если лаунчер пропускается при запуске).
+
+Encore's own options
+Параметры самой Encore
+
+What Paper Cut has no setting for: only this game has these.
+То, для чего у Paper Cut нет настроек: есть только здесь.
+
+Every mode
+Все режимы
+
+All modes that are shown, by their kinds. One begins as soon as the menu is closed.
+Все показываемые режимы по видам. Начинается, как только меню закроется.
+
+Not in a hardcore file.
+Не в файле «хардкор».
+
+The least the graphics card is asked for, for a device whose screen slows right down or that restarts while playing: no anti-aliasing, filters or effects, and the picture at 540 lines. Off gives your own settings back.
+Минимум нагрузки на видеокарту для устройства, где экран сильно тормозит или которое перезагружается в игре: без сглаживания, фильтров и эффектов, картинка в 540 строк. Выкл. вернёт твои настройки.
+
+Paper Cut Encore keeps everything in the folder data beside this file.
+Paper Cut Encore хранит всё в папке data рядом с этим файлом.
+
+The save couldn't be written. Is there room on the disk? Save again.
+Не удалось записать сохранение. Есть ли место на диске? Сохранись снова.
+
+For five minutes, another device on your network can fetch your saves: this game there with Receive saves, or any browser.
+Пять минут другое устройство в твоей сети может забрать сохранения: эта игра там через «Получить сохранения» или любой браузер.
+
+Fetches the saves that another device sends. Back in the game, you choose which of your files they replace.
+Забирает сохранения, что шлёт другое устройство. Вернувшись в игру, выберешь, какие файлы они заменят.
+
+Fetches from the address that was copied.
+Забирает по скопированному адресу.
+
+Stop sending
+Прекратить отправку
+
+Receive
+Получить
+
+Playing as Bowser
+Игра за Боузера
+
+Picture size
+Размер картинки
+
+How sharp the picture of the world is. More lines are crisper and work the graphics card harder. More lines than the screen has make smoother edges (supersampling). 1440 lines and more are there from the next start on.
+Насколько чётка картинка мира. Больше строк — чётче и тяжелее для видеокарты. Больше строк, чем у экрана, — глаже края (суперсэмплинг). 1440 строк и выше — со следующего запуска.
+
+The game's (900 lines)
+Как в игре (900 строк)
+
+540 lines
+540 строк
+
+720 lines
+720 строк
+
+1080 lines
+1080 строк
+
+4K (2160 lines)
+4K (2160 строк)
+
+1440 lines
+1440 строк
+
+6K (3240 lines)
+6K (3240 строк)
+
+Side bar counters
+Счётчики на боковых полях
+
+Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, Tattles and recipes too.
+Если у картинки есть поля по бокам, они считают найденные Star Piece и Shine Sprite. «Вся игра» считает и значки, Tattle и рецепты.
+
+Tracker counts
+Что считает трекер
+
+What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.
+Что считает трекер Star Piece и Shine Sprite. «Вся игра» считает и значки с Tattle.
+
+Whole game
+Вся игра
+
+Pictures a second
+Кадров в секунду
+
+Smoother motion on faster screens: more pictures are drawn between the game's 30. They reach the screen a moment later, and the graphics card works harder. Not with Battery saver.
+Плавнее на быстрых экранах: между 30 кадрами игры рисуются ещё. Они доходят до экрана чуть позже, и видеокарте тяжелее. Не при экономии батареи.
+
+30 (the game's)
+30 (как в игре)
+
+The display's
+Как у экрана
+
+The names a music file can take. Put a file into this folder (WAV, OGG, OPUS, MP3 or FLAC) and it plays in place of\nthe track it is named after: BGM_FLD_Plain_S1.ogg, for example. The names behind a track work too.\nA file loops at its LOOPSTART and LOOPLENGTH tags, at those of a .loop file of the same name, or as a whole.\nSoundtrack "Yours and the game's, shuffled" also picks files with other names.\n\n
+Имена для файлов музыки. Положи файл в эту папку (WAV, OGG, OPUS, MP3 или FLAC), и он заиграет вместо\nтрека, в честь которого назван: например BGM_FLD_Plain_S1.ogg. Имена после трека тоже работают.\nФайл повторяется по тегам LOOPSTART и LOOPLENGTH, по тегам файла .loop с тем же именем или целиком.\nСаундтрек «Твои и из игры вперемешку» берёт и файлы с другим именем.\n\n
+
+Turn on Atomic Dark Boo first.
+Сначала включи Атомного Dark Boo.
+
+After the story, once the Atomic Boo is beaten.
+После сюжета, когда Атомный Boo побеждён.
+
+Stylish x%d
+Стильно x%d
+
+Superguard x%d
+Суперзащита x%d
+
+Card duels aren't in this version yet.
+Карточных дуэлей в этой версии пока нет.
+
+Too early
+Слишком рано
+
+Too late
+Слишком поздно
+
+Mario can't go there now.
+Сейчас Марио туда не пойти.
+
+Not yet: a match is booked. Go with the guard.
+Ещё нет: назначен бой. Иди с охранником.
+
+The game's (16:9)
+Как в игре (16:9)
+
+Paper Cut Encore could not start
+Не удалось запустить Paper Cut Encore
+
+That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your own copy into a folder first, and choose that folder.
+Это пакет с игрой. Paper Cut Encore не открывает пакеты: сначала извлеките файлы игры (её RomFS) из собственной копии в папку и выберите эту папку.
+
+The game isn't in that folder. Choose the folder you extracted from your own copy of the game: sound, ui, character and map are right inside it.
+В этой папке нет игры. Выберите папку, извлечённую из вашей собственной копии игры: sound, ui, character и map лежат прямо в ней.
+
+This version of the game isn't supported. Paper Cut Encore needs version 1.0.0 or 1.0.1.
+Эта версия игры не поддерживается. Для Paper Cut Encore нужна версия 1.0.0 или 1.0.1.
+
+This device's graphics chip can't draw all of the game: characters and objects will be missing.
+Графический чип этого устройства не может нарисовать всю игру: персонажей и предметов не будет видно.

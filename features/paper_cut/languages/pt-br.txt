@@ -1,0 +1,2101 @@
+# What this game says in words of its own (words.inc): as in extern/paper_cut/assets/lang, the English text and its translation
+
+The game as it was released: every setting that changes play goes back to the game's own and is locked, with Text speed, Menu speed and Rewind. Turned off, your settings come back as they were. Races and leaderboards can require it.
+O jogo como foi lançado: cada opção que muda o jogo volta ao original e fica travada, com velocidade do texto, dos menus e voltar no tempo. Ao desligar, suas opções voltam como estavam. Corridas e placares podem exigir.
+
+The game as it was released. Every extra off.
+O jogo como foi lançado. Sem extras.
+
+Easier fights and every helper.
+Lutas mais fáceis e todas as ajudas.
+
+Easy battles and every helper: fast travel, a bigger bag, revives and retries.
+Lutas fáceis e todas as ajudas: viagem rápida, bolsa maior, reviver e tentar de novo.
+
+Fast travel, a walking boost, shortcut pipes and storage at every Save Block.
+Viagem rápida, passo acelerado, canos de atalho e depósito em cada bloco de salvar.
+
+Mods made for the Switch game work: a folder or an archive with a romfs folder in it. Its texts, rooms, pictures, models and sounds play; changes to the program (exefs) don't.
+Mods do jogo de Switch funcionam: uma pasta ou arquivo com uma pasta romfs. Valem textos, salas, imagens, modelos e sons; mudanças no programa (exefs) não.
+
+Also a .7z or .rar of a mod.
+Também o .7z ou .rar de um mod.
+
+a mod of game files
+um mod de arquivos
+
+Hold {Z} in the field (or the Item wheel key in Bindings) for a ring of your items: point at one and let go, or click or tap it.
+Segure {Z} no campo (ou a tecla da roda nos Controles) para um anel com seus itens: aponte um e solte, ou clique ou toque.
+
+Hold {Z} in the field for the item wheel: point at an item and let go.
+Segure {Z} no campo para a roda de itens: aponte e solte.
+
+Everything on one half of the controller. Left hand: the stick moves, the D-pad is {A}, {B}, {X} and {Y}, the bumper {L}, the trigger {ZR}, the stick pressed in {Z}, Back {START}. Right hand: the right stick moves, the face buttons are as they are, bumper, trigger and stick press as on the left. {R}, {MINUS} and the D-pad's shortcuts have no button: they are in the menu. Change any button afterwards under Bindings; Reset all there undoes it.
+Tudo em uma metade do controle. Mão esquerda: o analógico move, o direcional é {A}, {B}, {X} e {Y}, o botão de ombro {L}, o gatilho {ZR}, o analógico apertado {Z}, Back {START}. Mão direita: o analógico direito move, os quatro botões não mudam, o resto como na esquerda. {R}, {MINUS} e os atalhos do direcional ficam sem botão: estão no menu. Mude depois em Controles; Redefinir tudo desfaz.
+
+The D-pad is {A}{B}{X}{Y}, LB {L}, LT {ZR}, LS {Z}.
+Direcional: {A}{B}{X}{Y}, LB {L}, LT {ZR}, LS {Z}.
+
+The right stick moves; RB is {L}, RT {ZR}, RS {Z}.
+O analógico direito move; RB {L}, RT {ZR}, RS {Z}.
+
+the bottom face button
+o botão de baixo
+
+the right shoulder button
+o botão de ombro direito
+
+the left trigger
+o gatilho esquerdo
+
+the right trigger
+o gatilho direito
+
+Triggers click at a point
+Gatilhos clicam em um ponto
+
+Starts the game without the launcher. It still shows after a crash or when you go Back to the launcher.
+Inicia o jogo sem o launcher. Ele ainda aparece após uma falha ou em Voltar ao launcher.
+
+Starts the game without the launcher.
+Inicia o jogo sem o launcher.
+
+Opens the folder with your saves and settings.txt.
+Abre a pasta dos seus saves e do settings.txt.
+
+Skip this screen next time. To see it again: Settings > General in the game.
+Pular esta tela da próxima vez. Para ver de novo: Configurações > Geral no jogo.
+
+Skip this next time
+Pular da próxima vez
+
+File %d has changed since you left off here. Continue goes back to where you left off, and your next save then replaces the changed file.
+O arquivo %d mudou desde que você parou aqui. Continuar volta para onde estava, e o próximo save substitui o arquivo mudado.
+
+How high level-ups can raise Mario's HP, FP and BP; with Enemies match your level on, enemies grow to match. Changes saves.
+Até onde sobem PV, PF e PB do Mario; com os inimigos no seu nível, eles crescem junto. Muda os saves.
+
+
+
+
+Mario carries up to 9,999 coins (a fourth digit on the screen), and a battle with Money Money pays up to 99.
+O Mario carrega até 9.999 moedas (um quarto dígito na tela), e uma batalha com Money Money paga até 99.
+
+After chapter 3, the Glitz Pit's guards let the champion into every room but the ring: every locker room, the champion's room and the office.
+Depois do capítulo 3, os guardas do Glitz Pit deixam o campeão entrar em todas as salas menos o ringue: cada vestiário, a sala do campeão e o escritório.
+
+After the ending, Toadsworth no longer stands in Rogueport's inn. Off, he stays there.
+Após o final, Toadsworth sai da pousada de Rogueport. Desligado, ele fica lá.
+
+Back in an area, its music picks up where it left off instead of starting over.
+De volta a uma área, a música dela continua de onde parou em vez de recomeçar.
+
+HP and FP at the left edge; Star Power, Star Points and coins at the right, in the field and in battle. Off: the 16:9 middle.
+HP e FP na borda esquerda; Star Power, Star Points e moedas à direita, fora e dentro de batalha. Desligado: o centro 16:9.
+
+Wider shows more of the sides of each scene; the game was built for 16:9, so rooms and scenes can end before the screen's edges.
+Mais largo mostra mais dos lados; o jogo foi feito para 16:9, então salas e cenas podem acabar antes das bordas.
+
+The status bar, message windows and battle menus, larger or smaller than the game's. The status bar grows only while it fits the screen's width. The menu keeps its size.
+A barra de status, as mensagens e os menus de batalha, maiores ou menores. A barra só cresce enquanto couber na largura. O menu não muda.
+
+Your games don't match.
+Os jogos não combinam.
+
+Can't join: that room's game differs from yours (version, mods). Yours: %s
+Não dá para entrar: o jogo daquela sala é diferente (versão, mods). O seu: %s
+
+Different game version (yours %s, your friend's %s): both need the same one.
+Versão do jogo diferente (sua %s, do amigo %s): precisa ser a mesma.
+
+A text pack changes the game's own messages (dialogue, names, items, menus) in any language: a mod with a messages folder. This writes every message of your game into the mods folder as a pack's starting point.
+Um pacote de textos muda as mensagens do jogo (diálogos, nomes, itens, menus) em qualquer idioma: um mod com uma pasta messages. Isto escreve todas as mensagens do seu jogo na pasta de mods, como base.
+
+Start the game to write the template: it reads the game's messages.
+Inicie o jogo para gravar o modelo: ele lê as mensagens.
+
+Every message of your game, into the mods folder (text-pack-template), off until you turn it on.
+Todas as mensagens do seu jogo na pasta de mods (text-pack-template), desligado até você ligar.
+
+The game's message files couldn't be read.
+Não foi possível ler as mensagens.
+
+The launcher's stage builds like a pop-up book as it opens: the curtains part, the title unfolds and Mario and his partners spring up (once the game has run). Any button skips it.
+O palco do launcher abre como um livro pop-up: a cortina abre, o título se desdobra, Mario e parceiros surgem (depois de jogar uma vez). Qualquer botão pula.
+
+Where the picture has bars, a paper theatre's curtains and footlights stand in them instead of black. Made from the game's own stage curtain.
+Onde a imagem tem barras, cortinas e luzes de um teatro de papel no lugar do preto. Feitas da cortina do jogo.
+
+Starts the game again; quick resume brings you back here.
+Reinicia o jogo; a retomada rápida traz você de volta.
+
+This is read as the game starts.
+Isto é lido ao iniciar o jogo.
+
+The area's name each time you walk into one, not only the first: the big banner, or a small sign at the edge.
+O nome da área sempre que entra, não só na primeira vez: a faixa grande ou uma placa pequena na borda.
+
+The area's name on every area entry.
+O nome da área a cada entrada.
+
+Item and badge descriptions gain their numbers: damage, targets, turns, Attack +1 and whether it stacks. In menus, shops and battle, with Balanced badges as it is set.
+Descrições de itens e insígnias ganham números: dano, alvos, turnos, Ataque +1 e se acumula. Em menus, lojas e batalha, conforme Insígnias equilibradas.
+
+Mario dashes forward spinning, with the Spin Dash key or button in Bindings. With your Paper Mario ROM linked and its sounds on, it's Paper Mario's spin; with Paper Mario 64 badges on, Rowf sells badges that improve it.
+Mario avança girando, com a tecla do giro em Controles. Com sua ROM de Paper Mario e os sons ligados, é o giro de Paper Mario; com as insígnias de Paper Mario 64, Rowf vende melhorias.
+
+Which tracks the Jukebox lists: those heard on this file; also a chapter's once it's done and all its Shine Sprites are found; or every track.
+As faixas da jukebox: as ouvidas neste arquivo; também as de um capítulo concluído com todos os Shine Sprites; ou todas.
+
+Choose Paper Mario 64's or Super Paper Mario's soundtrack above first: its places are listed here.
+Escolha antes, acima, a trilha de Paper Mario 64 ou de Super Paper Mario: os lugares dela aparecem aqui.
+
+Choose Paper Mario 64's or Super Paper Mario's soundtrack first.
+Escolha antes a trilha de Paper Mario 64 ou de Super Paper Mario.
+
+Places' music lists the places of Paper Mario 64's or Super Paper Mario's soundtrack, whichever is chosen above.
+A música dos lugares lista os da trilha escolhida acima, Paper Mario 64 ou Super Paper Mario.
+
+The music of the usual battles here, from the game's own battle tracks. A pick here stays when the music is shuffled.
+A música das batalhas comuns aqui, das faixas do próprio jogo. A escolha fica quando a música é embaralhada.
+
+R-stick
+R-stick
+
+R-stick up
+R-stick: cima
+
+R-stick down
+R-stick: baixo
+
+R-stick left
+R-stick: esq.
+
+R-stick right
+R-stick: dir.
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it.
+Sua música: os arquivos da pasta music tocam no lugar das faixas cujo nome eles têm. Embaralhada: a música de cada sala é outra do jogo, de campo por de campo, de batalha por de batalha; cenas, vinhetas e fanfarras ficam como estão. Com a sua, os arquivos da pasta entram também. A de Paper Mario 64: com sua ROM de Paper Mario vinculada (Jogos e mods), cada lugar e batalha toca uma música de Paper Mario que combina, em todo lugar ou em cerca de metade das áreas. A de Super Paper Mario: com seu próprio disco vinculado (Jogos e mods > Super Paper Mario). Só você ouve.
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Only you hear it.
+Sua música: os arquivos da pasta music tocam no lugar das faixas cujo nome eles têm. Embaralhada: a música de cada sala é outra do jogo, de campo por de campo, de batalha por de batalha; cenas, vinhetas e fanfarras ficam como estão. Com a sua, os arquivos da pasta entram também. A de Paper Mario 64: com sua ROM de Paper Mario vinculada (Jogos e mods), cada lugar e batalha toca uma música de Paper Mario que combina, em todo lugar ou em cerca de metade das áreas. Só você ouve.
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it. Color Splash's, The Origami King's or Sticker Star's: Other soundtracks, below.
+Sua música: os arquivos da pasta music tocam no lugar das faixas cujo nome eles têm. Embaralhada: a música de cada sala é outra do jogo, de campo por de campo, de batalha por de batalha; cenas, vinhetas e fanfarras ficam como estão. Com a sua, os arquivos da pasta entram também. A de Paper Mario 64: com sua ROM de Paper Mario vinculada (Jogos e mods), cada lugar e batalha toca uma música de Paper Mario que combina, em todo lugar ou em cerca de metade das áreas. A de Super Paper Mario: com seu próprio disco vinculado (Jogos e mods > Super Paper Mario). Só você ouve. A de Color Splash, The Origami King ou Sticker Star: Outras trilhas sonoras, abaixo.
+
+With Paper Mario 64's or Super Paper Mario's soundtrack chosen: each place and the track it plays, any one changed to another of its tracks or the game's own, and shared as a code.
+Com a trilha de Paper Mario 64 ou de Super Paper Mario: cada lugar e sua faixa, trocável por outra ou pela do jogo, e compartilhável por código.
+
+GameCube: 10, 20 with the Strange Sack
+GameCube: 10, 20 com o Strange Sack
+
+Normal: 15, 20 with the Strange Sack
+Normal: 15, 20 com o Strange Sack
+
+Game rules
+Regras do jogo
+
+The world flipped left to right, with the stick turned around to match while Mario walks. Menus and messages stay readable.
+O mundo invertido da esquerda para a direita, com o analógico invertido para combinar enquanto o Mario anda. Menus e mensagens continuam legíveis.
+
+The game held where it is, the camera all the way round Mario, up and down, in and out, the HUD hidden or not, a filter, a frame and depth of field, and a picture taken. {PHOTO}; then the sticks move the camera, {OK:Return} takes the picture, {CLEAR:1} changes the filter, {LB:2} the depth of field, {RB:3} the frame, {NORTH:H} hides the HUD, {BACK:Escape} goes back. The pictures go to the photos folder; the Journal's Photos show them.
+O jogo parado onde está, a câmera girando em volta do Mario, para cima e para baixo, perto e longe, o HUD oculto ou não, um filtro, uma moldura e profundidade de campo, e uma foto tirada. {PHOTO}; depois os analógicos movem a câmera, {OK:Return} tira a foto, {CLEAR:1} muda o filtro, {LB:2} a profundidade de campo, {RB:3} a moldura, {NORTH:H} oculta o HUD, {BACK:Escape} volta. As fotos vão para a pasta photos; as Fotos do Diário as mostram.
+
+No mods yet. A mod is a folder or a .zip file with a romfs folder; Add a mod or drop one here.
+Nenhum mod ainda. Um mod é uma pasta ou .zip com uma pasta romfs; adicione um ou solte aqui.
+
+On the moon, blast all eleven rocks round its craters with Bobbery.
+Na lua, exploda com o Bobbery todas as onze rochas ao redor das crateras.
+
+On the Journal's map, {R} or its key takes Mario straight to Rogueport's plaza, when fast travel could.
+No mapa do Diário, {R} ou sua tecla leva Mario direto à praça de Rogueport, quando a viagem rápida poderia.
+
+Places with no name banner of their own get one the first time you walk in: Rogueport Underground, the Pit of 100 Trials, the Excess Express, Flurrie's House and more.
+Lugares sem faixa com o nome ganham uma na primeira vez que você entra: os esgotos, o Pit of 100 Trials, o Excess Express, a casa da Flurrie e mais.
+
+Moon
+Lua
+
+Party games, battles, runs, the story's extras and the daily ones: every mode, each on its own page.
+Jogos de festa, batalhas, corridas, os extras da história e os diários: cada modo em sua própria página.
+
+Only what you ticked is added to the world. Modes and Multiplayer: in the Start menu's Settings.
+Só o que você marcou entra no mundo. Modos e Multijogador: nas Configurações do menu Start.
+
+Only what you ticked is added to the world. Modes: in the Start menu's Settings.
+Só o que você marcou entra no mundo. Modos: nas Configurações do menu Start.
+
+Only what you ticked is added. Multiplayer: in the Start menu's Settings.
+Só entra o que você marcou. Multijogador: nas Configurações do menu Start.
+
+Only what you ticked is added.
+Só entra o que você marcou.
+
+Nothing is added: Rogueport is as it was.
+Nada é adicionado: Rogueport é como era.
+
+Quit Paper Cut Encore?
+Sair do Paper Cut Encore?
+
+Paper Cut Encore closes. Your settings are kept.
+O Paper Cut Encore será fechado. Suas configurações ficam salvas.
+
+Not a reset: the Japanese release's content, on or off together: the screen flashes (warning: rapid flashing light), the 1000 X-Nauts, the bad ending and the Trial Stew. Each one is also below, to change on its own.
+Não é um reset: o conteúdo da versão japonesa, ligado ou desligado junto: os flashes de tela (aviso: luz piscando rápido), os 1000 X-Nauts, o final ruim e o Trial Stew. Cada um também está abaixo, para mudar sozinho.
+
+Your game
+Seu jogo
+
+the Nintendo Switch remake
+O remake do Nintendo Switch
+
+The GameCube game
+O jogo do GameCube
+
+A file...
+Um arquivo...
+
+Missing folder
+Pasta ausente
+
+None yet. Add the folder that you extracted from your own copy of the game.
+Nenhum ainda. Adicione a pasta que você extraiu da sua própria cópia do jogo.
+
+Add the folder of your copy of the game to play.
+Adicione a pasta da sua cópia do jogo para jogar.
+
+Or drop the game's folder on this window.
+Ou solte a pasta do jogo nesta janela.
+
+Close the menu: it begins as soon as Mario can walk.
+Feche o menu: começa assim que Mario puder andar.
+
+In Riverside Station, blow all the posters off the walls with Flurrie's gust, layer by layer.
+Na Riverside Station, sopre todos os cartazes das paredes, camada por camada, com a rajada da Flurrie.
+
+In Petal Meadows, find the three Star Pieces and the pipe hidden there with Ms. Mowz.
+Em Petal Meadows, encontre com a Ms. Mowz os três Star Pieces e o cano escondidos ali.
+
+Smooths jagged edges in the finished picture; costs a little graphics card time.
+Suaviza as bordas serrilhadas da imagem final; usa um pouco de tempo da placa de vídeo.
+
+Saved to Pictures/Paper Cut Encore and to the Journal's Photos book. {SCREENSHOT} takes one from anywhere.
+Salva em Imagens/Paper Cut Encore e no álbum de fotos do diário. {SCREENSHOT} tira uma em qualquer lugar.
+
+Needs a display with HDR turned on (on Windows: Settings, System, Display, Use HDR) and a graphics driver that offers it to this game.
+Precisa de uma tela com HDR ativado (no Windows: Configurações, Sistema, Tela, Usar HDR) e de um driver de vídeo que o ofereça a este jogo.
+
+Not available here: needs a display with HDR turned on and a graphics driver that offers it to this game.
+Não disponível aqui: precisa de uma tela com HDR ativado e de um driver de vídeo que o ofereça a este jogo.
+
+This save is in use by another program. It loads once it is free.
+Outro programa está usando este save: ele carrega assim que ficar livre.
+
+The game's own names: those Paper Cut knows, and all others that this file has set.
+Os nomes do próprio jogo: os que o Paper Cut conhece e todos os outros que este arquivo já usou.
+
+How large the picture's window is; left and right change it. You can also drag its edges.
+O tamanho da janela da imagem; esquerda e direita mudam. Você também pode arrastar as bordas.
+
+%s (%d coins)
+%s (%d moedas)
+
+A race is on: hold L and R to stop it.
+Há uma corrida em andamento: segure L e R para parar.
+
+A thing for another world
+Um item para outro mundo
+
+After a turn of Stylish moves, Superguards or a big finish, Replay shows its last seconds again; Save keeps them here until the game closes.
+Depois de um turno com ações estilosas, superdefesas ou um grande final, Rever mostra de novo os últimos segundos; Salvar os guarda aqui até o jogo fechar.
+
+Battle Trunk Pack
+Pacote Battle Trunk
+
+Courage Shell Pack
+Pacote Courage Shell
+
+Egg
+Ovo
+
+Every room of the world: pick an area, then a room, then a way in.
+Todas as salas do mundo: escolha uma área, depois uma sala, depois uma entrada.
+
+Exhibit
+Peça
+
+Exhibits
+Peças
+
+Guest
+Convidado
+
+It begins once this page is closed. Hold L and press + to stop and save it.
+Começa quando esta página for fechada. Segure L e aperte + para parar e salvar.
+
+Its character is there from the next start.
+O personagem aparece a partir da próxima inicialização.
+
+Its code part is left out: it changes the console's program, which can't work here.
+A parte de código fica de fora: ela altera o programa do console, o que não funciona aqui.
+
+Joy-Con colours
+Cores dos Joy-Con
+
+Key
+Tecla
+
+Linking the game
+Vinculando o jogo
+
+Loose pictures
+Imagens avulsas
+
+Mario is there already.
+O Mario já está lá.
+
+None is left to be found.
+Não resta nenhum para encontrar.
+
+Notes in this room
+Bilhetes nesta sala
+
+Older saves
+Saves mais antigos
+
+One-handed
+Com uma mão
+
+Our fortress|Bowser's Castle|Not now
+Nossa fortaleza|Castelo do Bowser|Agora não
+
+Paper Cut Encore is under the MIT licence. It has parts of other people's work in it:
+Paper Cut Encore está sob a licença MIT. Ele contém partes do trabalho de outras pessoas:
+
+Paper Cut's own
+Próprios do Paper Cut
+
+Paper Cut's settings page, at this place.
+A página de configurações do Paper Cut, neste ponto.
+
+Pin
+Fixar
+
+Players 2 to 4 pick theirs here while they play.
+Os jogadores 2 a 4 escolhem o seu aqui enquanto jogam.
+
+Pose
+Pose
+
+Previous
+Anterior
+
+Put the card or the drive back, then try again with OK. Cancel quits; what wasn't saved is lost.
+Recoloque o cartão ou a unidade e tente de novo com OK. Cancelar fecha o jogo; o que não foi salvo se perde.
+
+Record a way of your own, then race it: its Mario runs beside you in the same rooms. Each room is a split: how far ahead or behind the ghost you are there. A faster run takes the ghost's place.
+Grave um trajeto seu e corra contra ele: o Mario dele corre ao seu lado nas mesmas salas. Cada sala é uma parcial: quanto você está à frente ou atrás do fantasma. Uma corrida mais rápida toma o lugar do fantasma.
+
+Swap sticks
+Trocar os analógicos
+
+Thanks! Anything else?
+Valeu! Mais alguma coisa?
+
+The app closes now. Open it again: it begins with the launcher.
+O aplicativo fecha agora. Abra de novo: ele começa pelo launcher.
+
+The file can't be read, or it is too large.
+O arquivo não pode ser lido ou é grande demais.
+
+The game's files can't be read any more:
+Os arquivos do jogo não podem mais ser lidos:
+
+The graphics card stopped twice in a few minutes.
+A placa de vídeo parou duas vezes em poucos minutos.
+
+The graphics card stopped, so Paper Cut has to close. Open it again to go on.
+A placa de vídeo parou, então o Paper Cut precisa fechar. Abra de novo para continuar.
+
+The key fits, but this door isn't meant to open yet. Win more matches first!
+A chave serve, mas esta porta ainda não deve abrir. Vença mais lutas primeiro!
+
+The lid won't budge. Maybe it will open once things around here have settled down.
+A tampa não se mexe. Talvez abra quando as coisas por aqui se acalmarem.
+
+The list opens once this page is closed.
+A lista abre quando esta página for fechada.
+
+The replay can't be played here.
+O replay não pode ser reproduzido aqui.
+
+The way in that Mario arrives by.
+A entrada por onde o Mario chega.
+
+Their full texts are in THIRD_PARTY.txt beside the program.
+Os textos completos estão em THIRD_PARTY.txt, ao lado do programa.
+
+This picture can't be read.
+Esta imagem não pode ser lida.
+
+Using the host's settings
+Usando as configurações do anfitrião
+
+Where you were is kept.
+O lugar onde você estava fica guardado.
+
+You have a bad feeling about this... Something you'll need after this fight isn't with you yet!
+Você tem um mau pressentimento... Ainda falta algo de que vai precisar depois desta luta!
+
+You play in the host's game now.
+Agora você joga no jogo do anfitrião.
+
+not read
+não lido
+
+not written
+não gravado
+
+Your friend scans it with their phone, and Paper Cut Encore opens on this room.
+Seu amigo escaneia com o celular e o Paper Cut Encore abre nesta sala.
+
+Lists the rooms you host on other Paper Cut Encore games on your home network, to join without a code. Only your network hears it, never the internet.
+Lista as salas que você hospeda em outros jogos do Paper Cut Encore na sua rede de casa, para entrar sem código. Só a sua rede ouve, nunca a internet.
+
+Your friend has a newer Paper Cut Encore.
+Seu amigo tem um Paper Cut Encore mais novo.
+
+Your friend has an older Paper Cut Encore.
+Seu amigo tem um Paper Cut Encore mais antigo.
+
+Online play goes through Paper Cut Encore's relay or a faster route, both on Cloudflare. A room's play is sealed. Neither can read it, unless you list the room: then the relay knows its code. Your internet address is kept only as a salted hash, for limits. Your name shows with listed rooms, board times, bingo and hubs; board times can't be removed. Paper notes have no time limit (you can take yours back), echoes show for 14 days, and letters go once collected or after 7 days. In a room, other players see your internet address only if you both allow Direct connection. Play by address always shows it. Nothing is sold or shared.
+O jogo online passa pelo relay do Paper Cut Encore ou por uma rota mais rápida, ambos na Cloudflare. O jogo de uma sala é selado. Nenhum dos dois consegue lê-lo, a menos que você liste a sala: aí o relay conhece o código dela. Seu endereço de internet só é guardado como um hash com sal, para os limites. Seu nome aparece nas salas listadas, nos tempos dos placares, no bingo e nos pontos de encontro; os tempos dos placares não podem ser removidos. Os bilhetes de papel não expiram (você pode retirar os seus), os ecos aparecem por 14 dias e as cartas somem ao serem buscadas ou após 7 dias. Em uma sala, outros jogadores só veem seu endereço de internet se vocês dois permitirem a conexão direta. Jogar por endereço sempre o mostra. Nada é vendido ou compartilhado.
+
+Copied: send the link, and a click on it opens Paper Cut Encore on this room.
+Copiado: envie o link, e um clique nele abre o Paper Cut Encore nesta sala.
+
+That isn't Paper Cut Encore's relay.
+Esse não é o servidor relay do Paper Cut Encore.
+
+The relay sent something that isn't Paper Cut Encore's.
+O servidor relay enviou algo que não é do Paper Cut Encore.
+
+Another version of Paper Cut Encore or of the game: it can't be joined from here.
+Outra versão do Paper Cut Encore ou do jogo: não dá para entrar daqui.
+
+That's %s, from Paper Mario.\n\nMax HP is %d.
+Esse é %s, de Paper Mario.\n\nO HP máximo é %d.
+
+Luigi's friends are waiting in Rogueport.
+Os amigos do Luigi estão esperando em Rogueport.
+
+Talk to them to bring them along.
+Fale com eles para levá-los junto.
+
+The host started a battle puzzle: you solve it together.
+O anfitrião começou um enigma de batalha: vocês o resolvem juntos.
+
+The file picker didn't open (%s). Put the game's folder in this folder, then press Add again: %s
+O seletor de arquivos não abriu (%s). Ponha a pasta do jogo nesta pasta e aperte Adicionar de novo: %s
+
+Original look and HD
+Visual original e HD
+
+Hold {B} with the Super Hammer, {A} for a Spring Jump or {ZR} in Paper Mode with Tube Mode, and let go of the stick: after a second it spins for you. {SPIN} spins it while held.
+Segure {B} com o Super Hammer, {A} para um Spring Jump ou {ZR} em Paper Mode com Tube Mode, e solte o analógico: após um segundo ele gira sozinho. {SPIN} gira enquanto segurado.
+
+Paper Cut's own world
+O mundo próprio do Paper Cut
+
+Slots of the game "Paper Cut" play here: achievements and Paper Cut's own places. The game's own places need the open world, which this game hasn't got.
+Aqui jogam os slots do jogo "Paper Cut": conquistas e os lugares do Paper Cut. Os lugares do próprio jogo precisam do mundo aberto, que este jogo não tem.
+
+%s: no room for %d. Remove some of yours, and they join at the next start.
+%s: sem espaço para %d. Remova alguns seus, e eles entram no próximo início.
+
+What's new in Paper Cut Encore %s
+Novidades do Paper Cut Encore %s
+
+Pick WAV, OGG, OPUS, MP3 or FLAC files to copy into the music folder.
+Escolha arquivos WAV, OGG, OPUS, MP3 ou FLAC para copiar para a pasta de músicas.
+
+The game's own enemy and boss models, turning round, chapter by chapter, on the Start menu's Settings tab (Modes, Story, Trophy room). A chapter opens once its story is done and half the Star Pieces of its areas are found. Your own pictures are in the Journal's Photos book.
+Os modelos de inimigos e chefes do jogo, girando, capítulo por capítulo, na aba Opções do menu Start (Modos, História, Sala de troféus). Um capítulo abre com a história dele feita e metade das Star Pieces das áreas achadas. Suas fotos ficam no livro Fotos do Diário.
+
+Everyone speaks with the message window's plain blip, as in the original, and not with a voice of their own.
+Todos falam com o bipe comum da janela de mensagem, como no original, e não com voz própria.
+
+Vivian's lines as in this game
+Falas da Vivian como neste jogo
+
+The lines about Vivian as this game wrote them, which present her as a trans woman, as the Japanese original does: the first meeting with the Three Shadows, Goombella's Tattle, the Tattle Log, the party menu, Twilight Town and the epilogue. Off: as the GameCube game has them in your language, from your linked disc of it.
+As falas sobre a Vivian como este jogo as escreveu, que a apresentam como mulher trans, como no original japonês: o primeiro encontro com as Três Sombras, o Tattle da Goombella, o Tattle Log, o menu do grupo, Twilight Town e o epílogo. Desligado: como no GameCube no seu idioma, do seu disco vinculado.
+
+Corrects a slip in the English of your linked Paper Mario 64: Bow's home in Forever Forest is a mansion, not a castle.
+Corrige um erro no inglês do seu Paper Mario 64 vinculado: a casa da Bow em Forever Forest é uma mansão, não um castelo.
+
+AltStore and SideStore update Paper Cut Encore from its source: add it once.
+AltStore e SideStore atualizam o Paper Cut Encore pela fonte dele: adicione-a uma vez.
+
+Updated to Paper Cut Encore %s.
+Atualizado para Paper Cut Encore %s.
+
+Paper Cut Encore %s is out
+Saiu o Paper Cut Encore %s
+
+At start, checks online whether a newer Paper Cut Encore is out.
+Ao iniciar, verifica online se saiu um Paper Cut Encore mais novo.
+
+Arrow up
+Seta para cima
+
+Arrow down
+Seta para baixo
+
+Arrow left
+Seta esquerda
+
+Arrow right
+Seta direita
+
+Right Ctrl
+Ctrl direito
+
+Page up
+Page up
+
+Page down
+Page down
+
+Left stick pressed in
+Analógico esq. apertado
+
+Right stick pressed in
+Analógico dir. apertado
+
+Start (Options)
+Start (Options)
+
+Back (Create)
+Back (Create)
+
+Number pad 
+Teclado num. 
+
+Leave the room first.
+Saia da sala antes.
+
+{A}: raise the curtain. {X}: the kit. {Y}: the next chapter. {B}: back.
+{A}: subir a cortina. {X}: o kit. {Y}: próximo capítulo. {B}: voltar.
+
+Lua can't be started
+Não foi possível iniciar o Lua
+
+Turn on Party modes from Lua mods first.
+Ligue antes os Modos de festa de mods Lua.
+
+Host a room first.
+Hospede uma sala antes.
+
+Another one is running.
+Outro já está rodando.
+
+It needs more players in the room.
+Precisa de mais jogadores na sala.
+
+Mod party modes
+Modos de festa de mods
+
+Only the host can stop it.
+Só o anfitrião pode parar.
+
+None of your mods has one.
+Nenhum dos seus mods tem um.
+
+Bowser's minions: {L} or {R} picks another.
+Lacaios do Bowser: {L} ou {R} troca.
+
+Hologram Peach
+Holograma da Peach
+
+Player 2 joined: their stick walks a hologram Peach.
+Jogador 2 entrou: o analógico dele move uma Peach holograma.
+
+Player 2 joined: their stick walks one of Bowser's minions.
+Jogador 2 entrou: o analógico dele move um lacaio do Bowser.
+
+Builds up attack power. With several badges, more than Charge.
+Acumula força de ataque. Com várias insígnias, mais que Charge.
+
+Content the game still has but never uses, put back: cut badges sold for coins in Rogueport's plaza, Boggly Woods' other enemies and three battles nothing starts. Each has a page in the Director's Cut journal below. Its enemies and battles from the next room.
+Conteúdo que o jogo ainda tem mas nunca usa, de volta: insígnias cortadas vendidas por moedas na praça de Rogueport, os outros inimigos de Boggly Woods e três batalhas que nada inicia. Cada um tem uma página no Diário do Director's Cut. Inimigos e batalhas na próxima sala.
+
+Wear this to use Super Charge. The first badge builds up as much as Charge, each further one twice as much. A move cut from the original game.
+Use para ter o Super Charge. A primeira insígnia acumula como Charge, cada uma a mais o dobro. Um golpe cortado do jogo original.
+
+Wear this to let your partner use Super Charge, which builds up more than Charge once several are worn. A move cut from the original game.
+Use para o parceiro ter o Super Charge, que acumula mais que Charge com várias equipadas. Um golpe cortado do jogo original.
+
+Boggly Woods has a second set of enemy groups in its data, chosen by a flag nothing in the game ever sets. With Director's Cut its field enemies draw from that set.
+Boggly Woods tem um segundo conjunto de grupos inimigos nos dados, escolhido por uma marca que o jogo nunca liga. Com o Director's Cut, os inimigos do campo vêm desse conjunto.
+
+Three lost battles
+Três batalhas perdidas
+
+The Rogueport sewers, Pirate's Grotto and the X-Naut Fortress each have a battle in their data that no enemy leads to: three Spanias, a Bill Blaster with a Bulky Bob-omb, and four X-Nauts with a scientist. With Director's Cut an enemy of the same area sometimes does.
+Os esgotos de Rogueport, a Pirate's Grotto e a X-Naut Fortress têm nos dados uma batalha a que nenhum inimigo leva: três Spanias, um Bill Blaster com um Bulky Bob-omb, e quatro X-Nauts com um cientista. Com o Director's Cut, um inimigo da área às vezes leva.
+
+{A} is Mario's, {B} Luigi's: press as he lands, or let go at the mark!
+{A} é do Mario, {B} do Luigi: aperte ao cair, ou solte na marca!
+
+Press {A} as your brother lands, or let go at the meter's mark!
+Aperte {A} quando seu irmão cair, ou solte na marca do medidor!
+
+A fire attack
+Um ataque de fogo
+
+An ice attack
+Um ataque de gelo
+
+An explosion
+Uma explosão
+
+An electric attack
+Um ataque elétrico
+
+A spell
+Uma magia
+
+An attack
+Um ataque
+
+Can't be guarded
+Não dá para se defender
+
+Guard only: no Superguard
+Só Defesa: sem Superguard
+
+Superguard: hits it back
+Superguard: devolve o golpe
+
+Superguard: blocks it
+Superguard: bloqueia
+
+Here you go! You're wearing the title %s now.
+Aqui está! Agora você usa o título %s.
+
+Here you go! %s is in your bag.
+Aqui está! %s está na sua bolsa.
+
+There's nothing at the counter for you right now. Come back with more tickets!
+Não há nada para você no balcão agora. Volte com mais ingressos!
+
+Here's what's at the counter today.
+Eis o que há no balcão hoje.
+
+Enjoy the show!
+Aproveite o show!
+
+No save of the game in that file.
+Não há save do jogo nesse arquivo.
+
+That save's room isn't in this game.
+A sala desse save não está neste jogo.
+
+That save couldn't be loaded here.
+Esse save não pôde ser carregado aqui.
+
+Linked: 
+Vinculado: 
+
+File or folder not found — choose it again or unlink.
+Arquivo ou pasta não achado — escolha de novo ou desvincule.
+
+Pick your own disc image of the GameCube game (.iso or .gcm), or the folder with its files, to hear its music and its sounds, to read its texts, and to have its look over this game's, each with a switch of its own in the settings.
+Escolha sua imagem do jogo de GameCube (.iso ou .gcm), ou a pasta com os arquivos, para ouvir as músicas e sons, ler os textos e ter o visual dele sobre este jogo, cada um com sua chave nas configurações.
+
+Color Splash Soundtrack
+Trilha de Color Splash
+
+Folder not found — choose it again or unlink.
+Pasta não encontrada — escolha de novo ou desvincule.
+
+Pick a folder of audio files extracted from your own copy of Paper Mario: Color Splash.
+Escolha uma pasta de áudios extraídos da sua cópia de Paper Mario: Color Splash.
+
+The Origami King Soundtrack
+Trilha de The Origami King
+
+Pick a folder of audio files extracted from your own copy of Paper Mario: The Origami King.
+Escolha uma pasta de áudios extraídos da sua cópia de Paper Mario: The Origami King.
+
+No supported audio files (.mp3, .flac, .wav, .m4a, .ogg, .opus, .bfstm, .bcstm, .brstm, .dsp, .stm) found in that folder.
+Nenhum áudio compatível (.mp3, .flac, .wav, .m4a, .ogg, .opus, .bfstm, .bcstm, .brstm, .dsp, .stm) nessa pasta.
+
+Unknown game id.
+ID de jogo desconhecido.
+
+Signature cards
+Cartas exclusivas
+
+It holds more than a mod can.
+Tem mais coisas do que um mod pode ter.
+
+There isn't enough room for it.
+Não há espaço suficiente.
+
+There is no mod for this game in it.
+Não há mod deste jogo nele.
+
+It holds several mods: add it on the Mods page, which takes each of them.
+Ele tem vários mods: adicione na página Mods, que pega cada um.
+
+Paper Cut Encore mods:
+Mods do Paper Cut Encore:
+
+Paper notes are off
+Bilhetes de papel desligados
+
+Switch them on in the row above.
+Ligue-os na linha de cima.
+
+Left and right choose the phrase.
+Esquerda e direita escolhem a frase.
+
+It is left where Mario stands: three of yours a room, ten a day in an area.
+Fica onde Mario está: três seus por sala, dez por dia em uma área.
+
+Left and right choose the word.
+Esquerda e direita escolhem a palavra.
+
+The other game isn't this version's online play: both need the same version.
+O outro jogo não tem o online desta versão: os dois precisam da mesma.
+
+Your friend has a newer Paper Cut Encore: update this one.
+Seu amigo tem um Paper Cut Encore mais novo: atualize este.
+
+Your friend has an older Paper Cut Encore: they have to update.
+Seu amigo tem um Paper Cut Encore antigo: ele precisa atualizar.
+
+The relay isn't answering right now: try again later.
+O relay não responde agora: tente mais tarde.
+
+ABC / abc
+ABC / abc
+
+Paper Cut Encore
+Paper Cut Encore
+
+This key can't be one of the game's.
+Esta tecla não pode ser uma do jogo.
+
+One button, or two that aren't triggers.
+Um botão, ou dois que não sejam gatilhos.
+
+Choose, then press the key or button. Right-click or Delete: none.
+Escolha e aperte a tecla ou botão. Clique direito ou Delete: nenhum.
+
+A key or button that also plays the game does nothing here: hold two buttons, or take a free one.
+Uma tecla ou botão que também joga não faz nada aqui: segure dois botões ou use um livre.
+
+Copies all your saves and what is kept beside them into a dated folder, and puts one of those copies back.
+Copia todos os saves e o que fica com eles para uma pasta datada, e restaura uma dessas cópias.
+
+Takes a save of the GameCube game, of Paper Cut, or of this game on a console or in an emulator. What it replaces is backed up first.
+Pega um save do jogo de GameCube, do Paper Cut ou deste jogo num console ou emulador. O que ele substitui é copiado antes.
+
+Copies your saves into a folder, for this game on a console or in an emulator, or carries the file you are playing over into a save of the GameCube game (Paper Cut's, or one from an emulator).
+Copia seus saves para uma pasta, para este jogo num console ou emulador, ou leva o save que você joga para um save do jogo de GameCube (do Paper Cut ou de um emulador).
+
+Brings the settings, the saves and what is kept with them from the save folder of another copy of Paper Cut Encore. The older folder stays as it is.
+Traz configurações, saves e o que fica com eles da pasta de outra cópia do Paper Cut Encore. A antiga continua como está.
+
+The files kept beside the four of the title screen: play one again, name it or delete it.
+Os saves guardados além dos quatro da tela de título: jogue, nomeie ou apague.
+
+It begins on the title screen, once the menu is closed.
+Começa na tela de título, ao fechar o menu.
+
+Test controller
+Controle de teste
+
+Test controller without a number
+Controle de teste sem número
+
+A friend's code, pasted or typed, in this loadout's place.
+Um código de um amigo, colado ou digitado, no lugar deste conjunto.
+
+The graphics card stopped, so Paper Cut Encore has to close. Open it again to go on.
+A placa de vídeo parou, e o Paper Cut Encore precisa fechar. Abra de novo para continuar.
+
+Couldn't install %s: %s
+Não foi possível instalar %s: %s
+
+Updated %s from %s to %s.
+%s atualizado de %s para %s.
+
+Updated %s.
+%s atualizado.
+
+Put %s into the textures folder.
+%s foi para a pasta textures.
+
+%s only changes the console's program. Such mods can't work here.
+%s só muda o programa do console. Mods assim não funcionam aqui.
+
+%s is for the GameCube version. This game is another program, so it can't work here.
+%s é da versão de GameCube. Este jogo é outro programa, então não funciona.
+
+%s: no mod for this game in it
+%s: não há mod deste jogo nele
+
+Installed %s: a texture pack for %s
+Instalado %s: um pacote de texturas para %s
+
+Mods (.zip, .ttydmod, .7z, .rar, .lua, .png, .dds, .json)
+Arquivos de mods (.zip, .ttydmod, .7z, .rar, .lua, .png, .dds, .json)
+
+Show the hello line
+Mostrar a saudação
+
+My Mushroom
+Meu Mushroom
+
+Put a WAV here named as one of the game's sounds (SE_SYS_Menu_Cursor.wav: the hand in the menus) to play it in its place.\n
+Ponha aqui um WAV com o nome de um som do jogo (SE_SYS_Menu_Cursor.wav: a mão nos menus) para tocar no lugar dele.\n
+
+Original characters
+Personagens originais
+
+Mario, partners, everyone you meet and the enemies as the GameCube game's paper figures.
+Mario, parceiros, todos que você encontra e os inimigos como as figuras de papel do GameCube.
+
+Original look
+Visual original
+
+The GameCube game's look over this one, from your linked disc of it: its pictures and figures take the place of this game's, part by part. Nothing changes but what you see.
+O visual do GameCube sobre este, do seu disco vinculado: as imagens e figuras substituem as deste jogo, parte por parte. Só muda o que você vê.
+
+Original icons
+Ícones originais
+
+Items, badges and the small pictures of the bar and of battles.
+Itens, insígnias e as figurinhas da barra e das batalhas.
+
+Original menus
+Menus originais
+
+Speech balloons, windows, bars, cursors, counters and the letters' pictures. What has words painted into it stays this game's.
+Balões, janelas, barras, cursores, contadores e as imagens das cartas. O que tem palavras pintadas continua deste jogo.
+
+Original titles and signs
+Títulos e placas originais
+
+The title's logo and the banner with the name of a place.
+O logo do título e a faixa com o nome do lugar.
+
+Nintendo logo
+Logo da Nintendo
+
+Systems logo
+Logo da Systems
+
+GameCube sounds
+Sons do GameCube
+
+The short sounds of the GameCube game, from your linked disc of it, in the place of this game's.
+Os sons curtos do GameCube, do seu disco vinculado, no lugar dos deste jogo.
+
+Original Tattle pictures
+Imagens originais do Tattle
+
+The Tattle Log and the Tattle card show the enemies as the GameCube game does.
+O Tattle Log e a carta Tattle mostram os inimigos como no jogo do GameCube.
+
+Text from the original
+Texto do original
+
+The words of the GameCube game, from your linked disc of it, wherever both games have the same text. A European disc has five languages; the one that the game's text is in now is taken.
+As palavras do jogo do GameCube, do seu disco vinculado, onde os dois têm o mesmo texto. Um disco europeu tem cinco idiomas; usa o que o texto do jogo está agora.
+
+Mario is not free
+Mario não está livre
+
+Drop held items down to 15 first.
+Antes solte itens até ter 15.
+
+It isn't in this game yet.
+Ainda não está neste jogo.
+
+Their spikes hurt whoever touches them, and a hammer does. Earth Tremor doesn't.
+Os espinhos ferem quem encostar, e o martelo também. Earth Tremor não.
+
+Spikes on both, so Goombella can't touch them: Mario's hammer, one each turn.
+Os dois têm espinhos, e Goombella não alcança: o martelo do Mario, um por turno.
+
+The boss can't make that attack yet: it comes later in the fight.
+O chefe ainda não pode usar esse ataque: ele vem mais tarde na luta.
+
+It has enemies from the Enemy maker: play it from the settings, Modes, Battle maker.
+Tem inimigos do Ateliê de inimigos: jogue pelas configurações, Modos, Criador de batalhas.
+
+One of its enemies isn't met in that place in this game.
+Um dos inimigos não aparece nesse lugar neste jogo.
+
+This game doesn't have one of its badges.
+Este jogo não tem uma das insígnias.
+
+This game doesn't have one of its items.
+Este jogo não tem um dos itens.
+
+Nintendo Switch, version 1.0.0 or 1.0.1
+Nintendo Switch, versão 1.0.0 ou 1.0.1
+
+Nintendo Switch, 1.0.1
+Nintendo Switch, 1.0.1
+
+Nintendo Switch, 1.0.0
+Nintendo Switch, 1.0.0
+
+Looking for your game's files.
+Procurando os arquivos do seu jogo.
+
+Reading your own files, on this device only.
+Lendo seus arquivos, só neste dispositivo.
+
+Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.
+Paper Cut Encore roda Paper Mario: The Thousand-Year Door como programa nativo, sem emulador. Você precisa da sua cópia do jogo de Nintendo Switch, versão 1.0.0 ou 1.0.1: a pasta que você extraiu dele.
+
+Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.
+As opções, modos e extras do Paper Cut no próprio remake. Se não mudar nada, o jogo é como sempre foi.
+
+Any shape of picture, larger pictures and up to 240 of them a second.
+Qualquer formato de imagem, imagens maiores e até 240 por segundo.
+
+Keyboard, mouse, touch and controllers, with every key and button yours to choose.
+Teclado, mouse, toque e controles, com todas as teclas e botões à sua escolha.
+
+Co-op and versus, at home and online.
+Co-op e versus, em casa e online.
+
+Mods made for the Switch game work: put them into the folder "mods".
+Mods feitos para o jogo de Switch funcionam: ponha-os na pasta "mods".
+
+Bring saves from a Switch or an emulator, and take them back.
+Traga saves de um Switch ou emulador, e leve-os de volta.
+
+%s is linked.
+%s vinculado.
+
+Only a part of the folder could be read (%d files).
+Só parte da pasta pôde ser lida (%d arquivos).
+
+A game: disc image or ROM
+Um jogo: imagem de disco ou ROM
+
+A disc image
+Uma imagem de disco
+
+Color Splash music
+Música de Color Splash
+
+Origami King music
+Música de Origami King
+
+It was moved or deleted. Pick it again.
+Foi movido ou apagado. Escolha de novo.
+
+Only the first time: the game's shaders are made for your graphics card. That takes a few minutes and 1 GB of room.
+Só na primeira vez: os shaders do jogo são feitos para sua placa de vídeo. Leva alguns minutos e ocupa 1 GB.
+
+The launcher's window can't be opened.
+A janela do launcher não pode ser aberta.
+
+Pyro Guy
+Pyro Guy
+
+Medi Guy
+Medi Guy
+
+Sushie swims only with Field abilities set to Full.
+Sushie só nada com Habilidades de campo em Completo.
+
+Sushie can't swim here.
+Sushie não pode nadar aqui.
+
+Sushie swims in deep water: stand at its edge, with no fence in the way.
+Sushie nada em água funda: fique na beira, sem cerca no caminho.
+
+Light Bulb
+Lâmpada
+
+Shy Stack
+Pilha de Shy Guys
+
+GameCube music
+Música do GameCube
+
+The GameCube game's own music, from your linked disc of it, wherever this game plays the same piece. In about half the areas: the rest keep this game's.
+A própria música do jogo do GameCube, do seu disco vinculado, onde este jogo toca a mesma peça. Em cerca de metade das áreas: o resto mantém a deste jogo.
+
+This isn't a disc of the GameCube game: pick its image (.iso or .gcm) or the folder with its files.
+Este não é um disco do jogo do GameCube: escolha a imagem (.iso ou .gcm) ou a pasta com os arquivos.
+
+Thank you! Anything else?
+Obrigado! Algo mais?
+
+Oh, you don't have\nenough coins.
+Ah, você não tem\nmoedas suficientes.
+
+You can't carry\nany more items!
+Não dá para carregar\nmais itens!
+
+You can't carry\nany more badges!
+Não dá para carregar\nmais insígnias!
+
+The bar in Rogueport
+O bar de Rogueport
+
+Rogueport Harbor
+Porto de Rogueport
+
+Rogueport Station
+Estação de Rogueport
+
+The developer view is in Labs.
+A visão de desenvolvedor está em Labs.
+
+Pictures in place of the game's: put a pack's folder in the textures folder, or in a mod's textures folder. Each is named after the texture it replaces, as Dump textures writes them: .dds or .png, larger ones too.
+Imagens no lugar das do jogo: ponha a pasta de um pacote em textures, ou na pasta textures de um mod. Cada uma tem o nome da textura que substitui, como Extrair texturas grava: .dds ou .png, maiores também.
+
+The mod 
+O mod 
+
+The game's own file is used instead of a damaged one: romfs/
+O arquivo do jogo é usado no lugar de um danificado: romfs/
+
+It has patches for the console's program, which do nothing here.
+Tem patches do programa do console, que não fazem nada aqui.
+
+The list of your mods can't be read now, so none is used. Reload tries again.
+A lista de mods não pode ser lida agora, então nenhum é usado. Recarregar tenta de novo.
+
+Mods are switched off as a whole, so it isn't used.
+Os mods estão desligados por inteiro, então não é usado.
+
+Its library doesn't start: switch on Native mods in Settings, General, Encore's own options, Tools.
+A biblioteca não inicia: ligue Mods nativos em Configurações, Geral, Opções próprias do Encore, Ferramentas.
+
+Another mod has the same id (
+Outro mod tem o mesmo id (
+
+There is no such mod.
+Esse mod não existe.
+
+Its library is running: turn it off and start the game again first.
+A biblioteca está rodando: desligue-o e reinicie o jogo antes.
+
+It couldn't be moved (is a file of it open?): 
+Não deu para mover (há algum arquivo aberto?): 
+
+Use mods
+Usar mods
+
+Run Lua mods
+Rodar mods Lua
+
+Runs the Lua scripts of your mods. A script can't touch your files or the network.
+Roda os scripts Lua dos seus mods. Um script não toca em seus arquivos nem na rede.
+
+Mods with libraries
+Mods com bibliotecas
+
+Starts the programs that are in your mods. They can do anything on your computer, so turn this on only for mods from people you trust. They start with the game's next start.
+Inicia os programas dos seus mods. Eles podem fazer qualquer coisa no computador, então ligue só para mods de gente confiável. Iniciam na próxima vez que o jogo abrir.
+
+Type part of a name, or pick its first letter with left and right.
+Digite parte de um nome, ou escolha a primeira letra com esquerda e direita.
+
+On a badge, left and right give it a star or take it off.
+Numa insígnia, esquerda e direita dão ou tiram estrela.
+
+The button that chooses in every menu. Picking the other row's button swaps the two.
+O botão que escolhe em todo menu. Pegar o da outra linha troca os dois.
+
+The button that goes back in every menu. Picking the other row's button swaps the two.
+O botão que volta em todo menu. Pegar o da outra linha troca os dois.
+
+It takes the place of the file you are playing as soon as you save.
+Ele substitui o save que você joga assim que salvar.
+
+Join by code
+Entrar com código
+
+Type your friend's code.
+Digite o código do amigo.
+
+Paste the code
+Colar o código
+
+A room's code or link from the clipboard.
+Código ou link de uma sala da área de transferência.
+
+Open rooms...
+Salas abertas...
+
+Rooms anyone can join, and those on this network.
+Salas que qualquer um pode entrar, e as desta rede.
+
+Your friends, and those you have played with.
+Seus amigos e quem já jogou com você.
+
+Your name, the room list and what others see.
+Seu nome, a lista de salas e o que os outros veem.
+
+The same room comes back by itself: your friends keep their seats.
+A mesma sala volta sozinha: os amigos mantêm o lugar.
+
+This one is given up: your friends need the new code.
+Esta é abandonada: os amigos vão precisar do novo código.
+
+Copies it: send it to your friends (Online, Join by code).
+Copia: mande aos amigos (Online, Entrar com código).
+
+Send the link: a click on it opens the game on this room.
+Mande o link: um clique abre o jogo nesta sala.
+
+Who is here: call them, mute them, make friends.
+Quem está aqui: chame, silencie ou faça amizade.
+
+Play along
+Jogar junto
+
+The host shares his adventure: yours waits for you meanwhile.
+O anfitrião compartilha a aventura: a sua espera.
+
+Who you play in the host's game.
+Quem você controla no jogo do anfitrião.
+
+They asked: add as friend
+Pediram: adicionar amigo
+
+It's done once they say yes too.
+Vale quando o outro também aceitar.
+
+Stop watching
+Parar de assistir
+
+Swap seats
+Trocar de lugar
+
+You play who they play, and they play yours.
+Você joga com quem eles jogam, e eles com o seu.
+
+They host from here.
+Eles passam a hospedar.
+
+A Mario of my own
+Um Mario só meu
+
+The host's Mario (the host is asked)
+O Mario do anfitrião (pede a ele)
+
+The partner, or Luigi
+O parceiro, ou Luigi
+
+Player 3's companion
+Parceiro do jogador 3
+
+Player 4's companion
+Parceiro do jogador 4
+
+Nobody: only watch
+Ninguém: só assistir
+
+In the host's game you see it with the host's camera, and what you do is done there.
+No jogo do anfitrião você vê pela câmera dele, e o que você faz acontece lá.
+
+Look for open rooms
+Procurar salas abertas
+
+No open rooms right now
+Nenhuma sala aberta agora
+
+Host one with List my room on.
+Hospede uma com Listar minha sala ligado.
+
+No friends yet
+Ainda sem amigos
+
+In a room: Players, choose them, then Add as friend.
+Numa sala: Jogadores, escolha e Adicionar amigo.
+
+Keep new players out
+Não deixar entrar novos
+
+Only those who have been in this room can come in. Those who are here stay.
+Só quem já esteve na sala pode entrar. Quem está aqui fica.
+
+This build has no online service.
+Esta versão não tem serviço online.
+
+Relay playthrough...
+Jogada em revezamento...
+
+Who played which part of this file.
+Quem jogou cada parte deste save.
+
+Not now: once everyone can walk again.
+Agora não: quando todos puderem andar de novo.
+
+Load a file first: the others play your adventure with you.
+Carregue um save antes: os outros jogam sua aventura com você.
+
+There's no code on the clipboard.
+Não há código na área de transferência.
+
+QR code
+QR code
+
+Host a room or join one: by code, from the room list, or with a friend. Guests play the host's adventure together, or each their own.
+Hospede uma sala ou entre: com código, pela lista ou com um amigo. Convidados jogam a aventura do anfitrião juntos, ou cada um a sua.
+
+Someone of that name is on your list already. Is it the same person?
+Já há alguém com esse nome na sua lista. É a mesma pessoa?
+
+Who I play
+Quem eu controlo
+
+Host a room here: you get a code to read out.
+Hospede uma sala aqui: você ganha um código para ditar.
+
+Join by code: type your friend's code.
+Entrar com código: digite o do amigo.
+
+You watch the host's game now.
+Agora você assiste ao jogo do anfitrião.
+
+Goombella, Koops, Bobbery, Yoshi, Flurrie, Vivian and Ms. Mowz
+Goombella, Koops, Bobbery, Yoshi, Flurrie, Vivian e Ms. Mowz
+
+Player 2 has to join first: {START} on a second controller.
+O jogador 2 precisa entrar antes: {START} num segundo controle.
+
+This isn't in this game yet.
+Isto ainda não está neste jogo.
+
+On plays by the GameCube game's rules where they can be told apart from this game's. Custom shows them by kind and one by one. How the game looks and sounds stays as it is.
+Ligado joga pelas regras do GameCube onde elas diferem das deste jogo. Personalizado mostra por tipo e uma a uma. Visual e som continuam.
+
+One by one
+Uma a uma
+
+Original: Field
+Original: campo
+
+The original's moves and rules on the field.
+Os golpes e regras do original no campo.
+
+Original: Battles
+Original: batalhas
+
+The original's battle rules, for what you see in a battle and for what happens there.
+As regras de batalha do original, no que você vê e no que acontece.
+
+Original: Enemies and bosses
+Original: inimigos e chefes
+
+Enemies and bosses as the original has them.
+Inimigos e chefes como no original.
+
+Original: Maps and places
+Original: mapas e lugares
+
+The original's rooms: without the ways, blocks, fights and shops that this game added.
+As salas do original: sem os caminhos, blocos, lutas e lojas que este jogo adicionou.
+
+Original: Items and coins
+Original: itens e moedas
+
+Items, badges, shops and coins as the original has them.
+Itens, insígnias, lojas e moedas como no original.
+
+Original: Comforts
+Original: confortos
+
+Without the small helps that this game added.
+Sem as pequenas ajudas que este jogo adicionou.
+
+Original: Scenes and words
+Original: cenas e falas
+
+The original's way of telling some things.
+O jeito original de contar certas coisas.
+
+Play it like the original
+Jogar como o original
+
+Hints for coins in the Journal
+Dicas por moedas no Diário
+
+Original: no stagehands
+Original: sem ajudantes de palco
+
+Nobody carries a partner who can't move off the stage before Mario shakes it.
+Ninguém tira do palco um parceiro que não pode se mover antes de Mario sacudi-lo.
+
+Original: no sound before the Spring Jump lands
+Original: sem som antes do Spring Jump
+
+No sound tells when to press {A} as Mario comes down.
+Nenhum som avisa quando apertar {A} na queda do Mario.
+
+Original: no sign for a failed condition
+Original: sem aviso de condição falha
+
+Nothing shows that sleep, poison and the like didn't take hold of someone.
+Nada mostra que sono, veneno e afins não pegaram em alguém.
+
+Original: no guard stance
+Original: sem pose de defesa
+
+Mario and his partner don't brace themselves when {A} or {B} is pressed before a hit.
+Mario e o parceiro não se preparam quando {A} ou {B} é apertado antes de um golpe.
+
+Original: no wait for Star Power
+Original: sem esperar o Star Power
+
+The next one acts while the Star Power of the last move still comes in.
+O próximo age enquanto o Star Power do último golpe ainda chega.
+
+Original: Star Power and moves
+Original: Star Power e golpes
+
+Danger, Peril and BINGO bring much more Star Power, a move without its command less, and Appeal starts from less. First Attack costs 1 BP. Hammer Throw stops at defense and grows with the hammer.
+Danger, Peril e BINGO trazem muito mais Star Power, um golpe sem comando menos, e Appeal começa com menos. First Attack custa 1 BP. Hammer Throw para na defesa e cresce com o martelo.
+
+Original: status turns
+Original: turnos de estados
+
+Poison from an enemy lasts 10 turns, sleep from a Dayzee or Bonetail 5, the stop from X-Yux's rings 3.
+Veneno de inimigo dura 10 turnos, sono de Dayzee ou Bonetail 5, a parada dos anéis do X-Yux 3.
+
+Original: audience gifts
+Original: presentes da plateia
+
+The audience throws things more often, up to three in a turn, but the best things less often. Luigi throws a rock now and then.
+A plateia joga coisas mais vezes, até três por turno, mas as melhores menos. Luigi joga uma pedra de vez em quando.
+
+Original: no Tattle list
+Original: sem lista de Tattles
+
+The list of the Tattles so far can't be read in a battle: to hear one again, Goombella uses her turn.
+A lista dos Tattles não pode ser lida numa batalha: para ouvir um de novo, Goombella gasta o turno.
+
+Original: stage hazards
+Original: perigos do palco
+
+Defense helps against what the stage does to you: fire jets, falling scenery, fog and the like.
+A defesa ajuda contra o que o palco faz com você: jatos de fogo, cenário caindo, névoa e afins.
+
+Original: light sleep
+Original: sono leve
+
+Any hit wakes a sleeper half of the time, whoever hits and however hard.
+Qualquer golpe acorda quem dorme metade das vezes, seja de quem for e com que força.
+
+Original: no mercy for a hurt Mario
+Original: sem pena do Mario ferido
+
+The audience and the stage don't go easier on Mario when he is low on HP, asleep or ill.
+A plateia e o palco não pegam leve com Mario com pouco HP, dormindo ou doente.
+
+Original: running away again
+Original: fugir de novo
+
+Running away is as hard as ever, however many battles you ran from before.
+Fugir é difícil como sempre, por mais vezes que você tenha fugido antes.
+
+Original: Glitz Pit confusion
+Original: confusão na Glitz Pit
+
+Mario and his partner can be confused in a Glitz Pit match with a condition, too.
+Mario e o parceiro também podem ficar confusos numa luta da Glitz Pit com condição.
+
+Original: no Prince Mush
+Original: sem Príncipe Mush
+
+The old champion doesn't come back to the Glitz Pit.
+O antigo campeão não volta à Glitz Pit.
+
+Original: enemy levels
+Original: níveis dos inimigos
+
+Some strong enemies, such as Koopatrols and Chain Chomps, have a lower level and give fewer Star Points.
+Alguns inimigos fortes, como Koopatrols e Chain Chomps, têm nível menor e dão menos Star Points.
+
+Original: Swoopulas
+Original: Swoopulas
+
+Swoopulas always bite and drain, as often as they like.
+Swoopulas sempre mordem e sugam, quantas vezes quiserem.
+
+Original: hopping Chain Chomps
+Original: Chain Chomps pulando
+
+Chain Chomps go on hopping while a jump is aimed at them.
+Chain Chomps continuam pulando enquanto um pulo é mirado neles.
+
+Original: Flower Fuzzies
+Original: Flower Fuzzies
+
+Flower Fuzzies jump at the partner too to drain FP.
+Flower Fuzzies também pulam no parceiro para drenar FP.
+
+Original: Doopliss
+Original: Doopliss
+
+Running from the Doopliss who can't be hurt is as hard as from others. Beaten a second time, he stays down, also before Vivian has come.
+Fugir do Doopliss invulnerável é difícil como dos outros. Vencido de novo, ele fica no chão, mesmo antes da Vivian chegar.
+
+Original: second fights show HP
+Original: HP em segundas lutas
+
+A boss who was tattled once shows his HP in a later fight, whatever his form.
+Um chefe apontado uma vez mostra o HP numa luta posterior, qualquer que seja a forma.
+
+Original: second-fight Tattles
+Original: Tattles na segunda luta
+
+Doopliss in his second fight and the Shadow Queen in her true form can't be tattled.
+Doopliss na segunda luta e a Shadow Queen na forma verdadeira não podem ser apontados.
+
+Original: Glitz Pit conditions
+Original: condições da Glitz Pit
+
+Any condition can come at any time, the Iron Adonises ask for no partner's move, and Rawk Hawk's match for a Special Move. The first cake fills the Star Power too.
+Qualquer condição pode vir a qualquer hora, os Iron Adonises não pedem golpe de parceiro, e a luta do Rawk Hawk pede um golpe especial. O primeiro bolo enche o Star Power também.
+
+Original: Buzzies and blasts
+Original: Buzzies e explosões
+
+Explosions hurt Buzzy Beetles, Spike Tops and their kin.
+Explosões ferem Buzzy Beetles, Spike Tops e parentes.
+
+Original: a full bag
+Original: bolsa cheia
+
+What doesn't fit in the bag can't be used on the spot: something has to be thrown away.
+O que não cabe na bolsa não pode ser usado na hora: algo tem de ser jogado fora.
+
+Original: plain shops
+Original: lojas simples
+
+Shops don't show how many of an item Mario has and stores, nor his points, beside the goods. After each sale the shopkeeper asks again what Mario wants.
+Lojas não mostram quantos itens Mario tem e guarda, nem os pontos, ao lado dos produtos. Após cada venda, o vendedor pergunta de novo o que Mario quer.
+
+Original: Merluvlee's hints
+Original: dicas da Merluvlee
+
+Merluvlee may tell of the same Star Piece or Shine Sprite again after Mario has left her room.
+Merluvlee pode falar da mesma Star Piece ou Shine Sprite de novo depois que Mario sai da sala.
+
+Original: no Japanese recipe
+Original: sem receita japonesa
+
+Zess T. makes no Trial Stew from a Thunder Rage and a Thunder Bolt.
+Zess T. não faz Trial Stew com um Thunder Rage e um Thunder Bolt.
+
+Original: badge prices
+Original: preços de insígnias
+
+Most badges are cheaper, and some sell for less.
+A maioria das insígnias é mais barata, e algumas vendem por menos.
+
+Original: Mystery
+Original: Mystery
+
+Mystery picks from thirteen items, all as likely, whatever Mario's level.
+Mystery escolhe entre treze itens, todos com a mesma chance, qualquer que seja o nível do Mario.
+
+Original: lottery prizes
+Original: prêmios da loteria
+
+The lottery's first prize is Power Plus, the second Lucky Day. From the next time Mario comes in.
+O primeiro prêmio da loteria é Power Plus, o segundo Lucky Day. Na próxima vez que Mario entrar.
+
+Original: Pit shop
+Original: loja do Pit
+
+Charlieton in the Pit of 100 Trials sells Super Shrooms and Maple Syrups, no Ultra Shrooms and Jammin' Jellies, at prices that go by the floor.
+Charlieton no Pit of 100 Trials vende Super Shrooms e Maple Syrups, sem Ultra Shrooms nem Jammin' Jellies, a preços pelo andar.
+
+Original: Trouble rewards
+Original: recompensas de pedidos
+
+Six Troubles pay 20 coins, not 30, and one 60, not 50.
+Seis pedidos pagam 20 moedas, não 30, e um 60, não 50.
+
+Original: no bounty
+Original: sem recompensas
+
+Bosses and the fights in the Pit of 100 Trials bring no coins of their own.
+Chefes e lutas no Pit of 100 Trials não dão moedas próprias.
+
+Original: Glitz Pit pay
+Original: pagamento da Glitz Pit
+
+A Glitz Pit match pays by Mario's own rank, and nothing more for its condition.
+Uma luta da Glitz Pit paga pelo rank do Mario, e nada a mais pela condição.
+
+Original: coins lost when fleeing
+Original: moedas ao fugir
+
+Mario drops coins for three seconds after he ran away from a battle.
+Mario deixa cair moedas por três segundos depois de fugir de uma batalha.
+
+Original: 999 coins
+Original: 999 moedas
+
+Mario carries up to 999 coins, not 9,999. Coins he has already stay his.
+Mario carrega até 999 moedas, não 9.999. As que ele já tem continuam dele.
+
+Original: Sleepy Sheep
+Original: Sleepy Sheep
+
+Sleepy Sheep's sleep lasts 5 turns, not 3.
+O sono do Sleepy Sheep dura 5 turnos, não 3.
+
+Original: Power Lift
+Original: Power Lift
+
+Power Lift raises Attack or Defense by 1 for every 5 arrows hit, not for every 4.
+Power Lift sobe Ataque ou Defesa em 1 a cada 5 setas acertadas, não a cada 4.
+
+Original: Sweet Treat
+Original: Sweet Treat
+
+Sweet Treat drops 3 Poison Mushrooms, not 2.
+Sweet Treat derruba 3 Poison Mushrooms, não 2.
+
+Original: Merlee at level 99
+Original: Merlee no nível 99
+
+Merlee's charm can still pick the extra Star Points at level 99, where they do nothing.
+O feitiço da Merlee ainda pode dar os Star Points extras no nível 99, onde não servem.
+
+Original: level up with the stick
+Original: subir nível no analógico
+
+On the level-up screen only the stick chooses HP, FP or BP, not the +Control Pad.
+Na tela de nível, só o analógico escolhe HP, FP ou BP, não o +Control Pad.
+
+Original: plain file cards
+Original: cartões de save simples
+
+The file screen doesn't show the partner.
+A tela de saves não mostra o parceiro.
+
+Original: no retry in Bowser's stages
+Original: sem repetir com Bowser
+
+Bowser's stages can't be started again from their pause screen.
+As fases do Bowser não podem ser reiniciadas pela tela de pausa.
+
+Original: no galleries
+Original: sem galerias
+
+The Journal's art and sound galleries are closed.
+As galerias de arte e som do Diário ficam fechadas.
+
+Original: no hint from the partner
+Original: sem dica do parceiro
+
+The partner has no advice about where to go.
+O parceiro não dá conselho sobre aonde ir.
+
+Original: no partner ring
+Original: sem roda de parceiros
+
+Partners are chosen in the menu, not in a ring.
+Parceiros são escolhidos no menu, não numa roda.
+
+Original: mail rings
+Original: e-mail que toca
+
+New mail stops Mario: the Mailbox SP rings until {A} is pressed, and the mail opens.
+E-mail novo para o Mario: o Mailbox SP toca até apertar {A}, e o e-mail abre.
+
+Original: fewer balloons
+Original: menos balões
+
+The balloon over Mario shows for people and things to look at, not for doors, chests, pipes and ways.
+O balão sobre Mario aparece para pessoas e coisas a olhar, não para portas, baús, canos e caminhos.
+
+Original: level-ups heal who fights
+Original: nível cura quem luta
+
+Original: enemies' eyes
+Original: olhos dos inimigos
+
+Enemies look straight left or right, notice Mario through walls and all round when he is near, and give up once he is far enough away.
+Inimigos olham reto para os lados, notam Mario através de paredes e ao redor quando ele está perto, e desistem quando fica longe.
+
+Original: what enemies throw
+Original: o que inimigos jogam
+
+A bone, a hammer or a spell that an enemy sends at Mario on the field starts the battle, and doesn't take HP there.
+Um osso, martelo ou magia que um inimigo joga no Mario no campo inicia a batalha, e não tira HP ali.
+
+Original: pipes with the stick
+Original: canos no analógico
+
+Mario goes down a pipe when the stick is held down on it. There is no balloon, and {A} does nothing.
+Mario desce um cano segurando o analógico para baixo sobre ele. Não há balão, e {A} não faz nada.
+
+Original: field hammer
+Original: martelo no campo
+
+The hammer on the field hits nothing behind Mario, and shakes and uncovers only what it hits. Cockroaches leave no coin.
+O martelo no campo não acerta nada atrás do Mario, e só sacode e revela o que acerta. Baratas não deixam moeda.
+
+Original: Koops' aim
+Original: mira de Koops
+
+No mark stays on the ground where Koops was kicked from.
+Nenhuma marca fica no chão de onde Koops foi chutado.
+
+Original: Yoshi rides
+Original: montaria no Yoshi
+
+On Yoshi, {A} neither talks to people nor opens doors, and a spring throws Mario off him.
+No Yoshi, {A} não fala com pessoas nem abre portas, e uma mola o joga para fora.
+
+Original: spiders are harder to strike
+Original: aranhas mais difíceis
+
+Piders and Arantulas on the field have to be hit where they hang: the hammer reaches less far around them.
+Piders e Arantulas no campo precisam ser acertados onde estão: o martelo alcança menos em volta.
+
+Original: one batch of crane prizes
+Original: um lote na garra
+
+The crane game in the X-Naut Fortress has its prizes once.
+A máquina de garra da X-Naut Fortress dá os prêmios uma vez só.
+
+Original: fewer blocks
+Original: menos blocos
+
+The Save Blocks and Heart Blocks that this game added are gone.
+Os Save Blocks e Heart Blocks que este jogo adicionou somem.
+
+Original: no shortcut pipes
+Original: sem canos de atalho
+
+Without the pipes between Creepy Steeple and Twilight Town, in Hooktail Castle's stair hall, and between the Palace of Shadow's gate and its last hall.
+Sem os canos entre Creepy Steeple e Twilight Town, na escadaria do Hooktail Castle, e entre o portão do Palace of Shadow e o último salão.
+
+Original: no pipe room
+Original: sem sala de canos
+
+The towns' pipes to the room of pipes under Rogueport are gone.
+Os canos das cidades para a sala de canos sob Rogueport somem.
+
+Original: Riverside again
+Original: Riverside de novo
+
+The Excess Express never passes Riverside Station by: the bed only asks whether Mario wants to rest.
+O Excess Express nunca passa direto pela Riverside Station: a cama só pergunta se Mario quer descansar.
+
+Original: Keelhaul Key
+Original: Keelhaul Key
+
+No spring comes down from the jungle's west ledge.
+Nenhuma mola desce da beirada oeste da selva.
+
+Original: no ambushes
+Original: sem emboscadas
+
+No Koopa Troopa leaps out of the bush in Petal Meadows, and no Bulky Bob-omb falls in the Pirate's Grotto.
+Nenhum Koopa Troopa salta do arbusto em Petal Meadows, e nenhum Bulky Bob-omb cai na Pirate's Grotto.
+
+Original: fewer merchants
+Original: menos mercadores
+
+Charlieton isn't in Boggly Woods, and no Toad sells anything in the Pirate's Grotto and at the hidden dock behind it.
+Charlieton não está em Boggly Woods, e nenhum Toad vende nada na Pirate's Grotto nem no cais escondido atrás.
+
+Original: Great Tree music
+Original: música da árvore
+
+After chapter 2 the Great Tree has the Punies' music, not its own.
+Depois do capítulo 2, a Grande Árvore tem a música dos Punies, não a dela.
+
+Original: no jumps over railings
+Original: sem pular grades
+
+In Creepy Steeple Mario can't jump over the railings of the balconies and the stairs.
+Em Creepy Steeple, Mario não pode pular as grades das sacadas e escadas.
+
+Original: no Whacka in the Pit
+Original: sem Whacka no Pit
+
+Whacka doesn't show up in the Pit of 100 Trials.
+Whacka não aparece no Pit of 100 Trials.
+
+Original: no Pit Mover
+Original: sem Pit Mover
+
+Nobody takes Mario down the Pit of 100 Trials for coins.
+Ninguém leva Mario pelo Pit of 100 Trials por moedas.
+
+Original: place names
+Original: nomes de lugares
+
+Places that this game calls otherwise have their old names in the English texts: Rogueport Underground is Rogueport Sewers.
+Lugares que este jogo chama de outro jeito têm os nomes antigos nos textos em inglês: Rogueport Underground é Rogueport Sewers.
+
+Original: the bad ending
+Original: o final ruim
+
+Mario isn't shown as the Shadow Queen's servant.
+Mario não é mostrado como servo da Shadow Queen.
+
+The game's smaller textures at two or four times their size, made on this device from your own copy. Smooth: with smooth edges, as a room loads. HD: redrawn sharper by a small neural network while you play. That takes minutes for a new room and keeps the processor busy; what is done is kept, 2 GB at most.
+As texturas menores do jogo em duas ou quatro vezes o tamanho, feitas neste dispositivo da sua cópia. Suave: bordas suaves ao carregar a sala. HD: redesenhadas mais nítidas por uma pequena rede neural enquanto você joga. Leva minutos numa sala nova e ocupa o processador; o feito é guardado, até 2 GB.
+
+2x smooth
+2x suave
+
+4x smooth
+4x suave
+
+More Save and Heart Blocks
+Mais Save e Heart Blocks
+
+Some where neither game has one: Boggly Woods, Twilight Trail, Creepy Steeple, Pirate's Grotto, the Excess Express, Riverside Station, the X-Naut Fortress and the Palace of Shadow.
+Alguns onde nenhum dos jogos tem: Boggly Woods, Twilight Trail, Creepy Steeple, Pirate's Grotto, o Excess Express, Riverside Station, a X-Naut Fortress e o Palace of Shadow.
+
+More shortcut pipes
+Mais canos de atalho
+
+Pipes that neither game has: from Hooktail Castle down to its gate, between Twilight Town and the end of Twilight Trail, and from the Palace of Shadow's halls to its gate.
+Canos que nenhum dos jogos tem: do Hooktail Castle até o portão, entre Twilight Town e o fim da Twilight Trail, e dos salões do Palace of Shadow até o portão.
+
+Keelhaul Key: jump stands
+Keelhaul Key: trampolins
+
+Once Bobbery is with Mario, a stand at Skull Rock throws him over to the castaways' camp. From then on one there throws him back.
+Quando Bobbery está com Mario, um trampolim na Skull Rock o lança ao campo dos náufragos. Daí em diante, outro lá o lança de volta.
+
+More enemies on the way
+Mais inimigos no caminho
+
+A Paragoomba more on the last field before Shhwonk Fortress, and an Ember more in the Pirate's Grotto's water room.
+Um Paragoomba a mais no último campo antes da Shhwonk Fortress, e um Ember a mais na sala d'água da Pirate's Grotto.
+
+Yoshi flutters longer
+Yoshi plana mais
+
+Yoshi stays in the air nearly half as long again while {A} is held.
+Yoshi fica no ar quase 50% mais tempo enquanto {A} é segurado.
+
+Keelhaul Key: the sea cave
+Keelhaul Key: a caverna do mar
+
+After chapter 5 the way that the Black Skull sailed out by is open: from the hidden dock behind the Pirate's Grotto to Keelhaul Key's beach and back, by water on Sushie's back (Paper Mario 64 linked).
+Depois do capítulo 5, o caminho por onde o Black Skull saiu está aberto: do cais escondido atrás da Pirate's Grotto à praia de Keelhaul Key e volta, pela água na Sushie (Paper Mario 64 vinculado).
+
+Android didn't start it
+O Android não o iniciou
+
+Gold Fuzzy
+Gold Fuzzy
+
+Record a replay
+Gravar um replay
+
+Open the replays folder
+Abrir a pasta de replays
+
+Choose a race
+Escolher uma corrida
+
+It begins once the menu is closed. Hold L and press + to stop and save it.
+Começa ao fechar o menu. Segure L e aperte + para parar e salvar.
+
+Play one again, make a video of it, or delete it.
+Assista de novo, faça um vídeo ou apague.
+
+Record a way of your own, or race the ghost of one.
+Grave um caminho seu, ou corra contra o fantasma.
+
+Record what you press, and let the game play it again.
+Grave o que você aperta e deixe o jogo repetir.
+
+The list opens once the menu is closed.
+A lista abre ao fechar o menu.
+
+Screenshot saved
+Captura salva
+
+The screenshot could not be saved
+Não foi possível salvar a captura
+
+Its rows are on the right page
+As linhas estão na página à direita
+
+{A} shows its rows, {B} comes back.
+{A} mostra as linhas, {B} volta.
+
+Not in Encore yet.
+Ainda não no Encore.
+
+Close the menu
+Fechar o menu
+
+Try the stick: {A} saves, {B} cancels.
+Teste o analógico: {A} salva, {B} cancela.
+
+Couldn't save
+Não deu para salvar
+
+Ch. 1: The flip bridge
+Cap. 1: A ponte que gira
+
+Ch. 1: Hooktail Castle
+Cap. 1: Hooktail Castle
+
+Ch. 1: The paper bridge
+Cap. 1: A ponte de papel
+
+Ch. 1: Hooktail
+Cap. 1: Hooktail
+
+Ch. 2: The blimp ticket
+Cap. 2: O bilhete do dirigível
+
+Ch. 3: The arena
+Cap. 3: A arena
+
+Ch. 4: Doopliss
+Cap. 4: Doopliss
+
+Ch. 5: Bobbery's bridge
+Cap. 5: A ponte de Bobbery
+
+Ch. 6: Smorg
+Cap. 6: Smorg
+
+Ch. 6: Away from the Smorgs
+Cap. 6: Longe dos Smorgs
+
+Ch. 8: The palace garden
+Cap. 8: O jardim do palácio
+
+Ch. 8: Gloomtail
+Cap. 8: Gloomtail
+
+This game has only the letters of its own language, and Japanese has others.
+Este jogo só tem as letras do idioma dele, e o japonês usa outras.
+
+My spot
+Meu lugar
+
+The packs in your textures folder one by one: a folder or a .zip is a pack, and a pack.json in it may give its name, author, description and picture ("thumbnail"). Where two have the same picture the upper one counts.
+Os pacotes da sua pasta textures um por um: uma pasta ou .zip é um pacote, e um pack.json nele pode dar nome, autor, descrição e imagem ("thumbnail"). Se dois têm a mesma imagem, o de cima vale.
+
+Chinese (simplified)
+Chinês (simplificado)
+
+Chinese (traditional)
+Chinês (tradicional)
+
+The on-screen controls in the colours of a pair of Joy-Con: neon blue on the left, neon red on the right. In place of GameCube colours, while those are on.
+Os controles na tela com as cores de um par de Joy-Con: azul neon na esquerda, vermelho neon na direita. No lugar das cores do GameCube, se ligadas.
+
+A, B, X and Y
+A, B, X e Y
+
+Right stick
+Analógico direito
+
+The on-screen controls in the GameCube controller's colours: a green A, a red B, a purple ZL and ZR, a yellow right stick. Off: all white.
+Os controles na tela com as cores do controle do GameCube: A verde, B vermelho, ZL e ZR roxos, analógico direito amarelo. Desligado: tudo branco.
+
+Paper Cut's settings, modes and extras in the remake itself.
+As opções, modos e extras do Paper Cut no próprio remake.
+
+As long as you change none, the game is as it always was.
+Se não mudar nada, o jogo é como sempre foi.
+
+Picture and controls
+Imagem e controles
+
+Boss Rush and others are under Modes in the Start menu's Settings tab.
+Boss Rush e outros ficam em Modos, na aba Opções do menu Start.
+
+Your game goes on afterwards as it was.
+Depois seu jogo continua como antes.
+
+Bring saves from a Switch or an emulator, and take them back. Backups are in Settings, Saves.
+Traga saves de um Switch ou emulador, e leve-os de volta. Os backups ficam em Configurações, Saves.
+
+One lies here: %s
+Há um aqui: %s
+
+What L opens. The ring turns left and right. On the wheel the stick points at a partner, and {Y} turns to the partners of the next linked game.
+O que o L abre. O anel gira para esquerda e direita. Na roda, o analógico aponta um parceiro, e {Y} passa aos parceiros do próximo jogo vinculado.
+
+This game's ring
+O anel deste jogo
+
+Paper Cut's wheel
+A roda do Paper Cut
+
+The launcher's screen, without closing Paper Cut (even if you skip the launcher at start).
+A tela do launcher, sem fechar o Paper Cut (mesmo que você pule o launcher ao iniciar).
+
+Encore's own options
+Opções próprias do Encore
+
+What Paper Cut has no setting for: only this game has these.
+O que o Paper Cut não tem: só este jogo tem.
+
+Every mode
+Todos os modos
+
+All modes that are shown, by their kinds. One begins as soon as the menu is closed.
+Todos os modos mostrados, por tipo. Um começa assim que o menu fecha.
+
+Not in a hardcore file.
+Não num save hardcore.
+
+The least the graphics card is asked for, for a device whose screen slows right down or that restarts while playing: no anti-aliasing, filters or effects, and the picture at 540 lines. Off gives your own settings back.
+O mínimo da placa de vídeo, para um aparelho cuja tela fica muito lenta ou reinicia jogando: sem antisserrilhado, filtros ou efeitos, e 540 linhas. Desligar devolve suas opções.
+
+Paper Cut Encore keeps everything in the folder data beside this file.
+O Paper Cut Encore guarda tudo na pasta data ao lado deste arquivo.
+
+The save couldn't be written. Is there room on the disk? Save again.
+Não foi possível salvar. Há espaço no disco? Salve de novo.
+
+For five minutes, another device on your network can fetch your saves: this game there with Receive saves, or any browser.
+Por cinco minutos, outro aparelho na sua rede pode baixar seus saves: este jogo lá com Receber saves, ou um navegador.
+
+Fetches the saves that another device sends. Back in the game, you choose which of your files they replace.
+Baixa os saves que outro aparelho envia. De volta ao jogo, você escolhe quais saves eles substituem.
+
+Fetches from the address that was copied.
+Baixa do endereço que foi copiado.
+
+Stop sending
+Parar de enviar
+
+Receive
+Receber
+
+Playing as Bowser
+Jogando como Bowser
+
+Picture size
+Tamanho da imagem
+
+How sharp the picture of the world is. More lines are crisper and work the graphics card harder. More lines than the screen has make smoother edges (supersampling). 1440 lines and more are there from the next start on.
+A nitidez da imagem do mundo. Mais linhas, mais nítido e mais trabalho para a placa. Mais linhas que a tela suavizam bordas (supersampling). 1440 linhas ou mais, a partir do próximo início.
+
+The game's (900 lines)
+Do jogo (900 linhas)
+
+540 lines
+540 linhas
+
+720 lines
+720 linhas
+
+1080 lines
+1080 linhas
+
+4K (2160 lines)
+4K (2160 linhas)
+
+1440 lines
+1440 linhas
+
+6K (3240 lines)
+6K (3240 linhas)
+
+Side bar counters
+Contadores laterais
+
+Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, Tattles and recipes too.
+Onde a imagem tem barras ao lado, contam as Star Pieces e Shine Sprites achados. Jogo todo conta também insígnias, Tattles e receitas.
+
+Tracker counts
+O que conta
+
+What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.
+O que o rastreador de Star Pieces e Shine Sprites conta. Jogo todo conta também insígnias e Tattles.
+
+Whole game
+Jogo todo
+
+Pictures a second
+Imagens por segundo
+
+Smoother motion on faster screens: more pictures are drawn between the game's 30. They reach the screen a moment later, and the graphics card works harder. Not with Battery saver.
+Movimento mais suave em telas rápidas: mais imagens são desenhadas entre as 30 do jogo. Chegam à tela um pouco depois, e a placa trabalha mais. Não com Economia de bateria.
+
+30 (the game's)
+30 (do jogo)
+
+The display's
+As da tela
+
+The names a music file can take. Put a file into this folder (WAV, OGG, OPUS, MP3 or FLAC) and it plays in place of\nthe track it is named after: BGM_FLD_Plain_S1.ogg, for example. The names behind a track work too.\nA file loops at its LOOPSTART and LOOPLENGTH tags, at those of a .loop file of the same name, or as a whole.\nSoundtrack "Yours and the game's, shuffled" also picks files with other names.\n\n
+Nomes que um arquivo de música pode ter. Ponha um nesta pasta (WAV, OGG, OPUS, MP3 ou FLAC) e ele toca no lugar da\nfaixa com o nome dele: BGM_FLD_Plain_S1.ogg, por exemplo. Os nomes após a faixa também valem.\nO arquivo repete nas tags LOOPSTART e LOOPLENGTH, nas de um .loop de mesmo nome, ou inteiro.\nA trilha "Suas e do jogo, ao acaso" também usa arquivos com outros nomes.\n\n
+
+Turn on Atomic Dark Boo first.
+Ligue o Atomic Dark Boo antes.
+
+After the story, once the Atomic Boo is beaten.
+Depois da história, com o Atomic Boo vencido.
+
+Stylish x%d
+Stylish x%d
+
+Superguard x%d
+Superguard x%d
+
+Card duels aren't in this version yet.
+Duelos de cartas ainda não estão nesta versão.
+
+Too early
+Muito cedo
+
+Too late
+Muito tarde
+
+Mario can't go there now.
+Mario não pode ir lá agora.
+
+Not yet: a match is booked. Go with the guard.
+Ainda não: há uma luta marcada. Vá com o guarda.
+
+The game's (16:9)
+Do jogo (16:9)
+
+Paper Cut Encore could not start
+O Paper Cut Encore não pôde iniciar
+
+That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your own copy into a folder first, and choose that folder.
+Isso é um pacote do jogo. O Paper Cut Encore não abre pacotes: primeiro extraia os arquivos do jogo (o RomFS) da sua própria cópia para uma pasta e escolha essa pasta.
+
+The game isn't in that folder. Choose the folder you extracted from your own copy of the game: sound, ui, character and map are right inside it.
+O jogo não está nessa pasta. Escolha a pasta que você extraiu da sua própria cópia do jogo: sound, ui, character e map ficam logo dentro dela.
+
+This version of the game isn't supported. Paper Cut Encore needs version 1.0.0 or 1.0.1.
+Esta versão do jogo não é compatível. O Paper Cut Encore precisa da versão 1.0.0 ou 1.0.1.
+
+This device's graphics chip can't draw all of the game: characters and objects will be missing.
+O chip gráfico deste aparelho não consegue desenhar o jogo todo: vão faltar personagens e objetos.

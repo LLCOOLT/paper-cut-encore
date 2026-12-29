@@ -1,0 +1,7 @@
+# Multiplayer > About online: what the relay keeps (port/settings/features/online_privacy.cpp, docs/ONLINE_RELAY.md's Privacy), in Japanese for the JP release's own font: an English line, then its translation, then a blank line.
+
+About online
+オンラインの　じょうほう
+
+Online play goes through Paper Cut's relay or a faster route, both on Cloudflare. A room's play is sealed. Neither can read it, unless you list the room: then the relay knows its code. Your internet address is kept only as a salted hash, for limits. Your name shows with listed rooms, board times, bingo and hubs; board times can't be removed. Paper notes have no time limit (you can take yours back), echoes show for 14 days, and letters go once collected or after 7 days. In a room, other players see your internet address only if you both allow Direct connection. Play by address always shows it. Nothing is sold or shared.
+オンラインは　Paper Cutの　リレーか　もっと　はやい　みちを　とおります　どちらも　Cloudflareに　あります　ルームの　プレイは　ふういん　されていて　ルームを　リストに　のせない　かぎり　どちらにも　よめません　のせると　リレーは　その　コードを　しります　インターネットの　アドレスは　せいげんの　ために　ソルトつき　ハッシュ　として　だけ　ほぞん　されます　なまえは　こうかいルーム　ランキング　ビンゴ　ロビーに　でます　ランキングの　タイムは　けせません　かみの　メモに　きげんは　なく（じぶんのは　とりけせます）　かみの　エコーは　14にち　てがみは　うけとると　または　7にちごに　きえます　ルームでは　ほかの　プレイヤーに　インターネットの　アドレスが　みえるのは　おたがいが　ダイレクトせつぞくを　ゆるした　とき　だけです　アドレスでの　せつぞくでは　いつも　みえます　なにも　うったり　わたしたり　しません

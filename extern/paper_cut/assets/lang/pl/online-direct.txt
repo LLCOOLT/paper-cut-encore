@@ -1,0 +1,26 @@
+# DRAFT, review: pending. Machine-assisted Polish for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, pl/GLOSSARY.md).
+# Direct connection (port/src/common/online_ice_pc.c, port/settings/features/online_direct.cpp), in Deutsch: an English line, then its translation, then a blank line.
+# The Players page: a player's messages go by the relay ("direct" when the direct connection is up)
+
+Direct connection
+Połączenie bezpośrednie
+
+Online play's direct connection uses libjuice (Mozilla Public License 2.0, one file changed; its source: github.com/paullouisageneau/libjuice, the changed file: github.com/LLCOOLT/paper-cut).
+Połączenie bezpośrednie w grze online używa libjuice (Mozilla Public License 2.0, jeden plik zmieniony; źródło: github.com/paullouisageneau/libjuice, zmieniony plik: github.com/LLCOOLT/paper-cut).
+
+relay
+przekaźnik
+
+# The Players page's link line: how a player's messages go (both when some go direct, some by the relay)
+Relay
+Przekaźnik
+
+Direct + Relay
+Bezpośrednie + przekaźnik
+
+# The way a player's messages go: UDP by a relay, or the slow way (UDP blocked)
+Relayed
+Przez przekaźnik
+
+Relayed (slow network)
+Przez przekaźnik (wolna sieć)

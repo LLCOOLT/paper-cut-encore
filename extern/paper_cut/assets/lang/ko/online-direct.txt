@@ -1,0 +1,26 @@
+# DRAFT, review: pending. Machine-assisted Korean for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, ko/GLOSSARY.md).
+# Direct connection (port/src/common/online_ice_pc.c, port/settings/features/online_direct.cpp), in Deutsch: an English line, then its translation, then a blank line.
+# The Players page: a player's messages go by the relay ("direct" when the direct connection is up)
+
+Direct connection
+직접 연결
+
+Online play's direct connection uses libjuice (Mozilla Public License 2.0, one file changed; its source: github.com/paullouisageneau/libjuice, the changed file: github.com/LLCOOLT/paper-cut).
+온라인 플레이의 직접 연결은 libjuice(Mozilla Public License 2.0, 파일 하나 수정, 소스: github.com/paullouisageneau/libjuice, 수정한 파일: github.com/LLCOOLT/paper-cut)를 사용합니다.
+
+relay
+릴레이 서버
+
+# The Players page's link line: how a player's messages go (both when some go direct, some by the relay)
+Relay
+릴레이 서버
+
+Direct + Relay
+직접 + 릴레이 서버
+
+# The way a player's messages go: UDP by a relay, or the slow way (UDP blocked)
+Relayed
+릴레이 서버 경유
+
+Relayed (slow network)
+릴레이 서버 경유 (느린 네트워크)
