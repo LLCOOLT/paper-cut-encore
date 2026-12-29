@@ -1,0 +1,32 @@
+// The program's picture and what its Properties page says. VERSION_TEXT and the four numbers come from game/include/encore/version.h (tools/link.py).
+#include <windows.h>
+
+1 ICON "../../features/paper_cut/icon/encore.ico"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION VERSION_NUMBERS
+PRODUCTVERSION VERSION_NUMBERS
+FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "FileDescription", "Paper Cut Encore"
+            VALUE "FileVersion", VERSION_TEXT
+            VALUE "InternalName", "paper-cut-encore"
+            VALUE "OriginalFilename", "paper-cut-encore.exe"
+            VALUE "ProductName", "Paper Cut Encore"
+            VALUE "ProductVersion", VERSION_TEXT
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
+
+1 24 "paper-cut-encore.manifest"
