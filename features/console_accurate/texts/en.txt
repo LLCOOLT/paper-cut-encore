@@ -1,0 +1,4 @@
+CONSOLE_ACCURATE_TITLE = Console-accurate mode
+CONSOLE_ACCURATE_ON = Console-accurate mode
+CONSOLE_ACCURATE_ON_ABOUT = Plays with vanilla console rules by masking gameplay-altering enhancements (speedups, difficulty tweaks, helpers, randomizer, and timing assists) while keeping display, audio, controls, and cosmetics intact.
+CONSOLE_ACCURATE_BADGE = Console-accurate

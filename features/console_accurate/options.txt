@@ -1,0 +1,3 @@
+group = adventure
+title = CONSOLE_ACCURATE_TITLE
+on = switch, off, CONSOLE_ACCURATE_ON
