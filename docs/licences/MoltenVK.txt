@@ -1,0 +1,8 @@
+MoltenVK
+Copyright (c) 2015-2026 The Brenwill Workshop Ltd. (http://www.brenwill.com)
+
+Licensed under the Apache License, Version 2.0. The full text of that licence stands in this file under "Mbed TLS".
+
+MoltenVK contains SPIRV-Cross (Copyright (c) 2015-2026 Arm Limited and others; Apache License 2.0), SPIRV-Tools and the
+Vulkan headers (Copyright (c) 2015-2026 The Khronos Group Inc.; Apache License 2.0), and cereal (Copyright (c) 2014, Randolph
+Voorhies, Shane Grant; BSD, 3 clauses).

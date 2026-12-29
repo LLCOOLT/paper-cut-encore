@@ -1,0 +1,38 @@
+PAPER CUT ENCORE
+
+A reverse-engineered reimplementation of the Nintendo Switch platform that the decompilation of the Switch version of Paper Mario:
+The Thousand-Year Door runs on. It is not an emulator and contains no game data.
+
+What you need
+- Windows 10 or later (64-bit), Linux, macOS 13 or later, Android 9 or later or iOS 15 or later, with a graphics chip that has
+  Vulkan 1.3 (on Apple's devices, Metal). Many older phones and graphics cards don't have it and can't run it.
+  Windows is tested the most. Mac and iPhone are hardly tested, Android only in an emulator; on Linux the game has not been played.
+- Your own copy of the game, version 1.0.0 or 1.0.1, extracted into a folder: its RomFS. Paper Cut Encore reads only such a
+  folder. It asks for no console keys, and opens and decrypts no game packages (.nsp, .xci, .nca).
+  The one key in the source is the one this game uses for its own save files, so that saves can move between a Switch and
+  Paper Cut Encore.
+- 1 GB of free space beside your game folder.
+
+The first start
+1. Unpack the whole package into a folder of its own and start "Paper Cut Encore" with a double click. (With RecompLauncher:
+   install it there, choose your folder and press Play.)
+2. Choose the folder with your game on the Play page, then press Play.
+3. The game's shaders are made for your graphics card. That takes a few minutes, once. A phone does it by itself, too: leave
+   the app open until it is done.
+
+Saves, settings and mods
+- Windows: data\save beside the program, or %LOCALAPPDATA%\Paper Cut Encore\save if the program's folder can't be written.
+- Linux: ~/.local/share/PaperCut/PaperCutEncore     Mac: ~/Library/Application Support/PaperCut/PaperCutEncore
+- iPhone and iPad: the folder PC Encore in Files     Android: the app's own storage
+- With a file "portable.txt" beside the program, everything is in "data" beside it.
+
+Keys
+Left stick: W A S D or the arrow keys     Right stick: 8 4 6 2 on the number pad     Direction buttons: 7 8 9 0
+A: Space or Enter     B: E or X     X: R     Y: F     L, R, ZL, ZR: 1, 3, Q, 4     Plus: Escape     Minus: M
+Controllers work as they are. All keys and buttons can be changed: pause menu, Settings, Controls, Bindings.
+
+The GameCube version has its own port, Paper Cut: https://github.com/LLCOOLT/paper-cut
+Help and reports: https://discord.gg/qkSQuRPzcQ and https://github.com/LLCOOLT/paper-cut-encore/issues
+
+Paper Mario and The Thousand-Year Door are trademarks of Nintendo. This is an unofficial fan project, not affiliated with,
+endorsed or sponsored by Nintendo.

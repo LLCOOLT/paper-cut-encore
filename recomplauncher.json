@@ -1,0 +1,253 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Paper Cut Encore",
+  "repo": "LLCOOLT/paper-cut-encore",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your Paper Mario: The Thousand-Year Door for Nintendo Switch, version 1.0.0 or 1.0.1: the folder you extracted from your own copy (its RomFS, or a folder above it).",
+      "help": "The game, with its 1.0.1 update or without. Only an extracted folder: no console keys are asked for, and no game package (.nsp, .xci, .nca) is opened or decrypted.",
+      "formats": [{"type": "folder"}]
+    },
+    {
+      "id": "pm64",
+      "label": "Your Paper Mario ROM for Nintendo 64 (.z64, .n64 or .v64): US, Japan, Europe or iQue.",
+      "help": "Optional. Its partners can join you in the Thousand-Year Door (Games and mods, Paper Mario 64). Only an unmodified ROM links; the ROM itself isn't kept.",
+      "role": "other",
+      "optional": true,
+      "formats": [{"type": "file", "extensions": ["z64", "n64", "v64"]}]
+    },
+    {
+      "id": "spm",
+      "label": "Your Super Paper Mario for Wii: an .rvz or .wia file of your own disc, or the folder Dolphin extracted.",
+      "help": "Optional. Its Pixls and music in the Thousand-Year Door (Games and mods, Super Paper Mario). A plain .iso or .wbfs can't be used: its game data is encrypted.",
+      "role": "other",
+      "optional": true,
+      "formats": [{"type": "file", "extensions": ["rvz", "wia"]}, {"type": "folder"}]
+    },
+    {
+      "id": "ss",
+      "label": "Your Paper Mario: Sticker Star for 3DS: a decrypted .3ds, .cci or .cia, or its extracted RomFS folder.",
+      "help": "Optional and experimental (Games and mods, Sticker Star). An encrypted file is refused: nothing is ever decrypted.",
+      "role": "other",
+      "optional": true,
+      "formats": [{"type": "file", "extensions": ["3ds", "cci", "cia"]}, {"type": "folder"}]
+    }
+  ],
+  "start": {
+    "program": ["Paper Cut Encore.exe", "Paper Cut Encore.app", "paper-cut-encore"],
+    "args": ["--game={input:game}", "--link-pm64={input:pm64}", "--link-spm={input:spm}", "--link-ss={input:ss}"]
+  },
+  "prepare": {
+    "program": ["Paper Cut Encore.exe", "Paper Cut Encore.app", "paper-cut-encore"],
+    "args": ["--prepare", "--game={input:game}"],
+    "label": "The game's shaders, translated for your graphics card",
+    "done": ["{data}/shaders/prepared.txt"]
+  },
+  "saves": ["{data}/save"],
+  "config": [{"id": "main", "format": "ini", "file": [{"path": "{data}/save/settings.txt"}]}],
+  "settings": [
+    {
+      "id": "display_mode",
+      "label": "Display mode",
+      "group": "Display",
+      "help": "Borderless fills the screen and switches away at once. Full screen gives the screen to the game alone.",
+      "choices": [
+        { "label": "Windowed", "set": {"fullscreen": "0"} },
+        { "label": "Borderless", "set": {"fullscreen": "1"} },
+        { "label": "Full screen", "set": {"fullscreen": "2"} }
+      ],
+      "defaults": { "fullscreen": "0" }
+    },
+    {
+      "id": "screen",
+      "label": "Screen",
+      "group": "Display",
+      "help": "The screen the game starts on.",
+      "choices": [
+        { "label": "Where it was", "set": {"window.screen": "was"} },
+        { "label": "Screen 1", "set": {"window.screen": "one"} },
+        { "label": "Screen 2", "set": {"window.screen": "two"} },
+        { "label": "Screen 3", "set": {"window.screen": "three"} },
+        { "label": "Screen 4", "set": {"window.screen": "four"} }
+      ],
+      "defaults": { "window.screen": "was" }
+    },
+    {
+      "id": "vsync",
+      "label": "VSync",
+      "group": "Display",
+      "help": "Waits for the screen before showing each frame: no tearing, slightly more input delay.",
+      "choices": [{"label": "On", "set": {"vsync": "1"}}, {"label": "Off", "set": {"vsync": "0"}}],
+      "defaults": { "vsync": "1" }
+    },
+    {
+      "id": "pictures_a_second",
+      "label": "Pictures a second",
+      "group": "Display",
+      "help": "Smoother motion: more pictures are drawn between the game's 30.",
+      "choices": [
+        { "label": "30 (the game's)", "set": {"pictures_a_second": "0"} },
+        { "label": "60", "set": {"pictures_a_second": "1"} },
+        { "label": "90", "set": {"pictures_a_second": "2"} },
+        { "label": "120", "set": {"pictures_a_second": "3"} },
+        { "label": "144", "set": {"pictures_a_second": "4"} },
+        { "label": "165", "set": {"pictures_a_second": "5"} },
+        { "label": "240", "set": {"pictures_a_second": "6"} },
+        { "label": "The display's", "set": {"pictures_a_second": "7"} }
+      ],
+      "defaults": { "pictures_a_second": "0" }
+    },
+    {
+      "id": "picture_size",
+      "label": "Picture size",
+      "group": "Graphics",
+      "help": "How sharp the picture of the world is. More lines work the graphics card harder.",
+      "choices": [
+        { "label": "The game's (900 lines)", "set": {"picture_size": "0"} },
+        { "label": "540 lines", "set": {"picture_size": "1"} },
+        { "label": "720 lines", "set": {"picture_size": "2"} },
+        { "label": "1080 lines", "set": {"picture_size": "3"} },
+        { "label": "1440 lines", "set": {"picture_size": "6"} },
+        { "label": "4K (2160 lines)", "set": {"picture_size": "4"} },
+        { "label": "6K (3240 lines)", "set": {"picture_size": "7"} },
+        { "label": "The window's", "set": {"picture_size": "5"} }
+      ],
+      "defaults": { "picture_size": "0" }
+    },
+    {
+      "id": "msaa",
+      "label": "Anti-aliasing",
+      "group": "Graphics",
+      "help": "Smooths jagged edges (4x MSAA); costs a little graphics card time.",
+      "choices": [{"label": "Off", "set": {"msaa": "0"}}, {"label": "On", "set": {"msaa": "1"}}],
+      "defaults": { "msaa": "0" }
+    },
+    {
+      "id": "tex_filter",
+      "label": "Texture filtering",
+      "group": "Graphics",
+      "help": "The game's textures up close: smooth, as the game draws them, or sharp pixels.",
+      "choices": [{"label": "Original (smooth)", "set": {"tex_filter": "0"}}, {"label": "Sharp (pixels)", "set": {"tex_filter": "1"}}],
+      "defaults": { "tex_filter": "0" }
+    },
+    {
+      "id": "volume",
+      "label": "Volume",
+      "group": "Audio",
+      "help": "Everything's volume.",
+      "slider": { "key": "volume", "min": 0, "max": 100, "step": 5, "format": "%d" },
+      "defaults": { "volume": "100" }
+    },
+    {
+      "id": "rumble",
+      "label": "Rumble",
+      "group": "Controls",
+      "help": "The controller vibrates when the game calls for it: hits, quakes and the like.",
+      "choices": [{"label": "On", "set": {"rumble": "1"}}, {"label": "Off", "set": {"rumble": "0"}}],
+      "defaults": { "rumble": "1" }
+    },
+    {
+      "id": "background_input",
+      "label": "Controllers in the background",
+      "group": "Controls",
+      "help": "Controllers still work while another window has the focus. Off by default: RecompLauncher's overlay uses the controller too.",
+      "choices": [{"label": "Off", "set": {"background_input": "0"}}, {"label": "On", "set": {"background_input": "1"}}],
+      "defaults": { "background_input": "0" }
+    },
+    {
+      "id": "pause_unfocused",
+      "label": "Pause in the background",
+      "group": "Controls",
+      "help": "The game waits while another window has the focus.",
+      "choices": [{"label": "Off", "set": {"pause_unfocused": "0"}}, {"label": "On", "set": {"pause_unfocused": "1"}}],
+      "defaults": { "pause_unfocused": "0" }
+    },
+    {
+      "id": "text_speed",
+      "label": "Text speed",
+      "group": "Gameplay",
+      "help": "How fast the game's text appears.",
+      "choices": [
+        { "label": "Original", "set": {"text_speed": "0"} },
+        { "label": "Fast (2x)", "set": {"text_speed": "1"} },
+        { "label": "Faster (4x)", "set": {"text_speed": "2"} },
+        { "label": "Instant", "set": {"text_speed": "3"} }
+      ],
+      "defaults": { "text_speed": "0" }
+    },
+    {
+      "id": "difficulty",
+      "label": "Difficulty",
+      "group": "Gameplay",
+      "help": "How much HP enemies have and how hard they hit. Custom uses the two sliders below.",
+      "choices": [
+        { "label": "Original", "set": {"difficulty": "0"} },
+        { "label": "Easy (enemy HP 75 %, attacks 50 %)", "set": {"difficulty": "1"} },
+        { "label": "Hard (enemy HP 150 %, attacks 150 %)", "set": {"difficulty": "2"} },
+        { "label": "Custom", "set": {"difficulty": "3"} }
+      ],
+      "defaults": { "difficulty": "0" }
+    },
+    {
+      "id": "difficulty_enemy_hp",
+      "label": "Enemy HP (custom)",
+      "group": "Gameplay",
+      "help": "Enemy HP when Difficulty is Custom; 100 is the original.",
+      "slider": { "key": "difficulty_enemy_hp", "min": 25, "max": 300, "step": 5, "format": "%d" },
+      "defaults": { "difficulty_enemy_hp": "100" },
+      "when": { "difficulty": "3" }
+    },
+    {
+      "id": "difficulty_enemy_attack",
+      "label": "Enemy attack (custom)",
+      "group": "Gameplay",
+      "help": "Enemy damage when Difficulty is Custom; 100 is the original.",
+      "slider": { "key": "difficulty_enemy_attack", "min": 25, "max": 300, "step": 5, "format": "%d" },
+      "defaults": { "difficulty_enemy_attack": "100" },
+      "when": { "difficulty": "3" }
+    },
+    {
+      "id": "menu_language",
+      "label": "Menu language",
+      "group": "Language",
+      "help": "Paper Cut's own menus and settings. The game itself follows the language chosen for it.",
+      "choices": [
+        { "label": "Auto", "set": {"menu_language": "0", "menu_language_pack": "0"} },
+        { "label": "English", "set": {"menu_language": "1", "menu_language_pack": "0"} },
+        { "label": "Deutsch", "set": {"menu_language": "2", "menu_language_pack": "0"} },
+        { "label": "Français", "set": {"menu_language": "3", "menu_language_pack": "0"} },
+        { "label": "Español", "set": {"menu_language": "4", "menu_language_pack": "0"} },
+        { "label": "Italiano", "set": {"menu_language": "5", "menu_language_pack": "0"} },
+        { "label": "日本語", "set": {"menu_language": "6", "menu_language_pack": "0"} },
+        { "label": "Português (Brasil)", "set": {"menu_language": "7", "menu_language_pack": "0"} },
+        { "label": "Русский", "set": {"menu_language": "8", "menu_language_pack": "0"} },
+        { "label": "Polski", "set": {"menu_language": "9", "menu_language_pack": "0"} },
+        { "label": "Nederlands", "set": {"menu_language": "10", "menu_language_pack": "0"} },
+        { "label": "简体中文", "set": {"menu_language": "11", "menu_language_pack": "0"} },
+        { "label": "한국어", "set": {"menu_language": "12", "menu_language_pack": "0"} }
+      ],
+      "defaults": { "menu_language": "0", "menu_language_pack": "0" }
+    }
+  ],
+  "groups": [{"id": "Display"}, {"id": "Graphics"}, {"id": "Audio"}, {"id": "Controls"}, {"id": "Gameplay"}, {"id": "Language"}],
+  "exit_codes": {
+    "1": "Paper Cut Encore couldn't use that folder: it isn't Paper Mario: The Thousand-Year Door for Nintendo Switch in version 1.0.0 or 1.0.1, some files are missing, or it was moved. Choose your folder again.",
+    "2": "Paper Cut Encore couldn't write to its own data folder. Check that it has 1 GB of room and isn't read-only.",
+    "4": "Paper Cut Encore couldn't translate the game's shaders. Repair or reinstall it, then try again.",
+    "71": "Paper Cut Encore needs a graphics card with Vulkan. Update your graphics driver and try again."
+  },
+  "folders": { "saves": [{"path": "{data}/save"}], "mods": [{"path": "{data}/mods"}], "logs": [{"path": "{data}/logs"}], "data": [{"path": "{data}"}] },
+  "actions": [
+    { "id": "saves", "label": "Saves and settings", "help": "The save files and settings.txt.", "open": "saves" },
+    { "id": "mods", "label": "Open Mods Folder", "help": "Data, code and Lua mods.", "open": "mods" },
+    { "id": "logs", "label": "Logs", "help": "What the last two runs wrote down.", "open": "logs" },
+    {
+      "id": "clear_shaders",
+      "label": "Clear Translated Shaders",
+      "help": "They are made again before the next start, in a minute or two. Saves and settings stay.",
+      "clear": "data/shaders"
+    }
+  ]
+}

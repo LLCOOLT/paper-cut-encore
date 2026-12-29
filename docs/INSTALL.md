@@ -1,0 +1,95 @@
+# Installing Paper Cut Encore
+
+Paper Cut Encore needs your own copy of the game. Nothing from the game comes with any download.
+
+It also needs a graphics chip with Vulkan 1.3 (on Apple's devices, Metal). Many older phones and graphics cards don't have it, and can't run Paper Cut Encore.
+
+## 1. Extract the files of your game
+
+You need the files of your own Paper Mario: The Thousand-Year Door for Nintendo Switch, version 1.0.0 or 1.0.1.
+
+- Dump the game from your own Switch and extract it into a folder: its RomFS, with the folders `map`, `character`, `sound` and `ui` in it.
+- Paper Cut Encore reads only such a folder. It asks for no console keys, and opens and decrypts no game packages (`.nsp`, `.xci`, `.nca`).
+  The one key in the source is the one this game uses for its own save files, so that saves can move between a Switch and Paper Cut Encore
+  ([more](SAVE_FILES.md#the-key-of-the-save-files)).
+
+## 2. Pick your download
+
+Get it from
+[Releases](https://github.com/LLCOOLT/paper-cut-encore/releases). `<version>` is the release number.
+
+| You have | Download | Then |
+|---|---|---|
+| Windows PC | `paper-cut-encore-<version>-windows-x64.zip` | Unzip it anywhere and start `Paper Cut Encore.exe`. |
+| Mac with Apple silicon (M1 or newer) | `paper-cut-encore-<version>-macos-arm64.zip` | Unzip it and open `Paper Cut Encore.app`. |
+| Linux PC | `paper-cut-encore-<version>-linux-x64.tar.gz` | Unpack it and start `paper-cut-encore`. |
+| Steam Deck | `paper-cut-encore-<version>-linux-x64.tar.gz` | See [Steam Deck](#steam-deck) below. |
+| Android | `paper-cut-encore-<version>-android-arm64.apk` | Open it to install (allow "Install unknown apps" when asked). |
+| iPhone, iPad | `paper-cut-encore-<version>-ios-unsigned.ipa` | See [iPhone](#iphone) below. |
+
+Every download plays both versions of the game. On phones and tablets the app is called **PC Encore**. `SHA256SUMS.txt` on the same page has a checksum for each file.
+[PLATFORMS.md](PLATFORMS.md) says what has been tested.
+
+## 3. First start
+
+The program isn't signed by Microsoft or Apple, so the system warns you the first time:
+
+- **Windows:** "Windows protected your PC". Click **More info**, then **Run anyway**.
+- **macOS:** "Paper Cut Encore.app can't be opened". Open **System Settings > Privacy & Security**, scroll down and click
+  **Open Anyway**. (Before macOS 15: right-click the app > Open.)
+
+Then the launcher opens. Add your game's folder on the **Play** tab, pick it and press **Play**. The first time, the game's shaders are made
+for your graphics card, on your own device. It takes a few minutes, and longer on a phone: leave the program open. It happens
+again only when a new version makes them differently.
+
+**Android** asks for access to all files when your game's folder is outside the app. It is needed to read the game from there, and
+can be taken back in the system's settings; then copy the folder into the app's own storage.
+
+## Steam Deck
+
+Untested on a Deck.
+
+1. Hold the power button > **Switch to Desktop**.
+2. Download `paper-cut-encore-<version>-linux-x64.tar.gz` with the browser and unpack it into your home folder.
+3. Start `paper-cut-encore`. Add your game's folder on the Play tab and play once: the shaders are made then.
+4. In Paper Cut Encore: **Settings > General > More > Add to Steam**. Close Steam first (Steam > Exit), or the change is
+   lost.
+5. Use **Return to Gaming Mode** on the desktop. Paper Cut Encore is in your library under Non-Steam.
+
+More in [STEAM_DECK.md](STEAM_DECK.md).
+
+## iPhone
+
+What it takes: a computer once, an Apple ID, and the IPA.
+
+1. Install **AltStore** or **SideStore** on the phone (their sites have the steps; both need a computer the first
+   time).
+2. Open the IPA with it to install. On a free Apple ID the app has to be refreshed in AltStore or SideStore every
+   7 days. Before it runs out, Paper Cut Encore reminds you (Settings > General > Install expiry). Refreshing, or installing
+   a newer IPA over it, keeps your saves; only deleting the app loses them.
+3. Copy your game's folder into the app's folder: the **Files** app > On My iPhone > **PC Encore**, or from a
+   computer through Finder's device window (Files tab).
+4. For updates, add Paper Cut Encore's source in AltStore or SideStore (Sources, +):
+   `https://github.com/LLCOOLT/paper-cut-encore/releases/latest/download/altstore-source.json`
+
+The iPad is untested.
+
+## Updates
+
+Windows, Mac, Linux and Android update from inside the game. The IPA doesn't update by itself: download the new file from the
+release page (or let AltStore or SideStore do it). Saves, settings and mods stay. More in [UPDATES.md](UPDATES.md).
+
+## If it won't start
+
+- "It needs a graphics card with Vulkan": update the driver of your graphics card. It has to have Vulkan 1.3. Many older phones and graphics cards never get it.
+- After a crash, the next start offers the crash report. It is `last_crash.txt` in your save folder ([SAVE_FILES.md](SAVE_FILES.md) says
+  where that is). On Linux, `start_linux.txt` in the data folder says how far the start got.
+- **Settings > General > Updates and help > Report a problem** gathers all of it for you.
+- **Make a report file** (the launcher's About page, and Settings > General > Updates and help) zips your settings, system and last log for
+  whoever is helping you. It holds no saves, and your name is taken out of folder paths.
+
+## Help
+
+- [Discord](https://discord.gg/qkSQuRPzcQ) for questions.
+- [GitHub issues](https://github.com/LLCOOLT/paper-cut-encore/issues/new/choose) for bugs: say your platform, the Paper Cut Encore
+  version and your game's version.
