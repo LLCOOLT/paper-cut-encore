@@ -1,0 +1,7 @@
+# Desktop Second-Screen Tactical / Tattle / Map / Inventory Companion Window & P2 Co-op Split Tactical View.
+# Gracefully hidden/disabled on single-screen iOS and Android.
+group = display
+title = SECOND_SCREEN_TITLE
+open = switch, off, SECOND_SCREEN_OPEN
+view = choice auto tactical tattle map inventory coop_split, auto, SECOND_SCREEN_VIEW
+coop_split = switch, off, SECOND_SCREEN_COOP_SPLIT

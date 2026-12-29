@@ -1,0 +1,20 @@
+PICTURE_QUALITY_TITLE = Picture quality
+
+PICTURE_QUALITY_QUALITY = Quality
+PICTURE_QUALITY_QUALITY_ABOUT = Less work for a slow graphics card.\nAuto starts at Full and goes lower\nif the game is too slow. Custom uses\nDetail and Lighting below.
+PICTURE_QUALITY_QUALITY_FULL = Full
+PICTURE_QUALITY_QUALITY_BALANCED = Balanced
+PICTURE_QUALITY_QUALITY_LIGHT = Light
+PICTURE_QUALITY_QUALITY_AUTO = Auto
+PICTURE_QUALITY_QUALITY_CUSTOM = Custom
+
+PICTURE_QUALITY_DETAIL = Detail
+PICTURE_QUALITY_DETAIL_ABOUT = For the quality Custom. Lighter: coarser\nshadows, less shade in corners and\nless glow.
+PICTURE_QUALITY_DETAIL_FULL = Full
+PICTURE_QUALITY_DETAIL_LIGHTER = Lighter
+
+PICTURE_QUALITY_LIGHTING = Lighting
+PICTURE_QUALITY_LIGHTING_ABOUT = For the quality Custom. Lighter: no shadows\nfrom the sun. Off: lamps give no light\neither, only the room's own light stays.
+PICTURE_QUALITY_LIGHTING_FULL = Full
+PICTURE_QUALITY_LIGHTING_LIGHTER = Lighter
+PICTURE_QUALITY_LIGHTING_OFF = Off

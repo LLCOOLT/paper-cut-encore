@@ -1,0 +1,12 @@
+MOBILE_DISPLAY_TITLE = Handheld display
+MOBILE_DISPLAY_ORIENTATION = Orientation
+MOBILE_DISPLAY_ORIENTATION_ABOUT = Locks or allows screen rotation on phones and tablets.
+MOBILE_DISPLAY_ORIENTATION_AUTO = Auto
+MOBILE_DISPLAY_ORIENTATION_LANDSCAPE = Landscape
+MOBILE_DISPLAY_ORIENTATION_LANDSCAPE_LEFT = Landscape left
+MOBILE_DISPLAY_ORIENTATION_LANDSCAPE_RIGHT = Landscape right
+MOBILE_DISPLAY_ORIENTATION_PORTRAIT = Portrait
+MOBILE_DISPLAY_SAFE_AREA = Keep clear of the notch
+MOBILE_DISPLAY_SAFE_AREA_ABOUT = Insets touch controls and overlays away from the Dynamic Island, camera cutout, and home indicator.
+MOBILE_DISPLAY_SYSTEM_BARS = Show the system bars
+MOBILE_DISPLAY_SYSTEM_BARS_ABOUT = Keeps the phone status bar or navigation bar visible during play.

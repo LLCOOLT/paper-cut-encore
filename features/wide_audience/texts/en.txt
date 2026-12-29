@@ -1,0 +1,4 @@
+WIDE_AUDIENCE_TITLE = Wide audience
+
+WIDE_AUDIENCE_ENABLED = Wide audience
+WIDE_AUDIENCE_ENABLED_ABOUT = In a picture wider than 16:9 the rows of the\naudience go on to its edges. The added fans\nonly watch: they count for nothing.

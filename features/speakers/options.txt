@@ -1,0 +1,4 @@
+# The choices are in the order of audio::Speakers (pce/audio.h); features/volume hands them on.
+group = audio
+title = SPEAKERS_TITLE
+output = choice device stereo headphones mono, device, SPEAKERS_OUTPUT

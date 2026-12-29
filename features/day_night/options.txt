@@ -1,0 +1,1 @@
+# The rows are Paper Cut's own: Settings, Graphics, "Day and night" (extern/paper_cut/settings/features/daynight.cpp).

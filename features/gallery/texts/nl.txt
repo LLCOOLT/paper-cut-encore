@@ -1,0 +1,2 @@
+GALLERY_HELP = {A} Pose   {L}{R} Hoofdstuk\nLinks en rechts: grootte
+GALLERY_HELP_ONE = {A} Pose\nLinks en rechts: grootte

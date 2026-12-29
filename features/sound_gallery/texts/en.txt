@@ -1,0 +1,5 @@
+SOUND_GALLERY_TITLE = Sound gallery
+SOUND_GALLERY_TRACKS = Sound gallery tracks
+SOUND_GALLERY_TRACKS_ABOUT = Every track: the sound gallery is open from the start, without the Shine Sprites it asks for.
+SOUND_GALLERY_TRACKS_ORIGINAL = As the game opens them
+SOUND_GALLERY_TRACKS_EVERY = Every track

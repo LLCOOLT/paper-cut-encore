@@ -1,0 +1,2 @@
+GALLERY_HELP = {A} 포즈   {L}{R} 스테이지\n좌우: 크기
+GALLERY_HELP_ONE = {A} 포즈\n좌우: 크기

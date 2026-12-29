@@ -1,0 +1,6 @@
+AUDIO_OUTPUT_TITLE = Audio output
+AUDIO_OUTPUT_RATE = Output rate
+AUDIO_OUTPUT_RATE_ABOUT = Target sample rate for the audio output device (takes effect on next launch).
+AUDIO_OUTPUT_RATE_AUTO = Auto
+AUDIO_OUTPUT_RATE_R44100 = 44.1 kHz
+AUDIO_OUTPUT_RATE_R48000 = 48 kHz

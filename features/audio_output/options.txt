@@ -1,0 +1,3 @@
+group = audio
+title = AUDIO_OUTPUT_TITLE
+rate = choice auto r44100 r48000, auto, AUDIO_OUTPUT_RATE

@@ -1,0 +1,2 @@
+GALLERY_HELP = {A} Pose   {L}{R} Capítulo\nIzquierda y derecha: tamaño
+GALLERY_HELP_ONE = {A} Pose\nIzquierda y derecha: tamaño

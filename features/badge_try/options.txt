@@ -1,0 +1,3 @@
+group = extras
+title = BADGE_TRY_TITLE
+on = switch, on, BADGE_TRY_ON

@@ -1,0 +1,1 @@
+# The row is Paper Cut's own: Settings, Adventure, "Mirror mode" (extern/paper_cut/settings/features/view.cpp).

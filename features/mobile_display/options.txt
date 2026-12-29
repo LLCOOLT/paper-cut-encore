@@ -1,0 +1,5 @@
+group = display
+title = MOBILE_DISPLAY_TITLE
+orientation = choice auto landscape landscape_left landscape_right portrait, auto, MOBILE_DISPLAY_ORIENTATION
+safe_area = switch, on, MOBILE_DISPLAY_SAFE_AREA
+system_bars = switch, off, MOBILE_DISPLAY_SYSTEM_BARS

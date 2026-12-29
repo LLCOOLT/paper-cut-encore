@@ -1,0 +1,7 @@
+# Playful changes, mostly to the look; the characters' own are made in features/paper_pose.
+group = extras
+title = FUN_TITLE
+big_heads = switch, off, FUN_BIG_HEADS
+cool_mode = switch, off, FUN_COOL_MODE
+moon_gravity = switch, off, FUN_MOON_GRAVITY
+spinning_paper = switch, off, FUN_SPINNING_PAPER

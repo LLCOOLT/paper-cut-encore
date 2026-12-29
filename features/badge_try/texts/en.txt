@@ -1,0 +1,6 @@
+BADGE_TRY_TITLE = Try badges first
+BADGE_TRY_ON = Try badges first
+BADGE_TRY_ON_ABOUT = At the Lovely Howz of Badges you may try\na badge in one practice battle before you buy it.\nNothing of the battle is kept. Run away to end it.
+BADGE_TRY_ASK = What about this badge?
+BADGE_TRY_BUY = Buy it
+BADGE_TRY_TRY = Try it first

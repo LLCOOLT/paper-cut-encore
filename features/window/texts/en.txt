@@ -1,0 +1,30 @@
+WINDOW_TITLE = Window
+
+WINDOW_MODE = Display mode
+WINDOW_MODE_ABOUT = Borderless: the whole screen, and you can\nswitch away at once. Full screen: the game\nmay have the screen to itself.\nKeyboard: F11 or Alt+Enter.
+WINDOW_MODE_WINDOWED = Windowed
+WINDOW_MODE_BORDERLESS = Borderless
+WINDOW_MODE_FULL_SCREEN = Full screen
+
+WINDOW_SIZE = Window size
+WINDOW_SIZE_ABOUT = Makes the window as large as you choose.\nYou can also drag its edges.
+WINDOW_SIZE_PAGE = How large should the picture be?
+WINDOW_SIZE_FIT = Fit the picture
+WINDOW_CENTER = Centre the window
+WINDOW_CENTER_ABOUT = Puts the window in the middle of its screen.
+
+WINDOW_SCREEN = Start on screen
+WINDOW_SCREEN_ABOUT = The screen the game opens on, as the\nsystem numbers them. From the next start.
+WINDOW_SCREEN_WAS = Where it was
+WINDOW_SCREEN_ONE = Screen 1
+WINDOW_SCREEN_TWO = Screen 2
+WINDOW_SCREEN_THREE = Screen 3
+WINDOW_SCREEN_FOUR = Screen 4
+
+WINDOW_REMEMBER = Remember size and place
+WINDOW_REMEMBER_ABOUT = The window opens where you left it.
+WINDOW_ON_TOP = Keep the window above others
+WINDOW_ON_TOP_ABOUT = Other windows stay behind the game's.
+
+WINDOW_PAUSE = Pause in the background
+WINDOW_PAUSE_ABOUT = The game waits while another window has\nthe focus. Not in a room with other players.

@@ -1,0 +1,5 @@
+# Screening room: scenes of the story, watched once more.
+title = SCREENING_ROOM_TITLE
+about = SCREENING_ROOM_ABOUT
+script = screening_room.as
+listed = no

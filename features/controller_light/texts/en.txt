@@ -1,0 +1,13 @@
+CONTROLLER_LIGHT_TITLE = Controller light
+CONTROLLER_LIGHT_SHOW = Controller light
+CONTROLLER_LIGHT_SHOW_ABOUT = What the light of a DualSense or DualShock 4 shows.
+CONTROLLER_LIGHT_SHOW_OWN = The controller's own
+CONTROLLER_LIGHT_SHOW_HP = Mario's HP
+CONTROLLER_LIGHT_SHOW_CUSTOM = Custom colour
+CONTROLLER_LIGHT_SHOW_PARTNER = The partner's colour
+CONTROLLER_LIGHT_RED = Custom colour: red
+CONTROLLER_LIGHT_RED_ABOUT = How much red the custom colour has, in percent.
+CONTROLLER_LIGHT_GREEN = Custom colour: green
+CONTROLLER_LIGHT_GREEN_ABOUT = How much green the custom colour has, in percent.
+CONTROLLER_LIGHT_BLUE = Custom colour: blue
+CONTROLLER_LIGHT_BLUE_ABOUT = How much blue the custom colour has, in percent.

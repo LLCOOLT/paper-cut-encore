@@ -1,0 +1,7 @@
+# The coloured light of a PlayStation controller.
+group = controls
+title = CONTROLLER_LIGHT_TITLE
+show = choice own hp custom partner, own, CONTROLLER_LIGHT_SHOW
+red = number 0 100 10, 90, CONTROLLER_LIGHT_RED
+green = number 0 100 10, 30, CONTROLLER_LIGHT_GREEN
+blue = number 0 100 10, 20, CONTROLLER_LIGHT_BLUE

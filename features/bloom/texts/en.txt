@@ -1,0 +1,9 @@
+BLOOM_TITLE = Bloom
+
+BLOOM_STRENGTH = Bloom
+BLOOM_STRENGTH_ABOUT = The glow around the bright parts\nof the scene: lamps, sparkles, the sky.\nText stays sharp.
+BLOOM_STRENGTH_GAME = As the game has it
+BLOOM_STRENGTH_OFF = Off
+BLOOM_STRENGTH_SOFT = Soft
+BLOOM_STRENGTH_STRONG = Strong
+BLOOM_STRENGTH_DREAMY = Dreamy

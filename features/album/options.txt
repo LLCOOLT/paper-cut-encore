@@ -1,0 +1,3 @@
+# The switch is Paper Cut's own setting "album".
+group = extras
+title = ALBUM_TITLE

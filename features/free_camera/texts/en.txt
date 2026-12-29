@@ -1,0 +1,16 @@
+FREE_CAMERA_TITLE = Free camera
+FREE_CAMERA_ON = Free camera
+FREE_CAMERA_ON_ABOUT = While Mario walks, the right stick turns the camera a little around him and moves it in or out. Let go and it eases back.
+FREE_CAMERA_MOUSE = Mouse camera
+FREE_CAMERA_MOUSE_ABOUT = With the free camera on, the mouse turns it too, and the window holds the pointer. Menus and scenes give it back. A middle click centres the camera.
+FREE_CAMERA_MOUSE_SPEED = Mouse camera speed
+FREE_CAMERA_MOUSE_SPEED_ABOUT = How far the camera turns for a move of the mouse.
+FREE_CAMERA_MOUSE_INVERT = Invert mouse camera
+FREE_CAMERA_MOUSE_INVERT_ABOUT = Moving the mouse up moves the camera out and higher.
+FREE_CAMERA_BATTLE = Battle stage camera
+FREE_CAMERA_BATTLE_ABOUT = Enables 3D orbit, pan, and zoom controls around the battle stage with right stick, mouse drag/wheel, Q/E, or I/J/K/L.
+FREE_CAMERA_BATTLE_ORBIT_SPEED = Battle orbit speed
+FREE_CAMERA_BATTLE_ORBIT_SPEED_ABOUT = How fast the battle stage camera orbits with the right stick or mouse.
+FREE_CAMERA_BATTLE_ZOOM_SPEED = Battle zoom speed
+FREE_CAMERA_BATTLE_ZOOM_SPEED_ABOUT = How fast the battle stage camera zooms with Q/E or the mouse wheel.
+FREE_CAMERA_BATTLE_HUD = Stage Cam  Yaw:{0}  Pitch:{1}  Zoom:{2}%  [Middle/R3: Reset]

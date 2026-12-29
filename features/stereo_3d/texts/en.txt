@@ -1,0 +1,15 @@
+STEREO_3D_TITLE = 3D picture
+
+STEREO_3D_MODE = Stereoscopic 3D
+STEREO_3D_MODE_ABOUT = Draws the world once for each eye: for a 3D\ntelevision, a viewer or coloured glasses.\nHalf: as 3D televisions expect it. Windows\nand texts stay flat. Needs twice the work.
+STEREO_3D_MODE_OFF = Off
+STEREO_3D_MODE_SIDES = Side by side
+STEREO_3D_MODE_SIDES_HALF = Side by side (half)
+STEREO_3D_MODE_STACKED = Top and bottom
+STEREO_3D_MODE_STACKED_HALF = Top and bottom (half)
+STEREO_3D_MODE_RED_CYAN = Glasses, red and cyan
+STEREO_3D_MODE_GREEN_MAGENTA = Glasses, green and magenta
+STEREO_3D_DEPTH = 3D depth
+STEREO_3D_DEPTH_ABOUT = How far the eyes are apart. Lower it when\nthe picture strains your eyes.
+STEREO_3D_SCREEN = Screen distance
+STEREO_3D_SCREEN_ABOUT = What lies in the plane of the screen: 100 is\nwhat the camera looks at. With more, more of\nthe world stands in front of the screen.

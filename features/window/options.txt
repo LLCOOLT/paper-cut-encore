@@ -1,0 +1,10 @@
+# The program's window: full screen, its size and place, and what happens while another program is in front.
+group = display
+title = WINDOW_TITLE
+mode = choice windowed borderless full_screen, windowed, WINDOW_MODE
+size = button, WINDOW_SIZE
+center = button, WINDOW_CENTER
+screen = choice was one two three four, was, WINDOW_SCREEN
+remember = switch, on, WINDOW_REMEMBER
+on_top = switch, off, WINDOW_ON_TOP
+pause = switch, off, WINDOW_PAUSE

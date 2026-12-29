@@ -1,0 +1,6 @@
+# How much work the lighting may be for the graphics card.
+group = display
+title = PICTURE_QUALITY_TITLE
+quality = choice full balanced light auto custom, full, PICTURE_QUALITY_QUALITY
+detail = choice full lighter, full, PICTURE_QUALITY_DETAIL
+lighting = choice full lighter off, full, PICTURE_QUALITY_LIGHTING

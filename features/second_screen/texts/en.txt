@@ -1,0 +1,13 @@
+SECOND_SCREEN_TITLE = Second screen
+SECOND_SCREEN_OPEN = Companion window
+SECOND_SCREEN_OPEN_ABOUT = Opens a desktop second-screen window with tactical battle\ninfo, Tattle notes, area radar, and inventory/badges.\nDisabled automatically on single-screen iOS and Android.
+SECOND_SCREEN_VIEW = Companion view
+SECOND_SCREEN_VIEW_ABOUT = Chooses which view to display in the companion window.
+SECOND_SCREEN_VIEW_AUTO = Auto
+SECOND_SCREEN_VIEW_TACTICAL = Tactical
+SECOND_SCREEN_VIEW_TATTLE = Tattle
+SECOND_SCREEN_VIEW_MAP = Map
+SECOND_SCREEN_VIEW_INVENTORY = Inventory
+SECOND_SCREEN_VIEW_COOP_SPLIT = Co-op split
+SECOND_SCREEN_COOP_SPLIT = P2 co-op split view
+SECOND_SCREEN_COOP_SPLIT_ABOUT = Automatically switches the companion window to a\nside-by-side P1/P2 tactical split view when player 2 joins.

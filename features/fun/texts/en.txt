@@ -1,0 +1,9 @@
+FUN_TITLE = Fun
+FUN_BIG_HEADS = Big heads
+FUN_BIG_HEADS_ABOUT = Everyone's head drawn\nnearly twice as big.
+FUN_COOL_MODE = Cool Mode
+FUN_COOL_MODE_ABOUT = Sunglasses on everyone: Mario,\nhis friends, every enemy and boss.
+FUN_MOON_GRAVITY = Moon gravity
+FUN_MOON_GRAVITY_ABOUT = Mario jumps and walks\nas on the Moon, everywhere.
+FUN_SPINNING_PAPER = Spinning paper
+FUN_SPINNING_PAPER_ABOUT = Everyone turns round and round.

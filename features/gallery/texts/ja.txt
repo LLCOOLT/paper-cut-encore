@@ -1,0 +1,2 @@
+GALLERY_HELP = {A} ポーズ   {L}{R} ステージ\n左右：大きさ
+GALLERY_HELP_ONE = {A} ポーズ\n左右：大きさ

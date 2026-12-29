@@ -1,0 +1,4 @@
+# Which tunes the sound gallery lets the player hear.
+group = extras
+title = SOUND_GALLERY_TITLE
+tracks = choice original every, original, SOUND_GALLERY_TRACKS

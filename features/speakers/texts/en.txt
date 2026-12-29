@@ -1,0 +1,7 @@
+SPEAKERS_TITLE = Speakers
+SPEAKERS_OUTPUT = Speakers
+SPEAKERS_OUTPUT_ABOUT = Which speakers play. With 5.1 or 7.1 set up in Windows, the game's surround sound uses them all. Headphones (3D) puts that sound around your head. Mono plays the same on both sides.
+SPEAKERS_OUTPUT_DEVICE = All there are
+SPEAKERS_OUTPUT_STEREO = Front pair only
+SPEAKERS_OUTPUT_HEADPHONES = Headphones (3D)
+SPEAKERS_OUTPUT_MONO = Mono

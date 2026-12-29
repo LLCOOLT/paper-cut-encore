@@ -1,0 +1,4 @@
+# How strong the scene's glow is.
+group = display
+title = BLOOM_TITLE
+strength = choice game off soft strong dreamy, game, BLOOM_STRENGTH
