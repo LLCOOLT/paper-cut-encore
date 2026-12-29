@@ -1,0 +1,122 @@
+#start map=rsh_02,w_bero story=303 party=1,2,5,4,6,3 level=17 hp=35 fp=30 coins=200 maxsp=600 sp=600 stars=63 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR flags=@rogueport_open,@ch2_sewers_cleared,GSWF_GOR_03_URAGUCHI,GSWF_GOR_01_NANCY_CONTACT,GSWF_GOR_01_CONTACT_THANKYOU
+#end story=310 map=rsh_02
+#env TTYD_GOD_POWER=2
+# Segment 75 on this game's maps: day 2 on the Excess Express. Pennington in rsh_04's cabin 3: the lost document (304); the
+# paper on the floor of rsh_01's cabin 3 (a_kami, A standing on it): the Vital Paper (305); back to Pennington
+# (306); the paper in Mario's cabin (rsh_02 cabin 5, 307). There, Vivian's shadow held 300+ frames (x -330..-110,
+# z <= -70): out, Zip Toad shows (308) and is caught by pressing A on (309); the train reaches Riverside (310).
+wait_seq 2 3000
+press_until_control a 3000
+# (from #start Mario stands in the corridor already)
+if mario z<-1; walk_to 125 -9 600
+if mario z<30; hold down 16
+if mario z<30; wait 20
+if mario z<30; press a
+wait 150
+press_until_control a 3000
+if mario z<30; hold down 16
+if mario z<30; wait 20
+if mario z<30; press a
+wait 150
+press_until_control a 600
+walk_to -20 0 900               # rsh_02: west
+enter w_bero 1800             # rsh_03
+press_until_control a 3000
+enter w_bero 1800             # rsh_04
+press_until_control a 3000
+walk_to 20 0 300
+walk_to -130 0 300
+walk_to -130 90 600
+walk_to -130 45 600
+stick 0 127 20
+press a                          # cabin 3: Pennington
+wait 90
+press_until_control a 600
+talk ポワン探偵 900
+press_until_story a 304 20000     # the lost document (304)
+press_until_control a 3000
+wait 40
+walk_to -130 -19 600
+stick 0 -127 20
+press a                          # out of cabin 3
+wait 90
+press_until_control a 600
+walk_to 10 0 900                # rsh_04: east
+enter e_bero 1800             # rsh_03
+press_until_control a 3000
+enter e_bero 1800             # rsh_02
+press_until_control a 3000
+walk_to -20 0 300
+walk_to 720 0 900
+enter e_bero 1800             # rsh_01
+press_until_control a 3000
+walk_to 10 0 300
+walk_to 350 0 600
+walk_to 350 90 600
+walk_to 350 45 600
+stick 0 127 20
+press a                          # rsh_01's cabin 3
+wait 90
+press_until_control a 600
+walk_to 327 -48 300
+press a                          # the paper on the floor: the Vital Paper (305)
+press_until_story a 305 3000
+press_until_control a 3000
+wait 40
+walk_to 350 -19 600
+stick 0 -127 20
+press a                          # out of rsh_01's cabin 3
+wait 90
+press_until_control a 600
+walk_to -20 0 600
+enter w_bero 1800             # rsh_02
+press_until_control a 3000
+walk_to 720 0 300
+walk_to -20 0 900               # rsh_02: west
+enter w_bero 1800             # rsh_03
+press_until_control a 3000
+enter w_bero 1800             # rsh_04
+press_until_control a 3000
+walk_to 20 0 300
+walk_to -130 0 300
+walk_to -130 90 600
+walk_to -130 45 600
+stick 0 127 20
+press a                          # cabin 3: Pennington
+wait 90
+press_until_control a 600
+talk ポワン探偵 900
+press_until_story a 306 20000     # the Vital Paper read (306)
+press_until_control a 3000
+wait 40
+walk_to -130 -19 600
+stick 0 -127 20
+press a
+wait 90
+press_until_control a 600
+walk_to 10 0 900                # rsh_04: east
+enter e_bero 1800             # rsh_03
+press_until_control a 3000
+enter e_bero 1800             # rsh_02
+press_until_control a 3000
+walk_to 130 0 900
+walk_to 130 90 600
+walk_to 130 45 600
+stick 0 127 20
+press a                          # cabin 5
+wait 90
+press_until_control a 600
+walk_to 110 -49 300
+press a                          # another paper (307)
+press_until_story a 307 3000
+press_until_control a 3000
+swap_to 6 900                    # Vivian
+walk_to 150 -150 120
+press x                          # her shadow, 300+ frames: Zip Toad shows (308)
+wait 360
+press x
+press_until_story a 310 30000    # he is caught (309); the train reaches Riverside (310)
+press_until_control a 20000
+where
+save
+end

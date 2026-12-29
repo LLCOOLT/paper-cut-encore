@@ -1,0 +1,187 @@
+#start map=las_05,w_bero story=385 party=3,1,2,4,5,6 level=24 hp=50 fp=45 coins=240 maxsp=800 sp=800 stars=255 items=ITEM_STRANGE_SACK,ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR,ITEM_CRYSTAL_STAR,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_LIFE_SHROOM,ITEM_LIFE_SHROOM,ITEM_JAMMIN_JELLY,ITEM_JAMMIN_JELLY,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_LIFE_SHROOM,ITEM_LIFE_SHROOM,ITEM_HONEY_SYRUP,ITEM_HONEY_SYRUP,ITEM_HONEY_SYRUP rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE,ITEM_DEFEND_PLUS,ITEM_HP_PLUS,ITEM_POWER_PLUS,ITEM_QUAKE_HAMMER,ITEM_POWER_SMASH,ITEM_DAMAGE_DODGE,ITEM_FP_PLUS
+#end story=387 map=las_09
+#env TTYD_GOD_POWER=3
+# Segment 85d: the lit torches (385 -> 387). las_06 down its three walkways, las_07 to its lower east door, then las_08, the
+# corridor that leads back into itself: the door with the lit torch, seven times: lower east, lower east, upper east, lower west,
+# upper east, upper west, lower east (las_08::mugen_kairou_list 7 7 3 4 3 0 7; other than the GameCube game's, which stays
+# east). A wrong door leads back to las_07. The seventh leads to the garden (las_09: 386, its scene: 387).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to e_bero_1 3000            # las_06
+press_until_control b 9000
+unless map las_06; walk_to e_bero_1 3000
+press_until_control b 9000
+unless map las_06; walk_to e_bero_1 3000
+press_until_control b 9000
+press_until_map a las_06 600
+press_until_control a 9000
+walk_to 900 0 1500               # the top walkway east
+press_until_control b 9000
+walk_to 970 0 1500               # down the stairs
+press_until_control b 9000
+walk_to 1100 80 1500
+press_until_control b 9000
+walk_to 100 100 3000             # the middle walkway west
+press_until_control b 9000
+walk_to 60 100 3000
+press_until_control b 9000
+walk_to 10 190 1500              # down the west stairs
+press_until_control b 9000
+walk_to 1000 200 3000            # the bottom walkway east
+press_until_control b 9000
+walk_to e_bero 3000            # las_07
+press_until_control b 9000
+unless map las_07; walk_to e_bero 3000
+press_until_control b 9000
+unless map las_07; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a las_07 600
+press_until_control a 9000
+walk_to e_bero_1 3000            # las_08
+press_until_control b 9000
+unless map las_08; walk_to e_bero_1 3000
+press_until_control b 9000
+unless map las_08; walk_to e_bero_1 3000
+press_until_control b 9000
+press_until_map a las_08 600
+press_until_control a 9000
+# Every door wants A. A right door leads into the same room again, so there is no change of map to wait for.
+# 1 and 2: lower east
+walk_to 690 0 900
+stick 127 0 30
+press a
+wait 100
+press_until_control b 3000
+walk_to 690 0 900
+stick 127 0 30
+press a
+wait 100
+press_until_control b 3000
+where
+# 3: upper east. Up the middle ramp (steps of 25: a jump each), the dais, the front stairs
+walk_to 112 -14 900
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+walk_to 375 -14 300
+walk_to 385 125 600
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+walk_to 620 125 600
+walk_to 690 0 900
+stick 127 0 30
+press a
+wait 100
+press_until_control b 3000
+where
+# 4: lower west. Down the west front stairs, the dais, the west ramp
+walk_to 100 125 900
+stick 127 0 95
+where
+walk_to 340 125 300
+walk_to 340 -14 600
+stick -127 0 115
+where
+walk_to -5 0 900
+stick -127 0 30
+press a
+wait 100
+press_until_control b 3000
+where
+# 5: upper east. Up the east ramp, the dais, the east front stairs
+walk_to 568 -14 900
+stick -127 0 16 a
+stick -127 0 10
+wait 10
+stick -127 0 16 a
+stick -127 0 10
+wait 10
+stick -127 0 16 a
+stick -127 0 10
+wait 10
+stick -127 0 16 a
+stick -127 0 10
+wait 10
+stick -127 0 16 a
+stick -127 0 10
+wait 10
+walk_to 340 -14 300
+walk_to 385 125 600
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+stick 127 0 16 a
+stick 127 0 10
+wait 10
+walk_to 620 125 600
+walk_to 690 0 900
+stick 127 0 30
+press a
+wait 100
+press_until_control b 3000
+where
+# 6: upper west, right behind him
+walk_to -5 0 900
+stick -127 0 30
+press a
+wait 100
+press_until_control b 3000
+where
+# 7: lower east, the garden. Down the east front stairs, the dais, the east ramp
+walk_to 580 125 900
+stick -127 0 95
+where
+walk_to 340 125 300
+walk_to 340 -14 600
+stick 127 0 115
+where
+walk_to 690 0 900
+stick 127 0 30
+press a
+where
+press_until_map a las_09 6000
+press_until_story a 387 30000
+press_until_control a 20000
+where
+save
+end

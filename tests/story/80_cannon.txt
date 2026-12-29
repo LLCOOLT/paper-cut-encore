@@ -1,0 +1,205 @@
+#start map=bom_02 story=354 party=1,2,3,4,5,6 level=21 hp=40 fp=35 coins=200 maxsp=700 stars=127 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR flags=@rogueport_open,GSWF_TIK_07_BLOCK1,GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_15_CLOUD,GSWF_BOM_NOK_WHITE_TALK,GSWF_BOM_MUJ_WHITE_TALK,GSWF_BOM_TOU_WHITE_TALK,GSWF_BOM_MRI_WHITE_TALK,GSWF_BOM_USU_WHITE_TALK gsw=GSW_TIK_22_DOKAN_OPEN:255
+#end story=358 map=moo_00
+#env TTYD_GOD_POWER=2 TTYD_AUTO_CHOICE=stg7_pik_04_yn:3
+# Segment 80 on this game's maps: General White, the two permissions and the cannon. White sleeps in his house
+# in Fahr Outpost: from the bed's side, facing it, A bounces on him until he wakes. Poshley Heights is reached
+# through the pipe room (the outpost has no pipe of its own to stand on): back by the road of segment 79.
+wait_seq 2 3000
+press_until_control a 3000
+party 3                          # Bobbery out (the mayor talks to him)
+wait 30
+walk_to 693 -20 900
+walk_to 693 -80 600
+hold up 10
+wait 20
+press a                          # into General White's house
+wait 150
+press_until_control a 900
+stick 90 90 70                   # to the bed's side
+wait 20
+stick 0 127 2                    # facing it
+wait 20
+press a                          # bounce on it? yes, again and again
+wait 90
+press_until_control a 20000
+where
+stick -90 -90 80                 # back from the bed
+wait 20
+walk_to 705 -95 200              # to the door
+stick 0 -127 3
+wait 10
+press a                          # out
+wait 200
+walk_to w_bero 3000              # bom_01
+press_until_control a 6000
+walk_to w_bero 3000              # bom_04
+press_until_control a 6000
+walk_to w_bero4 3000             # bom_03
+press_until_control a 9000
+walk_to w_bero 3000              # bom_00
+press_until_control a 9000
+enter dokan 3000                 # up the pipe: tik_07
+press_until_control a 3000
+enter dokan_4 2400               # Rogueport (gor_03)
+press_until_control a 9000
+walk_to e_bero 2400              # gor_01
+press_until_control a 9000
+walk_to e_bero 3000              # gor_02
+press_until_control a 9000
+walk_to 250 300 900
+press_until_control a 6000
+walk_to 335 385 900
+press_until_control a 6000
+jump_to 335 329
+wait 20
+press a                          # down the pipe: tik_01
+press_until_map a tik_01 900
+press_until_control a 3000
+walk_to 76 125 600
+walk_to 406 125 900
+walk_to 466 125 300
+walk_to 616 105 600
+walk_to 616 35 300
+walk_to 421 25 600
+wait_hit Mobj_StepBasementB x <= 300   # (its next arrival, not one that is leaving)
+wait_hit Mobj_StepBasementB x >= 349
+walk_to 361 25 60
+wait_hit Mobj_StepBasementB x <= 265
+walk_to 180 25 300
+jump_to 126 25
+wait 20
+press a                          # tik_15
+press_until_map a tik_15 900
+press_until_control a 3000
+walk_to 405 20 900
+walk_to 705 20 900
+walk_to 705 170 600              # down the ramp at its east end
+walk_to 35 160 900
+walk_to -40 140 900
+enter w_bero_2 900               # the door to the pipe room
+press_until_control a 3000
+enter dokan_6 1800               # pipe 6: Poshley Heights (pik_01)
+press_until_control a 6000
+walk_to nw_bero 1800             # pik_04
+press_until_control a 6000
+walk_to nw_bero 2400             # pik_00
+press_until_control a 6000
+walk_to -40 670 900
+walk_to 5 670 200                # a step west of Goldbob
+wait 30
+press a                          # what would Mario pay? everything; yes, yes, ...: the approval (355)
+wait 90
+press_until_control b 20000      # (b: the choices are the #env line's to answer)
+where
+walk_to se_bero 3000             # back: pik_04
+press_until_control a 6000
+walk_to se_bero 2400             # pik_01
+press_until_control a 6000
+enter dokan_1 1800               # tik_22
+press_until_control a 3000
+# Pipe 7 opens only after chapter 7: back by the big pipe to the plaza, the sewers' west room and the outpost's maps.
+# The first time there is a switch in its place: jumped on, a scene shows the pipe rise on the plaza and comes back.
+unless gswf GSWF_TIK_22_SWITCH; enter dokan_l 1800
+wait 60
+wait_map tik_22 3000
+press_until_control b 6000
+enter dokan_l 1800               # Rogueport's plaza (gor_01)
+press_until_control b 6000       # (no A up there: it leads down again)
+stick -127 0 40
+wait 30
+walk_to -300 -425 900            # round by the south (as 77e)
+walk_to -540 -425 900
+walk_to -555 -495 900
+walk_to w_bero 1800              # gor_03
+press_until_map a gor_03 6000
+press_until_control a 6000
+walk_to -525 -25 900             # as 77e: onto the grate in the gutter, through it as paper to tik_07's east walkway
+hold r 40
+hold r 60
+press_until_map a tik_07 6000
+press_until_control a 20000
+swap_to 4                        # Yoshi: the flutter over the gap
+wait 30
+walk_to -52 0 900
+press x
+wait 60
+stick -127 0 10
+wait 6
+stick -127 0 66 a
+wait 30
+press b
+wait 60
+walk_to -300 -120 900            # the west walkway
+walk_to -480 -50 900             # the pipe (its block was broken in 78)
+enter dokan__1 2400              # the pipe to Fahr Outpost (bom_00)
+press_until_map a bom_00 3000
+press_until_control a 6000
+walk_to e_bero 3000              # bom_03
+press_until_control a 9000
+walk_to e_bero 3000              # bom_04 (fights on the way)
+press_until_control a 9000
+walk_to e_bero4 3000             # the town (bom_01)
+press_until_control a 9000
+walk_to e_bero 3000              # bom_02
+press_until_control a 6000
+party 3
+wait 30
+walk_to npc 村長 1200
+wait 30
+press a                          # the cannon online (356)
+wait 90
+press_until_control a 6000
+where
+walk_to w_bero 1800              # bom_01: the mayor by the cannon
+press_until_control a 3000
+walk_to npc 村長 1200
+wait 30
+press a                          # the crew aims it, it fires: the moon
+press_until_map a moo_00 20000
+wait 600                         # landing: a jump on the moon wants A mashed (three presses in half a
+                                 # second, five times over)
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press a
+press_until_story a 358 20000
+press_until_control a 9000
+where
+save
+end

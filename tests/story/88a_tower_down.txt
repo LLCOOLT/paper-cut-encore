@@ -1,0 +1,57 @@
+#start map=las_10 story=390 party=1,2,3,4,5,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end story=390 map=las_09
+#env TTYD_GOD_POWER=3
+# Segment 88a on this game's maps: from the riddle tower's top (las_10, 390) down both spiral stairs and out of the south
+# door, then over the garden's water (las_09): Y on the north dock, south up the middle channel, Y again against the
+# south dock. By land round to the foot of the east bridge, short of the place where the Shadow Sirens wait.
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 52 -251 900
+walk_to 93 -278 900
+walk_to 109 -350 900
+walk_to 93 -422 900
+walk_to 44 -454 900
+walk_to -44 -454 900
+walk_to -93 -422 900
+walk_to -109 -350 900
+walk_to -93 -278 900
+walk_to -44 -240 900
+walk_to -44 -180 900
+walk_to -44 -240 900
+walk_to 30 -246 900
+walk_to 93 -278 900
+walk_to 109 -350 900
+walk_to 93 -422 900
+walk_to 44 -454 900
+walk_to -44 -454 900
+walk_to -93 -422 900
+walk_to -109 -350 900
+walk_to -93 -278 900
+walk_to -44 -240 900
+walk_to -38 -172 900
+walk_to -40 0 900
+walk_to s_bero 1500              # las_09, at the tower door
+press_until_map a las_09 6000
+press_until_control a 20000
+walk_to 940 -419 900             # on the north dock
+stick 0 -127 4                   # facing south
+press y                          # Boat Mode
+wait 200
+walk_to 940 -100 1500
+walk_to 940 400 1500
+walk_to 940 640 1500
+stick 0 -127 30                  # against the south dock
+press y                          # onto it
+wait 150
+press_until_control b 3000
+walk_to 940 840 900
+walk_to 1000 855 900
+walk_to 1090 810 900
+walk_to 1160 730 900
+walk_to 1160 610 900
+walk_to 1140 560 900
+walk_to 1060 450 900
+walk_to 1040 360 900
+walk_to 1240 170 900
+save
+end

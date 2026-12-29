@@ -1,0 +1,115 @@
+#start map=rsh_02,w_bero story=297 party=1,2,5,4,6,3 level=17 hp=35 fp=30 coins=200 maxsp=600 sp=600 stars=63 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR flags=@rogueport_open,@ch2_sewers_cleared,GSWF_GOR_03_URAGUCHI,GSWF_GOR_01_NANCY_CONTACT,GSWF_GOR_01_CONTACT_THANKYOU
+#end story=303 map=rsh_02
+#env TTYD_GOD_POWER=2
+# Segment 74 on this game's maps: day 1's night. The conductor lets Mario into the baggage car (298); there (rsh_05_a) the
+# Ragged Diary lies in the 8-wide gap between two crate stacks, its mouth a paper slit (x -91..-83, z -70..-20):
+# lined up on it (walk_to 9 past it from the west), paper, north along the gap (299). The diary to Ghost T. in
+# rsh_02's cabin 4 (300), his blanket to the conductor (301), Mario's bed in cabin 5 (A facing west): day 2 (303).
+wait_seq 2 3000
+press_until_control a 3000
+# (from #start Mario stands in the corridor already)
+if mario z<-1; walk_to 345 -9 600
+if mario z<30; hold down 16
+if mario z<30; wait 20
+if mario z<30; press a
+wait 150
+press_until_control a 3000
+if mario z<30; hold down 16
+if mario z<30; wait 20
+if mario z<30; press a
+wait 150
+press_until_control a 3000
+walk_to -20 0 900               # rsh_02: west
+enter w_bero 1800             # rsh_03
+press_until_control a 3000
+enter w_bero 1800             # rsh_04
+press_until_control a 3000
+walk_to -710 0 900
+talk 車掌 900
+press_until_story a 298 20000     # the conductor: the baggage car (298)
+press_until_control a 3000
+enter w_bero 1800             # rsh_05
+press_until_control a 3000
+walk_to -310 100 900             # south of the gap between the crate stacks
+walk_to -272 100 300
+walk_to -272 93 30
+hold r 40                        # paper
+stick 0 127 200 r                # in along the gap, to the box with the Ragged Diary
+wait 30
+stick 0 127 5
+press a                          # open it (299)
+press_until_story a 299 3000
+press_until_control a 3000
+walk_to -310 14 300              # back out of the gap
+walk_to -272 14 300
+hold r 40
+stick 0 -127 200 r
+wait 30
+walk_to -35 100 900
+walk_to 30 0 900
+enter e_bero 1800             # rsh_04
+press_until_control a 3000
+walk_to -710 0 300
+walk_to 10 0 900                # rsh_04: east
+enter e_bero 1800             # rsh_03
+press_until_control a 3000
+enter e_bero 1800             # rsh_02
+press_until_control a 3000
+walk_to -20 0 300
+walk_to 350 0 900
+walk_to 350 90 600
+walk_to 350 45 600
+stick 0 127 20
+press a                          # cabin 4: the diary to the ghost
+wait 90
+press_until_control a 600
+swap_to 6 900                    # Vivian
+walk_to 350 -50 300
+press x                          # hidden in her shadow until Ghost T. shows again
+wait 300
+press x
+wait 60
+press_until_control a 6000
+talk ゆうれい 900                  # he asks for it in the drawer
+press_until_control a 6000
+walk_to 340 -140 200
+walk_to 400 -150 100
+stick 0 100 3
+press a                          # into the drawer: the blanket (300)
+press_until_story a 300 20000
+press_until_control a 6000
+walk_to 350 -20 600
+stick 0 -127 20
+press a                          # out of cabin 4
+wait 90
+press_until_control a 600
+walk_to -20 0 900               # rsh_02: west
+enter w_bero 1800             # rsh_03
+press_until_control a 3000
+enter w_bero 1800             # rsh_04
+press_until_control a 3000
+walk_to -710 0 900
+talk 車掌 900
+press_until_story a 301 20000     # the blanket to the conductor (301)
+press_until_control a 3000
+walk_to 10 0 900                # rsh_04: east
+enter e_bero 1800             # rsh_03
+press_until_control a 3000
+enter e_bero 1800             # rsh_02
+press_until_control a 3000
+walk_to 130 0 900
+walk_to 130 90 600
+walk_to 130 45 600
+stick 0 127 20
+press a                          # cabin 5, Mario's
+wait 90
+press_until_control a 600
+walk_to 110 -100 300
+walk_to 90 -100 100
+stick -100 0 4
+press a                          # the bed (A facing west): the end of day 1 (302), then day 2
+press_until_story a 303 20000
+press_until_control a 6000
+where
+save
+end

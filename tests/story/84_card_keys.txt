@@ -1,0 +1,543 @@
+#start map=aji_01,e_bero_2 story=365 party=3,1,2,4,5,6 level=21 hp=40 fp=35 coins=200 maxsp=700 stars=127 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR
+#end story=369 map=aji_13
+#env TTYD_GOD_POWER=2 TTYD_AUTO_CHOICE=stg7_aji_02:0,stg7_aji_07:2,stg7_aji_09:3,stg7_aji_11:1,stg7_aji_13:2,stg7_aji_15:0,stg7_aji_17:2,stg7_aji_19:3,stg7_aji_03:0,stg7_aji_ele_1_01:2,stg7_aji_ele_2_00:1,stg7_aji_ele_2_01:2,stg7_aji_ele_2_02:1
+# Segment 84 on this game's maps: the fortress's keys (365 -> 369). Sublevel 1 east (aji_04): the statue's quiz (366),
+# Elevator Key 2 (367). The first elevator to Sublevel 2 (menu: First Floor, 1, 2, Cancel): west (aji_05), over the lit panels to
+# Card Key 1; east (aji_10, aji_11), Card Key 3 on the desk. The second elevator takes its key (368), down to Sublevel 3 (menu:
+# 2, 3, 4, Cancel): west (aji_12), the moving lit panels to Card Key 2. This game wants a fourth key: Sublevel 4 west (aji_16),
+# the washroom (aji_15), where an Elite X-Naut takes a shower. Sublevel 3 east (aji_18): each console takes its key (369).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to e_bero_2 3000            # aji_04
+press_until_control b 9000
+unless map aji_04; walk_to e_bero_2 3000
+press_until_control b 9000
+unless map aji_04; walk_to e_bero_2 3000
+press_until_control b 9000
+press_until_map a aji_04 600
+press_until_control a 9000
+walk_to 190 0 900                # the quiz statue, from the west: five right answers
+stick 127 0 25
+wait 5
+press a
+press_until_story a 366 30000
+press_until_control a 20000
+walk_to 165 0 900                # Elevator Key B
+press_until_story a 367 20000
+press_until_control a 9000
+walk_to w_bero 3000            # aji_01
+press_until_control b 9000
+unless map aji_01; walk_to w_bero 3000
+press_until_control b 9000
+unless map aji_01; walk_to w_bero 3000
+press_until_control b 9000
+press_until_map a aji_01 600
+press_until_control a 9000
+walk_to 440 -30 2000             # the first elevator, to Sublevel 2
+press_until_control b 9000
+walk_to 440 -30 2000
+press_until_control b 9000
+use BB_ElvBlue2
+wait 900
+press_until_control b 9000
+walk_to w_bero_3 3000            # aji_05
+press_until_control b 9000
+unless map aji_05; walk_to w_bero_3 3000
+press_until_control b 9000
+unless map aji_05; walk_to w_bero_3 3000
+press_until_control b 9000
+press_until_map a aji_05 600
+press_until_control a 9000
+# the lit way over the panels; every other panel throws Mario back
+walk_to 45 75 900
+walk_to 45 125 900
+walk_to -105 125 900
+walk_to -105 75 900
+walk_to -155 75 900
+walk_to -155 -125 900
+walk_to -305 -125 900
+walk_to -305 75 900
+walk_to -355 75 900
+walk_to -355 125 900
+walk_to -505 125 900
+walk_to -505 75 900
+walk_to -485 35 900
+use box                          # the chest: Card Key 1
+press_until_control a 9000
+walk_to -300 0 900
+walk_to e_bero 3000            # aji_01
+press_until_control b 9000
+unless map aji_01; walk_to e_bero 3000
+press_until_control b 9000
+unless map aji_01; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a aji_01 600
+press_until_control a 9000
+walk_to e_bero3 3000            # aji_10
+press_until_control b 9000
+unless map aji_10; walk_to e_bero3 3000
+press_until_control b 9000
+unless map aji_10; walk_to e_bero3 3000
+press_until_control b 9000
+unless map aji_10; walk_to e_bero3 3000
+press_until_control b 9000
+press_until_map a aji_10 600
+press_until_control a 9000
+walk_to e_bero 3000            # aji_11
+press_until_control b 9000
+unless map aji_11; walk_to e_bero 3000
+press_until_control b 9000
+unless map aji_11; walk_to e_bero 3000
+press_until_control b 9000
+unless map aji_11; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a aji_11 600
+press_until_control a 9000
+walk_to 165 90 900
+jump_to 168 55                   # onto the desk: Card Key 3
+wait 30
+press_until_control a 9000
+walk_to w_bero 3000            # aji_10
+press_until_control b 9000
+unless map aji_10; walk_to w_bero 3000
+press_until_control b 9000
+unless map aji_10; walk_to w_bero 3000
+press_until_control b 9000
+press_until_map a aji_10 600
+press_until_control a 9000
+walk_to w_bero 3000            # aji_01
+press_until_control b 9000
+unless map aji_01; walk_to w_bero 3000
+press_until_control b 9000
+unless map aji_01; walk_to w_bero 3000
+press_until_control b 9000
+press_until_map a aji_01 600
+press_until_control a 9000
+walk_to 1540 -30 3000            # the second elevator's keyhole
+press_until_control b 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+use BB_ElvPink1                  # Elevator Key B in (368)
+press_until_story a 368 20000
+press_until_control a 9000
+use BB_ElvPink1                  # down to Sublevel 3
+wait 900
+press_until_control b 9000
+walk_to w_bero_4 3000            # aji_12
+press_until_control b 9000
+unless map aji_12; walk_to w_bero_4 3000
+press_until_control b 9000
+unless map aji_12; walk_to w_bero_4 3000
+press_until_control b 9000
+press_until_map a aji_12 600
+press_until_control a 9000
+# The lit way: fifty panels, three lit at a time, moving on by one every 0.8 seconds from the moment Mario is on the
+# first. A step onto a dark one throws him back to the door: the next try is made only while he is not across.
+if mario x>-620; if hit BB_Tile56 d<90; walk_to -60 -25 1500
+if mario x>-620; if hit BB_Tile56 d<90; wait 13
+if mario x>-620; if hit BB_Tile55 d<90; walk_to -110 -25 1500
+if mario x>-620; if hit BB_Tile55 d<90; wait 13
+if mario x>-620; if hit BB_Tile43 d<90; walk_to -110 25 1500
+if mario x>-620; if hit BB_Tile43 d<90; wait 13
+if mario x>-620; if hit BB_Tile29 d<90; walk_to -110 75 1500
+if mario x>-620; if hit BB_Tile29 d<90; wait 13
+if mario x>-620; if hit BB_Tile13 d<90; walk_to -110 125 1500
+if mario x>-620; if hit BB_Tile13 d<90; wait 13
+if mario x>-620; if hit BB_Tile12 d<90; walk_to -160 125 1500
+if mario x>-620; if hit BB_Tile12 d<90; wait 13
+if mario x>-620; if hit BB_Tile11 d<90; walk_to -210 125 1500
+if mario x>-620; if hit BB_Tile11 d<90; wait 13
+if mario x>-620; if hit BB_Tile27 d<90; walk_to -210 75 1500
+if mario x>-620; if hit BB_Tile27 d<90; wait 13
+if mario x>-620; if hit BB_Tile41 d<90; walk_to -210 25 1500
+if mario x>-620; if hit BB_Tile41 d<90; wait 13
+if mario x>-620; if hit BB_Tile53 d<90; walk_to -210 -25 1500
+if mario x>-620; if hit BB_Tile53 d<90; wait 13
+if mario x>-620; if hit BB_Tile67 d<90; walk_to -210 -75 1500
+if mario x>-620; if hit BB_Tile67 d<90; wait 13
+if mario x>-620; if hit BB_Tile83 d<90; walk_to -210 -125 1500
+if mario x>-620; if hit BB_Tile83 d<90; wait 13
+if mario x>-620; if hit BB_Tile82 d<90; walk_to -260 -125 1500
+if mario x>-620; if hit BB_Tile82 d<90; wait 13
+if mario x>-620; if hit BB_Tile81 d<90; walk_to -310 -125 1500
+if mario x>-620; if hit BB_Tile81 d<90; wait 13
+if mario x>-620; if hit BB_Tile65 d<90; walk_to -310 -75 1500
+if mario x>-620; if hit BB_Tile65 d<90; wait 13
+if mario x>-620; if hit BB_Tile51 d<90; walk_to -310 -25 1500
+if mario x>-620; if hit BB_Tile51 d<90; wait 13
+if mario x>-620; if hit BB_Tile50 d<90; walk_to -360 -25 1500
+if mario x>-620; if hit BB_Tile50 d<90; wait 13
+if mario x>-620; if hit BB_Tile38 d<90; walk_to -360 25 1500
+if mario x>-620; if hit BB_Tile38 d<90; wait 13
+if mario x>-620; if hit BB_Tile37 d<90; walk_to -410 25 1500
+if mario x>-620; if hit BB_Tile37 d<90; wait 13
+if mario x>-620; if hit BB_Tile23 d<90; walk_to -410 75 1500
+if mario x>-620; if hit BB_Tile23 d<90; wait 13
+if mario x>-620; if hit BB_Tile22 d<90; walk_to -460 75 1500
+if mario x>-620; if hit BB_Tile22 d<90; wait 13
+if mario x>-620; if hit BB_Tile06 d<90; walk_to -460 125 1500
+if mario x>-620; if hit BB_Tile06 d<90; wait 13
+if mario x>-620; if hit BB_Tile07 d<90; walk_to -410 125 1500
+if mario x>-620; if hit BB_Tile07 d<90; wait 13
+if mario x>-620; if hit BB_Tile08 d<90; walk_to -360 125 1500
+if mario x>-620; if hit BB_Tile08 d<90; wait 13
+if mario x>-620; if hit BB_Tile09 d<90; walk_to -310 125 1500
+if mario x>-620; if hit BB_Tile09 d<90; wait 13
+if mario x>-620; if hit BB_Tile10 d<90; walk_to -260 125 1500
+if mario x>-620; if hit BB_Tile10 d<90; wait 13
+if mario x>-620; if hit BB_Tile26 d<90; walk_to -260 75 1500
+if mario x>-620; if hit BB_Tile26 d<90; wait 13
+if mario x>-620; if hit BB_Tile27 d<90; walk_to -210 75 1500
+if mario x>-620; if hit BB_Tile27 d<90; wait 13
+if mario x>-620; if hit BB_Tile28 d<90; walk_to -160 75 1500
+if mario x>-620; if hit BB_Tile28 d<90; wait 13
+if mario x>-620; if hit BB_Tile42 d<90; walk_to -160 25 1500
+if mario x>-620; if hit BB_Tile42 d<90; wait 13
+if mario x>-620; if hit BB_Tile54 d<90; walk_to -160 -25 1500
+if mario x>-620; if hit BB_Tile54 d<90; wait 13
+if mario x>-620; if hit BB_Tile68 d<90; walk_to -160 -75 1500
+if mario x>-620; if hit BB_Tile68 d<90; wait 13
+if mario x>-620; if hit BB_Tile84 d<90; walk_to -160 -125 1500
+if mario x>-620; if hit BB_Tile84 d<90; wait 13
+if mario x>-620; if hit BB_Tile83 d<90; walk_to -210 -125 1500
+if mario x>-620; if hit BB_Tile83 d<90; wait 13
+if mario x>-620; if hit BB_Tile82 d<90; walk_to -260 -125 1500
+if mario x>-620; if hit BB_Tile82 d<90; wait 13
+if mario x>-620; if hit BB_Tile66 d<90; walk_to -260 -75 1500
+if mario x>-620; if hit BB_Tile66 d<90; wait 13
+if mario x>-620; if hit BB_Tile65 d<90; walk_to -310 -75 1500
+if mario x>-620; if hit BB_Tile65 d<90; wait 13
+if mario x>-620; if hit BB_Tile64 d<90; walk_to -360 -75 1500
+if mario x>-620; if hit BB_Tile64 d<90; wait 13
+if mario x>-620; if hit BB_Tile63 d<90; walk_to -410 -75 1500
+if mario x>-620; if hit BB_Tile63 d<90; wait 13
+if mario x>-620; if hit BB_Tile62 d<90; walk_to -460 -75 1500
+if mario x>-620; if hit BB_Tile62 d<90; wait 13
+if mario x>-620; if hit BB_Tile78 d<90; walk_to -460 -125 1500
+if mario x>-620; if hit BB_Tile78 d<90; wait 13
+if mario x>-620; if hit BB_Tile77 d<90; walk_to -510 -125 1500
+if mario x>-620; if hit BB_Tile77 d<90; wait 13
+if mario x>-620; if hit BB_Tile61 d<90; walk_to -510 -75 1500
+if mario x>-620; if hit BB_Tile61 d<90; wait 13
+if mario x>-620; if hit BB_Tile47 d<90; walk_to -510 -25 1500
+if mario x>-620; if hit BB_Tile47 d<90; wait 13
+if mario x>-620; if hit BB_Tile35 d<90; walk_to -510 25 1500
+if mario x>-620; if hit BB_Tile35 d<90; wait 13
+if mario x>-620; if hit BB_Tile21 d<90; walk_to -510 75 1500
+if mario x>-620; if hit BB_Tile21 d<90; wait 13
+if mario x>-620; if hit BB_Tile35 d<90; walk_to -510 25 1500
+if mario x>-620; if hit BB_Tile35 d<90; wait 13
+if mario x>-620; if hit BB_Tile47 d<90; walk_to -510 -25 1500
+if mario x>-620; if hit BB_Tile47 d<90; wait 13
+if mario x>-620; if hit BB_Tile46 d<90; walk_to -560 -25 1500
+if mario x>-620; if hit BB_Tile46 d<90; wait 13
+if mario x>-620; if hit BB_Tile45 d<90; walk_to -610 -25 1500
+if mario x>-620; if hit BB_Tile45 d<90; wait 13
+if mario x<-560; walk_to -685 40 300
+if mario x>-600; press_until_control b 3000
+if mario x>-600; walk_to 20 0 600
+if mario x>-600; wait 200
+if mario x>-620; if hit BB_Tile56 d<90; walk_to -60 -25 1500
+if mario x>-620; if hit BB_Tile56 d<90; wait 13
+if mario x>-620; if hit BB_Tile55 d<90; walk_to -110 -25 1500
+if mario x>-620; if hit BB_Tile55 d<90; wait 13
+if mario x>-620; if hit BB_Tile43 d<90; walk_to -110 25 1500
+if mario x>-620; if hit BB_Tile43 d<90; wait 13
+if mario x>-620; if hit BB_Tile29 d<90; walk_to -110 75 1500
+if mario x>-620; if hit BB_Tile29 d<90; wait 13
+if mario x>-620; if hit BB_Tile13 d<90; walk_to -110 125 1500
+if mario x>-620; if hit BB_Tile13 d<90; wait 13
+if mario x>-620; if hit BB_Tile12 d<90; walk_to -160 125 1500
+if mario x>-620; if hit BB_Tile12 d<90; wait 13
+if mario x>-620; if hit BB_Tile11 d<90; walk_to -210 125 1500
+if mario x>-620; if hit BB_Tile11 d<90; wait 13
+if mario x>-620; if hit BB_Tile27 d<90; walk_to -210 75 1500
+if mario x>-620; if hit BB_Tile27 d<90; wait 13
+if mario x>-620; if hit BB_Tile41 d<90; walk_to -210 25 1500
+if mario x>-620; if hit BB_Tile41 d<90; wait 13
+if mario x>-620; if hit BB_Tile53 d<90; walk_to -210 -25 1500
+if mario x>-620; if hit BB_Tile53 d<90; wait 13
+if mario x>-620; if hit BB_Tile67 d<90; walk_to -210 -75 1500
+if mario x>-620; if hit BB_Tile67 d<90; wait 13
+if mario x>-620; if hit BB_Tile83 d<90; walk_to -210 -125 1500
+if mario x>-620; if hit BB_Tile83 d<90; wait 13
+if mario x>-620; if hit BB_Tile82 d<90; walk_to -260 -125 1500
+if mario x>-620; if hit BB_Tile82 d<90; wait 13
+if mario x>-620; if hit BB_Tile81 d<90; walk_to -310 -125 1500
+if mario x>-620; if hit BB_Tile81 d<90; wait 13
+if mario x>-620; if hit BB_Tile65 d<90; walk_to -310 -75 1500
+if mario x>-620; if hit BB_Tile65 d<90; wait 13
+if mario x>-620; if hit BB_Tile51 d<90; walk_to -310 -25 1500
+if mario x>-620; if hit BB_Tile51 d<90; wait 13
+if mario x>-620; if hit BB_Tile50 d<90; walk_to -360 -25 1500
+if mario x>-620; if hit BB_Tile50 d<90; wait 13
+if mario x>-620; if hit BB_Tile38 d<90; walk_to -360 25 1500
+if mario x>-620; if hit BB_Tile38 d<90; wait 13
+if mario x>-620; if hit BB_Tile37 d<90; walk_to -410 25 1500
+if mario x>-620; if hit BB_Tile37 d<90; wait 13
+if mario x>-620; if hit BB_Tile23 d<90; walk_to -410 75 1500
+if mario x>-620; if hit BB_Tile23 d<90; wait 13
+if mario x>-620; if hit BB_Tile22 d<90; walk_to -460 75 1500
+if mario x>-620; if hit BB_Tile22 d<90; wait 13
+if mario x>-620; if hit BB_Tile06 d<90; walk_to -460 125 1500
+if mario x>-620; if hit BB_Tile06 d<90; wait 13
+if mario x>-620; if hit BB_Tile07 d<90; walk_to -410 125 1500
+if mario x>-620; if hit BB_Tile07 d<90; wait 13
+if mario x>-620; if hit BB_Tile08 d<90; walk_to -360 125 1500
+if mario x>-620; if hit BB_Tile08 d<90; wait 13
+if mario x>-620; if hit BB_Tile09 d<90; walk_to -310 125 1500
+if mario x>-620; if hit BB_Tile09 d<90; wait 13
+if mario x>-620; if hit BB_Tile10 d<90; walk_to -260 125 1500
+if mario x>-620; if hit BB_Tile10 d<90; wait 13
+if mario x>-620; if hit BB_Tile26 d<90; walk_to -260 75 1500
+if mario x>-620; if hit BB_Tile26 d<90; wait 13
+if mario x>-620; if hit BB_Tile27 d<90; walk_to -210 75 1500
+if mario x>-620; if hit BB_Tile27 d<90; wait 13
+if mario x>-620; if hit BB_Tile28 d<90; walk_to -160 75 1500
+if mario x>-620; if hit BB_Tile28 d<90; wait 13
+if mario x>-620; if hit BB_Tile42 d<90; walk_to -160 25 1500
+if mario x>-620; if hit BB_Tile42 d<90; wait 13
+if mario x>-620; if hit BB_Tile54 d<90; walk_to -160 -25 1500
+if mario x>-620; if hit BB_Tile54 d<90; wait 13
+if mario x>-620; if hit BB_Tile68 d<90; walk_to -160 -75 1500
+if mario x>-620; if hit BB_Tile68 d<90; wait 13
+if mario x>-620; if hit BB_Tile84 d<90; walk_to -160 -125 1500
+if mario x>-620; if hit BB_Tile84 d<90; wait 13
+if mario x>-620; if hit BB_Tile83 d<90; walk_to -210 -125 1500
+if mario x>-620; if hit BB_Tile83 d<90; wait 13
+if mario x>-620; if hit BB_Tile82 d<90; walk_to -260 -125 1500
+if mario x>-620; if hit BB_Tile82 d<90; wait 13
+if mario x>-620; if hit BB_Tile66 d<90; walk_to -260 -75 1500
+if mario x>-620; if hit BB_Tile66 d<90; wait 13
+if mario x>-620; if hit BB_Tile65 d<90; walk_to -310 -75 1500
+if mario x>-620; if hit BB_Tile65 d<90; wait 13
+if mario x>-620; if hit BB_Tile64 d<90; walk_to -360 -75 1500
+if mario x>-620; if hit BB_Tile64 d<90; wait 13
+if mario x>-620; if hit BB_Tile63 d<90; walk_to -410 -75 1500
+if mario x>-620; if hit BB_Tile63 d<90; wait 13
+if mario x>-620; if hit BB_Tile62 d<90; walk_to -460 -75 1500
+if mario x>-620; if hit BB_Tile62 d<90; wait 13
+if mario x>-620; if hit BB_Tile78 d<90; walk_to -460 -125 1500
+if mario x>-620; if hit BB_Tile78 d<90; wait 13
+if mario x>-620; if hit BB_Tile77 d<90; walk_to -510 -125 1500
+if mario x>-620; if hit BB_Tile77 d<90; wait 13
+if mario x>-620; if hit BB_Tile61 d<90; walk_to -510 -75 1500
+if mario x>-620; if hit BB_Tile61 d<90; wait 13
+if mario x>-620; if hit BB_Tile47 d<90; walk_to -510 -25 1500
+if mario x>-620; if hit BB_Tile47 d<90; wait 13
+if mario x>-620; if hit BB_Tile35 d<90; walk_to -510 25 1500
+if mario x>-620; if hit BB_Tile35 d<90; wait 13
+if mario x>-620; if hit BB_Tile21 d<90; walk_to -510 75 1500
+if mario x>-620; if hit BB_Tile21 d<90; wait 13
+if mario x>-620; if hit BB_Tile35 d<90; walk_to -510 25 1500
+if mario x>-620; if hit BB_Tile35 d<90; wait 13
+if mario x>-620; if hit BB_Tile47 d<90; walk_to -510 -25 1500
+if mario x>-620; if hit BB_Tile47 d<90; wait 13
+if mario x>-620; if hit BB_Tile46 d<90; walk_to -560 -25 1500
+if mario x>-620; if hit BB_Tile46 d<90; wait 13
+if mario x>-620; if hit BB_Tile45 d<90; walk_to -610 -25 1500
+if mario x>-620; if hit BB_Tile45 d<90; wait 13
+if mario x<-560; walk_to -685 40 300
+if mario x>-600; press_until_control b 3000
+if mario x>-600; walk_to 20 0 600
+if mario x>-600; wait 200
+if mario x>-620; if hit BB_Tile56 d<90; walk_to -60 -25 1500
+if mario x>-620; if hit BB_Tile56 d<90; wait 13
+if mario x>-620; if hit BB_Tile55 d<90; walk_to -110 -25 1500
+if mario x>-620; if hit BB_Tile55 d<90; wait 13
+if mario x>-620; if hit BB_Tile43 d<90; walk_to -110 25 1500
+if mario x>-620; if hit BB_Tile43 d<90; wait 13
+if mario x>-620; if hit BB_Tile29 d<90; walk_to -110 75 1500
+if mario x>-620; if hit BB_Tile29 d<90; wait 13
+if mario x>-620; if hit BB_Tile13 d<90; walk_to -110 125 1500
+if mario x>-620; if hit BB_Tile13 d<90; wait 13
+if mario x>-620; if hit BB_Tile12 d<90; walk_to -160 125 1500
+if mario x>-620; if hit BB_Tile12 d<90; wait 13
+if mario x>-620; if hit BB_Tile11 d<90; walk_to -210 125 1500
+if mario x>-620; if hit BB_Tile11 d<90; wait 13
+if mario x>-620; if hit BB_Tile27 d<90; walk_to -210 75 1500
+if mario x>-620; if hit BB_Tile27 d<90; wait 13
+if mario x>-620; if hit BB_Tile41 d<90; walk_to -210 25 1500
+if mario x>-620; if hit BB_Tile41 d<90; wait 13
+if mario x>-620; if hit BB_Tile53 d<90; walk_to -210 -25 1500
+if mario x>-620; if hit BB_Tile53 d<90; wait 13
+if mario x>-620; if hit BB_Tile67 d<90; walk_to -210 -75 1500
+if mario x>-620; if hit BB_Tile67 d<90; wait 13
+if mario x>-620; if hit BB_Tile83 d<90; walk_to -210 -125 1500
+if mario x>-620; if hit BB_Tile83 d<90; wait 13
+if mario x>-620; if hit BB_Tile82 d<90; walk_to -260 -125 1500
+if mario x>-620; if hit BB_Tile82 d<90; wait 13
+if mario x>-620; if hit BB_Tile81 d<90; walk_to -310 -125 1500
+if mario x>-620; if hit BB_Tile81 d<90; wait 13
+if mario x>-620; if hit BB_Tile65 d<90; walk_to -310 -75 1500
+if mario x>-620; if hit BB_Tile65 d<90; wait 13
+if mario x>-620; if hit BB_Tile51 d<90; walk_to -310 -25 1500
+if mario x>-620; if hit BB_Tile51 d<90; wait 13
+if mario x>-620; if hit BB_Tile50 d<90; walk_to -360 -25 1500
+if mario x>-620; if hit BB_Tile50 d<90; wait 13
+if mario x>-620; if hit BB_Tile38 d<90; walk_to -360 25 1500
+if mario x>-620; if hit BB_Tile38 d<90; wait 13
+if mario x>-620; if hit BB_Tile37 d<90; walk_to -410 25 1500
+if mario x>-620; if hit BB_Tile37 d<90; wait 13
+if mario x>-620; if hit BB_Tile23 d<90; walk_to -410 75 1500
+if mario x>-620; if hit BB_Tile23 d<90; wait 13
+if mario x>-620; if hit BB_Tile22 d<90; walk_to -460 75 1500
+if mario x>-620; if hit BB_Tile22 d<90; wait 13
+if mario x>-620; if hit BB_Tile06 d<90; walk_to -460 125 1500
+if mario x>-620; if hit BB_Tile06 d<90; wait 13
+if mario x>-620; if hit BB_Tile07 d<90; walk_to -410 125 1500
+if mario x>-620; if hit BB_Tile07 d<90; wait 13
+if mario x>-620; if hit BB_Tile08 d<90; walk_to -360 125 1500
+if mario x>-620; if hit BB_Tile08 d<90; wait 13
+if mario x>-620; if hit BB_Tile09 d<90; walk_to -310 125 1500
+if mario x>-620; if hit BB_Tile09 d<90; wait 13
+if mario x>-620; if hit BB_Tile10 d<90; walk_to -260 125 1500
+if mario x>-620; if hit BB_Tile10 d<90; wait 13
+if mario x>-620; if hit BB_Tile26 d<90; walk_to -260 75 1500
+if mario x>-620; if hit BB_Tile26 d<90; wait 13
+if mario x>-620; if hit BB_Tile27 d<90; walk_to -210 75 1500
+if mario x>-620; if hit BB_Tile27 d<90; wait 13
+if mario x>-620; if hit BB_Tile28 d<90; walk_to -160 75 1500
+if mario x>-620; if hit BB_Tile28 d<90; wait 13
+if mario x>-620; if hit BB_Tile42 d<90; walk_to -160 25 1500
+if mario x>-620; if hit BB_Tile42 d<90; wait 13
+if mario x>-620; if hit BB_Tile54 d<90; walk_to -160 -25 1500
+if mario x>-620; if hit BB_Tile54 d<90; wait 13
+if mario x>-620; if hit BB_Tile68 d<90; walk_to -160 -75 1500
+if mario x>-620; if hit BB_Tile68 d<90; wait 13
+if mario x>-620; if hit BB_Tile84 d<90; walk_to -160 -125 1500
+if mario x>-620; if hit BB_Tile84 d<90; wait 13
+if mario x>-620; if hit BB_Tile83 d<90; walk_to -210 -125 1500
+if mario x>-620; if hit BB_Tile83 d<90; wait 13
+if mario x>-620; if hit BB_Tile82 d<90; walk_to -260 -125 1500
+if mario x>-620; if hit BB_Tile82 d<90; wait 13
+if mario x>-620; if hit BB_Tile66 d<90; walk_to -260 -75 1500
+if mario x>-620; if hit BB_Tile66 d<90; wait 13
+if mario x>-620; if hit BB_Tile65 d<90; walk_to -310 -75 1500
+if mario x>-620; if hit BB_Tile65 d<90; wait 13
+if mario x>-620; if hit BB_Tile64 d<90; walk_to -360 -75 1500
+if mario x>-620; if hit BB_Tile64 d<90; wait 13
+if mario x>-620; if hit BB_Tile63 d<90; walk_to -410 -75 1500
+if mario x>-620; if hit BB_Tile63 d<90; wait 13
+if mario x>-620; if hit BB_Tile62 d<90; walk_to -460 -75 1500
+if mario x>-620; if hit BB_Tile62 d<90; wait 13
+if mario x>-620; if hit BB_Tile78 d<90; walk_to -460 -125 1500
+if mario x>-620; if hit BB_Tile78 d<90; wait 13
+if mario x>-620; if hit BB_Tile77 d<90; walk_to -510 -125 1500
+if mario x>-620; if hit BB_Tile77 d<90; wait 13
+if mario x>-620; if hit BB_Tile61 d<90; walk_to -510 -75 1500
+if mario x>-620; if hit BB_Tile61 d<90; wait 13
+if mario x>-620; if hit BB_Tile47 d<90; walk_to -510 -25 1500
+if mario x>-620; if hit BB_Tile47 d<90; wait 13
+if mario x>-620; if hit BB_Tile35 d<90; walk_to -510 25 1500
+if mario x>-620; if hit BB_Tile35 d<90; wait 13
+if mario x>-620; if hit BB_Tile21 d<90; walk_to -510 75 1500
+if mario x>-620; if hit BB_Tile21 d<90; wait 13
+if mario x>-620; if hit BB_Tile35 d<90; walk_to -510 25 1500
+if mario x>-620; if hit BB_Tile35 d<90; wait 13
+if mario x>-620; if hit BB_Tile47 d<90; walk_to -510 -25 1500
+if mario x>-620; if hit BB_Tile47 d<90; wait 13
+if mario x>-620; if hit BB_Tile46 d<90; walk_to -560 -25 1500
+if mario x>-620; if hit BB_Tile46 d<90; wait 13
+if mario x>-620; if hit BB_Tile45 d<90; walk_to -610 -25 1500
+if mario x>-620; if hit BB_Tile45 d<90; wait 13
+if mario x<-560; walk_to -685 40 300
+walk_to -670 45 300
+walk_to -685 40 300
+stick 0 127 12                   # the chest: Card Key 2
+press a
+wait 60
+press_until_control a 9000
+walk_to -560 0 900               # back east: the panels are off
+walk_to e_bero 3000            # aji_01
+press_until_control b 9000
+unless map aji_01; walk_to e_bero 3000
+press_until_control b 9000
+unless map aji_01; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a aji_01 600
+press_until_control a 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+use BB_ElvPink2                  # down to Sublevel 4
+wait 900
+press_until_control b 9000
+walk_to w_bero_5 3000            # aji_16
+press_until_control b 9000
+unless map aji_16; walk_to w_bero_5 3000
+press_until_control b 9000
+unless map aji_16; walk_to w_bero_5 3000
+press_until_control b 9000
+press_until_map a aji_16 600
+press_until_control a 9000
+walk_to w_bero 3000            # aji_15
+press_until_control b 9000
+unless map aji_15; walk_to w_bero 3000
+press_until_control b 9000
+unless map aji_15; walk_to w_bero 3000
+press_until_control b 9000
+press_until_map a aji_15 600
+press_until_control a 9000
+press_until_control b 60000        # the Elite X-Naut from the shower: a fight, Card Key 5
+walk_to item item_card_key 900
+press_until_control a 9000
+walk_to e_bero 3000            # aji_16
+press_until_control b 9000
+unless map aji_16; walk_to e_bero 3000
+press_until_control b 9000
+unless map aji_16; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a aji_16 600
+press_until_control a 9000
+walk_to e_bero 3000            # aji_01
+press_until_control b 9000
+unless map aji_01; walk_to e_bero 3000
+press_until_control b 9000
+unless map aji_01; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a aji_01 600
+press_until_control a 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+use BB_ElvPink3                  # up to Sublevel 3
+wait 900
+press_until_control b 9000
+walk_to e_bero_4 3000            # aji_18
+press_until_control b 9000
+unless map aji_18; walk_to e_bero_4 3000
+press_until_control b 9000
+unless map aji_18; walk_to e_bero_4 3000
+press_until_control b 9000
+press_until_map a aji_18 600
+press_until_control a 9000
+use Mobj_ConsoleBaseB_Red        # Card Key 1: the first in the list
+wait 60
+press_until_control a 9000
+use Mobj_ConsoleBaseB_Yellow     # Card Key 2: the first in the list
+wait 60
+press_until_control a 9000
+use Mobj_ConsoleBaseB_Green      # Card Key 3: the first in the list
+wait 60
+press_until_control a 9000
+use Mobj_ConsoleBaseB_Blue       # Card Key 5: the first in the list
+wait 60
+press_until_control a 9000
+press_until_story b 369 3000
+press_until_control b 9000
+walk_to e_bero 3000            # aji_13
+press_until_control b 9000
+unless map aji_13; walk_to e_bero 3000
+press_until_control b 9000
+unless map aji_13; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a aji_13 600
+press_until_control a 9000
+where
+save
+end

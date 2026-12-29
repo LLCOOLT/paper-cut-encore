@@ -1,0 +1,898 @@
+#start map=eki_00,s_bero story=312 party=6,1,2,3,4,5 level=20 hp=35 fp=30 coins=200 maxsp=600 stars=63 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR
+#end story=325 map=hom_00
+#env TTYD_GOD_POWER=2
+# Full run, segment 77: Riverside Station (eki_00 from 312) to the drawbridge down (325). The hall (eki_00) east to
+# eki_01: under the ticket counter's low gap (x -190..-107) as a tube, the blue switch on its shelf (90 10 -60) by a
+# jump from the west: the origami stairs (313). Out the same way; up the stairs from their east foot, along the
+# counter and the wooden stairs to n_bero (eki_02). There seven steps and four paddle wheels to the upper floor, a
+# tube under the overhang, the turntable and the winding cylinder, and Koops' shell through the crushers for the
+# Station Key (314). The wheels and crushers run from the moment the room opens, so the waits before them are exact.
+# eki_01's lock (315); eki_03: Flurrie blows the posters off (316); eki_04: the maze as a tube; eki_06: three Goombas
+# (317), the switches 1, 10 and 3 times and the button (318); eki_05: the Ultra Boots (319), the pipes under the
+# ceiling, the grate in Paper Mode, the Elevator Key knocked off its cabinet (320); back up to the elevator (321),
+# the Smorgs (322): Flurrie's gust (323), the lever (324), the bridge's switch (325), and out to hom_00.
+wait_seq 2 3000
+press_until_control a 20000
+walk_to e_bero 1500
+press_until_map a eki_01 6000
+press_until_control a 20000
+walk_to 192 -25 900
+hold r 20
+stick 0 127 3 r                  # the stick round, r held: Tube Mode wants four turns here
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 65
+walk_to 192 -95 900
+walk_to 390 -95 900
+press b                          # out of Tube Mode
+wait 40
+walk_to 385 -118 300
+jump_to 424 -120                 # onto the switch: the origami stairs (313)
+wait 60
+press_until_story a 313 30000
+press_until_control a 20000
+where
+walk_to 280 -95 900
+hold r 20
+stick 0 127 3 r                  # the stick round, r held: Tube Mode wants four turns here
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 65
+walk_to 192 -95 900
+walk_to 192 -15 900
+press b
+wait 40
+walk_to 420 -35 900
+walk_to 640 -35 900
+walk_to 640 -100 600
+walk_to 605 -102 300             # the foot of the origami stairs: a held jump a step, westward
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+walk_to 390 -100 600             # on along the counter and the wooden stairs
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+stick -127 0 30 a
+stick -127 0 10
+walk_to 10 -130 600
+walk_to n_bero 2000
+press_until_map a eki_02 6000
+press_until_control a 20000
+swap_to 2                        # Koops, for the key
+walk_to 120 -10 900              # both Dark Puffs first: a fight on the wheels would spoil the timing
+press_until_control a 20000
+walk_to 220 25 900
+press_until_control a 20000
+wait 60
+press_until_control a 20000
+walk_to 120 -40 900
+wait 90
+press_until_control a 20000
+walk_to 170 0 900
+wait 90
+press_until_control a 20000
+walk_to 60 30 900
+enter s_bero 1500                # out and in again: the wheels start anew with the room, the two stay away
+press_until_control a 20000
+enter n_bero 1500
+press_until_control a 20000
+where
+walk_to -200 -45 900             # round to the west foot of the stairs: seven steps, a held jump each
+stick 127 0 30 a
+stick 127 0 10
+stick 127 0 30 a
+stick 127 0 10
+stick 127 0 30 a
+stick 127 0 10
+stick 127 0 30 a
+stick 127 0 10
+stick 127 0 30 a
+stick 127 0 10
+stick 127 0 30 a
+stick 127 0 10
+stick 127 0 24 a
+wait 20
+where floor 80 -50 6 6 230       # the first wheel's paddle: 161 is level
+wait 26
+jump_to 80 -50                   # the four wheels, each paddle level for 120 frames: wheel 1 at 0-120 of 560,
+wait 34                          # 2 at 80-200 and 240-360, 3 at 160-280 and 320-440, 4 at 400-520
+jump_to 140 -50
+wait 60
+jump_to 200 -50
+wait 30
+jump_to 140 -50                  # back while wheel 3 turns
+wait 50
+jump_to 200 -50
+wait 36
+jump_to 260 -50
+wait 6
+jump_to 322 -40                  # the upper floor
+walk_to 345 6 300
+hold r 20                        # Tube Mode
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 65
+walk_to 350 6 200
+walk_to 490 10 600               # under the hanging cylinder
+press b
+wait 40
+walk_to 505 -40 300              # the turntable, the winding cylinder (500 frames a turn), the last one
+where
+wait 151
+jump_to 556 -46
+wait 245
+walk_to 588 -46 60
+jump_to 650 -45                  # its low side faces west now
+where
+stick 127 0 8
+wait 200                         # half a turn on it
+run_jump 756                     # onto the cylinder with the arm (240)
+where
+walk_to 868 -20 80
+stick 80 -40 12                  # to its tip (x 890): it swings and is back here after 560 frames, as the crushers
+stick 45 -40 5
+where
+wait 560
+where
+press x                          # the shell, while the crushers are up: it brings the key
+wait 90
+where items
+press_until_story a 314 3000
+press_until_control a 3000
+walk_to 880 45 400
+walk_to 700 42 400
+walk_to 480 15 600
+hold r 20                        # Tube Mode
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 65
+walk_to 470 6 200
+walk_to 350 6 600
+press b
+wait 40
+walk_to 280 30 400               # down to the ground
+enter s_bero 1500
+press_until_control a 20000
+walk_to 5 -100 900
+walk_to 340 -100 900
+walk_to 480 -100 900
+walk_to 600 -100 900
+walk_to 640 -35 900
+walk_to 710 -35 900
+talk lock 900
+wait 30
+press a
+press_until_story a 315 30000
+press_until_control a 20000
+where
+enter e_bero 900                 # eki_03: east over the steps, back west below
+press_until_control a 20000
+party 5                          # Flurrie
+walk_to 220 0 600
+walk_to 940 20 1500
+press_until_control a 20000
+walk_to 1110 60 900
+press_until_control a 20000
+walk_to 1105 185 900
+walk_to 960 190 900
+press_until_control a 20000
+walk_to 640 130 1500
+press_until_control a 20000
+walk_to 250 150 1500
+press_until_control a 20000
+walk_to 60 160 900
+press_until_control a 20000
+party 5                          # again: a fight on the way can leave another one out
+wait 60
+walk_to 30 158 300               # the posters over the door: three layers, a breath each (316)
+stick -127 0 4
+hold x 240
+wait 60
+press_until_control a 3000
+stick -127 0 4
+hold x 240
+wait 60
+press_until_control a 3000
+stick -127 0 4
+hold x 240
+wait 60
+press_until_story a 316 3000
+press_until_control a 3000
+where
+enter w_bero_2 900               # eki_04: the maze, seen from the side
+press_until_control a 20000
+walk_to -150 90 600
+press_until_control a 20000
+walk_to -330 85 600
+press_until_control a 20000
+where
+hold r 20                        # Tube Mode
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 65
+stick -127 0 100                 # down to the ledge (-242)
+wait 40
+where
+stick 127 0 60                   # east, over the gap (x -281..-245)
+run_jump -306
+wait 10
+where
+stick 0 127 14                   # north into the shaft
+wait 60
+where
+stick -127 0 160                 # west: the hole (x -290..-250), the west slope below it, the next shaft
+wait 40
+where
+stick 127 0 24
+wait 10
+walk_to -425 50 200
+run_jump -468                    # three steps (20, 20, 30)
+where
+stick -127 0 26 a
+stick -127 0 10
+stick -127 0 26 a
+stick -127 0 10
+where
+stick -127 0 50
+stick 127 0 120                  # back east, and west into the last shaft: the bin
+stick -127 0 60
+wait 60
+where
+press b
+wait 40
+jump_to -650 80
+enter s_bero 900                 # eki_05, its lower door west: eki_06
+press_until_control a 20000
+enter w_bero_2 900
+press_until_control a 20000
+walk_to -275 -70 600             # the three Goombas: each fight opens a box
+press_until_control a 20000
+walk_to -385 -70 600
+press_until_control a 20000
+walk_to -480 -70 600
+press_until_control a 20000
+press_until_story a 317 20000
+where
+enter e_bero_1 1500              # out and in again: the switches count from 0
+press_until_control a 20000
+enter w_bero_2 900
+press_until_control a 20000
+walk_to -320 -20 900             # the switches, hit from the west: once, ten times, three times
+stick 127 0 4
+press b
+wait 60
+walk_to -420 -20 300
+stick 127 0 4
+press b
+wait 60
+press b
+wait 60
+press b
+wait 60
+press b
+wait 60
+press b
+wait 60
+press b
+wait 60
+press b
+wait 60
+press b
+wait 60
+press b
+wait 60
+press b
+wait 60
+walk_to -520 -20 300
+stick 127 0 4
+press b
+wait 60
+press b
+wait 60
+press b
+wait 60
+wait 60
+wait_flag GSWF_HINT_EKI_06_SWITCH_ALL_OK 100
+walk_to -505 -108 300            # the lit button: the hammer (318)
+stick 0 127 8
+press b
+press_until_story a 318 3000
+press_until_control a 3000
+walk_to -470 -100 400            # the stairs
+walk_to -462 -138 300
+jump_to -404 -140
+jump_to -351 -140
+jump_to -299 -140
+jump_to -246 -140
+jump_to -205 -130
+jump_to -176 -122
+jump_to -146 -122
+jump_to -116 -122
+jump_to -86 -122
+jump_to -56 -122
+jump_to -26 -122
+jump_to 4 -122
+jump_to 35 -122
+where
+enter e_bero_2 600               # eki_05, upstairs: the Ultra Boots
+press_until_control a 3000
+walk_to -190 88 300
+stick 0 127 4
+press a
+press_until_control a 6000
+hold a 40                        # the lesson: the Spring Jump, along the bar, down
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+wait 190
+press_until_control a 6000
+stick -127 0 240
+stick 127 0 240
+stick -127 0 240
+press_until_control a 3000
+press b
+press_until_story a 319 20000
+press_until_control a 9000
+where
+walk_to -140 100 300             # over the boxes along the pipe
+walk_to -135 12 300
+hold a 40                        # the Spring Jump
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+wait 80
+stick 127 0 200
+press b
+wait 60
+where
+walk_to 38 95 400                # through the grate in Paper Mode
+hold r 60
+hold r 60
+wait 60
+where
+party 4                          # Yoshi, from box to box
+walk_to 30 80 600
+walk_to 68 75 400
+jump_to 68 5
+jump_to 68 -35
+where
+walk_to 82 -34 100
+press x
+wait 40
+stick -127 0 16
+stick -127 0 66 a
+stick -127 0 18
+wait 20
+press b
+wait 60
+where
+stick 0 -60 5
+hold a 40                        # onto the lower pipe, west over the fence
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+wait 80
+stick -127 0 160
+where
+press b
+wait 60
+walk_to -200 -20 400
+walk_to -248 -28 300
+hold a 40                        # the cabinet from below: the Elevator Key falls
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+wait 120
+where items
+walk_to -191 -7 300
+press_until_story a 320 1500
+press_until_control a 3000
+walk_to -229 -20 300             # the gate, from inside
+stick 0 -127 8
+press b
+wait 100
+press_until_control a 2000
+walk_to -229 80 400
+enter n_bero 900                 # eki_04, the bottom: the jump stand back up
+press_until_control a 3000
+walk_to -650 100 300
+walk_to -500 95 400
+press_until_control a 20000
+walk_to -250 95 600
+press_until_control a 20000
+walk_to -40 90 600
+press_until_control a 20000
+walk_to 10 90 300
+jump_to 20 90
+wait 120
+press_until_control a 3000
+where
+walk_to -250 90 600              # west up the front slope, back east on the rear one
+walk_to -250 -10 400
+enter e_bero 900
+press_until_control a 20000
+where
+walk_to 250 150 900              # eki_03 again
+walk_to 640 140 1500
+press_until_control a 20000
+walk_to 1000 200 1800
+press_until_control a 20000
+walk_to 1045 205 600             # the steps, 25 high each: a jump for each
+walk_to 1110 207 300
+jump_to 1110 170
+jump_to 1110 140
+jump_to 1110 112
+jump_to 1110 60
+jump_to 1050 40
+jump_to 1010 40
+jump_to 970 40
+jump_to 925 30
+press_until_control a 20000
+walk_to 235 0 1500
+press_until_control a 20000
+jump_to 202 0
+jump_to 168 0
+jump_to 120 0
+enter w_bero_1 900
+press_until_control a 20000
+where
+walk_to 640 -35 900
+enter w_dero 1500
+press_until_control a 20000
+where
+walk_to 410 -115 1200            # the elevator's button: A, and A again for the key (321); down: the Smorgs (322)
+stick 0 127 6
+press a
+press_until_story a 321 3000
+press_until_story a 322 20000
+press_until_control a 9000
+where
+party 5                          # Flurrie: her gust at the swarm, a hit a frame, 250 make it leave (323)
+walk_to 310 -40 200
+stick -127 0 4
+hold x 240
+wait 20
+stick 127 0 4
+hold x 240
+wait 20
+stick -127 0 4
+hold x 240
+wait 20
+walk_to 230 0 300
+stick -127 0 4
+hold x 240
+wait 20
+stick 127 0 4
+hold x 240
+wait 20
+stick -127 0 4
+hold x 240
+wait 20
+stick 127 0 4
+hold x 240
+wait 20
+press_until_story b 323 3000
+press_until_control a 3000
+where
+walk_to 181 -14 400              # the lever, from the south (324): the origami stairs and the blue switch
+stick 0 127 6
+press a
+press_until_story a 324 1500
+press_until_control a 6000
+where
+walk_to 95 -40 400               # up the stairs, a jump onto the switch: the bridge comes down (325)
+jump_to 52 -40
+jump_to 10 -40
+jump_to -45 -38
+press_until_story a 325 20000
+press_until_map a eki_00 6000
+press_until_control a 6000
+where
+walk_to 10 -10 300
+walk_to 52 -10 300
+walk_to 120 -40 300
+walk_to 410 -115 600
+stick 0 127 6
+press a                          # up again
+wait 100
+press_until_control a 9000
+where
+enter s_bero 1800                # out to the platform
+press_until_map a hom_00 6000
+press_until_control a 9000
+where
+save
+end

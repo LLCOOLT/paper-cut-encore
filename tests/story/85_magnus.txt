@@ -1,0 +1,44 @@
+#start map=aji_13,e_bero story=372 party=3,1,2,4,5,6 level=22 hp=45 fp=40 coins=240 maxsp=700 stars=127 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR
+#end story=376 map=aji_17
+#env TTYD_GOD_POWER=2 TTYD_AUTO_CHOICE=stg7_aji_ele_2_01:2
+# Segment 85: Magnus von Grapple 2.0 and Bowser in Poshley Heights (372 -> 376). Through the door to aji_14: the fight starts on entering
+# (373). Then Bowser: the lock on the sanctum's door (374), the sanctum's scene (375), back to Mario in aji_18; west to
+# the second elevator, down to Sublevel 4 (its menu: 2, 3, 4, Cancel), east to aji_17, the last mail (376).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to e_bero 1200              # aji_14
+press_until_map a aji_14 1200
+press_until_story a 373 60000
+press_until_control a 40000
+use lock                         # as Bowser: the sanctum's lock
+press_until_story a 375 60000
+press_until_map a aji_18 60000
+press_until_control a 20000
+walk_to w_bero 3000            # aji_01
+press_until_control b 9000
+unless map aji_01; walk_to w_bero 3000
+press_until_control b 9000
+unless map aji_01; walk_to w_bero 3000
+press_until_control b 9000
+press_until_map a aji_01 600
+press_until_control a 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+use BB_ElvPink2                  # to Sublevel 4
+wait 900
+press_until_control b 9000
+walk_to e_bero_5 3000            # aji_17
+press_until_control b 9000
+unless map aji_17; walk_to e_bero_5 3000
+press_until_control b 9000
+unless map aji_17; walk_to e_bero_5 3000
+press_until_control b 9000
+press_until_map a aji_17 600
+press_until_control a 9000
+press_until_story a 376 60000
+press_until_control a 20000
+where
+save
+end

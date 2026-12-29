@@ -1,0 +1,188 @@
+#start map=rsh_02,w_bero story=282 party=1,2,5,4,6,3 level=17 hp=35 fp=30 coins=200 maxsp=600 sp=600 stars=63 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR flags=@rogueport_open,@ch2_sewers_cleared,GSWF_GOR_03_URAGUCHI,GSWF_GOR_01_NANCY_CONTACT,GSWF_GOR_01_CONTACT_THANKYOU
+#end story=297 map=rsh_02
+#env TTYD_GOD_POWER=2
+# A car's cabin door opens by pushing the stick against it and pressing A.
+# Segment 73 on this game's maps: the Excess Express, day 1. Car doors open by A against them (rsh_03's are at x +-500, the
+# others' at +-410); cabin doors (a_tobira_N, z -70) by A facing them (walk_to past the door for the facing).
+# Mario's cabin 5 (rsh_02) west through the dining car to rsh_04: the conductor at its west end (283). Pennington
+# in the dining car: the lost stew (284); the stain (a_yuka_simi, patches of 32: A standing on one, 285). Heff T. in
+# rsh_02's cabin 3 (286) and its shelf (tana_3): the Galley Pot (287). Pennington in rsh_04's cabin 3 (288); Bub's
+# family in cabin 5 (his father: 291); Bub twice, the conductor (292); east to the engine (rsh_00): the engineer's
+# autograph (293); back to Bub (294); the conductor asks for help (295); rsh_02's cabin 4 with Vivian's shadow
+# held 240 frames: Ghost T. shows (296), his request (297).
+wait_seq 2 3000
+press_until_control a 20000
+wait 120                         # (a save loads with an event still to come)
+press_until_control a 20000
+# (from #start Mario stands in the corridor already)
+press_until_control a 3000
+walk_to -20 100 900
+walk_to -30 0 900
+walk_to w_bero 900               # rsh_03_a, the dining car
+press_until_map a rsh_03 6000
+press_until_control a 20000
+enter w_bero 1800                          # its west door: rsh_04_a
+press_until_control a 20000
+walk_to 20 100 900
+walk_to -710 100 900
+talk 車掌 900
+press_until_story a 283 30000    # the conductor (283)
+press_until_control a 20000
+walk_to 20 100 900
+walk_to 30 0 900
+walk_to e_bero 1200              # east door: rsh_03_a
+press_until_map a rsh_03 6000
+press_until_control a 20000
+talk ポワン探偵 900
+press_until_story a 284 30000
+press_until_control a 20000
+walk_to -302 112 900
+press a
+press_until_story a 285 30000
+press_until_control a 20000
+enter e_bero 1800                          # east door: rsh_02_a
+press_until_control a 20000
+walk_to 570 100 900
+walk_to 570 40 300
+stick 0 127 20
+press a                          # cabin 3's door
+wait 90
+press_until_control a 20000
+talk グルメキノピオ 900
+press_until_story a 286 30000    # Heff T. (286)
+press_until_control a 20000
+walk_to Mobj_ShelfH_003_1 stop 900 # CHECK: stands where tana_3 did
+stick 0 127 20
+press a                          # the shelf: the Galley Pot (287)
+press_until_story a 287 30000
+press_until_control a 20000
+walk_to 570 -20 600
+stick 0 -127 20
+press a                          # out of cabin 3
+wait 90
+press_until_control a 600
+walk_to -20 0 900
+enter w_bero 1800             # rsh_03
+press_until_control a 3000
+enter w_bero 1800             # rsh_04
+press_until_control a 3000
+walk_to 20 0 300
+walk_to -130 0 300
+walk_to -130 90 600
+walk_to -130 45 600
+stick 0 127 20
+press a                          # cabin 3: Pennington
+wait 90
+press_until_control a 600
+talk ポワン探偵 900
+press_until_story a 288 20000     # his assistant (288)
+press_until_control a 3000
+walk_to -130 -20 600
+stick 0 -127 20
+press a
+wait 90
+press_until_control a 600
+walk_to -570 0 900
+walk_to -570 90 600
+walk_to -570 45 600
+stick 0 127 20
+press a                          # cabin 5: Bub's family
+wait 90
+press_until_control a 600
+talk ナリキンパパ 900
+press_until_control a 3000
+talk ナリキンママ 900
+press_until_control a 3000
+talk コナリキン 900
+press_until_control a 3000
+talk コナリキン 900                          # Bub: no autograph yet (twice)
+press_until_control a 3000
+walk_to -550 -120 60
+talk コナリキン 900
+press_until_control a 3000
+walk_to -570 -20 600
+stick 0 -127 20
+press a                          # out of cabin 5
+wait 90
+press_until_control a 600
+walk_to -710 0 300
+talk 車掌 900
+press_until_story a 292 20000     # the conductor: Zip Toad (292)
+press_until_control a 3000
+walk_to 10 0 900                # rsh_04: east along the corridor
+enter e_bero 1800             # rsh_03
+press_until_control a 3000
+enter e_bero 1800             # rsh_02
+press_until_control a 3000
+walk_to -20 0 300
+walk_to 720 0 900
+enter e_bero 1800             # rsh_01
+press_until_control a 3000
+walk_to -20 0 300
+walk_to 720 0 900
+enter e_bero 1800             # rsh_00
+press_until_control a 3000
+talk 運転手 900
+press_until_story a 293 20000
+press_until_control a 3000
+enter w_bero 1800             # rsh_01
+press_until_control a 3000
+walk_to 720 0 300
+walk_to -20 0 900
+enter w_bero 1800             # rsh_02
+press_until_control a 3000
+walk_to 720 0 300
+walk_to -20 0 900
+enter w_bero 1800             # rsh_03
+press_until_control a 3000
+enter w_bero 1800             # rsh_04
+press_until_control a 3000
+walk_to 20 0 300
+walk_to -570 0 900
+walk_to -570 90 600
+walk_to -570 45 600
+stick 0 127 20
+press a                          # cabin 5
+wait 90
+press_until_control a 600
+talk コナリキン 900                          # the autograph to Bub (294)
+press_until_story a 294 20000
+press_until_control a 3000
+walk_to -570 -20 600
+stick 0 -127 20
+press a                          # out of cabin 5
+wait 90
+press_until_control a 600
+walk_to -710 0 300
+talk 車掌 900
+press_until_story a 295 20000     # the conductor asks for help (295)
+press_until_control a 3000
+walk_to 10 0 900                # rsh_04: east
+enter e_bero 1800             # rsh_03
+press_until_control a 3000
+enter e_bero 1800             # rsh_02
+press_until_control a 3000
+walk_to -20 0 300
+walk_to 350 0 900
+walk_to 350 90 600
+walk_to 350 45 600
+stick 0 127 20
+press a                          # cabin 4: the ghost
+wait 90
+press_until_control a 600
+swap_to 6 900                    # Vivian
+walk_to 350 -50 120
+press x                          # her shadow: 240 frames hidden in cabin 4 and the ghost shows
+wait 300
+press x
+wait 60
+press_until_control a 3000
+talk ゆうれい 900
+press_until_story a 296 20000
+press_until_control a 3000
+unless story >=297; talk ゆうれい 900
+press_until_story a 297 20000
+press_until_control a 3000
+where
+save
+end

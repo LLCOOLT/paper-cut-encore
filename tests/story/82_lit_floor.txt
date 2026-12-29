@@ -1,0 +1,123 @@
+#start map=aji_00 story=361 party=3,1,2,4,5,6 level=21 hp=40 fp=35 coins=200 maxsp=700 stars=127 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR
+#end story=363 map=aji_01
+#env TTYD_GOD_POWER=2
+# Segment 82 on this game's maps: the hall's east door to the elevator hall (aji_01), its east door to the
+# electrified floor (aji_02). On entry the floor lights the safe route (one of three, by chance) and every other
+# panel throws Mario back to the door. walk_to fails when thrown back, so each route is walked by the stick, in
+# straight legs, and the next one is tried while Mario is not yet past x 265. Then the chest from its south side:
+# Elevator Key A (362); the floor goes dark. West, to the elevator in the hall: the key works it (363).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to e_bero 3000              # aji_01
+press_until_control a 6000
+walk_to e_bero_1 3000            # aji_02, the route shown
+press_until_control a 6000
+# the third route
+unless mario x>265; stick -127 0 13
+unless mario x>265; wait 12
+unless mario x>265; stick 0 127 60
+unless mario x>265; wait 12
+unless mario x>265; stick 127 0 71
+unless mario x>265; wait 12
+unless mario x>265; stick 0 -127 116
+unless mario x>265; wait 12
+unless mario x>265; stick 127 0 94
+unless mario x>265; wait 12
+unless mario x>265; stick 0 127 46
+unless mario x>265; wait 12
+unless mario x>265; stick -127 0 10
+unless mario x>265; wait 12
+wait 30
+unless mario x>265; wait 300
+unless mario x>265; press_until_control b 3000
+unless mario x>265; walk_to -12 0 600
+where
+# the first route
+unless mario x>265; stick -127 0 13
+unless mario x>265; wait 12
+unless mario x>265; stick 0 -127 60
+unless mario x>265; wait 12
+unless mario x>265; stick 127 0 94
+unless mario x>265; wait 12
+unless mario x>265; stick 0 127 71
+unless mario x>265; wait 12
+unless mario x>265; stick 127 0 25
+unless mario x>265; wait 12
+unless mario x>265; stick 127 0 41
+unless mario x>265; wait 12
+wait 30
+unless mario x>265; wait 300
+unless mario x>265; press_until_control b 3000
+unless mario x>265; walk_to -12 0 600
+where
+# the second route
+unless mario x>265; stick 127 0 15
+unless mario x>265; wait 12
+unless mario x>265; stick 0 -127 60
+unless mario x>265; wait 12
+unless mario x>265; stick 127 0 48
+unless mario x>265; wait 12
+unless mario x>265; stick 0 127 94
+unless mario x>265; wait 12
+unless mario x>265; stick 127 0 25
+unless mario x>265; wait 12
+unless mario x>265; stick 0 127 25
+unless mario x>265; wait 12
+unless mario x>265; stick 127 0 71
+unless mario x>265; wait 12
+unless mario x>265; stick 0 -127 41
+unless mario x>265; wait 12
+unless mario x>265; stick -127 0 28
+unless mario x>265; wait 12
+unless mario x>265; stick 0 -127 35
+unless mario x>265; wait 12
+unless mario x>265; stick 127 0 21
+unless mario x>265; wait 12
+wait 30
+unless mario x>265; wait 300
+unless mario x>265; press_until_control b 3000
+unless mario x>265; walk_to -12 0 600
+where
+walk_to 335 30 200               # round the chest
+walk_to 292 32 200
+stick 0 127 10                   # facing north, at it
+wait 30
+press a                          # Elevator Key A (362)
+wait 90
+press_until_control b 6000
+# missed: again, a little to the side
+unless story >=362; walk_to 335 30 300
+unless story >=362; walk_to 300 34 300
+unless story >=362; stick 0 127 12
+unless story >=362; wait 30
+unless story >=362; press a
+unless story >=362; wait 90
+unless story >=362; press_until_control b 6000
+unless story >=362; walk_to 335 30 300
+unless story >=362; walk_to 285 34 300
+unless story >=362; stick 0 127 12
+unless story >=362; wait 30
+unless story >=362; press a
+unless story >=362; wait 90
+unless story >=362; press_until_control b 6000
+unless story >=362; walk_to 335 30 300
+unless story >=362; walk_to 308 34 300
+unless story >=362; stick 0 127 12
+unless story >=362; wait 30
+unless story >=362; press a
+unless story >=362; wait 90
+unless story >=362; press_until_control b 6000
+press_until_story b 362 300
+walk_to 10 0 900                 # back: the floor is dark now
+walk_to w_bero 900               # aji_01
+press_until_control a 6000
+walk_to BB_ElvBlue1 stop 1800    # the elevator's keyhole
+where
+stick 0 127 6
+wait 10
+press a                          # the key in: the elevator runs (363)
+press_until_story a 363 3000
+press_until_control b 6000
+where
+save
+end

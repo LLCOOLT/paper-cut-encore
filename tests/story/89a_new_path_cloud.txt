@@ -1,0 +1,27 @@
+#start map=las_09,e_bero story=391 party=1,2,3,4,5,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end story=392 map=las_19
+#env TTYD_GOD_POWER=3
+# Segment 89a on this game's maps: the Palace's new way (391 to 392). The planets took the hall's floor (las_19): a
+# stair leads down to the pit. At its east end a cloud (1290 60) fills the mouth of a tunnel under the north ledge:
+# Flurrie's gust, from the west, blows it off (392). Up the tunnel's ramp to the landing at its west end.
+wait_seq 2 3000
+press_until_control a 20000
+walk_to e_bero 1500
+press_until_map a las_19 6000
+press_until_control a 20000
+party 5                          # Flurrie
+walk_to 720 50 1500              # down the stair (a fight or two)
+press_until_control a 20000
+walk_to 1160 60 1500
+press_until_control a 20000
+walk_to 1225 32 300
+stick 127 0 3                    # facing the cloud
+hold x 300
+wait 30
+press_until_control a 20000
+walk_to 1290 40 600
+walk_to 1290 -45 900             # into the tunnel
+walk_to 965 -45 900              # the landing
+where
+save
+end

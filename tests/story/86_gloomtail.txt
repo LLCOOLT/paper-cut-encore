@@ -1,0 +1,38 @@
+#start map=las_26,w_bero story=387 party=1,2,3,4,5,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end story=388 map=las_09
+#env TTYD_GOD_POWER=3 TTYD_PAD_UNPLUG=2@0,3@0,4@0
+# Segment 86 on this game's maps: Gloomtail's room (las_26): the talk, the fight (388), the Star Key from the chest,
+# which opens from its south side only (from the north Mario ends up on its lid). Then west through las_25, las_23,
+# las_21 and las_19, straight along z 0 with a fight or two on the way, to the garden (las_09), saved at its east door.
+wait_seq 2 3000
+# From segment 85e's save Mario stands in las_25, before this room's door: the talk only starts when he comes through it.
+on_map las_25 press_until_control a 3000
+on_map las_25 walk_to e_bero_1 3000
+on_map las_25 press_until_map a las_26 6000
+press_until_control a 20000      # the talk and the fight
+walk_to 840 150 600              # round the chest (780 178)
+walk_to 840 205 300
+walk_to 780 205 200
+stick 0 127 8                    # facing north, at it
+wait 30
+press a                          # the Star Key
+wait 90
+press_until_control a 20000
+enter w_bero                     # las_25
+press_until_map a las_25 6000
+press_until_control a 20000
+walk_to w_bero 4000              # las_23
+press_until_map a las_23 6000
+press_until_control a 20000
+walk_to w_bero 4000              # las_21
+press_until_map a las_21 6000
+press_until_control a 20000
+walk_to w_bero 4000              # las_19
+press_until_map a las_19 6000
+press_until_control a 20000
+walk_to w_bero 4000              # las_09
+press_until_map a las_09 6000
+press_until_control a 20000
+where near
+save
+end

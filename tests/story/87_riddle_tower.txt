@@ -1,0 +1,246 @@
+#start map=las_10,s_bero story=388 party=1,2,3,4,5,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_STAR_KEY rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end story=389 map=las_10
+#env TTYD_GOD_POWER=3
+# Segment 87 on this game's maps: the riddle tower (las_10). Up the two spiral stairs, the first visit's scene, the
+# Star Key into the holder on the top floor (389): eight stands rise. Then six of the eight rooms, each with a chest
+# that opens from its south side: las_17 (four enemies, beaten in the order Goomba, Spiky Goomba, Koopa Troopa, the
+# last one), las_18 (Vivian hides Mario, the switch comes out), las_16 (Bobbery and the cracked wall), las_14
+# (Flurrie blows the cloud off), las_13 (the west red switch three times, the east one twice), las_11 (the stone block
+# on the floor by the west stand smashed) and las_12 (through the false wall). Six Palace Keys at the end.
+wait_seq 2 3000
+press_until_control a 20000
+# up both spiral stairs
+walk_to -44 -180 900
+walk_to -44 -240 900
+walk_to -93 -278 900
+walk_to -109 -350 900
+walk_to -93 -422 900
+walk_to -44 -454 900
+walk_to 44 -454 900
+walk_to 93 -422 900
+walk_to 109 -350 900
+walk_to 93 -278 900
+walk_to 44 -246 900
+walk_to 44 -180 900
+walk_to -44 -180 900
+walk_to -44 -240 900
+walk_to -93 -278 900
+walk_to -109 -350 900
+walk_to -93 -422 900
+walk_to -44 -454 900
+walk_to 44 -454 900
+walk_to 93 -422 900
+walk_to 109 -350 900
+walk_to 93 -278 900
+walk_to 44 -246 900
+walk_to 44 -180 900
+press_until_control a 20000
+walk_to -69 -280 300
+stick 0 127 6
+press a                          # the Star Key into its holder (389)
+wait 100
+press_until_control a 20000
+walk_to 52 -251 900
+walk_to 93 -278 900
+walk_to 109 -350 900
+walk_to 93 -422 900
+walk_to 44 -454 900
+walk_to -44 -454 900
+walk_to -93 -422 900
+walk_to -109 -350 900
+walk_to -93 -278 900
+walk_to -44 -240 900
+walk_to -44 -180 900
+# las_17: on Yoshi past the two by the door, the Goomba and the Spiky Goomba first; then the other two go home
+enter sw_bero_2
+press_until_map a las_17 6000
+press_until_control a 20000
+party 4
+wait 40
+press x
+wait 50
+stick -127 0 40
+stick -110 50 30
+stick -127 0 20
+walk_to -380 60 300
+press_until_control a 20000
+walk_to -458 -60 300
+press_until_control a 20000
+wait 400
+walk_to -400 120 300
+walk_to -240 125 300
+walk_to -180 90 300              # the Koopa Troopa, from the south
+press_until_control a 20000
+walk_to -110 -60 600             # the last one; the scene after it takes Mario off Yoshi
+press_until_control a 20000
+walk_to -465 0 900               # under the switch
+press a
+wait 60
+press_until_control a 20000
+walk_to -240 45 900
+walk_to -240 27 200
+stick 0 127 8                    # facing the chest, which opens from the south
+wait 20
+press a
+wait 90
+press_until_control a 20000
+enter e_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+# las_18: Vivian hides Mario, the switch comes out
+walk_to 0 -50 900
+enter se_bero_2
+press_until_map a las_18 6000
+press_until_control a 20000
+party 6
+wait 40
+walk_to 340 30 900
+hold x 200                       # into the shadow, until X is pressed again
+wait 60
+press x
+wait 90
+press_until_control a 6000
+walk_to 387 0 900
+press a
+wait 60
+press_until_control a 20000
+walk_to 240 45 900
+walk_to 240 27 200
+stick 0 127 8                    # facing the chest, which opens from the south
+wait 20
+press a
+wait 90
+press_until_control a 20000
+enter w_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+# las_16: Bobbery and the cracked wall
+walk_to 300 -350 900
+enter ne_bero_2
+press_until_map a las_16 6000
+press_until_control a 20000
+party 3
+wait 30
+walk_to 195 50 900
+stick 127 0 3
+press x
+wait 300
+press_until_control a 20000
+walk_to 390 0 900
+press a
+wait 60
+press_until_control a 20000
+walk_to 90 45 900
+walk_to 90 27 200
+stick 0 127 8                    # facing the chest, which opens from the south
+wait 20
+press a
+wait 90
+press_until_control a 20000
+enter w_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+# down to the ground floor
+walk_to 260 -350 900
+walk_to 44 -150 900
+walk_to -44 -175 900
+walk_to -44 -240 900
+walk_to 30 -246 900
+walk_to 93 -278 900
+walk_to 109 -350 900
+walk_to 93 -422 900
+walk_to 44 -454 900
+walk_to -44 -454 900
+walk_to -93 -422 900
+walk_to -109 -350 900
+walk_to -93 -278 900
+walk_to -44 -240 900
+walk_to -38 -172 900
+# las_14: Flurrie and the cloud
+enter se_bero_1
+press_until_map a las_14 6000
+press_until_control a 20000
+party 5
+wait 30
+walk_to 300 5 900
+stick 127 0 3
+hold x 300
+wait 30
+press_until_control a 20000
+walk_to 386 0 900
+press a
+wait 60
+press_until_control a 20000
+walk_to 240 45 900
+walk_to 240 27 200
+stick 0 127 8                    # facing the chest, which opens from the south
+wait 20
+press a
+wait 90
+press_until_control a 20000
+enter w_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+# las_13: the west switch three times, the east one twice
+walk_to 0 -50 900
+enter sw_bero_1
+press_until_map a las_13 6000
+press_until_control a 20000
+walk_to -390 0 900
+press a
+wait 60
+press a
+wait 60
+press a
+wait 60
+walk_to -90 0 900
+press a
+wait 60
+press a
+wait 60
+press_until_control a 20000
+walk_to -240 45 900
+walk_to -240 27 200
+stick 0 127 8                    # facing the chest, which opens from the south
+wait 20
+press a
+wait 90
+press_until_control a 20000
+enter e_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+# las_11: the stone block on the floor by the west stand
+walk_to -300 -350 900
+enter nw_bero_1
+press_until_map a las_11 6000
+press_until_control a 20000
+walk_to -350 120 900
+walk_to -345 75 300
+stick -127 0 3
+press b
+wait 100
+enter e_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+# las_12: through the false wall
+walk_to 0 -650 900
+enter ne_bero_1
+press_until_map a las_12 6000
+press_until_control a 20000
+walk_to 390 0 900
+press a
+wait 60
+press_until_control a 20000
+walk_to 90 45 900
+walk_to 90 27 200
+stick 0 127 8                    # facing the chest, which opens from the south
+wait 20
+press a
+wait 90
+press_until_control a 20000
+enter w_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+where
+save
+end

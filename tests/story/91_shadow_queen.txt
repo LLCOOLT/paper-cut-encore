@@ -1,0 +1,39 @@
+#start map=las_28 story=400 party=1,2,3,4,5,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_ULTRA_BOOTS,ITEM_ULTRA_HAMMER flags=@rogueport_open rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end
+#env TTYD_GOD_POWER=4 TTYD_PAD_UNPLUG=2@0,3@0,4@0
+# Segment 91 on this game's maps: from las_28 up the stairs to Bowser's platform (a scene at its far end) and on
+# into the long hall (las_30), the throne room (las_29), the Shadow Queen's offer (no), both forms, the ending. The remake has no save spot between the Queen and
+# the end: the epilogue, the credits, the save the game makes itself (404) and the title. 92 goes on from there.
+wait_seq 2 3000
+press_until_control a 3000
+# From segment 90's save Mario stands on the platform already; from #start he comes in by the door.
+unless mario y>122; walk_to 120 0 900                # before the stairs: up them, step by step
+unless mario y>122; stick 127 0 20 a
+unless mario y>122; stick 127 0 25
+unless mario y>122; wait 30
+unless mario y>122; stick 127 0 20 a
+unless mario y>122; stick 127 0 25
+unless mario y>122; wait 30
+unless mario y>122; stick 127 0 20 a
+unless mario y>122; stick 127 0 25
+unless mario y>122; wait 30
+unless mario y>122; stick 127 0 20 a
+unless mario y>122; stick 127 0 25
+unless mario y>122; wait 30
+unless mario y>122; stick 127 0 20 a
+unless mario y>122; stick 127 0 25
+unless mario y>122; wait 30
+unless mario y>122; stick 127 0 20 a
+unless mario y>122; stick 127 0 25
+unless mario y>122; wait 30
+stick 127 0 60                   # on over the platform: a scene, then on to las_30
+press_until_control a 3000
+walk_to e_bero 3000
+press_until_control a 6000
+where
+walk_to e_bero 6000
+where
+press_until_story a 403 200000   # the epilogue, on to the last evening at home
+press_until_seq a 1 60000        # the credits: the game saves by itself (404, which 92 needs) and goes to the title, where no story is loaded
+wait 300
+end

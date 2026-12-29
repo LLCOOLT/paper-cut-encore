@@ -1,0 +1,48 @@
+#start map=aji_17,w_bero story=376 party=3,1,2,4,5,6 level=22 hp=50 fp=45 coins=240 maxsp=800 sp=800 stars=255 items=ITEM_STRANGE_SACK,ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR,ITEM_CRYSTAL_STAR,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_LIFE_SHROOM,ITEM_LIFE_SHROOM,ITEM_JAMMIN_JELLY,ITEM_JAMMIN_JELLY,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_LIFE_SHROOM,ITEM_LIFE_SHROOM,ITEM_HONEY_SYRUP,ITEM_HONEY_SYRUP,ITEM_HONEY_SYRUP rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE,ITEM_DEFEND_PLUS,ITEM_HP_PLUS,ITEM_POWER_PLUS,ITEM_QUAKE_HAMMER,ITEM_POWER_SMASH,ITEM_DAMAGE_DODGE,ITEM_FP_PLUS
+#end story=378 map=tik_00
+#env TTYD_GOD_POWER=2 TTYD_AUTO_CHOICE=stg7_aji_ele_2_02:0
+# Segment 85a: the hideout explodes (376 -> 378). TEC's room west to the hall, the second elevator up to Sublevel 2, west
+# to the middle north door: aji_07, the teleporter. Its button on the back wall, then onto the pad: moo_04, the explosion
+# (377), and the sewers (tik_00), in the house with the teleporter. Out of the house: Frankly (378).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to w_bero 3000            # aji_01
+press_until_control b 9000
+unless map aji_01; walk_to w_bero 3000
+press_until_control b 9000
+unless map aji_01; walk_to w_bero 3000
+press_until_control b 9000
+press_until_map a aji_01 600
+press_until_control a 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+walk_to 1540 -30 3000
+press_until_control b 9000
+use BB_ElvPink3                  # to Sublevel 2
+wait 900
+press_until_control b 9000
+walk_to n_bero_2 3000            # aji_07
+press_until_control b 9000
+unless map aji_07; walk_to n_bero_2 3000
+press_until_control b 9000
+unless map aji_07; walk_to n_bero_2 3000
+press_until_control b 9000
+press_until_map a aji_07 600
+press_until_control a 9000
+walk_to -20 -100 900
+use Mobj_ButtonBaseA 900         # the teleporter starts
+press_until_control a 20000
+walk_to -100 -90 900             # onto the pad: moo_04
+press_until_story a 377 60000    # the explosion
+press_until_map a tik_00 60000
+press_until_control a 20000
+where near
+unless story >=378; walk_to -848 -240 900   # south, out of the house
+unless story >=378; walk_to -864 -140 900
+unless story >=378; stick 0 -127 30
+unless story >=378; press a
+press_until_story a 378 30000    # Frankly
+press_until_control a 20000
+where
+save
+end

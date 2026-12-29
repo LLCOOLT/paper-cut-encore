@@ -1,0 +1,1859 @@
+#start map=las_00,w_bero story=382 party=3,1,2,4,5,6 level=23 hp=50 fp=45 coins=240 maxsp=800 sp=800 stars=255 items=ITEM_STRANGE_SACK,ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR,ITEM_CRYSTAL_STAR,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_LIFE_SHROOM,ITEM_LIFE_SHROOM,ITEM_JAMMIN_JELLY,ITEM_JAMMIN_JELLY,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_LIFE_SHROOM,ITEM_LIFE_SHROOM,ITEM_HONEY_SYRUP,ITEM_HONEY_SYRUP,ITEM_HONEY_SYRUP rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE,ITEM_DEFEND_PLUS,ITEM_HP_PLUS,ITEM_POWER_PLUS,ITEM_QUAKE_HAMMER,ITEM_POWER_SMASH,ITEM_DAMAGE_DODGE,ITEM_FP_PLUS
+#end story=385 map=las_05
+#env TTYD_GOD_POWER=3
+# Segment 85c: the palace's first halls and Dark Bones (382 -> 385). las_00 and las_01 east; las_02 down its three
+# walkways; las_03 between the nine spike traps (each springs when Mario is within 105 of its middle); las_04 along the
+# walkway through the turning flames (a hit costs 1 HP); las_05: Dark Bones asleep at the east door: A wakes him, he runs in the
+# middle of a thousand Dry Bones; the fight starts at the touch (383). His key (384) opens the lock (385).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to e_bero 3000            # las_01
+press_until_control b 9000
+unless map las_01; walk_to e_bero 3000
+press_until_control b 9000
+unless map las_01; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a las_01 600
+press_until_control a 9000
+walk_to e_bero 3000            # las_02
+press_until_control b 9000
+unless map las_02; walk_to e_bero 3000
+press_until_control b 9000
+unless map las_02; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a las_02 600
+press_until_control a 9000
+walk_to 900 0 1500               # the top walkway east
+press_until_control b 9000
+walk_to 970 0 1500               # down the stairs
+press_until_control b 9000
+walk_to 1100 80 1500
+press_until_control b 9000
+walk_to 100 100 3000             # the middle walkway west
+press_until_control b 9000
+walk_to 60 100 3000
+press_until_control b 9000
+walk_to 10 190 1500              # down the west stairs
+press_until_control b 9000
+walk_to 1000 200 3000            # the bottom walkway east
+press_until_control b 9000
+walk_to e_bero 3000            # las_03
+press_until_control b 9000
+unless map las_03; walk_to e_bero 3000
+press_until_control b 9000
+unless map las_03; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a las_03 600
+press_until_control a 9000
+walk_to 88 0 900                 # between the traps
+walk_to 88 120 900
+walk_to 275 120 900
+walk_to 275 20 900
+walk_to 489 20 900
+walk_to 489 120 900
+walk_to 689 120 900
+walk_to 689 20 900
+walk_to 889 20 900
+walk_to 889 -120 900
+walk_to 1110 -120 900
+walk_to 1120 -40 900
+walk_to e_bero_1 3000            # las_04
+press_until_control b 9000
+unless map las_04; walk_to e_bero_1 3000
+press_until_control b 9000
+unless map las_04; walk_to e_bero_1 3000
+press_until_control b 9000
+press_until_map a las_04 600
+press_until_control a 9000
+# las_04, the turning flames. A hit burns 1 HP and puts Mario back to the start of the half he is in, so each half is a row
+# of tries that do nothing once he is past. West: three bars of 100 units, one after the other, along the edge away from
+# each, started as the bar has just passed; the double bar in the middle with two jumps.
+press_until_control b 9000
+if mario x<176; walk_to 120 34 900
+if mario x<176; walk_to 162 38 900
+if mario x>96;if mario x<176; stick 0 -60 8
+if mario x>142;if mario x<176; wait_hit fireber04 x >= 330
+if mario x>142;if mario x<176; wait_hit fireber04 x <= 150
+if mario x>142;if mario x<176; stick 125 -24 36
+if mario x>186;if mario x<370; stick 125 -24 14 a
+if mario x>186;if mario x<370; stick 125 -24 26
+where
+if mario x>296;if mario x<376; wait_hit fireber04 x >= 330
+if mario x>296;if mario x<376; wait_hit fireber04 x <= 295
+if mario x>296;if mario x<376; walk_to 362 -38 900
+if mario x>296;if mario x<376; stick 0 60 8
+where
+if mario x>342;if mario x<376; wait_hit fireber14 x >= 530
+if mario x>342;if mario x<376; wait_hit fireber14 x <= 350
+if mario x>342;if mario x<376; stick 125 24 36
+if mario x>386;if mario x<570; stick 125 24 14 a
+if mario x>386;if mario x<570; stick 125 24 26
+where
+if mario x>496;if mario x<576; wait_hit fireber14 x >= 530
+if mario x>496;if mario x<576; wait_hit fireber14 x <= 495
+if mario x>496;if mario x<576; walk_to 562 38 900
+if mario x>496;if mario x<576; stick 0 -60 8
+where
+if mario x>542;if mario x<576; wait_hit fireber24 x >= 730
+if mario x>542;if mario x<576; wait_hit fireber24 x <= 550
+if mario x>542;if mario x<576; stick 125 -24 36
+if mario x>586;if mario x<770; stick 125 -24 14 a
+if mario x>586;if mario x<770; stick 125 -24 26
+if mario x>670;if mario x<820; wait_hit fireber24 x >= 730
+if mario x>670;if mario x<820; wait_hit fireber24 x <= 695
+if mario x>670;if mario x<820; walk_to 785 0 900
+if mario x>670;if mario x<820; wait_hit fireber33 x >= 1040
+if mario x>670;if mario x<820; wait_hit fireber33 x <= 838
+if mario x>670;if mario x<820; stick 127 0 44
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 41
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 40
+if mario x>830;if mario x<1050; stick 127 0 10
+wait 60
+press_until_control b 9000
+if mario x>830;if mario x<1050; stick 127 0 60 a
+press_until_control b 9000
+where
+press_until_control b 9000
+if mario x<176; walk_to 120 34 900
+if mario x<176; walk_to 162 38 900
+if mario x>96;if mario x<176; stick 0 -60 8
+if mario x>142;if mario x<176; wait_hit fireber04 x >= 330
+if mario x>142;if mario x<176; wait_hit fireber04 x <= 150
+if mario x>142;if mario x<176; stick 125 -24 36
+if mario x>186;if mario x<370; stick 125 -24 14 a
+if mario x>186;if mario x<370; stick 125 -24 26
+where
+if mario x>296;if mario x<376; wait_hit fireber04 x >= 330
+if mario x>296;if mario x<376; wait_hit fireber04 x <= 295
+if mario x>296;if mario x<376; walk_to 362 -38 900
+if mario x>296;if mario x<376; stick 0 60 8
+where
+if mario x>342;if mario x<376; wait_hit fireber14 x >= 530
+if mario x>342;if mario x<376; wait_hit fireber14 x <= 350
+if mario x>342;if mario x<376; stick 125 24 36
+if mario x>386;if mario x<570; stick 125 24 14 a
+if mario x>386;if mario x<570; stick 125 24 26
+where
+if mario x>496;if mario x<576; wait_hit fireber14 x >= 530
+if mario x>496;if mario x<576; wait_hit fireber14 x <= 495
+if mario x>496;if mario x<576; walk_to 562 38 900
+if mario x>496;if mario x<576; stick 0 -60 8
+where
+if mario x>542;if mario x<576; wait_hit fireber24 x >= 730
+if mario x>542;if mario x<576; wait_hit fireber24 x <= 550
+if mario x>542;if mario x<576; stick 125 -24 36
+if mario x>586;if mario x<770; stick 125 -24 14 a
+if mario x>586;if mario x<770; stick 125 -24 26
+if mario x>670;if mario x<820; wait_hit fireber24 x >= 730
+if mario x>670;if mario x<820; wait_hit fireber24 x <= 695
+if mario x>670;if mario x<820; walk_to 785 0 900
+if mario x>670;if mario x<820; wait_hit fireber33 x >= 1040
+if mario x>670;if mario x<820; wait_hit fireber33 x <= 838
+if mario x>670;if mario x<820; stick 127 0 44
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 41
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 40
+if mario x>830;if mario x<1050; stick 127 0 10
+wait 60
+press_until_control b 9000
+if mario x>830;if mario x<1050; stick 127 0 60 a
+press_until_control b 9000
+where
+press_until_control b 9000
+if mario x<176; walk_to 120 34 900
+if mario x<176; walk_to 162 38 900
+if mario x>96;if mario x<176; stick 0 -60 8
+if mario x>142;if mario x<176; wait_hit fireber04 x >= 330
+if mario x>142;if mario x<176; wait_hit fireber04 x <= 150
+if mario x>142;if mario x<176; stick 125 -24 36
+if mario x>186;if mario x<370; stick 125 -24 14 a
+if mario x>186;if mario x<370; stick 125 -24 26
+where
+if mario x>296;if mario x<376; wait_hit fireber04 x >= 330
+if mario x>296;if mario x<376; wait_hit fireber04 x <= 295
+if mario x>296;if mario x<376; walk_to 362 -38 900
+if mario x>296;if mario x<376; stick 0 60 8
+where
+if mario x>342;if mario x<376; wait_hit fireber14 x >= 530
+if mario x>342;if mario x<376; wait_hit fireber14 x <= 350
+if mario x>342;if mario x<376; stick 125 24 36
+if mario x>386;if mario x<570; stick 125 24 14 a
+if mario x>386;if mario x<570; stick 125 24 26
+where
+if mario x>496;if mario x<576; wait_hit fireber14 x >= 530
+if mario x>496;if mario x<576; wait_hit fireber14 x <= 495
+if mario x>496;if mario x<576; walk_to 562 38 900
+if mario x>496;if mario x<576; stick 0 -60 8
+where
+if mario x>542;if mario x<576; wait_hit fireber24 x >= 730
+if mario x>542;if mario x<576; wait_hit fireber24 x <= 550
+if mario x>542;if mario x<576; stick 125 -24 36
+if mario x>586;if mario x<770; stick 125 -24 14 a
+if mario x>586;if mario x<770; stick 125 -24 26
+if mario x>670;if mario x<820; wait_hit fireber24 x >= 730
+if mario x>670;if mario x<820; wait_hit fireber24 x <= 695
+if mario x>670;if mario x<820; walk_to 785 0 900
+if mario x>670;if mario x<820; wait_hit fireber33 x >= 1040
+if mario x>670;if mario x<820; wait_hit fireber33 x <= 838
+if mario x>670;if mario x<820; stick 127 0 44
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 41
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 40
+if mario x>830;if mario x<1050; stick 127 0 10
+wait 60
+press_until_control b 9000
+if mario x>830;if mario x<1050; stick 127 0 60 a
+press_until_control b 9000
+where
+press_until_control b 9000
+if mario x<176; walk_to 120 34 900
+if mario x<176; walk_to 162 38 900
+if mario x>96;if mario x<176; stick 0 -60 8
+if mario x>142;if mario x<176; wait_hit fireber04 x >= 330
+if mario x>142;if mario x<176; wait_hit fireber04 x <= 150
+if mario x>142;if mario x<176; stick 125 -24 36
+if mario x>186;if mario x<370; stick 125 -24 14 a
+if mario x>186;if mario x<370; stick 125 -24 26
+where
+if mario x>296;if mario x<376; wait_hit fireber04 x >= 330
+if mario x>296;if mario x<376; wait_hit fireber04 x <= 295
+if mario x>296;if mario x<376; walk_to 362 -38 900
+if mario x>296;if mario x<376; stick 0 60 8
+where
+if mario x>342;if mario x<376; wait_hit fireber14 x >= 530
+if mario x>342;if mario x<376; wait_hit fireber14 x <= 350
+if mario x>342;if mario x<376; stick 125 24 36
+if mario x>386;if mario x<570; stick 125 24 14 a
+if mario x>386;if mario x<570; stick 125 24 26
+where
+if mario x>496;if mario x<576; wait_hit fireber14 x >= 530
+if mario x>496;if mario x<576; wait_hit fireber14 x <= 495
+if mario x>496;if mario x<576; walk_to 562 38 900
+if mario x>496;if mario x<576; stick 0 -60 8
+where
+if mario x>542;if mario x<576; wait_hit fireber24 x >= 730
+if mario x>542;if mario x<576; wait_hit fireber24 x <= 550
+if mario x>542;if mario x<576; stick 125 -24 36
+if mario x>586;if mario x<770; stick 125 -24 14 a
+if mario x>586;if mario x<770; stick 125 -24 26
+if mario x>670;if mario x<820; wait_hit fireber24 x >= 730
+if mario x>670;if mario x<820; wait_hit fireber24 x <= 695
+if mario x>670;if mario x<820; walk_to 785 0 900
+if mario x>670;if mario x<820; wait_hit fireber33 x >= 1040
+if mario x>670;if mario x<820; wait_hit fireber33 x <= 838
+if mario x>670;if mario x<820; stick 127 0 44
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 41
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 40
+if mario x>830;if mario x<1050; stick 127 0 10
+wait 60
+press_until_control b 9000
+if mario x>830;if mario x<1050; stick 127 0 60 a
+press_until_control b 9000
+where
+press_until_control b 9000
+if mario x<176; walk_to 120 34 900
+if mario x<176; walk_to 162 38 900
+if mario x>96;if mario x<176; stick 0 -60 8
+if mario x>142;if mario x<176; wait_hit fireber04 x >= 330
+if mario x>142;if mario x<176; wait_hit fireber04 x <= 150
+if mario x>142;if mario x<176; stick 125 -24 36
+if mario x>186;if mario x<370; stick 125 -24 14 a
+if mario x>186;if mario x<370; stick 125 -24 26
+where
+if mario x>296;if mario x<376; wait_hit fireber04 x >= 330
+if mario x>296;if mario x<376; wait_hit fireber04 x <= 295
+if mario x>296;if mario x<376; walk_to 362 -38 900
+if mario x>296;if mario x<376; stick 0 60 8
+where
+if mario x>342;if mario x<376; wait_hit fireber14 x >= 530
+if mario x>342;if mario x<376; wait_hit fireber14 x <= 350
+if mario x>342;if mario x<376; stick 125 24 36
+if mario x>386;if mario x<570; stick 125 24 14 a
+if mario x>386;if mario x<570; stick 125 24 26
+where
+if mario x>496;if mario x<576; wait_hit fireber14 x >= 530
+if mario x>496;if mario x<576; wait_hit fireber14 x <= 495
+if mario x>496;if mario x<576; walk_to 562 38 900
+if mario x>496;if mario x<576; stick 0 -60 8
+where
+if mario x>542;if mario x<576; wait_hit fireber24 x >= 730
+if mario x>542;if mario x<576; wait_hit fireber24 x <= 550
+if mario x>542;if mario x<576; stick 125 -24 36
+if mario x>586;if mario x<770; stick 125 -24 14 a
+if mario x>586;if mario x<770; stick 125 -24 26
+if mario x>670;if mario x<820; wait_hit fireber24 x >= 730
+if mario x>670;if mario x<820; wait_hit fireber24 x <= 695
+if mario x>670;if mario x<820; walk_to 785 0 900
+if mario x>670;if mario x<820; wait_hit fireber33 x >= 1040
+if mario x>670;if mario x<820; wait_hit fireber33 x <= 838
+if mario x>670;if mario x<820; stick 127 0 44
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 41
+if mario x>830;if mario x<1050; stick 127 0 14 a
+if mario x>830;if mario x<1050; stick 127 0 40
+if mario x>830;if mario x<1050; stick 127 0 10
+wait 60
+press_until_control b 9000
+if mario x>830;if mario x<1050; stick 127 0 60 a
+press_until_control b 9000
+where
+# East: three bars come west one after the other, two low ones (jumped) and a high one (under it with Vivian's Veil).
+if mario x>1050;if mario x<1150; swap_to 6 600
+if mario x>1050;if mario x<1150; wait_hit fireber62 x >= 1735
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1530;if mario x<1640; wait 16
+if mario x>1530;if mario x<1640; press x
+if mario x>1530;if mario x<1640; wait_hit fireber62 x >= 1725
+if mario x>1530;if mario x<1640; wait_hit fireber62 x <= 1525
+if mario x>1530;if mario x<1640; press b
+if mario x>1530;if mario x<1640; wait 40
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1700; stick 127 0 90
+press_until_control b 9000
+where
+if mario x>1050;if mario x<1150; swap_to 6 600
+if mario x>1050;if mario x<1150; wait_hit fireber62 x >= 1735
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 16
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press x
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 100
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; press b
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; wait 40
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d<=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1050;if mario x<1545;if hit fireber62 d>=160; stick 127 0 3
+if mario x>1530;if mario x<1640; wait 16
+if mario x>1530;if mario x<1640; press x
+if mario x>1530;if mario x<1640; wait_hit fireber62 x >= 1725
+if mario x>1530;if mario x<1640; wait_hit fireber62 x <= 1525
+if mario x>1530;if mario x<1640; press b
+if mario x>1530;if mario x<1640; wait 40
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1530;if mario x<1745;if hit fireber52 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745;if hit fireber72 d<=48; stick 127 0 14 a
+if mario x>1530;if mario x<1745; stick 127 0 3
+if mario x>1700; stick 127 0 90
+press_until_control b 9000
+where
+swap_to 3 600
+walk_to e_bero 3000            # las_05
+press_until_control b 9000
+unless map las_05; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a las_05 600
+press_until_control a 9000
+walk_to 1065 0 1500              # Dark Bones, by the east door
+press_until_control b 9000
+walk_to 1065 0 1500
+swap_to 6 600
+talk 黒カロン 900
+press_until_control a 20000
+# the thousand: with the hammer north into the line he runs along as he comes by: the touch starts the fight. (In the open he
+# runs away from Mario, and standing still buries him.) Missed: into Vivian's Veil on that line, he does not see Mario in it,
+# and out of it as he stands over them.
+stick 0 127 14
+press b
+wait 18
+stick 0 127 14
+press b
+wait 18
+stick 0 127 14
+press b
+wait 18
+stick 0 127 44
+wait 60
+press_until_control b 20000
+where
+unless story >=383; press x
+unless story >=383; wait 40
+unless story >=383; wait_hit 黒カロン d <= 14
+unless story >=383; press b
+wait 60
+press_until_story b 383 30000
+press_until_control a 20000
+unless story >=384; walk_to item key 1200 # the Palace Key
+press_until_story a 384 20000
+press_until_control a 20000
+use lock                         # the east door
+press_until_story a 385 30000
+press_until_control a 20000
+where
+save
+end

@@ -1,0 +1,299 @@
+# UNPROVEN
+#start map=gor_04,s_bero story=346 party=5,1,2,3,4,6 level=20 hp=40 fp=35 coins=200 maxsp=600 stars=127 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR flags=GSWF_GOR_01_NANCY_CONTACT,GSWF_GOR_01_CONTACT_THANKYOU,GSWF_GOR_03_URAGUCHI,GSWF_GOR_01_NANCY_CONTACT_INIT,GSWF_TIK_04_SWITCH,GSWF_TIK_04_KEY,GSWF_TIK_01_GUIDE,GSWF_TIK_03_GUIDE,GSWF_TIK_15_GUIDE,GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_15_BLOCK00,GSWF_TIK_15_BLOCK01
+#end story=350 map=tik_07
+#env TTYD_GOD_POWER=2 TTYD_AUTO_CHOICE=lecture_u_hammer_09:0
+# Full run, segment 77e: the Garnet Star to the Thousand-Year Door, Frankly and the Ultra Hammer (346 -> 350). From the
+# station (gor_04) by gor_03 and the plaza (gor_01) to the west side (gor_02), Frankly's pipe and the sewers (tik_01,
+# tik_15, tik_04) as in 49c, Plane Mode to the west ledge and tik_05: the pedestal, the Garnet Star (347), Frankly's
+# (gor_02, 348). Out of his house, three minutes of play time (180000 ms), back in: his reading (350). The plaza: the
+# Ultra Hammer's chest stands on a stage (345 110 -580); the head against it from below (a Spring Jump at 337 -570)
+# brings it down to (275, -465): A opens it, its lesson. gor_03: the grate in the gutter in Paper Mode, down to tik_07's
+# east walkway; Yoshi flutters over the gap to the west one, where 78 starts (the story stays 350).
+# The flags of #start are what earlier segments leave: the contact lens (39b), the paper stairs (04), tik_15's lesson (03).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to -200 5 900
+enter s_bero 1500                # gor_03
+press_until_control a 20000
+enter e_bero 2400                # the plaza (gor_01)
+press_until_control a 20000
+walk_to -540 -425 900
+walk_to -300 -425 900
+enter e_bero 2400                # gor_02
+press_until_control a 20000
+where
+enter dokan 3000                 # down the pipe: tik_01
+press_until_control a 3000
+walk_to 494 100 900
+press_until_control a 9000
+walk_to 494 100 900
+walk_to 430 30 600
+wait_hit Mobj_StepBasementB x <= 300   # (its next arrival, not one that is leaving)
+wait_hit Mobj_StepBasementB x >= 349   # the moving floor at its east end
+walk_to 350 30 90
+wait_hit Mobj_StepBasementB x <= 262   # ridden west
+walk_to 200 25 300
+stick -127 0 40                  # west, round the fence's end
+stick 0 127 20
+enter dokan_1 1800               # tik_15
+press_until_control a 3000
+walk_to 156 146 900
+press_until_control a 9000
+walk_to 35 140 900
+press_until_control a 9000
+where
+walk_to 75 145 900
+walk_to 75 110 300               # the big blocks before the pipe, if no hammer has broken them yet
+hold left 4
+wait 10
+press b
+wait 60
+press_until_control a 9000
+walk_to 75 110 300               # the big blocks before the pipe, if no hammer has broken them yet
+hold left 4
+wait 10
+press b
+wait 60
+press_until_control a 9000
+walk_to 75 110 300               # the big blocks before the pipe, if no hammer has broken them yet
+hold left 4
+wait 10
+press b
+wait 60
+press_until_control a 9000
+enter dokan_1 1800               # tik_04
+press_until_control a 20000
+where
+walk_to 145 130 900
+unless gswf GSWF_TIK_04_SWITCH; walk_to mobj_switch00 stop 900
+unless gswf GSWF_TIK_04_SWITCH; press_until_control b 9000
+unless gswf GSWF_TIK_04_SWITCH; walk_to mobj_switch00 stop 900
+unless gswf GSWF_TIK_04_SWITCH; hold a 8   # the paper stairs, if they do not hang down yet
+wait 200
+press_until_control b 6000
+walk_to 885 200 900              # east
+walk_to 885 155 300              # the foot of the paper stairs
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+walk_to 645 70 300               # the top
+walk_to 593 62 300
+walk_to 585 130 300
+walk_to 420 130 300              # the plane panel
+wait 20
+press y                          # Plane Mode
+wait 60
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+wait 90
+where
+walk_to w_bero 900               # tik_05
+press_until_map a tik_05 6000
+press_until_control a 20000
+walk_to -545 -225 1800           # south of the pedestal (-545 -280, 16 high)
+stick 0 127 16 a                 # up onto it: the Garnet Star (347), then Frankly's (348)
+wait 30
+press_until_story a 347 30000
+press_until_map a gor_02 9000
+press_until_story a 348 30000
+press_until_control a 20000
+where
+walk_to gor_02_HouseKURF stop 900
+hold down 8
+press a
+wait 90
+press_until_control a 20000
+where
+wait 11000                       # three minutes of play time
+walk_to gor_02_HouseKURF stop 900
+hold up 8
+press a
+wait 90
+press_until_control a 20000
+where
+talk フランクリ 900                   # his reading (350)
+press_until_story a 350 30000
+press_until_control a 20000
+where
+walk_to gor_02_HouseKURF stop 900
+hold down 8
+press a
+wait 90
+press_until_control a 20000
+walk_to w_bero 1800              # the plaza (gor_01)
+press_until_map a gor_01 6000
+press_until_control a 20000
+walk_to 337 -570 1500            # under the chest's stage
+wait 20
+where
+hold a 40                        # the Spring Jump: a jump with A held through the landing, the stick turned, A let go
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+stick 0 127 3 a
+stick 90 90 3 a
+stick 127 0 3 a
+stick 90 -90 3 a
+stick 0 -127 3 a
+stick -90 -90 3 a
+stick -127 0 3 a
+stick -90 90 3 a
+wait 120
+where mobjs
+walk_to 300 -400 600
+walk_to 275 -405 900             # south of the chest (275 -455)
+stick 0 127 6
+press a
+press_until_control a 20000      # its lesson: B held, the stick round, B let go
+where
+hold b 20
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 0 0 2 b
+wait 150
+press_until_control a 20000
+where
+walk_to -300 -425 900            # round by the south
+walk_to -540 -425 900
+walk_to -555 -495 900
+walk_to w_bero 1800              # gor_03
+press_until_map a gor_03 6000
+press_until_control a 20000
+where
+walk_to -525 -25 900             # onto the grate in the gutter
+where
+hold r 40                        # paper: down through it to tik_07's east walkway
+hold r 60
+press_until_map a tik_07 6000
+press_until_control a 20000
+where
+swap_to 4                        # Yoshi: the flutter over the gap (x 37..-57)
+wait 30
+walk_to -52 0 900                # its west end; the west walkway begins at x ~-157
+press x
+wait 60
+stick -127 0 10
+wait 6
+stick -127 0 66 a
+wait 30
+where
+press b
+wait 60
+walk_to -300 -120 900            # along the west walkway, by its north door
+where
+where
+save
+end

@@ -1,0 +1,11 @@
+#start map=gor_00 story=404 party=1,2,3,4,5,6 level=27 hp=50 fp=45 coins=200 items=ITEM_ULTRA_BOOTS,ITEM_ULTRA_HAMMER
+#end story=405 map=gor_00
+#env TTYD_GOD_POWER=2
+# Segment 92 on this game's maps: the file saved after the credits (404), begun from the title: Mario is back in
+# Rogueport by ship (405) and can go on playing; saved there.
+wait_seq 2 3000
+press_until_story a 405 30000
+press_until_control a 20000
+where
+save
+end

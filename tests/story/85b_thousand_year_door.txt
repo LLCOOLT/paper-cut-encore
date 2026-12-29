@@ -1,0 +1,207 @@
+#start map=tik_00,w_bero story=378 party=3,1,2,4,5,6 level=22 hp=50 fp=45 coins=240 maxsp=800 sp=800 stars=255 items=ITEM_STRANGE_SACK,ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR,ITEM_CRYSTAL_STAR,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_LIFE_SHROOM,ITEM_LIFE_SHROOM,ITEM_JAMMIN_JELLY,ITEM_JAMMIN_JELLY,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_ULTRA_SHROOM,ITEM_LIFE_SHROOM,ITEM_LIFE_SHROOM,ITEM_HONEY_SYRUP,ITEM_HONEY_SYRUP,ITEM_HONEY_SYRUP rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE,ITEM_DEFEND_PLUS,ITEM_HP_PLUS,ITEM_POWER_PLUS,ITEM_QUAKE_HAMMER,ITEM_POWER_SMASH,ITEM_DAMAGE_DODGE,ITEM_FP_PLUS flags=GSWF_TIK_07_BLOCK1,GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_15_CLOUD,GSWF_TIK_04_SWITCH
+#end story=382 map=las_00
+#env TTYD_GOD_POWER=2
+# Segment 85b: the Thousand-Year Door (378 -> 382). The sewers' town (tik_00) east: a tube rolls under the pillar by the
+# east exit. tik_01 by the pit, the north walkway and the moving platform to the pipe down (tik_15), along the high walkway to
+# the pipe to tik_04, up the paper stairs and by the plane panel to the west ledge. tik_05: the Door (379), the pedestal and
+# the seven stars (380), north through the Door: the chapter card and the palace (las_00, 382; 381 is never set).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to -410 85 900
+walk_to -350 45 900
+walk_to -323 0 900               # west of the pillar
+hold r 20
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 65
+stick 127 0 90                   # under the pillar
+press b                          # out of the tube
+wait 40
+where
+walk_to e_bero 3000            # tik_01
+press_until_control b 9000
+unless map tik_01; walk_to e_bero 3000
+press_until_control b 9000
+unless map tik_01; walk_to e_bero 3000
+press_until_control b 9000
+press_until_map a tik_01 600
+press_until_control a 9000
+walk_to 45 180 900
+walk_to 400 125 900              # down into the pit
+walk_to 420 125 900              # up its east ramp
+walk_to 460 125 900
+walk_to 610 105 900              # the gap in the railing
+walk_to 610 35 900
+walk_to 415 25 900               # west along the north walkway to its end
+wait_hit Mobj_StepBasementB x <= 300   # (its next arrival, not one that is leaving)
+wait_hit Mobj_StepBasementB x >= 349
+walk_to 355 25 60                # onto the moving platform
+wait_hit Mobj_StepBasementB x <= 262
+enter dokan_1 3000               # tik_15
+press_until_control a 20000
+walk_to 405 20 900
+walk_to 705 20 900
+walk_to 705 170 900
+walk_to 35 155 900
+press_until_control b 9000
+walk_to 35 145 900
+stick 0 127 10                   # two big blocks stand before the pipe, if no hammer has broken them yet
+wait 10
+press b
+wait 90
+press_until_control b 9000
+walk_to -15 145 900
+stick 0 127 10
+wait 10
+press b
+wait 90
+press_until_control b 9000
+walk_to 75 145 900
+walk_to 75 110 300               # from its east side, if a message stopped the first blow
+hold left 4
+wait 10
+press b
+wait 60
+press_until_control b 9000
+walk_to 75 110 300               # from its east side, if a message stopped the first blow
+hold left 4
+wait 10
+press b
+wait 60
+press_until_control b 9000
+walk_to 10 80 900
+enter dokan_1 3000               # tik_04
+press_until_control a 20000
+walk_to 145 130 900
+unless gswf GSWF_TIK_04_SWITCH; walk_to mobj_switch00 stop 900
+unless gswf GSWF_TIK_04_SWITCH; press_until_control b 9000
+unless gswf GSWF_TIK_04_SWITCH; walk_to mobj_switch00 stop 900
+unless gswf GSWF_TIK_04_SWITCH; hold a 8   # the paper stairs
+wait 200
+press_until_control b 6000
+walk_to 885 200 900              # the foot of the paper stairs
+walk_to 885 160 900
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+if mario y<210; stick -100 20 16 a
+if mario y<210; stick -100 20 6
+if mario y<210; wait 30
+walk_to 650 60 900               # the top
+walk_to 593 60 900
+walk_to 585 130 900
+walk_to 420 130 900              # the plane panel
+wait 20
+press y                          # the glide to the west ledge
+wait 60
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 120
+where
+walk_to w_bero 900               # tik_05
+press_until_map a tik_05 6000
+press_until_story a 379 30000
+press_until_control a 20000
+walk_to BB_EvtHakaseTalk stop 1800
+press_until_control a 20000
+unless story >=380; walk_to -545 -230 900
+unless story >=380; stick 0 127 6
+press_until_story a 380 60000    # the seven stars
+press_until_control a 20000
+walk_to -545 -600 1500           # north into the Door
+stick 0 127 120
+press_until_map a las_00 60000
+press_until_story a 382 30000
+press_until_control a 20000
+where
+save
+end

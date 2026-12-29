@@ -1,0 +1,100 @@
+#start map=las_20,e_bero story=394 party=2,1,3,4,5,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end story=395 map=las_20
+#env TTYD_GOD_POWER=3
+# Segment 89f on this game's maps: las_20's star puzzle, in from las_22. Up the stairs west to the shelf, then the back row:
+# its steps lie under a ceiling too low to jump on foot, so Tube Mode and a hop for each step. On the back ledge seven
+# red switches hang (z -217): the ones at 315, 146, 59 and -110 are hit once each from below; the stars run (395).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 1033 -100 300
+jump_to 1003 -100
+jump_to 978 -100
+jump_to 953 -100
+jump_to 928 -100
+jump_to 903 -100
+jump_to 878 -100
+jump_to 850 -100
+jump_to 830 -100
+walk_to 820 -180 300
+walk_to 740 -180 300
+hold r 20
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 65
+jump_to 660 -175                 # a hop for each step
+wait 10
+jump_to 630 -175
+wait 10
+jump_to 600 -175
+wait 10
+jump_to 570 -175
+jump_to 540 -175
+press b                          # out of the tube
+wait 60
+walk_to 315 -212 1500
+walk_to 315 -217 60
+press a
+wait 60
+walk_to 146 -212 1500
+walk_to 146 -217 60
+press a
+wait 60
+walk_to 59 -212 1500
+walk_to 59 -217 60
+press a
+wait 60
+walk_to -110 -212 1500
+walk_to -110 -217 60
+press a
+wait 60
+press_until_story a 395 3000
+press_until_control a 20000
+where
+save
+end

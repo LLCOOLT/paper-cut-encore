@@ -1,0 +1,2 @@
+# The GameCube game's names in core's scripts, and what stands in their place on this game's maps:
+# "MAP NAME = OTHER" or "MAP NAME = X Y Z" (GameCube units, ten to one of ours).

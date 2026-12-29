@@ -1,0 +1,77 @@
+#start map=hom_00,n_bero_2 story=325 party=6,1,2,3,4,5 level=20 hp=35 fp=30 coins=200 maxsp=600 stars=63 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR
+#end story=331 map=rsh_05
+#env TTYD_GOD_POWER=2
+# Full run, segment 77a: from the drawbridge (hom_00, 325) to the Smorgs leaving the baggage car (331). Down the steps
+# east of the station (x 670..760), south, and west along the platform to the train's door: A, the porter's question
+# (yes), the boarding scene (326). Mario's cabin (rsh_02, 5): the bed (A facing west), the end of day 2 (327), day 3
+# (328). East to the engine (rsh_00): the engineer, the Smorgs at the window (329). West through every car to the
+# baggage car (rsh_05, 330): the swarm holds the waitress (-190 0 100) and the conductor (-355 0 120). Flurrie's gust,
+# blown west from 45 east of each, frees both (331).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 720 -300 900
+walk_to 720 -120 400             # down the steps
+walk_to 740 -30 400
+walk_to 600 -20 400              # up the platform's steps
+walk_to 30 -40 1500
+stick 0 127 20
+press a                          # the train's door: the porter, aboard (326)
+press_until_map a rsh_02 20000
+press_until_story a 326 30000
+press_until_control a 20000
+where
+walk_to 100 -100 200             # the bed, from its east side: day 3 (328)
+walk_to 90 -100 100
+stick -100 0 4
+press a
+press_until_story a 327 20000
+press_until_story a 328 20000
+press_until_control a 20000
+where
+walk_to 130 -20 400              # out of cabin 5
+stick 0 -127 20
+press a
+wait 90
+press_until_control a 3000
+enter e_bero 2400
+press_until_control a 20000
+enter e_bero 2400
+press_until_control a 20000
+where
+talk 運転手 900                     # the engineer, the Smorgs at the window (329)
+press_until_story a 329 20000
+press_until_control a 20000
+where
+enter w_bero 2400
+press_until_control a 20000
+enter w_bero 2400
+press_until_control a 20000
+enter w_bero 2400
+press_until_control a 20000
+enter w_bero 2400
+press_until_control a 20000
+enter w_bero 2400
+press_until_control a 20000
+press_until_story a 330 20000     # the baggage car: the swarm (330)
+press_until_control a 20000
+where
+party 5                          # Flurrie
+walk_to -145 100 600             # the waitress
+stick -127 0 4
+hold x 240
+wait 20
+hold x 240
+wait 60
+press_until_control b 3000
+where npcs
+walk_to -200 120 400             # the conductor
+walk_to -310 120 600
+press_until_control a 3000
+stick -127 0 4
+hold x 240
+wait 60
+press_until_story b 331 20000
+press_until_control b 6000
+where
+save
+end

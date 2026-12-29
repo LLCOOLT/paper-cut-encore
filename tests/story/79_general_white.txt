@@ -1,0 +1,186 @@
+#start map=bom_02 story=354 party=3,1,2,4,5,6 level=21 hp=40 fp=35 coins=200 maxsp=700 stars=127 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR flags=@rogueport_open,GSWF_TIK_07_BLOCK1,GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_15_CLOUD,GSWF_MRI_STG2_03,GSWF_MRI_STG2CLEAR_TIK gsw=GSW_TIK_22_DOKAN_OPEN:255
+#end story=354 map=bom_02
+#env TTYD_GOD_POWER=2
+# Segment 79 on this game's maps: the hunt for General White (354). The remake's chain has all five stops (the
+# GameCube game's talk flags GSWF_BOM_*_WHITE_TALK): Petalburg, Keelhaul Key, Glitzville, the Great Tree,
+# Twilight Town. Back through Fahr Outpost's maps to the sewers and by Rogueport to the pipe room (tik_22),
+# whose numbered pipes lead to every chapter's land.
+wait_seq 2 3000
+press_until_control a 3000
+walk_to w_bero 3000              # bom_01
+press_until_control a 6000
+walk_to w_bero 3000              # bom_04
+press_until_control a 6000
+walk_to w_bero4 3000             # bom_03
+press_until_control a 9000
+walk_to w_bero 3000              # bom_00
+press_until_control a 9000
+enter dokan 3000                 # up the pipe: tik_07
+press_until_control a 3000
+enter dokan_4 2400               # Rogueport (gor_03)
+press_until_control a 9000
+walk_to e_bero 2400              # gor_01
+press_until_control a 9000
+walk_to e_bero 3000              # gor_02
+press_until_control a 9000
+walk_to 250 300 900
+press_until_control a 6000
+walk_to 335 385 900
+press_until_control a 6000
+jump_to 335 329
+wait 20
+press a                          # down the pipe: tik_01
+press_until_map a tik_01 900
+press_until_control a 3000
+walk_to 76 125 600
+walk_to 406 125 900
+walk_to 466 125 300
+walk_to 616 105 600
+walk_to 616 35 300
+walk_to 421 25 600
+wait_hit Mobj_StepBasementB x <= 300   # (its next arrival, not one that is leaving)
+wait_hit Mobj_StepBasementB x >= 349
+walk_to 361 25 60
+wait_hit Mobj_StepBasementB x <= 265
+walk_to 180 25 300
+jump_to 126 25
+wait 20
+press a                          # tik_15
+press_until_map a tik_15 900
+press_until_control a 3000
+walk_to 405 20 900
+walk_to 705 20 900
+walk_to 705 170 600              # down the ramp at its east end
+walk_to 35 160 900
+walk_to -40 140 900
+# The first time through, paper hides that door: Flurrie blows it off.
+unless gswf GSWF_TIK_15_CLOUD; swap_to 5
+unless gswf GSWF_TIK_15_CLOUD; walk_to -20 135 300
+unless gswf GSWF_TIK_15_CLOUD; walk_to -40 133 300
+unless gswf GSWF_TIK_15_CLOUD; hold left 4
+unless gswf GSWF_TIK_15_CLOUD; wait 60
+unless gswf GSWF_TIK_15_CLOUD; hold x 240
+unless gswf GSWF_TIK_15_CLOUD; wait 200
+press_until_control a 6000
+enter w_bero_2 900               # the door to the pipe room
+press_until_control a 3000
+enter dokan_1 1800               # pipe 1: Petalburg
+press_until_control a 3000
+walk_to w_bero 3000              # nok_00
+press_until_control a 3000
+talk ノコノコA 2400                  # "... a deserted isle to the south"
+press_until_control a 3000
+walk_to e_bero 3000              # back to nok_01
+press_until_control a 3000
+enter dokan_1 1800
+press_until_control a 3000
+enter dokan_5 1800               # pipe 5: Keelhaul Key
+press_until_control a 3000
+talk ガラの悪い水夫 2400                    # "... a city what floats in the sky"
+press_until_control a 3000
+enter dokan_1 1800
+press_until_control a 3000
+enter dokan_3 1800               # pipe 3: Glitzville
+press_until_control a 3000
+walk_to 450 -100 900
+walk_to 450 -340 900             # south-west of the juice bar's door
+stick 127 0 90                   # east, to the door
+press a                          # in
+wait 120
+press_until_control a 1500
+talk 酒場店主                     # "... some huge tree"
+press_until_control a 3000
+walk_to 600 -362 600             # back to the door
+stick 0 -127 30                  # (the camera looks east in there)
+press a                          # out of the bar
+wait 90
+stick 0 -127 30
+press_until_control a 900
+walk_to 450 -340 900
+walk_to 500 -200 900
+walk_to 500 0 900
+walk_to 650 60 900
+enter dokan_1 1800
+press_until_control a 3000
+enter dokan_2 1800               # pipe 2: Boggly Woods
+press_until_control a 3000
+walk_to 1100 420 900             # round the front of the tree's root ridge
+walk_to 950 450 900
+walk_to 800 420 900
+walk_to 700 300 900
+walk_to 750 0 900
+walk_to ne_bero 900              # into the Great Tree
+press_until_control a 3000
+walk_to 55 0 900                 # a step short of the first Puni
+wait 30
+press a                          # (the first try is a jump)
+wait 90
+walk_to 66 0 900
+wait 30
+press a                          # "... somewhere dark"
+wait 80
+press_until_control a 3000
+walk_to w_bero 900
+press_until_control a 3000
+walk_to 750 0 900                # back round the ridge to the pipe
+walk_to 700 300 900
+walk_to 800 420 900
+walk_to 950 450 900
+walk_to 1100 420 900
+enter dokan_1 2400
+press_until_control a 3000
+enter dokan_4 1800               # pipe 4: Twilight Town
+press_until_control a 3000
+talk 村人Ｈ 2400                    # "... mumbling about a cannon"
+wait 40
+press_until_control a 3000
+enter dokan_1 1800
+press_until_control a 3000
+# Pipe 7 opens only after chapter 7: back by the big pipe to the plaza, the sewers' west room and the outpost's maps.
+# The first time there is a switch in its place: jumped on, a scene shows the pipe rise on the plaza and comes back.
+unless gswf GSWF_TIK_22_SWITCH; enter dokan_l 1800
+wait 60
+wait_map tik_22 3000
+press_until_control b 6000
+enter dokan_l 1800               # Rogueport's plaza (gor_01)
+press_until_control b 6000       # (no A up there: it leads down again)
+stick -127 0 40
+wait 30
+walk_to -300 -425 900            # round by the south (as 77e)
+walk_to -540 -425 900
+walk_to -555 -495 900
+walk_to w_bero 1800              # gor_03
+press_until_map a gor_03 6000
+press_until_control a 6000
+walk_to -525 -25 900             # as 77e: onto the grate in the gutter, through it as paper to tik_07's east walkway
+hold r 40
+hold r 60
+press_until_map a tik_07 6000
+press_until_control a 20000
+swap_to 4                        # Yoshi: the flutter over the gap
+wait 30
+walk_to -52 0 900
+press x
+wait 60
+stick -127 0 10
+wait 6
+stick -127 0 66 a
+wait 30
+press b
+wait 60
+walk_to -300 -120 900            # the west walkway
+walk_to -480 -50 900             # the pipe (its block was broken in 78)
+enter dokan__1 2400              # the pipe to Fahr Outpost (bom_00)
+press_until_map a bom_00 3000
+press_until_control a 6000
+walk_to e_bero 3000              # bom_03
+press_until_control a 9000
+walk_to e_bero 3000              # bom_04 (fights on the way)
+press_until_control a 9000
+walk_to e_bero4 3000             # the town (bom_01)
+press_until_control a 9000
+walk_to e_bero 3000              # bom_02
+press_until_control a 6000
+where
+save
+end

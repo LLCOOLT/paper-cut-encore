@@ -1,0 +1,14 @@
+#start map=las_09,e_bero story=390 party=1,2,3,4,5,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end story=391 map=las_09
+#env TTYD_GOD_POWER=3 TTYD_PAD_UNPLUG=2@0,3@0,4@0
+# Segment 89 on this game's maps: over the garden's east bridge into the Shadow Sirens (las_09, 390): the talk and the
+# fight (391), saved there.
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 1240 170 1500             # they wait for one who comes from the west
+walk_to 1640 90 1500
+press_until_story a 391 40000
+press_until_control a 20000
+where
+save
+end

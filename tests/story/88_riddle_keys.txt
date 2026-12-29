@@ -1,0 +1,322 @@
+#start map=las_10,ne_bero_1 story=389 party=5,1,2,3,4,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_PALACE_KEY_0x27,ITEM_PALACE_KEY_0x28,ITEM_PALACE_KEY_0x29,ITEM_PALACE_KEY_0x2B,ITEM_PALACE_KEY_0x2C,ITEM_PALACE_KEY_0x2D rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end story=390 map=las_10
+#env TTYD_GOD_POWER=3
+# Segment 88 on this game's maps: the tower's last two keys. las_11 and las_15 above it share four big blocks: a stone
+# one in one room is the metal one, which no hammer breaks, at the same place in the other. Each room's switch hangs
+# over a stand whose block has to go first, and the step up to it lies behind a block on the floor. las_15: the floor
+# stone by the east stand, then the one on the west stand; las_11: the one on the east stand, the switch over the west
+# one, its chest; las_15 again: the switch over the east stand, its chest. Then a key into each of the eight stands on
+# the top floor, each from its south side: the globe turns, the planets move (390).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 300 -350 900
+walk_to 150 -100 900
+walk_to -44 -180 900
+walk_to -44 -240 900
+walk_to -93 -278 900
+walk_to -109 -350 900
+walk_to -93 -422 900
+walk_to -44 -454 900
+walk_to 44 -454 900
+walk_to 93 -422 900
+walk_to 109 -350 900
+walk_to 93 -278 900
+walk_to 44 -246 900
+walk_to 44 -180 900
+# las_15: the stone by the east stand, then the one on the west stand
+walk_to -200 -150 900
+walk_to -300 -350 900
+enter nw_bero_2
+press_until_map a las_15 6000
+press_until_control a 20000
+walk_to -150 120 900
+walk_to -145 75 300
+stick 127 0 3
+press b
+wait 100
+walk_to -240 90 600
+walk_to -390 75 900
+jump_to -375 42                 # the low step before the stand
+wait 10
+jump_to -340 18                 # up beside the block
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario x>=-355; stick 100 0 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+stick -127 0 3                   # facing the block
+wait 5
+press b
+wait 100
+# once more if it still stands
+unless gswf GSWF_LAS_15_STONE_BLOCK2; walk_to -315 100 600
+unless gswf GSWF_LAS_15_STONE_BLOCK2; walk_to -390 75 900
+unless gswf GSWF_LAS_15_STONE_BLOCK2; jump_to -375 42
+unless gswf GSWF_LAS_15_STONE_BLOCK2; wait 10
+unless gswf GSWF_LAS_15_STONE_BLOCK2; jump_to -340 18
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario x>=-355; stick 100 0 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_15_STONE_BLOCK2; stick -127 0 3
+unless gswf GSWF_LAS_15_STONE_BLOCK2; wait 5
+unless gswf GSWF_LAS_15_STONE_BLOCK2; press b
+unless gswf GSWF_LAS_15_STONE_BLOCK2; wait 100
+enter e_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+# las_11: the stone on the east stand, then the switch over the west one
+walk_to -300 -350 900
+walk_to -200 -150 900
+walk_to -44 -175 900
+walk_to -44 -240 900
+walk_to 30 -246 900
+walk_to 93 -278 900
+walk_to 109 -350 900
+walk_to 93 -422 900
+walk_to 44 -454 900
+walk_to -44 -454 900
+walk_to -93 -422 900
+walk_to -109 -350 900
+walk_to -93 -278 900
+walk_to -44 -240 900
+walk_to -38 -172 900
+walk_to -200 -150 900
+walk_to -300 -350 900
+enter nw_bero_1
+press_until_map a las_11 6000
+press_until_control a 20000
+walk_to -90 75 900
+jump_to -105 42                 # the low step before the stand
+wait 10
+jump_to -140 18                 # up beside the block
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario x<=-125; stick -100 0 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+unless mario z<=13; stick 0 127 2
+stick 127 0 3                   # facing the block
+wait 5
+press b
+wait 100
+# once more if it still stands
+unless gswf GSWF_LAS_11_STONE_BLOCK1; walk_to -165 100 600
+unless gswf GSWF_LAS_11_STONE_BLOCK1; walk_to -90 75 900
+unless gswf GSWF_LAS_11_STONE_BLOCK1; jump_to -105 42
+unless gswf GSWF_LAS_11_STONE_BLOCK1; wait 10
+unless gswf GSWF_LAS_11_STONE_BLOCK1; jump_to -140 18
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario x<=-125; stick -100 0 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1;unless mario z<=13; stick 0 127 2
+unless gswf GSWF_LAS_11_STONE_BLOCK1; stick 127 0 3
+unless gswf GSWF_LAS_11_STONE_BLOCK1; wait 5
+unless gswf GSWF_LAS_11_STONE_BLOCK1; press b
+unless gswf GSWF_LAS_11_STONE_BLOCK1; wait 100
+walk_to -240 90 600
+walk_to -390 90 900
+jump_to -375 42                 # the low step, then the stand
+wait 10
+jump_to -390 5
+wait 10
+walk_to -390 -10 100               # under the switch
+press a
+wait 60
+press_until_control a 20000
+walk_to -390 90 600
+walk_to -240 45 900
+walk_to -240 27 200
+stick 0 127 8                    # facing the chest, which opens from the south
+wait 20
+press a
+wait 90
+press_until_control a 20000
+enter e_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+# las_15 again: the switch over the east stand
+walk_to -300 -350 900
+walk_to -150 -70 900
+walk_to 0 -70 900
+walk_to -44 -180 900
+walk_to -44 -240 900
+walk_to -93 -278 900
+walk_to -109 -350 900
+walk_to -93 -422 900
+walk_to -44 -454 900
+walk_to 44 -454 900
+walk_to 93 -422 900
+walk_to 109 -350 900
+walk_to 93 -278 900
+walk_to 44 -246 900
+walk_to 44 -180 900
+walk_to -200 -150 900
+walk_to -300 -350 900
+enter nw_bero_2
+press_until_map a las_15 6000
+press_until_control a 20000
+walk_to -240 90 600
+walk_to -90 90 900
+jump_to -105 42                 # the low step, then the stand
+wait 10
+jump_to -90 5
+wait 10
+walk_to -90 -10 100               # under the switch
+press a
+wait 60
+press_until_control a 20000
+walk_to -90 90 600
+walk_to -240 45 900
+walk_to -240 27 200
+stick 0 127 8                    # facing the chest, which opens from the south
+wait 20
+press a
+wait 90
+press_until_control a 20000
+enter e_bero_1
+press_until_map a las_10 6000
+press_until_control a 20000
+# up to the top floor, a key into each stand
+walk_to -300 -350 900
+walk_to -200 -150 900
+walk_to -44 -175 900
+walk_to -44 -240 900
+walk_to -93 -278 900
+walk_to -109 -350 900
+walk_to -93 -422 900
+walk_to -44 -454 900
+walk_to 44 -454 900
+walk_to 93 -422 900
+walk_to 109 -350 900
+walk_to 93 -278 900
+walk_to 44 -246 900
+walk_to -16 -234 900
+walk_to -87 -115 900
+stick 0 127 6
+press a
+wait 60
+press_until_control a 20000
+walk_to 88 -116 900
+stick 0 127 6
+press a
+wait 60
+press_until_control a 20000
+walk_to 150 -200 900
+walk_to 209 -230 900
+stick 0 127 6
+press a
+wait 60
+press_until_control a 20000
+walk_to 260 -250 900
+walk_to 260 -330 900
+walk_to 224 -415 900
+stick 0 127 6
+press a
+wait 60
+press_until_control a 20000
+walk_to 140 -400 900
+walk_to 140 -560 900
+walk_to 88 -583 900
+stick 0 127 6
+press a
+wait 60
+press_until_control a 20000
+walk_to -88 -583 900
+stick 0 127 6
+press a
+wait 60
+press_until_control a 20000
+walk_to -170 -500 900
+walk_to -234 -412 900
+stick 0 127 6
+press a
+wait 60
+press_until_control a 20000
+walk_to -285 -330 900
+walk_to -270 -215 900
+walk_to -219 -223 900
+stick 0 127 6
+press a                          # the eighth: the globe turns, the planets move
+press_until_story a 390 20000
+press_until_control a 20000
+where
+save
+end

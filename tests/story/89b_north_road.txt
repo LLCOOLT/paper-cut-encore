@@ -1,0 +1,62 @@
+#start map=las_19,n_bero story=392 party=1,2,3,4,5,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end story=392 map=las_20
+#env TTYD_GOD_POWER=3
+# Segment 89b on this game's maps: from the landing in las_19 west over the pit on Yoshi, whose flutter carries about 103
+# units, to the block before the north door: las_20.
+wait_seq 2 3000
+press_until_control a 20000
+party 4                          # Yoshi
+wait 40
+press x
+wait 60
+walk_to 1020 -45 900             # a run-up; he has to leave the edge within a few units of x 940
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=944; stick -127 0 2
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+unless mario x<=838; stick -127 0 8 a
+wait 20
+press x                          # off him
+wait 60
+walk_to n_bero 900
+press_until_map a las_20 6000
+press_until_control a 20000
+where
+save
+end

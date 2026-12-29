@@ -1,0 +1,262 @@
+#start map=las_21,n_bero story=392 party=4,1,2,3,5,6 level=27 hp=50 fp=45 coins=200 maxsp=700 sp=700 stars=255 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE rank=2 badges=ITEM_MULTIBOUNCE,ITEM_POWER_BOUNCE
+#end story=392 map=las_23
+#env TTYD_GOD_POWER=3
+# Segment 89d on this game's maps: the room of floating blocks (las_21). First out by its west door to las_19, where the
+# green switch (1068 -315 -45) lowers the green block here: a gap for Yoshi's flutter. From the ledge behind the stairs
+# Koops's shell hits the purple switch (793 -480 -75) and the purple block rises. It stays up, so there is no need to
+# ride it: down to the pit, west to the spring, over the gap again and onto the block. Yoshi over the hole beside it to
+# the east top; the red switch (940 -25 15) by hammer brings the red block up, and by the shell, with Mario on the
+# block, down again: off it to the east on the way down, onto the shelf at -330. On Yoshi through the low tunnel and
+# over its shaft to the lower east door: las_23.
+wait_seq 2 3000
+press_until_control a 20000
+# 1. las_19's green switch
+walk_to w_bero 900
+press_until_map a las_19 6000
+press_until_control a 20000
+walk_to 1290 -45 900
+walk_to 1100 -45 900             # up the steps west
+stick -127 0 4
+press b
+wait 60
+press_until_control a 20000
+enter e_bero_2
+press_until_map a las_21 6000
+press_until_control a 20000
+# 2. over the gap, and the purple switch from the ledge behind the stairs' end
+walk_to 240 -30 900
+party 4
+wait 40
+press x
+wait 60
+walk_to 285 -30 300
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+wait 20
+press x
+wait 60
+walk_to 620 -70 900
+stick 127 0 25                   # down onto the ledge
+wait 60
+party 2                          # Koops
+wait 40
+walk_to 732 -72 300
+stick 127 0 3
+wait 10
+press x                          # the shell onto the purple switch
+wait 420                         # the block is up
+# 3. down, back up by the spring in the west, over the gap again and onto the block
+stick 0 -127 20
+wait 60
+walk_to 690 80 600
+walk_to 100 85 1500
+press_until_control a 3000
+walk_to 45 80 600
+jump_to 5 75                     # the spring
+wait 150
+walk_to 240 -30 900
+party 4
+wait 40
+press x
+wait 60
+walk_to 285 -30 300
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=334; stick 127 0 2
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+unless mario x>=452; stick 127 0 8 a
+wait 20
+press x
+wait 60
+walk_to 660 -20 900              # on the purple block
+press x
+wait 60
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=733; stick 127 0 2
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+unless mario x>=852; stick 127 0 8 a
+wait 20
+press x
+wait 60
+# 4. the red block: up, then down with Mario on it
+walk_to 905 15 300
+stick 127 0 3
+press b
+wait 330
+party 2
+wait 40
+walk_to 815 15 300
+stick 127 0 3
+wait 20
+hold x 62                        # the shell onto the red switch; Mario is free while X is held
+wait 84                          # going down
+stick 127 0 50                   # east, off it onto the shelf
+wait 60
+# 5. through the tunnel and over the shaft
+party 4
+wait 40
+press x
+wait 60
+walk_to 985 0 600
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1030; stick 127 0 2
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+unless mario x>=1098; stick 127 0 8 a
+wait 20
+press x
+wait 60
+walk_to e_bero_2 900
+press_until_map a las_23 6000
+press_until_control a 20000
+where
+save
+end

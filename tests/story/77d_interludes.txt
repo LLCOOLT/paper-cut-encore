@@ -1,0 +1,329 @@
+# UNPROVEN
+#start map=aji_16 story=340 party=5,1,2,3,4,6 level=20 hp=40 fp=35 coins=200 maxsp=600 stars=127 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR
+#end story=346 map=gor_04
+#env TTYD_GOD_POWER=2
+# Full run, segment 77d: chapter 6's interludes (340 -> 346). Peach in her room (aji_16, 340): the east door stands open
+# (Bero_E), the hall (aji_01) east to TEC (aji_17): TEC deleted (341). Bowser in Rogueport (342), his third stage
+# (kpa_05): small Bowser runs 2.2 a frame, jumps ~72 up and ~94 far, his fire (B) reaches ~130 and burns the
+# firebars' bases (x 438, 812, 1888) and the X-Nauts; the third firebar (988 75 0, a turn in 500 frames) is passed
+# under while it points up. The jump stand (2630) to kpa_06: a brick staircase, the goal pole (662), 343. kpa_07: Rawk
+# Hawk (344), the save. Mario on the train back to Rogueport (gor_04, 345); down from the platform: Peach's mail (346).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 0 0 300
+stick 127 0 120                  # the hall
+press_until_map a aji_01 6000
+press_until_control a 20000
+walk_to 1890 0 1200
+press_until_control a 20000
+stick 127 0 80
+press_until_map a aji_17 6000    # TEC (341), Bowser in Rogueport (342)
+press_until_story a 341 30000
+press_until_story a 342 40000
+wait_map kpa_05 9000
+press_until_control a 20000
+where
+# The stage by itself, up to four times: a hit costs Bowser his size, then his life, and he begins at its start again.
+# Up to the first gap (300), flames for the firebars' feet and the X-Nauts, jumps at fixed places. He is large or small at
+# the end: large over the bricks and down onto the jump stand (2630), small under them and up from its side. Then the stairs
+# and the pole.
+# try 1
+if map kpa_05; press_until_control a 6000
+if map kpa_05; stick 127 0 132
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick -127 0 34
+if map kpa_05; wait 10
+if map kpa_05; run_jump 292 490
+if map kpa_05; stick 127 0 10
+if map kpa_05; stick 127 0 24
+if map kpa_05; wait 10
+if map kpa_05; hold b 60
+if map kpa_05; wait 60
+if map kpa_05; stick 127 0 80
+if map kpa_05; stick 127 0 105
+if map kpa_05; wait 10
+if map kpa_05; where
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 34
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 60
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 80
+if map kpa_05; where
+if map kpa_05; run_jump 1570>1640
+if map kpa_05; wait 60
+if map kpa_05; run_jump 1690>1810
+if map kpa_05; wait 30
+if map kpa_05; where
+if map kpa_05; hold b 60
+if map kpa_05; wait 20
+if map kpa_05; run_jump 1840
+if map kpa_05; run_jump 2165 2290>2400
+if map kpa_05; wait 20
+if map kpa_05; where
+if map kpa_05; stick 127 0 20
+if map kpa_05; stick 127 0 40 a
+if map kpa_05; stick 127 0 10
+if map kpa_05; where
+if mario y<-140; run_jump 2588>2630
+if map kpa_05; stick 127 0 24
+if map kpa_05; stick 127 0 40 a
+if map kpa_05; stick 127 0 30
+if map kpa_05; wait 500
+if map kpa_06; wait 200
+if map kpa_06; wait 40
+if map kpa_06; stick 127 0 48
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; where
+if map kpa_06; run_jump 480
+if map kpa_06; stick 127 0 60
+if map kpa_06; where
+if map kpa_06; stick 127 0 40 a
+if map kpa_06; stick 127 0 60
+if map kpa_06; wait 200
+if map kpa_06; stick 127 0 40 a
+if map kpa_06; stick 127 0 40
+if map kpa_06; wait 900      # the flag, the castle
+# try 2
+if map kpa_05; press_until_control a 6000
+if map kpa_05; stick 127 0 132
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick -127 0 34
+if map kpa_05; wait 10
+if map kpa_05; run_jump 292 490
+if map kpa_05; stick 127 0 10
+if map kpa_05; stick 127 0 24
+if map kpa_05; wait 10
+if map kpa_05; hold b 60
+if map kpa_05; wait 60
+if map kpa_05; stick 127 0 80
+if map kpa_05; stick 127 0 105
+if map kpa_05; wait 10
+if map kpa_05; where
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 34
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 60
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 80
+if map kpa_05; where
+if map kpa_05; run_jump 1570>1640
+if map kpa_05; wait 60
+if map kpa_05; run_jump 1690>1810
+if map kpa_05; wait 30
+if map kpa_05; where
+if map kpa_05; hold b 60
+if map kpa_05; wait 20
+if map kpa_05; run_jump 1840
+if map kpa_05; run_jump 2165 2290>2400
+if map kpa_05; wait 20
+if map kpa_05; where
+if map kpa_05; stick 127 0 20
+if map kpa_05; stick 127 0 40 a
+if map kpa_05; stick 127 0 10
+if map kpa_05; where
+if mario y<-140; run_jump 2588>2630
+if map kpa_05; stick 127 0 24
+if map kpa_05; stick 127 0 40 a
+if map kpa_05; stick 127 0 30
+if map kpa_05; wait 500
+if map kpa_06; wait 200
+if map kpa_06; wait 40
+if map kpa_06; stick 127 0 48
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; where
+if map kpa_06; run_jump 480
+if map kpa_06; stick 127 0 60
+if map kpa_06; where
+if map kpa_06; stick 127 0 40 a
+if map kpa_06; stick 127 0 60
+if map kpa_06; wait 200
+if map kpa_06; stick 127 0 40 a
+if map kpa_06; stick 127 0 40
+if map kpa_06; wait 900      # the flag, the castle
+# try 3
+if map kpa_05; press_until_control a 6000
+if map kpa_05; stick 127 0 132
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick -127 0 34
+if map kpa_05; wait 10
+if map kpa_05; run_jump 292 490
+if map kpa_05; stick 127 0 10
+if map kpa_05; stick 127 0 24
+if map kpa_05; wait 10
+if map kpa_05; hold b 60
+if map kpa_05; wait 60
+if map kpa_05; stick 127 0 80
+if map kpa_05; stick 127 0 105
+if map kpa_05; wait 10
+if map kpa_05; where
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 34
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 60
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 80
+if map kpa_05; where
+if map kpa_05; run_jump 1570>1640
+if map kpa_05; wait 60
+if map kpa_05; run_jump 1690>1810
+if map kpa_05; wait 30
+if map kpa_05; where
+if map kpa_05; hold b 60
+if map kpa_05; wait 20
+if map kpa_05; run_jump 1840
+if map kpa_05; run_jump 2165 2290>2400
+if map kpa_05; wait 20
+if map kpa_05; where
+if map kpa_05; stick 127 0 20
+if map kpa_05; stick 127 0 40 a
+if map kpa_05; stick 127 0 10
+if map kpa_05; where
+if mario y<-140; run_jump 2588>2630
+if map kpa_05; stick 127 0 24
+if map kpa_05; stick 127 0 40 a
+if map kpa_05; stick 127 0 30
+if map kpa_05; wait 500
+if map kpa_06; wait 200
+if map kpa_06; wait 40
+if map kpa_06; stick 127 0 48
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; where
+if map kpa_06; run_jump 480
+if map kpa_06; stick 127 0 60
+if map kpa_06; where
+if map kpa_06; stick 127 0 40 a
+if map kpa_06; stick 127 0 60
+if map kpa_06; wait 200
+if map kpa_06; stick 127 0 40 a
+if map kpa_06; stick 127 0 40
+if map kpa_06; wait 900      # the flag, the castle
+# try 4
+if map kpa_05; press_until_control a 6000
+if map kpa_05; stick 127 0 132
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick -127 0 34
+if map kpa_05; wait 10
+if map kpa_05; run_jump 292 490
+if map kpa_05; stick 127 0 10
+if map kpa_05; stick 127 0 24
+if map kpa_05; wait 10
+if map kpa_05; hold b 60
+if map kpa_05; wait 60
+if map kpa_05; stick 127 0 80
+if map kpa_05; stick 127 0 105
+if map kpa_05; wait 10
+if map kpa_05; where
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 34
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 60
+if map kpa_05; hold b 60
+if map kpa_05; wait 30
+if map kpa_05; stick 127 0 80
+if map kpa_05; where
+if map kpa_05; run_jump 1570>1640
+if map kpa_05; wait 60
+if map kpa_05; run_jump 1690>1810
+if map kpa_05; wait 30
+if map kpa_05; where
+if map kpa_05; hold b 60
+if map kpa_05; wait 20
+if map kpa_05; run_jump 1840
+if map kpa_05; run_jump 2165 2290>2400
+if map kpa_05; wait 20
+if map kpa_05; where
+if map kpa_05; stick 127 0 20
+if map kpa_05; stick 127 0 40 a
+if map kpa_05; stick 127 0 10
+if map kpa_05; where
+if mario y<-140; run_jump 2588>2630
+if map kpa_05; stick 127 0 24
+if map kpa_05; stick 127 0 40 a
+if map kpa_05; stick 127 0 30
+if map kpa_05; wait 500
+if map kpa_06; wait 200
+if map kpa_06; wait 40
+if map kpa_06; stick 127 0 48
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; stick 127 0 26 a
+if map kpa_06; stick 127 0 14
+if map kpa_06; where
+if map kpa_06; run_jump 480
+if map kpa_06; stick 127 0 60
+if map kpa_06; where
+if map kpa_06; stick 127 0 40 a
+if map kpa_06; stick 127 0 60
+if map kpa_06; wait 200
+if map kpa_06; stick 127 0 40 a
+if map kpa_06; stick 127 0 40
+if map kpa_06; wait 900      # the flag, the castle
+press_until_story a 343 20000     # the goal
+press_until_story a 344 30000    # Rawk Hawk, the save
+press_until_map a gor_04 20000   # Rogueport's station (345)
+press_until_story a 345 20000
+press_until_control a 20000
+where
+walk_to -290 5 900               # Peach's mail (346)
+press_until_story a 346 20000
+press_until_control a 20000
+where
+save
+end

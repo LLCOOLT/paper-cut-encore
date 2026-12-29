@@ -1,0 +1,138 @@
+#start map=muj_02,w_bero story=276 party=1,2,5,4,6,3 level=17 hp=35 fp=30 coins=200 maxsp=600 sp=600 stars=63 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR flags=@rogueport_open,@ch2_sewers_cleared,GSWF_GOR_03_URAGUCHI,GSWF_GOR_01_NANCY_CONTACT,GSWF_GOR_01_CONTACT_THANKYOU
+#end story=282 map=rsh_02
+#env TTYD_GOD_POWER=2
+# Segment 72 on this game's maps (core's: Francesca and Frankie sail home with Cortez, Don Pianta gives the Train
+# Ticket, and Mario boards the Excess Express at Rogueport's station).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to w_bero 1500              # muj_01
+press_until_control a 3000
+walk_to w_bero 1500              # muj_00
+press_until_control a 3000
+walk_to -330 -360 1800           # the beach to the dock's step
+jump_to -420 -385
+jump_to -500 -400
+walk_to BB_muj_00_evt_mony_peton_boarding 900  # on the dock: Frankie and Francesca go aboard (277)
+press_until_story a 277 3000     # past x 790: Frankie and Francesca go aboard (277)
+press_until_control a 3000
+walk_to BB_KorutesuTalk stop 900
+where near
+talk コルテス 900                # Cortez: sail (yes)
+press_until_map a gor_00 20000
+press_until_story a 278 20000     # Rogueport: they land (278)
+press_until_control a 6000
+walk_to 110 125 300
+stick 0 -127 25 a                # off the ship south onto the pier
+wait 10
+walk_to 82 210 300
+walk_to -232 200 600             # round the west of the water, between the cargo stacks
+walk_to -232 100 600
+walk_to 268 -601 1800             # off the ship, round the east to the stairs up
+walk_to 340 -600 600
+walk_to 340 -720 600
+walk_to 300 -765 300
+walk_to 270 -790 300
+walk_to 200 -800 600
+walk_to 0 -810 600
+walk_to n_bero 900               # gor_01
+press_until_control a 3000
+walk_to -530 -440 1200           # the steps up to the exit: a jump
+stick -100 55 8
+stick -100 55 30 a
+walk_to w_bero 900               # gor_03
+press_until_map a gor_03 900
+press_until_control a 3000
+where
+walk_to gor_03_Shop stop 900      # the item shop's front door
+hold up 8
+press a
+wait 60
+press_until_control a 600
+walk_to gor_03_Shop_back stop 900 # its back door
+hold up 8
+press a
+wait 60
+press_until_control a 600
+walk_to -950 -290 300
+walk_to -850 -290 900            # the first steps
+stick 0 100 30                   # the foot of the long stairs, rising north
+wait 20
+stick -100 0 30
+stick -100 0 20 a
+stick -100 0 40
+wait 20
+stick -100 0 20 a
+stick -100 0 40
+wait 20
+stick -100 0 20 a
+stick -100 0 40
+wait 20
+stick -100 0 20 a
+stick -100 0 40
+wait 20
+stick -100 0 20 a
+stick -100 0 40
+wait 20
+stick 100 0 20                   # back to the door
+where
+hold up 8
+press a                          # the upstairs door: Don Pianta's office
+wait 60
+press_until_control a 600
+walk_to -775 -400 600            # along the near side, away from the henchman
+walk_to -768 -202 600            # beside his bed
+stick 0 100 4                    # facing it
+press a
+press_until_story a 279 30000    # Don Pianta: the Train Ticket (279)
+press_until_control a 6000
+where
+walk_to -793 -483 600
+walk_to -815 -486 40
+hold down 8
+press a                          # out of the office
+wait 60
+press_until_control a 600
+where
+walk_to -849 -531 600            # along the balcony to the stairs' head
+where
+stick 100 0 40                   # down them, southward
+stick 100 0 40
+stick 100 0 40
+stick 100 0 40
+where
+walk_to -980 -307 1200           # to the shop's back door
+walk_to -996 -292 200
+hold right 8
+press a
+wait 60
+press_until_control a 600
+where
+walk_to -999 70 900              # through the shop to its front door
+where
+hold right 8
+press a                          # out: Beldam overhears (280)
+press_until_story a 280 30000
+press_until_control a 6000
+walk_to n_bero 2000              # gor_04, the station
+press_until_control a 3000
+walk_to -100 0 600               # past x 30: Boo's mail
+wait 100
+press a
+press_until_control a 3000
+walk_to n_bero 1200              # up the platform to the train's door: aboard
+press_until_story a 282 30000    # the train leaves; chapter 6 (282)
+press_until_control a 6000
+walk_to 125 -9 300               # out of cabin 5 before the save: a file made inside comes back with the camera in the corridor
+hold down 16
+wait 20
+press a
+wait 150
+press_until_control a 3000
+if mario z<40; hold down 16
+if mario z<40; wait 20
+if mario z<40; press a
+wait 150
+press_until_control a 3000
+where
+save
+end

@@ -1,0 +1,63 @@
+#start map=moo_00 story=358 party=3,1,2,4,5,6 level=21 hp=40 fp=35 coins=200 maxsp=700 stars=127 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_ULTRA_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_ULTRA_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_TUBE_CURSE,ITEM_PLANE_CURSE,ITEM_BOAT_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_RUBY_STAR,ITEM_SAPPHIRE_STAR,ITEM_GARNET_STAR
+#end story=361 map=aji_00
+#env TTYD_GOD_POWER=2
+# Segment 81 on this game's maps: the moon (358) to the X-Naut Fortress (361). East moo_00, moo_01, moo_05,
+# moo_02. There a rock stands on the pipe: Bobbery, thrown west from its east side, blows it up (a fight that
+# starts meanwhile takes the blast: three tries). The pipe to the back path, east to the door, the
+# fortress's entrance (aji_19, 360), its far door and the two Elite X-Nauts in the hall (361).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to e_bero 3000              # moo_01
+press_until_control a 9000
+walk_to e_bero 3000              # moo_05
+press_until_control a 9000
+walk_to e_bero 3000              # moo_02
+press_until_control a 9000
+walk_to 200 -330 1500            # a bomb: east of the rock, then level with it
+press_until_control a 9000
+walk_to 460 -411 900
+press_until_control a 9000
+walk_to 455 -411 200
+hold left 4                      # facing west
+wait 40
+press x                          # Bobbery, lit, thrown west
+wait 200
+press_until_control a 9000
+walk_to 200 -330 1500            # a bomb: east of the rock, then level with it
+press_until_control a 9000
+walk_to 460 -411 900
+press_until_control a 9000
+walk_to 455 -411 200
+hold left 4                      # facing west
+wait 40
+press x                          # Bobbery, lit, thrown west
+wait 200
+press_until_control a 9000
+walk_to 200 -330 1500            # a bomb: east of the rock, then level with it
+press_until_control a 9000
+walk_to 460 -411 900
+press_until_control a 9000
+walk_to 455 -411 200
+hold left 4                      # facing west
+wait 40
+press x                          # Bobbery, lit, thrown west
+wait 200
+press_until_control a 9000
+where mobj Mobj_Rock
+walk_to 450 -411 300             # the pipe (369 -411, top 19), from the east
+jump_to 369 -411
+wait 30
+where
+press a                          # down it: the back path
+press_until_control a 3000
+where
+walk_to n_bero 3000
+where
+press_until_map a aji_19 3000
+press_until_control a 6000
+walk_to e_bero 3000              # aji_00: the Elite X-Nauts (361)
+press_until_story a 361 20000
+press_until_control a 6000
+where
+save
+end
