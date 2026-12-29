@@ -1,0 +1,9 @@
+STEAM_TITLE = Add to Steam
+STEAM_ADD = Add to Steam
+STEAM_ADD_ABOUT = Puts Paper Cut Encore in your Steam library as a\nnon-Steam game. Steam must be closed.\nA copy of its list is kept.
+STEAM_ADDED = Added. Start Steam: Paper Cut Encore is\nin the library.
+STEAM_RUNNING = Steam is running. Close it first,\nthen press again.
+STEAM_NONE = Steam isn't installed here,\nor nobody has signed in to it yet.
+STEAM_UNREADABLE = Steam's list of non-Steam games couldn't\nbe read. It was left as it is.
+STEAM_FAILED = Steam's list couldn't be written.
+STEAM_NOT_HERE = That isn't possible on this system.

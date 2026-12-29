@@ -1,0 +1,4 @@
+# The settings of Paper Cut's own features, on the pages Paper Cut has for them.
+group = extras
+title = PAPER_CUT_TITLE
+settings = button, PAPER_CUT_SETTINGS

@@ -1,0 +1,4 @@
+# The program in the player's Steam library.
+group = general
+title = STEAM_TITLE
+add = button, STEAM_ADD

@@ -1,0 +1,2 @@
+# Made by tools/paper_cut_sync.py: Paper Cut's files that wait for something this game doesn't answer yet.
+settings/features/directors_cut.cpp

@@ -1,0 +1,6 @@
+# Newer versions of the program.
+group = general
+title = UPDATES_TITLE
+check = switch, off, UPDATES_CHECK
+install = switch, off, UPDATES_INSTALL
+now = button, UPDATES_NOW
