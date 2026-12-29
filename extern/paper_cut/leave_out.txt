@@ -1,0 +1,28 @@
+# Files that include nothing of the game and still need it: the path below port/, then why.
+settings/hd/hd_gpu.cpp                  # draws with Dawn (webgpu_cpp.h), which only Paper Cut has; hd_core.cpp doesn't need it
+src/common/heap_overflow_pc.c           # the GameCube game's heaps in one block of host memory (PORT_HOST_DATA)
+src/common/low_address_pc.c             # memory below 4 GB for the GameCube's 32-bit pointers; restarts the program for it
+src/common/stack_report_pc.c            # the stack of the GameCube game's own threads, for low_address_pc.c's tests
+src/aurora/lua_pm64_aurora.c            # part of Paper Cut's Lua, which isn't shared; needs lauxlib.h
+settings/features/saves.cpp             # the GameCube's memory card and its files
+settings/features/save_manager.cpp      # the same
+src/common/resume_paths_pc.c           # one kept place a memory card; features/paper_cut/launcher_saves.cpp answers for four files
+src/aurora/boot_fail_aurora.c             # a helper program for Aurora; features/paper_cut/failed_start.cpp answers
+src/common/translation_pc.c             # patches of the disc's text
+settings/features/your_games.cpp        # features/paper_cut/launcher_links.cpp answers for this game
+src/common/crash_pc.c                   # the GameCube game's own crash handler, its threads and memory
+src/common/crash_thread_pc.c            # the same
+src/common/divzero_pc.c                 # the PowerPC's division by zero
+src/common/discid_pc.c                  # which disc is in; features/paper_cut/platform.cpp answers
+src/common/replay_pc.c                  # its replays, made of its random numbers and controllers
+src/common/snapheap_pc.c                # its save states
+src/aurora/startup_stage_aurora.c       # its start, drawn with Aurora
+settings/features/remake_toggle.cpp     # swaps between the GameCube's look and the remake's; this game is the remake
+src/aurora/handheld_aurora.c            # chooses Aurora's graphics settings before it starts
+src/aurora/safe_graphics_aurora.c       # the same
+src/aurora/pad_hotplug_aurora.c         # Aurora's events; the host tells the game of controllers
+settings/features/safe_graphics.cpp     # Aurora's fallbacks; host/src/vulkan chooses its own
+settings/features/window.cpp            # Aurora's window; this host's window has its own settings
+settings/features/room_offscreen.cpp    # draws rooms with Aurora beside the picture
+src/aurora/postgame_aurora.c            # the GameCube ending's script; features/curtain_call is this game's
+settings/features/online_leave.cpp      # only leaves a room; features/paper_cut/online_page.cpp has its place, with the rest of the room

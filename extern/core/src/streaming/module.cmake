@@ -1,0 +1,1 @@
+target_link_libraries(pcc_streaming PRIVATE pcc_base)

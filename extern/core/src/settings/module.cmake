@@ -1,0 +1,1 @@
+target_link_libraries(pcc_settings PRIVATE pcc_base)

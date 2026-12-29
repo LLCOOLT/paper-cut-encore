@@ -1,0 +1,17 @@
+if(WIN32)
+    target_link_libraries(pcc_archipelago PRIVATE winhttp)
+endif()
+# Mbed TLS (3.6) comes from the program: its targets, there before this folder is added, or its sources' folder in
+# PCC_MBEDTLS_DIR. Without it our own socket speaks ws:// only (Windows' socket has wss:// anyway).
+set(PCC_MBEDTLS_DIR "" CACHE PATH "Mbed TLS's sources, for a build whose program has no target mbedtls")
+if(PCC_MBEDTLS_DIR AND NOT TARGET mbedtls)
+    set(ENABLE_TESTING OFF CACHE BOOL "" FORCE)
+    set(ENABLE_PROGRAMS OFF CACHE BOOL "" FORCE)
+    set(MBEDTLS_FATAL_WARNINGS OFF CACHE BOOL "" FORCE)
+    add_subdirectory(${PCC_MBEDTLS_DIR} ${CMAKE_BINARY_DIR}/mbedtls EXCLUDE_FROM_ALL)
+endif()
+if(TARGET mbedtls)
+    # (public: the module's test is a server with it)
+    target_link_libraries(pcc_archipelago PUBLIC mbedtls mbedx509 mbedcrypto)
+    target_compile_definitions(pcc_archipelago PUBLIC PCC_ARCHIPELAGO_MBEDTLS=1)
+endif()

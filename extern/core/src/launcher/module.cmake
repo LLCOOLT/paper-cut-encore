@@ -1,0 +1,13 @@
+# Standalone core launcher module: builds ImGui + SDL3/SDLRenderer3 backends when SDL3 is supplied.
+set(PCC_IMGUI_DIR "${CMAKE_SOURCE_DIR}/third_party/imgui")
+if(TARGET SDL3::SDL3 OR TARGET SDL3)
+    target_include_directories(pcc_launcher PUBLIC "${CMAKE_SOURCE_DIR}/include" PRIVATE "${PCC_IMGUI_DIR}" "${PCC_IMGUI_DIR}/backends")
+    target_link_libraries(pcc_launcher PRIVATE pcc_settings)
+else()
+    message(WARNING "pcc_launcher: no SDL3 target, so launcher sources and smoke test are left out")
+    set_target_properties(pcc_launcher PROPERTIES EXCLUDE_FROM_ALL TRUE)
+    if(PCC_TESTS)
+        cmake_language(DEFER CALL set_target_properties launcher_launcher_smoke PROPERTIES EXCLUDE_FROM_ALL TRUE)
+        cmake_language(DEFER CALL set_tests_properties launcher_launcher_smoke PROPERTIES DISABLED TRUE)
+    endif()
+endif()
