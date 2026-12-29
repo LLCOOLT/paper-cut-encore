@@ -1,0 +1,9 @@
+INPUT_DISPLAY_TITLE = Input display
+
+INPUT_DISPLAY_CORNER = Input display
+INPUT_DISPLAY_CORNER_ABOUT = The controller as the game reads it,\nin a corner: sticks, buttons and D-pad.
+INPUT_DISPLAY_CORNER_OFF = Off
+INPUT_DISPLAY_CORNER_TOP_LEFT = Top left
+INPUT_DISPLAY_CORNER_TOP_RIGHT = Top right
+INPUT_DISPLAY_CORNER_BOTTOM_LEFT = Bottom left
+INPUT_DISPLAY_CORNER_BOTTOM_RIGHT = Bottom right

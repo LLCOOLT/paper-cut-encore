@@ -1,0 +1,4 @@
+# The controller as the game reads it, in a corner of the picture.
+group = display
+title = INPUT_DISPLAY_TITLE
+corner = choice off top_left top_right bottom_left bottom_right, off, INPUT_DISPLAY_CORNER

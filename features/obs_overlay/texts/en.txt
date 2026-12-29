@@ -1,0 +1,16 @@
+OBS_OVERLAY_TITLE = OBS overlay
+OBS_OVERLAY_ON = OBS overlay
+OBS_OVERLAY_ON_ABOUT = A page on this computer for a streaming\nprogram's browser source: your inputs,\ntimer, splits and run. Its address:\nhttp://127.0.0.1:18934/
+OBS_OVERLAY_ON_AT = A page on this computer for a streaming\nprogram's browser source: your inputs,\ntimer, splits and run. Its address:\nhttp://127.0.0.1:%1/
+OBS_OVERLAY_PORT = OBS overlay port
+OBS_OVERLAY_PORT_ABOUT = The port its address uses\n(18934 unless it's taken).
+OBS_OVERLAY_DEVICES = OBS overlay for other devices
+OBS_OVERLAY_DEVICES_ABOUT = Lets other devices on your network open\nthe overlay too, such as a second\ncomputer that streams.\nOff: this computer only.
+OBS_OVERLAY_TAKEN = The overlay's port is taken: pick another.
+OBS_OVERLAY_RUNS = Overlay: 127.0.0.1:%1
+OBS_OVERLAY_ADDRESS = Overlay address
+OBS_OVERLAY_ADDRESS_ABOUT = View and copy the overlay URL for your\nstreaming program's browser source.
+OBS_OVERLAY_COPY_LOCAL = Copy %1
+OBS_OVERLAY_COPY_LAN = Copy LAN %1
+OBS_OVERLAY_COPIED = Overlay address copied.
+OBS_OVERLAY_COPY_FAILED = Could not copy to clipboard.

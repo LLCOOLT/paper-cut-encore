@@ -1,0 +1,3 @@
+REWIND_NOTHING = Rewind: nothing to go back to
+REWIND_BATTLE_RESTORED = Rewound to Turn %1 (%2 units restored)
+REWIND_BATTLE_EMPTY = No earlier turn snapshot saved yet.

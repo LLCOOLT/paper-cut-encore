@@ -1,0 +1,13 @@
+SAVE_STATES_SAVED = Saved to slot %1
+SAVE_STATES_SAVED_NAMED = Saved: %1
+SAVE_STATES_NO_STATE = Slot %1 is empty
+SAVE_STATES_HARDCORE = Not on a hardcore file
+SAVE_STATES_ARCHIPELAGO = Not in an Archipelago game: items sent and received can't go back
+SAVE_STATES_FAILED = That didn't work
+SAVE_STATES_BROKEN = That is no state of this version
+SAVE_STATES_NOT_IN_MODE = Not while a mode runs
+SAVE_STATES_NOT_IN_LEVEL = Not in a level of your own
+SAVE_STATES_NOT_NOW = Not now: only where you can walk
+SAVE_STATES_ONLY_MARIO = Not while you play as Bowser
+SAVE_STATES_ONLY_STANDING = Only while Mario stands on the ground
+SAVE_STATES_NOT_COUNTDOWN = Not while the clock is running

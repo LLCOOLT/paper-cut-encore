@@ -1,0 +1,2 @@
+CRASH_SNAPSHOTS_DONE = Load file %s: you go on from the snapshot.\nYour save stays as it is.
+CRASH_SNAPSHOTS_FAILED = The snapshot could not be used.

@@ -1,0 +1,11 @@
+# Mario flies through the room, lists exits and triggers, and draws a 3D developer overlay.
+group = tools
+title = DEVELOPER_TOOLS_TITLE
+open = switch, off, DEVELOPER_TOOLS_OPEN
+overlay = switch, off, DEVELOPER_TOOLS_OVERLAY
+actors = switch, on, DEVELOPER_TOOLS_ACTORS
+triggers = switch, on, DEVELOPER_TOOLS_TRIGGERS_LAYER
+exits = switch, on, DEVELOPER_TOOLS_EXITS_LAYER
+sight_cones = switch, on, DEVELOPER_TOOLS_SIGHT_CONES
+axes = switch, on, DEVELOPER_TOOLS_AXES
+battle_debug = switch, on, DEVELOPER_TOOLS_BATTLE_DEBUG

@@ -1,0 +1,6 @@
+# A stretch of play kept as what the player pressed, played again by the game itself, or made into a video.
+group = tools
+title = REPLAYS_TITLE
+record = button, REPLAYS_RECORD
+list = button, REPLAYS_LIST
+video_size = choice 720p 1080p, 720p, REPLAYS_VIDEO_SIZE

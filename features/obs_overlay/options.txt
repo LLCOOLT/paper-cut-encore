@@ -1,0 +1,7 @@
+# A page for streaming programs, served by this program.
+group = tools
+title = OBS_OVERLAY_TITLE
+on = switch, off, OBS_OVERLAY_ON
+port = number 18934 18943 1, 18934, OBS_OVERLAY_PORT
+other_devices = switch, off, OBS_OVERLAY_DEVICES
+address = button, OBS_OVERLAY_ADDRESS
