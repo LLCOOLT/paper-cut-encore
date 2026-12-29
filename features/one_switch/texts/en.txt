@@ -1,0 +1,7 @@
+ONE_SWITCH_TITLE = One-switch play
+ONE_SWITCH_ON = One-switch play
+ONE_SWITCH_ON_ABOUT = Menus and battles with one button:\nthe choice moves on by itself, a press picks\nit, a long press goes back.
+ONE_SWITCH_SCAN = Scan speed
+ONE_SWITCH_SCAN_ABOUT = How long One-switch play stays on\neach choice before moving on,\nin thousandths of a second.
+ONE_SWITCH_BACK = Back
+ONE_SWITCH_MENU = Menu

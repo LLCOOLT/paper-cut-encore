@@ -1,0 +1,30 @@
+
+
+SOUND_GUIDE_ONLY_FIELD = Where am I? works in the field.
+SOUND_GUIDE_WAY = a way {0}
+SOUND_GUIDE_DOOR = a door {0}
+SOUND_GUIDE_PIPE = a pipe {0}
+SOUND_GUIDE_WAYS_OUT = Ways out: {0}.
+SOUND_GUIDE_NO_WAYS = No ways out found.
+SOUND_GUIDE_SOMEONE = someone
+SOUND_GUIDE_SOMETHING = something
+SOUND_GUIDE_PERSON = One person: {0}, {1}.
+SOUND_GUIDE_PEOPLE = {2} people. The nearest: {0}, {1}.
+SOUND_GUIDE_ENEMY = One enemy, {1}.
+SOUND_GUIDE_ENEMIES = {2} enemies. The nearest: {1}.
+SOUND_GUIDE_ITEM = One item: {0}, {1}.
+SOUND_GUIDE_ITEMS = {2} items. The nearest: {0}, {1}.
+SOUND_GUIDE_SAVE = A Save Block, {0}.
+SOUND_GUIDE_HEART = A Heart Block, {0}.
+SOUND_GUIDE_WAY_ON = The way on: {0}.
+SOUND_GUIDE_IS_HERE = The story goes on in this room.
+SOUND_GUIDE_NO_WAY_ON = No way on is known from here.
+SOUND_GUIDE_TO_HERE = right here
+SOUND_GUIDE_TO_0 = to the right
+SOUND_GUIDE_TO_1 = up and right
+SOUND_GUIDE_TO_2 = up
+SOUND_GUIDE_TO_3 = up and left
+SOUND_GUIDE_TO_4 = to the left
+SOUND_GUIDE_TO_5 = down and left
+SOUND_GUIDE_TO_6 = down
+SOUND_GUIDE_TO_7 = down and right

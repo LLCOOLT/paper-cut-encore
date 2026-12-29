@@ -1,0 +1,9 @@
+# Which controller plays, and what a PlayStation controller can do besides.
+group = controls
+title = CONTROLLERS_TITLE
+controller = choice first pad1 pad2 pad3 pad4 playstation own, first, CONTROLLERS_WHICH
+set_up = switch, off, CONTROLLERS_SET_UP
+touchpad = switch, on, CONTROLLERS_TOUCHPAD
+rumble = switch, on, CONTROLLERS_RUMBLE
+rumble_strength = number 0 100 10, 100, CONTROLLERS_RUMBLE_STRENGTH
+background = switch, off, CONTROLLERS_BACKGROUND

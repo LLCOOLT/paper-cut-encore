@@ -1,0 +1,2 @@
+HOLD_ASSIST_SPIN = Hold to spin
+HOLD_ASSIST_SPIN_NOTICE = Keep holding: the stick spins for you

@@ -1,0 +1,15 @@
+# On-screen controls for a touch screen. The choices of "show" are in the order of touch::Show (touch.h).
+group = controls
+title = TOUCH_TITLE
+show = choice off touched always, off, TOUCH_SHOW
+opacity = number 20 100 10, 100, TOUCH_OPACITY
+size = number 50 200 10, 100, TOUCH_SIZE
+auto_run = switch, off, TOUCH_AUTO_RUN
+stick_fixed = switch, off, TOUCH_STICK_FIXED
+tap_a = switch, off, TOUCH_TAP_A
+move = switch, off, TOUCH_MOVE
+dpad = switch, on, TOUCH_DPAD
+colours = switch, on, TOUCH_COLOURS
+edit_button = switch, on, TOUCH_EDIT_BUTTON
+photo_button = switch, on, TOUCH_PHOTO_BUTTON
+haptics = switch, on, TOUCH_HAPTICS

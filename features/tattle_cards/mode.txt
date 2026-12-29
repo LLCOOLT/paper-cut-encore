@@ -1,0 +1,4 @@
+# Tattle cards: duels with a deck made of the enemies in the Tattle Log.
+title = TATTLE_CARDS_TITLE
+about = TATTLE_CARDS_ABOUT
+script = tattle_cards.as
