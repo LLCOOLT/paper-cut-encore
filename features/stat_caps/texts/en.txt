@@ -1,0 +1,6 @@
+STAT_CAPS_TITLE = Stat caps
+STAT_CAPS_LIMIT = Stat caps
+STAT_CAPS_LIMIT_ABOUT = How high level-ups can raise Mario's HP, FP and BP.
+STAT_CAPS_LIMIT_ORIGINAL = Original: 200 HP, 200 FP, 99 BP
+STAT_CAPS_LIMIT_DOUBLED = Doubled: 400 HP, 400 FP, 198 BP
+STAT_CAPS_LIMIT_MOST = Up to 999

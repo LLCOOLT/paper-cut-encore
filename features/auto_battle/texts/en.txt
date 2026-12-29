@@ -1,0 +1,7 @@
+AUTO_BATTLE_TITLE = Story first
+
+AUTO_BATTLE_BATTLES = Battles that play themselves
+AUTO_BATTLE_BATTLES_ABOUT = Battles can play themselves, or ordinary\nfights are won at once, so you can follow\nthe story. Not in the Pit.
+AUTO_BATTLE_BATTLES_OFF = Off
+AUTO_BATTLE_BATTLES_PLAY = Battles play themselves
+AUTO_BATTLE_BATTLES_WIN = Fights won at once,\nthe rest play themselves

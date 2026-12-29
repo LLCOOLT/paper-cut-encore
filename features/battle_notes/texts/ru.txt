@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = Оценка: {0}
+BATTLE_NOTES_GRADE_COIN = Оценка: {0}   +{1} монета
+BATTLE_NOTES_GRADE_COINS = Оценка: {0}   монеты: +{1}
+BATTLE_NOTES_LINE_SUPERGUARDS = Нанесено {0}   Получено {1}   Лучший удар {2}   Ходы {3}   Суперзащита {4}

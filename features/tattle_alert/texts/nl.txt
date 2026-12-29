@@ -1,0 +1,2 @@
+TATTLE_ALERT_TITLE = Info-tip
+TATTLE_ALERT_TEXT = Let op! Een vijand hier zie je misschien nooit meer.\nZijn notitie kan nog in de prullenbak van de professor liggen.

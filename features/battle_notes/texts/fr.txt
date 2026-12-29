@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = Note : {0}
+BATTLE_NOTES_GRADE_COIN = Note : {0}   +{1} pièce
+BATTLE_NOTES_GRADE_COINS = Note : {0}   +{1} pièces
+BATTLE_NOTES_LINE_SUPERGUARDS = Infligés {0}   Subis {1}   Meilleur coup {2}   Tours {3}   Contres {4}

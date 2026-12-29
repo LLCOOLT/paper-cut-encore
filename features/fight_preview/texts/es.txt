@@ -1,0 +1,1 @@
+FIGHT_PREVIEW_TITLE = Antes de un combate

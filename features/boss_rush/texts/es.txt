@@ -1,0 +1,1 @@
+BOSS_RUSH_ABOUT = Todos los jefes de la historia seguidos.\nLos PC que te queden pasan al siguiente combate.

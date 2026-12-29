@@ -1,0 +1,11 @@
+BATTLE_RETRY_TITLE = Retry this battle
+BATTLE_RETRY_TACTICS = Retry this battle
+BATTLE_RETRY_TACTICS_ABOUT = Tactics gets Retry: the battle starts over from\nits first turn, with items, coins and HP as\nthey were.
+BATTLE_RETRY_ON_DEFEAT = Retry prompt on defeat
+BATTLE_RETRY_ON_DEFEAT_ABOUT = When Mario is defeated in battle, offer an instant\nin-place retry restoring your pre-battle items,\nHP, FP, and badges.
+BATTLE_RETRY_NAME = Retry
+BATTLE_RETRY_HELP = Start this battle over from its first turn.
+BATTLE_RETRY_PROMPT_TITLE = Defeated
+BATTLE_RETRY_PROMPT_SUB = Fight this battle again, with everything as it was before it?
+BATTLE_RETRY_PROMPT_RETRY = Retry this battle
+BATTLE_RETRY_PROMPT_GAMEOVER = Other choices

@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = Revanchas contra jefes
+BOSS_REFIGHTS_ABOUT = Vuelve a luchar contra un jefe que ya venciste en tu historia.\nTu partida no gana ni pierde nada.
+BOSS_REFIGHTS_PAGE = ¿Qué jefe?\nEn tu historia has vencido a %s de %s.
+BOSS_REFIGHTS_NONE = Aún no has vencido a ningún jefe en tu historia.
+BOSS_REFIGHTS_LOADOUT = Equipo: %s
+BOSS_REFIGHTS_BOSS = %s\nPar: %s turnos. Tus medallas: %s de 3.\nSon por el par, por no recibir daño y por llenar la sala.
+BOSS_REFIGHTS_WON = ¡Has vencido a %s!\nTurnos: %s (par %s)\nDaño recibido: %s
+BOSS_REFIGHTS_LOST = %s fue demasiado fuerte esta vez.
+BOSS_REFIGHTS_FLED = Huiste de %s.

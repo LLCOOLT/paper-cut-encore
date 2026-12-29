@@ -1,0 +1,5 @@
+BATTLE_RETRY_PROMPT_TITLE = 패배
+BATTLE_RETRY_PROMPT_SUB = 이 배틀을 시작 전 상태로 다시 할까요?
+BATTLE_RETRY_PROMPT_RETRY = 이 배틀 다시 하기
+BATTLE_RETRY_PROMPT_GAMEOVER = 다른 선택
+BATTLE_RETRY_HELP = 이 전투를 첫 턴부터 다시 시작합니다.

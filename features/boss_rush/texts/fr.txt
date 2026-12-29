@@ -1,0 +1,1 @@
+BOSS_RUSH_ABOUT = Tous les boss de l'histoire à la suite.\nLes PC qui te restent te suivent au combat suivant.

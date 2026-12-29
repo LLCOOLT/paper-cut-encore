@@ -1,0 +1,7 @@
+BATTLE_INFO_ORDER_PERIL = Grave pericolo
+BATTLE_INFO_ORDER_LOW_HP = Pochi PV
+BATTLE_INFO_ORDER_CHARGE = Carica +{0}
+BATTLE_INFO_ORDER_WAIT = Attesa
+BATTLE_INFO_CROWD_EMPTY = Nessuno sta guardando.
+BATTLE_INFO_CROWD_HAMMER_BRO_DOES = I fratelli Martello ti tirano martelli, soprattutto quando un attacco col martello fallisce.
+BATTLE_INFO_CROWD_DULL_BONES_DOES = I Dull Bones danno pochissima Energia Stella e tirano ossa quando il pubblico è scontento.

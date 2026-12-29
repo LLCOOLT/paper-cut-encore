@@ -1,0 +1,1 @@
+BATTLE_RETRY_HELP = Zacznij tę walkę od nowa, od pierwszej tury.

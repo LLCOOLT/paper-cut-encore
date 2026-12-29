@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = Bei Items und Orden stehen ihre Zahlen\ndaneben: Schaden, Ziele, Runden, Angriff +1\nund ob sie sich addieren.
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0} % für 1 KP pro Runde
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0} % für 1 BP pro Runde
+EXACT_NUMBERS_FP_WHEN_HIT = {0} % für 1 BP bei einem Treffer
+EXACT_NUMBERS_HP_BACK = Bis zu 1 KP zurück pro Angriff
+EXACT_NUMBERS_FP_BACK = Bis zu 1 BP zurück pro Angriff
+EXACT_NUMBERS_IN_DANGER = Bei Gefahr: {0}
+EXACT_NUMBERS_IN_PERIL = In großer Not: {0}
+EXACT_NUMBERS_FP = BP {0}
+EXACT_NUMBERS_SP = Sternen-Energie {0}
+EXACT_NUMBERS_HP_A_TURN = KP {0} pro Runde
+EXACT_NUMBERS_FP_A_TURN = BP {0} pro Runde

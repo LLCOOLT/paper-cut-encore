@@ -1,0 +1,10 @@
+BATTLE_SPEED_TITLE = Battle speed
+BATTLE_SPEED_SPEED = Faster battles
+BATTLE_SPEED_SPEED_ABOUT = Battles play faster, but never while you act.\nGuards and Superguards keep their timing.
+BATTLE_SPEED_SPEED_OFF = Off
+BATTLE_SPEED_SPEED_FASTER = 1.5x
+BATTLE_SPEED_SPEED_DOUBLE = 2x
+BATTLE_SPEED_GUARDS = Real-time guards
+BATTLE_SPEED_GUARDS_ABOUT = With Faster battles on, an enemy's attack\nplays at normal speed.
+BATTLE_SPEED_MENUS = Faster battle menus
+BATTLE_SPEED_MENUS_ABOUT = The battle command wheel opens and turns\ntwice as fast.

@@ -1,0 +1,5 @@
+# Paper Cut's curtain call (Modes on its settings page): the cast takes a bow.
+title = CURTAIN_CALL_TITLE
+about = CURTAIN_CALL_ABOUT
+script = curtain_call.as
+listed = no

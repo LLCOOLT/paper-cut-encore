@@ -1,0 +1,5 @@
+# A button that turns automatic action commands on and off while playing. The commands themselves are those of
+# timing_assist (attacks and guards).
+group = accessibility
+title = QUICK_ASSIST_TITLE
+button = choice none left_stick right_stick, none, QUICK_ASSIST_BUTTON

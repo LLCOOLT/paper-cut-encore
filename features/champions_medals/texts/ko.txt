@@ -1,0 +1,14 @@
+CHAMPIONS_MEDALS_CLOSED = 챔피언들은 이야기가 끝나기를 기다립니다.
+CHAMPIONS_MEDALS_PAGE = 어떤 도전?\n메달: %s / %s
+CHAMPIONS_MEDALS_TIER = %s\n조건: %s
+CHAMPIONS_MEDALS_WIN = 이기기만 (메달 1개)
+CHAMPIONS_MEDALS_CONDITION = 조건 포함 (2개)
+CHAMPIONS_MEDALS_HEAT = 조건과 열기 (3개)
+CHAMPIONS_MEDALS_WON = %s 격파!\n%s: 메달 획득!
+CHAMPIONS_MEDALS_AGAIN = %s 다시 격파!
+CHAMPIONS_MEDALS_LOST = 이번에는 상대의 승리: %s
+CHAMPIONS_MEDALS_GAUNTLET_ABOUT = 최강의 다섯 팀, 그리고 옛 챔피언. 쉬는 시간은 없습니다.\n최고: %s / 6
+CHAMPIONS_MEDALS_BOUT = 제%s전: %s!
+CHAMPIONS_MEDALS_GAUNTLET_WON = 모두 이겼습니다!\n당신보다 강한 사람은 없습니다.
+CHAMPIONS_MEDALS_GAUNTLET_LOST = %s에게 막혔습니다.\n이긴 시합: %s
+CHAMPIONS_MEDALS_RECORD = 최고 기록입니다!

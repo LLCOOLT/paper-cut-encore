@@ -1,0 +1,2 @@
+TATTLE_ALERT_TITLE = Schnüffel-Hinweis
+TATTLE_ALERT_TEXT = Achtung! Einen Gegner hier triffst du vielleicht nie wieder.\nSonst liegt seine Notiz später im Müll des Professors.

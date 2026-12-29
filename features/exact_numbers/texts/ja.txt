@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = アイテムと バッジの せつめいに\nダメージ、ターゲット、ターン、こうげき＋1と\nかさねられるかが でる。
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0}％で まいターン HP1
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0}％で まいターン FP1
+EXACT_NUMBERS_FP_WHEN_HIT = {0}％で こうげきを うけると FP1
+EXACT_NUMBERS_HP_BACK = こうげき1回に HP1まで かいふく
+EXACT_NUMBERS_FP_BACK = こうげき1回に FP1まで かいふく
+EXACT_NUMBERS_IN_DANGER = ピンチのとき：{0}
+EXACT_NUMBERS_IN_PERIL = だいピンチのとき：{0}
+EXACT_NUMBERS_FP = FP {0}
+EXACT_NUMBERS_SP = スターパワー {0}
+EXACT_NUMBERS_HP_A_TURN = まいターン HP {0}
+EXACT_NUMBERS_FP_A_TURN = まいターン FP {0}

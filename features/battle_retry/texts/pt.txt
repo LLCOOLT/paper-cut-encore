@@ -1,0 +1,1 @@
+BATTLE_RETRY_HELP = Recomece esta batalha do primeiro turno.

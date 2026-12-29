@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = Les objets et badges affichent leurs chiffres :\ndégâts, cibles, tours, Attaque +1\net s'ils se cumulent.
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0} % pour 1 PC par tour
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0} % pour 1 PF par tour
+EXACT_NUMBERS_FP_WHEN_HIT = {0} % pour 1 PF quand touché
+EXACT_NUMBERS_HP_BACK = Jusqu'à 1 PC rendu par attaque
+EXACT_NUMBERS_FP_BACK = Jusqu'à 1 PF rendu par attaque
+EXACT_NUMBERS_IN_DANGER = En danger : {0}
+EXACT_NUMBERS_IN_PERIL = En péril : {0}
+EXACT_NUMBERS_FP = PF {0}
+EXACT_NUMBERS_SP = Énergie Étoile {0}
+EXACT_NUMBERS_HP_A_TURN = PC {0} par tour
+EXACT_NUMBERS_FP_A_TURN = PF {0} par tour

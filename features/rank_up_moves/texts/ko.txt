@@ -1,0 +1,5 @@
+RANK_UP_MOVES_LEGEND_RANK = 레전드 랭크
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = 라네르가 샤인 6개로 울트라 랭크 동료를 한 번 더\n강화합니다. HP가 늘고 새 기술을 배웁니다.\n좀자잔의 보물은 100층에 갈 때마다 6개입니다.
+RANK_UP_MOVES_NEXT = 다음 랭크: {0}
+RANK_UP_MOVES_COST = {0} FP
+RANK_UP_MOVES_NONE = 더 배울 기술이 없음

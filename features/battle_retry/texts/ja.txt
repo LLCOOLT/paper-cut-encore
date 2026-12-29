@@ -1,0 +1,5 @@
+BATTLE_RETRY_PROMPT_TITLE = やられた！
+BATTLE_RETRY_PROMPT_SUB = このバトルを、始まる前の状態からやりなおしますか？
+BATTLE_RETRY_PROMPT_RETRY = このバトルをやりなおす
+BATTLE_RETRY_PROMPT_GAMEOVER = ほかの選択肢
+BATTLE_RETRY_HELP = この バトルを さいしょの ターンから やりなおす。

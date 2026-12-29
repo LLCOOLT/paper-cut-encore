@@ -1,0 +1,4 @@
+STYLISH_REPLAY_OFFER = 回放 {Z}
+STYLISH_REPLAY_SKIP = 回放   跳过 {B}   保存 {Y}
+STYLISH_REPLAY_SAVED = 回放   跳过 {B}   已保存
+STYLISH_REPLAY_WATCHING = 回合回放   跳过 {B}

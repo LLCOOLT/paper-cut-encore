@@ -1,0 +1,14 @@
+CHAMPIONS_MEDALS_CLOSED = Чемпионы ждут, пока ты закончишь историю.
+CHAMPIONS_MEDALS_PAGE = Какое испытание?\nМедали: %s из %s
+CHAMPIONS_MEDALS_TIER = %s\nУсловие: %s
+CHAMPIONS_MEDALS_WIN = Просто победить (1 медаль)
+CHAMPIONS_MEDALS_CONDITION = С условием (2)
+CHAMPIONS_MEDALS_HEAT = Условие и жара (3)
+CHAMPIONS_MEDALS_WON = Побеждён: %s!\n%s: медаль твоя!
+CHAMPIONS_MEDALS_AGAIN = Снова побеждён: %s!
+CHAMPIONS_MEDALS_LOST = На этот раз победа за: %s.
+CHAMPIONS_MEDALS_GAUNTLET_ABOUT = Пять лучших команд, потом чемпион прошлого, без отдыха.\nТвой рекорд: %s из 6
+CHAMPIONS_MEDALS_BOUT = Бой %s: %s!
+CHAMPIONS_MEDALS_GAUNTLET_WON = Ты победил всех!\nНет никого сильнее тебя.
+CHAMPIONS_MEDALS_GAUNTLET_LOST = Тебя остановил: %s.\nВыиграно боёв: %s
+CHAMPIONS_MEDALS_RECORD = Это твоя лучшая серия!

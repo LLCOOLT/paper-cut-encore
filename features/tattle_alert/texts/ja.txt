@@ -1,0 +1,2 @@
+TATTLE_ALERT_TITLE = ものしりのお知らせ
+TATTLE_ALERT_TEXT = ちゅうい！もう会えない敵がいるかも。\nあとで先生のゴミ箱からメモが出ることもあります。

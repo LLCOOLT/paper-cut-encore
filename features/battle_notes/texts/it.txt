@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = Voto: {0}
+BATTLE_NOTES_GRADE_COIN = Voto: {0}   +{1} moneta
+BATTLE_NOTES_GRADE_COINS = Voto: {0}   +{1} monete
+BATTLE_NOTES_LINE_SUPERGUARDS = Inflitti {0}   Subiti {1}   Colpo migliore {2}   Turni {3}   Super difese {4}

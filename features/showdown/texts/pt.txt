@@ -1,0 +1,2 @@
+SHOWDOWN_TITLE = Grande duelo do Glitz Pit
+SHOWDOWN_ABOUT = Batalhas versus em sequência: uma série entre dois\njogadores ou uma noite para 2 a 4 que se revezam.\nCada luta pode ter uma carta com uma regra.\nAs regras ficam no menu Start, em Modos.

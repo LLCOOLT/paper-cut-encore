@@ -1,0 +1,28 @@
+CHAMPIONS_MEDALS_TITLE = Champions' Medals
+CHAMPIONS_MEDALS_ABOUT = Three medals for each team of the Glitz Pit, and a gauntlet.\nFor those who have finished the story.
+CHAMPIONS_MEDALS_CLOSED = The champions wait until you have finished the story.
+# %s: medals, medals in all.
+CHAMPIONS_MEDALS_PAGE = Which challenge?\nMedals: %s of %s
+# %s: the team, its medals.
+CHAMPIONS_MEDALS_TEAM = %s: %s/3
+CHAMPIONS_MEDALS_LEAVE = Leave
+# %s: the team, its condition.
+CHAMPIONS_MEDALS_TIER = %s\nCondition: %s
+CHAMPIONS_MEDALS_WIN = Just win (1 medal)
+CHAMPIONS_MEDALS_CONDITION = With the condition (2)
+CHAMPIONS_MEDALS_HEAT = Condition and heat (3)
+CHAMPIONS_MEDALS_WON = You beat %s!\n%s: the medal is yours!
+CHAMPIONS_MEDALS_AGAIN = You beat %s again!
+CHAMPIONS_MEDALS_BROKEN = Grubba's condition was broken: no medal\nthis time.
+CHAMPIONS_MEDALS_LOST = %s won this one.
+CHAMPIONS_MEDALS_GAUNTLET = Gauntlet
+# %s: the most bouts won.
+CHAMPIONS_MEDALS_GAUNTLET_ABOUT = The best five teams, then a champion of old times, and no rest in between.\nYour best: %s of 6
+CHAMPIONS_MEDALS_START = Start
+# %s: the bout, the opponents.
+CHAMPIONS_MEDALS_BOUT = Bout %s: %s!
+CHAMPIONS_MEDALS_TALON = The Golden Talon
+CHAMPIONS_MEDALS_GAUNTLET_WON = The whole gauntlet is beaten!\nNobody is stronger than you.
+# %s: the opponents, bouts won.
+CHAMPIONS_MEDALS_GAUNTLET_LOST = %s stopped you.\nBouts won: %s
+CHAMPIONS_MEDALS_RECORD = That is your best gauntlet!

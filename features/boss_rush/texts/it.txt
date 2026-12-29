@@ -1,0 +1,1 @@
+BOSS_RUSH_ABOUT = Tutti i boss della storia di fila.\nI PV che ti restano passano alla battaglia dopo.

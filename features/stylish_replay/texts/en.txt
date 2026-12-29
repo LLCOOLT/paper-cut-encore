@@ -1,0 +1,4 @@
+STYLISH_REPLAY_OFFER = Replay {Z}
+STYLISH_REPLAY_SKIP = Replay   Skip {B}   Save {Y}
+STYLISH_REPLAY_SAVED = Replay   Skip {B}   Saved
+STYLISH_REPLAY_WATCHING = Turn replay   Skip {B}

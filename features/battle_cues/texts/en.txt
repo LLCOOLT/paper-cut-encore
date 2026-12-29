@@ -1,0 +1,13 @@
+BATTLE_CUES_TITLE = Battle cues
+
+BATTLE_CUES_PRESS = Action command cue
+BATTLE_CUES_PRESS_ABOUT = A ring closes on an A Button when to press it\nfor a jump, and to guard an enemy jumping at\nyou. Other commands show their own timing.
+
+BATTLE_CUES_STYLISH = Stylish cue
+BATTLE_CUES_STYLISH_ABOUT = A star grows over Mario or the partner\nand blinks while a press of the A Button\nwould make the move Stylish.
+
+BATTLE_CUES_SHAPES = Shape cues
+BATTLE_CUES_SHAPES_ABOUT = Cues differ by shape as well as colour:\na shield for a melee guard, a diamond for\nthrown attacks, a hexagram for spells, and\na star when to press.
+
+BATTLE_CUES_PROJECTILES = Projectile and spell cues
+BATTLE_CUES_PROJECTILES_ABOUT = Adds distinct geometric warnings and\ntrajectory arcs for thrown enemy items\nand elemental or magic spells.

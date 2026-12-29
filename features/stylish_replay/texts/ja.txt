@@ -1,0 +1,4 @@
+STYLISH_REPLAY_OFFER = リプレイ {Z}
+STYLISH_REPLAY_SKIP = リプレイ   スキップ {B}   保存 {Y}
+STYLISH_REPLAY_SAVED = リプレイ   スキップ {B}   保存しました
+STYLISH_REPLAY_WATCHING = ターンのリプレイ   スキップ {B}

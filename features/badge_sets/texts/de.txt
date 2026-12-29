@@ -1,0 +1,10 @@
+BADGE_SETS_STAR = {STICK} drücken: Favorit
+BADGE_SETS_UNSTAR = {STICK} drücken: kein Favorit mehr
+BADGE_SETS_VIEW_WORN = Angelegte Orden   {STICK}
+BADGE_SETS_VIEW_FAVOURITES = Favoriten   {STICK}
+BADGE_SETS_VIEW_JUMP = Sprung   {STICK}
+BADGE_SETS_VIEW_HAMMER = Hammer   {STICK}
+BADGE_SETS_VIEW_COMMAND = Befehle   {STICK}
+BADGE_SETS_VIEW_PARAM = Angriff, Abwehr, Maximum   {STICK}
+BADGE_SETS_VIEW_STATUS = Heilung, Glück   {STICK}
+BADGE_SETS_VIEW_OTHER = Andere   {STICK}

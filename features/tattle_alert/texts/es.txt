@@ -1,0 +1,2 @@
+TATTLE_ALERT_TITLE = Aviso de pistas
+TATTLE_ALERT_TEXT = ¡Atención! Quizá no vuelvas a ver a un enemigo de aquí.\nSu nota aún puede salir en la papelera del profesor.

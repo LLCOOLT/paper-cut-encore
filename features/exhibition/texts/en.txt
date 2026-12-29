@@ -1,0 +1,2 @@
+EXHIBITION_TITLE = Exhibition Matches
+EXHIBITION_ABOUT = Fight any team of the Glitz Pit, just for fun.\nNothing is won or lost for your file.

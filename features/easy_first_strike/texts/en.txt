@@ -1,0 +1,3 @@
+EASY_FIRST_STRIKE_TITLE = Easier First Strikes
+EASY_FIRST_STRIKE_WIDER = Easier First Strikes
+EASY_FIRST_STRIKE_WIDER_ABOUT = Your hammer and stomps reach enemies in the field a little farther. Theirs stays the same.\nThe hammer from the next room.

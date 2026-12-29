@@ -1,0 +1,4 @@
+# Medals for the four games of the Pianta Parlor, and a target each week. On with Paper Cut's "parlor_league"; this is the card with the medals.
+group = extras
+title = PARLOR_LEAGUE_TITLE
+card = button, PARLOR_LEAGUE_CARD

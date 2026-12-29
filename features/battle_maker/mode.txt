@@ -1,0 +1,4 @@
+# Battle maker: battles of the player's own. The rules are in battle_maker.cpp.
+title = BATTLE_MAKER_TITLE
+about = BATTLE_MAKER_ABOUT
+script = battle_maker.as

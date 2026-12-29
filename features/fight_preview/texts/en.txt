@@ -1,0 +1,7 @@
+FIGHT_PREVIEW_TITLE = Before a fight
+
+FIGHT_PREVIEW_ON = Fight preview
+FIGHT_PREVIEW_ON_ABOUT = Near a foe whose kind is in the Tattle Log,\na small card over it names the group\nits fight brings.
+FIGHT_PREVIEW_HEAD = In this fight
+FIGHT_PREVIEW_COUNT = {0} x{1}
+FIGHT_PREVIEW_MORE = , may bring more

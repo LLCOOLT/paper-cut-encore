@@ -1,0 +1,5 @@
+# Paper Cut's exhibition matches and champions' medals (Exhibition matches on its settings page). The fights are in exhibition.cpp.
+title = EXHIBITION_TITLE
+about = EXHIBITION_ABOUT
+script = exhibition.as
+listed = no

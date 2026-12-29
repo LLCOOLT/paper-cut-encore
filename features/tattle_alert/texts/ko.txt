@@ -1,0 +1,2 @@
+TATTLE_ALERT_TITLE = 정보 알림
+TATTLE_ALERT_TEXT = 주의! 다시 만날 수 없는 적이 있을지도 몰라요.\n나중에 박사의 쓰레기통에서 메모가 나올 수도 있어요.

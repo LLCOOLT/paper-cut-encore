@@ -1,0 +1,16 @@
+CHALLENGE_SEALS_TITLE = Challenge seals
+CHALLENGE_SEALS_SEALS = Challenge seals
+CHALLENGE_SEALS_SEALS_ABOUT = A chapter, a boss or the whole story finished with a challenge rule on from the start stamps a seal on the file.
+CHALLENGE_SEALS_SHOW = This file's seals
+CHALLENGE_SEALS_SHOW_ABOUT = Shows the seals of this file when the menu is closed.
+CHALLENGE_SEALS_SHOW_NO = -
+CHALLENGE_SEALS_SHOW_NOW = Show them
+CHALLENGE_SEALS_PROLOGUE = Challenge seal: the prologue!\n{name}
+CHALLENGE_SEALS_CHAPTER = Challenge seal: Chapter {number}!\n{name}
+CHALLENGE_SEALS_STORY = Challenge seal: the whole story!\n{name}
+CHALLENGE_SEALS_BOSS = Challenge seal: {name}
+CHALLENGE_SEALS_UNNAMED = a boss
+CHALLENGE_SEALS_LIST = Chapters: {name}\nBosses: {number}
+CHALLENGE_SEALS_NONE = This file has no challenge seals yet.
+CHALLENGE_SEALS_LIST_PROLOGUE = prologue
+CHALLENGE_SEALS_LIST_STORY = the whole story

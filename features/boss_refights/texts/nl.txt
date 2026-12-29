@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = Baasrevanches
+BOSS_REFIGHTS_ABOUT = Vecht opnieuw tegen een baas die je in je verhaal hebt verslagen.\nJe bestand wint of verliest niets.
+BOSS_REFIGHTS_PAGE = Welke baas?\nIn je verhaal versloeg je er %s van %s.
+BOSS_REFIGHTS_NONE = Je hebt nog geen baas in je verhaal verslagen.
+BOSS_REFIGHTS_LOADOUT = Uitrusting: %s
+BOSS_REFIGHTS_BOSS = %s\nPar: %s beurten. Je medailles: %s van 3.\nZe zijn voor par, geen schade en een volle zaal.
+BOSS_REFIGHTS_WON = Je hebt %s verslagen!\nBeurten: %s (par %s)\nSchade gekregen: %s
+BOSS_REFIGHTS_LOST = %s was deze keer te sterk.
+BOSS_REFIGHTS_FLED = Je bent gevlucht voor %s.

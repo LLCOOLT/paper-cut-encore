@@ -1,0 +1,7 @@
+BATTLE_INFO_ORDER_PERIL = Péril
+BATTLE_INFO_ORDER_LOW_HP = PC bas
+BATTLE_INFO_ORDER_CHARGE = Charge +{0}
+BATTLE_INFO_ORDER_WAIT = Attente
+BATTLE_INFO_CROWD_EMPTY = Personne ne regarde.
+BATTLE_INFO_CROWD_HAMMER_BRO_DOES = Les frères Marto te lancent des marteaux, surtout quand une attaque au marteau échoue.
+BATTLE_INFO_CROWD_DULL_BONES_DOES = Les Dull Bones rapportent très peu d'Énergie Étoile et lancent des os quand le public est mécontent.

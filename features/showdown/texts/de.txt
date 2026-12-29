@@ -1,0 +1,2 @@
+SHOWDOWN_TITLE = Showdown in der Arena
+SHOWDOWN_ABOUT = Versus-Kämpfe hintereinander: ein Satz zwischen zwei\nSpielern oder ein Abend für 2 bis 4, die sich abwechseln.\nVor jedem Kampf kann eine Regelkarte gezogen werden.\nDie Regeln stehen im Startmenü unter Modi.

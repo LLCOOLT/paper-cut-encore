@@ -1,0 +1,8 @@
+RANK_UP_MOVES_TITLE = Rank-up moves
+RANK_UP_MOVES_SHOWS = Rank-up moves
+RANK_UP_MOVES_SHOWS_ABOUT = At Merlon's, beside the list of partners: the move\neach learns at the next rank, its FP and what\nit does.
+RANK_UP_MOVES_LEGEND_RANK = Legend rank
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = Merlon raises an Ultra partner once more, for 6 Shine\nSprites: more HP and a new move. Bonetail's\nhoard holds 6, on each trip to the Pit's last floor.
+RANK_UP_MOVES_NEXT = Next rank: {0}
+RANK_UP_MOVES_COST = {0} FP
+RANK_UP_MOVES_NONE = Nothing more to learn

@@ -1,0 +1,4 @@
+# The dojo: practice of action commands and guards on an enemy that never falls. The rules are in dojo.cpp.
+title = DOJO_TITLE
+about = DOJO_ABOUT
+script = dojo.as

@@ -1,0 +1,4 @@
+STYLISH_REPLAY_OFFER = Revoir {Z}
+STYLISH_REPLAY_SKIP = Revoir   Passer {B}   Sauvegarder {Y}
+STYLISH_REPLAY_SAVED = Revoir   Passer {B}   Sauvegardé
+STYLISH_REPLAY_WATCHING = Tour revu   Passer {B}

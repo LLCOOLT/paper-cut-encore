@@ -1,0 +1,4 @@
+STYLISH_REPLAY_OFFER = Wiederholung {Z}
+STYLISH_REPLAY_SKIP = Wiederholung   Überspringen {B}   Speichern {Y}
+STYLISH_REPLAY_SAVED = Wiederholung   Überspringen {B}   Gespeichert
+STYLISH_REPLAY_WATCHING = Zug-Wiederholung   Überspringen {B}

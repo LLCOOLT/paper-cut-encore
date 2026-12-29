@@ -1,0 +1,7 @@
+BATTLE_INFO_ORDER_PERIL = だいピンチ
+BATTLE_INFO_ORDER_LOW_HP = HPわずか
+BATTLE_INFO_ORDER_CHARGE = ため＋{0}
+BATTLE_INFO_ORDER_WAIT = まち
+BATTLE_INFO_CROWD_EMPTY = だれも みていない。
+BATTLE_INFO_CROWD_HAMMER_BRO_DOES = ハンマーブロスは ハンマーを なげてくる。ハンマーこうげきを しっぱいすると とくに。
+BATTLE_INFO_CROWD_DULL_BONES_DOES = ホネノコの くれる スターパワーは ごくわずか。おきゃくが ふきげんだと ホネを なげる。

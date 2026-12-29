@@ -1,0 +1,4 @@
+# Box Office: tickets for what the other modes give to do, and what they buy.
+title = BOX_OFFICE_TITLE
+about = BOX_OFFICE_ABOUT
+script = box_office.as

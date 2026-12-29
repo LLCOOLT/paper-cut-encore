@@ -1,0 +1,3 @@
+TACTICS_EXTRAS_TITLE = Tactics extras
+TACTICS_EXTRAS_ON = Tactics extras
+TACTICS_EXTRAS_ON_ABOUT = Shows a compact battle helper bar with quick party HP/FP, turn info, and shortcut reminders.

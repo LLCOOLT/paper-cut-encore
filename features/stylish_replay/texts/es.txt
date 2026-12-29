@@ -1,0 +1,4 @@
+STYLISH_REPLAY_OFFER = Repetición {Z}
+STYLISH_REPLAY_SKIP = Repetición   Saltar {B}   Guardar {Y}
+STYLISH_REPLAY_SAVED = Repetición   Saltar {B}   Guardado
+STYLISH_REPLAY_WATCHING = Turno repetido   Saltar {B}

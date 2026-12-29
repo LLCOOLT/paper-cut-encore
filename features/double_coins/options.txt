@@ -1,0 +1,5 @@
+# Twice the coins from battles.
+group = battle
+title = DOUBLE_COINS_TITLE
+script = double_coins.as
+battles = switch, off, DOUBLE_COINS_BATTLES

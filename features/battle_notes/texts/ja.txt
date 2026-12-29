@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = ひょうか：{0}
+BATTLE_NOTES_GRADE_COIN = ひょうか：{0}   コイン＋{1}
+BATTLE_NOTES_GRADE_COINS = ひょうか：{0}   コイン＋{1}
+BATTLE_NOTES_LINE_SUPERGUARDS = あたえた {0}   うけた {1}   さいだい {2}   ターン {3}   スーパーガード {4}

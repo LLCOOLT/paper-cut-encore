@@ -1,0 +1,5 @@
+BATTLE_RETRY_PROMPT_TITLE = Verslagen
+BATTLE_RETRY_PROMPT_SUB = Dit gevecht opnieuw, met alles zoals ervoor?
+BATTLE_RETRY_PROMPT_RETRY = Gevecht opnieuw
+BATTLE_RETRY_PROMPT_GAMEOVER = Andere keuzes
+BATTLE_RETRY_HELP = Begin dit gevecht opnieuw vanaf de eerste beurt.

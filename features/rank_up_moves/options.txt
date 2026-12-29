@@ -1,0 +1,4 @@
+group = helpers
+title = RANK_UP_MOVES_TITLE
+shows = switch, on, RANK_UP_MOVES_SHOWS
+legend_rank = switch, off, RANK_UP_MOVES_LEGEND_RANK

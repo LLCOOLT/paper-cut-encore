@@ -1,0 +1,4 @@
+# Champions' medals: three medals for each team of the Glitz Pit, and a gauntlet. The rules are in champions_medals.cpp.
+title = CHAMPIONS_MEDALS_TITLE
+about = CHAMPIONS_MEDALS_ABOUT
+script = champions_medals.as

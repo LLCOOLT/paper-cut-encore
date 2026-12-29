@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = Przedmioty i odznaki pokazują swoje liczby:\nobrażenia, cele, tury, Atak +1\ni czy się sumują.
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0}% na 1 HP co turę
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0}% na 1 FP co turę
+EXACT_NUMBERS_FP_WHEN_HIT = {0}% na 1 FP po trafieniu
+EXACT_NUMBERS_HP_BACK = Do 1 HP z powrotem za atak
+EXACT_NUMBERS_FP_BACK = Do 1 FP z powrotem za atak
+EXACT_NUMBERS_IN_DANGER = W Danger: {0}
+EXACT_NUMBERS_IN_PERIL = W Peril: {0}
+EXACT_NUMBERS_FP = FP {0}
+EXACT_NUMBERS_SP = Star Power {0}
+EXACT_NUMBERS_HP_A_TURN = HP {0} co turę
+EXACT_NUMBERS_FP_A_TURN = FP {0} co turę

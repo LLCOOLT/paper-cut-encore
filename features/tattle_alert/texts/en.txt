@@ -1,0 +1,4 @@
+TATTLE_ALERT_TITLE = Tattle heads-up
+TATTLE_ALERT_SHOWS = Tattle heads-up
+TATTLE_ALERT_SHOWS_ABOUT = Says so when a foe may never be met again and\nisn't in the Tattle Log yet. It never names\nthe foe.
+TATTLE_ALERT_TEXT = Heads-up! You may never meet a foe here again.\nIts tattle can still turn up in the professor's trash.

@@ -1,0 +1,2 @@
+SHOWDOWN_TITLE = Grand show des Arènes
+SHOWDOWN_ABOUT = Des combats versus à la suite : une série entre deux\njoueurs ou une soirée à 2, 3 ou 4 qui se relaient.\nChaque combat peut avoir une carte avec une règle.\nLes règles sont dans le menu Start, Modes.

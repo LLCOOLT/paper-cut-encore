@@ -1,0 +1,4 @@
+# Boss refights: one battle against a boss the story has already beaten. The rules are in boss_refights.cpp.
+title = BOSS_REFIGHTS_TITLE
+about = BOSS_REFIGHTS_ABOUT
+script = boss_refights.as

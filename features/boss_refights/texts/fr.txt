@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = Revanches de boss
+BOSS_REFIGHTS_ABOUT = Affronte à nouveau un boss que tu as vaincu dans ton histoire.\nRien n'est gagné ni perdu pour ta partie.
+BOSS_REFIGHTS_PAGE = Quel boss ?\nTon histoire en a vaincu %s sur %s.
+BOSS_REFIGHTS_NONE = Tu n'as encore vaincu aucun boss dans ton histoire.
+BOSS_REFIGHTS_LOADOUT = Équipement : %s
+BOSS_REFIGHTS_BOSS = %s\nPar : %s tours. Tes médailles : %s sur 3.\nElles récompensent le par, aucun dégât subi et une salle comble.
+BOSS_REFIGHTS_WON = Tu as vaincu %s !\nTours : %s (par %s)\nDégâts subis : %s
+BOSS_REFIGHTS_LOST = %s était trop fort cette fois.
+BOSS_REFIGHTS_FLED = Tu as fui devant %s.

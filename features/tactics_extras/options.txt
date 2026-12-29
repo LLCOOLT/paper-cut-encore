@@ -1,0 +1,3 @@
+group = helpers
+title = TACTICS_EXTRAS_TITLE
+on = switch, off, TACTICS_EXTRAS_ON

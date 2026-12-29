@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = 아이템과 배지 설명에 수치가 나옵니다:\n피해, 대상, 턴, 공격 +1,\n그리고 중첩 여부.
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0}% 확률로 턴마다 HP 1
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0}% 확률로 턴마다 FP 1
+EXACT_NUMBERS_FP_WHEN_HIT = {0}% 확률로 맞으면 FP 1
+EXACT_NUMBERS_HP_BACK = 공격마다 HP 최대 1 회복
+EXACT_NUMBERS_FP_BACK = 공격마다 FP 최대 1 회복
+EXACT_NUMBERS_IN_DANGER = Danger일 때: {0}
+EXACT_NUMBERS_IN_PERIL = Peril일 때: {0}
+EXACT_NUMBERS_FP = FP {0}
+EXACT_NUMBERS_SP = Star Power {0}
+EXACT_NUMBERS_HP_A_TURN = 턴마다 HP {0}
+EXACT_NUMBERS_FP_A_TURN = 턴마다 FP {0}

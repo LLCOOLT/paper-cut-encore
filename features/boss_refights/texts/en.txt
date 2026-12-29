@@ -1,0 +1,15 @@
+BOSS_REFIGHTS_TITLE = Boss Refights
+BOSS_REFIGHTS_ABOUT = Fight a boss you have beaten in your story again.\nNothing is won or lost for your file.
+# %s: bosses beaten, bosses in all.
+BOSS_REFIGHTS_PAGE = Which boss?\nYour story has beaten %s of %s.
+BOSS_REFIGHTS_NONE = You have not beaten a boss in your story yet.
+BOSS_REFIGHTS_LOADOUT = Loadout: %s
+BOSS_REFIGHTS_LEAVE = Leave
+# %s: the boss, rounds, medals.
+BOSS_REFIGHTS_BOSS = %s\nPar: %s rounds. Your medals: %s of 3.\nThey are for par, no damage taken and a full house.
+BOSS_REFIGHTS_FIGHT = Fight!
+# %s: the boss, rounds, par, damage.
+BOSS_REFIGHTS_WON = You beat %s!\nRounds: %s (par %s)\nDamage taken: %s
+BOSS_REFIGHTS_MEDALS = Medals: %s
+BOSS_REFIGHTS_LOST = %s was too strong this time.
+BOSS_REFIGHTS_FLED = You ran away from %s.

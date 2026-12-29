@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = Revanches contra chefes
+BOSS_REFIGHTS_ABOUT = Enfrente de novo um chefe que você já venceu na sua história.\nSeu arquivo não ganha nem perde nada.
+BOSS_REFIGHTS_PAGE = Qual chefe?\nSua história venceu %s de %s.
+BOSS_REFIGHTS_NONE = Você ainda não venceu nenhum chefe na sua história.
+BOSS_REFIGHTS_LOADOUT = Equipamento: %s
+BOSS_REFIGHTS_BOSS = %s\nPar: %s turnos. Suas medalhas: %s de 3.\nSão pelo par, por não sofrer dano e pela casa cheia.
+BOSS_REFIGHTS_WON = Você venceu %s!\nTurnos: %s (par %s)\nDano sofrido: %s
+BOSS_REFIGHTS_LOST = %s foi forte demais desta vez.
+BOSS_REFIGHTS_FLED = Você fugiu de %s.

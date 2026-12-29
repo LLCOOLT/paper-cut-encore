@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = У предметов и значков видны их числа:\nурон, цели, ходы, Атака +1\nи складываются ли они.
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0}%: 1 HP за ход
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0}%: 1 FP за ход
+EXACT_NUMBERS_FP_WHEN_HIT = {0}%: 1 FP при ударе по тебе
+EXACT_NUMBERS_HP_BACK = До 1 HP обратно за атаку
+EXACT_NUMBERS_FP_BACK = До 1 FP обратно за атаку
+EXACT_NUMBERS_IN_DANGER = В Danger: {0}
+EXACT_NUMBERS_IN_PERIL = В Peril: {0}
+EXACT_NUMBERS_FP = FP {0}
+EXACT_NUMBERS_SP = Star Power {0}
+EXACT_NUMBERS_HP_A_TURN = HP {0} за ход
+EXACT_NUMBERS_FP_A_TURN = FP {0} за ход

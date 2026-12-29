@@ -1,0 +1,24 @@
+# %1, %2, %3: medals, games and results.
+PARLOR_LEAGUE_TITLE = Parlor league
+PARLOR_LEAGUE_CARD = League card
+PARLOR_LEAGUE_CARD_ABOUT = Your medals, what the next ones take,\nand this week's target.
+PARLOR_LEAGUE_NO_FILE = Load a file first.
+PARLOR_LEAGUE_OFF = Turn the Parlor league on first.
+PARLOR_LEAGUE_TEXT = %1 of 12 medals.\nThis week: %2, %3 or better.\n%4
+PARLOR_LEAGUE_WEEK_OPEN = It pays 30 tokens.
+PARLOR_LEAGUE_WEEK_MET = Met!
+PARLOR_LEAGUE_ROW = %1: %2
+PARLOR_LEAGUE_ABOUT_GAME = %1\nBronze %2, silver %3, gold %4.
+PARLOR_LEAGUE_NONE = no medal yet
+PARLOR_LEAGUE_TIER_0 = Bronze
+PARLOR_LEAGUE_TIER_1 = Silver
+PARLOR_LEAGUE_TIER_2 = Gold
+PARLOR_LEAGUE_GAME_0 = Plane Game
+PARLOR_LEAGUE_GAME_1 = Paper Game
+PARLOR_LEAGUE_GAME_2 = Tube Game
+PARLOR_LEAGUE_GAME_3 = Boat Game
+PARLOR_LEAGUE_METERS = %1 m
+PARLOR_LEAGUE_SECONDS = %1 seconds
+PARLOR_LEAGUE_WON = %1 medal in the %2! %3 tokens.
+PARLOR_LEAGUE_WON_ALL = Every medal is yours! 100 tokens.
+PARLOR_LEAGUE_WON_WEEK = This week's target is met! 30 tokens.

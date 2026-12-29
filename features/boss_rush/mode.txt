@@ -1,0 +1,5 @@
+# Paper Cut's boss rush, boss refights and endless Glitz Pit (Modes on its settings page). The rules are in boss_rush.cpp.
+title = BOSS_RUSH_TITLE
+about = BOSS_RUSH_ABOUT
+script = boss_rush.as
+listed = no

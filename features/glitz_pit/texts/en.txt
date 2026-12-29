@@ -1,0 +1,3 @@
+GLITZ_PIT_TITLE = Glitz Pit kindness
+GLITZ_PIT_KEEPS_RANK = Glitz Pit kindness
+GLITZ_PIT_KEEPS_RANK_ABOUT = A lost match in the Glitz Pit costs no rank.

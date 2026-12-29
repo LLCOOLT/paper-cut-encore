@@ -1,0 +1,7 @@
+BATTLE_INFO_ORDER_PERIL = Peril
+BATTLE_INFO_ORDER_LOW_HP = Mało HP
+BATTLE_INFO_ORDER_CHARGE = Ładunek +{0}
+BATTLE_INFO_ORDER_WAIT = Czeka
+BATTLE_INFO_CROWD_EMPTY = Nikt nie patrzy.
+BATTLE_INFO_CROWD_HAMMER_BRO_DOES = Hammer Bros. rzucają w ciebie młotami, zwłaszcza gdy atak młotem się nie uda.
+BATTLE_INFO_CROWD_DULL_BONES_DOES = Dull Bones dają bardzo mało Star Power i rzucają kośćmi, gdy publiczność jest niezadowolona.

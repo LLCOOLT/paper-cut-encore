@@ -1,0 +1,4 @@
+# The player's own sets of rules, named, and shared as codes.
+group = tools
+title = YOUR_CHALLENGES_TITLE
+open = switch, off, YOUR_CHALLENGES_OPEN

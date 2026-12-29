@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = Rewanże z bossami
+BOSS_REFIGHTS_ABOUT = Zmierz się ponownie z bossem, którego już pokonałeś w swojej historii.\nTwój plik nic nie zyska ani nie straci.
+BOSS_REFIGHTS_PAGE = Który boss?\nW twojej historii pokonano %s z %s.
+BOSS_REFIGHTS_NONE = W swojej historii nie pokonałeś jeszcze żadnego bossa.
+BOSS_REFIGHTS_LOADOUT = Wyposażenie: %s
+BOSS_REFIGHTS_BOSS = %s\nPar: %s tur. Twoje medale: %s z 3.\nSą za par, brak obrażeń i pełną salę.
+BOSS_REFIGHTS_WON = Pokonany: %s!\nTury: %s (par %s)\nOtrzymane obrażenia: %s
+BOSS_REFIGHTS_LOST = %s tym razem okazał się za silny.
+BOSS_REFIGHTS_FLED = Uciekłeś. Przeciwnik: %s.

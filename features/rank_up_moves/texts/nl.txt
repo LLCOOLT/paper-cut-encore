@@ -1,0 +1,5 @@
+RANK_UP_MOVES_LEGEND_RANK = Legenderang
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = Merlon verhoogt een Ultra-partner nog eens voor 6\nzonnetekens: meer HP en een nieuwe aanval. Ivora's\nschat telt er 6, bij elke tocht naar de bodem.
+RANK_UP_MOVES_NEXT = Volgende rang: {0}
+RANK_UP_MOVES_COST = {0} BP
+RANK_UP_MOVES_NONE = Niets meer te leren

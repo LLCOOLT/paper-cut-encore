@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = Nota: {0}
+BATTLE_NOTES_GRADE_COIN = Nota: {0}   +{1} moneda
+BATTLE_NOTES_GRADE_COINS = Nota: {0}   +{1} monedas
+BATTLE_NOTES_LINE_SUPERGUARDS = Hecho {0}   Recibido {1}   Mejor golpe {2}   Turnos {3}   Súper Defensas {4}

@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = Bosskämpfe
+BOSS_REFIGHTS_ABOUT = Kämpfe noch einmal gegen einen Boss, den du in deiner Geschichte besiegt hast.\nFür deinen Spielstand ändert sich nichts.
+BOSS_REFIGHTS_PAGE = Welcher Boss?\nIn deiner Geschichte hast du %s von %s besiegt.
+BOSS_REFIGHTS_NONE = Du hast in deiner Geschichte noch keinen Boss besiegt.
+BOSS_REFIGHTS_LOADOUT = Ausrüstung: %s
+BOSS_REFIGHTS_BOSS = %s\nPar: %s Runden. Deine Medaillen: %s von 3.\nEs gibt sie für Par, keinen Schaden und ein volles Haus.
+BOSS_REFIGHTS_WON = Du hast %s besiegt!\nRunden: %s (Par %s)\nErlittener Schaden: %s
+BOSS_REFIGHTS_LOST = %s war diesmal zu stark.
+BOSS_REFIGHTS_FLED = Du bist vor %s geflohen.

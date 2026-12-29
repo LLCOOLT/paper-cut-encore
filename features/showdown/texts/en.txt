@@ -1,0 +1,2 @@
+SHOWDOWN_TITLE = Glitz Pit Showdown
+SHOWDOWN_ABOUT = Versus battles in a row: a best-of set between two\nplayers, or a night for 2 to 4 who pass the controllers.\nGrubba can draw a card for each bout.\nThe rules are in the Start menu's Modes.

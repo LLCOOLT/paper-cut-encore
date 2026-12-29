@@ -1,0 +1,4 @@
+ENEMY_HP_TITLE = Enemy HP
+
+ENEMY_HP_ON = See enemy HP
+ENEMY_HP_ON_ABOUT = Every enemy's HP shows as a tattled one's\ndoes, before Goombella has tattled it.\nTattling still fills the Tattle Log.

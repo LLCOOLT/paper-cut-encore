@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = Voorwerpen en badges tonen hun getallen:\nschade, doelwitten, beurten, Aanval +1\nen of ze optellen.
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0}% op 1 HP per beurt
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0}% op 1 FP per beurt
+EXACT_NUMBERS_FP_WHEN_HIT = {0}% op 1 FP bij een klap
+EXACT_NUMBERS_HP_BACK = Tot 1 HP terug per aanval
+EXACT_NUMBERS_FP_BACK = Tot 1 FP terug per aanval
+EXACT_NUMBERS_IN_DANGER = In Danger: {0}
+EXACT_NUMBERS_IN_PERIL = In Peril: {0}
+EXACT_NUMBERS_FP = FP {0}
+EXACT_NUMBERS_SP = Star Power {0}
+EXACT_NUMBERS_HP_A_TURN = HP {0} per beurt
+EXACT_NUMBERS_FP_A_TURN = FP {0} per beurt

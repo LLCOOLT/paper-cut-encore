@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = 보스 재대결
+BOSS_REFIGHTS_ABOUT = 이야기에서 쓰러뜨린 보스와 다시 싸웁니다.\n파일에서 얻거나 잃는 것은 없습니다.
+BOSS_REFIGHTS_PAGE = 어느 보스와 싸울까요?\n이야기에서 쓰러뜨린 보스: %s / %s
+BOSS_REFIGHTS_NONE = 이야기에서 쓰러뜨린 보스가 아직 없습니다.
+BOSS_REFIGHTS_LOADOUT = 장비 구성: %s
+BOSS_REFIGHTS_BOSS = %s\n목표: %s턴. 메달: %s / 3.\n목표 달성, 피해 없음, 만석으로 받습니다.
+BOSS_REFIGHTS_WON = %s 격파!\n턴: %s (목표 %s)\n받은 피해: %s
+BOSS_REFIGHTS_LOST = 이번에는 상대가 너무 강했습니다: %s
+BOSS_REFIGHTS_FLED = 도망쳤습니다. 상대: %s

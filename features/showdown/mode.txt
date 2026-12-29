@@ -1,0 +1,4 @@
+# Glitz Pit Showdown: many versus battles in a row. What happens is in features/versus.
+title = SHOWDOWN_TITLE
+about = SHOWDOWN_ABOUT
+script = showdown.as

@@ -1,0 +1,144 @@
+GLITZ_CAREER_TITLE = Glitz Pit Career
+GLITZ_CAREER_ABOUT = Climb from the 20th place to the belt and defend it.\nThis career has a Mario of its own; its savings go to your file.
+GLITZ_CAREER_DIFFICULTY = Difficulty of a new career
+GLITZ_CAREER_DIFFICULTY_ABOUT = Easy: weaker fighters and cheap rests.\nHard: tougher fighters, and a defeat costs a place.
+GLITZ_CAREER_DIFFICULTY_EASY = Easy
+GLITZ_CAREER_DIFFICULTY_NORMAL = Normal
+GLITZ_CAREER_DIFFICULTY_HARD = Hard
+
+GLITZ_CAREER_DOOR = Welcome to the Glitz Pit!\nDo you want to sign up?
+# %s: the place, fans.
+GLITZ_CAREER_DOOR_ON = Welcome back!\nYour place: %s\nYour fans: %s
+GLITZ_CAREER_CONTINUE = Continue
+GLITZ_CAREER_NEW = New career
+GLITZ_CAREER_NEW_ASK = That ends the career you have.\nReally begin a new one?
+GLITZ_CAREER_LEAVE = Leave
+GLITZ_CAREER_STYLE = Before your first match: how do you like to fight?
+GLITZ_CAREER_SLUGGER = Slugger
+GLITZ_CAREER_SLUGGER_ABOUT = Slugger: tough and hard-hitting. HP 25, FP 10, BP 9.
+GLITZ_CAREER_BALANCED = Balanced
+GLITZ_CAREER_BALANCED_ABOUT = Balanced: a bit of everything. HP 20, FP 15, BP 12.
+GLITZ_CAREER_STRATEGIST = Strategist
+GLITZ_CAREER_STRATEGIST_ABOUT = Strategist: more FP and badges. HP 15, FP 20, BP 15.
+GLITZ_CAREER_WELCOME = Welcome to the Glitz Pit, rookie! I'm Jolene, and I keep this locker room running.\nGrubba books your matches. Between matches you get one free turn with me: training, a sponsor deal or a free rest.
+
+# %s: the place, fans, coins, HP, the most HP, FP, the most FP.
+GLITZ_CAREER_LOCKER = Place %s, %s fans, %s coins\nHP %s/%s, FP %s/%s
+GLITZ_CAREER_MATCH = Matches
+GLITZ_CAREER_FREE_TURN = Your free turn
+GLITZ_CAREER_REST = Rest (%s coins)
+GLITZ_CAREER_SHOP = Shop
+GLITZ_CAREER_BADGES = Badges
+GLITZ_CAREER_PARTNER = Partner
+GLITZ_CAREER_RECORD = Career record
+GLITZ_CAREER_RETIRE = Retire for good
+GLITZ_CAREER_RETIRE_ASK = Or are you hanging up your gloves for good?
+GLITZ_CAREER_PAUSE = Take a break
+GLITZ_CAREER_RESTED = You slept well. Everybody is as good as new!
+
+GLITZ_CAREER_OFFERS = Kid, you've got options! Pick your fight.
+GLITZ_CAREER_OFFER_NEXT = %s
+GLITZ_CAREER_OFFER_STEP_UP = Step up: %s
+GLITZ_CAREER_OFFER_GRUDGE = Grudge: %s
+GLITZ_CAREER_SPARRING = Sparring match
+# %s: the opponents, the purse, the condition, what the crowd wants.
+GLITZ_CAREER_OFFER = %s\nPurse: %s coins\nCondition: %s\nThe crowd says: %s
+GLITZ_CAREER_NO_CONDITION = none
+GLITZ_CAREER_FIGHT = Fight!
+GLITZ_CAREER_GOAL_0 = Land 3 Stylish moves!
+GLITZ_CAREER_GOAL_1 = Show a Superguard!
+GLITZ_CAREER_GOAL_2 = Take no damage!
+GLITZ_CAREER_GOAL_3 = Win within 3 turns!
+GLITZ_CAREER_GOAL_4 = Use no items!
+GLITZ_CAREER_GOAL_5 = Use no FP!
+GLITZ_CAREER_GOAL_6 = Land a hit of 5 or more!
+GLITZ_CAREER_GOAL_7 = Fill two fifths of the seats!
+
+# %s: the opponents, the purse, how much of it is saved.
+GLITZ_CAREER_WON = Grubba paid your purse: %s coins. %s of them go to your savings.
+# %s: new fans, all fans.
+GLITZ_CAREER_FANS = The crowd loved it: %s new fans.
+GLITZ_CAREER_FANS_GOAL = You gave the crowd what they asked for, so the fans came out in droves!\nThe crowd loved it: %s new fans.
+GLITZ_CAREER_SPONSORS_PAY = Your sponsors sent %s coins.
+GLITZ_CAREER_DEAL_MET = Your sponsor deal paid off: %s coins!
+GLITZ_CAREER_DEAL_MISSED = The sponsor deal wasn't met, so no bonus this time.
+GLITZ_CAREER_SPONSOR = A new sponsor signed on! They sent you a badge: %s.
+GLITZ_CAREER_RIVAL_LETTER = Oh, and a letter came for you. It says...\n"Hey, rookie. We've seen your kind come and go. Stay out of our way. --%s"
+GLITZ_CAREER_RIVAL_BEATEN = Oh, and a letter came for you. It says...\n"...Fine. You beat us fair and square. Don't let it go to your head. --%s"
+GLITZ_CAREER_RIVAL_PASSED = Oh, and a letter came for you. It says...\n"You skipped right past us?! This isn't over, you hear me?! --%s"
+GLITZ_CAREER_YOSHI = Oh, and that egg in your locker hatched! The little Yoshi wants to fight at your side.
+GLITZ_CAREER_MAJOR = And you made the major league! Your new locker room is this way.
+GLITZ_CAREER_CHAMPION = You're the champion of the Glitz Pit now! Your partners trained with the best: they're all at Super rank.\nA champion has to defend the belt, though. Grubba has challengers lined up.
+GLITZ_CAREER_HALL = You beat %s! Nobody's left to challenge you. Hall of Fame, Mario!
+GLITZ_CAREER_RANK = You're ranked number %s now.
+# %s: the opponents, fans lost.
+GLITZ_CAREER_LOST = Tough break out there. The crowd's a fickle bunch.
+GLITZ_CAREER_BROKEN = You won the fight, but you broke Grubba's condition, so it counts as a loss.
+GLITZ_CAREER_DROPPED = And you dropped a place in the ranking. Get it back!
+GLITZ_CAREER_FLED = You ran away. The offers still stand.
+GLITZ_CAREER_SPAR_WON = Good workout! Sparring won't move your rank, but it keeps you sharp.
+GLITZ_CAREER_SPAR_LOST = Good workout! Sparring won't move your rank, but it keeps you sharp.
+
+GLITZ_CAREER_FREE_TURN_ASK = A free turn! How will you spend it?
+GLITZ_CAREER_TRAIN = Train
+GLITZ_CAREER_TRAIN_ASK = Grubba's gym is open. What do you want to work on?
+GLITZ_CAREER_TRAIN_HP = 5 more HP
+GLITZ_CAREER_TRAIN_FP = 5 more FP
+GLITZ_CAREER_TRAIN_BP = 3 more BP
+GLITZ_CAREER_FREE_REST = Rest
+GLITZ_CAREER_DEAL = Sponsor deal
+GLITZ_CAREER_DEAL_ASK = Two sponsors want a word. Sign one, and they'll pay if you do as they ask next match.
+# %s: the goal, coins.
+GLITZ_CAREER_DEAL_ROW = %s %s coins
+GLITZ_CAREER_DEAL_SIGNED = Signed! Remember the deal next match: %s
+
+# %s: the badge, its points.
+GLITZ_CAREER_BADGE_ON = On: %s (%s BP)
+GLITZ_CAREER_BADGE_OFF = Off: %s (%s BP)
+GLITZ_CAREER_BADGES_ASK = Which badges do you wear?\nBP left: %s of %s
+GLITZ_CAREER_NO_BP = You don't have enough BP for it.
+# %s: coins, items, the most items.
+GLITZ_CAREER_SHOP_ASK = What will it be?\nYour coins: %s\nYour items: %s of %s
+GLITZ_CAREER_WARE = %s: %s coins
+GLITZ_CAREER_BOUGHT = You have bought: %s
+GLITZ_CAREER_FULL = Your pockets are full.
+GLITZ_CAREER_NO_COINS = You don't have enough coins.
+GLITZ_CAREER_PARTNER_ASK = Who comes along first?
+# %s: HP.
+GLITZ_CAREER_GOOMBELLA = Goombella (%s HP)
+GLITZ_CAREER_KOOPS = Koops (%s HP)
+GLITZ_CAREER_FLURRIE = Flurrie (%s HP)
+GLITZ_CAREER_YOSHI_NAME = Yoshi (%s HP)
+
+# %s: wins, defeats, the longest run of wins.
+GLITZ_CAREER_RECORD_NOW = This career: %s wins, %s defeats\nMost wins in a row: %s
+# %s: the place, defences, fans.
+GLITZ_CAREER_RECORD_BEST = Your best place: %s\nTitle defences: %s\nMost fans: %s
+GLITZ_CAREER_RECORD_NONE = You have not won a match yet.
+# %s: wins, fans, the place.
+GLITZ_CAREER_END = What a career!\nWins: %s, fans: %s\nLast place: %s
+GLITZ_CAREER_COINS = %s coins
+GLITZ_CAREER_HOME = Sent home to your file: %s
+GLITZ_CAREER_CROWD_MISSED = The crowd didn't get what they asked for, though.
+GLITZ_CAREER_STREAK = That's %s wins in a row! The fans love a streak.
+GLITZ_CAREER_DEFENCE = That's %s of %s title defences. The belt stays here!
+GLITZ_CAREER_LOST_FANS = You lost %s fans, but they'll come back if you win in style.
+GLITZ_CAREER_NO_FANS = You had no fans to lose yet. Win in style and they'll come.
+GLITZ_CAREER_RANK_SAFE = Your rank is safe. Grubba will give you another shot.
+GLITZ_CAREER_TRAIN_HP_DONE = Grubba's gym did the trick! Max HP up by 5.
+GLITZ_CAREER_TRAIN_FP_DONE = All that stretching paid off! Max FP up by 5.
+GLITZ_CAREER_TRAIN_BP_DONE = You studied the badge charts all night! BP up by 3.
+GLITZ_CAREER_RIVAL_WON = Oh, and a letter came for you. It says...\n"Ha! Told you so. Back of the line, rookie! --%s"
+GLITZ_CAREER_RIVAL_NEAR = Oh, and a letter came for you. It says...\n"So you made it this far. Meet us in the ring, if you've got the guts. --%s"
+GLITZ_CAREER_HAWK_MAJOR = Oh, and a letter came for you. It says...\n"Heard some no-name's climbing the ranks. The Hawk's gonna RAWK you when you get up here! --%s"
+GLITZ_CAREER_HAWK_TITLE = Oh, and a letter came for you. It says...\n"Big match coming, chump. Hope you like the taste of canvas! --%s"
+GLITZ_CAREER_PAPER_WON_0 = Glitz Pit Gazette: "%s KO'd! Who IS this new guy?"
+GLITZ_CAREER_PAPER_WON_1 = Glitz Pit Gazette: "Crowd goes wild as %s hit the mat!"
+GLITZ_CAREER_PAPER_WON_2 = Glitz Pit Gazette: "Rookie sensation topples %s!"
+GLITZ_CAREER_PAPER_LOST_0 = Glitz Pit Gazette: "Rising star stumbles against %s!"
+GLITZ_CAREER_PAPER_LOST_1 = Glitz Pit Gazette: "%s hand out a lesson!"
+GLITZ_CAREER_PAPER_HALL = Glitz Pit Gazette: "A LEGEND! The champ floors %s!"
+GLITZ_CAREER_PAPER_BELT = Glitz Pit Gazette: "NEW CHAMPION CROWNED!"
+GLITZ_CAREER_PAPER_DEFENCE = Glitz Pit Gazette: "Champ keeps the belt against %s!"
+GLITZ_CAREER_PAPER_STEP_UP = Glitz Pit Gazette: "Ranking shake-up! %s leapfrogged!"
+GLITZ_CAREER_PAPER_GRUDGE = Glitz Pit Gazette: "Grudge match settled! %s humbled!"

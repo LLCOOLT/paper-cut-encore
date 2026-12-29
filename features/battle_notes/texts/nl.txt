@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = Cijfer: {0}
+BATTLE_NOTES_GRADE_COIN = Cijfer: {0}   +{1} munt
+BATTLE_NOTES_GRADE_COINS = Cijfer: {0}   +{1} munten
+BATTLE_NOTES_LINE_SUPERGUARDS = Gedaan {0}   Gekregen {1}   Beste klap {2}   Beurten {3}   Superguards {4}

@@ -1,0 +1,5 @@
+RANK_UP_MOVES_LEGEND_RANK = Rang Légende
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = Merlon élève encore un ami Ultra pour 6 Soleils : plus\nde PC et une nouvelle attaque. Le trésor d'Occicroc\nen contient 6, à chaque descente au fond du donjon.
+RANK_UP_MOVES_NEXT = Prochain rang : {0}
+RANK_UP_MOVES_COST = {0} PF
+RANK_UP_MOVES_NONE = Plus rien à apprendre

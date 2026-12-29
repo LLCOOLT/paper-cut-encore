@@ -1,0 +1,2 @@
+TATTLE_ALERT_TITLE = Rappel d'indics
+TATTLE_ALERT_TEXT = Attention ! Un ennemi ici ne reviendra peut-être plus.\nSa fiche peut encore finir dans la poubelle du prof.

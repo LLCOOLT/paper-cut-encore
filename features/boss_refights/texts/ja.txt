@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = ボスと さいせん
+BOSS_REFIGHTS_ABOUT = ストーリーで たおした ボスと もういちど たたかう。\nファイルは とくも そんも しない。
+BOSS_REFIGHTS_PAGE = どの ボスと たたかう？\nストーリーで たおした ボス：%s／%s
+BOSS_REFIGHTS_NONE = ストーリーで たおした ボスは まだ いない。
+BOSS_REFIGHTS_LOADOUT = そうび：%s
+BOSS_REFIGHTS_BOSS = %s\n目標：%sターン。メダル：3こ中 %sこ。\n目標たっせい、ノーダメージ、まんいんで もらえる。
+BOSS_REFIGHTS_WON = %sを たおした！\nターン：%s（目標 %s）\nうけたダメージ：%s
+BOSS_REFIGHTS_LOST = こんかいは %sが つよすぎた。
+BOSS_REFIGHTS_FLED = %sから にげた。

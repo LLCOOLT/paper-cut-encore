@@ -1,0 +1,7 @@
+BATTLE_INFO_ORDER_PERIL = Not
+BATTLE_INFO_ORDER_LOW_HP = Wenig KP
+BATTLE_INFO_ORDER_CHARGE = Ladung +{0}
+BATTLE_INFO_ORDER_WAIT = Warten
+BATTLE_INFO_CROWD_EMPTY = Niemand schaut zu.
+BATTLE_INFO_CROWD_HAMMER_BRO_DOES = Hammerbrüder werfen Hämmer nach dir, vor allem wenn ein Hammerschlag danebengeht.
+BATTLE_INFO_CROWD_DULL_BONES_DOES = Dull Bones bringen sehr wenig Sternen-Energie und werfen Knochen, wenn das Publikum unzufrieden ist.

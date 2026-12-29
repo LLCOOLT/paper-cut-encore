@@ -1,0 +1,4 @@
+# Battle puzzles: battles that have one good answer. puzzles.cpp has them, battle_puzzles.cpp the rules.
+title = BATTLE_PUZZLES_TITLE
+about = BATTLE_PUZZLES_ABOUT
+script = battle_puzzles.as

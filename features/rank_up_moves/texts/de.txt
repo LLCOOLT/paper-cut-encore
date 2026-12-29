@@ -1,0 +1,5 @@
+RANK_UP_MOVES_LEGEND_RANK = Rang Legende
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = Merlon hebt einen Ultra-Partner noch einmal, für 6\nInsignien: mehr KP und eine neue Attacke. Lohviatas\nHort birgt 6, bei jedem Besuch unten im Duellkerker.
+RANK_UP_MOVES_NEXT = Nächster Rang: {0}
+RANK_UP_MOVES_COST = {0} BP
+RANK_UP_MOVES_NONE = Nichts mehr zu lernen

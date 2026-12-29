@@ -1,0 +1,2 @@
+SHOWDOWN_TITLE = Knokwijck-Arena-showdown
+SHOWDOWN_ABOUT = Versusgevechten achter elkaar: een set tussen twee\nspelers of een avond voor 2 tot 4 die elkaar afwisselen.\nVoor elke partij kan een regelkaart getrokken worden.\nDe regels staan in het startmenu bij Modi.

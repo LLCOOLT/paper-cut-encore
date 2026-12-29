@@ -1,0 +1,5 @@
+HARDCORE_TITLE = Hardcore
+HARDCORE_NEXT_FILE = Next new file: hardcore
+HARDCORE_NEXT_FILE_ABOUT = One life: no trying again at a Game Over.\nIt ends the file for good, and it can't be loaded again.
+HARDCORE_BEGUN = This is a hardcore file. It has one life.
+HARDCORE_OVER = This hardcore file fell: it can't be played again.

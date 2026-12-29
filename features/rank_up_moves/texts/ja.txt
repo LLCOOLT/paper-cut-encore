@@ -1,0 +1,5 @@
+RANK_UP_MOVES_LEGEND_RANK = レジェンドランク
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = デアールが　シャイン6コで　ウルトラランクの　なかまを\nもう1ど　パワーアップ。　HPが　ふえ　あたらしい　わざを\nおぼえる。　100かいに　つくたび　ゾンババの　たから6コ。
+RANK_UP_MOVES_NEXT = つぎのランク：{0}
+RANK_UP_MOVES_COST = {0} FP
+RANK_UP_MOVES_NONE = もう　おぼえる　ワザは　ない

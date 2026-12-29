@@ -1,0 +1,14 @@
+CHAMPIONS_MEDALS_CLOSED = チャンピオンたちは ストーリーが おわるのを まっている。
+CHAMPIONS_MEDALS_PAGE = どの ちょうせん？\nメダル：%s／%s
+CHAMPIONS_MEDALS_TIER = %s\nじょうけん：%s
+CHAMPIONS_MEDALS_WIN = かつだけ（メダル1こ）
+CHAMPIONS_MEDALS_CONDITION = じょうけん つき（2こ）
+CHAMPIONS_MEDALS_HEAT = じょうけんと ヒート（3こ）
+CHAMPIONS_MEDALS_WON = %sに かった！\n%s：メダル かくとく！
+CHAMPIONS_MEDALS_AGAIN = %sに また かった！
+CHAMPIONS_MEDALS_LOST = こんかいは %sの かち。
+CHAMPIONS_MEDALS_GAUNTLET_ABOUT = さいきょうの 5チーム、そして むかしの チャンピオン。きゅうけい なし。\nさいこう：%s／6
+CHAMPIONS_MEDALS_BOUT = だい%sせん：%s！
+CHAMPIONS_MEDALS_GAUNTLET_WON = ぜんぶに かった！\nもう だれにも まけない。
+CHAMPIONS_MEDALS_GAUNTLET_LOST = %sに とめられた。\nかった かず：%s
+CHAMPIONS_MEDALS_RECORD = じこ さいこう きろく！

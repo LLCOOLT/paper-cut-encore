@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = Itens e insígnias mostram seus números:\ndano, alvos, turnos, Ataque +1\ne se acumulam.
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0}% de 1 HP por turno
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0}% de 1 FP por turno
+EXACT_NUMBERS_FP_WHEN_HIT = {0}% de 1 FP ao ser atingido
+EXACT_NUMBERS_HP_BACK = Até 1 HP de volta por ataque
+EXACT_NUMBERS_FP_BACK = Até 1 FP de volta por ataque
+EXACT_NUMBERS_IN_DANGER = Em Danger: {0}
+EXACT_NUMBERS_IN_PERIL = Em Peril: {0}
+EXACT_NUMBERS_FP = FP {0}
+EXACT_NUMBERS_SP = Star Power {0}
+EXACT_NUMBERS_HP_A_TURN = HP {0} por turno
+EXACT_NUMBERS_FP_A_TURN = FP {0} por turno

@@ -1,0 +1,2 @@
+SHOWDOWN_TITLE = Gran duelo del Coliseo
+SHOWDOWN_ABOUT = Combates versus seguidos: una serie entre dos jugadores\no una noche para 2 a 4 que se turnan los mandos.\nCada combate puede llevar una carta con una regla.\nLas reglas están en el menú Start, Modos.

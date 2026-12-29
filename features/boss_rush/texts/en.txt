@@ -1,0 +1,4 @@
+BOSS_RUSH_TITLE = Boss Rush
+BOSS_RUSH_ABOUT = All bosses of the story in a row.\nThe HP you have left goes into the next battle.
+
+# What a remixed boss does from now on.

@@ -1,0 +1,13 @@
+TIMING_NOTES_TITLE = Timing notes
+TIMING_NOTES_ON = Timing notes in every battle
+TIMING_NOTES_ON_ABOUT = After each action command, guard and Stylish\nmove, a note shows how many frames early\nor late you were.
+TIMING_NOTES_PERFECT = Perfect!
+TIMING_NOTES_GUARD = Guard: perfect!
+TIMING_NOTES_SUPERGUARD = Superguard: perfect!
+TIMING_NOTES_ONE_EARLY = 1 frame early
+TIMING_NOTES_FRAMES_EARLY = {0} frames early
+TIMING_NOTES_ONE_LATE = 1 frame late
+TIMING_NOTES_FRAMES_LATE = {0} frames late
+TIMING_NOTES_EARLY = Too early
+TIMING_NOTES_LATE = Too late
+TIMING_NOTES_MISSED = Missed

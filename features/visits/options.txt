@@ -1,0 +1,4 @@
+# Partners who wait at home after the story, glitz pit doors for the champion, and voyage decks between stops.
+group = extras
+title = VISITS_TITLE
+partners_home = switch, off, VISITS_PARTNERS_HOME

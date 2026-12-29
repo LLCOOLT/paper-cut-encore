@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = Note: {0}
+BATTLE_NOTES_GRADE_COIN = Note: {0}   +{1} Münze
+BATTLE_NOTES_GRADE_COINS = Note: {0}   +{1} Münzen
+BATTLE_NOTES_LINE_SUPERGUARDS = Ausgeteilt {0}   Erlitten {1}   Bester Treffer {2}   Runden {3}   Konter {4}

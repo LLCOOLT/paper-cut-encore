@@ -1,0 +1,14 @@
+CHAMPIONS_MEDALS_CLOSED = De kampioenen wachten tot je het verhaal hebt uitgespeeld.
+CHAMPIONS_MEDALS_PAGE = Welke uitdaging?\nMedailles: %s van %s
+CHAMPIONS_MEDALS_TIER = %s\nVoorwaarde: %s
+CHAMPIONS_MEDALS_WIN = Gewoon winnen (1 medaille)
+CHAMPIONS_MEDALS_CONDITION = Met de voorwaarde (2)
+CHAMPIONS_MEDALS_HEAT = Voorwaarde en hitte (3)
+CHAMPIONS_MEDALS_WON = Je hebt %s verslagen!\n%s: de medaille is van jou!
+CHAMPIONS_MEDALS_AGAIN = Je hebt %s weer verslagen!
+CHAMPIONS_MEDALS_LOST = %s heeft deze gewonnen.
+CHAMPIONS_MEDALS_GAUNTLET_ABOUT = De beste vijf teams, dan een oude kampioen, zonder rust ertussen.\nJe record: %s van 6
+CHAMPIONS_MEDALS_BOUT = Gevecht %s: %s!
+CHAMPIONS_MEDALS_GAUNTLET_WON = Je hebt ze allemaal verslagen!\nNiemand is sterker dan jij.
+CHAMPIONS_MEDALS_GAUNTLET_LOST = %s hield je tegen.\nGewonnen gevechten: %s
+CHAMPIONS_MEDALS_RECORD = Dat is je beste reeks!

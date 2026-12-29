@@ -1,0 +1,12 @@
+DIFFICULTY_TITLE = Difficulty
+DIFFICULTY_LEVEL = Difficulty
+DIFFICULTY_LEVEL_ABOUT = Enemies' HP and attack. Custom uses the two numbers below.\nLegend: both 300 %, weaker Guards, 3 items a battle, no fleeing from bosses.
+DIFFICULTY_LEVEL_ORIGINAL = Original
+DIFFICULTY_LEVEL_EASY = Easy (HP 75 %, attack 50 %)
+DIFFICULTY_LEVEL_HARD = Hard (HP 150 %, attack 150 %)
+DIFFICULTY_LEVEL_CUSTOM = Custom
+DIFFICULTY_LEVEL_LEGEND = Legend (HP 300 %, attack 300 %)
+DIFFICULTY_ENEMY_HP = Enemy HP (custom)
+DIFFICULTY_ENEMY_HP_ABOUT = Enemy HP in percent when Difficulty is Custom. 100 is the original.\nFrom the next battle.
+DIFFICULTY_ENEMY_ATTACK = Enemy attack (custom)
+DIFFICULTY_ENEMY_ATTACK_ABOUT = Enemy damage in percent when Difficulty is Custom. 100 is the original.

@@ -1,0 +1,53 @@
+DOJO_TITLE = Action-Command Dojo
+DOJO_ABOUT = Practise your timing on an enemy that never falls.\nAfter each press you see how early or late it was.
+# %s: the enemy.
+DOJO_PAGE = Practise as long as you like.\nYour opponent: %s
+DOJO_START = Start
+DOJO_DUMMY = Opponent...
+DOJO_PARTNER = First partner...
+DOJO_RESULTS = All your results
+DOJO_LEAVE = Leave
+DOJO_WHO = Who should it be?
+DOJO_WHICH_PARTNER = Who comes along first?
+DOJO_ATTACKS = It attacks: %s
+DOJO_ATTACKS_ALWAYS = every turn
+DOJO_ATTACKS_DEFEND = when you defend
+DOJO_ATTACKS_DEFEND_ABOUT = It attacks only in rounds in which Mario or your partner chooses Defend.
+DOJO_ATTACKS_NEVER = never
+DOJO_MOVES = Moves: %s
+DOJO_MOVES_OWN = your own
+DOJO_MOVES_ALL = every move
+DOJO_MOVES_ALL_ABOUT = All partners at their best, all jump and hammer badges and all special moves.
+DOJO_HINT = Run away when you have had enough!
+DOJO_IN_TIME = In time!
+DOJO_SUPERGUARD = Superguard!
+DOJO_MISSED = Missed!
+# %s: frames.
+DOJO_EARLY = %s frames early
+DOJO_LATE = %s frames late
+# %s: rounds, stylish moves, superguards.
+DOJO_DONE = You practised for %s rounds.\nStylish moves: %s\nSuperguards: %s
+# %s: the kind of command, tries, percent in time.
+DOJO_RESULT = %s: %s tries, %s percent in time
+DOJO_AVERAGE_EARLY = On average your misses are %s frames early.
+DOJO_AVERAGE_LATE = On average your misses are %s frames late.
+DOJO_ADVICE_MORE = A few more tries will tell how good you are.
+DOJO_ADVICE_GOOD = You don't need any help with it!
+DOJO_ADVICE_FAIR = Quite good. Simplifier would make it safe.
+DOJO_ADVICE_POOR = Keep at it, or wear Simplifier.
+DOJO_NO_RESULTS = There are no results yet.
+DOJO_KEEP_RESULTS = These are your results from all visits.
+DOJO_RESET = Start them anew
+DOJO_KEEP = Keep them
+DOJO_KIND_JUMP = Jumps
+DOJO_KIND_HAMMER = Hammer
+DOJO_KIND_SPECIAL = Special moves
+DOJO_KIND_GOOMBELLA = Goombella
+DOJO_KIND_KOOPS = Koops
+DOJO_KIND_BOBBERY = Admiral Bobbery
+DOJO_KIND_YOSHI = Yoshi
+DOJO_KIND_FLURRIE = Flurrie
+DOJO_KIND_VIVIAN = Vivian
+DOJO_KIND_MOWZ = Ms. Mowz
+DOJO_KIND_GUARD = Guards
+DOJO_KIND_SUPERGUARD = Superguards

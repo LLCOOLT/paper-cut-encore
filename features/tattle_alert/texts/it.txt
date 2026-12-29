@@ -1,0 +1,2 @@
+TATTLE_ALERT_TITLE = Avviso di studio
+TATTLE_ALERT_TEXT = Attenzione! Forse non rivedrai più un nemico qui.\nI suoi appunti possono finire nel cestino del professore.

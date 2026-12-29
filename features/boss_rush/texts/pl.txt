@@ -1,0 +1,1 @@
+BOSS_RUSH_ABOUT = Wszyscy bossowie historii po kolei.\nPozostałe HP przechodzi do następnej walki.

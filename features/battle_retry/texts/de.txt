@@ -1,0 +1,5 @@
+BATTLE_RETRY_PROMPT_TITLE = Besiegt
+BATTLE_RETRY_PROMPT_SUB = Diesen Kampf noch einmal, mit allem wie davor?
+BATTLE_RETRY_PROMPT_RETRY = Kampf wiederholen
+BATTLE_RETRY_PROMPT_GAMEOVER = Andere Auswahl
+BATTLE_RETRY_HELP = Beginne diesen Kampf noch einmal ab der ersten Runde.

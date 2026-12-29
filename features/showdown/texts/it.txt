@@ -1,0 +1,2 @@
+SHOWDOWN_TITLE = Grande sfida dello Stadio
+SHOWDOWN_ABOUT = Sfide versus di fila: una serie tra due giocatori\no una serata per 2, 3 o 4 che si passano i controller.\nOgni incontro può avere una carta con una regola.\nLe regole sono nel menu Start, Modalità.

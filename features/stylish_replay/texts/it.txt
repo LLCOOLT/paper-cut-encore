@@ -1,0 +1,4 @@
+STYLISH_REPLAY_OFFER = Replay {Z}
+STYLISH_REPLAY_SKIP = Replay   Salta {B}   Salva {Y}
+STYLISH_REPLAY_SAVED = Replay   Salta {B}   Salvato
+STYLISH_REPLAY_WATCHING = Replay del turno   Salta {B}

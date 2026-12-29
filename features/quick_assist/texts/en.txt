@@ -1,0 +1,8 @@
+QUICK_ASSIST_TITLE = Button for automatic action commands
+QUICK_ASSIST_BUTTON = Button for automatic action commands
+QUICK_ASSIST_BUTTON_ABOUT = Pressing it turns automatic action commands on.\nPressing it again brings back what was set before.
+QUICK_ASSIST_BUTTON_NONE = None
+QUICK_ASSIST_BUTTON_LEFT_STICK = Press the left stick
+QUICK_ASSIST_BUTTON_RIGHT_STICK = Press the right stick
+QUICK_ASSIST_ON = Automatic action commands: on
+QUICK_ASSIST_OFF = Automatic action commands: off

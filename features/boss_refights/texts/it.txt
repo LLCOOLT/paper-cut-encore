@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = Rivincite con i boss
+BOSS_REFIGHTS_ABOUT = Affronta di nuovo un boss che hai già battuto nella tua storia.\nLa tua partita non guadagna e non perde nulla.
+BOSS_REFIGHTS_PAGE = Quale boss?\nNella tua storia ne hai battuti %s su %s.
+BOSS_REFIGHTS_NONE = Non hai ancora battuto nessun boss nella tua storia.
+BOSS_REFIGHTS_LOADOUT = Equipaggiamento: %s
+BOSS_REFIGHTS_BOSS = %s\nPar: %s turni. Le tue medaglie: %s su 3.\nSono per il par, nessun danno subito e il tutto esaurito.
+BOSS_REFIGHTS_WON = Hai battuto %s!\nTurni: %s (par %s)\nDanni subiti: %s
+BOSS_REFIGHTS_LOST = %s era troppo forte stavolta.
+BOSS_REFIGHTS_FLED = Sei scappato da %s.

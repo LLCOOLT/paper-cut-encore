@@ -1,0 +1,10 @@
+BADGE_SETS_STAR = Appuyer sur {STICK} : favori
+BADGE_SETS_UNSTAR = Appuyer sur {STICK} : plus favori
+BADGE_SETS_VIEW_WORN = Badges portés   {STICK}
+BADGE_SETS_VIEW_FAVOURITES = Favoris   {STICK}
+BADGE_SETS_VIEW_JUMP = Saut   {STICK}
+BADGE_SETS_VIEW_HAMMER = Marteau   {STICK}
+BADGE_SETS_VIEW_COMMAND = Commandes   {STICK}
+BADGE_SETS_VIEW_PARAM = Attaque, défense, maximum   {STICK}
+BADGE_SETS_VIEW_STATUS = Soins, chance   {STICK}
+BADGE_SETS_VIEW_OTHER = Autres   {STICK}

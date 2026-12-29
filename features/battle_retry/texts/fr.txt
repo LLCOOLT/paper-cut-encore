@@ -1,0 +1,5 @@
+BATTLE_RETRY_PROMPT_TITLE = Défaite
+BATTLE_RETRY_PROMPT_SUB = Refaire ce combat, avec tout comme avant ?
+BATTLE_RETRY_PROMPT_RETRY = Refaire ce combat
+BATTLE_RETRY_PROMPT_GAMEOVER = Autres choix
+BATTLE_RETRY_HELP = Recommence ce combat à partir du premier tour.

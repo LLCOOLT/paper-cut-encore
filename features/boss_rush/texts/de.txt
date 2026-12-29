@@ -1,0 +1,1 @@
+BOSS_RUSH_ABOUT = Alle Bosse der Geschichte hintereinander.\nDeine übrigen KP nimmst du in den nächsten Kampf mit.

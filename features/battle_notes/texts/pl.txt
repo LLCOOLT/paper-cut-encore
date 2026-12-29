@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = Ocena: {0}
+BATTLE_NOTES_GRADE_COIN = Ocena: {0}   +{1} moneta
+BATTLE_NOTES_GRADE_COINS = Ocena: {0}   monety: +{1}
+BATTLE_NOTES_LINE_SUPERGUARDS = Zadane {0}   Otrzymane {1}   Najlepszy cios {2}   Tury {3}   Superbloki {4}

@@ -1,0 +1,1 @@
+BOSS_RUSH_ABOUT = Todos os chefes da história em seguida.\nO HP que sobrar vai para a próxima batalha.

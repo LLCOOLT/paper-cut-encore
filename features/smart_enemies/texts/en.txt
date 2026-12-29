@@ -1,0 +1,3 @@
+SMART_ENEMIES_TITLE = Enemy tactics
+SMART_ENEMIES_CHOOSE = Smarter enemies
+SMART_ENEMIES_CHOOSE_ABOUT = Enemies go for whoever is weaker or can be knocked out, and keep\nhealing items until one of them is hurt. HP and attack stay the same.

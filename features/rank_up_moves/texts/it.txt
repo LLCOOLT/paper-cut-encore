@@ -1,0 +1,5 @@
+RANK_UP_MOVES_LEGEND_RANK = Rango Leggenda
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = Merlocchio potenzia ancora un compagno Ultra per 6\nSoli Custodi: più PV e una nuova mossa. Il tesoro\ndi Ossandra ne ha 6, a ogni discesa fino in fondo.
+RANK_UP_MOVES_NEXT = Prossimo rango: {0}
+RANK_UP_MOVES_COST = {0} PF
+RANK_UP_MOVES_NONE = Niente altro da imparare

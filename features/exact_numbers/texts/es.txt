@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = Los objetos y medallas muestran sus números:\ndaño, objetivos, turnos, Ataque +1\ny si se acumulan.
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0} % de 1 PC por turno
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0} % de 1 PF por turno
+EXACT_NUMBERS_FP_WHEN_HIT = {0} % de 1 PF al recibir un golpe
+EXACT_NUMBERS_HP_BACK = Hasta 1 PC de vuelta por ataque
+EXACT_NUMBERS_FP_BACK = Hasta 1 PF de vuelta por ataque
+EXACT_NUMBERS_IN_DANGER = En peligro: {0}
+EXACT_NUMBERS_IN_PERIL = En gran peligro: {0}
+EXACT_NUMBERS_FP = PF {0}
+EXACT_NUMBERS_SP = Poder Estelar {0}
+EXACT_NUMBERS_HP_A_TURN = PC {0} por turno
+EXACT_NUMBERS_FP_A_TURN = PF {0} por turno

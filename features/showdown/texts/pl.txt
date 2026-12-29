@@ -1,0 +1,2 @@
+SHOWDOWN_TITLE = Glitz Pit Showdown
+SHOWDOWN_ABOUT = Walki versus jedna po drugiej: set między dwoma graczami\nalbo wieczór dla 2 do 4, którzy się zmieniają.\nPrzed każdym starciem można losować kartę z zasadą.\nZasady są w menu Start, w Trybach.

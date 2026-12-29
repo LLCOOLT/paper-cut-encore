@@ -1,0 +1,14 @@
+CHAMPIONS_MEDALS_CLOSED = Les champions attendent que tu finisses l'histoire.
+CHAMPIONS_MEDALS_PAGE = Quel défi ?\nMédailles : %s sur %s
+CHAMPIONS_MEDALS_TIER = %s\nCondition : %s
+CHAMPIONS_MEDALS_WIN = Juste gagner (1 médaille)
+CHAMPIONS_MEDALS_CONDITION = Avec la condition (2)
+CHAMPIONS_MEDALS_HEAT = Condition et fournaise (3)
+CHAMPIONS_MEDALS_WON = Tu as vaincu %s !\n%s : la médaille est à toi !
+CHAMPIONS_MEDALS_AGAIN = Tu as encore vaincu %s !
+CHAMPIONS_MEDALS_LOST = %s a gagné cette fois.
+CHAMPIONS_MEDALS_GAUNTLET_ABOUT = Les cinq meilleures équipes, puis un ancien champion, sans repos entre les deux.\nTon record : %s sur 6
+CHAMPIONS_MEDALS_BOUT = Combat %s : %s !
+CHAMPIONS_MEDALS_GAUNTLET_WON = Toute la série est vaincue !\nPersonne n'est plus fort que toi.
+CHAMPIONS_MEDALS_GAUNTLET_LOST = %s t'a arrêté.\nCombats gagnés : %s
+CHAMPIONS_MEDALS_RECORD = C'est ta meilleure série !

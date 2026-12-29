@@ -1,0 +1,1 @@
+# The rules of the Glitz Pit Showdown are those of the set-up in the Start menu's Modes (features/versus/setup.cpp).

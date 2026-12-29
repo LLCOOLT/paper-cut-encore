@@ -1,0 +1,4 @@
+STYLISH_REPLAY_OFFER = Herhaling {Z}
+STYLISH_REPLAY_SKIP = Herhaling   Overslaan {B}   Opslaan {Y}
+STYLISH_REPLAY_SAVED = Herhaling   Overslaan {B}   Opgeslagen
+STYLISH_REPLAY_WATCHING = Beurt herhaald   Overslaan {B}

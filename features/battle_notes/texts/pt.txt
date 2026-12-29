@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = Nota: {0}
+BATTLE_NOTES_GRADE_COIN = Nota: {0}   +{1} moeda
+BATTLE_NOTES_GRADE_COINS = Nota: {0}   +{1} moedas
+BATTLE_NOTES_LINE_SUPERGUARDS = Causado {0}   Sofrido {1}   Melhor golpe {2}   Turnos {3}   Superguards {4}

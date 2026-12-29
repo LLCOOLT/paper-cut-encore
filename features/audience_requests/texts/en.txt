@@ -1,0 +1,16 @@
+AUDIENCE_REQUESTS_TITLE = Audience requests
+AUDIENCE_REQUESTS_REQUESTS = Audience requests
+AUDIENCE_REQUESTS_REQUESTS_ABOUT = Now and then the crowd calls out a wish, like a Superguard or a win with no items.\nGrant it for new fans, and Star Power for the harder ones.
+AUDIENCE_REQUESTS_SUPERGUARD = The crowd: A Superguard!
+AUDIENCE_REQUESTS_STYLISH = The crowd: Something Stylish!
+AUDIENCE_REQUESTS_NO_ITEMS = The crowd: Win it with no items!
+AUDIENCE_REQUESTS_PARTNER = The crowd: Let your partner fight!
+AUDIENCE_REQUESTS_NO_HITS = The crowd: Win without a scratch!
+AUDIENCE_REQUESTS_QUICK = The crowd: Win it in three turns!
+AUDIENCE_REQUESTS_APPEAL = The crowd: Appeal to us!
+AUDIENCE_REQUESTS_SPECIAL = The crowd: A Special move!
+AUDIENCE_REQUESTS_MISSED = The crowd sighs...
+AUDIENCE_REQUESTS_FANS = Request granted! New fans.
+AUDIENCE_REQUESTS_STAR_POWER = Request granted! Star Power, new fans.
+AUDIENCE_REQUESTS_COINS_5 = Request granted! 5 coins, new fans.
+AUDIENCE_REQUESTS_COINS_10 = Request granted! 10 coins, new fans.

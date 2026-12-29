@@ -1,0 +1,10 @@
+BADGE_SETS_STAR = Premi {STICK}: preferita
+BADGE_SETS_UNSTAR = Premi {STICK}: non più preferita
+BADGE_SETS_VIEW_WORN = Tessere indossate   {STICK}
+BADGE_SETS_VIEW_FAVOURITES = Preferite   {STICK}
+BADGE_SETS_VIEW_JUMP = Salto   {STICK}
+BADGE_SETS_VIEW_HAMMER = Martello   {STICK}
+BADGE_SETS_VIEW_COMMAND = Comandi   {STICK}
+BADGE_SETS_VIEW_PARAM = Attacco, difesa, massimo   {STICK}
+BADGE_SETS_VIEW_STATUS = Cura, fortuna   {STICK}
+BADGE_SETS_VIEW_OTHER = Altre   {STICK}

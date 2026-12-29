@@ -1,0 +1,1 @@
+BOSS_RUSH_ABOUT = Alle bazen van het verhaal achter elkaar.\nDe HP die je overhoudt gaat mee naar het volgende gevecht.

@@ -1,0 +1,3 @@
+CURTAIN_CALL_TITLE = Curtain call
+CURTAIN_CALL_ABOUT = A bow from everyone who was in your adventure.
+CURTAIN_CALL_END = And the biggest hand goes to... you!

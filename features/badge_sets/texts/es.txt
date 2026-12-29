@@ -1,0 +1,10 @@
+BADGE_SETS_STAR = Pulsa {STICK}: favorita
+BADGE_SETS_UNSTAR = Pulsa {STICK}: ya no es favorita
+BADGE_SETS_VIEW_WORN = Medallas puestas   {STICK}
+BADGE_SETS_VIEW_FAVOURITES = Favoritas   {STICK}
+BADGE_SETS_VIEW_JUMP = Salto   {STICK}
+BADGE_SETS_VIEW_HAMMER = Martillo   {STICK}
+BADGE_SETS_VIEW_COMMAND = Comandos   {STICK}
+BADGE_SETS_VIEW_PARAM = Ataque, defensa, máximo   {STICK}
+BADGE_SETS_VIEW_STATUS = Curación, suerte   {STICK}
+BADGE_SETS_VIEW_OTHER = Otras   {STICK}

@@ -1,0 +1,5 @@
+# Paper Cut's Glitz Pit career (Modes on its settings page). The rules are in glitz_career.cpp.
+title = GLITZ_CAREER_TITLE
+about = GLITZ_CAREER_ABOUT
+script = glitz_career.as
+listed = no

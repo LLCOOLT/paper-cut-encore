@@ -1,0 +1,5 @@
+RANK_UP_MOVES_LEGEND_RANK = Rango Leyenda
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = Merlón sube una vez más a un compañero Ultra por 6\nsoles: más PC y un ataque nuevo. El tesoro de\nZombaba guarda 6, en cada viaje al fondo de Cien Mazmorras.
+RANK_UP_MOVES_NEXT = Próximo rango: {0}
+RANK_UP_MOVES_COST = {0} PF
+RANK_UP_MOVES_NONE = Nada más que aprender

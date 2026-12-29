@@ -1,0 +1,5 @@
+RANK_UP_MOVES_LEGEND_RANK = 传说阶级
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = 德亚儿用6个太阳之力再次强化究极阶级的同伴：\nＨＰ提升，并学会一个新招式。每次到达\n第100层，尸骨巴巴的宝藏都有6个。
+RANK_UP_MOVES_NEXT = 下一阶级：{0}
+RANK_UP_MOVES_COST = {0} FP
+RANK_UP_MOVES_NONE = 没有更多招式可学

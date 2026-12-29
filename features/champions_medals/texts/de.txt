@@ -1,0 +1,14 @@
+CHAMPIONS_MEDALS_CLOSED = Die Champions warten, bis du die Geschichte beendet hast.
+CHAMPIONS_MEDALS_PAGE = Welche Herausforderung?\nMedaillen: %s von %s
+CHAMPIONS_MEDALS_TIER = %s\nBedingung: %s
+CHAMPIONS_MEDALS_WIN = Einfach gewinnen (1 Medaille)
+CHAMPIONS_MEDALS_CONDITION = Mit der Bedingung (2)
+CHAMPIONS_MEDALS_HEAT = Bedingung und Hitze (3)
+CHAMPIONS_MEDALS_WON = Du hast %s besiegt!\n%s: Die Medaille gehört dir!
+CHAMPIONS_MEDALS_AGAIN = Du hast %s wieder besiegt!
+CHAMPIONS_MEDALS_LOST = %s hat diesmal gewonnen.
+CHAMPIONS_MEDALS_GAUNTLET_ABOUT = Die besten fünf Teams, dann ein früherer Champion, ohne Pause dazwischen.\nDein Rekord: %s von 6
+CHAMPIONS_MEDALS_BOUT = Kampf %s: %s!
+CHAMPIONS_MEDALS_GAUNTLET_WON = Alle nacheinander besiegt!\nNiemand ist stärker als du.
+CHAMPIONS_MEDALS_GAUNTLET_LOST = %s hat dich gestoppt.\nGewonnene Kämpfe: %s
+CHAMPIONS_MEDALS_RECORD = Das ist dein bester Lauf!

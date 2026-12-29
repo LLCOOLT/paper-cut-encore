@@ -1,0 +1,7 @@
+BATTLE_INFO_ORDER_PERIL = Peril
+BATTLE_INFO_ORDER_LOW_HP = Мало HP
+BATTLE_INFO_ORDER_CHARGE = Заряд +{0}
+BATTLE_INFO_ORDER_WAIT = Ждёт
+BATTLE_INFO_CROWD_EMPTY = Никто не смотрит.
+BATTLE_INFO_CROWD_HAMMER_BRO_DOES = Hammer Bros. бросают в тебя молоты, особенно когда удар молотом не удался.
+BATTLE_INFO_CROWD_DULL_BONES_DOES = Dull Bones дают очень мало Star Power и бросают кости, когда публика недовольна.

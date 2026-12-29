@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = 평가: {0}
+BATTLE_NOTES_GRADE_COIN = 평가: {0}   코인 +{1}
+BATTLE_NOTES_GRADE_COINS = 평가: {0}   코인 +{1}
+BATTLE_NOTES_LINE_SUPERGUARDS = 준 피해 {0}   받은 피해 {1}   최고 {2}   턴 {3}   Superguard {4}

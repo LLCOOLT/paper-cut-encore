@@ -1,0 +1,10 @@
+BADGE_SETS_STAR = {STICK} indrukken: favoriet
+BADGE_SETS_UNSTAR = {STICK} indrukken: geen favoriet meer
+BADGE_SETS_VIEW_WORN = Gedragen badges   {STICK}
+BADGE_SETS_VIEW_FAVOURITES = Favorieten   {STICK}
+BADGE_SETS_VIEW_JUMP = Sprong   {STICK}
+BADGE_SETS_VIEW_HAMMER = Hamer   {STICK}
+BADGE_SETS_VIEW_COMMAND = Opdrachten   {STICK}
+BADGE_SETS_VIEW_PARAM = Aanval, verdediging, maximum   {STICK}
+BADGE_SETS_VIEW_STATUS = Genezing, geluk   {STICK}
+BADGE_SETS_VIEW_OTHER = Overige   {STICK}

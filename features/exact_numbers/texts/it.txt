@@ -1,0 +1,12 @@
+EXACT_NUMBERS_ON_ABOUT = Oggetti e tessere mostrano i loro numeri:\ndanni, bersagli, turni, Attacco +1\ne se si sommano.
+EXACT_NUMBERS_HP_A_TURN_CHANCE = {0}% per 1 PV a turno
+EXACT_NUMBERS_FP_A_TURN_CHANCE = {0}% per 1 PF a turno
+EXACT_NUMBERS_FP_WHEN_HIT = {0}% per 1 PF se colpito
+EXACT_NUMBERS_HP_BACK = Fino a 1 PV recuperato per attacco
+EXACT_NUMBERS_FP_BACK = Fino a 1 PF recuperato per attacco
+EXACT_NUMBERS_IN_DANGER = In pericolo: {0}
+EXACT_NUMBERS_IN_PERIL = In grave pericolo: {0}
+EXACT_NUMBERS_FP = PF {0}
+EXACT_NUMBERS_SP = Energia Stella {0}
+EXACT_NUMBERS_HP_A_TURN = PV {0} a turno
+EXACT_NUMBERS_FP_A_TURN = PF {0} a turno
