@@ -1,0 +1,15 @@
+{
+  "id": "paper-cut.example.lua",
+  "name": "Hello, Lua",
+  "version": "1.0",
+  "author": "Paper Cut",
+  "description": "Counts the coins picked up in this room, with an option for where the line stands.",
+  "options": [
+    {
+      "key": "top",
+      "label": "At the top",
+      "type": "bool",
+      "default": true
+    }
+  ]
+}

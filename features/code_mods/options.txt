@@ -1,0 +1,9 @@
+# Mods with code: in Lua, and native ones. Which mods there are, and whether they are on, is the list's of the mods.
+group = tools
+title = CODE_MODS_TITLE
+lua = switch, on, CODE_MODS_LUA
+dev = switch, off, CODE_MODS_DEV
+native = switch, off, CODE_MODS_NATIVE
+list = button, CODE_MODS_LIST
+console = button, CODE_MODS_CONSOLE
+reload = button, CODE_MODS_RELOAD

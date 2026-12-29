@@ -1,0 +1,2 @@
+# only for French
+in_kinoko = Champi tout simple

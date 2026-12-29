@@ -1,0 +1,8 @@
+{
+  "room": "gor_01",
+  "things": [
+    {"type": "pipe", "pos": [100, 0, 50], "to": "gor_02", "entrance": "w_bero"},
+    {"type": "block", "pos": [-60, 60, 0], "item": "ITEM_MUSHROOM"},
+    {"type": "npc", "model": "c_kinopio", "pos": [-100, 0, 80], "ry": 90, "say": "I'm from a mod!"}
+  ]
+}

@@ -1,0 +1,1 @@
+HELLO_SCRIPT_LINE = This line comes from a mod's script.\pThe new pipe leads to a room of the mod's own.

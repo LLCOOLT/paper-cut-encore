@@ -1,0 +1,2 @@
+# LABEL = text, for every language
+in_kinoko = Plain Mushroom

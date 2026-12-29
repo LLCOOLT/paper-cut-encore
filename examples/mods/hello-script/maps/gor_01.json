@@ -1,0 +1,6 @@
+{
+  "room": "gor_01",
+  "things": [
+    {"type": "pipe", "pos": [160, 0, 150], "to": "gor_99", "entrance": "*0,0,-30,180"}
+  ]
+}

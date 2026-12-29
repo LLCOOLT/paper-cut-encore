@@ -1,0 +1,7 @@
+{
+  "id": "paper-cut.example.party-tag",
+  "name": "Party mode: Tag",
+  "version": "1.0",
+  "author": "Paper Cut",
+  "description": "A party mode for a room: one player is it and passes it on with a touch. Whoever was it the least wins."
+}

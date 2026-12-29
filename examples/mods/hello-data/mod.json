@@ -1,0 +1,7 @@
+{
+  "id": "paper-cut.example.data",
+  "name": "Hello, data",
+  "version": "1.0",
+  "author": "Paper Cut",
+  "description": "Mushrooms restore 10 HP and cost 2 coins, and Goombas have 7 HP."
+}

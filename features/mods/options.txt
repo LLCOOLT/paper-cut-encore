@@ -1,0 +1,6 @@
+# Mods: the player's folder "mods". "list" and "sets" are buttons: the program sets them back to "no".
+group = tools
+title = MODS_TITLE
+use = switch, on, MODS_USE
+list = choice no now, no, MODS_LIST
+sets = choice no now, no, MODS_SETS

@@ -1,0 +1,8 @@
+{
+  "room": "gor_99",
+  "things": [
+    {"type": "hide_model", "target": "Wall_F"},
+    {"type": "pipe", "pos": [160, 0, 150], "to": "gor_01", "entrance": "*0,0,-20,180"},
+    {"type": "coin", "pos": [0, 0, 300]}
+  ]
+}

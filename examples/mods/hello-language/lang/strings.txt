@@ -1,0 +1,15 @@
+# The English text, and under it the translation; an empty line between two of them.
+Settings
+Agordoj
+
+Mods
+Modifoj
+
+Graphics
+Grafiko
+
+Audio
+Sono
+
+Close
+Fermi

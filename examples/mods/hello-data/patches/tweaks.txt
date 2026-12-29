@@ -1,0 +1,6 @@
+# table[row].field = value          docs/MOD_DATA.md has the tables
+items[ITEM_USE_KINOKO].hp = 10
+shops[gor_01_goods_list/ITEM_USE_KINOKO].price = 2
+units[kuriboo].hp = 7
+# the same with Paper Cut's names
+itemDataTable[ITEM_FIRE_FLOWER].buy_price = 3

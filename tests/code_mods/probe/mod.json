@@ -1,0 +1,3 @@
+{"id": "test.probe", "name": "Probe", "version": "1.0", "options": [
+  {"key": "number", "label": "A number", "type": "int", "min": 1, "max": 9, "default": 4},
+  {"key": "wrong", "label": "Can't be", "type": "int", "min": 5, "max": 1}]}

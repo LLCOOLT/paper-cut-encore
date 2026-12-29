@@ -1,0 +1,10 @@
+{
+  "id": "paper-cut.example.script",
+  "name": "Hello, script",
+  "version": "1.0",
+  "author": "Paper Cut",
+  "description": "A script and a new room: Rogueport's square says a line, and a pipe there leads to a second, empty square.",
+  "maps": {
+    "gor_99": {"files": "gor_01"}
+  }
+}

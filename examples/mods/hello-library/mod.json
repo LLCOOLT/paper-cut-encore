@@ -1,0 +1,10 @@
+{
+  "id": "paper-cut.example.library",
+  "name": "Hello, library",
+  "version": "1.0",
+  "author": "Paper Cut",
+  "description": "A mod in C to begin with: it writes the coins and the story's step on the picture and doubles Mario's hits.",
+  "options": [
+    {"key": "damage", "label": "Damage of Mario's side", "type": "int", "min": 1, "max": 4, "default": 2}
+  ]
+}
