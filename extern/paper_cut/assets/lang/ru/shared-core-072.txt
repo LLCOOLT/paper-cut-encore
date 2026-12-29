@@ -1,0 +1,73 @@
+# shared-core-072: see tools/port/gen_lang.py
+
+DeathLink: another player fell before this file was loaded.
+DeathLink: другой игрок пал до того, как этот файл был загружен.
+
+Those are two permalinks: paste one of them alone.
+Это две пермассылки: вставь только одну из них.
+
+Put mine back
+Вернуть мои
+
+Your settings as they were before the last code.
+Твои настройки, какими они были до последнего кода.
+
+Your settings couldn't be saved, so this mode stays off.
+Не удалось сохранить твои настройки, поэтому этот режим остаётся выключенным.
+
+The run is here, but you played on. Choose it again to start it.
+Прохождение загружено, но игра уже продолжилась. Выбери его ещё раз, чтобы начать.
+
+It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
+Не хватило памяти. Поможет закрыть другие программы или уменьшить Суперсэмплинг и Увеличение текстур в Настройки > Графика.
+
+Dutch
+Нидерландский
+
+Fight after fight against the computer, each one harder, until Mario falls.
+Бой за боем против компьютера, каждый труднее прежнего, пока Марио не падёт.
+
+Mario and his partners against a copy of him, two players on one screen: player 2 picks the copy's moves.
+Марио и его напарники против его копии, два игрока на одном экране: игрок 2 выбирает действия копии.
+
+The computer can have the copy instead: Glitz Pit Showdown, Player 2.
+Копией может управлять и компьютер: Поединок в Glitz Pit, Игрок 2.
+
+Set it up in the Start menu: Modes, Glitz Pit Showdown.
+Настрой это в меню Start: Режимы, Поединок в Glitz Pit.
+
+Who plays the other side: a player on the second controller, or the computer.
+Кто играет за другую сторону: игрок со вторым контроллером или компьютер.
+
+None in this game yet.
+В этой игре пока нет.
+
+Skip to the game next time. To see this screen again: Settings > General in it.
+В следующий раз сразу в игру. Чтобы снова увидеть этот экран: Настройки > Общее в игре.
+
+The largest size a texture pack's pictures load at: lower saves graphics memory with less detailed pictures; Auto picks for your device. A picture that is loaded keeps its size until the game loads it again.
+Наибольший размер, в котором загружаются картинки текстур-пака: меньше экономит видеопамять, но картинки менее подробные; Авто выбирает под твоё устройство. Загруженная картинка сохраняет размер, пока игра не загрузит её снова.
+
+The stage attacks.
+Сцена атакует.
+
+The crowd throws something.
+Публика что-то бросает.
+
+Today's quiz
+Викторина дня
+
+Today's quiz: %d of %d, %d right
+Викторина дня: %d из %d, верно %d
+
+The same ten questions for everyone today. The first try counts.
+Сегодня у всех одни и те же десять вопросов. Считается первая попытка.
+
+Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
+На улице наступают утро, закат и звёздная ночь; дома и битвы получают подходящий мягкий свет. «Реальное время» идёт по твоим часам; «Цикл» проходит день за «Длину дня». Меняется только вид: места со своим временем суток его сохраняют.
+
+Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
+Меню и настройки Paper Cut. Сюжет и диалоги самой игры остаются на языке игры.
+
+The game as it came. Every extra off.
+Игра, какой она вышла. Все дополнения выключены.

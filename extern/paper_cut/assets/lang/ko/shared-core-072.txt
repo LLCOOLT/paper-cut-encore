@@ -1,0 +1,73 @@
+# shared-core-072: see tools/port/gen_lang.py
+
+DeathLink: another player fell before this file was loaded.
+DeathLink: 이 파일을 불러오기 전에 다른 플레이어가 쓰러졌습니다.
+
+Those are two permalinks: paste one of them alone.
+퍼머링크가 두 개입니다: 하나만 붙여 넣으세요.
+
+Put mine back
+내 설정 되돌리기
+
+Your settings as they were before the last code.
+마지막 코드를 쓰기 전의 설정입니다.
+
+Your settings couldn't be saved, so this mode stays off.
+설정을 저장하지 못해서 이 모드는 꺼진 상태로 둡니다.
+
+The run is here, but you played on. Choose it again to start it.
+플레이가 준비되었지만 게임을 계속 진행했습니다. 시작하려면 다시 선택하세요.
+
+It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
+메모리가 부족했습니다. 다른 프로그램을 닫거나 설정 > 그래픽에서 슈퍼샘플링과 텍스처 업스케일링을 낮추면 도움이 됩니다.
+
+Dutch
+네덜란드어
+
+Fight after fight against the computer, each one harder, until Mario falls.
+컴퓨터와 연달아 싸웁니다. 싸울수록 어려워지며 마리오가 쓰러질 때까지 이어집니다.
+
+Mario and his partners against a copy of him, two players on one screen: player 2 picks the copy's moves.
+마리오와 동료들 대 마리오의 분신, 한 화면에서 두 명이 플레이: 2P가 분신의 행동을 고릅니다.
+
+The computer can have the copy instead: Glitz Pit Showdown, Player 2.
+분신은 컴퓨터가 맡을 수도 있습니다: 투기장 쇼다운, 2P.
+
+Set it up in the Start menu: Modes, Glitz Pit Showdown.
+스타트 메뉴에서 설정하세요: 모드, 투기장 쇼다운.
+
+Who plays the other side: a player on the second controller, or the computer.
+상대편을 맡을 사람: 두 번째 컨트롤러의 플레이어 또는 컴퓨터.
+
+None in this game yet.
+이 게임에는 아직 없습니다.
+
+Skip to the game next time. To see this screen again: Settings > General in it.
+다음에는 바로 게임으로 갑니다. 이 화면을 다시 보려면: 게임 안의 설정 > 일반.
+
+The largest size a texture pack's pictures load at: lower saves graphics memory with less detailed pictures; Auto picks for your device. A picture that is loaded keeps its size until the game loads it again.
+텍스처 팩의 그림을 불러오는 최대 크기입니다. 낮추면 그래픽 메모리를 아끼지만 그림이 덜 세밀해집니다. 자동은 기기에 맞게 고릅니다. 불러온 그림은 게임이 다시 불러올 때까지 크기가 그대로입니다.
+
+The stage attacks.
+무대가 공격합니다.
+
+The crowd throws something.
+관객이 무언가를 던집니다.
+
+Today's quiz
+오늘의 퀴즈
+
+Today's quiz: %d of %d, %d right
+오늘의 퀴즈: %d / %d, 정답 %d
+
+The same ten questions for everyone today. The first try counts.
+오늘은 모두에게 같은 열 문제입니다. 첫 번째 도전만 인정됩니다.
+
+Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
+야외 장소에 아침, 노을, 별이 뜬 밤이 찾아오고, 집과 전투에도 어울리는 부드러운 빛이 듭니다. 실시간은 시계를 따르고, 순환은 하루 길이 동안 하루가 지나갑니다. 겉모습만 바뀝니다: 고유한 시간대가 있는 장소는 그대로입니다.
+
+Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
+Paper Cut의 메뉴와 설정입니다. 게임 자체의 스토리와 대사는 게임의 언어 그대로입니다.
+
+The game as it came. Every extra off.
+출시된 그대로의 게임. 추가 요소는 모두 꺼짐.

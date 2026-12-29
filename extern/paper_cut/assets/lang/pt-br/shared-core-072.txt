@@ -1,0 +1,73 @@
+# shared-core-072: see tools/port/gen_lang.py
+
+DeathLink: another player fell before this file was loaded.
+DeathLink: outro jogador caiu antes de este arquivo ser carregado.
+
+Those are two permalinks: paste one of them alone.
+São dois permalinks: cole só um deles.
+
+Put mine back
+Voltar às minhas
+
+Your settings as they were before the last code.
+Suas configurações como estavam antes do último código.
+
+Your settings couldn't be saved, so this mode stays off.
+Não foi possível salvar suas configurações, então este modo continua desligado.
+
+The run is here, but you played on. Choose it again to start it.
+A partida chegou, mas você continuou jogando. Escolha-a de novo para começar.
+
+It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
+A memória acabou. Fechar outros programas ajuda, assim como baixar Supersampling e Upscaling de texturas em Configurações > Gráficos.
+
+Dutch
+Holandês
+
+Fight after fight against the computer, each one harder, until Mario falls.
+Luta após luta contra o computador, cada uma mais difícil, até Mario cair.
+
+Mario and his partners against a copy of him, two players on one screen: player 2 picks the copy's moves.
+Mario e seus parceiros contra uma cópia dele, dois jogadores em uma tela: o jogador 2 escolhe as ações da cópia.
+
+The computer can have the copy instead: Glitz Pit Showdown, Player 2.
+O computador também pode ficar com a cópia: Grande duelo do Glitz Pit, Jogador 2.
+
+Set it up in the Start menu: Modes, Glitz Pit Showdown.
+Configure no menu Start: Modos, Grande duelo do Glitz Pit.
+
+Who plays the other side: a player on the second controller, or the computer.
+Quem joga do outro lado: um jogador no segundo controle ou o computador.
+
+None in this game yet.
+Ainda nenhum neste jogo.
+
+Skip to the game next time. To see this screen again: Settings > General in it.
+Da próxima vez, ir direto para o jogo. Para ver esta tela de novo: Configurações > Geral no jogo.
+
+The largest size a texture pack's pictures load at: lower saves graphics memory with less detailed pictures; Auto picks for your device. A picture that is loaded keeps its size until the game loads it again.
+O maior tamanho em que as imagens de um pacote de texturas são carregadas: menor economiza memória de vídeo, com imagens menos detalhadas; Auto escolhe para o seu aparelho. Uma imagem carregada mantém o tamanho até o jogo carregá-la de novo.
+
+The stage attacks.
+O palco ataca.
+
+The crowd throws something.
+A plateia joga alguma coisa.
+
+Today's quiz
+O quiz de hoje
+
+Today's quiz: %d of %d, %d right
+O quiz de hoje: %d de %d, %d certas
+
+The same ten questions for everyone today. The first try counts.
+Hoje, as mesmas dez perguntas para todos. Vale a primeira tentativa.
+
+Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
+Lugares ao ar livre ganham manhã, pôr do sol e noite estrelada; casas e batalhas ganham uma luz mais suave para combinar. Tempo real segue o seu relógio; Ciclo passa um dia na Duração do dia. Só a aparência: lugares com sua própria hora do dia a mantêm.
+
+Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
+Os menus e configurações do Paper Cut. A história e os diálogos do jogo continuam no idioma do jogo.
+
+The game as it came. Every extra off.
+O jogo como foi lançado. Todos os extras desligados.

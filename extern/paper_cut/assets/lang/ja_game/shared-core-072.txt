@@ -1,0 +1,79 @@
+# The JP release's own font (kana and its few kanji): an English line, its translation, a blank line.
+
+DeathLink: another player fell before this file was loaded.
+デスリンク：この　ファイルを　よみこむ　前に　ほかの　プレイヤーが　たおれました
+
+Those are two permalinks: paste one of them alone.
+パーマリンクが　2つ　あります　どちらか　1つだけを　はりつけて　ください
+
+Put mine back
+じぶんの　せっていに　もどす
+
+Your settings as they were before the last code.
+さいごの　コードを　つかう　前の　せっていです
+
+Your settings couldn't be saved, so this mode stays off.
+せっていを　ほぞん　できなかったので　この　モードは　オフの　ままです
+
+The run is here, but you played on. Choose it again to start it.
+プレイの　じゅんびが　できましたが　ゲームが　先に　すすんでいます　はじめるには　もういちど　えらんでください
+
+It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
+メモリが　たりなく　なりました　ほかの　プログラムを　とじるか　せってい→グラフィックの　スーパーサンプリングと　テクスチャを　大きくを　下げて　ください
+
+Dutch
+オランダご
+
+Fight after fight against the computer, each one harder, until Mario falls.
+コンピューターと　つぎつぎに　たたかいます　だんだん　てごわく　なり　マリオが　たおれるまで　つづきます
+
+Mario and his partners against a copy of him, two players on one screen: player 2 picks the copy's moves.
+マリオと　なかまたち　たい　マリオの　ぶんしん　1つの　画面で　2人で　あそび　プレイヤー2が　ぶんしんの　こうどうを　えらびます
+
+The computer can have the copy instead: Glitz Pit Showdown, Player 2.
+ぶんしんは　コンピューターにも　まかせられます：とうぎ場ショーダウン　プレイヤー2
+
+Set it up in the Start menu: Modes, Glitz Pit Showdown.
+スタートメニューで　せってい　します：モード　とうぎ場ショーダウン
+
+Who plays the other side: a player on the second controller, or the computer.
+あいてを　うごかすのは　2つめの　コントローラーの　プレイヤーか　コンピューターです
+
+None in this game yet.
+この　ゲームには　まだ　ありません
+
+Skip to the game next time. To see this screen again: Settings > General in it.
+つぎから　ゲームを　すぐに　はじめます　この画面を　また　見るには：ゲームないの　せってい→ぜんぱん
+
+The largest size a texture pack's pictures load at: lower saves graphics memory with less detailed pictures; Auto picks for your device. A picture that is loaded keeps its size until the game loads it again.
+テクスチャパックの　画ぞうを　よみこむ　さいだいの　大きさです　下げると　グラフィックメモリを　せつやく　できますが　画ぞうは　あらく　なります　じどうは　たんまつに　あわせて　えらびます　よみこんだ　画ぞうは　ゲームが　もういちど　よみこむまで　大きさが　かわりません
+
+The stage attacks.
+ステージが　こうげき！
+
+The crowd throws something.
+かんきゃくが　なにかを　なげた！
+
+Today's quiz
+きょうの　クイズ
+
+Today's quiz: %d of %d, %d right
+きょうの　クイズ：%d / %d問　せいかい%d問
+
+The same ten questions for everyone today. The first try counts.
+きょうは　ぜんいんが　おなじ　10問です　さいしょの　ちょうせんだけが　きろく　されます
+
+Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
+外の　ばしょに　あさ　ゆうやけ　星空の夜が　きて　家の　なかや　バトルも　それに　あう　やわらかい　光に　なります　リアルタイムは　あなたの　とけいに　あわせ　サイクルは　1日の　長さで　1日が　すぎます　見た目だけで　きまった　じかんの　ばしょは　そのままです
+
+Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
+Paper Cutの　メニューと　せってい　ゲームの　ストーリーと　セリフは　ゲームの　ことばの　ままです
+
+The game as it came. Every extra off.
+はつばい　された　ときの　ままの　ゲーム　ついか　ようそは　すべて　オフ
+
+%s, before online play
+%s　オンラインで　あそぶ　前
+
+With %s, hosted on by you
+%sと　じぶんが　ホストを　ひきついだ　ぶん
