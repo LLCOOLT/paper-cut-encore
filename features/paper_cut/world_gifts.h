@@ -9,8 +9,8 @@ namespace paper_cut {
 
 /** A script shows coins that stand for this thing, "" for the coins themselves; as it adds them, Mario gets it and the flag is set. */
 void SetGift(const std::string& item, const std::string& flag);
-/** Into the bag, or later when there is room (world_placing.cpp). */
-void GiveOrOwe(const char* item);
+/** Into the bag, or later when there is room (world_placing.cpp). `had`: how many Mario had before the game showed it. */
+void GiveOrOwe(const char* item, int had);
 
 /** A shop is set up: none of its shelves sells a find yet. */
 void ForgetShelves();

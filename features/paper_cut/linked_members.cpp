@@ -562,7 +562,6 @@ const char* pce_GetFriendLabel(const char* label) {
         {"name_party0", "msg_menu_party_kuri", pouch::PARTY_CHRISTINE}, {"name_party1", "msg_menu_party_noko", pouch::PARTY_NOKOTARO},
         {"name_party2", "msg_menu_party_bom", pouch::PARTY_BARREL},     {"name_party3_naming", "msg_menu_party_yoshi", pouch::PARTY_YOSHI},
         {"name_party3", "msg_menu_party_yoshi", pouch::PARTY_YOSHI},  // (the Yoshi has no name of his own)
-       
         {"name_party4", "msg_menu_party_cloud", pouch::PARTY_CLOUD},    {"name_party5", "msg_menu_party_vivi", pouch::PARTY_VIVIAN},
         {"name_party6", "msg_menu_party_chu", pouch::PARTY_CHUCHULINA},
     };
@@ -606,17 +605,14 @@ const char* pce_GetFriendLabel(const char* label) {
             char words[1024];
             if (const int pixl = GetWornPixl(known.place)) {
                 if (!GetDiscHelp(pixl, words, sizeof(words))) {
-                    snprintf(words, sizeof(words), "%s", portTr(kHelp[pixl - 1]));
+                    snprintf(words, sizeof(words), "%s", portTrMessage(kHelp[pixl - 1]));
                 }
             } else if (const int partner = GetWornPm64(known.place); partner == 0 || portPm64PartnerWords(partner, words, sizeof(words)) == 0) {
                 return label;
             }
             text = Wrap(words, 34, 3);
-            for (size_t at; (at = text.find("{X}")) != std::string::npos;) {
-                text.replace(at, 3, "X");
-            }
         }
-        features::SetText(own, features::ToWide(text));
+        features::SetText(own, isName ? features::ToWide(text) : paper_cut::ToLetters(paper_cut::ToGameText(text.c_str())));  // (the menu has its buttons as letters)
         return own.c_str();
     }
     return label;

@@ -45,6 +45,7 @@ struct Gift {
     std::string item;  // "" for the coins themselves
     std::string flag;
     bool isWaiting = false;
+    int had = 0;  // of this thing, before it was shown
 };
 Gift s_Gift;
 
@@ -202,6 +203,7 @@ void SetGift(const std::string& item, const std::string& flag) {
     s_Gift.item = item;
     s_Gift.flag = flag;
     s_Gift.isWaiting = true;
+    s_Gift.had = item.empty() || pouch::g_PouchData == nullptr ? 0 : pouch::g_PouchData->checkItem(item.c_str());
 }
 
 void NotePartnerPlace(int partner) {
@@ -246,7 +248,7 @@ bool pce_GivesGiftForCoins() {
         return false;
     }
     fprintf(stderr, "[randomizer] %s instead of coins\n", gift.item.c_str());
-    GiveOrOwe(gift.item.c_str());
+    GiveOrOwe(gift.item.c_str(), gift.had);
     return true;
 }
 

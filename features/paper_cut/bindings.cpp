@@ -14,6 +14,7 @@
 #include "bind_actions.h"
 #include "bindings/bindings.h"
 #include "comfort_bindings.h"
+#include "encore/restart.h"
 #include "framework/kit.h"
 #include "hud/keys.h"
 #include "pce/controls.h"
@@ -202,6 +203,22 @@ uint32_t GetSecondsHeld() {
 
 keys::Filter s_Seconds([] { return GetSecondsHeld() != 0; }, [](input::PlayerState& pad) { pad.buttons |= GetSecondsHeld(); });
 
+/** A key that the map editor or a level has a use for just now: it must not do an action of the same key as well. */
+bool IsTaken(int scancode) {
+    switch (portMapEditorState()) {
+    case 1:  // it is being edited: the letters, the arrows, Escape to Space, the brackets, F1, Insert to Page Down
+        return (scancode >= SDL_SCANCODE_A && scancode <= SDL_SCANCODE_Z) || (scancode >= SDL_SCANCODE_ESCAPE && scancode <= SDL_SCANCODE_SPACE) ||
+               scancode == SDL_SCANCODE_LEFTBRACKET || scancode == SDL_SCANCODE_RIGHTBRACKET || scancode == SDL_SCANCODE_F1 ||
+               (scancode >= SDL_SCANCODE_INSERT && scancode <= SDL_SCANCODE_UP);
+    case 2:  // its test play
+        return scancode == SDL_SCANCODE_T || scancode == SDL_SCANCODE_TAB;
+    default:
+        break;
+    }
+    // F4 begins one of the player's levels again; F2 opens the list of a level of features/levels, which keeps the file, too.
+    return (scancode == SDL_SCANCODE_F4 && portLevelPlaying() != 0) || (scancode == SDL_SCANCODE_F2 && portLevelHeld() == 0 && pce_KeepsFile());
+}
+
 /** The actions' keys and the controllers' buttons since the last frame. */
 void Update() {
     static std::map<int, int> s_Keys;  // how many frames each was held until the last one, by the scancode
@@ -228,7 +245,7 @@ void Update() {
         const auto before = s_Keys.find(key.first);
         const bool wasHeld = before != s_Keys.end() && before->second != 0;
         const bool isRepeat = key.second > FRAMES_TO_REPEAT && (key.second - FRAMES_TO_REPEAT) % FRAMES_BETWEEN_REPEATS == 0;
-        if (((key.second != 0 && !wasHeld) || isRepeat) && !isTyping) {
+        if (((key.second != 0 && !wasHeld) || isRepeat) && !isTyping && !IsTaken(key.first)) {
             bindact::keyDown(key.first, isRepeat, modifiers);
         } else if (key.second == 0 && wasHeld) {
             bindact::keyUp(key.first);
@@ -377,10 +394,6 @@ bool hostAllowed(int action) {
     // The sound and the window can be changed on every page.
     if (action == PORT_BIND_VOLUME_DOWN || action == PORT_BIND_VOLUME_UP || action == PORT_BIND_MUTE || action == PORT_BIND_DISPLAY_MODE) {
         return true;
-    }
-    // (in a level this key begins it again)
-    if (action == PORT_BIND_LUA_CONSOLE && portLevelPlaying() != 0 && keyValueBind(actionKey(action, 0)).a == SDL_SCANCODE_F4) {
-        return false;
     }
     // Minus alone is the menu's here, and the page is one of its tabs.
     if (action == PORT_BIND_SETTINGS && s_IsTelling) {

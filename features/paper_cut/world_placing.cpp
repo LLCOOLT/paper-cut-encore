@@ -255,16 +255,81 @@ void AddOwed(const std::string& item, s32 change) {
     }
 }
 
+// With a full bag the game asks what to use or toss for the thing, and lets it lie there when nothing is. It is owed all the
+// same, as it would be gone with the room, but not once Mario has taken it after all.
+struct Due {
+    std::string item, room;
+    s32 had;  // of it, before
+};
+std::vector<Due> s_Dues;
+
+void AddDue(const std::string& item, s32 had) {
+    AddOwed(item, 1);
+    s_Dues.push_back({item, pouch::g_PouchData->mapName, had});
+}
+
+bool IsLying(const std::string& item) {
+    for (wld::chr::Chr& chr : wld::fld::item::g_Manager->m_ChrList) {
+        const auto& lying = static_cast<const wld::fld::item::Item&>(chr);
+        if (lying.m_Data != nullptr && item == lying.m_Data->id && chr.isVisible() && chr.m_Position.get_y() > -300.0f) {
+            return true;
+        }
+    }
+    return false;
+}
+
+void WatchDues() {
+    for (size_t i = 0; i < s_Dues.size();) {
+        Due& due = s_Dues[i];
+        const bool isHere = due.room == pouch::g_PouchData->mapName;
+        const s32 has = isHere ? pouch::g_PouchData->checkItem(due.item.c_str()) : 0;
+        const bool isTaken = isHere && has > due.had && !IsLying(due.item);
+        if (isTaken) {
+            AddOwed(due.item, -1);
+        }
+        if (isTaken || !isHere) {
+            s_Dues.erase(s_Dues.begin() + static_cast<long>(i));
+            continue;
+        }
+        due.had = has < due.had ? has : due.had;
+        i++;
+    }
+}
+
+bool IsDue(const std::string& item) {
+    for (const Due& due : s_Dues) {
+        if (due.item == item) {
+            return true;
+        }
+    }
+    return false;
+}
+
 pce::features::EachFrame s_Frame([] {
-    if (!pce::features::IsFieldFree() || pouch::g_Switch->getGsw(OWED) <= 0) {
+    if (!pce::features::IsInGame()) {
+        s_Dues.clear();  // (another file)
+        return;
+    }
+    if (!pce::features::IsFieldFree()) {
+        return;
+    }
+    WatchDues();
+    if (pouch::g_Switch->getGsw(OWED) <= 0) {
         return;
     }
     for (const ItemData* item = wld::fld::data::GetItemTable(); item != nullptr && item->id != nullptr; item++) {
         const std::string name = std::string(OWED) + "_" + item->id;
-        if (pouch::g_Switch->getGsw(name.c_str()) > 0 && pouch::g_PouchData->canGetItem(item->id) &&
-            pouch::g_PouchData->getItem(item->id)) {
+        if (pouch::g_Switch->getGsw(name.c_str()) > 0 && !(IsDue(item->id) && IsLying(item->id)) &&
+            pouch::g_PouchData->canGetItem(item->id) && pouch::g_PouchData->getItem(item->id)) {
             wld::fld::item::SetCollected(as::string(item->id));
             AddOwed(item->id, -1);
+            const std::string given = item->id;
+            for (size_t i = 0; i < s_Dues.size(); i++) {
+                if (s_Dues[i].item == given) {
+                    s_Dues.erase(s_Dues.begin() + static_cast<long>(i));
+                    break;
+                }
+            }
             return;
         }
     }
@@ -299,9 +364,8 @@ void PrepareItem(wld::fld::item::SetupParam* param) {
         const char* item = block != nullptr ? GetNewItem(*block) : nullptr;
         if (item != nullptr) {
             param->itemId = item;
-            // Not proven in play: that the script, made for a thing that always fits, lets an item go that doesn't.
             if (!pouch::g_PouchData->canGetItem(item)) {
-                AddOwed(item, 1);
+                AddDue(item, pouch::g_PouchData->checkItem(item));
             }
         }
     }
@@ -312,11 +376,14 @@ void PrepareItem(wld::fld::item::SetupParam* param) {
 namespace pce {
 namespace paper_cut {
 
-void GiveOrOwe(const char* item) {
+void GiveOrOwe(const char* item, int had) {
+    if (pouch::g_PouchData->checkItem(item) > had) {
+        return;  // (taken as it was shown, for another thing of a full bag)
+    }
     if (pouch::g_PouchData->canGetItem(item) && pouch::g_PouchData->getItem(item)) {
         wld::fld::item::SetCollected(as::string(item));
     } else {
-        AddOwed(item, 1);
+        AddDue(item, had);
     }
 }
 
