@@ -1,0 +1,4 @@
+# Leaderboards: the ten best results of every run on this computer.
+title = LEADERBOARDS_TITLE
+about = LEADERBOARDS_ABOUT
+script = leaderboards.as

@@ -1,0 +1,14 @@
+DUNGEON_MASTER_CHOOSE_TARGET = ターゲットを えらぶ
+DUNGEON_MASTER_HELP = {0}\nもともとの かくりつ：{1}％
+DUNGEON_MASTER_HELP_OWN = ワザも ターゲットも じぶんで えらぶ。
+DUNGEON_MASTER_POWER = ぼうぎょの まえの ダメージ {0}
+DUNGEON_MASTER_ALL = とどく あいて ぜんいんに ダメージ {0}
+DUNGEON_MASTER_MISSING = ダンジョンマスターの プレイヤー{0}の\nコントローラーが ない。
+DUNGEON_MASTER_AWAY = ダンジョンマスターは るすです。\nどれかの ボタンで メニューが もどる。
+DUNGEON_MASTER_HOLD = {0}を おしつづけて もっと ためる
+DUNGEON_MASTER_MOVE_THUNDER = でんげき こうげき
+DUNGEON_MASTER_MOVE_STOP = じかんを とめる こうげき
+DUNGEON_MASTER_MOVE_FREEZE = こおらせる こうげき
+DUNGEON_MASTER_MOVE_KILL = いちげきで たおす こうげき
+DUNGEON_MASTER_MOVE_COUNTER = カウンター
+DUNGEON_MASTER_MOVE_OTHER = スペシャル技

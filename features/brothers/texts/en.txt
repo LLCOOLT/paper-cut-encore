@@ -1,0 +1,2 @@
+BROTHERS_MARIO = Mario
+BROTHERS_LUIGI = Luigi

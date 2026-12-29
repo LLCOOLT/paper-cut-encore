@@ -1,0 +1,6 @@
+COOP_TAG = {0}P
+COOP_LEVEL_HP = {0}P is now level {1}: HP up.
+COOP_LEVEL_FP = {0}P is now level {1}: FP up.
+COOP_LEVEL_BP = {0}P is now level {1}: BP up.
+COOP_TEAM_BONUS = Team bonus
+COOP_TEAM_BONUS_MESSAGE = Team bonus!

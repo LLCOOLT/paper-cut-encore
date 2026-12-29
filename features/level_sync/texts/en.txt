@@ -1,0 +1,6 @@
+LEVEL_SYNC_TITLE = Enemy level
+LEVEL_SYNC_MODE = Enemies match your level
+LEVEL_SYNC_MODE_ABOUT = Enemies weaker than Mario get more HP and hit harder,\nand each gives at least 3 Star Points. From the next battle.
+LEVEL_SYNC_MODE_OFF = Off
+LEVEL_SYNC_MODE_LATER = After the story and in New Game+
+LEVEL_SYNC_MODE_ALWAYS = Always

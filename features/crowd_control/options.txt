@@ -1,0 +1,8 @@
+# Viewers' commands in a stream's chat drive the audience of a battle.
+group = tools
+title = CROWD_CONTROL_TITLE
+on = switch, off, CROWD_CONTROL_ON
+from = choice twitch kick rumble pomf ssn youtube several, twitch, CROWD_CONTROL_FROM
+cooldown = number 5 120 5, 20, CROWD_CONTROL_COOLDOWN
+harmful = switch, off, CROWD_CONTROL_HARMFUL
+chat = switch, off, CROWD_CONTROL_CHAT

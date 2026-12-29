@@ -1,0 +1,14 @@
+DUNGEON_MASTER_CHOOSE_TARGET = Choisis la cible
+DUNGEON_MASTER_HELP = {0}\nSes propres chances : {1} sur 100
+DUNGEON_MASTER_HELP_OWN = Il choisit lui-même l'attaque et la cible.
+DUNGEON_MASTER_POWER = {0} dégâts avant défense
+DUNGEON_MASTER_ALL = {0} dégâts à tous ceux qu'il touche
+DUNGEON_MASTER_MISSING = Le maître du donjon, joueur {0},\nn'a pas de manette.
+DUNGEON_MASTER_AWAY = Le maître du donjon est absent.\nN'importe quel bouton rouvre le menu.
+DUNGEON_MASTER_HOLD = Maintiens {0} pour prendre plus d'élan
+DUNGEON_MASTER_MOVE_THUNDER = Attaque électrique
+DUNGEON_MASTER_MOVE_STOP = Attaque arrêt du temps
+DUNGEON_MASTER_MOVE_FREEZE = Attaque glaciale
+DUNGEON_MASTER_MOVE_KILL = Attaque K.-O.
+DUNGEON_MASTER_MOVE_COUNTER = Contre
+DUNGEON_MASTER_MOVE_OTHER = Attaque spéciale

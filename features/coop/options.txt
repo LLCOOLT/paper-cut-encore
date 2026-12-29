@@ -1,0 +1,2 @@
+# Several players on one PC. The switches are rows of Paper Cut's page: Multiplayer > Co-op, and > Brothers and teams.
+script = interludes.as

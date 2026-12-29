@@ -1,0 +1,5 @@
+# Ghost races: the player records a way through the world and races against it.
+title = GHOST_RACES_TITLE
+about = GHOST_RACES_ABOUT
+script = ghost_races.as
+listed = no

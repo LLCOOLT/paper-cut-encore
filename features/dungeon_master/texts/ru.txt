@@ -1,0 +1,14 @@
+DUNGEON_MASTER_CHOOSE_TARGET = Выбери цель
+DUNGEON_MASTER_HELP = {0}\nЕго шанс: {1} из 100
+DUNGEON_MASTER_HELP_OWN = Он сам выберет приём и цель.
+DUNGEON_MASTER_POWER = Урон до защиты: {0}
+DUNGEON_MASTER_ALL = Урон всем, кого достанет: {0}
+DUNGEON_MASTER_MISSING = У ведущего, игрока {0},\nнет контроллера.
+DUNGEON_MASTER_AWAY = Ведущий отошёл.\nЛюбая кнопка вернёт меню.
+DUNGEON_MASTER_HOLD = Держи {0}, чтобы замахнуться дольше
+DUNGEON_MASTER_MOVE_THUNDER = Электрическая атака
+DUNGEON_MASTER_MOVE_STOP = Атака, останавливающая время
+DUNGEON_MASTER_MOVE_FREEZE = Ледяная атака
+DUNGEON_MASTER_MOVE_KILL = Атака, сбивающая с ног
+DUNGEON_MASTER_MOVE_COUNTER = Контратака
+DUNGEON_MASTER_MOVE_OTHER = Особый приём

@@ -1,0 +1,14 @@
+DUNGEON_MASTER_CHOOSE_TARGET = Elige el objetivo
+DUNGEON_MASTER_HELP = {0}\nSu propia probabilidad: {1} de 100
+DUNGEON_MASTER_HELP_OWN = Elige él mismo el ataque y el objetivo.
+DUNGEON_MASTER_POWER = {0} de daño antes de la defensa
+DUNGEON_MASTER_ALL = {0} de daño a todos los que alcanza
+DUNGEON_MASTER_MISSING = El director de juego, jugador {0},\nno tiene mando.
+DUNGEON_MASTER_AWAY = El director de juego no está.\nCualquier botón vuelve a abrir el menú.
+DUNGEON_MASTER_HOLD = Mantén {0} para tomar más impulso
+DUNGEON_MASTER_MOVE_THUNDER = Ataque eléctrico
+DUNGEON_MASTER_MOVE_STOP = Ataque que para el tiempo
+DUNGEON_MASTER_MOVE_FREEZE = Ataque de hielo
+DUNGEON_MASTER_MOVE_KILL = Ataque que deja K. O.
+DUNGEON_MASTER_MOVE_COUNTER = Contraataque
+DUNGEON_MASTER_MOVE_OTHER = Ataque especial

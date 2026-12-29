@@ -1,0 +1,2 @@
+# Luigi as a second hero. The switches are rows of Paper Cut's page: Multiplayer > Brothers mode and Bros. Attacks.
+script = brothers.as

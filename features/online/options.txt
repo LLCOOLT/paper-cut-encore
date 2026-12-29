@@ -1,0 +1,1 @@
+# Every choice of online play is a row of Paper Cut's settings page (features/paper_cut/online_page.cpp and the Multiplayer tab).

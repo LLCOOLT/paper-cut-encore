@@ -1,0 +1,21 @@
+GHOST_RACES_TITLE = Ghost Races
+GHOST_RACES_ABOUT = Record a way through the world,\nthen race against yourself.\nYour file is as before when you come back.
+GHOST_RACES_WHICH = Which way?
+# %s: its number, its time.
+GHOST_RACES_ROUTE = Way %s: %s
+GHOST_RACES_EMPTY = nothing yet
+GHOST_RACES_WHAT = What do you want to do?
+GHOST_RACES_RACE = Race its ghost
+GHOST_RACES_AGAIN = Record a new way here
+GHOST_RACES_NOT_NOW = Not now
+GHOST_RACES_MESSAGE = -
+GHOST_RACES_RECORD_READY = Go wherever you like, for up to ten minutes.\nIt starts with your first step.\nHold {L} {R} where the way ends.
+# %s: the ghost's time.
+GHOST_RACES_READY = The ghost took %s.\nThe clock starts with your first step.\nHold {L} {R} to stop.
+GHOST_RACES_GO = Go!
+GHOST_RACES_LOST = The run is over.
+# %s: the way's number, the time.
+GHOST_RACES_RECORDED = Way %s is recorded: %s.
+# %s: the time, by how much.
+GHOST_RACES_WON = %s! You beat the ghost by %s.\nFrom now on you race this run.
+GHOST_RACES_BEHIND = %s. The ghost was faster by %s.

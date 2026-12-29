@@ -1,0 +1,5 @@
+# Paper Cut's raid boss (Modes on its settings page). What happens is in raid.cpp.
+title = RAID_TITLE
+about = RAID_ABOUT
+script = raid.as
+listed = no

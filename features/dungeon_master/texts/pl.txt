@@ -1,0 +1,14 @@
+DUNGEON_MASTER_CHOOSE_TARGET = Wybierz cel
+DUNGEON_MASTER_HELP = {0}\nWłasna szansa: {1} na 100
+DUNGEON_MASTER_HELP_OWN = Sam wybiera atak i cel.
+DUNGEON_MASTER_POWER = {0} obrażeń przed obroną
+DUNGEON_MASTER_ALL = {0} obrażeń dla wszystkich w zasięgu
+DUNGEON_MASTER_MISSING = Mistrz gry, gracz {0},\nnie ma kontrolera.
+DUNGEON_MASTER_AWAY = Mistrza gry nie ma.\nDowolny przycisk przywraca menu.
+DUNGEON_MASTER_HOLD = Trzymaj {0}, by zamachnąć się mocniej
+DUNGEON_MASTER_MOVE_THUNDER = Atak elektryczny
+DUNGEON_MASTER_MOVE_STOP = Atak zatrzymujący czas
+DUNGEON_MASTER_MOVE_FREEZE = Atak lodowy
+DUNGEON_MASTER_MOVE_KILL = Atak nokautujący
+DUNGEON_MASTER_MOVE_COUNTER = Kontra
+DUNGEON_MASTER_MOVE_OTHER = Atak specjalny

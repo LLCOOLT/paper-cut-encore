@@ -1,0 +1,2 @@
+RAID_TITLE = Raid boss
+RAID_ABOUT = One of the bosses, much stronger, for one to\nfour players. A new boss every Monday.

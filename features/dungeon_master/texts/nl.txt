@@ -1,0 +1,14 @@
+DUNGEON_MASTER_CHOOSE_TARGET = Kies het doelwit
+DUNGEON_MASTER_HELP = {0}\nEigen kans: {1} op 100
+DUNGEON_MASTER_HELP_OWN = Hij kiest zelf aanval en doelwit.
+DUNGEON_MASTER_POWER = {0} schade vóór verdediging
+DUNGEON_MASTER_ALL = {0} schade aan iedereen die hij raakt
+DUNGEON_MASTER_MISSING = De spelleider, speler {0},\nheeft geen controller.
+DUNGEON_MASTER_AWAY = De spelleider is weg.\nElke knop brengt het menu terug.
+DUNGEON_MASTER_HOLD = Houd {0} vast om langer uit te halen
+DUNGEON_MASTER_MOVE_THUNDER = Elektrische aanval
+DUNGEON_MASTER_MOVE_STOP = Tijdstopaanval
+DUNGEON_MASTER_MOVE_FREEZE = IJsaanval
+DUNGEON_MASTER_MOVE_KILL = Knock-outaanval
+DUNGEON_MASTER_MOVE_COUNTER = Tegenaanval
+DUNGEON_MASTER_MOVE_OTHER = Speciale aanval

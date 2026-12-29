@@ -1,0 +1,4 @@
+# Another player plays the enemies.
+group = multiplayer
+title = DUNGEON_MASTER_TITLE
+player = choice off player_2 player_3 player_4, off, DUNGEON_MASTER_PLAYER

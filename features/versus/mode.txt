@@ -1,0 +1,5 @@
+# Versus battle: Mario's side against a copy of Mario whose moves player 2 picks. versus.cpp has what both this mode and
+# features/showdown need.
+title = VERSUS_TITLE
+about = VERSUS_ABOUT
+script = versus.as

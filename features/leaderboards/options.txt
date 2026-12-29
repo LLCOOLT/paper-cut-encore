@@ -1,0 +1,8 @@
+# Local and opt-in online leaderboards, including daily seeded randomizer boards.
+group = extras
+title = LEADERBOARDS_TITLE
+online = switch, off, LEADERBOARDS_ONLINE
+daily_seed = switch, off, LEADERBOARDS_DAILY_SEED
+submit = switch, off, LEADERBOARDS_SUBMIT
+board_view = button, LEADERBOARDS_BOARD_VIEW
+chapter_boards = switch, off, LEADERBOARDS_CHAPTER_BOARDS
