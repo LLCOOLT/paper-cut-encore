@@ -1,0 +1,187 @@
+#start map=mri_17 story=106 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_BOOTS_LV2,ITEM_KEY_PUNIPUNI_BALL gsw=GSW_MRI_PUNI_MAX:98 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL,GSWF_MRI_08_WIN,GSWF_MRI_11_WIN
+#end story=106 map=mri_16
+#env TTYD_GOD_POWER=2
+# Full run, segment 38a: the escape with the Punies (106), from the cage's room (mri_17) to the water room (mri_16).
+# West to mri_12's lower floor, its side pipe up to the upper floor; the breaking floor there (x -210..-160, z -90..-40)
+# and the Spin Jump: down onto the stump below it (y -230). The Punies walk round the hole: Flurrie's breath blows them
+# in, as in 38. From the stump the pipe dokan3 to mri_18, along its ledge, its pipe down to the lower floor and
+# west to the pipe to mri_16. All 101 have to be there: 38b counts them. Needs 38's end save: the Punies' places are in
+# the save, not in '#start'.
+wait_seq 2 3000
+press_until_control a 20000
+where punies
+walk_to 80 110 900
+wait 100
+walk_to 30 30 600
+wait 200
+walk_to w_bero 1800              # mri_12's lower floor (e_bero_2)
+press_until_map a mri_12 6000
+press_until_control a 20000
+wait 200                         # (the Punies come in after Mario)
+wait_punies 101 1800
+where punies
+walk_to -222 0 900
+walk_to -240 -20 300             # the side pipe dokan2 (-293 -292 -52), up to dokan1
+walk_to -246 -52 300
+wait 200
+stick -127 0 40
+wait 120
+press_until_control a 20000
+wait 300
+where punies
+walk_to -300 20 600              # the upper floor (y 0)
+walk_to -185 0 900
+wait 250
+walk_to -185 -50 300             # onto the breaking floor
+wait 250
+where
+hold a 12                        # the Spin Jump: down onto the stump
+wait 6
+press a
+wait 200
+press_until_control a 20000
+where punies
+walk_to -240 0 600               # off it to the west, up the side pipe again
+walk_to -240 -20 300
+walk_to -246 -52 300
+stick -127 0 40
+wait 120
+press_until_control a 20000
+wait 100
+walk_to -300 -20 600
+# Bunched at the hole's west edge, Mario runs west past them, and the breath goes east.
+walk_to -228 -62 400
+wait 200
+stick -127 0 36
+hold right 2
+hold x 250
+wait 60
+where punies
+walk_to -228 -62 400
+wait 200
+stick -127 0 36
+hold right 2
+hold x 250
+wait 60
+where punies
+walk_to -228 -62 400
+wait 200
+stick -127 0 36
+hold right 2
+hold x 250
+wait 60
+where punies
+walk_to -228 -62 400
+wait 200
+stick -127 0 36
+hold right 2
+hold x 250
+wait 60
+where punies
+walk_to -228 -62 400
+wait 200
+stick -127 0 36
+hold right 2
+hold x 250
+wait 60
+where punies
+walk_to -228 -62 400
+wait 200
+stick -127 0 36
+hold right 2
+hold x 250
+wait 60
+where punies
+walk_to -228 -62 400
+wait 200
+stick -127 0 36
+hold right 2
+hold x 250
+wait 60
+where punies
+walk_to -228 -62 400
+wait 200
+stick -127 0 36
+hold right 2
+hold x 250
+wait 60
+where punies
+walk_to -200 10 600              # the ones blown past it: the same from its east edge
+walk_to -100 0 600
+wait 150
+walk_to -136 -62 400
+wait 200
+stick 127 0 36
+hold left 2
+hold x 250
+wait 60
+where punies
+walk_to -136 -62 400
+wait 200
+stick 127 0 36
+hold left 2
+hold x 250
+wait 60
+where punies
+walk_to -136 -62 400
+wait 200
+stick 127 0 36
+hold left 2
+hold x 250
+wait 60
+where punies
+walk_to -140 -62 300             # and Mario after them
+stick -127 0 20
+wait 100
+press_until_control a 20000
+walk_to -180 -60 300
+wait 200
+walk_to -150 -70 300
+wait 300
+wait_punies 101 1800
+where punies
+press_until_control a 20000
+walk_to -151 -75 300
+enter dokan3 3000                # mri_18, on the ledge (y 0)
+press_until_map a mri_18 6000
+press_until_control a 20000
+wait 300
+where punies
+walk_to 200 40 900               # east along it
+wait 100
+walk_to 400 40 900
+wait 150
+walk_to 460 40 900
+wait 250
+press_until_control a 20000      # (an X-Naut may catch him on the way)
+walk_to 500 100 900
+wait 200
+press_until_control a 20000
+walk_to 500 180 900
+wait 200
+walk_to 541 250 600
+wait 200
+press_until_control a 20000
+jump_to 541 213                  # the pipe dokan3 down to the lower floor (y -230)
+wait 20
+press a
+wait 100
+press_until_control a 20000
+wait 300
+where punies
+walk_to 350 200 900              # west along it to the pipe dokan2
+wait 150
+walk_to 200 150 900
+wait 150
+walk_to 80 60 900
+wait 300
+wait_punies 101 1800
+press_until_control a 20000
+enter dokan2 3000                # mri_16
+press_until_map a mri_16 6000
+press_until_control a 20000
+wait 300
+wait_punies 101 1800
+where punies
+save
+end

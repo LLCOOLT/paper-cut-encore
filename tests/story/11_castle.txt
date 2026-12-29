@@ -1,0 +1,59 @@
+#start map=hei_01 story=33 party=2,1 items=ITEM_KEY_PLANE,ITEM_KEY_SUN_STONE,ITEM_KEY_MOON_STONE flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH,GSWF_HEI_KEY_SUN_STONE_GET,GSWF_HEI_KEY_MOON_STONE_GET
+#end story=37 map=gon_01
+#env TTYD_GOD_POWER=2
+# Segment 11 on this game's maps: back to Petal Meadows, the two stones in their slabs (the slabs sink to posts),
+# the timer switches with Koops's shell, the pipe, the strip behind, the road (gon_00) and Hooktail Castle's
+# grounds (gon_01: 35, 37).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to w_bero 3000              # hei_13
+press_until_map a hei_13 9000
+press_until_control a 3000
+walk_to w_bero 6000              # hei_00
+press_until_map a hei_00 9000
+press_until_control a 3000
+walk_to 623 32 900               # before the Sun Stone's slab
+hold up 4
+press a                          # the key items' list
+wait 90
+press a                          # the Sun Stone picked
+wait 60
+press_until_control a 3000
+walk_to 285 32 900               # the Moon Stone's
+hold up 4
+press a
+wait 90
+press a
+wait 60
+press_until_control a 3000       # the slabs sink: two switches
+walk_to 500 45 900               # south of the middle one, then east of the eastern switch
+walk_to 660 45 900
+walk_to 668 0 900
+wait 30
+hold right 4                     # facing east
+wait 20
+hold x 40                        # Koops's shell out east, held there spinning
+stick 0 -127 32 x                # Mario south, the shell held
+stick -127 0 200 x               # west along the south of the posts, past the western switch
+hold x 4
+wait 8                           # X let go: the shell dashes back to Mario, through the eastern switch
+jump_to 285 0                    # and Mario onto the western one
+press_until_story a 34 3000      # both within the time: a pipe rises (34)
+press_until_control a 6000
+walk_to 420 40 900               # south-west of the new pipe
+walk_to 420 0 300
+jump_to 460 0                    # onto it
+wait 30
+press a                          # down: the strip behind the meadow
+wait 90
+press_until_control a 3000
+walk_to a_usiro_bero 1800        # east along it to the road to Hooktail Castle (gon_00)
+press_until_map a gon_00 6000
+press_until_control a 6000
+walk_to e_bero_1 1800            # the castle's grounds (gon_01: 35, 37)
+press_until_map a gon_01 6000
+press_until_story a 37 20000
+press_until_control a 6000
+where
+save
+end

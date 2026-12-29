@@ -1,0 +1,89 @@
+#start map=mri_02 story=96 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE gsw=GSW_MRI_PUNI_MAX:8 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL
+#end story=97 map=mri_06
+#env TTYD_GOD_POWER=2
+# Segment 32 on this game's maps: from mri_02 up the risen pipe to mri_05, the bubble room.
+wait_seq 2 3000
+press_until_control a 3000
+walk_to 321 -40 900              # south of the risen pipe (dokan2)
+jump_to 321 -87
+wait 20
+press a                          # down: mri_05
+press_until_control a 3000
+wait 100
+walk_to 30 40 300                # round the pipe, south along the west walkway
+walk_to 30 140 300
+press_until_control a 3000
+walk_to 100 140 200              # to the edge: the Punies gather behind (west of) Mario
+wait 90
+stick -127 0 40                  # back west past them
+hold right 2
+hold x 500                       # the gust east: those in front over the edge; the bubbles rising across
+walk_to 100 140 200              # to the edge: the Punies gather behind (west of) Mario
+wait 90
+stick -127 0 40                  # back west past them
+hold right 2
+hold x 500                       # the gust east: those in front over the edge; the bubbles rising across
+walk_to 100 140 200              # to the edge: the Punies gather behind (west of) Mario
+wait 90
+stick -127 0 40                  # back west past them
+hold right 2
+hold x 500                       # the gust east: those in front over the edge; the bubbles rising across
+walk_to 30 140 200
+walk_to 65 140 60
+stick 127 0 24                   # east at a run, a jump over the gap onto the pillar
+stick 127 0 30 a
+wait 20
+where
+walk_to 175 140 120              # to the pillar's west side
+run_jump 252                     # a run and a full jump over the gap onto the east walkway
+wait 20
+where
+walk_to 420 140 300              # to the Punies at the east wall: they follow again
+wait 200
+walk_to 425 40 600               # north along it, west of the pipe to mri_19 (dokan4)
+walk_to 418 -2 120
+jump_to 458 -2
+wait 20
+press a
+press_until_control a 3000
+wait 200
+where punies 0 0 3000
+where
+walk_to -48 90 200               # the ledge's west edge; the Punies
+stick 127 0 40                   # east past them
+hold left 2
+hold x 300                       # the gust west: off the edge into the pit
+where punies -300 0 400
+walk_to -48 90 200               # the ledge's west edge; the Punies
+stick 127 0 40                   # east past them
+hold left 2
+hold x 300                       # the gust west: off the edge into the pit
+where punies -300 0 400
+walk_to -48 90 200               # the ledge's west edge; the Punies
+stick 127 0 40                   # east past them
+hold left 2
+hold x 300                       # the gust west: off the edge into the pit
+where punies -300 0 400
+walk_to -48 90 200               # the ledge's west edge; the Punies
+stick 127 0 40                   # east past them
+hold left 2
+hold x 300                       # the gust west: off the edge into the pit
+where punies -300 0 400
+walk_to -150 90 300              # off the ledge into the pit
+press_until_control a 3000
+wait 100
+where
+where punies -300 0 400
+walk_to 40 40 600                # south of the floor pipe to mri_06 (dokan2)
+press_until_control a 3000
+walk_to 44 30 200
+jump_to 44 -17
+wait 20
+press a
+press_until_story a 97 20000      # mri_06: a Jabbi runs off, Punio rejoins (97)
+press_until_control a 3000
+wait 200
+where
+where punies
+save
+end

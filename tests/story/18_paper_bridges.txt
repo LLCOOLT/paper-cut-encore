@@ -1,0 +1,101 @@
+#start map=gon_05,w_bero_3 story=47 party=2,1 items=ITEM_KEY_PLANE,ITEM_KEY_SLIT flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=52 map=gon_08
+#env TTYD_GOD_POWER=2
+# Segment 18 on this game's maps: from the lock in gon_05 through gon_04's top storey (900). The blue switch at
+# (950 -100) unfolds the bridge over 770..890 (48); the second (470 -100) lies beyond the next gap (490..610), where
+# Koops's shell reaches it (49). The third gap (210..330) has none: out by the window over the second bridge (550),
+# west along the ledge outside (z -200..-165), in again by the one at 150, and to the door to gon_08. There the green
+# switch (-200 100 -185) stands on the back ledge and the green block at (-200 0 0): the shell is thrown east from
+# beside the switch and held, Mario goes down onto the block, and let go it dashes back over the switch: up 700.
+# gon_12: Ms. Mowz (50) and the chest with the next key (51); back in gon_08 the lock by the east door (52).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to w_bero_3 900             # gon_04, high up
+press_until_map a gon_04 6000
+press_until_control a 20000
+walk_to 1100 -30 900             # onto the back walkway
+walk_to 1060 -110 900
+walk_to 1000 -100 900
+jump_to 950 -100                 # onto the blue switch: the first bridge (48)
+wait 30
+press_until_story a 48 3000
+press_until_control a 20000
+where
+walk_to 905 -110 300
+walk_to 800 -100 900             # over it
+walk_to 625 -100 900             # the middle part's west end
+hold left 2
+wait 10
+stick 0 0 30 x                   # Koops's shell west over the gap: the second switch (49)
+wait 60
+press_until_story a 49 3000
+press_until_control a 20000
+where
+walk_to 550 -110 900             # on the second bridge, below the window
+walk_to 550 -138 200
+stick 0 127 30 a                 # out by it onto the ledge outside
+wait 30
+where
+walk_to 150 -183 900             # west along it
+stick 0 -127 30 a                # in by the other window
+wait 30
+where
+walk_to 100 -100 600
+walk_to 0 0 900
+walk_to w_bero_2 900             # gon_08
+press_until_map a gon_08 6000
+press_until_control a 20000
+walk_to -100 110 900
+press_until_control a 20000
+walk_to -225 110 600             # the steps up west, a jump each
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+walk_to -410 100 600             # their top (100): it leads round to the back ledge
+walk_to -410 -60 900
+walk_to -330 -110 900
+walk_to -170 -110 900
+walk_to -157 -185 600            # just east of the green switch
+where
+hold right 2
+wait 10
+stick 0 0 90 x                   # Koops's shell east, held there
+stick -28 -127 86 x              # off the ledge onto the block, X held
+stick 0 0 20 x
+where
+wait 30                          # X let go: the shell dashes back over the switch, the block rises
+wait_y 690 1500
+wait 60
+where
+walk_to w_bero 900               # gon_12: Ms. Mowz (50)
+press_until_map a gon_12 6000
+press_until_control a 20000
+where
+walk_to -254 -38 900             # before the chest
+stick 0 100 10                   # facing it
+press a                          # the key (51)
+wait 30
+press_until_story a 51 3000
+press_until_control a 20000
+where
+walk_to e_bero 900               # gon_08, up top
+press_until_map a gon_08 6000
+press_until_control a 20000
+where
+walk_to 0 0 1800                  # the lock by the east door
+talk mobj_lock00 900
+wait 30
+press_until_story a 52 3000
+press_until_control a 20000
+where
+save
+end

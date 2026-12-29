@@ -1,0 +1,50 @@
+#start map=win_03 story=80 party=2,1 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE
+#end story=84 map=win_03
+#env TTYD_GOD_POWER=2
+wait_seq 2 3000
+press_until_control a 3000
+walk_to 750 25 600               # east of the slit: west, stopping short on its middle
+walk_to 706 25 120
+where
+hold r 40                        # paper
+stick 0 127 90 r                 # through it, behind the bushes
+where
+walk_to 383 -40 900              # south of the pipe (dokan_1)
+jump_to 383 -75
+wait 20
+press a                          # down: the back path (dokan_2)
+press_until_control a 3000
+where
+walk_to 450 -450 600             # east along the back path to the pit (x 480..490)
+where
+stick 127 0 18                   # to its edge
+where
+stick 127 0 40 a                 # over it
+wait 20
+where
+walk_to 610 -450 600             # to the step up
+stick 127 0 24 a
+wait 20
+where
+walk_to 756 -450 600             # the way north (n_bero)
+hold up 40                       # into it: win_04
+press_until_map a win_04 900
+press_until_story a 81 20000      # Flurrie's house: Punio calls (81)
+press_until_control a 6000
+where
+walk_to 330 0 900                # up the steps onto the raised floor, past the middle: Punio calls her (82)
+press_until_story a 82 20000
+press_until_control a 6000
+walk_to e_bero stop 600          # her door
+hold right 8
+press a                          # she lost her necklace; Punio asks Mario (yes) (83)
+press_until_story a 83 20000
+press_until_control a 6000
+where
+walk_to w_bero 900               # the west door: the Shadow Sirens' sketch (84), then win_03's back path
+press_until_story a 84 20000
+press_until_map a win_03 9000
+press_until_control a 6000
+where
+save
+end

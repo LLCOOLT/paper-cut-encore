@@ -1,0 +1,21 @@
+#start map=mri_00 story=88 party=5,2,1 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE
+#end story=91 map=mri_01
+#env TTYD_GOD_POWER=2
+# Segment 29 on this game's maps: through the Great Tree's secret door into the Puni village (mri_01): two X-Naut
+# grunts (89, a fight), then the rival Puni turns up (90).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to 760 -160 900             # down off the root
+walk_to ne_bero stop 600
+where
+unless map mri_01; stick 90 90 120
+wait_map mri_01 1800
+press_until_control a 3000
+walk_to 450 0 900                # east into the village: the X-Nauts (89)
+press_until_story a 89 30000
+press_until_story a 90 30000     # the rival (90; this game is one event further: 91, after the rival)
+press_until_control a 3000
+where
+where npcs
+save
+end

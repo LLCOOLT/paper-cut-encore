@@ -1,0 +1,100 @@
+#start map=nok_00 story=26 party=1 items=ITEM_KEY_PLANE
+#end story=29 map=hei_03
+#env TTYD_GOD_POWER=2
+# Segment 7 on this game's maps: Mayor Kroop (27), the gatekeeper (28), east to hei_03, the Bald Clefts (29).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to e_bero 3000              # nok_01
+press_until_map a nok_01 3000
+press_until_control a 3000
+walk_to nok_01_HouseA stop 2400  # Kroop's house, up on the west hill
+press_until_control a 3000       # (a jump of the walk may have spoken to someone)
+walk_to 232 -271 600             # beside the porch
+press_until_control a 3000
+# A strolling Koopa may stand where he jumps up, and is spoken to instead: back to the road, a while, once more.
+unless mario y>60; walk_to 300 -20 400
+unless mario y>60; wait 120
+unless mario y>60; walk_to nok_01_HouseA stop 1200
+press_until_control a 3000
+unless mario y>60; walk_to 300 -20 400
+unless mario y>60; wait 210
+unless mario y>60; walk_to nok_01_HouseA stop 1200
+press_until_control a 3000
+unless mario y>60; walk_to 300 -20 400
+unless mario y>60; wait 300
+unless mario y>60; walk_to nok_01_HouseA stop 1200
+press_until_control a 3000
+unless mario y>60; walk_to 300 -20 400
+unless mario y>60; wait 390
+unless mario y>60; walk_to nok_01_HouseA stop 1200
+press_until_control a 3000
+unless mario y>60; walk_to 300 -20 400
+unless mario y>60; wait 480
+unless mario y>60; walk_to nok_01_HouseA stop 1200
+press_until_control a 3000
+unless mario y>60; walk_to 300 -20 400
+unless mario y>60; wait 570
+unless mario y>60; walk_to nok_01_HouseA stop 1200
+press_until_control a 3000
+walk_to 232 -271 600
+press_until_control a 3000
+stick 0 -127 40                  # south of the porch
+wait 10
+stick -127 0 40                  # before its steps
+wait 10
+stick 0 127 40
+wait 10
+stick 0 127 20 a                 # up the paper steps
+wait 10
+stick 0 127 20 a
+wait 10
+walk_to 192 -278 120             # to the door
+where
+hold up 8
+press a
+wait 60
+press_until_control a 3000
+where
+walk_to npc 村長 600
+press a
+press_until_story a 27 20000
+press_until_control a 6000
+where
+walk_to nok_01_HouseA stop 900   # back to the door, from inside
+hold down 8
+press a
+wait 60
+press_until_control a 3000
+walk_to npc 門番ノコノコ 2400     # the gatekeeper at the east gate (a scene on the way)
+press_until_control a 6000
+where
+walk_to npc 門番ノコノコ 1200
+press a
+press_until_story a 28 20000
+press_until_control a 6000
+where
+walk_to e_bero 3000              # hei_02 (its foes fought on the way)
+press_until_map a hei_02 3000
+press_until_control a 3000
+walk_to e_bero 6000              # hei_03
+press_until_map a hei_03 6000
+press_until_control a 3000
+where
+walk_to -30 -40 600              # west of the west pillar (they speak on the way)
+press_until_control a 3000
+walk_to -30 -72 200              # beside it
+press_until_control a 3000
+hold right 6
+press b                          # the hammer shakes it: the Bald Clefts jump down
+wait 90
+press_until_control a 6000
+where npcs
+walk_to npc シンノスケ1 900       # into them: the fights
+press_until_control a 6000
+where npcs
+walk_to npc シンノスケ2 900
+press_until_story a 29 20000      # both beaten: the gate rises (29)
+press_until_control a 6000
+where
+save
+end

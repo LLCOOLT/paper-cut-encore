@@ -1,0 +1,37 @@
+#start map=mri_01 story=91 party=5,2,1 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL
+#end story=94 map=mri_03
+#env TTYD_GOD_POWER=2
+# Segment 30 on this game's maps: from the village down its pipe to mri_02, on to mri_20, whose ledge pipe leads to
+# mri_04 this once: a dark figure knocks out an X-Naut, then mri_03: the elder's cell (92). West to mri_04: Ms. Mowz
+# (93) leaves the Red Key; back in mri_03 it opens the red cell: the elder is freed (94).
+wait_seq 2 3000
+press_until_control a 3000
+enter dokan 3000                 # the side pipe: mri_02
+press_until_control a 3000
+enter dokan3 3000                # its side pipe: mri_20
+press_until_control a 3000
+walk_to dokan4 stop 1500         # the floor's side pipe (mouth west) up to the ledge
+unless mario y>100; stick -127 0 40
+press_until_control a 6000
+where
+enter dokan1 4000                # the pipe on the ledge: mri_04 this once, the dark figure (91), and mri_03: the
+press_until_story a 92 12000     # elder in the red cell (92)
+press_until_control a 6000
+where
+walk_to w_bero 1800              # mri_04: Ms. Mowz (93); she leaves the Red Key
+press_until_story a 93 12000
+press_until_control a 3000
+wait 120                         # (it bounces and lands)
+walk_to item 赤いろうやのカギ 600
+press_until_control a 3000
+walk_to e_bero 1800              # back to mri_03
+press_until_map a mri_03 3000
+press_until_control a 3000
+walk_to -175 -55 900             # before the red cell's lock (mobj_lock00)
+hold up 6
+press a                          # the Red Key: the elder is freed (94)
+press_until_story a 94 20000
+press_until_control a 6000
+where
+save
+end

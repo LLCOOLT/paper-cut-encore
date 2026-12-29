@@ -1,0 +1,156 @@
+#start map=gon_03 story=38 party=2,1 items=ITEM_KEY_PLANE flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=39 map=gon_03
+#env TTYD_GOD_POWER=2
+# Full run, segment 13: the 1000 Dry Bones (gon_03): a talk with their leader (Red Bones) and the swarm pours
+# in, shoving Mario west to the door faster than he runs. The way through is the hammer: a swing knocks the
+# bones in front of him flying (senkaron_ext_main, gon_03.c: state 0x61) and he is not pushed while it swings
+# (motion 0x12: push 0), so swing, run a step, swing, east to the leader; touching him starts the fight (39).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 600 40 900               # near the leader (Red Bones), east
+talk リーダー 900                    # a talk, then the swarm pours in and shoves Mario back west
+wait 30
+press_until_control a 6000
+# The hammer knocks the bones ahead away and Mario is not pushed while it swings: swing, a few steps east,
+# swing again. Touching the leader starts the fight (39).
+hold right 6
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+unless story >=39; press b
+unless story >=39; wait 24
+unless story >=39; hold right 12
+press_until_story a 39 20000     # the fight's end; he runs off and the doors unlock
+press_until_control a 6000
+where
+save
+end

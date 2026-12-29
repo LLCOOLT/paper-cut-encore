@@ -1,0 +1,173 @@
+#start map=tik_04 story=13 party=1 guest=12
+#end story=19 map=gor_02
+#env TTYD_AUTO_CHOICE=mac_majin_17:0,mac_0_103_03_yesno:1
+# Segment 4 on this game's maps (tik_04 lies as on the GameCube, moved by about 345 -25 130): the blue switch
+# and its paper stairs (14), the Black Key, the black chest in tik_19 (Plane Mode, 15), the plane panel to the
+# west ledge, the Thousand-Year Door (16-18), and Frankly's reading of the map (19).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to mobj_switch00 stop 900   # the blue switch
+hold a 8                         # a jump
+press_until_story a 14 1200      # the paper stairs unfold
+press_until_control a 6000
+walk_to 885 200 900              # east
+walk_to 885 155 300               # the foot of the stairs
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+where
+walk_to 645 70 300               # the top
+walk_to 520 30 300               # off the west end, onto the block with the Black Key
+wait 90
+press_until_control a 1200
+where have ITEM_KEY_KEY_BLACK_1
+walk_to 885 200 900              # down, and up the stairs again
+walk_to 885 155 300               # the foot of the stairs
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+walk_to 835 10 300
+enter n_bero2 900                # the door at the top: tik_19
+press_until_control a 3000
+walk_to -90 -68 600              # on the dais, in front of the black chest
+wait 30
+hold up 8
+press a                          # the demon: he asks for the Black Key and curses Mario
+press_until_control a 20000      # the key picked, the curse, the talk in his dark room; on the panel
+wait 30
+press y                          # a paper plane; he shows how it is flown
+wait 90
+press_until_control a 20000
+wait 10
+# The lesson counts how long the nose is up: about 6 for a tilt like this, and it wants 90.
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+hold left 50
+wait 50
+press_until_control a 9000
+wait 30
+press b                          # "when you have had enough": Mario again
+press_until_story a 15 20000
+press_until_control a 6000
+walk_to s_bero 900               # back to tik_04, at the top of the stairs
+press_until_map a tik_04 900
+press_until_control a 3000
+walk_to 828 16 300
+walk_to 652 62 300
+walk_to 593 62 300
+walk_to 585 130 300
+walk_to 420 130 300              # the plane panel
+wait 20
+press y                          # Plane Mode
+wait 60
+hold right 30                    # five nose-up pulses carry the glide to the west ledge
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+wait 90
+where
+walk_to w_bero 600               # tik_05
+press_until_map a tik_05 600
+press_until_story a 16 3000      # the great door
+press_until_control a 6000
+walk_to BB_EvtHakaseTalk 1500    # Frankly at the door, the map on the pedestal (17, 18), and his house (19)
+press_until_story a 19 20000
+press_until_control a 20000
+save
+end

@@ -1,0 +1,36 @@
+#start map=aji_16,w_bero story=57 party=2,1 items=ITEM_KEY_PLANE,ITEM_KEY_SLIT flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=62 map=nok_01
+#env TTYD_GOD_POWER=2
+# Segment 20 on this game's maps: Peach's and Bowser's first interludes, then back to Mario in Petalburg. Peach: a try
+# at her locked door starts a two-second wait (aji_16::peach_evt_door_stop), then it opens by itself (58; the shower
+# is not asked for). aji_01's hall: near BB_door (x 1860) the east door opens; TEC (aji_17, 59). Bowser: kpa_00,
+# kpa_01 (60), east over BB_Shuppatu (x 1275): the airship (61). Koops leaves Petalburg with Mario (nok_01, 62).
+# (Needs the save of 19: a start of its own has Mario as the player, and aji_01 opens its doors to Peach alone.)
+wait_seq 2 3000
+press_until_control a 20000
+where
+walk_to 0 0 900
+talk Mobj_DoorBaseB_1 900        # her door: locked
+press_until_story a 58 3000      # it opens
+press_until_control a 20000
+where
+walk_to e_bero 900               # aji_01's hall
+press_until_map a aji_01 6000
+press_until_control a 20000
+where
+walk_to 1850 0 2400              # near the east door: it opens
+wait 60
+press_until_control a 20000
+where
+walk_to e_bero_5 1200            # aji_17: TEC (59), then Bowser
+press_until_map a aji_17 6000
+press_until_story a 60 60000
+press_until_control a 20000
+where
+walk_to 1290 0 3000              # Bowser east: Kammy, the airship (61), Petalburg (62)
+press_until_story a 62 60000
+press_until_map a nok_01 6000
+press_until_control a 20000
+where
+save
+end

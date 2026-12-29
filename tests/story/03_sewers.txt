@@ -1,0 +1,46 @@
+#start map=gor_02 story=11 party=1 guest=12
+#end story=13 map=tik_04
+# Segment 3 on this game's maps: from the plaza's west side down the pipe into the sewers (Professor Frankly
+# walks along: guest=12), the three Goomba goons in tik_01 (story 12), the moving floor to the fenced pipe,
+# through tik_15 (the two blocks broken) to tik_04, where the Puni runs off (13).
+wait_seq 2 3000
+press_until_control a 20000
+enter dokan 3000                 # the pipe to the sewers, tik_01
+press_until_control a 3000
+walk_to npc クリボー１ 1800        # into the goons: their scene (story 12) and the fight
+press_until_story a 12 30000
+press_until_control a 30000
+walk_to 494 100 900              # round by the south side to the pit's east ledge
+walk_to 430 30 600
+wait_hit Mobj_StepBasementB x <= 300   # (its next arrival, not one that is leaving)
+wait_hit Mobj_StepBasementB x >= 349   # the moving floor at its east end
+walk_to 350 30 90
+wait_hit Mobj_StepBasementB x <= 262   # ridden west
+walk_to 200 25 300
+stick -127 0 40                  # west, round the fence's end
+stick 0 127 20
+enter dokan_1 1800               # down to tik_15
+press_until_control a 3000
+walk_to 156 146 900              # down to the floor (a foe or two on the way)
+press_until_control a 3000
+walk_to 35 140 900
+press_until_control a 3000
+walk_to 35 140 900
+hold up 10                       # facing the block
+press b                          # the hammer breaks it
+wait 60
+press_until_control a 3000
+walk_to -15 140 600
+press_until_control a 3000
+walk_to -15 140 600
+hold up 10
+press b
+wait 60
+press_until_control a 3000
+enter dokan_1 1800               # the pipe behind the blocks: tik_04
+press_until_control a 3000
+walk_to BB_EvtPuniSouguu stop 900  # the Puni (story 13)
+press_until_story a 13 20000
+press_until_control a 6000
+save
+end

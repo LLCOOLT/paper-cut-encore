@@ -1,0 +1,113 @@
+#start map=mri_16,dokan2 story=106 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_BOOTS_LV2,ITEM_KEY_PUNIPUNI_BALL gsw=GSW_MRI_PUNI_MAX:98 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL,GSWF_MRI_08_WIN,GSWF_MRI_11_WIN
+#end story=107 map=mri_13
+#env TTYD_GOD_POWER=2
+# Full run, segment 38b: the water room (mri_16, 106) and the 101 Puni switch (mri_13, 107). Down the left ledge's pipe
+# dokan1 to the lower left ledge (y -400); east over the pit (y -480) by running jumps on the three pillars (x 100..140,
+# 200..240, 300..340, z 180..200) to the lower right ledge (from x 400); its side pipe dokan6 up to the upper right
+# ledge. Koops on the ride switch (375 0 0) sinks the pillar with the blue switch (250 0 -12) into the water; his shell,
+# thrown west over it, is held (X) while Mario hops back to the ledge and the switch rises under it; X let go: the
+# shell comes back and hits it. The water drains and moss bridges the pit. Down again, west to the Punies, east to the
+# pipe dokan7: mri_13. The Puni Orb on its pedestal (the item window asks for it), Mario and his partner on the
+# platform with all 101: it goes down 310 (107). Needs 38a's end save.
+wait_seq 2 3000
+press_until_control a 20000
+where punies
+walk_to -35 260 900
+wait 200
+jump_to -35 213                  # the pipe dokan1
+wait 20
+press a
+wait 100
+press_until_control a 20000
+wait 300                         # the Punies come down after Mario
+wait_punies 101 1800
+where punies
+walk_to 10 190 900               # the ledge's edge is at x 50
+wait 60
+run_jump 46 140                  # the first pillar
+wait 5
+where
+walk_to 205 188 40
+run_jump 240                     # the second
+wait 5
+where
+walk_to 305 188 40
+run_jump 343                     # the third
+wait 5
+where                            # on the right ledge (x 414)
+walk_to 490 217 600              # its side pipe dokan6 (534 -382 217)
+stick 127 0 50
+wait 100
+press_until_control a 20000
+where
+party 2                          # Koops
+wait 60
+walk_to 440 60 900
+walk_to 440 0 600
+walk_to 402 22 300
+walk_to 354 23 200               # onto the ride switch
+walk_to 354 -10 100
+where
+hold left 2
+wait 5
+hold x 60                        # the shell, held beyond the blue switch
+stick 127 0 10 x                 # back east to the ledge, the shell still held
+stick 127 0 10 a+x
+stick 127 0 8 x
+hold x 150                       # the blue switch rises
+wait 100                         # let go: it is hit
+press_until_control a 20000      # the water drains
+wait 60
+where
+party 5                          # Flurrie again
+wait 60
+walk_to 552 270 900
+jump_to 552 213                  # the pipe dokan3 down
+wait 20
+press a
+wait 100
+press_until_control a 20000
+where
+walk_to 430 200 600
+walk_to 250 200 900              # west over the moss
+walk_to 100 200 900
+wait 200
+walk_to 40 100 900
+wait 250
+wait_punies 101 1800
+where punies
+walk_to 150 150 900              # and back east with them
+wait 150
+walk_to 300 120 900
+wait 200
+walk_to 420 80 900
+wait 250
+walk_to 452 50 600
+wait 250
+wait_punies 101 1800
+where punies
+press_until_control a 20000
+enter dokan7 3000                # mri_13
+press_until_map a mri_13 6000
+press_until_control a 20000
+wait 300
+wait_punies 101 1800
+where punies
+walk_to 150 60 900
+wait 100
+walk_to 278 53 900               # the platform
+wait 200
+walk_to 276 15 600               # in front of the pillar for the Orb, and against it
+hold up 14
+wait 10
+where
+press a
+wait 60                          # the item window: the Puni Orb
+press a
+wait 60
+walk_to 280 53 600
+press_until_story a 107 30000    # all 101 on it
+press_until_control a 20000
+where punies 278 53 60
+save
+end

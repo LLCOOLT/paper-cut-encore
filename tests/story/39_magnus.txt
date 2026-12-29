@@ -1,0 +1,78 @@
+#start map=mri_15 story=110 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_BOOTS_LV2,ITEM_KEY_PUNIPUNI_BALL gsw=GSW_MRI_PUNI_MAX:98 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL,GSWF_MRI_08_WIN,GSWF_MRI_11_WIN
+#end story=113 map=aji_16
+#env TTYD_GOD_POWER=2
+# Full run, segment 39: the run back to the village with the bomb ticking (110), Magnus von Grapple (111, 112), the
+# Emerald Star, Peach (113). mri_15's west door to mri_06; its side pipe dokan1 (314 -124, on the back walkway,
+# pushed east) to mri_19's floor (y -320, on its pipe dokan2, 372 -290 -130); the floor's side pipe dokan4 (pushed
+# west) up to dokan3 on the west ledge (y 110); east along the south walkway to the east ledge's side pipe dokan1:
+# mri_05 (on its pipe dokan4, 248 -132, the east walkway); west over the bubble pit by running jumps (the gaps
+# x 50..100 and -100..-50, the pillar -50..50 between, as 35 the other way); its west door: mri_01. West of x 0:
+# Lord Crump in his robot, the boss (111); won: the robot breaks, the Emerald Star (112), the game's save (yes),
+# Grodus's scene (aji_10), Peach's room (aji_16): five seconds on, the door opens (113).
+wait_seq 2 3000
+press_until_control a 20000
+where
+walk_to 100 5 900                # (a clear way along the middle)
+walk_to Mobj_ConsoleBigTreeA stop 900 # Lord Crump has shut the west door behind him: its console
+press a
+wait 90
+press_until_control a 20000
+where
+walk_to w_bero 1500              # mri_06, by its east door on the lower floor
+press_until_map a mri_06 6000
+press_until_control a 20000
+wait 60
+where
+walk_to -215 -9 900              # the lower floor (y -310): west of the side pipe dokan3, pushed east into it: up on
+stick 127 0 60                   # the walkways
+wait 60
+press_until_control a 20000
+walk_to 40 40 900
+enter dokan1 3000                # mri_19's lower floor, by its pipe dokan2
+press_until_control a 20000
+wait 60
+walk_to -590 40 1200             # the floor's side pipe dokan4 (-630 -413 -14), its mouth facing east: up to the west
+walk_to -590 -14 300             # ledge
+stick -127 0 50
+wait 60
+press_until_control a 20000
+where
+walk_to -690 225 900             # south, to the walkway along the south wall
+walk_to -640 250 900
+walk_to -30 250 1500             # east along it to the east ledge
+enter dokan1 3000                # mri_05
+press_until_control a 20000
+wait 60
+where
+walk_to 425 40 900
+walk_to 425 130 900
+walk_to 358 125 900
+stick -127 0 60                  # off the edge, down into the pit (y -171): the pillar need not be crossed, for the
+wait 60                          # pit's side pipe dokan2 (29 -152 0) comes up on the west side
+press_until_control a 20000
+where
+walk_to 100 5 900
+stick -127 0 60
+wait 100
+press_until_control a 20000
+where
+walk_to Mobj_ConsoleBigTreeA stop 900 # the west door is locked: its console opens it
+press a
+wait 100
+press_until_control a 20000
+walk_to w_bero 1500              # mri_01, by its east door
+press_until_map a mri_01 6000
+press_until_control a 20000
+where
+walk_to BB_EvtBossBattle 1800    # Lord Crump, Magnus von Grapple (111)
+press_until_story a 111 30000
+press_until_story a 112 30000    # won: the robot breaks, the Emerald Star (112)
+press_until_map a aji_10 30000   # the Star, the game's save (yes), Grodus's scene
+press_until_map a aji_16 30000   # Peach's room
+press_until_control a 30000
+walk_to e_bero 900               # to the door: it opens (113)
+press_until_story a 113 20000
+press_until_control a 20000
+where
+save
+end

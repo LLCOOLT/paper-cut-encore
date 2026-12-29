@@ -1,0 +1,52 @@
+#start map=hei_10 story=32 party=1 items=ITEM_KEY_PLANE
+#end story=33 map=hei_01
+#env TTYD_GOD_POWER=2
+# Segment 10 on this game's maps: back west from the fortress with both stones to hei_01, where Koops joins (33).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to -60 -40 600              # east of the pipe in the west wall
+walk_to -80 -83 300              # before its mouth
+stick -127 0 60                  # into it: hei_07
+press_until_map a hei_07 1200
+press_until_control a 3000
+walk_to w_bero 3000              # hei_06
+press_until_map a hei_06 9000
+press_until_control a 3000
+walk_to w_bero 6000              # hei_05
+press_until_map a hei_05 9000
+press_until_control a 3000
+walk_to w_bero 3000              # hei_04
+press_until_map a hei_04 9000
+press_until_control a 3000
+walk_to w_bero 6000              # hei_03
+press_until_map a hei_03 9000
+press_until_control a 3000
+walk_to w_bero 3000              # hei_02
+press_until_map a hei_02 9000
+press_until_control a 3000
+walk_to w_bero 6000              # nok_01
+press_until_map a nok_01 9000
+press_until_control a 3000
+walk_to w_bero 3000              # nok_00
+press_until_map a nok_00 9000
+press_until_control a 3000
+walk_to w_bero 6000              # hei_01
+press_until_map a hei_01 9000
+press_until_control a 12000      # Koops catches up and asks to come along (yes); then his lessons
+wait 30
+hold x 90                        # first: X, the shell
+wait 90
+press_until_control a 3000
+hold x 120                       # second: the shell held, then let go
+wait 90
+press_until_control a 3000
+hold right 4                     # third: facing right, the shell held while Mario walks on
+wait 20
+hold x 60
+stick 127 0 90 x
+wait 90
+press_until_story a 33 20000
+press_until_control a 12000
+where
+save
+end

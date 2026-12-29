@@ -1,0 +1,158 @@
+#start map=nok_01 story=62 party=2,1 items=ITEM_KEY_DIAMOND_STAR,ITEM_KEY_PLANE,ITEM_KEY_SLIT flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=65 map=gor_02
+#env TTYD_GOD_POWER=2
+# Full run, segment 21: from Petalburg after Koops joined (nok_01, 62) west to Petal Meadows: Peach's mail (hei_01,
+# 63); back down the pipe to the sewers and to the Thousand-Year Door (tik_05): the first Crystal Star on the
+# pedestal (64), then Frankly's (gor_02): his reading of the map (65).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to w_bero 1800              # nok_00
+press_until_map a nok_00 6000
+press_until_control a 20000
+walk_to w_bero 1800              # hei_01
+press_until_map a hei_01 6000
+press_until_control a 20000
+where
+walk_to 700 10 900               # west of x 200: the mail (63)
+press_until_story a 63 30000
+press_until_control a 20000
+where
+walk_to w_bero 3000              # hei_13
+press_until_map a hei_13 6000
+press_until_control a 20000
+walk_to w_bero 3000              # hei_00
+press_until_map a hei_00 6000
+press_until_control a 20000
+where
+walk_to -70 90 1500              # west, up the slope to the hill (75)
+enter dokan_2 3000
+press_until_map a tik_02 6000
+press_until_control a 20000
+where
+walk_to 600 -50 200              # the pipe's island
+walk_to 545 -50 200              # its very edge: a jump goes some 65 units
+wait_hit Mobj_StepBasementC2 x >= 446   # the second floating island comes near
+stick -127 0 34 a
+wait 30
+where
+walk_to 460 -50 90
+wait_hit Mobj_StepBasementC2 x >= 446
+wait_hit Mobj_StepBasementC2 x <= 416   # carried west
+walk_to 371 -50 60               # its west edge
+wait_hit Mobj_StepBasementC1 x >= 264   # the first island at its east end
+stick -127 0 34 a
+wait 30
+where
+wait_hit Mobj_StepBasementC1 x <= 241   # carried west
+walk_to 196 -50 90
+stick -127 0 34 a                # onto the walkway
+wait 30
+where
+walk_to w_bero_1 900             # tik_01
+press_until_map a tik_01 6000
+press_until_control a 20000
+walk_to 494 100 1800             # round by the south side to the pit's east ledge
+walk_to 430 30 600
+wait_hit Mobj_StepBasementB x <= 300   # (its next arrival, not one that is leaving)
+wait_hit Mobj_StepBasementB x >= 349   # the moving floor at its east end
+walk_to 350 30 90
+wait_hit Mobj_StepBasementB x <= 262   # ridden west
+walk_to 200 25 300
+stick -127 0 40                  # west, round the fence's end
+stick 0 127 20
+enter dokan_1 1800               # down to tik_15
+press_until_map a tik_15 6000
+press_until_control a 3000
+walk_to 156 146 900              # down to the floor (a foe or two on the way)
+press_until_control a 3000
+walk_to 35 140 900
+press_until_control a 3000
+walk_to 35 140 900
+hold up 10                       # facing the block
+press b                          # the hammer breaks it
+wait 60
+press_until_control a 3000
+walk_to -15 140 600
+press_until_control a 3000
+walk_to -15 140 600
+hold up 10
+press b
+wait 60
+press_until_control a 3000
+enter dokan_1 1800               # the pipe behind the blocks: tik_04
+press_until_control a 3000
+press_until_map a tik_04 6000
+press_until_control a 3000
+# (Segment 4 unfolded the paper stairs. A start that skipped it has to jump on the blue switch first.)
+unless gswf GSWF_TIK_04_SWITCH; walk_to mobj_switch00 stop 900
+unless gswf GSWF_TIK_04_SWITCH; hold a 8
+unless gswf GSWF_TIK_04_SWITCH; wait 120
+unless gswf GSWF_TIK_04_SWITCH; press_until_control a 6000
+walk_to 885 200 900              # east
+walk_to 885 155 300              # the foot of the paper stairs
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+stick -100 20 16 a
+stick -100 20 6
+wait 30
+where
+walk_to 652 62 300
+walk_to 593 62 300
+walk_to 585 130 300
+walk_to 420 130 300              # the plane panel
+wait 20
+press y                          # Plane Mode
+wait 60
+hold right 30                    # five nose-up pulses carry the glide to the west ledge
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+wait 90
+where
+walk_to w_bero 900               # tik_05
+press_until_map a tik_05 6000
+press_until_control a 20000
+where
+walk_to 0 0 600
+walk_to -545 -280 3000           # onto the pedestal: the first Crystal Star, the map (64), then Frankly's (gor_02)
+press_until_story a 64 30000
+press_until_map a gor_02 30000
+press_until_story a 65 30000
+press_until_control a 20000
+where
+save
+end

@@ -1,0 +1,59 @@
+#start map=mri_13 story=107 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_BOOTS_LV2 gsw=GSW_MRI_PUNI_MAX:98 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL,GSWF_MRI_08_WIN,GSWF_MRI_11_WIN
+#end story=110 map=mri_15
+#env TTYD_GOD_POWER=2
+# Full run, segment 38c: from the 101 Puni switch (mri_13, 107) to the X-Naut fight (mri_15, 110). The Puni Orb
+# back off mri_13's pedestal (it went down with the platform), east (e_bero): Lord Crump paces in mri_14, spots Mario
+# and walks off; Mario walks in again (108). The orb on mri_14's pedestal (the orb at 350 30 -100, Mario before it at
+# z -88): the Punies mass on the plate round (350 0); with all 101 on it the Crystal Star comes up, Lord Crump grabs
+# it, sets a time bomb (the countdown: 300 s) and leaves by the pipe that rose (109). The orb back, east through the
+# pipe (its mouth at 618 18 -133, facing west) to mri_15: Crump runs, the two X-Nauts attack, beaten (110).
+# Needs the chain (38b's end save) for the Punies; generated, mri_14's count never reaches 0.
+wait_seq 2 3000
+press_until_control a 20000
+where punies
+talk Mobj_MonumentPuniBallA 900  # the orb back
+wait 200
+press_until_control a 20000
+wait 300
+wait_punies 101 1800
+where punies
+walk_to 400 10 900
+wait 200
+walk_to 480 -9 900
+wait 200
+walk_to e_bero 1800              # mri_14: Lord Crump (108), in again by the west door
+press_until_map a mri_14 6000
+press_until_story a 108 30000
+press_until_control a 20000
+wait 300                         # (the Punies come in after Mario)
+wait_punies 101 1800
+where punies
+walk_to 290 -60 900              # before the pedestal
+walk_to 350 -60 600
+walk_to 350 -80 200
+stick 0 80 12
+where
+press a
+wait 60                          # the item window: the Puni Orb
+press a
+press_until_story a 109 30000    # all 101 on the plate: the Crystal Star, Lord Crump, the time bomb (109)
+press_until_control a 20000
+where
+walk_to 290 -60 600              # the orb back off the pedestal
+walk_to 350 -60 600
+walk_to 350 -80 200
+stick 0 80 12
+press a
+wait 100
+press_until_control a 20000
+where
+walk_to 420 -60 600              # the pipe that rose
+walk_to 560 -133 900
+walk_to 590 -133 300
+stick 127 0 50
+press_until_map a mri_15 6000    # the X-Nauts, by themselves
+press_until_story a 110 30000    # beaten (110)
+press_until_control a 20000
+where punies
+save
+end

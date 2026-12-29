@@ -1,0 +1,72 @@
+#start map=gor_02 story=19 party=1 guest=12 items=ITEM_KEY_PLANE stars=1 maxsp=100 sp=100
+#end story=23 map=hei_00
+#env TTYD_AUTO_CHOICE=mac_0_103_03_yesno:1,mac_0_121_02_yesno:1
+wait_seq 2 3000
+press_until_control a 20000
+walk_to gor_02_HouseKURF stop 1800  # Frankly's door
+hold up 8
+press a                             # in
+press_until_control a 20000
+where
+# From 04's save he starts inside the house, so the press above has already taken him out by the lesson (20).
+unless story >=20; walk_to gor_02_HouseKURF stop 900   # back to the door, from inside
+unless story >=20; hold down 8
+unless story >=20; press a            # out: his lesson on badges, declined (story 20)
+press_until_story a 20 20000
+press_until_control a 20000
+where
+enter dokan 3000                    # through the fence's gap, down the pipe to the sewers
+press_until_control a 3000
+where
+walk_to 560 225 900              # west of the plane panel (mobj_plan at 650 0 225)
+where
+walk_to 650 225 300              # on it, facing east
+where
+wait 20
+press y                          # Plane Mode: a glide east over the channel
+wait 60
+hold left 30
+wait 30
+hold left 30
+wait 30
+hold left 30
+wait 30
+hold left 30
+wait 120
+where
+walk_to e_bero_1 900             # tik_02
+press_until_control a 3000
+where
+walk_to 60 -50 600               # up to the tentacle across the walkway (101 0 -50)
+where
+hold right 6
+press b                          # the hammer on it: the Blooper rises
+press_until_story a 21 30000     # the fight, and the floating islands come up (story 21)
+press_until_control a 6000
+where
+walk_to 165 -50 300              # the walkway's east edge
+wait_hit Mobj_StepBasementC1 x <= 245   # the first island at its west end
+stick 127 0 18 a
+wait 30
+where
+wait_hit Mobj_StepBasementC1 x >= 268   # carried east
+walk_to 312 -50 90
+where
+wait_hit Mobj_StepBasementC2 x <= 418   # the second island comes near
+where
+stick 127 0 24 a
+wait 30
+where
+wait_hit Mobj_StepBasementC2 x >= 448
+walk_to 500 -50 90
+where
+stick 127 0 22 a
+wait 30
+where
+enter dokan 1800                 # down: Petal Meadows (hei_00), by the Chapter 1 title
+press_until_map a hei_00 3600
+press_until_story a 23 20000
+press_until_control a 6000
+where
+save
+end

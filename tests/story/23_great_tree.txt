@@ -1,0 +1,70 @@
+#start map=win_06 story=71 party=2,1 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE
+#end story=79 map=win_01
+#env TTYD_GOD_POWER=2
+# Segment 23 on this game's maps. From core's: Full run, segment 23: Boggly Woods (win_06, 71): the Shadow Sirens (win_00, 72), Punio shows the Great Tree (win_01,
+# 73), the tree (mri_00, 74) sealed: talk to Punio twice (75, 76); out west: Flurrie's scenes (win_05 77, win_03 78)
+# and back by the pipe to win_01 (79).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to e_bero 1800              # win_00: the Shadow Sirens (72)
+press_until_story a 72 20000
+press_until_control a 3000
+where
+walk_to e_bero 3000              # win_01 (an enemy on the way may stop the walk)
+press_until_control a 3000
+on_map win_00 walk_to e_bero 3000
+wait_map win_01 3000
+press_until_control a 3000
+where
+where links
+walk_to puni_bigtree 900         # Punio and the Great Tree (73)
+press_until_story a 73 20000
+press_until_control a 3000
+walk_to 374 -440 300             # the back path: two pits (x 380, 580)
+where
+stick 127 0 40 a                 # a jump over the first
+where
+wait 20
+walk_to 574 -440 300
+where
+stick 127 0 40 a                 # over the second
+wait 20
+where
+walk_to n_bero 1500              # mri_00, the tree (74)
+press_until_story a 74 20000
+press_until_control a 3000
+talk ガイド 900                   # Punio at the sealed door (75)
+press_until_story a 75 20000
+press_until_control a 3000
+talk ガイド 900                   # again (76): Flurrie's scenes follow (win_03, win_04, win_05)
+press_until_story a 76 20000
+press_until_control a 30000
+walk_to 610 -440 300             # west along the back path, over the two pits again
+where
+stick -127 0 20                  # to the pit's edge
+where
+stick -127 0 24 a
+wait 10
+where
+walk_to 430 -440 300
+stick -127 0 30                  # to the other pit's edge
+where
+stick -127 0 24 a
+wait 10
+where
+walk_to 291 -440 300             # the pipe (dokan_2) down to the front
+jump_to 271 -440
+wait 20
+press a                          # Punio (79)
+press_until_story a 79 20000
+press_until_control a 6000
+# Out west and back: a save loads at the entrance last used, and the back path's would put the next segment there.
+walk_to w_bero 1800
+press_until_map a win_00 3000
+press_until_control a 3000
+walk_to e_bero 1800
+press_until_map a win_01 3000
+press_until_control a 3000
+where
+save
+end

@@ -1,0 +1,152 @@
+#start map=mri_17 story=102 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE gsw=GSW_MRI_PUNI_MAX:98,GSW_MRI_TRAP_0:254,GSW_MRI_TRAP_1:255,GSW_MRI_TRAP_2:255,GSW_MRI_TRAP_3:255,GSW_MRI_TRAP_4:255,GSW_MRI_TRAP_5:255,GSW_MRI_TRAP_6:255,GSW_MRI_TRAP_7:255,GSW_MRI_TRAP_8:255,GSW_MRI_TRAP_9:255,GSW_MRI_TRAP_10:255,GSW_MRI_TRAP_11:255,GSW_MRI_TRAP_12:127 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL,GSWF_MRI_08_WIN,GSWF_MRI_11_WIN
+#end story=105 map=mri_10
+#env TTYD_GOD_POWER=2
+# UNPROVEN: no full run yet.
+# Full run, segment 37: out of the cage in mri_17 (102): Paper Mode through a slit strip of its front bars, the
+# trap's pipe down to the lower floor, a jump onto the blue switch: the mystery pillar (103). Back up the side pipe,
+# west to mri_12's lower floor (its side pipe up), mri_11, mri_06's maze walkways east, mri_08, mri_09. Its four red
+# switches each turn a picture a quarter (hammer from the west). The panel wants quarters 3 2 0 1 from PUNI
+# (mri_09::checkPicture), so 3, 2, 0 and 1 hits; a hit while the picture still turns (0.5 s) is lost (104). North to
+# mri_10: the big chest, the Super Boots, the lesson in the spin jump (105).
+wait_seq 2 3000
+press_until_control a 20000
+# (after 36 Mario stands in the cage; from #start by the west door)
+if mario x>=120; walk_to 140 40 900 # inside its front bars, and along them to the east in Paper Mode
+if mario x>=120; stick 0 -127 15
+if mario x>=120; hold r 40       # paper
+if mario x>=120; stick 25 -125 100 r # out by the slit (x 145..160)
+if mario x>=120; hold none 5
+where
+walk_to 335 60 900               # the pipe down (dokan1 at 335 18 -18)
+walk_to 335 20 300               # (close: from z 60 the jump falls short)
+jump_to 335 -18                  # (`enter` waits for another map: this pipe leads to the same one)
+wait 20
+press a
+wait 60
+press_until_control a 3000
+walk_to 200 90 900               # south of the blue switch
+stick 0 127 10 a                 # a jump north onto it: a quake, the mystery pillar (103)
+stick 0 127 4
+wait 10
+press_until_story a 103 30000
+press_until_control a 20000
+walk_to 230 -13 900              # the side pipe back up (dokan2 at 278 -292 -13)
+stick 127 0 60
+wait 250
+walk_to w_bero 1800              # mri_12's lower floor
+press_until_map a mri_12 6000
+press_until_control a 20000
+walk_to -222 0 900               # down off the entrance's ledge
+walk_to -240 -20 300
+walk_to -246 -52 300             # the side pipe (dokan2, -293 -292 -52), its mouth facing east: up to dokan1
+stick -127 0 40
+wait 120
+press_until_control a 3000
+walk_to e_bero 1800              # mri_11
+press_until_map a mri_11 6000
+press_until_control a 20000
+walk_to e_bero 1800              # mri_06
+press_until_map a mri_06 6000
+press_until_control a 20000
+wait 100
+walk_to -690 -10 900             # the maze's walkways (y 0)
+walk_to -530 -10 900
+walk_to -530 240 900
+walk_to -380 240 900
+walk_to -380 -10 900
+walk_to -230 -10 900
+walk_to -230 240 900
+walk_to -90 240 900
+walk_to -90 0 900
+walk_to -50 40 900               # south of the side pipe to mri_19
+walk_to 70 40 900
+walk_to 70 180 900
+walk_to e_bero02 900             # mri_08
+press_until_map a mri_08 6000
+press_until_control a 20000
+walk_to e_bero 1800              # mri_09
+press_until_map a mri_09 6000
+press_until_control a 20000
+walk_to 40 -30 600
+walk_to 40 58 300
+stick 127 0 30                   # down into the switches' floor (y -100)
+walk_to 140 58 300               # switch 1 (170): three hits
+stick 60 0 2
+press b
+wait 150
+press b
+wait 150
+press b
+wait 150
+walk_to 206 20 300               # switch 2 (236): two
+walk_to 206 58 300
+stick 60 0 2
+press b
+wait 150
+press b
+wait 150
+walk_to 340 20 300               # switch 4 (370): one (switch 3 none)
+walk_to 340 58 300
+stick 60 0 2
+press b
+press_until_story a 104 20000
+press_until_control a 6000
+walk_to n_bero 1800              # mri_10
+press_until_map a mri_10 6000
+press_until_control a 20000
+walk_to 70 -20 300               # the big chest (115 0 -60), from the south: the Super Boots
+walk_to 115 -10 300
+walk_to 115 -22 150
+stick 0 80 8
+where
+press a
+wait 200
+press_until_control a 3000
+# The lesson wants a jump and A again near its top: with A held 12 frames any press 4 to 12 frames after it is let go
+# counts. "Got it?" (lecture_s_boots_09): the first answer ends the lesson, the second starts it again.
+wait 1200                        # the lesson's first words, till it is Mario's turn
+# Until it counts: again and again, the second press a little later each time.
+unless story >=105; hold a 12
+unless story >=105; wait 6
+unless story >=105; press a
+unless story >=105; wait 260
+unless story >=105; hold a 4
+unless story >=105; wait 2
+unless story >=105; press a
+unless story >=105; wait 260
+unless story >=105; hold a 8
+unless story >=105; wait 2
+unless story >=105; press a
+unless story >=105; wait 260
+unless story >=105; hold a 12
+unless story >=105; wait 2
+unless story >=105; press a
+unless story >=105; wait 260
+unless story >=105; hold a 4
+unless story >=105; wait 4
+unless story >=105; press a
+unless story >=105; wait 260
+unless story >=105; hold a 12
+unless story >=105; wait 8
+unless story >=105; press a
+unless story >=105; wait 260
+unless story >=105; hold a 8
+unless story >=105; wait 6
+unless story >=105; press a
+unless story >=105; wait 260
+unless story >=105; hold a 6
+unless story >=105; wait 2
+unless story >=105; press a
+unless story >=105; wait 260
+unless story >=105; hold a 4
+unless story >=105; wait 2
+unless story >=105; press a
+unless story >=105; wait 260
+unless story >=105; hold a 12
+unless story >=105; wait 6
+unless story >=105; press a
+unless story >=105; wait 260
+press_until_story a 105 12000
+press_until_control a 20000
+save
+end

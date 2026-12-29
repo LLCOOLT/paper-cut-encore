@@ -1,0 +1,160 @@
+#start map=mri_06 story=101 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_PUNIPUNI_BALL gsw=GSW_MRI_PUNI_MAX:98 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL,GSWF_MRI_08_WIN
+#end story=102 map=mri_17
+#env TTYD_GOD_POWER=2
+# UNPROVEN: no full run yet.
+# Full run, segment 36: from mri_06's west door (101) to mri_11, the second Jabbi fortress: past x 0 the Jabbies
+# march in, past x -100 the crowd charges and wins (GSWF_MRI11_JABBI_FIGHT2_WON). West to mri_12: its pipe dokan1
+# (-215 30 -58, on the upper floor) down to the lower floor's dokan2, east to its door e_bero_2: mri_17. The Puni
+# Orb on its pedestal (A_dai_mae, 50 30 -60) with the Punies round it: the cage falls, Lord Crump (102).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to w_bero02 1800            # mri_11
+press_until_map a mri_11 6000
+press_until_control a 20000
+walk_to -395 45 1200             # past x 0: the alarm, the Jabbies, Punio's speech
+press_until_control a 20000
+walk_to -505 45 900              # past x -100: the Punies charge (on into the Jabbi line: see below)
+on_map mri_11 hold left 2        # Flurrie's breath west into the Jabbi line, four times: a breathed Jabbi lies
+on_map mri_11 hold x 120         # dizzy and loses its next exchange (mri_puni.c puniModePiyori), as a player helps
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+wait_flag GSWF_MRI_11_WIN mri_06 4000 # CHECK: this game's name of GSWF_MRI11_JABBI_FIGHT2_WON: GSWF_MRI_11_WIN or GSWF_MRI_11_LOSE | the fight's end: won, or lost (thrown out to mri_06)
+# The fight is the Punies' own physics with a fixed seed (qrnd): the same walk replays the same fight. Without the
+# breath it rode on the crowd's exact count: 35 played on from the chain (a frame later from 00's stills) brought
+# 91 Punies and lost all four tries; with it, won at the first. Before: from 35's
+# re-recorded end (95 Punies) a stop at -120 lost every time, ten tries; at -160 it is won. A loss puts Mario at
+# mri_06's west door; back in, past x 0 and on west, up to six more times, each a little later and to another
+# point. After a win: the on_map mri_06 steps passed over, a walk to x -50 and back.
+press_until_control a 20000
+on_map mri_06 walk_to w_bero02 1800
+press_until_control a 20000
+on_map mri_11 walk_to -395 45 1200
+press_until_control a 20000
+on_map mri_11 wait 20
+on_map mri_11 walk_to -465 45 900
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+wait_flag GSWF_MRI_11_WIN mri_06 4000 # CHECK: this game's name of GSWF_MRI11_JABBI_FIGHT2_WON: GSWF_MRI_11_WIN or GSWF_MRI_11_LOSE
+press_until_control a 20000
+on_map mri_06 walk_to w_bero02 1800
+press_until_control a 20000
+on_map mri_11 walk_to -395 45 1200
+press_until_control a 20000
+on_map mri_11 wait 45
+on_map mri_11 walk_to -545 45 900
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+wait_flag GSWF_MRI_11_WIN mri_06 4000 # CHECK: this game's name of GSWF_MRI11_JABBI_FIGHT2_WON: GSWF_MRI_11_WIN or GSWF_MRI_11_LOSE
+press_until_control a 20000
+on_map mri_06 walk_to w_bero02 1800
+press_until_control a 20000
+on_map mri_11 walk_to -395 45 1200
+press_until_control a 20000
+on_map mri_11 wait 70
+on_map mri_11 walk_to -485 45 900
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+wait_flag GSWF_MRI_11_WIN mri_06 4000 # CHECK: this game's name of GSWF_MRI11_JABBI_FIGHT2_WON: GSWF_MRI_11_WIN or GSWF_MRI_11_LOSE
+press_until_control a 20000
+on_map mri_06 walk_to w_bero02 1800
+press_until_control a 20000
+on_map mri_11 walk_to -395 45 1200
+press_until_control a 20000
+on_map mri_11 wait 95
+on_map mri_11 walk_to -525 45 900
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+wait_flag GSWF_MRI_11_WIN mri_06 4000 # CHECK: this game's name of GSWF_MRI11_JABBI_FIGHT2_WON: GSWF_MRI_11_WIN or GSWF_MRI_11_LOSE
+press_until_control a 20000
+on_map mri_06 walk_to w_bero02 1800
+press_until_control a 20000
+on_map mri_11 walk_to -395 45 1200
+press_until_control a 20000
+on_map mri_11 wait 120
+on_map mri_11 walk_to -465 45 900
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+on_map mri_11 hold left 2
+on_map mri_11 hold x 120
+wait_flag GSWF_MRI_11_WIN mri_06 4000 # CHECK: this game's name of GSWF_MRI11_JABBI_FIGHT2_WON: GSWF_MRI_11_WIN or GSWF_MRI_11_LOSE
+press_until_control a 20000
+on_map mri_06 walk_to w_bero02 1800
+press_until_control a 20000
+on_map mri_11 walk_to -395 45 1200
+press_until_control a 20000
+on_map mri_11 wait 150
+on_map mri_11 walk_to -565 45 900
+wait_flag GSWF_MRI_11_WIN mri_06 4000 # CHECK: this game's name of GSWF_MRI11_JABBI_FIGHT2_WON: GSWF_MRI_11_WIN or GSWF_MRI_11_LOSE
+press_until_control a 20000
+walk_to w_bero 1800              # mri_12
+press_until_map a mri_12 6000
+press_until_control a 20000
+walk_to -316 -57 900             # east of the pipe to the lower floor (dokan1)
+press_until_control a 20000      # (a fight on the way, sometimes)
+walk_to -316 -57 900
+jump_to -366 -57
+wait 20
+press a
+wait 100
+press_until_control a 20000
+wait 300
+wait_punies 101 1800
+walk_to -160 40 900
+press_until_control a 20000
+wait 200
+walk_to e_bero_2 1800            # the lower east door: mri_17
+press_until_control a 20000
+on_map mri_12 walk_to e_bero_2 1800
+press_until_map a mri_17 6000
+press_until_control a 20000
+wait 300                         # (the Punies come in after Mario)
+wait_punies 101 1800
+where punies
+walk_to 190 0 900                # before the orb's pedestal (191 0 -87), from the south, up against it
+wait 200
+walk_to 190 -30 300
+walk_to 190 -55 100
+stick 0 80 20
+where
+press a                          # the pedestal: the game asks which item
+wait 120                         # let window::ItemSelect open before confirming (matches t36)
+press a                          # the Puni Orb (A at the pedestal again would take it off)
+wait 300                         # let sys_stg2_punitama_on lock the event and Punies enter the cage
+press_until_story a 102 20000     # advance sys_stg2_punitama_on and stg2_mri_e18_00_01..05 to story 102
+                                 # (mri_17::trap_check, the square x 120..260, z -95..45)
+press_until_control a 20000
+where
+save
+end

@@ -1,0 +1,39 @@
+#start map=mri_03 story=94 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL
+#end story=96 map=mri_02
+#env TTYD_GOD_POWER=2
+# Segment 31 on this game's maps: the elder freed (94), back to the village through mri_20 and mri_02: the Puni Orb,
+# the rival joins, the Punies follow (95). In mri_02 the orb on its pedestal and the Punies on the weight floor: the
+# pipe rises (96).
+wait_seq 2 3000
+press_until_control a 3000
+enter dokan 4000                 # mri_20
+press_until_control a 3000
+walk_to dokan2 stop 1500         # down to the floor's pipe to mri_02
+where
+enter dokan2 4000
+press_until_control a 3000
+where
+walk_to dokan1 stop 1500         # to its pipe to the village
+where
+enter dokan1 4000
+press_until_control a 3000
+walk_to 40 0 900                 # the village: the Orb, the rival joins (95)
+press_until_story a 95 12000
+press_until_control a 6000
+where punies
+enter dokan 4000                 # mri_02 with the Punies
+press_until_control a 3000
+walk_to 236 -20 900              # onto the weight floor, against the pedestal
+stick 0 127 20                   # up to the pedestal
+hold up 6
+press a                          # the list: the Puni Orb on the pedestal; the Punies on the weight floor: the pipe
+press_until_story a 96 3000      # rises (96)
+press_until_control a 3000
+where
+hold up 6
+press a                          # the orb back off the pedestal: the Punies follow again (else they stay)
+press_until_control a 3000
+wait 60
+where punies
+save
+end

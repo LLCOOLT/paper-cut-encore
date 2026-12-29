@@ -1,0 +1,261 @@
+#start map=gon_08,e_bero_2 story=52 party=2,1 items=ITEM_KEY_PLANE,ITEM_KEY_SLIT flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=57 map=aji_16
+#env TTYD_GOD_POWER=2
+# Segment 19 on this game's maps: gon_09, the last key at gon_05's top (53), its lock (54), gon_10's tower, Hooktail
+# (gon_11, 56) and on to Peach's first interlude, where Peach has control (aji_16, 57).
+# gon_09: the orange block starts up; the hammer on its switch (1138 -50 138) lowers it into the pit. Koops's shell is
+# thrown west beside the switch and held, Mario goes onto the block, and let go the shell dashes back over the switch:
+# up to the front ledge (200, z 100..119). West along it to the bridge (x 250..350): through its bars as paper between
+# two of them (273..282), and from the plane panel (300 200 0) a glide east onto the landing by the door (x 1050..1150,
+# z -50..50, 30 high).
+# gon_05's top: from the 1390 step the shell reaches the orange switch (220 1399 150) and its block goes down the
+# shaft; from the 1340 floor the shell flies over the shaft and fetches the key (400 1340 150).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to e_bero_2 900             # gon_09
+press_until_map a gon_09 6000
+press_until_control a 20000
+walk_to 800 -90 3000             # its foes on the way
+walk_to 1000 -90 900             # down the slope into the pit
+walk_to 1060 -90 600
+walk_to 1105 138 1800            # a Dry Bones on the way
+press_until_control a 20000
+walk_to 1105 138 900
+where
+hold right 2
+wait 10
+press b                          # the hammer on the orange switch: the block comes down into the pit
+wait 400
+where
+press_until_control a 3000
+walk_to 1000 110 600             # any coins of a fight out of the shell's way
+press_until_control a 20000
+walk_to 1105 138 900             # 1107 -50 130 (closer to sw_0 at 1138 -50 138 than 1105 134 after battle)
+press_until_control a 20000
+wait 30
+hold left 2
+wait 10
+stick 0 0 90 x                   # Koops's shell west, held
+stick -90 90 35 x                # X held: past its throw line north
+stick 0 127 62 x
+stick -127 0 100 x               # west up the slope, round the pit
+where
+stick 0 -127 60 x                # south beside the block (center z 75)
+stick 127 0 20 x                 # onto it (center x 875)
+stick 0 0 10 x
+where
+wait 30                          # X let go: the dash back hits the switch, the block rises
+wait 240
+# Retry once from 15_black_key's exact eastbound approach (1102 -50 126) if the block did not rise.
+unless mario y>=100; stick 127 0 20
+unless mario y>=100; press_until_control a 20000
+unless mario y>=100; walk_to 1105 134 900
+unless mario y>=100; press_until_control a 20000
+unless mario y>=100; wait 30
+unless mario y>=100; hold left 2
+unless mario y>=100; wait 10
+unless mario y>=100; stick 0 0 90 x
+unless mario y>=100; stick -90 90 35 x
+unless mario y>=100; stick 0 127 62 x
+unless mario y>=100; stick -127 0 100 x
+unless mario y>=100; stick 0 -127 63 x
+unless mario y>=100; stick 127 0 23 x
+unless mario y>=100; stick 0 0 10 x
+unless mario y>=100; wait 30
+wait_y 190 900
+wait 60
+where
+walk_to 875 110 300              # off it onto the front ledge
+walk_to 420 110 900              # west along it
+walk_to 288 112 600              # near a gap between the bars
+stick 0 127 16
+hold r 40                        # paper
+stick 0 127 16 r
+stick -25 120 60 r               # along them to the gap and through, onto the bridge
+where
+wait 40
+walk_to 300 0 900                # the plane panel
+wait 20
+where
+press y                          # Plane Mode
+wait 34
+where
+hold left 20                     # nose up 20 frames in 44: the longest glide
+wait 24
+hold left 20
+wait 24
+hold left 20
+wait 24
+hold left 20
+wait 24
+hold left 20
+wait 24
+hold left 20
+wait 24
+hold left 20
+wait 24
+hold left 20
+wait 24
+hold left 20
+wait 24
+hold left 20
+wait 24
+hold left 20
+wait 24
+where
+wait 140                         # down onto the landing by the door
+press_until_control a 3000
+where
+walk_to e_bero 900               # gon_05, at its top (1440)
+press_until_map a gon_05 6000
+press_until_control a 20000
+walk_to 30 100 900               # the front of the top landing
+walk_to 45 150 600
+walk_to 110 150 900              # down to the 1390 step
+where
+hold right 2
+wait 10
+stick 0 0 30 x                   # Koops's shell east: the orange switch, the block goes down
+wait 300
+walk_to 200 150 900
+walk_to 248 150 300
+where
+hold right 2
+wait 10
+stick 0 0 30 x                   # the shell east over the shaft fetches the key (53)
+wait 120
+press_until_story a 53 3000
+press_until_control a 20000
+where
+walk_to 200 150 600
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+walk_to 20 100 900               # the top landing
+walk_to 20 -140 900              # the back stairs' foot
+where
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+where
+walk_to 400 -140 900             # the east walkway (1665)
+walk_to 400 140 900
+walk_to 370 140 300
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+where
+walk_to 20 100 900               # the lock's landing (1890)
+walk_to 20 0 900
+talk mobj_lock01 900
+wait 30
+press_until_story a 54 3000
+press_until_control a 20000
+where
+walk_to w_bero_5 900             # gon_10
+press_until_map a gon_10 6000
+press_until_control a 20000
+walk_to -870 0 3000              # in along the corridor, its foes on the way
+press_until_control a 20000
+walk_to -998 0 900
+walk_to -1021 86 900             # the spiral stairs
+walk_to -1084 149 900
+walk_to -1170 172 900
+walk_to -1256 149 900
+walk_to -1319 86 900
+walk_to -1342 0 900
+walk_to -1319 -86 900
+walk_to -1256 -149 900
+walk_to -1170 -172 900
+walk_to -1084 -149 900
+walk_to -1021 -86 900
+walk_to -998 0 900
+walk_to -1021 86 900
+walk_to -1084 149 900
+walk_to -1170 172 900
+walk_to -1256 149 900
+walk_to -1319 86 900
+walk_to -1342 0 900
+walk_to -1319 -86 900
+walk_to -1256 -149 900
+walk_to -1170 -172 900
+walk_to -1084 -149 900
+walk_to -1021 -86 900
+walk_to -998 0 900
+walk_to -1021 86 900
+walk_to -1084 149 900
+walk_to -1170 172 900
+where
+walk_to -1175 260 900            # out at the top (800)
+walk_to -1200 395 900
+where
+walk_to -1300 390 900            # the outside stairs, up west round the tower (25-high steps)
+walk_to -1360 345 900
+walk_to -1430 300 900
+walk_to -1480 250 900
+walk_to -1520 200 900
+walk_to -1560 150 900
+where
+walk_to -1570 0 900              # their top (950)
+walk_to w_bero 900               # gon_11: Hooktail
+press_until_map a gon_11 6000
+press_until_seq a 4 9000 fought  # her talk, then the fight
+wait_seq 2 40000
+press_until_control a 40000      # Koops and his father (56), then Peach (57, aji_16)
+press_until_map a aji_16 9000
+press_until_story a 57 20000
+press_until_control a 20000
+where
+save
+end

@@ -1,0 +1,185 @@
+#start map=mri_10 story=105 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_BOOTS_LV2 gsw=GSW_MRI_PUNI_MAX:98,GSW_MRI_TRAP_0:254,GSW_MRI_TRAP_1:255,GSW_MRI_TRAP_2:255,GSW_MRI_TRAP_3:255,GSW_MRI_TRAP_4:255,GSW_MRI_TRAP_5:255,GSW_MRI_TRAP_6:255,GSW_MRI_TRAP_7:255,GSW_MRI_TRAP_8:255,GSW_MRI_TRAP_9:255,GSW_MRI_TRAP_10:255,GSW_MRI_TRAP_11:255,GSW_MRI_TRAP_12:127 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL,GSWF_MRI_08_WIN,GSWF_MRI_11_WIN
+#end story=106 map=mri_17
+#env TTYD_GOD_POWER=2
+# UNPROVEN: no full run yet.
+# Full run, segment 38: from the Super Boots (mri_10, 105) back to the cage (mri_17). mri_09's back walkway is cut
+# since the panels rolled (104): the Spin Jump breaks its floor (mobj_bf00, 0 0 75) down to the lower level (y -310),
+# its side pipe dokan3 (-181 -310 -124, pushed west) up to dokan2 (-274 160 -132) by the west door: mri_08, mri_06's
+# maze walkways the other way (as 37), mri_11, mri_12 (its pipe dokan1 down to the lower floor, e_bero_2), mri_17.
+# In through the cage's front bars in Paper Mode (A_srt_01's slit, x 48..60), the Puni Orb back off its pedestal
+# (A_dai_mae, 50 30 -60), the Spin Jump on the cage's floor (mobj_bf00, 0 0 -35): the cage floor gives way, Mario
+# and the Punies fall to the lower floor (y -310), Punio speaks (106: the escape). The strays (hagure) join again
+# when Mario comes within 150; up the side pipe dokan2 (141 -294 -12) to dokan1 (195 30 -18) by the cage.
+# Two things the platform in mri_13 (all 101) depends on:
+# - the chain's 35 left 7 Punies in mri_19 (the save's places: the rival, 7 and 8 on the pit's floor at -131..-175
+#   -319 74; 11, 12, 13 on the front walkway at -159..-176 110 85..92; 39 by the east ledge's edge, 246 110 -36).
+#   From mri_06 its side pipe dokan1 goes to mri_19's floor (out of dokan2, 372 -290 -130): fetched on the way.
+# - only the Punies over the hole (x -30..15, z -55..-5; the cage's spots are x 17..88, on solid floor) fall with
+#   Mario. A caged Puni keeps its trap mark until it lands on the lower floor (puniModeFall: floor 0x12, y < -300),
+#   and a marked Puni is left out of every other room (evt_puni_setup). So: back up, in through the slit again, the
+#   caged ones join (within 150), and down the hole with them.
+wait_seq 2 3000
+press_until_control a 20000
+where
+walk_to s_bero 1800              # mri_09 (its north door, n_bero, 0 0 -170)
+press_until_map a mri_09 6000
+press_until_control a 20000
+where
+walk_to 270 33 900               # south across the floor (y 0), past the breaking floor
+walk_to 270 -2 900               # onto it (mobj_bf00, 0 0 75)
+where
+hold a 12                        # the Spin Jump: A again near the top of a jump
+wait 6
+press a
+wait 120                         # the floor gives way: down to the lower level (y -310)
+where
+walk_to 140 -200 600             # the lower level (y -377), west to the pipe dokan3 (89 -393 -207), its mouth facing
+walk_to 130 -207 200             # east: up to dokan2, on the west walkway
+stick -127 0 50
+wait 60
+press_until_control a 20000
+where
+walk_to w_bero 1800              # mri_08 (e_bero; the door -320 134 70)
+press_until_map a mri_08 6000
+press_until_control a 20000
+where
+walk_to w_bero 1800              # mri_06's east door (e_bero02)
+press_until_map a mri_06 6000
+press_until_control a 20000
+wait 60
+where
+walk_to -10 20 900
+walk_to -50 40 900               # south of the side pipe (dokan1, 314 -124)
+walk_to -90 0 900
+walk_to -90 240 900
+walk_to -230 240 900
+walk_to -230 -10 900
+walk_to -380 -10 900
+walk_to -380 240 900
+walk_to -530 240 900
+walk_to -530 -10 900
+walk_to -690 -10 900
+where
+walk_to w_bero02 1800            # mri_11 (e_bero)
+press_until_map a mri_11 6000
+press_until_control a 20000
+where
+walk_to w_bero 1800              # mri_12's upper floor (e_bero)
+press_until_map a mri_12 6000
+press_until_control a 20000
+walk_to -366 0 1200
+jump_to -366 -57                 # the pipe dokan1 down to the lower floor (y -310)
+wait 20
+press a
+wait 100
+press_until_control a 20000
+where
+walk_to e_bero_2 1800            # the lower east door: mri_17's west door (w_bero, y 0)
+press_until_map a mri_17 6000
+press_until_control a 20000
+where
+walk_to 80 110 900               # round the cage's west side to its front
+walk_to 140 100 300
+stick 0 127 10                   # north against the bars, in Paper Mode along them to the east: the slit (x 145..160)
+hold r 40                        # lets him in
+stick 25 125 100 r
+hold none 5
+wait 60
+where
+walk_to 165 -35 600              # the breaking floor (x 120..165, z -60..-15), from its east side
+walk_to 145 -35 300
+wait 10
+where
+hold a 12                        # the Spin Jump: down he goes, and the Punies on it with him (106)
+wait 6
+press a
+wait 150
+press_until_story a 106 30000
+press_until_control a 20000
+where punies
+walk_to 230 -13 900              # the lower floor (y -310): the side pipe (278 -292 -13), back up beside the cage
+stick 127 0 60
+wait 250
+press_until_control a 20000
+walk_to 335 60 900
+walk_to 300 110 900              # in again as before
+walk_to 140 100 900
+stick 0 127 10
+hold r 40
+stick 25 125 100 r
+hold none 5
+where
+walk_to 200 20 600               # the ones still up join him, but walk round the hole. Only Flurrie's breath blows them
+wait 100                         # in: bunched at its east edge, Mario runs east past them, and the breath goes west
+where punies
+walk_to 172 -35 300
+wait 200
+stick 127 0 36
+hold left 2
+hold x 250
+wait 60
+where punies
+walk_to 172 -35 300
+wait 200
+stick 127 0 36
+hold left 2
+hold x 250
+wait 60
+where punies
+walk_to 172 -35 300
+wait 200
+stick 127 0 36
+hold left 2
+hold x 250
+wait 60
+where punies
+walk_to 172 -35 300
+wait 200
+stick 127 0 36
+hold left 2
+hold x 250
+wait 60
+where punies
+walk_to 172 -35 300
+wait 200
+stick 127 0 36
+hold left 2
+hold x 250
+wait 60
+where punies
+walk_to 172 -35 300
+wait 200
+stick 127 0 36
+hold left 2
+hold x 250
+wait 60
+where punies
+where npcs
+walk_to 270 50 600               # the Puni Orb, that fell here with the cage: without it the later rooms cannot be done
+press_until_control a 3000
+where
+walk_to 185 -35 600              # down the hole after them
+stick -127 0 20
+wait 150
+press_until_control a 20000
+walk_to 180 0 600                # they gather round Mario
+wait 200
+walk_to 130 -10 600
+wait 200
+walk_to 200 -40 600
+wait 200
+where punies
+walk_to 230 -13 900              # and come up by the pipe with him
+stick 127 0 60
+wait 400
+press_until_control a 20000
+walk_to 335 60 900               # round to the cage's front: the ones that stood outside join
+wait 200
+walk_to 280 110 900
+wait 200
+walk_to 180 110 900
+wait 300
+wait_punies 101 1800
+where punies
+save
+end

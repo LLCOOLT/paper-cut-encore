@@ -1,0 +1,88 @@
+#start map=gon_05 story=42 party=2,1 items=ITEM_KEY_PLANE flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=44 map=gon_06
+#env TTYD_GOD_POWER=2
+# Full run, segment 15: gon_05 to gon_06, whose east half (the door to gon_07) is reached only through the
+# cell's bars (a_ori_03), which its red switch (92 0 120, in front of the cell's low front wall) lifts for
+# about two seconds (gon_06.c evt_ori_open): 600 units round from the switch to the bars. The game's answer is
+# Koops's held shell: thrown west from just west of the switch and held (X), it waits while Mario goes round
+# into the cell to the bars; let go, it dashes back along its throw line 75 units past where it was thrown
+# (party_nokonoko.c motion 80: moveDistance + 75) and, dashing, hits the switch (ccwall: hitobjAction) with
+# Mario at the bars. Then gon_07: the Black Key's chest (43). The trap that follows (gon_07.c item_evt) raises
+# the floor spikes' walls (a_togeshita, 200 high, a maze of 50-wide corridors) and brings the spiked ceiling
+# down (a_to_ue, a 2999-frame countdown): the maze's one way out runs east, round the outside and back west
+# to the door (w_bero), about 2300 units. Out in gon_06 the hanging ceiling falls behind him (44).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 200 60 900
+walk_to e_bero 3000              # gon_06
+press_until_map a gon_06 6000
+press_until_control a 20000
+walk_to 370 0 1500               # its foes on the way
+walk_to 650 -10 900              # the way to the bars once before it counts: what the foes dropped stops him here
+press_until_control a 3000
+walk_to 362 -5 900
+press_until_control a 3000
+walk_to 370 100 900              # round the low fence's west end, south of it
+walk_to 612 100 900              # just west of the red switch (650 100)
+stick -127 0 2                   # facing west
+stick 0 0 100 x                  # the shell thrown west, held there
+where
+stick -127 0 110 x               # X held: back west past the fence's end
+stick 0 127 45 x                 # north
+where
+stick 127 0 158 x                # east along the cell to the wall by the bars
+stick -127 0 18 x                # before their middle (650)
+stick 0 127 20 x                 # up against them
+where
+stick 0 127 120                  # X let go: the shell dashes back over the switch, the bars lift for a second
+where
+press_until_control a 3000
+where
+# Not through (something stopped him on the way): once more.
+unless mario z<=-60; walk_to 370 0 900
+unless mario z<=-60; press_until_control a 3000
+unless mario z<=-60; walk_to 370 100 900
+unless mario z<=-60; walk_to 612 100 900
+unless mario z<=-60; stick -127 0 2
+unless mario z<=-60; stick 0 0 100 x
+unless mario z<=-60; stick -127 0 110 x
+unless mario z<=-60; stick 0 127 45 x
+unless mario z<=-60; stick 127 0 158 x
+unless mario z<=-60; stick -127 0 18 x
+unless mario z<=-60; stick 0 127 20 x
+unless mario z<=-60; stick 0 127 120
+unless mario z<=-60; press_until_control a 3000
+where
+walk_to 655 -100 90
+walk_to 760 -100 300             # out by the cell's east side
+walk_to 800 -20 900
+walk_to e_bero 1800              # gon_07
+press_until_map a gon_07 6000
+press_until_control a 20000
+where
+walk_to 280 0 900
+walk_to 350 45 900               # in front of the chest
+stick 0 100 12                   # facing it
+press a                          # the Black Key (43); the floor's spikes rise, the ceiling comes down (3000 frames)
+wait 30
+press_until_control a 20000
+where
+walk_to 380 5 600                # the maze's corridors are 50 wide; from the room's east side
+walk_to 600 0 600
+walk_to 600 100 600
+walk_to 700 100 600
+walk_to 700 -100 600
+walk_to 600 -100 600
+walk_to 600 -250 600             # along the back wall west
+walk_to 200 -250 900
+walk_to 200 250 900              # south, down the long corridor
+walk_to 0 250 600
+walk_to 0 150 600
+walk_to 100 150 600
+walk_to 100 0 600                # the door's row
+walk_to w_bero 900               # out to gon_06 (44)
+press_until_map a gon_06 6000
+press_until_control a 20000
+where
+save
+end

@@ -1,0 +1,319 @@
+#start map=mri_03 story=101 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE gsw=GSW_MRI_PUNI_MAX:98 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL
+#end story=101 map=mri_06
+#env TTYD_GOD_POWER=2
+# Segment 35 on this game's maps: the freed Punies (101) from the prison to mri_06's west door: mri_20, mri_02,
+# the bubble pit in mri_05 and the ledge in mri_19 as in 32. Six of them were left behind before: four on mri_19's
+# upper west ledge, two on mri_08. mri_06's two Piders frighten the crowd off its walkways, so they are beaten first:
+# each comes down on its thread when it sees Mario and goes up again; he jumps into it while it is down. Then the
+# fallen Punies are gathered in the pits, and all 101 go west by short walks along the middle of the walkways.
+wait_seq 2 3000
+press_until_control a 20000
+# Some of the freed Punies stand too far off to come along by themselves (8 and 17 once stayed): through their middle first.
+where
+walk_to -440 -30 900
+wait 120
+walk_to -480 -60 600
+wait 120
+walk_to -410 -60 600
+wait 120
+wait_punies 91 600
+where punies
+unless punies 91; walk_to -440 -90 600
+unless punies 91; wait 300
+unless punies 91; walk_to -490 -40 600
+unless punies 91; wait 300
+wait_punies 91 300
+where punies
+enter dokan 3000                 # mri_20
+press_until_control a 20000
+wait 200
+walk_to 0 237 900
+walk_to -480 230 900
+walk_to dokan3 stop 600          # the ledge's pipe down to the floor
+jump_to -514 -2
+wait 20
+press a
+press_until_control a 3000
+enter dokan2 3000                # mri_02
+press_until_control a 3000
+enter dokan2 3000                # mri_05
+press_until_control a 3000
+wait 300
+walk_to 4 25 120
+walk_to 30 130 900
+press_until_control a 3000
+walk_to 102 130 900
+wait 90
+stick -127 0 40
+hold right 2
+hold x 500
+walk_to 102 130 900
+wait 90
+stick -127 0 40
+hold right 2
+hold x 500
+walk_to 102 130 900
+wait 90
+stick -127 0 40
+hold right 2
+hold x 500
+walk_to 102 130 900
+wait 90
+stick -127 0 50
+hold right 2
+hold x 500
+walk_to 102 130 900
+wait 90
+stick -127 0 30
+hold right 2
+hold x 500
+walk_to 102 130 900
+wait 90
+stick -127 0 55
+hold right 2
+hold x 500
+walk_to 15 130 900
+hold right 2
+hold x 900                       # the last bubbles
+wait 60
+walk_to 50 140 900
+walk_to 65 140 60
+stick 127 0 24                   # over the gap onto the pillar
+stick 127 0 30 a
+wait 20
+walk_to 175 140 120
+run_jump 252                     # and onto the east walkway
+wait 20
+walk_to 440 140 900
+wait 200
+wait_punies 101 600
+where punies
+walk_to 425 40 600
+walk_to 418 -2 120
+jump_to 458 -2                   # the pipe to mri_19
+wait 20
+press a
+press_until_control a 3000
+wait 200
+walk_to -48 90 200               # the ledge's west edge
+wait 90
+stick 127 0 40
+hold left 2
+hold x 300
+walk_to -48 90 200               # the ledge's west edge
+wait 90
+stick 127 0 40
+hold left 2
+hold x 300
+walk_to -48 90 200               # the ledge's west edge
+wait 90
+stick 127 0 40
+hold left 2
+hold x 300
+walk_to -48 90 200               # the ledge's west edge
+wait 90
+stick 127 0 40
+hold left 2
+hold x 300
+walk_to -48 90 200               # the ledge's west edge
+wait 90
+stick 127 0 40
+hold left 2
+hold x 300
+walk_to -150 90 300              # down into the pit
+press_until_control a 3000
+walk_to -90 5 900
+wait 200
+walk_to 40 40 600
+press_until_control a 3000
+where punies
+walk_to -590 -14 900             # the side pipe dokan4 up to the west ledge: four Punies
+stick -127 0 50
+wait 60
+press_until_control a 3000
+wait 200
+walk_to -650 100 900
+wait 150
+walk_to -600 100 900
+wait 250
+where punies
+walk_to -713 60 900
+wait 250
+walk_to -713 20 300
+jump_to -713 -17                 # and down again
+wait 20
+press a
+wait 100
+press_until_control a 3000
+wait 200
+walk_to -400 60 900
+wait 150
+walk_to -200 60 900
+wait 150
+walk_to 44 40 900
+wait 200
+where punies
+walk_to 44 30 200                # (close: from farther the jump falls short)
+jump_to 44 -17                   # the pipe to mri_06
+wait 20
+press a
+press_until_map a mri_06 3000
+press_until_control a 3000
+wait 200
+walk_to 70 60 900
+wait 150
+walk_to 70 180 900
+wait 150
+walk_to e_bero02 900             # mri_08: two Punies at its east end
+press_until_map a mri_08 6000
+press_until_control a 20000
+wait 200
+walk_to 200 20 900
+wait 100
+walk_to 400 20 900
+wait 100
+walk_to 500 0 900
+wait 200
+walk_to 300 20 900
+wait 100
+walk_to 100 10 900
+wait 200
+wait_punies 101 600
+where punies
+walk_to w_bero 900
+press_until_map a mri_06 6000
+press_until_control a 3000
+wait 200
+walk_to 70 60 900
+walk_to -84 0 900
+walk_to -84 247 900
+walk_to -236 247 900
+walk_to -236 130 900             # Pider 2F_2 (-300 155 130)
+wait_npc npc:パイダース2F_2 y > 120
+wait_npc npc:パイダース2F_2 y < 20
+stick -127 0 34 a                # into it while it is down (a fight), and into the pit
+wait 60
+press_until_control a 20000
+where npcs
+walk_to -161 20 900
+walk_to -185 -10 300
+stick 127 0 60                   # the pit's side pipe: up
+press_until_control a 3000
+wait 60
+walk_to -84 0 600
+walk_to -84 247 900
+walk_to -236 247 900
+walk_to -236 -10 900
+walk_to -374 -10 900
+walk_to -374 130 900             # Pider 2F_3 (-450 155 130)
+wait_npc npc:パイダース2F_3 y > 120
+wait_npc npc:パイダース2F_3 y < 20
+stick -127 0 34 a
+wait 60
+press_until_control a 20000
+where npcs
+walk_to -540 180 900             # down in the pits after the fallen Punies
+wait 100
+walk_to -441 285 900
+wait 100
+walk_to -340 270 900
+wait 100
+walk_to -340 60 900
+wait 100
+walk_to -340 270 900
+wait 100
+walk_to -190 300 900
+wait 100
+walk_to -190 200 900
+wait 100
+walk_to -180 100 900
+wait 150
+walk_to -180 0 900
+wait 200
+where punies
+walk_to -185 -10 300
+stick 127 0 60                   # up again by the pipe
+press_until_control a 3000
+wait 300
+where punies
+walk_to -84 0 600
+wait 200
+walk_to -84 49 300
+wait 50
+walk_to -84 98 300
+wait 50
+walk_to -84 148 300
+wait 50
+walk_to -84 197 300
+wait 50
+walk_to -84 247 300
+wait 200
+walk_to -134 247 300
+wait 50
+walk_to -185 247 300
+wait 50
+walk_to -236 247 300
+wait 200
+walk_to -236 195 300
+wait 50
+walk_to -236 144 300
+wait 50
+walk_to -236 92 300
+wait 50
+walk_to -236 41 300
+wait 50
+walk_to -236 -10 300
+wait 200
+walk_to -282 -10 300
+wait 50
+walk_to -328 -10 300
+wait 50
+walk_to -374 -10 300
+wait 200
+walk_to -374 41 300
+wait 50
+walk_to -374 92 300
+wait 50
+walk_to -374 144 300
+wait 50
+walk_to -374 195 300
+wait 50
+walk_to -374 247 300
+wait 200
+walk_to -428 247 300
+wait 50
+walk_to -482 247 300
+wait 50
+walk_to -536 247 300
+wait 200
+walk_to -536 195 300
+wait 50
+walk_to -536 144 300
+wait 50
+walk_to -536 92 300
+wait 50
+walk_to -536 41 300
+wait 50
+walk_to -536 -10 300
+wait 200
+walk_to -587 -10 300
+wait 50
+walk_to -638 -10 300
+wait 50
+walk_to -690 -10 300
+wait 200
+walk_to -690 37 300
+wait 50
+walk_to -690 85 300
+wait 50
+walk_to -690 132 300
+wait 50
+walk_to -690 180 300
+wait 200
+where punies
+wait 300
+wait_punies 101 600
+where punies
+unless punies 98; wait_story 102 30   # one or two fallen in this last room come along in the next step; more left behind: this try does not count
+save
+end

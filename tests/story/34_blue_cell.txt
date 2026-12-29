@@ -1,0 +1,49 @@
+#start map=mri_08 story=99 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_KEY_BLUE_JAIL gsw=GSW_MRI_PUNI_MAX:8 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL
+#end story=101 map=mri_03
+#env TTYD_GOD_POWER=2
+# Segment 34 on this game's maps: from mri_08 back to the prison the long way (mri_06, mri_19, mri_05, mri_02,
+# mri_20), Punio by the blue cell (100), the Blue Key in its lock: Petuni and the Punies freed (101).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to w_bero 1800              # mri_06
+press_until_control a 3000
+enter dokan1 3000                # its side pipe: the floor of mri_19
+press_until_control a 3000
+walk_to dokan4 stop 1500         # the floor's west side pipe: up to the west ledge
+unless mario y>-100; stick -127 0 40
+press_until_control a 3000
+walk_to -630 240 600             # onto the front walkway, east along it
+walk_to -200 240 900
+walk_to 0 240 600
+walk_to 0 0 600                  # the east ledge
+enter dokan1 3000                # mri_05's east walkway
+press_until_control a 3000
+walk_to 425 40 300
+walk_to 425 140 300
+walk_to 390 140 100
+run_jump 320                     # west over the gap onto the pillar
+wait 20
+walk_to 240 140 100
+run_jump 172                     # and over the other onto the west walkway
+wait 20
+enter dokan3 3000                # mri_02
+press_until_control a 3000
+enter dokan3 3000                # mri_20
+press_until_control a 3000
+walk_to dokan4 stop 1500         # the floor's side pipe: up to the ledge
+unless mario y>100; stick -127 0 40
+press_until_control a 3000
+walk_to -460 240 600             # south along the ledge, east along its south arm
+walk_to -40 240 900
+enter dokan1 3000                # mri_03
+press_until_story a 100 20000     # Punio by the blue cell (100)
+press_until_control a 3000
+walk_to -485 -30 600             # before the blue cell's lock (mobj_lock01)
+walk_to -485 -55 100
+hold up 6
+press a                          # the Blue Key: all freed (101)
+press_until_story a 101 20000
+press_until_control a 3000
+where
+save
+end

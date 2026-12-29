@@ -1,0 +1,41 @@
+#start map=hei_03 story=29 party=1 items=ITEM_KEY_PLANE
+#end story=30 map=hei_05
+#env TTYD_GOD_POWER=2 TTYD_AUTO_BATTLE_ITEMS=1
+# Segment 8 on this game's maps: hei_04's POW Block out of its bush; hei_05: the pillar shaken, the Bristles
+# beaten with it (the gate, 30).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to e_bero 3000              # hei_04
+press_until_map a hei_04 3000
+press_until_control a 3000
+walk_to 748 -30 3000             # before the bush on the east rise (its foes on the way)
+press_until_control a 3000
+walk_to 750 -28 stop 300
+hold up 6
+press b                          # the hammer on it: a POW Block flies out
+wait 90
+press_until_control a 3000
+walk_to item ITEM_USE_POW_BLOCK 600
+press_until_control a 1200
+where all
+walk_to e_bero 3000              # hei_05
+press_until_map a hei_05 3000
+press_until_control a 3000
+walk_to -30 -40 600              # west of the west pillar
+press_until_control a 3000
+walk_to -30 -72 200
+press_until_control a 3000
+hold right 6
+press b                          # the hammer shakes it: the Bristles jump down
+wait 90
+press_until_control a 6000
+where npcs
+walk_to npc トゲダルマー1 900    # into them: the fight
+press_until_control a 6000
+where npcs
+walk_to npc トゲダルマー2 900
+press_until_story a 30 20000      # both beaten: the gate rises (30)
+press_until_control a 6000
+where
+save
+end

@@ -1,0 +1,162 @@
+#start map=gon_03 story=39 party=2,1 items=ITEM_KEY_PLANE flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=42 map=gon_05
+#env TTYD_GOD_POWER=2
+# Full run, segment 14: gon_04, the paper stairs. The red switch (250 150 -120) sits on a post behind the
+# stairs' foot, where only Koops's shell can reach it (gon_04.c evt_kaidan_pera waits for him), and his shell
+# flies straight along x at Mario's height: Mario has to stand on the post at the stairs' top (370..400,
+# z -120, 150 high) under the orange floating block. So: the purple switch (on the low step, 550 75 137)
+# drops the purple block to the stage; up on it, onto the Lv2 block beside it and a jump over the gap to the
+# next, where the hammer breaks the yellow block on the orange one; the orange switch (450 75 60) then sends
+# the orange block up 200 and the post is free: Koops from there hits the red switch and the stairs flip
+# west (40). Up the new stairs onto the block behind them (-25..125, 150 high): his shell fetches the Castle
+# Key from its post (41); the shell east again flips the stairs back, up to the stage and the lock by the
+# east door (42), and in at the door (gon_05).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to e_bero 3000              # gon_04 (its Dry Bones on the way)
+press_until_map a gon_04 6000
+press_until_control a 3000
+walk_to 750 -40 900
+walk_to 835 -40 900              # the stairs: 25-high steps, a jump each
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+walk_to 1030 40 300              # down to the low step
+walk_to 1030 100 100
+walk_to 1068 137 100
+hold right 4
+wait 10
+press b                          # the hammer on the purple switch: its block drops to the stage
+wait 150
+unless hit mobj_fltbl01 y<=200; walk_to 1068 120 100
+unless hit mobj_fltbl01 y<=200; jump_to 1100 137
+unless hit mobj_fltbl01 y<=200; wait 150
+press_until_control a 3000
+where
+walk_to 900 120 300              # off the low step, round to the stairs again
+walk_to 835 100 300
+walk_to 750 -40 900
+walk_to 835 -40 900
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+walk_to 1132 -90 900
+walk_to 1132 -137 120            # onto the purple block
+walk_to 1095 -125 120            # and the block beside it
+walk_to 1071 -125 60
+stick -127 0 4                   # a run-up and a jump west over the gap
+stick -127 0 20 a
+wait 30
+walk_to 982 -125 40
+hold left 4
+wait 10
+press b                          # the hammer: the yellow block breaks
+wait 60
+press_until_control a 3000
+walk_to 1000 -60 100             # down to the stage and the orange switch
+walk_to 1040 30 900
+walk_to 1040 100 100
+walk_to 1028 63 90
+hold left 4
+wait 10
+press b                          # the orange switch: its block rises
+wait 120
+press_until_control a 3000
+walk_to 1025 120 60
+walk_to 900 120 300
+walk_to 835 100 300
+walk_to 750 -40 900
+walk_to 835 -40 900
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+walk_to 922 -90 900              # the stairs' top
+stick 0 127 14 a                 # up onto the post where the orange block stood
+wait 30
+walk_to 932 -122 100
+hold left 4
+wait 10
+stick 0 0 30 x                   # Koops's shell west: the red switch, the stairs flip (40)
+wait 90
+press_until_control a 6000
+walk_to 900 120 300
+walk_to 830 -40 900
+stick -127 0 12 a
+wait 30
+stick -127 0 12 a
+wait 30
+stick -127 0 12 a
+wait 30
+stick -127 0 12 a
+wait 30
+stick -127 0 12 a
+wait 30
+walk_to 660 -90 300
+jump_to 650 -122                 # onto the block behind them
+wait 20
+walk_to 535 -122 300
+hold left 4
+wait 150                         # the shell flies as the camera looks: let it settle first
+stick 0 0 56 x                   # the shell west fetches the Castle Key (41)
+wait 150
+unless story >=41; hold left 4
+unless story >=41; wait 150
+unless story >=41; stick 0 0 56 x
+unless story >=41; wait 150
+unless story >=41; hold left 4
+unless story >=41; wait 150
+unless story >=41; stick 0 0 40 x
+unless story >=41; wait 150
+unless story >=41; walk_to 550 -122 100
+unless story >=41; walk_to 535 -122 100
+unless story >=41; hold left 4
+unless story >=41; wait 150
+unless story >=41; stick 0 0 90 x
+unless story >=41; wait 150
+where
+press_until_story a 41 3000
+press_until_control a 6000
+walk_to 660 -122 300
+hold right 4
+wait 10
+stick 0 0 30 x                   # the shell east: the stairs flip back
+wait 90
+press_until_control a 6000
+walk_to 750 -40 900
+walk_to 835 -40 900
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+talk mobj_lock00 900             # the lock by the east door (42)
+wait 30
+press_until_control a 6000
+walk_to e_bero_1 900             # gon_05
+press_until_map a gon_05 6000
+press_until_control a 3000
+where
+save
+end

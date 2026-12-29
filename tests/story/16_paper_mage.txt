@@ -1,0 +1,25 @@
+#start map=gon_06,e_bero story=44 party=2,1 items=ITEM_KEY_PLANE,ITEM_KEY_KEY_BLACK_2 flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=45 map=gon_06
+#env TTYD_GOD_POWER=2
+# Segment 16 on this game's maps: from gon_07's door west to the black chest (930 0 0). With the Black Key in the bag
+# its first talk goes straight on to the key items' list (gon_06::evt_majin2); it opens, and the Paper Mage's lesson
+# waits for ZR to be held (lecture::slit_majin_lecture: 50 frames for a success, over after 110). To "understood?"
+# the first answer ends it (here; on the GameCube the second does). Then 45.
+wait_seq 2 3000
+press_until_control a 20000
+where
+walk_to 990 60 900
+walk_to 930 40 900               # south of the chest
+stick 0 100 12                   # facing it
+press a                          # its talk, the Black Key from the list, the Paper Mage
+wait 30
+press_until_control a 20000      # until the lesson lets Mario try
+where
+hold r 150                       # paper, held
+wait 60
+where
+press_until_story a 45 30000
+press_until_control a 20000
+where
+save
+end

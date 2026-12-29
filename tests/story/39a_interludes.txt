@@ -1,0 +1,113 @@
+#start map=aji_16 story=113 party=0 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE
+#end story=118 map=mri_00
+#env TTYD_GOD_POWER=2
+# Full run, segment 39a: Peach's and Bowser's chapter 2 interludes, then back to Mario (113 -> 118). Peach: out of
+# her room (e_bero, aji_01's w_bero_5), the hall east to TEC's room (aji_17): the waltz (114), the game's save (yes).
+# Bowser: Petal Meadows (hei_00, 115), the side-scrolling stage (kpa_02, x 0..2688): two pits, four pipes, the brick
+# stairs (2225..2525) and the pole; Petalburg (nok_00, 116), the poster (117), the save (yes); the Great Tree (mri_00):
+# the Punies thank Mario (118).
+wait_seq 2 3000
+press_until_control a 20000
+where
+walk_to 0 0 600
+walk_to e_bero 900               # aji_01's hall (w_bero_5)
+press_until_map a aji_01 6000
+press_until_control a 20000
+where
+walk_to 1890 0 900               # east along it
+press_until_control a 20000
+where
+walk_to e_bero_5 900             # aji_17: TEC
+press_until_map a aji_17 6000
+# The waltz: `dance` presses the button that is asked for at the right moment, until the map is another one: past the
+# dance, TEC's thanks (114) and the save.
+dance 60000
+wait_map kpa_02 40000            # hei_00 (Kammy, 115), the side-scrolling stage
+press_until_control a 20000
+where
+# Past the first Goomba, to the first pipe (680..720, 50 high).
+stick 127 0 40
+stick 127 0 30 a
+stick 127 0 10
+stick 127 0 30 a
+stick 127 0 10
+where
+stick 127 0 30 a
+stick 127 0 10
+stick 127 0 30 a
+stick 127 0 10
+where
+run_jump 650 760                 # over the pipe
+where
+walk_to 800 0 200
+stick 127 0 45 a
+hold a 30                        # under the hidden block before the big pipe (855..895, 75 high): it comes out
+wait 20
+where
+stick -127 0 50                  # back, onto it, and over the pipe
+stick 127 0 30
+stick 127 0 40 a
+wait 10
+where
+stick 127 0 40 a
+wait 20
+where
+walk_to 1010 0 200
+stick 127 0 70
+run_jump 1190 1290               # over the first pit (1195..1275)
+where
+hold b 120                       # the Koopa on the blocks jumps past him into the pit
+stick 127 0 45 a
+stick 127 0 10
+stick 127 0 45 a
+stick 127 0 10
+walk_to 1626 0 300
+where
+stick 127 0 28 a                 # onto the second big pipe (1685..1725, 75 high), no farther
+hold a 14
+wait 20
+where
+stick -127 0 7
+wait 4
+where
+run_jump 1719 1840               # over the second pit (1725..1820)
+where
+hold b 90                        # the Koopas out of the pipe at 2025
+stick 127 0 25
+hold b 60
+stick 127 0 45 a                 # over that pipe before the next comes out
+stick 127 0 5
+where
+run_jump 2165 2200               # stopped by the pipe before the stairs
+where
+stick 127 0 45 a                 # onto the stairs (50 a step) over the Goomba. No breath here: a big Bowser's breaks the lower steps, and
+                                 # the rest is a wall
+wait 5
+where
+stick 127 0 40 a
+wait 5
+where
+stick 127 0 40 a
+wait 5
+where
+stick 127 0 40 a
+wait 5
+where
+stick 127 0 40 a
+wait 5
+where
+stick 127 0 40 a
+wait 5
+where
+stick 127 0 20
+stick 127 0 60 a
+stick 127 0 60
+where
+press_until_map a nok_00 6000    # the pole: Petalburg (116)
+press_until_story a 117 30000    # the poster (117), the save (yes)
+press_until_map a mri_00 9000
+press_until_story a 118 30000    # the Great Tree: the Punies thank Mario (118)
+press_until_control a 20000
+where
+save
+end

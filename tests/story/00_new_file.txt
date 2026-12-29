@@ -1,0 +1,7 @@
+#end story=3 map=gor_00
+# The title, file 1, the opening scenes (Peach's letter, the ship) up to Mario's arrival in Rogueport, saved there.
+# The presses the runner puts before every script get past the title and the file select.
+press_until_map a gor_00 60000
+press_until_control a 20000
+save
+end

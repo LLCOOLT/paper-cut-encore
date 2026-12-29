@@ -1,0 +1,47 @@
+#start map=gon_01 story=37 party=2,1 items=ITEM_KEY_PLANE flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=38 map=gon_03
+#env TTYD_GOD_POWER=2
+# Segment 12 on this game's maps: back to the road, its blue spring up onto the wall, gon_01's upper floor and a
+# Plane Mode glide over the broken bridge, through the door (gon_02) to gon_03: Koops's father's letter (38).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to w_bero_1 900             # back to the road (gon_00)
+press_until_map a gon_00 6000
+press_until_control a 3000
+walk_to 160 -40 900              # south of the spring
+walk_to 160 -90 900              # onto it: launched up
+stick 0 -127 40                  # drifting south over the wall's top
+wait 60
+walk_to e_bero_3 1200            # east along the wall: gon_01's upper floor
+press_until_map a gon_01 6000
+press_until_control a 3000
+walk_to 80 0 900                 # the plane panel over the moat
+wait 20
+where
+press y                          # Plane Mode: a glide east
+wait 40
+where
+wait 60
+hold left 30                     # five nose-up pulses, well apart (closer ones stall short of the far bank)
+wait 45
+hold left 30
+wait 45
+hold left 30
+wait 45
+hold left 30
+wait 45
+hold left 30
+wait 45
+wait 90                          # down by the lower door
+walk_to e_bero 900               # in at it (gon_02)
+press_until_map a gon_02 6000
+press_until_control a 3000
+walk_to e_bero 6000              # gon_03 (its Dry Bones on the way)
+press_until_map a gon_03 6000
+press_until_control a 3000
+walk_to 350 0 900                # in: the letter's scene (38)
+press_until_story a 38 20000
+press_until_control a 6000
+where
+save
+end

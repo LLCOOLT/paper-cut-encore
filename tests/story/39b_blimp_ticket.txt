@@ -1,0 +1,437 @@
+#start map=mri_00 story=118 party=5,2,1 level=10 hp=30 fp=20 flags=GSWF_TIK_04_SWITCH,GSWF_TIK_04_KEY,GSWF_TIK_19_PERA_TALK items=ITEM_KEY_HAMMER_LV1,ITEM_KEY_BOOTS_LV1,ITEM_KEY_BOOTS_LV2,ITEM_KEY_TREASURE_MAP,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_MUSHROOM,ITEM_MUSHROOM,ITEM_HONEY_SYRUP,ITEM_HONEY_SYRUP,ITEM_FIRE_FLOWER,ITEM_FIRE_FLOWER coins=100 maxsp=200 sp=200 rank=1 badges=ITEM_POWER_SMASH,ITEM_MULTIBOUNCE
+#end story=125 map=gor_04
+#env TTYD_GOD_POWER=2 TTYD_AUTO_CHOICE=mac_2_041_select:2,gor_shop1_24:1,gor_shop1_31:1,gor_shop2_31:1
+#env_hands TTYD_HANDS_HEAL=40 TTYD_HANDS_GUARD=1
+# UNPROVEN: no full run yet.
+# Full run, segment 39b: from the Great Tree (mri_00, 118) back to Rogueport and the blimp ticket (125). win_01:
+# west, past x -200: Peach's mail (119). win_00, win_06's pipe (dokan1, 0 0, top 30) to the sewers (tik_03's side
+# pipe), west along the hidden walkway as 22 the other way, its door s_bero_1 to tik_04 (n_bero_1, behind the
+# crack): through the crack south in Paper Mode, the stairs and the plane panel to the west ledge (as 21): tik_05.
+# On the pedestal (a_dai): the second Crystal Star, the map (120); Frankly's (gor_02): the next star is in
+# Glitzville, the blimp needs a ticket from Don Pianta (121). gor_01: Zess T. blocks the west gate until she gets a
+# Contact Lens (the recorded run never did this; @rogueport_open is left out so a generated start plays it too): the
+# item shop's clerk orders one, it comes after 90 s of play time (waited out at the harbour), bought at the shop
+# (A_item_01, 10) and given to her: the gate opens. gor_03: the item shop (building 1): a Dried
+# Shroom (A_item_03, 2 coins) then a Dizzy Dial (A_item_05, 12): the clerk's password, "yellow"
+# (mac_2_041_select, option 2): his back door opens (GSWF_GOR03_SYNDICATE_BACKDOOR_OPEN). Out the back, up the
+# outdoor stairs to the office (A_ie_02_f2_doa01): at the desk (x -296..-104, z -180..-53) Don Pianta's
+# daughter has run off (122). The harbour (gor_00): Francesca (モニー) and Frankie (123). Back to the office: the
+# Blimp Ticket (124); back down and out of the shop's front door: the partner's word (125). North (n_bero): gor_04's south entrance.
+wait_seq 2 3000
+press_until_control a 20000
+where
+walk_to w_bero 1800              # win_01's back path (n_bero, z -450)
+press_until_map a win_01 6000
+press_until_control a 20000
+where
+walk_to 614 -440 300             # west along it (a strip at z -440), over the two pits
+run_jump 594
+wait 10
+where
+walk_to 430 -440 300
+walk_to 394 -440 200
+stick -127 0 30 a
+wait 10
+where
+walk_to 291 -440 300             # the pipe (dokan_2) down to the front
+jump_to 271 -440
+wait 20
+press a
+wait 100
+press_until_control a 20000
+where
+walk_to 150 0 900                # west, past x -200 (z over -200): Peach's mail (119)
+press_until_story a 119 30000
+press_until_control a 20000
+where
+walk_to w_bero 1800              # win_00
+press_until_map a win_00 6000
+press_until_control a 20000
+walk_to w_bero 1800              # win_06
+press_until_control a 20000
+on_map win_00 walk_to w_bero 1800     # (again after each fight on the way)
+wait 100
+press_until_control a 20000
+on_map win_00 walk_to w_bero 1800
+wait 100
+press_until_control a 20000
+on_map win_00 walk_to w_bero 1800
+wait 100
+press_until_control a 20000
+on_map win_00 walk_to w_bero 1800
+wait 100
+press_until_control a 20000
+on_map win_00 walk_to w_bero 1800
+wait 100
+press_until_map a win_06 6000
+press_until_control a 20000
+enter dokan1 3000                # down: tik_03's side pipe (x 458)
+press_until_map a tik_03 6000
+press_until_control a 20000
+where
+walk_to 405 -105 900             # the hidden walkway's east end (a_para_d1, x 400..450)
+walk_to 405 -175 900             # in, behind the wall
+walk_to 35 -175 900              # west along it
+walk_to 35 -125 900              # out at its west end
+walk_to -40 -95 900              # down the ramp (x -80..-20)
+walk_to -120 -95 900
+where
+walk_to s_bero 1200              # tik_04, behind the crack (n_bero_1)
+press_until_map a tik_04 6000
+press_until_control a 20000
+where
+walk_to 262 -40 600              # north of the grating, at its gap (x 258..266)
+walk_to 262 -25 200
+hold r 40                        # paper
+stick 0 -127 200 r               # south through it
+hold none 10
+wait 30
+press_until_control a 20000
+where
+walk_to 640 210 900              # down to the floor, east past the stairs to their foot
+walk_to 940 230 900
+walk_to 940 130 600
+stick -127 0 20 a                # a hop onto the first step, and up them to the west (y 200 at x 700)
+walk_to 880 135 300
+where
+if mario y<-5; walk_to 885 200 600 # (slipped off: again)
+if mario y<-5; walk_to 940 230 600
+if mario y<-5; walk_to 940 135 600
+if mario y<-5; stick -127 0 20 a
+if mario y<-5; walk_to 880 135 300
+if mario y<-5; walk_to 885 200 600 # (slipped off: again)
+if mario y<-5; walk_to 940 230 600
+if mario y<-5; walk_to 940 135 600
+if mario y<-5; stick -127 0 20 a
+if mario y<-5; walk_to 880 135 300
+walk_to 780 135 600
+walk_to 700 135 600
+walk_to 645 56 900               # the top (y 225)
+walk_to 593 56 900
+walk_to 585 130 900
+walk_to 420 130 900              # the plane panel (75 250 0)
+wait 20
+press y                          # Plane Mode
+wait 60
+hold right 30                    # five nose-up pulses carry the glide to the west ledge
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+hold right 30
+wait 30
+wait 90
+where
+walk_to w_bero 900               # tik_05
+press_until_map a tik_05 6000
+press_until_control a 20000
+where
+walk_to -509 -330 900            # beside the pedestal (20 high): a jump onto it
+jump_to -545 -280
+press_until_story a 120 30000
+press_until_map a gor_02 6000
+press_until_story a 121 30000    # Frankly: the blimp to Glitzville, Don Pianta's ticket (121)
+press_until_control a 20000
+where
+walk_to gor_02_HouseKURF stop 900 # Frankly's door, from inside
+hold down 8
+press a
+press_until_control a 20000
+walk_to w_bero 1200              # gor_01
+press_until_map a gor_01 6000
+press_until_control a 20000
+walk_to 100 -470 900             # west along the street
+walk_to -200 -470 900
+walk_to -460 -465 900            # Zess T. stops Mario and tells him not to move
+press_until_control a 20000
+stick 127 0 20                   # a step: he crushes her lens, she blocks the west gate till he brings a new one
+wait_flag GSWF_GOR_01_NANCY_CONTACT_INIT 6000
+press_until_control a 20000
+where
+walk_to -200 -470 900            # the item shop
+walk_to -114 -580 900
+walk_to gor_01_Shop stop 900
+hold up 8
+press a
+wait 60
+press_until_control a 20000
+talk 店員 900                      # the clerk orders a lens (gor_01_012, _013, _013_01)
+press_until_control a 20000
+wait_flag GSWF_GOR_01_CONTACT_SHOP01 3000
+walk_to gor_01_Shop stop 900
+hold down 8
+press a                          # out
+wait 60
+press_until_control a 20000
+walk_to 150 -450 900             # its mail comes in the next map (mail_evt_shop_gor_01): the harbour
+walk_to 150 -100 900
+walk_to s_bero 1200
+press_until_map a gor_00 6000
+press_until_control a 20000
+walk_to 0 -720 300               # off the doorstep: A there goes back in
+wait 200
+press_until_control none 3000
+where
+walk_to n_bero 1200              # gor_01: the lens is in, the clerk out front
+press_until_map a gor_01 6000
+press_until_control a 20000
+walk_to 150 -100 900
+walk_to 150 -450 900
+walk_to -114 -580 900
+walk_to gor_01_Shop stop 900
+hold up 8
+press a
+wait 60
+press_until_control a 20000
+talk shp0 900                    # the Contact Lens (10 coins), the first of the goods. The first purchase of all has a
+wait 200                         # how-to, whose question ("again?") is the same text as "buy it?": both turned down here
+press_until_control a 20000
+walk_to -140 -700 300
+talk shp0 900                    # and now bought: A on the first answer. R only keeps the player's own answers out
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+press_until_control a 20000
+where
+walk_to -120 -700 300
+press_until_control a 20000
+where
+walk_to gor_01_Shop stop 900
+hold down 8
+press a                          # out
+wait 60
+press_until_control a 20000
+where
+walk_to -200 -470 900
+talk ナンシー 900                    # Zess T.: the lens (gor_01_008, item_tbl_nancy), she goes home
+wait 200                         # the item window: the lens
+press a
+press_until_control a 20000
+wait_flag GSWF_GOR_01_NANCY_CONTACT 3000
+walk_to -530 -440 1200           # the steps up to the exit: a jump
+stick -100 55 8
+stick -100 55 30 a
+walk_to w_bero 900               # gor_03
+press_until_map a gor_03 6000
+press_until_control a 20000
+where
+walk_to gor_03_Shop stop 900     # the item shop's front door
+hold up 8
+press a
+wait 60
+press_until_control a 20000
+where all
+walk_to -950 -95 600             # (on the shelf by the east wall)
+talk shp2 900                    # the Dried Shroom, the third of the goods
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+press_until_control a 20000
+where
+walk_to -950 -195 600
+talk shp4 900                    # the Dizzy Dial, the fifth, bought next: the clerk's password, yellow (the third answer)
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+hold a 4
+hold r 8
+press_until_control a 20000
+wait_flag GSWF_GOR_03_URAGUCHI 3000
+walk_to gor_03_Shop_back stop 900 # its back door
+hold up 8
+press a
+wait 60
+press_until_control a 20000
+walk_to -970 -370 300            # clear of the door (A there opens it), to the long stairs: steps of 26, two to the
+walk_to -940 -335 300            # east and the others north
+jump_to -910 -325
+wait 10
+jump_to -860 -325
+wait 10
+jump_to -860 -360
+wait 10
+jump_to -860 -400
+wait 10
+jump_to -860 -440
+wait 10
+jump_to -850 -490                # the upper floor (y 166)
+wait 10
+where
+walk_to gor_03_MOT stop 900
+hold right 8
+press a                          # the upstairs door: Don Pianta's office
+wait 60
+press_until_control a 20000
+walk_to BB_Maffiaboss 900        # to his desk: his daughter has run off (122)
+press_until_story a 122 30000
+press_until_control a 20000
+where
+walk_to -805 -483 900
+walk_to gor_03_MOT stop 900
+hold left 8
+press a                          # out of the office
+wait 60
+press_until_control a 20000
+walk_to -885 -490 900
+walk_to -885 -310 900            # down the stairs
+walk_to -965 -305 900
+walk_to gor_03_Shop_back stop 900
+hold down 8
+press a                          # back through the item shop
+wait 60
+press_until_control a 20000
+walk_to gor_03_Shop stop 900
+hold down 8
+press a
+wait 60
+press_until_control a 20000
+walk_to -925 120 900
+walk_to e_bero 1200              # gor_01
+press_until_map a gor_01 6000
+press_until_control a 20000
+walk_to s_bero 1200              # gor_00, the harbour
+press_until_map a gor_00 6000
+press_until_control a 20000
+walk_to 0 -605 900               # round by the west walkway, then east along the pier
+walk_to -240 -575 900
+walk_to -230 -415 900
+walk_to -210 -325 900
+walk_to -210 -30 900
+walk_to 100 -20 900
+where
+talk モニー 900                     # Francesca: she and Frankie (123)
+press_until_story a 123 30000
+press_until_control a 20000
+where
+walk_to -210 -20 900             # back the same way
+walk_to -210 -325 900
+walk_to -230 -415 900
+walk_to -240 -575 900
+walk_to n_bero 1800              # gor_01
+press_until_map a gor_01 6000
+press_until_control a 20000
+walk_to -530 -440 1200           # the steps up to the exit: a jump
+stick -100 55 8
+stick -100 55 30 a
+walk_to w_bero 900               # gor_03
+press_until_map a gor_03 6000
+press_until_control a 20000
+walk_to gor_03_Shop stop 900     # the item shop's front door
+hold up 8
+press a
+wait 60
+press_until_control a 20000
+walk_to gor_03_Shop_back stop 900 # its back door
+hold up 8
+press a
+wait 60
+press_until_control a 20000
+walk_to -970 -370 300            # clear of the door (A there opens it), to the long stairs: steps of 26, two to the
+walk_to -940 -335 300            # east and the others north
+jump_to -910 -325
+wait 10
+jump_to -860 -325
+wait 10
+jump_to -860 -360
+wait 10
+jump_to -860 -400
+wait 10
+jump_to -860 -440
+wait 10
+jump_to -850 -490                # the upper floor (y 166)
+wait 10
+where
+walk_to gor_03_MOT stop 900
+hold right 8
+press a                          # the upstairs door: Don Pianta's office
+wait 60
+press_until_control a 20000
+walk_to BB_Maffiaboss2 900       # first Francesca and Frankie burst in, then the ticket waits at the desk
+press_until_control a 20000
+walk_to BB_EvtTicket 900         # the Blimp Ticket (124)
+press_until_story a 124 30000
+press_until_control a 20000
+where
+walk_to -805 -483 900
+walk_to gor_03_MOT stop 900
+hold left 8
+press a                          # out of the office
+wait 60
+press_until_control a 20000
+press_until_story a 125 30000    # as the office's door closes, the partner's word (125)
+press_until_control a 20000
+where
+walk_to -885 -490 900
+walk_to -885 -310 900            # down the stairs
+walk_to -965 -305 900
+walk_to gor_03_Shop_back stop 900
+hold down 8
+press a                          # back through the item shop
+wait 60
+press_until_control a 20000
+walk_to gor_03_Shop stop 900
+hold down 8
+press a
+wait 60
+press_until_control a 20000
+walk_to -925 120 900
+walk_to -525 -10 900             # into the plaza's sunken middle lane
+press_until_control a 20000
+walk_to n_bero 1500              # up it: gor_04's south entrance
+press_until_map a gor_04 6000
+press_until_control a 20000
+where
+save
+end

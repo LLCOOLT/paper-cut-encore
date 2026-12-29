@@ -1,0 +1,66 @@
+#start map=win_03,n_bero story=84 party=2,1 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE
+#end story=86 map=win_00
+#env TTYD_GOD_POWER=2
+# Segment 26 on this game's maps: from win_03's back path (84) all the way back west to win_00: the back path's
+# pipe up to the front, out through the slit, win_02 and win_01; in win_00 the Shadow Sirens attack (85); they lose
+# (86) and drop Flurrie's necklace: Mario picks it up and Punio says to take it to her.
+wait_seq 2 3000
+press_until_control a 3000
+where
+# Into her house and out again: from a save Mario stands on the door's spot and the stick does not move him.
+press a
+press_until_map a win_04 900
+press_until_control a 3000
+walk_to w_bero 900
+press_until_map a win_03 900
+press_until_control a 3000
+walk_to 525 -450 900             # west along the back path, to the pit (x 480..490)
+where
+stick -127 0 30                  # to the pit's edge
+where
+stick -127 0 40 a                # over it
+wait 20
+where
+walk_to 300 -450 900             # to its pipe (dokan_2, 270 -450)
+jump_to 270 -450
+wait 20
+press a                          # down: up at the front, on the pipe behind the bushes (dokan_1, 383 -75)
+press_until_control a 3000
+where
+walk_to 750 -45 900              # east behind the bushes, past the slit
+walk_to 706 -45 120              # west, stopping short on its middle
+where
+hold r 40                        # paper
+stick 0 -127 90 r                # through it, out front
+where
+walk_to w_bero 1800              # win_02
+press_until_control a 3000
+where
+walk_to w_bero 3000              # west, down off the ledge: win_01
+press_until_control a 3000
+on_map win_02 walk_to w_bero 3000
+wait_map win_01 3000
+press_until_control a 3000
+where
+walk_to w_bero 3000              # win_00
+press_until_control a 3000
+on_map win_01 walk_to w_bero 3000   # (an enemy or a talk on the way stops the walk)
+press_until_control a 3000
+on_map win_01 walk_to w_bero 3000
+press_until_control a 3000
+wait_map win_00 3000
+where all
+walk_to 410 -10 1800             # west: the Shadow Sirens, the fight (85 once it is won)
+press_until_control a 20000
+unless story >=85; walk_to 390 -10 1800
+press_until_story a 85 30000
+where
+press_until_story a 86 30000     # they lose and run (86), Beldam dropping the necklace
+wait 60
+press_until_control a 6000
+where items
+walk_to item necklace 600        # Punio says to take it to Flurrie
+press_until_control a 3000
+where
+save
+end

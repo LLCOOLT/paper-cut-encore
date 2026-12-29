@@ -1,0 +1,136 @@
+#start map=win_01 story=79 party=2,1 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE
+#end story=80 map=win_03
+#env TTYD_GOD_POWER=2
+# Segment 24 on this game's maps: from win_01 east to win_02, whose exit is on a ledge: the blue switch raises the
+# plane panel, the pipe and the trees; up the pipe, a glide east from the panel onto the ledge; win_03: Punio and
+# Flurrie's house (80).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to e_bero 3000              # win_02
+press_until_control a 3000
+where
+walk_to 920 30 1500              # east to the foot of the ledge (y 125): its steps lead up to the strip behind the trees
+where
+walk_to 900 125 600              # the steps under the ledge, entered from the south
+walk_to 975 125 400
+where
+walk_to 975 40 400
+where
+walk_to 975 -80 500
+where
+walk_to 975 -127 300
+walk_to 900 -137 200
+where
+walk_to 800 -137 200
+where
+walk_to 700 -137 200
+where
+walk_to 600 -137 200
+where
+walk_to 500 -137 200
+where
+walk_to 400 -137 200
+where
+walk_to 300 -137 200
+where
+walk_to 200 -137 200
+where
+walk_to 120 -137 200
+where
+walk_to 90 -135 200
+where
+stick -127 0 16                  # onto the blue switch and no further (crossing it again lowers it all)
+where
+jump_to 45 -135
+where
+wait 90
+where
+press_until_control a 3000
+where
+walk_to 120 -137 200
+walk_to 220 -137 200
+walk_to 320 -137 200
+walk_to 420 -137 200
+walk_to 520 -137 200
+walk_to 620 -137 200
+walk_to 720 -137 200
+walk_to 820 -137 200
+walk_to 900 -137 200
+walk_to 975 -137 200
+walk_to 975 -80 300              # back down the steps under the ledge
+walk_to 975 40 400
+walk_to 975 138 400
+where
+walk_to 900 130 600
+walk_to 880 30 600
+walk_to 250 -43 900              # east of the side pipe (dokan2, 206 18 -43, its mouth facing east)
+where
+stick -127 0 90                  # in: up to its top (dokan1)
+press_until_control a 3000
+where
+walk_to 155 20 200               # down onto the raised plane panel
+where
+hold right 4                     # facing east
+wait 20
+press y                          # Plane Mode: a glide east to the ledge (y 125), a pull up every 32 frames
+wait 55
+where
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+where
+wait 60
+where
+walk_to e_bero 1200              # win_03
+press_until_control a 3000
+walk_to 620 0 1200               # east: Punio and Flurrie's house (80)
+press_until_story a 80 3000
+press_until_control a 3000
+where
+save
+end

@@ -1,0 +1,17 @@
+#start map=gor_00 story=3 party=0
+#end story=7 map=gor_01
+# Segment 1 on this game's maps: Rogueport's harbour to Goombella joining in the plaza.
+wait_seq 2 3000
+press_until_control a 3000
+walk_to BB_EvtChristineOsoware 1800 # Goombella's scene (story 4)
+press_until_story a 4 20000
+press_until_control a 20000
+walk_to BB_EvtGundanBattle 1800     # up to the X-Nauts: Lord Crump, the fight (story 5)
+press_until_story a 5 30000
+press_until_control a 30000         # the army; Mario and Goombella slip away
+where near
+walk_to n_bero 6000                 # out north: Crump gives up (story 6), then the plaza (gor_01)
+press_until_story x 7 20000         # Goombella joins; her lesson wants X
+press_until_control a 20000
+save
+end

@@ -1,0 +1,60 @@
+#start map=hei_05 story=30 party=1 items=ITEM_KEY_PLANE
+#end story=32 map=hei_10
+#env TTYD_GOD_POWER=2 TTYD_AUTO_CHOICE=stg1_hei_q_01:0,stg1_hei_q_02:2,stg1_hei_q_03:3,stg1_hei_q_04:1,stg1_hei_q_05:2,stg1_hei_q_06:0,stg1_hei_q_07:1,stg1_hei_q_08:0
+# Segment 9 on this game's maps: the quiz statue, the two stones from the Fuzzies' halls, the Gold Fuzzy.
+wait_seq 2 3000
+press_until_control a 3000
+walk_to e_bero 3000              # hei_06
+press_until_map a hei_06 3000
+press_until_control a 3000
+walk_to e_bero 6000              # hei_07 (its foes on the way)
+press_until_map a hei_07 6000
+press_until_control a 3000
+walk_to 200 0 600                # before the stone statue
+press_until_control a 3000
+where
+hold right 6
+press a                          # it wakes: its quiz
+press_until_story a 31 20000     # five right answers: it moves aside (31)
+press_until_control a 6000
+where
+enter dokan 1800                 # down the pipe behind it: hei_10
+press_until_map a hei_10 1200
+press_until_control a 3000
+walk_to -100 0 300              # off the pipe's mouth
+walk_to w_bero 3000              # hei_09
+press_until_map a hei_09 6000
+press_until_control a 3000
+walk_to w_bero 6000              # hei_08
+press_until_map a hei_08 6000
+press_until_control a 3000
+where
+walk_to item moon_st 1200         # the Moon Stone: the Fuzzies' ambush
+press_until_control a 6000
+where all
+walk_to e_bero 3000              # hei_09
+press_until_map a hei_09 6000
+press_until_control a 3000
+walk_to e_bero 6000              # hei_10
+press_until_map a hei_10 6000
+press_until_control a 3000
+walk_to e_bero 3000              # hei_11
+press_until_map a hei_11 6000
+press_until_control a 3000
+walk_to e_bero 6000              # hei_12
+press_until_map a hei_12 6000
+press_until_control a 3000
+where
+where all
+walk_to item sun_st 1200          # the Sun Stone: the Fuzzies' ambush
+press_until_control a 6000
+where
+walk_to w_bero 3000              # hei_11
+press_until_map a hei_11 6000
+press_until_control a 3000
+walk_to w_bero 6000              # hei_10
+press_until_story a 32 12000     # the Gold Fuzzy and its swarm (32)
+press_until_control a 6000
+where
+save
+end

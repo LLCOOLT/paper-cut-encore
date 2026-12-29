@@ -1,0 +1,118 @@
+#start map=gon_06,e_bero story=45 party=2,1 items=ITEM_KEY_PLANE,ITEM_KEY_SLIT flags=GSWF_TIK_15_BLOCK_SETSUMEI,GSWF_TIK_04_SWITCH
+#end story=47 map=gon_05
+#env TTYD_GOD_POWER=2
+# Segment 17 on this game's maps: Paper Mode's first use. From gon_06's east half back west through the cell's bars,
+# the Castle Key behind gon_03's bars (46), and its lock high in gon_05 (47). In gon_03 only the bars from x 110 to
+# 190 let a paper Mario through (IronFence_IgnoreSlit01), between two of them (146..154). gon_05: Koops's shell is
+# thrown from the green block itself, over the ledge (100 high) at the switch (215 100 -180); the block lifts Mario
+# to the stairs at 590, up which 25-high steps lead west to the lock (740).
+# (Needs the save of 16: a start of its own leaves gon_04's lock shut, which segment 14 opens.)
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 780 -30 900
+walk_to 760 -100 600             # the cell's east side
+walk_to 650 -100 600             # behind the bars (the gate at 610..690)
+stick 0 -127 16                  # against them
+hold r 40                        # paper
+stick 0 -127 90 r                # against a bar
+stick -25 -120 120 r             # along it to a gap and through
+where
+wait 40
+walk_to 600 0 600
+walk_to w_bero 1800              # gon_05
+press_until_map a gon_05 6000
+press_until_control a 20000
+walk_to w_bero_1 2000            # gon_04 (the stage)
+press_until_map a gon_04 6000
+press_until_control a 20000
+walk_to w_bero_1 3000            # gon_03
+press_until_map a gon_03 6000
+press_until_control a 20000
+walk_to 163 -110 900             # before the bars, near a gap
+stick 0 127 20                   # against them
+hold r 40                        # paper
+stick 0 127 20 r
+stick -25 120 80 r               # along them to the gap and through
+where
+wait 40
+walk_to 550 -200 900             # the key (46)
+press_until_story a 46 3000
+press_until_control a 20000
+where
+walk_to 163 -190 900             # back out the same way
+stick 0 -127 20
+hold r 40
+stick 0 -127 20 r
+stick -25 -120 80 r
+where
+wait 40
+walk_to e_bero 2000              # gon_04
+press_until_map a gon_04 6000
+press_until_control a 20000
+walk_to 750 -40 3000             # over the stage, its foes on the way
+press_until_control a 20000
+walk_to 750 -40 900
+walk_to 830 -40 900              # the steps up east, a jump each
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+stick 127 0 12 a
+wait 30
+where
+walk_to e_bero_1 900             # gon_05
+press_until_map a gon_05 6000
+press_until_control a 20000
+walk_to 20 -60 900               # round the railing to the steps' foot
+walk_to 20 -145 900
+walk_to 50 -145 300
+stick 127 0 14 a                 # up to the ledge (100), a jump each step
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+stick 127 0 14 a
+wait 30
+walk_to 330 -170 900             # the ledge's east end
+walk_to 364 -180 300             # onto the green block beside it
+where
+hold left 2
+wait 10
+stick 0 0 30 x                   # Koops's shell west over the ledge: the green switch, the block rises
+wait_y 580 1500
+wait 60
+where
+walk_to 300 -150 900             # the stairs' foot (590), then a jump each step west
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+stick -127 0 14 a
+wait 30
+where
+walk_to 20 -100 900              # the landing (740)
+walk_to 20 0 900
+talk mobj_lock00 900
+wait 30
+press_until_story a 47 3000
+press_until_control a 20000
+where
+save
+end

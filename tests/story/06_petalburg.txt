@@ -1,0 +1,52 @@
+#start map=hei_00 story=23 party=1 items=ITEM_KEY_PLANE
+#end story=26 map=nok_00
+# Segment 6 on this game's maps: Petal Meadows to Petalburg.
+wait_seq 2 3000
+press_until_control a 6000
+walk_to e_bero 2400              # east: Hooktail's shadow on the way (24)
+press_until_story a 24 20000
+press_until_control a 6000
+walk_to e_bero 2400              # hei_13
+press_until_map a hei_13 3000
+press_until_control a 6000
+walk_to e_bero 3000              # its field (the foes fought on the way): hei_01
+press_until_map a hei_01 6000
+press_until_control a 6000
+walk_to 320 -10 900              # before the bush with the pipe (its left half)
+press_until_control a 3000
+walk_to 320 -10 300
+hold up 6
+press b                          # the hammer on it: the pipe comes up out of it
+wait 120
+press_until_control a 3000
+where near
+walk_to 340 -55 300              # south of the raised pipe
+jump_to 340 -90                  # up onto it
+wait 30
+where
+press a                          # down: the back strip (dokan_h)
+wait 90
+press_until_control a 3000
+where
+walk_to 480 -440 900             # along the back to the blue switch (542 36 -440)
+jump_to 542 -440                 # onto it
+wait 30
+jump_to 560 -440
+wait 30
+press_until_story a 25 3000      # the bridge flips across (25)
+press_until_control a 6000
+where
+walk_to 224 -440 900             # back to the pipe
+jump_to 224 -440
+wait 30
+press a
+wait 90
+press_until_control a 3000
+where
+walk_to e_bero 3000              # over the bridge, east: Petalburg
+press_until_map a nok_00 3000
+press_until_story a 26 20000
+press_until_control a 6000
+where
+save
+end

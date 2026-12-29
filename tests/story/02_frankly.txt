@@ -1,0 +1,26 @@
+#start map=gor_01 story=7 party=1
+#end story=11 map=gor_02
+#env TTYD_AUTO_CHOICE=mac_0_084_02_yesno:0,mac_0_084_03_yesno:1
+# Segment 2 on this game's maps: the plaza to Professor Frankly's lesson. Doors and areas go by this game's names.
+wait_seq 2 3000
+press_until_control a 20000
+walk_to e_bero 1800             # east, to the west side of Rogueport (gor_02): the thief (story 8)
+press_until_story a 8 3000
+press_until_control a 20000
+walk_to gor_02_HouseKURF stop 1800  # Frankly's door
+hold up 8                       # facing it
+press a                         # in: Frankly (story 9)
+press_until_story a 9 20000
+press_until_control a 20000
+where near
+walk_to gor_02_HouseKURF stop 900   # back to the door, from inside
+hold down 8                     # facing it
+press a                         # out: the fence comes down (story 10)
+press_until_story a 10 20000
+press_until_control a 20000
+where near
+walk_to BB_Lecture 1800         # behind the fence: the lesson (story 11)
+press_until_story a 11 30000
+press_until_control a 20000
+save
+end

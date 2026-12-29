@@ -1,0 +1,126 @@
+#start map=win_00 story=86 party=2,1 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_NECKLACE flags=GSWF_WIN_02_SWITCH
+#end story=87 map=win_04
+#env TTYD_GOD_POWER=2
+# Segment 27 on this game's maps: the necklace back to Flurrie: win_00 east to win_01 and win_02 (the plane panel stays
+# up: the side pipe to its top, the glide east onto the ledge), win_03 through the slit to the pipe behind the bushes,
+# the back path east to her house (win_04); at her door the necklace picked from the list: she joins (87).
+wait_seq 2 3000
+press_until_control a 3000
+walk_to e_bero 3000              # win_01
+press_until_control a 3000
+on_map win_00 walk_to e_bero 3000
+press_until_control a 3000
+walk_to e_bero 3000              # win_02
+press_until_control a 3000
+on_map win_01 walk_to e_bero 3000
+press_until_control a 3000
+walk_to 90 60 900                # round the raised stage by the front
+walk_to 300 40 900
+walk_to 250 -43 900              # east of the side pipe (dokan2, 206 18 -43, its mouth facing east)
+where
+stick -127 0 90                  # in: up to its top (dokan1)
+press_until_control a 3000
+where
+walk_to 155 20 200               # down onto the raised plane panel
+where
+hold right 4                     # facing east
+wait 20
+press y                          # Plane Mode: a glide east to the ledge (y 125), a pull up every 32 frames
+wait 55
+where
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+stick -127 0 12
+wait 20
+where
+wait 60
+where
+walk_to e_bero 1200              # win_03
+press_until_control a 3000
+where
+walk_to 750 25 600               # east of the slit: west, stopping short on its middle
+walk_to 706 25 120
+where
+hold r 40                        # paper
+stick 0 127 90 r                 # through it, behind the bushes
+where
+walk_to 383 -40 900              # south of the pipe (dokan_1)
+jump_to 383 -75
+wait 20
+press a                          # down: the back path (dokan_2)
+press_until_control a 3000
+where
+walk_to 450 -450 600             # east along the back path to the pit (x 480..490)
+where
+stick 127 0 18                   # to its edge
+where
+stick 127 0 40 a                 # over it
+wait 20
+where
+walk_to 610 -450 600             # to the step up
+stick 127 0 24 a
+wait 20
+where
+walk_to 756 -450 600             # the way north (n_bero)
+hold up 40                       # into it: win_04
+press_until_map a win_04 900
+walk_to e_bero stop 600          # her door
+hold right 8
+press a                          # the list of what to give, the necklace first: she joins (87)
+# She joins, then her lesson: a breath held (X) blows the Goomba away.
+press_until_control a 20000
+hold right 4
+hold x 240
+press_until_control a 20000
+unless story >=87; hold right 4
+unless story >=87; hold x 240
+unless story >=87; press_until_control a 20000
+press_until_story a 87 20000
+press_until_control a 6000
+where
+save
+end

@@ -1,0 +1,70 @@
+#start map=mri_06 story=97 party=5,2 guest=11 items=ITEM_KEY_BOOTS_LV1,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE gsw=GSW_MRI_PUNI_MAX:8 flags=GSWF_MRI_GUIDE,GSWF_MRI_GUIDESIS,GSWF_MRI_RIVAL
+#end story=99 map=mri_08
+#env TTYD_GOD_POWER=2
+wait_seq 2 3000
+press_until_control a 3000
+where punies
+walk_to e_bero02 1800
+press_until_control a 6000
+walk_to 150 0 1200               # past the hive's front: the alarm, the Jabbies march in, Punio's speech
+press_until_control a 6000
+walk_to 330 0 600
+press_until_control a 6000
+walk_to 550 0 600                # the Punies charge
+press_until_control a 6000
+walk_to 550 0 600
+press_until_control a 6000
+where
+wait_flag GSWF_MRI_08_WIN mri_06 4000   # the fight's end: won, or lost (thrown out to mri_06)
+# The fight is random: after a loss (thrown out to mri_06) back in and again, up to three more times.
+press_until_control a 6000
+on_map mri_06 walk_to e_bero02 1800
+press_until_control a 6000
+on_map mri_08 walk_to 150 0 1200
+press_until_control a 6000
+on_map mri_08 walk_to 550 0 900
+press_until_control a 6000
+wait_flag GSWF_MRI_08_WIN mri_06 4000
+# The fight is random: after a loss (thrown out to mri_06) back in and again, up to three more times.
+press_until_control a 6000
+on_map mri_06 walk_to e_bero02 1800
+press_until_control a 6000
+on_map mri_08 walk_to 150 0 1200
+press_until_control a 6000
+on_map mri_08 walk_to 550 0 900
+press_until_control a 6000
+wait_flag GSWF_MRI_08_WIN mri_06 4000
+# The fight is random: after a loss (thrown out to mri_06) back in and again, up to three more times.
+press_until_control a 6000
+on_map mri_06 walk_to e_bero02 1800
+press_until_control a 6000
+on_map mri_08 walk_to 150 0 1200
+press_until_control a 6000
+on_map mri_08 walk_to 550 0 900
+press_until_control a 6000
+wait_flag GSWF_MRI_08_WIN mri_06 4000
+press_until_control a 6000
+walk_to e_bero 2400              # mri_09
+press_until_control a 3000
+wait 100
+walk_to 395 -5 900               # down to the floor, south of the chest
+where
+hold up 6
+press a                          # the Blue Key; Punio: to the blue cell (98)
+unless story >=98; walk_to 395 -26 90
+unless story >=98; hold up 6
+press_until_story a 98 3000
+press_until_control a 3000
+walk_to 520 0 600                # back up the east stairs
+walk_to 520 -150 600
+walk_to 520 -215 300
+where
+walk_to 20 -215 900              # west along the back walkway, the west door
+walk_to w_bero 1800              # the blue cell: Petuni; out to mri_08's east door (99)
+press_until_story a 99 20000
+wait_seq 2 3000
+press_until_control a 3000
+where
+where punies
+save
+end
