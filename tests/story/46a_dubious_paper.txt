@@ -1,0 +1,37 @@
+#start map=tou_10 story=142 party=4,2,1,5 level=9 hp=20 fp=15 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_10_BLOCK_LV2,GSWF_TOU_MATCH_WIN_R10,GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=143 map=tou_10
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none
+# The Dubious Paper: up the bench, the box and the shelf, then on Yoshi across to the tall locker.
+wait_seq 2 3000
+press_until_control a 3000
+swap_to 4                        # Yoshi
+wait 30
+walk_to -338 140 600             # south of the bench
+stick 0 127 14 a
+wait 30
+stick 0 127 14 a
+wait 30
+stick 0 127 14 a
+wait 30
+stick 0 127 14 a
+wait 30
+wait 120
+press x                          # ride him
+wait 60
+wait 60
+stick 127 0 6
+wait 30
+stick -127 0 22
+stick -127 0 66 a                # A from the shelf: the flutter jump, west to the tall locker
+wait 30
+stick 0 -127 20                  # south along it to the Dubious Paper
+stick 0 -127 20
+stick 0 -127 10
+press_until_control a 3000       # Mario reads it and is walked down
+walk_to -330 100 300
+walk_to -250 100 300             # past the broken block's gap: Jolene takes the paper
+press_until_story a 143 3000
+press_until_control a 3000
+where
+save
+end

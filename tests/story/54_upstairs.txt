@@ -1,0 +1,147 @@
+#start map=jin_00 story=197 party=5,1,2,4 level=10 hp=25 fp=20 coins=100 maxsp=400 stars=15 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_BOLT,ITEM_SUPER_SHROOM,ITEM_HONEY_SYRUP flags=@rogueport_open,@ch2_sewers_cleared
+#end story=199 map=jin_00
+#env TTYD_GOD_POWER=2
+# Full run, segment 54: the steeple's upper floor. jin_03's endless staircase shows one of three flights (LSW 1:
+# 0 the middle one, whose door w_bero2 drops Mario into the hall; 1 the front one to w_bero3, the south balcony;
+# else the back one to w_bero1, the north balcony), moved by red switches: jin_02's (485 30 -10) adds 1 unless it
+# is 1, jin_01's (485 30 10) takes 1 off while it is 1 or less (jin_01.c evt_kaidan_oku, jin_02.c evt_kaidan_temae).
+# The flights' 25-high steps need a jump each. jin_00's balconies have holes (south x 385..412, north x -350..-310:
+# running jumps) and the Steeple Key lies on a ledge past an 88-wide gap (x -502..-414): Koops's shell fetches it
+# (198). Then jin_01's switch twice (1 -> 0 -> -1), the back flight, the north balcony to the lock (199).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 470 235 900              # jin_00's south door (s_bero): jin_02
+walk_to 470 245 60
+stick 0 -127 3
+wait 10
+press a
+press_until_map a jin_02 1200
+press_until_control a 20000
+walk_to 920 -35 900              # jin_02's red switch (485 30 -10), hammered from the west: LSW 1 = 1
+stick 127 0 3
+wait 10
+press b
+wait 30
+press_until_control a 20000
+walk_to 780 -55 900              # its north door (n_bero_2): jin_03
+walk_to 780 -65 60
+stick 0 127 3
+wait 10
+press a
+press_until_map a jin_03 1200
+press_until_control a 20000
+walk_to -56 405 900               # the front flight (z 110..180), up west, a jump a step
+walk_to -66 405 60
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+walk_to -306 405 900             # w_bero3: jin_00's south balcony (e_bero_3)
+stick -127 0 10
+wait 10
+press a
+press_until_map a jin_00 1200
+press_until_control a 20000
+swap_to 2                        # Koops
+wait 60
+walk_to 960 190 900              # the hole at x 385..412: a running jump
+stick -127 0 4
+stick -127 0 30 a
+walk_to 235 190 900
+walk_to 140 190 900              # the balcony's west end; the key lies at -20 200 190
+stick -127 0 2                   # facing west (a longer push walks off the edge)
+wait 10
+press x                          # the shell fetches the Steeple Key (-555 200 190) (198)
+wait 120
+press_until_story a 198 30000
+wait 30
+press_until_control a 20000
+walk_to 905 190 900              # back east over the hole
+press_until_control a 20000      # (a Boo on the way, and what it leaves)
+walk_to 905 190 900
+press_until_control a 20000
+walk_to 905 190 900
+stick 127 0 4
+stick 127 0 30 a
+walk_to 1125 185 900              # e_bero_3: jin_03
+stick 127 0 3
+wait 10
+press a
+press_until_map a jin_03 1200
+press_until_control a 20000
+walk_to -56 405 900               # down, north door (n_bero): jin_01
+walk_to 0 -30 900                # off the stair's step, up to the north door
+stick 0 127 40
+wait 10
+press a
+press_until_map a jin_01 1200
+press_until_control a 20000
+walk_to 915 25 900               # jin_01's red switch twice: LSW 1 = 0, then -1
+stick 127 0 10
+wait 20
+press b
+wait 60
+press_until_control a 20000
+wait 90
+press b
+wait 60
+press_until_control a 20000
+walk_to 780 40 900               # its south door (s_bero_2): jin_03
+stick 0 -127 40
+wait 10
+press a
+press_until_map a jin_03 1200
+press_until_control a 20000
+walk_to -56 105 900              # the back flight (z -190..-120)
+walk_to -66 105 60
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+walk_to -306 105 900            # w_bero1: the north balcony (e_bero_1)
+stick -127 0 10
+wait 10
+press a
+press_until_map a jin_00 1200
+press_until_control a 20000
+walk_to 835 -185 900             # west along it (a Boo fight on the way)
+walk_to 535 -185 900
+walk_to 245 -185 900            # the hole at x -350..-310: a running jump
+stick -127 0 4
+stick -127 0 30 a
+walk_to 100 -225 900            # the lock (-435 210 -245), facing north (199)
+walk_to 100 -232 60
+stick 0 127 3
+wait 10
+press a
+wait 60
+press_until_story a 199 30000
+press_until_control a 20000
+where
+where flag GSWF_JIN00_NORTH_DOOR_UNLOCKED
+save
+end

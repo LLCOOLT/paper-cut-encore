@@ -1,0 +1,104 @@
+#start map=jin_00,n_bero_2 story=199 party=2,1,5,4 level=10 hp=25 fp=20 coins=100 maxsp=400 stars=15 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_BOLT,ITEM_SUPER_SHROOM,ITEM_HONEY_SYRUP flags=@rogueport_open,@ch2_sewers_cleared,GSWF_JIN00_NORTH_DOOR_UNLOCKED
+#end story=202 map=gra_06
+#env TTYD_GOD_POWER=2
+# Full run, segment 55: Doopliss. North door (n_bero_2, opened in 54) to jin_04, the tower: its stairs wind up the
+# walls anticlockwise from the east (A_kai_01a..04a, 10-high steps: plain walking, the waypoints below), to 444
+# where the red jump stand (-75 445 100) throws Mario up to the attic (670); its floor (a_yuka) starts Doopliss's
+# talk and fight (200). Beaten, he takes Mario's body and name (201, Mario alone). Down again: the attic's hole above
+# the stand (-92 96) drops onto it, its second form puts him beside it (-30 445 110); round the stand's north side
+# (it relaunches), the stairs down, out south. jin_00: north balcony's hole (x -330) to the hall, west door: at 201
+# it leads to usu_00 (evt_majo3), the Shadow Sirens and the guards (202), and out to gra_06's gate.
+wait_seq 2 3000
+press_until_control a 20000
+stick 0 127 3
+wait 10
+press a
+press_until_map a jin_04 1200
+press_until_control a 20000
+walk_to 125 -43 900              # up the stairs
+walk_to 130 -133 900
+walk_to 125 -203 900
+walk_to -105 -203 900
+walk_to -120 -123 900
+walk_to -120 17 900
+walk_to -55 27 900
+walk_to 25 27 900
+walk_to 105 7 900
+walk_to 105 -63 900
+walk_to 105 -133 900
+walk_to 105 -163 900
+walk_to 85 -183 900
+walk_to -105 -183 900
+walk_to -105 -123 900
+walk_to -105 -33 900
+walk_to -100 38 900              # the second lap: along the south wall (z 35)
+walk_to -45 38 900
+walk_to 15 38 900
+walk_to 90 38 900
+walk_to 95 -33 900
+walk_to 95 -103 900
+walk_to 95 -163 900
+walk_to -85 -163 900
+walk_to -105 -93 900
+walk_to -100 -33 900
+walk_to -100 -8 900              # the third: inside the second (z -13)
+walk_to -45 -8 900
+walk_to 15 -13 900
+walk_to 95 -33 900
+walk_to 95 -103 900
+walk_to 95 -163 900
+walk_to -85 -163 900
+walk_to -105 -93 900
+walk_to -80 -33 900
+walk_to -80 -23 900              # the jump stand: the attic, Doopliss (200, 201)
+wait 120
+press_until_story a 201 30000
+wait 30
+press_until_control a 20000
+wait 30
+walk_to -35 -5 900              # the hole above the stand
+walk_to -105 -31 900
+wait 90
+press_until_control a 20000
+walk_to -40 -63 900               # north of the stand, then down
+walk_to -115 -65 900
+walk_to -105 -143 900
+walk_to -95 -163 900
+walk_to 95 -163 900
+walk_to 95 -103 900
+walk_to 95 -33 900
+walk_to 15 -13 900
+walk_to -45 -8 900
+walk_to -105 -33 900
+walk_to -105 -123 900
+walk_to -105 -183 900
+walk_to 85 -183 900
+walk_to 105 -153 900
+walk_to 105 -133 900
+walk_to 105 -63 900
+walk_to 105 7 900
+walk_to 25 27 900
+walk_to -55 27 900
+walk_to -120 17 900
+walk_to -120 -123 900
+walk_to -115 -203 900
+walk_to 125 -203 900
+walk_to 130 -133 900
+walk_to 125 -43 900
+walk_to 0 27 900
+walk_to 0 77 900
+stick 0 -127 3
+wait 10
+press a
+press_until_map a jin_00 1200
+press_until_control a 20000
+walk_to 205 -185 900            # the balcony hole: down to the hall
+wait 30
+walk_to -25 0 900
+walk_to w_bero 300               # usu_00 at 201: the witches (202)
+press_until_map a usu_00 600
+press_until_story a 202 30000
+press_until_control a 20000
+where
+save
+end

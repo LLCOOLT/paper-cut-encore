@@ -1,0 +1,128 @@
+#start map=tou_07 story=158 party=5,1,2,4 level=9 hp=20 fp=15 coins=268 maxsp=300 sp=300 stars=7 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_KAITEN_HAMMER,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_MATCH_WIN_R01,GSWF_TOU_MATCH_WIN_R02,GSWF_TOU_MATCH_WIN_R03,GSWF_TOU_MATCH_WIN_R04,GSWF_TOU_MATCH_WIN_R05,GSWF_TOU_MATCH_WIN_R06,GSWF_TOU_MATCH_WIN_R07,GSWF_TOU_10_GET_SYORUI,GSWF_TOU_MATCH_WIN_R08,GSWF_TOU_MATCH_WIN_R09,GSWF_TOU_10_BLOCK_LV2,GSWF_TOU_MATCH_WIN_R10,GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=163 map=tou_05
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none
+# -120..-70: the east wall, 80 up) is level with the top of the shelf tana_i1 (y 80, x 105..150, z -145..-65), and
+# Mario jumps 37: up the west stands (the disc: dai_6/dai_4 10-20 at x -75..-55, dai_3 25 at x -105..-80, z -150..-100;
+# dai_2 55 at x -145..-100, z -100..-70; dai_1 80 at x -150..-110, z -150..-100), then Yoshi (swap_to 4) flutters
+# east at y 80 along the back wall: dai_1 -> the ledge pCube113 (80, x -30..30, z -150..-130) -> the shelf. Off him,
+# the Super Hammer's spin at the cover (CASE_COND_HAMMER_2, evt_dakuto: 159; a plain hammer or A only rattles it);
+# behind it e_bero (x 150): the duct passage tou_13, whose first visit opens with the partner's remark (evt_first, 160);
+# crossing BB_EvtNusumi: Grubba's voice (evt_nusumi, 161). The exit cover breaks to the spin too (162). Grubba's office
+# (tou_05): from the duct's mouth (y 85) down to the floor, round the desk by its north side to its left-hand drawer
+# (BB_DrawerLOpen_Evt; Mario is taken to 113 120, A facing west): the machine's blueprints, Grubba catches Mario and
+# flees (evt_takurami, 163).
+wait_seq 2 3000
+press_until_control a 20000
+swap_to 4                        # Yoshi
+wait 30
+walk_to -65 5 900                # south of the lowest stand (10 to 20)
+stick 0 127 14 a                 # north up onto dai_6 (10, z -95..)
+wait 30
+walk_to -65 -30 60
+stick -127 0 14 a                # west up onto the next (30)
+wait 30
+walk_to -97 -30 60
+stick -90 -90 14 a               # south-west up onto the third (55)
+wait 30
+walk_to -125 0 60
+stick 0 127 14 a                 # north up onto the highest (80)
+wait 30
+walk_to -125 -50 60
+press x                          # Yoshi: ride
+wait 60
+stick 127 0 3
+stick 127 0 66 a                 # A held: the flutter jump, east onto the ledge (80, x -25..30)
+wait 30
+stick 127 0 8                    # along it in small steps, to its edge
+wait 6
+stick 127 0 14
+wait 6
+stick 60 0 8
+wait 6
+stick 127 0 14
+wait 6
+stick 127 0 66 a                 # over to the shelf by the cover
+wait 30
+press b                          # off Yoshi
+wait 60
+walk_to 128 -10 120              # before the cover (x 148, z -120..-70)
+hold right 6                     # facing it
+hold b 20                        # the Super Hammer: B held, the stick round, B let go
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 0 0 2 b
+wait 120
+press_until_story a 159 30000    # the cover off (159)
+press_until_control a 20000
+walk_to e_bero 900               # into the duct: tou_13 (its first visit opens with a scene)
+press_until_map a tou_13 6000
+press_until_story a 160 30000    # the partner's remark (evt_first)
+press_until_control a 20000
+walk_to 235 -5 900               # east past the middle of BB_EvtNusumi: Grubba's voice (evt_nusumi)
+press_until_story a 161 30000
+press_until_control a 20000
+walk_to 310 -5 900               # before the exit cover deguti (x 199)
+hold right 6
+hold b 20                        # the Super Hammer: B held, the stick round, B let go
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 0 0 2 b
+wait 120
+press_until_story a 162 30000    # the cover off (162)
+press_until_control a 20000
+walk_to w_bero_ 1500             # out: Grubba's office (tou_05)
+press_until_map a tou_05 6000
+press_until_control a 20000
+walk_to -100 -5 900              # round the desk by its north side
+walk_to 120 -5 900
+walk_to 123 120 900              # east of the left-hand drawer (the right-hand one, z 50, holds a star piece)
+hold left 6                      # facing it (west)
+press a                          # the drawer: Grubba's plans (evt_takurami)
+press_until_story a 163 30000    # (163)
+press_until_control a 20000
+save
+end

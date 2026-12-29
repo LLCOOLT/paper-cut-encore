@@ -1,0 +1,120 @@
+# UNPROVEN: driven live to its end; the text as corrected then has not had a whole run yet
+#start map=usu_01,e_bero story=203 party=0 level=10 hp=25 fp=20 coins=100 maxsp=400 stars=15 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_BOLT,ITEM_SUPER_SHROOM,ITEM_HONEY_SYRUP flags=@rogueport_open,@ch2_sewers_cleared
+#end story=206 map=usu_00
+#env TTYD_GOD_POWER=2
+# Full run, segment 57: Vivian. Thrown back to Twilight Town (203); west to usu_00: Vivian crying by the bushes (204).
+# A in front of the bush A_kusa_07 (-260 15 325, facing north) knocks the Superbombomb out (usu_00_touch_ichikorori_
+# ball): it bounces north and stops (-277 0 240); walked into, it's Mario's (205). Vivian talked to: the key-item
+# list (the Superbombomb, A), she joins (206).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to w_bero 2000              # usu_00: Vivian (204)
+press_until_map a usu_00 6000
+press_until_story a 204 30000
+press_until_control a 20000
+walk_to 310 10 1800              # past the villagers (who may stop him for a word)
+press_until_control a 6000
+walk_to 310 10 1800
+press_until_control a 6000
+walk_to 60 60 1800
+press_until_control a 6000
+walk_to -60 120 1800
+walk_to -50 240 900
+# The bush (Mobj_BushC1_7, -10 195), from the south, facing it: the hammer shakes the Superbombomb out of it.
+walk_to -3 225 900
+hold up 8
+press b
+wait 90
+press_until_control a 6000
+walk_to item イチコロバクダン（草） 600
+wait 60
+press_until_control a 6000
+unless story >=205; walk_to -3 225 900
+unless story >=205; hold up 8
+unless story >=205; press b
+unless story >=205; wait 90
+unless story >=205; press_until_control a 6000
+unless story >=205; walk_to item イチコロバクダン（草） 600
+unless story >=205; wait 60
+unless story >=205; press_until_control a 6000
+unless story >=205; walk_to -3 225 900
+unless story >=205; hold up 8
+unless story >=205; press b
+unless story >=205; wait 90
+unless story >=205; press_until_control a 6000
+unless story >=205; walk_to item イチコロバクダン（草） 600
+unless story >=205; wait 60
+unless story >=205; press_until_control a 6000
+press_until_story a 205 3000
+press_until_control a 20000
+talk ビビアン 900                    # Vivian: the Superbombomb shown
+wait 3000                        # she puts it right, and asks to come along; the messages are read by themselves
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+unless story >=206; press a      # the item list; then her lesson: X hides Mario, X again shows him
+wait 60
+unless story >=206; press x
+wait 500
+press_until_story a 206 30000
+press_until_control a 20000
+where
+save
+end

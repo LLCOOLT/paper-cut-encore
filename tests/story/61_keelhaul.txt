@@ -1,0 +1,18 @@
+#start map=muj_00 story=232 party=1,2,5,4,6 level=13 hp=30 fp=25
+#end story=233 map=muj_03
+#env TTYD_GOD_POWER=4
+# Segment 61 on this game's maps: the beach, the Pa-Patch camp (the quarrel, 233), the jungle to muj_03.
+wait_seq 2 3000
+wait 30
+press_until_control a 3000
+walk_to e_bero 2400
+press_until_control a 6000
+walk_to BB_nakamaware 900
+press_until_story a 233 20000
+press_until_control a 20000
+walk_to e_bero1 2400
+press_until_control a 6000
+walk_to e_bero 2400
+press_until_control a 6000
+save
+end

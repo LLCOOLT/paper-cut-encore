@@ -1,0 +1,114 @@
+# UNPROVEN: passed whole in one long game from 54's save, but not yet on its own from the save before it
+#start map=jin_00 story=210 party=6,1,2,5,4 level=12 hp=30 fp=25 maxsp=400 sp=400 stars=15 items=ITEM_SUPER_BOOTS,ITEM_SUPER_HAMMER,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_SUPER_SHROOM,ITEM_SUPER_SHROOM,ITEM_HONEY_SYRUP flags=GSWF_JIN_00_1000TERESA_END,GSWF_JIN_00_DAIMU_LOCK,@rogueport_open,@ch2_sewers_cleared,GSWF_TIK04_SWITCH_PRESSED
+#end story=216 map=kpa_03
+#env TTYD_GOD_POWER=2 TTYD_AUTO_BATTLE_ITEMS=1 TTYD_AUTO_CHOICE=peach_aji_175_sel:1,peach_aji_179_sel:0,peach_aji_183_sel:2,peach_aji_185_sel:1,peach_aji_187_sel:2
+# CHECK: only for a start of its own: left out of #start, by the GameCube's names: GSWF_TIK04_SWITCH_PRESSED (GSWF_TIK_04_SWITCH or GSWF_TIK_04_PLANE or GSWF_TIK_04_KEY?), 2 given by number or group
+# Full run, segment 59d: Doopliss again and the Ruby Star, then the interludes up to Bowser's sea stage. jin_00's
+# north door to jin_01, its red switch once (LSW 1 -1: jin_03's back flight), jin_03 up the back flight to the north
+# balcony (jin_00), west over its hole to n_bero_2: jin_04, 55's stairs to the jump stand: the attic, Doopliss's
+# second fight (211), his true form gone, the Ruby Star (212, 213). Then no presses (an A would answer TEC's quiz
+# before the auto-choice): the Shadow Sirens find Doopliss (usu_00, 214), Peach's quiz (aji_10/aji_17, 215: the
+# answers by TTYD_AUTO_CHOICE), Bowser at Keelhaul Key (muj_20, 216) and his blimp's crash: the sea stage (kpa_03).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 470 -225 900             # the north door
+stick 0 127 10
+wait 10
+press a
+press_until_map a jin_01 6000
+press_until_control a 20000
+where
+walk_to 920 25 900               # jin_01's red switch once (in a full run the stairs are at the back already, 54: it does nothing)
+stick 127 0 3
+wait 10
+press b
+wait 30
+press_until_control a 20000
+walk_to 780 40 900               # its south door (s_bero_2): jin_03
+stick 0 -127 40
+wait 10
+press a
+press_until_map a jin_03 1200
+press_until_control a 20000
+walk_to -56 105 900              # the back flight (z -190..-120)
+walk_to -66 105 60
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+stick -127 0 4 a
+stick -127 0 18
+walk_to -306 105 900            # w_bero1: the north balcony (e_bero_1)
+stick -127 0 10
+wait 10
+press a
+press_until_map a jin_00 1200
+press_until_control a 20000
+walk_to 835 -185 900             # west along it (a Boo fight on the way)
+walk_to 535 -185 900
+walk_to 245 -185 900            # the hole at x -350..-310: a running jump
+stick -127 0 4
+stick -127 0 30 a
+walk_to 100 -225 900             # n_bero_2 (opened in 54)
+talk Mobj_DoorTempleB_C2_2 900
+press_until_map a jin_04 1200
+press_until_control a 20000
+walk_to 125 -43 900              # up the stairs
+walk_to 130 -133 900
+walk_to 125 -203 900
+walk_to -105 -203 900
+walk_to -120 -123 900
+walk_to -120 17 900
+walk_to -55 27 900
+walk_to 25 27 900
+walk_to 105 7 900
+walk_to 105 -63 900
+walk_to 105 -133 900
+walk_to 105 -163 900
+walk_to 85 -183 900
+walk_to -105 -183 900
+walk_to -105 -123 900
+walk_to -105 -33 900
+walk_to -100 38 900              # the second lap: along the south wall (z 35)
+walk_to -45 38 900
+walk_to 15 38 900
+walk_to 90 38 900
+walk_to 95 -33 900
+walk_to 95 -103 900
+walk_to 95 -163 900
+walk_to -85 -163 900
+walk_to -105 -93 900
+walk_to -100 -33 900
+walk_to -100 -8 900              # the third: inside the second (z -13)
+walk_to -45 -8 900
+walk_to 15 -13 900
+walk_to 95 -33 900
+walk_to 95 -103 900
+walk_to 95 -163 900
+walk_to -85 -163 900
+walk_to -105 -93 900
+walk_to -80 -33 900
+walk_to -80 -23 900              # the jump stand: the attic, Doopliss again (211)
+wait 120
+where
+press_until_story a 211 30000
+where
+press_until_story a 213 30000
+where
+wait_map kpa_03 50000            # (no presses: the Sirens, Peach's quiz, Bowser at Keelhaul Key, 214-216)
+where
+wait 300
+press_until_control a 20000      # Bowser's stage intro (A: a jump at most)
+where
+save
+end

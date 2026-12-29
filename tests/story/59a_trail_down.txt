@@ -1,0 +1,82 @@
+# UNPROVEN: passed whole in one long game from 54's save, but not yet on its own from the save before it
+#start map=jin_08 story=209 party=6,1,2,5,4 level=10 hp=25 fp=20 coins=100 maxsp=400 stars=15 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_BOLT,ITEM_SUPER_SHROOM,ITEM_HONEY_SYRUP flags=@rogueport_open,@ch2_sewers_cleared
+#end story=209 map=usu_01
+#env TTYD_GOD_POWER=2 TTYD_AUTO_BATTLE_ITEMS=1
+# Full run, segment 59a: out of the steeple with The Letter P. This game has a short cut that the GameCube's has not:
+# jin_07's big yellow block hides a green pipe to the Twilight Town house (usu_01, house B). jin_08: the second chest
+# holds a Steeple Key; out by the door (e_bero_1) to jin_07's west end, the block (-720) broken with the spin hammer, the
+# lock of the middle door (-546) opened with the key for the way back (59c), then down the pipe and out of the house.
+wait_seq 2 3000
+press_until_control a 20000
+walk_to -200 125 900             # round to the chest's front, the south
+walk_to -266 155 600
+stick 0 127 6
+wait 10
+press a
+wait 60
+press_until_control a 20000
+walk_to 15 70 900                # the door, from inside
+stick 127 0 40
+wait 10
+press a
+press_until_map a jin_07 6000
+press_until_control a 20000
+walk_to -790 0 900               # before the big block, from the west: the spin hammer, five turns
+stick 0 127 3 b
+stick 90 90 3 b
+stick 127 0 3 b
+stick 90 -90 3 b
+stick 0 -127 3 b
+stick -90 -90 3 b
+stick -127 0 3 b
+stick -90 90 3 b
+stick 0 127 3 b
+stick 90 90 3 b
+stick 127 0 3 b
+stick 90 -90 3 b
+stick 0 -127 3 b
+stick -90 -90 3 b
+stick -127 0 3 b
+stick -90 90 3 b
+stick 0 127 3 b
+stick 90 90 3 b
+stick 127 0 3 b
+stick 90 -90 3 b
+stick 0 -127 3 b
+stick -90 -90 3 b
+stick -127 0 3 b
+stick -90 90 3 b
+stick 0 127 3 b
+stick 90 90 3 b
+stick 127 0 3 b
+stick 90 -90 3 b
+stick 0 -127 3 b
+stick -90 -90 3 b
+stick -127 0 3 b
+stick -90 90 3 b
+stick 0 127 3 b
+stick 90 90 3 b
+stick 127 0 3 b
+stick 90 -90 3 b
+stick 0 -127 3 b
+stick -90 -90 3 b
+stick -127 0 3 b
+stick -90 90 3 b
+wait 120
+press_until_control a 20000
+walk_to -575 0 900               # the lock, from the west: the key from the list
+talk mobj_lock00 600
+wait 60
+press_until_control a 20000
+wait_flag GSWF_JIN_07_DAIMU_LOCK none 60
+enter dokan 1200                 # the pipe the block stood on: Twilight Town
+press_until_map a usu_01 6000
+press_until_control a 20000
+walk_to 690 -190 900             # out of the house
+wait 60
+walk_to 690 -190 900
+wait 60
+walk_to 660 -110 900
+where
+save
+end

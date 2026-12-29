@@ -1,0 +1,128 @@
+#start map=tou_10 story=137 party=2,1,5 level=9 hp=20 fp=15 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=137 map=tou_10
+#env TTYD_GOD=0 TTYD_GLITZ_RULE=none TTYD_AUTO_BATTLE_ITEMS=-1 TTYD_AUTO_BATTLE_ASSIST=0
+#env_hands TTYD_HANDS_HEAL=0 TTYD_HANDS_GUARD=0
+# Segment 44 on this game's maps: the first match against the Iron Clefts is lost, and after it the egg hatches.
+wait_seq 2 3000
+press_until_control a 3000
+talk Mobj_GBAG                   # the match terminal (-71 -64)
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought
+press_until_seq a 2 90000        # the match lost
+wait 2400                        # back in the locker room: the egg hatches, Yoshi talks and is named
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press x                          # his lesson: ride him, run, and float
+wait 60
+stick 127 0 60
+stick -127 0 60
+wait 30
+hold a 40
+wait 60
+press a
+wait 90
+press_until_control a 6000
+where
+save
+end

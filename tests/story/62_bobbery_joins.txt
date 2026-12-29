@@ -1,0 +1,110 @@
+#start map=muj_04,w_bero story=233 party=1,2,5,4,6 level=13 hp=30 fp=25 coins=150 maxsp=500 sp=500 stars=31 items=ITEM_SUPER_BOOTS,ITEM_SUPER_HAMMER,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE flags=@rogueport_open,@ch2_sewers_cleared
+#end story=237 map=muj_01
+#env TTYD_GOD_POWER=4
+# Segment 62 on this game's maps: the bridge (muj_04: Bobbery, the Embers, carried back, 234), the skull rock (muj_05:
+# the Embers, then the hammer on the palm Bobbery hangs in, 235), a coconut from the palm on the far rock (Yoshi's
+# flutters over the gorge's stones, the pipe dokan_1), back west to Flavio at the camp (236) and the trade (237).
+wait_seq 2 3000
+wait 30
+press_until_control a 12000      # Bobbery on the bridge, the Embers, carried back to muj_03's top (234)
+# From 61a's save Mario stands on muj_04 without having come through its west end, and the bridge's scene waits for
+# that: back out and in again.
+if map muj_04; walk_to w_bero 900
+press_until_control a 3000
+walk_to e_bero 1500              # muj_04
+press_until_control a 12000
+walk_to e_bero 1500              # muj_05, the skull rock
+press_until_control a 3000
+if map muj_04; walk_to e_bero 1500      # (from the save: one map further back)
+press_until_control a 12000
+walk_to npc エルモス１ 900       # the Embers by the palm (battle)
+walk_to npc エルモス２ 900
+walk_to npc エルモス１ 900
+press_until_control a 12000
+walk_to 400 0 600                # west of the palm
+hold right 4
+wait 10
+press b                          # the hammer on its trunk: Bobbery falls out (235)
+press_until_story b 235 600
+press_until_control a 6000
+walk_to w_bero 900               # muj_04
+press_until_control a 3000
+walk_to 60 0 900                 # back west across the bridge
+walk_to 10 145 300
+walk_to 210 160 300              # down the steps into the gorge
+swap_to 4                        # Yoshi
+wait 40
+walk_to 165 137 200
+press x                          # on his back
+wait 40
+stick 127 0 20
+stick 127 0 70 a                 # flutter to the first stone
+wait 30
+stick -127 0 4
+wait 10
+stick 127 0 34                   # to its east edge
+stick 127 0 70 a                 # flutter to the pipe's rock
+wait 40
+press x                          # off Yoshi
+wait 30
+walk_to 533 151 200              # onto the pipe
+wait 20
+press a                          # down: the far rock with the palm
+wait 60
+press_until_control a 600
+walk_to 500 -489 200             # against the palm (the rock is a thin strip at z -490)
+stick 127 0 12
+wait 10
+hold right 4
+press b                          # the hammer on the palm: a coconut falls
+wait 40
+press_until_control a 600
+walk_to 510 -489 100             # picked up
+press_until_control a 600
+walk_to 455 -490 200
+wait 10
+jump_to 425 -490 200             # onto the pipe
+wait 10
+press a
+wait 120
+press_until_control a 600
+walk_to 505 140 200
+press x                          # on Yoshi again
+wait 40
+walk_to 465 141 200
+stick -127 0 30
+stick -127 0 70 a                # west over the stones
+wait 30
+stick -127 0 14
+stick -127 0 70 a
+wait 30
+press x
+wait 30
+walk_to 190 150 100              # the steps up the west cliff
+walk_to 130 148 200
+stick -127 0 3
+stick -127 0 20 a
+stick -127 0 3
+stick -127 0 20 a
+stick -127 0 3
+stick -127 0 20 a
+stick -127 0 3
+stick -127 0 20 a
+stick 0 127 10 a
+wait 20
+jump_to 40 90 200                # the cliff's top, and on to muj_03
+if map muj_04; walk_to w_bero 1200      # (the jump may already have led to muj_03)
+press_until_control a 3000
+if map muj_03; walk_to w_bero 2400      # down through muj_03 to muj_02
+press_until_control a 6000
+if map muj_02; walk_to w_bero 3600      # muj_01, the camp
+press_until_control a 6000
+walk_to npc マルコ 900
+press_until_story a 236 20000     # Flavio: a trade (236)
+press_until_control a 6000
+walk_to npc マルコ 900
+press a
+press_until_story a 237 20000     # the coconut for the Chuckola Cola (237)
+press_until_control a 6000
+save
+end

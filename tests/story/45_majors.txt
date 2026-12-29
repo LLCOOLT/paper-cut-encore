@@ -1,0 +1,22 @@
+#start map=tou_10 story=137 party=4,2,1,5 level=9 hp=20 fp=15 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=138 map=tou_08
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none TTYD_AUTO_BATTLE_ITEMS=1
+# Segment 45 on this game's maps: the Iron Clefts' rematch with Yoshi, up to the major league.
+wait_seq 2 3000
+press_until_control a 3000
+give ITEM_USE_HONEY_SYRUP        # a player's shopping in Glitzville before the rematch
+give ITEM_USE_HONEY_SYRUP
+give ITEM_USE_HONEY_SYRUP
+talk Mobj_GBAG                   # the match terminal (-71 -64)
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought       # the corridor, the ring, the fight
+press_until_seq a 2 20000
+press_until_story a 138 20000    # the promotion: Jolene, Grubba's office
+press_until_control a 9000
+where
+save
+end

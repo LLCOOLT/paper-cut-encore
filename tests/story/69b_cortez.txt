@@ -1,0 +1,37 @@
+# UNPROVEN
+#start map=dou_11,e_bero story=250 party=4,3,1,2,5,6 level=13 hp=30 fp=25 coins=150 maxsp=500 sp=500 stars=31 items=ITEM_SUPER_BOOTS,ITEM_SUPER_HAMMER,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_BOAT_CURSE guest=10
+#end story=254 map=muj_10
+#env TTYD_GOD_POWER=4
+# Full run, segment 69b: Cortez (253) and kicked off his ship (254). dou_11's east platform (mod_01, where the
+# sailors' thanks leave Mario, 250) out by e_bero (850, y 50): muj_10, the hidden dock, on the gangway plank
+# A_hasi_ita (y 25, x -340..-12): past x -250 on it the bespectacled sailor (251). North up the ship's ramp at
+# x -160 (z -60, 43..53) onto the deck (44), the cabin door A_b_bero03 (x -64, z -289..-232; walked into eastwards):
+# muj_11, the corridor: Cortez's warning on entering (252); east through e_bero (175): muj_12, his lair: he appears,
+# the battle (info 4); after it, back to muj_10 (253) and thrown off the ship onto the dock (oidasare, 254).
+wait_seq 2 3000
+press_until_control a 20000
+where
+walk_to 360 -10 900              # mod_01, east of where the sailors stand
+walk_to e_bero 900               # muj_10, the hidden dock
+wait_map muj_10 3000
+press_until_control a 20000
+walk_to 250 -10 900              # onto the gangway plank: the bespectacled sailor (251)
+press_until_story a 251 30000
+press_until_control a 20000
+walk_to 290 -45 900              # the foot of the ship's ramp
+walk_to 290 -115 900             # up it, onto the deck
+walk_to 330 -260 900
+walk_to 360 -260 900
+walk_to custom_bero 900          # the cabin door: muj_11 (252 on entering)
+wait_map muj_11 3000
+press_until_story a 252 30000
+press_until_control a 20000
+walk_to e_bero 900               # muj_12: Cortez, his battle, then muj_10 (253)
+press_until_map a muj_12 6000
+press_until_story a 253 30000
+press_until_map a muj_10 6000
+press_until_story a 254 30000    # thrown off his ship (254)
+press_until_control a 20000
+where
+save
+end

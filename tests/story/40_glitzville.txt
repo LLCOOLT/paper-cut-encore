@@ -1,0 +1,58 @@
+#start map=gor_04,s_bero story=125 party=1,2,5 level=9 hp=20 fp=15 coins=150 maxsp=300 sp=300 stars=7 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_AIRSHIP_TICKET,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR
+#end story=134 map=tou_10
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none
+# Segment 40 on this game's maps: the blimp from Rogueport, Glitzville, Rawk Hawk's bout, Grubba's contract,
+# the first match, the minor leaguers.
+wait_seq 2 3000
+press_until_control a 6000
+walk_to 130 0 900                # short of the blimp attendant (192 0 -5), the barrier at x 336
+talk 飛行船係員                   # the attendant takes the ticket
+press_until_control a 6000
+walk_to 330 40 600               # past the barrier, south of the pipe (330 -15)
+jump_to 330 -15                  # onto it
+wait 30
+press a                          # down it (a pipe to stand on takes A): up at the blimp's side
+press_until_control a 3000
+walk_to BB_Airship stop 900      # the gondola's door
+where
+press a
+press_until_story a 127 20000
+press_until_control a 6000
+walk_to a_door_mon 1800          # the Glitz Pit's front door
+press a
+press_until_map a tou_02 900
+press_until_control a 3000
+walk_to n_bero_1 900             # the ring: Rawk Hawk's bout, Grubba, the Champ's Belt
+press a
+press_until_story a 128 20000     # back in the lobby: how to get the Crystal Star (128)
+press_until_control a 3000
+where
+walk_to ガードマン１ 900            # the guard of the corridor: he steps aside (129)
+press_until_story a 129 3000
+press_until_control a 3000
+walk_to n_bero_3 stop 900        # the corridor door
+press a
+press_until_map a tou_04 900
+press_until_control a 3000
+walk_to -1070 -500 1200          # north along the west corridor
+talk ガードマン４                  # the guard at Grubba's door: he lets Mario in
+press_until_control a 3000
+walk_to s_bero_5 stop 600        # Grubba's office door
+press a
+press_until_map a tou_05 900
+press_until_story a 131 20000    # Grubba's welcome, his tour of the champion's room, the contract (131)
+press_until_map a tou_10 9000    # Jolene leads Mario to the minor-league locker room
+press_until_control a 6000
+talk Mobj_GBAG                   # the match terminal (-71 -64)
+press_until_control a 6000       # Grubba books the Goomba Bros, Jolene's battle basics
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+where npcs
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン                    # the guard come to fetch Mario
+press_until_story a 133 20000     # the corridor, the ring: the first match
+press_until_story a 134 20000    # won: Grubba, Jolene's pay, the minor leaguers
+press_until_control a 6000
+where
+save
+end

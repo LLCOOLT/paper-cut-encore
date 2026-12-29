@@ -1,0 +1,139 @@
+#start map=dou_03,e_bero_3 story=247 party=3,1,2,5,4,6 level=13 hp=30 fp=25 coins=150 maxsp=500 sp=500 stars=31 items=ITEM_SUPER_BOOTS,ITEM_SUPER_HAMMER,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_BOAT_CURSE guest=10
+#end story=248 map=dou_03
+#env TTYD_GOD_POWER=4
+# Segment 68 on this game's maps, as driven live: the Gate Handle and the floodgate (248). dou_03's top walkway to
+# the boat panel, the boat over the upper pool's edge, dou_12's water west to dou_02; on the panel there out of the
+# boat, a jump west from the ship's deck to the island and on to the low walkway, north, across the spike floor on
+# Yoshi while the spikes are down, dou_12's walkway back to dou_03, over the barrel as in 66, the crank by the handle.
+wait_seq 2 3000
+press_until_control a 20000
+swap_to 4                        # Yoshi
+wait 40
+walk_to 750 -370 900             # west along the top walkway
+walk_to 680 -445 900
+walk_to 600 -445 900
+walk_to 600 -340 900             # onto the boat panel
+wait 20
+press y                          # Boat Mode
+wait 150
+walk_to 279 -200 900
+walk_to 340 -200 900             # east of the lip
+walk_to 340 -60 900              # over the edge: down to the lower water
+wait 60
+walk_to 279 40 900
+walk_to 279 200 900
+walk_to 0 200 900
+walk_to w_bero_1 900             # dou_12
+wait 30
+press_until_control a 3000       # (a foe's battle on the way, and the item it leaves)
+on_map dou_03 walk_to w_bero_1 900
+on_map dou_03 press_until_control a 3000
+on_map dou_03 walk_to w_bero_1 900
+wait_map dou_12 6000
+wait 60
+walk_to 400 200 900
+walk_to w_bero_1 900             # dou_02
+wait 30
+press_until_control a 3000       # (a foe's battle on the way, and the item it leaves)
+on_map dou_12 walk_to w_bero_1 900
+on_map dou_12 press_until_control a 3000
+on_map dou_12 walk_to w_bero_1 900
+wait_map dou_02 6000
+wait 160
+walk_to 950 100 600              # short of the dock
+stick -127 0 3
+wait 20
+press y                          # docked: off the boat onto the panel
+wait 150
+press_until_control a 3000
+swap_to 4
+wait 40
+walk_to 802 115 300              # the east island's west end
+press x                          # on Yoshi
+wait 40
+stick -127 0 2
+stick -127 0 8 a
+stick -127 0 8 a
+stick -127 0 8 a
+stick -127 0 8 a
+stick -127 0 8 a
+stick -127 0 8 a
+stick -127 0 8 a
+wait 40                          # fluttered onto the sunken ship's deck
+press x                          # off
+wait 30
+walk_to item handle 900          # the Gate Handle, on the deck
+walk_to 640 126 300
+jump_to 611 126 200
+wait 30
+press_until_control a 20000
+swap_to 3
+wait 60
+walk_to 640 122 200
+jump_to 605 122 200              # onto the deck's raised west end
+wait 30
+jump_to 515 122 200              # and off it onto the island (an item there)
+wait 100
+press_until_control a 20000
+walk_to 505 100 100
+run_jump 500                     # onto the low walkway
+wait 100
+press_until_control a 20000
+walk_to 385 100 200
+press_until_control a 20000      # (Embers, and what they leave)
+walk_to 385 100 200
+walk_to 385 -40 300
+press_until_control a 20000
+walk_to 385 -40 300
+walk_to 395 -100 300             # up onto the north walkway
+walk_to 615 -100 600
+swap_to 4
+wait 40
+walk_to 650 -95 300              # before the spike floor
+press x                          # on Yoshi
+wait 30
+wait_hit Mobj_TrapNeedleCaveA y >= 69
+wait_hit Mobj_TrapNeedleCaveA y <= 22.5        # the spikes just down: across in one run
+stick 127 0 170
+stick 127 0 60
+wait 30
+on_map dou_02 stick 127 0 60     # into dou_12
+wait_map dou_12 6000
+wait 30
+press x
+wait 40
+press_until_control a 20000
+wait 60
+walk_to 400 5 900
+walk_to 870 5 1200
+walk_to e_bero_2 900             # dou_03's west walkway
+press_until_map a dou_03 6000
+press_until_control a 20000
+wait 90
+swap_to 3
+wait 60
+walk_to 250 100 600              # as in 66: up onto the walkway and over the barrel
+jump_to 340 110 200
+wait 20
+jump_to 400 130 200
+wait 20
+walk_to 480 236 300
+jump_to 555 238 200
+wait 6
+jump_to 625 235 200
+wait 20
+walk_to 645 215 300
+jump_to 645 150 200
+wait 20
+walk_to 644 100 300              # before the crank, facing north
+stick 0 127 8
+wait 10
+press a
+wait 60
+press a                          # the Gate Handle from the list: the floodgate rises (248)
+wait 200
+press_until_control a 20000
+wait 60
+press_until_control a 20000
+save
+end

@@ -1,0 +1,88 @@
+# UNPROVEN
+# Played live from start to end; its full run was still waiting for a game place.
+#start map=aji_16 story=165 party=0 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR
+#end story=172 map=tou_01
+#env TTYD_GOD_POWER=2
+# Segment 49b on this game's maps: Peach's third interlude, Bowser among the Punies, and back in Glitzville.
+# aji_16 (165) out to the hall (aji_01, floor y -3000): BB_door opens TEC's door; TEC (aji_17) asks for the look at
+# Grodus's plans and sends her back into the hall (peach_evt_stg3, 166). West over BB_evt_peach_stg3_1 the elevator
+# opens; BB_evt_peach_stg3_ele rides it up (peach_evt_ele_2). The changing room (aji_09, door n_bero_4): locker 3
+# opened, the uniform in it by A from the front (BB_evt_fuku_peach); in booth 1 she changes by herself and waits for
+# one A to come out (player_evt_wait_push_a; one A more goes back in), 167. Grodus's room (aji_10, e_bero3): the talk
+# runs from the door on (peach_evt_stg3_mission, 168) and ends in the changing room; the same booth again, then the
+# room's door: TEC (aji_17, 169). Bowser in the Great Tree (mri_01, 170): A at the bush Mobj_BushB3_2_Access
+# (evt_ueki_08): the Puni Elder (171). The lobby (tou_02) and the plaza (tou_01, evt_koopa_after, 172) by themselves.
+wait_seq 2 3000
+press_until_control a 20000
+walk_to e_bero 900               # the hall (aji_01)
+press_until_map a aji_01 6000
+press_until_control a 20000
+walk_to BB_door stop 900         # east: TEC's door opens
+wait 60
+press_until_control a 20000
+walk_to e_bero_5 900             # TEC's request, then the hall again (166)
+press_until_map a aji_17 6000
+press_until_map a aji_01 40000
+press_until_story a 166 30000
+press_until_control a 20000
+walk_to BB_evt_peach_stg3_1 stop 900   # west: the elevator opens
+press_until_control a 20000
+wait 90                          # (it opens)
+walk_to 1490 -30 600             # before its door
+stick 0 127 40                   # north into it (BB_evt_peach_stg3_ele): the ride up, soldiers in the hall
+press_until_control a 30000
+where
+unless mario y>-3900; walk_to 1490 -30 600
+unless mario y>-3900; wait 60
+unless mario y>-3900; stick 0 127 40
+unless mario y>-3900; press_until_control a 30000
+unless mario y>-3900; walk_to BB_evt_peach_stg3_ele stop 300
+unless mario y>-3900; wait 60
+unless mario y>-3900; press_until_control a 30000
+unless mario y>-3900; walk_to 1490 -30 600
+unless mario y>-3900; wait 60
+unless mario y>-3900; stick 0 127 40
+unless mario y>-3900; press_until_control a 30000
+unless mario y>-3900; walk_to BB_evt_peach_stg3_ele stop 300
+unless mario y>-3900; wait 60
+unless mario y>-3900; press_until_control a 30000
+where
+enter n_bero_4 1800              # the changing room (aji_09)
+press_until_map a aji_09 6000
+press_until_control a 20000
+talk Mobj_LockerB_3 900          # the locker with the uniform
+wait 90
+press_until_control a 20000
+walk_to BB_evt_fuku_peach stop 600
+hold up 8
+press a                          # the uniform
+wait 30
+press_until_control a 20000
+talk Mobj_CurtainBaseA_1 900     # booth 1: she changes and comes out in disguise (167)
+press_until_story a 167 30000
+press_until_control a 20000
+enter s_bero 900                 # the hall
+press_until_map a aji_01 6000
+press_until_control a 20000
+enter e_bero3 1800               # east, past a soldier: Grodus's room
+press_until_map a aji_10 6000
+press_until_story a 168 30000
+press_until_map a aji_09 6000
+press_until_control a 20000
+talk Mobj_CurtainBaseA_1 900     # the same booth: her dress
+wait 30
+press_until_control a 20000
+talk Mobj_DoorBaseC 900          # the door (peach_evt_door)
+press_until_map a aji_17 6000
+press_until_story a 169 30000    # TEC
+press_until_map a mri_01 9000
+press_until_story a 170 30000    # Bowser and Kammy among the Punies
+press_until_control a 20000
+talk Mobj_BushB3_2_Access 1200   # the bush where the Elder hides
+press_until_story a 171 30000
+press_until_map a tou_02 9000
+press_until_map a tou_01 30000
+press_until_story a 172 30000
+press_until_control a 20000
+save
+end

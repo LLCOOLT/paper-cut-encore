@@ -1,0 +1,178 @@
+#start map=tou_01 story=135 party=2,1,5 level=9 hp=20 fp=15 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=137 map=tou_10
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none
+# Segment 42 on this game's maps.
+wait_seq 2 3000
+press_until_control a 3000
+walk_to -330 -255 900            # among the egg's hop spots
+walk_to npc たまご 1800           # after it: caught twice, it hops onto the hot dog stand's roof (136)
+wait 30
+unless story >=136; walk_to npc たまご 1800
+unless story >=136; wait 30
+unless story >=136; walk_to npc たまご 1800
+unless story >=136; wait 30
+unless story >=136; walk_to npc たまご 1800
+unless story >=136; wait 30
+unless story >=136; walk_to npc たまご 1800
+unless story >=136; wait 30
+press_until_story a 136 3000
+press_until_control a 3000
+walk_to 650 120 1500             # south-west of the hidden tornado switch (dummy_sw, 706 10 30)
+walk_to 706 80 900
+walk_to 706 30 300               # up onto the blue block over it
+wait 30
+where
+hold a 6                         # a spin jump on it
+wait 14
+press a
+wait 60
+press_until_control a 3000       # the sign's stairs come down
+walk_to 671 -80 900
+walk_to 689 -107 300
+where
+stick -43 120 12 a
+stick 0 0 4
+wait 12
+where
+stick -43 120 12 a
+stick 0 0 4
+wait 12
+where
+stick -43 120 12 a
+stick 0 0 4
+wait 12
+where
+stick -43 120 12 a
+stick 0 0 4
+wait 12
+where
+stick -43 120 12 a
+stick 0 0 4
+wait 12
+where
+stick 0 127 12 a                 # up onto the juice bar's roof (y 160)
+stick 0 0 4
+wait 12
+where
+walk_to 610 -348 600             # south of the jump stand (610 160 -388)
+stick 0 127 8 a                  # a jump onto it
+stick 0 0 4
+wait 20                          # bounced high
+stick 0 127 30                   # north over the plane panel's stand
+stick 0 0 10
+wait 20
+where
+walk_to 616 -478 120             # the plane panel's middle
+hold left 2                      # facing west
+wait 10
+press y                          # Plane Mode
+wait 40
+where
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+hold right 20
+wait 20
+where
+wait 70                          # down onto the hot dog stand's roof
+where
+where
+walk_to -415 -515 300             # to the sleeping egg
+where
+stick 127 0 3
+wait 10
+press a                          # Mario picks it up (137)
+press_until_story a 137 3000
+press_until_control a 3000
+where
+walk_to 0 -500 1800
+walk_to a_door_mon 1800          # back into the Glitz Pit
+press a
+press_until_map a tou_02 900
+press_until_control a 3000
+walk_to n_bero_3 stop 900        # the corridor door
+press a
+press_until_map a tou_04 900
+press_until_control a 3000
+walk_to s_bero_7 stop 1200       # the minor-league locker room
+press a
+press_until_map a tou_10 900
+press_until_control a 3000
+talk Mobj_GBAG                   # the match terminal (-71 -64)
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought       # the corridor, the ring, the fight
+press_until_seq a 2 20000
+press_until_control a 9000       # back in the locker room
+talk Mobj_GBAG                   # the match terminal (-71 -64)
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought       # the corridor, the ring, the fight
+press_until_seq a 2 20000
+press_until_control a 9000       # back in the locker room
+talk Mobj_GBAG                   # the match terminal (-71 -64)
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought       # the corridor, the ring, the fight
+press_until_seq a 2 20000
+press_until_control a 9000       # back in the locker room
+talk Mobj_GBAG                   # the match terminal (-71 -64)
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought       # the corridor, the ring, the fight
+press_until_seq a 2 20000
+press_until_control a 9000       # back in the locker room
+where
+save
+end

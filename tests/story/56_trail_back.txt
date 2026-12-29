@@ -1,0 +1,213 @@
+# UNPROVEN: driven live to its end; the text as corrected then has not had a whole run yet
+#start map=gra_06 story=202 party=0 level=10 hp=25 fp=20 coins=100 maxsp=400 stars=15 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_BOLT,ITEM_SUPER_SHROOM,ITEM_HONEY_SYRUP flags=@rogueport_open,@ch2_sewers_cleared
+#end story=203 map=usu_01
+#env TTYD_GOD_POWER=2
+# Full run, segment 56: Mario alone (Doopliss has his body and partners) back down the Twilight Trail, east to west.
+# gra_06: the gate from inside (A facing south), out by sw_bero. gra_05: the front rock (A_m_iwa, x 64..182) is
+# passed under: into the hole east of it (A_ana_2, 250 -21), out of A_ana_1 (0 -20); west at z 45 round the broken
+# floor (ana_1, -250 0: it drops to the back lane). gra_04: the back lane's tube hole (w_bero_2, -221) into the tree,
+# out front; east. gra_03: two paper slits on x 149 (polySurface999 at z -40 and 998 at z 22..25, the corridor 1000
+# between): Paper Mode from the north (149 -66), pushed south through both. gra_02: arrived on the back path; its
+# pipe (dokan_2, 395 -450) to the front (dokan_1, 300 0); a tube west under the fallen tree (z 25, as 51). gra_00:
+# Doopliss as Mario waits (x -126..30): his name game (A x3 on the grid, Start, the confirm), then a fight with him
+# (immune: the auto battler runs away), and he throws Mario back to usu_01 (203).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 313 -230 1800            # the gate from inside: the hammer on its chain (Mobj_ChainA, 310 -145), from its left, facing south
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 300 -215 600
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 262 -200 300
+unless gswf GSWF_GRA_06_OPEN_SAKU; hold down 16
+unless gswf GSWF_GRA_06_OPEN_SAKU; press b
+unless gswf GSWF_GRA_06_OPEN_SAKU; wait 200
+unless gswf GSWF_GRA_06_OPEN_SAKU; press_until_control a 20000
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 300 -215 600
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 262 -200 300
+unless gswf GSWF_GRA_06_OPEN_SAKU; hold down 18
+unless gswf GSWF_GRA_06_OPEN_SAKU; press b
+unless gswf GSWF_GRA_06_OPEN_SAKU; wait 200
+unless gswf GSWF_GRA_06_OPEN_SAKU; press_until_control a 20000
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 300 -215 600
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 262 -200 300
+unless gswf GSWF_GRA_06_OPEN_SAKU; hold down 14
+unless gswf GSWF_GRA_06_OPEN_SAKU; press b
+unless gswf GSWF_GRA_06_OPEN_SAKU; wait 200
+unless gswf GSWF_GRA_06_OPEN_SAKU; press_until_control a 20000
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 300 -215 600
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 262 -200 300
+unless gswf GSWF_GRA_06_OPEN_SAKU; hold down 20
+unless gswf GSWF_GRA_06_OPEN_SAKU; press b
+unless gswf GSWF_GRA_06_OPEN_SAKU; wait 200
+unless gswf GSWF_GRA_06_OPEN_SAKU; press_until_control a 20000
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 300 -215 600
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 262 -200 300
+unless gswf GSWF_GRA_06_OPEN_SAKU; hold down 12
+unless gswf GSWF_GRA_06_OPEN_SAKU; press b
+unless gswf GSWF_GRA_06_OPEN_SAKU; wait 200
+unless gswf GSWF_GRA_06_OPEN_SAKU; press_until_control a 20000
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 300 -215 600
+unless gswf GSWF_GRA_06_OPEN_SAKU; walk_to 262 -200 300
+unless gswf GSWF_GRA_06_OPEN_SAKU; hold down 22
+unless gswf GSWF_GRA_06_OPEN_SAKU; press b
+unless gswf GSWF_GRA_06_OPEN_SAKU; wait 200
+unless gswf GSWF_GRA_06_OPEN_SAKU; press_until_control a 20000
+where
+walk_to 305 -70 900
+walk_to 10 10 900
+walk_to sw_bero 900
+press_until_map a gra_05 6000
+press_until_control a 20000
+walk_to 990 0 900
+walk_to 990 -21 900              # CHECK: the ground is another here | gra_05: under the rock
+press_until_control a 20000
+wait 60
+press_until_control a 20000
+walk_to 680 45 900
+walk_to 590 45 900
+walk_to 390 45 900
+walk_to 240 30 900
+walk_to w_bero 1500
+press_until_map a gra_04 6000
+press_until_control a 20000
+walk_to -635 -450 900            # gra_04 back lane: a tube into the tree
+hold r 20
+stick 0 127 3 r                  # the stick round, r held: Tube Mode wants four turns here
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 20
+stick -127 0 120
+press_until_control a 20000
+press b
+wait 40
+walk_to -145 0 900
+walk_to e_bero 900
+press_until_map a gra_03 6000
+press_until_control a 20000
+walk_to -845 -30 900             # gra_03: north half, east
+walk_to -780 -70 900
+walk_to -445 -110 900
+walk_to -296 -80 900
+walk_to -296 -75 900
+walk_to -296 -58 60              # north of the slits: paper, south through both
+hold r 40
+stick 0 -127 70 r                # not longer: it walks on into gra_02
+stick 0 -127 20
+walk_to -195 40 900
+walk_to e_bero 900
+press_until_map a gra_02 6000
+press_until_control a 20000
+enter dokan_2 1200               # gra_02's back path: the pipe to the front, where a Star Piece lies (650 -35)
+wait 60
+press_until_control a 20000
+walk_to 495 25 900               # a tube under the fallen tree
+hold r 20
+stick 0 127 3 r                  # the stick round, r held: Tube Mode wants four turns here
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 65
+walk_to 305 25 900
+walk_to 85 25 900
+press b
+wait 40
+walk_to w_bero_1 1500
+press_until_map a gra_01 6000
+press_until_control a 20000
+walk_to w_bero1 2000
+press_until_map a gra_00 6000
+press_until_control a 20000
+walk_to 245 0 900                # gra_00: the ambush. The name is any one: A eight times, then twice to confirm
+press_until_story a 203 30000    # the fight with the false Mario, whom nothing hurts
+press_until_map a usu_01 6000
+press_until_control a 20000
+where
+save
+end

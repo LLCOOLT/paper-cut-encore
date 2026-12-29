@@ -1,0 +1,24 @@
+#start map=tou_08 story=157 party=5,1,2,4 level=9 hp=20 fp=15 coins=268 maxsp=300 sp=300 stars=7 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_KAITEN_HAMMER,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR gsw=GSW_TOU_MATCH_FIGHTER:0,GSW_TOU_MATCH_RULE:0,GSW_TOU_MATCH_RULE_P0:1,GSW_TOU_MATCH_RULE_P1:1 flags=GSWF_TOU_MATCH_MAKE,GSWF_TOU_MATCH_WIN_R01,GSWF_TOU_MATCH_WIN_R02,GSWF_TOU_MATCH_WIN_R03,GSWF_TOU_MATCH_WIN_R04,GSWF_TOU_MATCH_WIN_R05,GSWF_TOU_MATCH_WIN_R06,GSWF_TOU_MATCH_WIN_R07,GSWF_TOU_10_GET_SYORUI,GSWF_TOU_MATCH_WIN_R08,GSWF_TOU_MATCH_WIN_R09,GSWF_TOU_10_BLOCK_LV2,GSWF_TOU_MATCH_WIN_R10,GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=158 map=tou_07
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none
+# after the toilet pipe (tou_08, 157): out to the corridor (tou_04), where the ring's way (n_bero_2, bero 10) is
+# open and the guards step aside; the title match in the ring (tou_03), won; Jolene leads Mario to the champion's
+# room (tou_07): X's mail (evt_champion, 158).
+# From 48c's real end Mario is still in the stall (t_kakoi x -341..-251, z 70..149: evt_toile left him at -261
+# 129); its door t_door_3 (x -251, z 89..139, from inside) opens by A (evt_toile_door2: out to -200 130).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to n_bero stop 900          # the corridor door
+press a
+press_until_map a tou_04 6000
+press_until_control a 20000
+walk_to n_bero_2 stop 1500       # the way to the ring (the red door)
+press a
+press_until_map a tou_03 6000
+press_until_seq a 4 9000 fought  # the booked title match starts on entry: Rawk Hawk
+wait_seq 2 40000                 # the fight (TTYD_HANDS)
+press_until_map a tou_07 12000   # the belt; to the champion's room
+press_until_story a 158 30000    # Jolene; X's mail (158)
+press_until_control a 20000
+save
+end

@@ -1,0 +1,324 @@
+#start map=tou_08 story=138 party=4,2,1,5 level=9 hp=20 fp=15 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_MATCH_WIN_R10,GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=142 map=tou_10
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none TTYD_AUTO_CHOICE=lecture_s_hammer_09:0
+# Segment 46 on this game's maps: two major-league matches, the Super Hammer from the juice bar's keeper in
+# Glitzville, and the yellow block of the minors' locker room.
+wait_seq 2 3000
+press_until_control a 3000
+talk Mobj_GBAG                   # the match terminal (-71 -64)
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought       # the corridor, the ring, the fight
+press_until_seq a 2 20000
+press_until_control a 9000       # back in the locker room
+talk Mobj_GBAG                   # the match terminal (-71 -64)
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought       # the corridor, the ring, the fight
+press_until_seq a 2 20000
+press_until_control a 9000       # back in the locker room
+press_until_story a 139 20000    # rank 8, the first mail
+press_until_control a 9000
+walk_to n_bero stop 900          # the corridor door
+press a
+press_until_map a tou_04 900
+press_until_control a 3000
+walk_to e_bero stop 1500         # the lobby door
+press a
+press_until_map a tou_02 900
+press_until_control a 3000
+walk_to s_bero stop 1500         # out to Glitzville
+press a
+press_until_map a tou_01 900
+press_until_control a 3000
+wait 60
+walk_to 0 -500 1800
+walk_to 450 -340 900             # south-west of the juice bar's door
+stick 127 0 90                   # east, to the door
+where
+press a                          # in
+wait 120
+where
+press_until_control a 1500
+where
+talk 酒場店主                     # its keeper: the Super Hammer, and Toadette's lesson (hold B, turn the stick round, let go)
+wait 3000
+hold b 40
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 0 0 2 b
+wait 150
+hold b 40
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 0 0 2 b
+wait 150
+hold b 40
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 0 0 2 b
+wait 150
+hold b 40
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 0 0 2 b
+wait 150
+hold b 40
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 0 0 2 b
+wait 150
+hold b 40
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 0 0 2 b
+wait 150
+hold b 40
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 0 0 2 b
+wait 150
+hold b 40
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 0 0 2 b
+wait 150
+where
+press_until_story a 140 20000     # X's mail: the minor-league locker room's blockade
+press_until_control a 6000
+walk_to 600 -362 600             # back to the juice bar's door (its west side)
+stick 0 -127 30                  # out (the camera looks east in there)
+press a
+wait 90
+stick 0 -127 30
+walk_to a_door_mon 1800          # back into the Glitz Pit
+press a
+press_until_map a tou_02 900
+press_until_control a 3000
+walk_to n_bero_3 stop 900        # the corridor door
+press a
+press_until_map a tou_04 900
+press_until_control a 3000
+talk ガードマン１                 # the guard of the minors' locker room
+press_until_story a 141 3000     # he heard Mario wants back in: he steps aside
+press_until_control a 3000
+walk_to s_bero_7 stop 900        # the minor-league locker room
+press a
+press_until_map a tou_10 900
+press_until_control a 3000
+walk_to -215 185 900             # east of the huge yellow block (blk, -280 0 185)
+stick -127 0 4                   # facing it
+wait 10
+hold b 40
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 127 0 4 b
+stick 90 90 4 b
+stick 0 127 4 b
+stick -90 90 4 b
+stick -127 0 4 b
+stick -90 -90 4 b
+stick 0 -127 4 b
+stick 90 -90 4 b
+stick 0 0 2 b
+wait 150
+wait 120
+where
+save
+end

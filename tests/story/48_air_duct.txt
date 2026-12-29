@@ -1,0 +1,95 @@
+#start map=tou_06 story=150 party=5,1,2,4 level=9 hp=20 fp=15 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_KAITEN_HAMMER,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_10_GET_SYORUI,GSWF_TOU_MATCH_WIN_R08,GSWF_TOU_MATCH_WIN_R09,GSWF_TOU_10_BLOCK_LV2,GSWF_TOU_MATCH_WIN_R10,GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=152 map=tou_06
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none TTYD_AUTO_CHOICE=stg3_tou_322_yn:0
+# Segment 48 on this game's maps: the storage room's attic, the air duct over Grubba's office, and back down.
+wait_seq 2 3000
+press_until_control a 3000
+swap_to 4                        # Yoshi
+wait 30
+walk_to -40 -40 900
+walk_to -30 115 900
+walk_to -20 196 300              # round to the foot of the hidden stairs
+walk_to -20 155 300
+walk_to -80 155 300
+stick -127 0 8 a
+wait 30
+stick -127 0 8 a
+wait 30
+stick -127 0 8 a
+wait 30
+walk_to -180 196 300             # the landing; the second flight goes back east
+stick 127 0 10 a
+wait 30
+stick 127 0 10 a
+wait 30
+stick 127 0 10 a
+wait 30
+stick 127 0 10 a
+wait 30
+stick 127 0 10 a
+wait 30
+stick 127 0 12 a
+wait 30
+walk_to 10 60 900                # the upper floor
+walk_to -90 60 600
+stick -127 0 12 a
+wait 30
+stick -127 0 12 a
+wait 30
+walk_to -140 60 120              # the high crate's east end
+press x                          # ride Yoshi
+wait 60
+stick -127 0 18                  # to the west edge
+stick -127 0 10
+stick -127 0 66 a                # the flutter jump to the crate wall
+wait 30
+press b
+wait 60
+walk_to -360 60 900
+walk_to -380 140 900             # east of the huge block
+stick -127 0 30
+hold b 20                        # the Super Hammer
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 127 0 3 b
+stick 90 90 3 b
+stick 0 127 3 b
+stick -90 90 3 b
+stick -127 0 3 b
+stick -90 -90 3 b
+stick 0 -127 3 b
+stick 90 -90 3 b
+stick 0 0 2 b
+wait 120
+press_until_story a 151 900      # the block broken
+walk_to -450 140 900             # down its hole into the air duct
+press_until_map a tou_05 900
+press_until_control a 3000
+walk_to -600 15 900
+walk_to -50 15 1500
+walk_to -5 100 900               # the peephole over Grubba's office
+press a
+press_until_story a 152 30000
+press_until_control a 20000
+walk_to -100 125 900
+walk_to -275 135 900             # the grate: Paper Mode slips through
+hold r 40
+hold r 60
+press_until_map a tou_06 6000
+press_until_control a 20000
+save
+end

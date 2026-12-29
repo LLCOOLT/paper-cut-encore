@@ -1,0 +1,241 @@
+#start map=gor_02,w_bero story=222 party=1,2,5,4,6 level=13 hp=30 fp=25 coins=150 maxsp=500 sp=500 stars=31 items=ITEM_SUPER_BOOTS,ITEM_SUPER_HAMMER,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_TUBE_CURSE flags=@rogueport_open,@ch2_sewers_cleared
+#end story=232 map=muj_00
+#env TTYD_GOD_POWER=2 TTYD_AUTO_CHOICE=gor_02_005_select:1
+# Segment 60 on this game's maps: Flavio in the inn (223) and on the pier (224), Podley at his counter, Gus beaten in a
+# fight, Bobbery's refusal (225), Podley's tale (226), the letter (227, 228), all aboard (229) to
+# Keelhaul Key (232). Gus's choices here: 0 pay, 1 fight, 2 leave.
+wait_seq 2 3000
+press_until_control a 3000
+if mario z<-60; walk_to gor_02_HouseKURF stop 900   # inside Frankly's, where the last segment ends: out
+if mario z<-60; hold down 8
+if mario z<-60; press a
+wait 60
+press_until_control a 6000
+walk_to w_bero 900
+press_until_control a 3000
+walk_to gor_01_Hotel stop 900
+hold up 8
+press a
+wait 60
+press_until_control a 3000
+walk_to 160 -655 300
+walk_to 260 -655 300
+walk_to 340 -660 300
+talk マルコ 900
+press_until_story a 223 20000
+press_until_control a 20000
+walk_to 260 -655 300
+walk_to 160 -655 300
+walk_to 107 -655 300
+hold down 8
+press a
+wait 60
+press_until_control a 3000
+walk_to 107 -560 300
+walk_to s_bero 900
+press_until_control a 3000
+talk マルコ 2400
+press_until_story a 224 20000
+press_until_control a 20000
+walk_to n_bero 2400
+press_until_control a 3000
+walk_to 0 -600 900
+walk_to gor_01_Hotel stop 1800
+hold up 8
+press a
+wait 60
+press_until_control a 3000
+walk_to 160 -655 600
+walk_to 260 -655 600
+walk_to 305 -690 600
+hold up 4
+walk_to 260 -720 100
+stick 40 100 30
+hold up 4
+press a
+wait 60
+press_until_control a 20000
+walk_to 260 -655 600
+walk_to 160 -655 600
+walk_to 107 -655 300
+hold down 8
+press a
+wait 60
+press_until_control a 3000
+walk_to 107 -560 300
+walk_to e_bero 1200
+press_until_control a 3000
+press_until_control a 6000
+press_until_control a 3000
+walk_to 300 80 900
+talk 盗賊団１ 3000
+press_until_control a 20000
+press_until_control a 3000
+# Bobbery's house is locked: over the canal on Yoshi, up the crates, from roof to roof on Yoshi and down his chimney
+# in Tube Mode.
+party 4                          # Yoshi out
+wait 60
+walk_to 480 134 900
+walk_to 790 215 1800
+walk_to 815 215 200
+press x                          # onto Yoshi
+wait 40
+stick 127 0 12                   # over the canal; the flutter carries 103 units
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+stick 127 0 8 a
+press b                          # off Yoshi
+wait 40
+walk_to 1065 205 900
+jump_to 1070 165                 # up the crates, round by the east
+wait 30
+walk_to 1105 160 300
+jump_to 1105 120
+wait 30
+jump_to 1105 78
+wait 30
+jump_to 1062 76
+wait 30
+jump_to 1062 30
+wait 30
+walk_to 945 -60 900
+stick -127 0 6
+press x
+wait 40
+stick -127 0 10 a
+stick -127 0 10 a
+stick -127 0 10 a
+stick -127 0 10 a
+stick -127 0 10 a
+stick -127 0 10 a
+stick -127 0 10 a
+stick -127 0 10 a
+wait 40
+press b
+wait 40
+walk_to 640 -70 900
+walk_to 581 -80 600
+hold r 40                        # paper; the stick round four times: a tube
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+stick 0 127 3 r
+stick 90 90 3 r
+stick 127 0 3 r
+stick 90 -90 3 r
+stick 0 -127 3 r
+stick -90 -90 3 r
+stick -127 0 3 r
+stick -90 90 3 r
+wait 40
+stick 0 127 90                   # into the slot of the chimney and down it
+wait 90
+press_until_control a 3000
+talk バレル 900
+press_until_story a 225 20000
+press_until_control a 20000
+where all
+walk_to 523 20 600
+hold down 8
+press a
+wait 90
+press_until_control a 20000
+where all
+walk_to 523 80 600
+walk_to 300 80 900
+walk_to w_bero 2400
+press_until_control a 3000
+walk_to gor_01_Hotel stop 1800
+hold up 8
+press a
+wait 60
+press_until_control a 3000
+walk_to 160 -655 600
+walk_to 260 -655 600
+walk_to 305 -690 600
+hold up 4
+walk_to 260 -720 100
+stick 40 100 30
+hold up 4
+press a
+press_until_story a 226 20000
+press_until_control a 20000
+walk_to 260 -655 600
+walk_to 160 -655 600
+walk_to 107 -655 300
+hold down 8
+press a
+wait 60
+press_until_control a 3000
+walk_to 107 -560 300
+walk_to e_bero 1200
+press_until_control a 3000
+walk_to 300 80 900
+walk_to 523 80 900
+walk_to gor_02_HouseBOMB stop 900
+hold up 8
+press a
+wait 120
+press_until_control a 3000
+walk_to 585 20 300
+talk バレル 600
+press_until_story a 227 20000
+press_until_control a 20000
+walk_to 523 20 300
+hold down 8
+press a
+press_until_story a 228 20000
+press_until_control a 20000
+press_until_control a 3000
+walk_to 523 80 900              # out of the house and west past where the wall stood
+walk_to 300 80 900
+walk_to w_bero 2400
+press_until_control a 3000
+walk_to 0 -600 900
+walk_to s_bero 2400
+press_until_control a 3000
+talk マルコ 2400
+press_until_story a 229 20000
+press_until_map a muj_00 30000
+press_until_control a 20000
+wait 300                         # the landing goes on after control first comes
+press_until_control a 6000
+# Mario is left in the shallows west of the beach, where a save would keep him: ashore by the two steps to the north.
+walk_to -250 -135 600
+jump_to -210 -135 200
+wait 20
+jump_to -150 -135 200
+wait 20
+walk_to -40 0 900
+save
+end

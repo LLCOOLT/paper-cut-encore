@@ -1,0 +1,87 @@
+# UNPROVEN: passed whole in one long game from 54's save, but not yet on its own from the save before it
+#start map=usu_01 story=209 party=6,1,2,5,4 level=10 hp=25 fp=20 coins=100 maxsp=400 stars=15 items=ITEM_HAMMER,ITEM_SUPER_HAMMER,ITEM_BOOTS,ITEM_SUPER_BOOTS,ITEM_MAGICAL_MAP,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_DIAMOND_STAR,ITEM_EMERALD_STAR,ITEM_GOLD_STAR,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_RAGE,ITEM_THUNDER_BOLT,ITEM_SUPER_SHROOM,ITEM_HONEY_SYRUP flags=@rogueport_open,@ch2_sewers_cleared
+#end story=210 map=gra_00
+#env TTYD_GOD_POWER=2 TTYD_AUTO_BATTLE_ITEMS=1
+# Full run, segment 59b: the name. From Twilight Town (59a's pipe) east to gra_00: Doopliss as Mario waits again; with
+# The Letter P the keyboard has its p, and "Doopliss" is typed on it. Five letters a row, the capitals left, the small
+# ones beside them: D 0,3; o 2,9; p 3,5; l 2,6; i 1,8; s 3,8; the cursor moves a cell a tap of the stick, A types, and
+# after the eighth letter it is on the confirm button: A, A (210). He flees to the steeple.
+wait_seq 2 3000
+press_until_control a 20000
+walk_to 785 30 900               # the town's gate
+walk_to e_bero 1500
+press_until_map a gra_00 6000
+press_until_control a 20000
+walk_to 245 0 900                # gra_00: the ambush; the name entry opens after the talk
+wait 3600
+hold right 4
+wait 10
+hold right 4
+wait 10
+hold right 4
+wait 10
+hold a 4
+wait 20
+hold down 4
+wait 10
+hold down 4
+wait 10
+hold right 4
+wait 10
+hold right 4
+wait 10
+hold right 4
+wait 10
+hold right 4
+wait 10
+hold right 4
+wait 10
+hold right 4
+wait 10
+hold a 4
+wait 20
+hold a 4
+wait 20
+hold down 4
+wait 10
+hold left 4
+wait 10
+hold left 4
+wait 10
+hold left 4
+wait 10
+hold left 4
+wait 10
+hold a 4
+wait 20
+hold up 4
+wait 10
+hold right 4
+wait 10
+hold a 4
+wait 20
+hold up 4
+wait 10
+hold right 4
+wait 10
+hold right 4
+wait 10
+hold a 4
+wait 20
+hold down 4
+wait 10
+hold down 4
+wait 10
+hold a 4
+wait 20
+hold a 4                         # the eighth letter: the cursor goes to the confirm button by itself
+wait 60
+press a
+wait 120
+press a                          # yes
+wait 120
+press_until_story a 210 30000
+press_until_control a 20000
+where
+save
+end

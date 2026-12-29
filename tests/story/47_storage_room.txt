@@ -1,0 +1,125 @@
+#start map=tou_10 story=143 party=4,2,1,5 level=9 hp=20 fp=15 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_KAITEN_HAMMER,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_10_GET_SYORUI,GSWF_TOU_MATCH_WIN_R08,GSWF_TOU_MATCH_WIN_R09,GSWF_TOU_10_BLOCK_LV2,GSWF_TOU_MATCH_WIN_R10,GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=150 map=tou_06
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none
+# Segment 47 on this game's maps: the major league from rank 8 to rank 4, the storage key, the hidden stairs.
+wait_seq 2 3000
+press_until_control a 3000
+walk_to n_bero stop 600          # the corridor door (-1 -151)
+press a
+press_until_map a tou_04 600
+press_until_control a 3000
+walk_to s_bero_6 stop 1200       # the major-league locker room (-600 -300; the corridor's camera looks south)
+press a
+press_until_map a tou_08 600
+press_until_control a 3000
+talk Mobj_GBAG                   # book the next match
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought  # the corridor, the ring, the fight
+press_until_seq a 2 9000
+press_until_control a 9000       # rank 7; the Iron Clefts' ambush in the ring (Yoshi's Gulp), back in the locker room
+where gsw GSW_TOU_PLAYER_RANK
+talk Mobj_GBAG                   # book the next match
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought  # the corridor, the ring, the fight
+press_until_seq a 2 9000
+press_until_control a 9000       # rank 6: the fan cake (eaten: option 0)
+where gsw GSW_TOU_PLAYER_RANK
+talk Mobj_GBAG                   # book the next match
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought  # the corridor, the ring, the fight
+press_until_seq a 2 9000
+press_until_control a 9000       # rank 5; Bowser crashes the ring (a fight), back in the locker room
+where gsw GSW_TOU_PLAYER_RANK
+talk Mobj_GBAG                   # book the next match
+press_until_control a 6000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 3000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_seq a 4 9000 fought  # the corridor, the ring, the fight
+press_until_seq a 2 9000
+press_until_story a 144 20000     # rank 4: X's third mail (144)
+press_until_control a 6000
+where gsw GSW_TOU_PLAYER_RANK
+walk_to n_bero stop 600
+press a
+press_until_map a tou_04 600
+press_until_story a 145 3000     # Rawk Hawk at the corridor's corner warns Mario off (145)
+press_until_control a 3000
+walk_to e_bero stop 1200         # the lobby door (-550 550)
+press a
+press_until_map a tou_02 600
+press_until_control a 3000
+save
+walk_to s_bero stop 900          # out to Glitzville (0 200)
+press a
+press_until_map a tou_01 600
+press_until_control a 3000
+wait 60
+walk_to key stop 1500            # the storage key on the phone booth's floor
+walk_to -705 65 300              # picked up walking in
+press_until_story a 146 600      # (146)
+press_until_control a 3000
+walk_to -550 30 300              # east of the booth: X's mail
+wait 120
+press_until_control a 3000
+walk_to a_door_mon 1800          # back into the Glitz Pit
+press_until_map a tou_02 600
+press_until_control a 3000
+walk_to n_bero_3 stop 600        # the corridor door
+press a
+press_until_map a tou_04 600
+press_until_control a 3000
+walk_to -1110 -790 900            # down the west corridor (guard 2 at -520 0)
+walk_to -1100 -990 600
+walk_to -550 -1010 1200              # Jolene and a guard by the storage room talk as Mario passes x -140 (evt_souko_talk)
+press_until_control a 3000
+walk_to -550 -1010 600               # the storage room's lock (MOBJ_lock 0 25 -550), facing it
+hold down 6
+press a                          # the key list: the storage key
+wait 60
+press a
+press_until_story a 147 600      # unlocked (147)
+press_until_control a 3000
+walk_to s_bero_4 stop 300
+press a
+press_until_map a tou_06 600
+press_until_story a 148 20000     # Ms. Mowz; X's mail: find the stairs' switch (148)
+press_until_control a 3000
+swap_to 5                        # Flurrie (Yoshi out from 46a: Goombella, Koops, Flurrie)
+wait 30
+walk_to -20 10 600              # east of the containers (a_kon_H, x -200..-49, z -150..0)
+walk_to -30 10 60
+hold left 6
+hold x 240                       # her gust blows them away (149)
+wait 120
+press_until_control a 3000
+walk_to -35 -41 300             # yellow blocks b (-76 -126) and a (-126 -126) between Mario and the switch
+hold left 6
+press b
+wait 60
+walk_to -85 -41 300
+hold left 6
+press b
+wait 60
+walk_to -135 -35 300            # the blue switch (sw, -165 0 -115)
+hold left 6
+press b
+wait 60
+press_until_story a 150 600      # the hidden stairs (150)
+press_until_control a 3000
+where
+save
+end

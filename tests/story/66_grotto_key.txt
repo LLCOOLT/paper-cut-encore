@@ -1,0 +1,187 @@
+#end story=245 map=dou_05
+#env TTYD_GOD_POWER=4
+# Segment 66 on this game's maps: the Grotto Key. dou_03 (flooded): down the sunken slope, up onto the walkway, over
+# the bobbing barrel to dou_05; up its spiral stairs a jump a step; a jump over the stream; Bobbery thrown west onto
+# the blue switch (245); back along dou_03's top over the rocks to dou_04.
+wait_seq 2 3000
+wait 30
+press_until_control a 3000
+walk_to 250 100 600
+jump_to 340 110 200              # onto the slab, up onto the walkway
+wait 20
+jump_to 400 130 200
+wait 20
+walk_to 480 236 300
+jump_to 555 238 200              # the barrel
+wait 6
+jump_to 625 235 200
+wait 20
+walk_to e_bero_1 900             # dou_05
+press_until_control a 3000
+jump_to 100 -50 150
+wait 12
+jump_to 150 -100 150
+wait 12
+jump_to 115 -145 150
+wait 12
+jump_to 65 -148 150
+wait 12
+jump_to 30 -148 150
+wait 12
+jump_to -20 -150 150
+wait 12
+jump_to -20 -180 150
+wait 12
+jump_to 45 -180 150
+wait 12
+jump_to 105 -180 150
+wait 12
+jump_to 140 -180 150
+wait 12
+jump_to 180 -180 150
+wait 12
+jump_to 220 -180 150
+wait 12
+jump_to 200 -240 150
+wait 12
+jump_to 160 -350 150
+wait 12
+walk_to 208 -560 300             # the stream's east bank
+jump_to 90 -560 200              # west over the stream
+wait 30
+walk_to 80 -568 200
+swap_to 3                        # Bobbery
+wait 60
+stick -127 0 3
+wait 10
+hold x 30                        # thrown west onto the ledge: the blue switch
+wait 150
+press_until_control b 6000
+# A foe may come in between: then the throw once more.
+unless story >=245; walk_to 80 -568 300
+unless story >=245; wait 20
+unless story >=245; stick -127 0 3
+unless story >=245; wait 10
+unless story >=245; hold x 30
+unless story >=245; wait 240
+unless story >=245; press_until_control b 6000
+unless story >=245; walk_to 80 -568 300
+unless story >=245; wait 20
+unless story >=245; stick -127 0 3
+unless story >=245; wait 10
+unless story >=245; hold x 30
+unless story >=245; wait 240
+unless story >=245; press_until_control b 6000
+unless story >=245; walk_to 80 -568 300
+unless story >=245; wait 20
+unless story >=245; stick -127 0 3
+unless story >=245; wait 10
+unless story >=245; hold x 30
+unless story >=245; wait 240
+unless story >=245; press_until_control b 6000
+press_until_story b 245 600
+press_until_control b 6000
+walk_to w_bero_3 900             # dou_03's top
+press_until_control a 3000
+walk_to 420 -450 900
+jump_to 388 -460 150
+wait 15
+jump_to 340 -465 150
+wait 15
+jump_to 300 -465 150
+wait 15
+jump_to 260 -465 150
+wait 15
+jump_to 220 -465 150
+wait 15
+jump_to 180 -465 150
+wait 15
+jump_to 140 -465 150
+wait 15
+jump_to 100 -470 150
+wait 15
+jump_to 60 -470 150
+wait 15
+jump_to 20 -475 150
+wait 15
+jump_to -20 -475 150
+wait 15
+walk_to w_bero_3 600             # dou_04
+press_until_control a 3000
+
+# dou_04, the box and the lift: Koops thrown west from the box and held, ridden back, carried round to the lift; let
+# go, its return hits the red switch and the lift creeps up past the key's ledge (y 100).
+swap_to 2
+wait 40
+walk_to -26 -100 300
+walk_to -296 -100 400
+walk_to -261 125 400             # the pool's edge
+wait_hit Mobj_StepBoxWoodA x >= -180
+wait_hit Mobj_StepBoxWoodA x <= -218
+stick 127 0 2
+stick 127 0 14 a                 # onto the box at its west end
+wait 20
+wait_hit Mobj_StepBoxWoodA x >= -173
+walk_to -153 125 30
+stick -127 0 2
+wait 5
+hold x 30                        # the shell west, held
+stick 0 0 270 x
+stick -127 0 30 x
+stick -127 0 40 x
+stick 0 127 120 x
+stick 127 0 40 x
+stick 127 0 14 a+x               # onto the lift
+stick 0 0 30 x
+stick 0 0 2                      # let go: the shell flies back into the red switch
+wait 400
+walk_to -163 -124 60
+jump_to -50 -122 200             # off the lift onto the ledge
+wait 20
+walk_to -28 -120 200             # the Grotto Key
+press_until_control a 600
+wait 30
+walk_to -20 -30 200
+wait 60
+walk_to e_bero 600               # dou_03's top walkway
+press_until_control a 3000
+
+# Back east over the rocks, to dou_05's top and down its stairs to the lock.
+walk_to 3 -450 300
+walk_to 20 -475 200
+jump_to 60 -470 150
+wait 15
+jump_to 100 -470 150
+wait 15
+jump_to 140 -465 150
+wait 15
+jump_to 180 -465 150
+wait 15
+jump_to 220 -465 150
+wait 15
+jump_to 260 -465 150
+wait 15
+jump_to 300 -465 150
+wait 15
+jump_to 340 -465 150
+wait 15
+jump_to 388 -460 150
+wait 15
+jump_to 420 -450 150
+wait 15
+walk_to e_bero_3 900
+press_until_control a 3000
+walk_to 142 -560 200
+jump_to 215 -560 200             # over the stream
+wait 30
+walk_to 205 -350 300
+walk_to 200 -240 300
+walk_to 200 -100 300             # off the stairs
+wait 60
+walk_to 215 0 300
+stick 127 0 3
+press a                          # the lock: the Grotto Key
+wait 60
+press_until_control a 3000
+save
+end

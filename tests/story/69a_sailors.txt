@@ -1,0 +1,392 @@
+# UNPROVEN
+#start map=dou_11,e_bero story=249 party=4,3,1,2,5,6 level=13 hp=30 fp=25 coins=150 maxsp=500 sp=500 stars=31 items=ITEM_SUPER_BOOTS,ITEM_SUPER_HAMMER,ITEM_PAPER_CURSE,ITEM_PLANE_CURSE,ITEM_TUBE_CURSE,ITEM_BOAT_CURSE guest=10
+#end story=250 map=dou_11
+#env TTYD_GOD_POWER=4
+# Driven live. The sailors (250): from the dock down dokan_7, west along the back strip and up to mod_02's plane panel
+# (the pipes dokan_4/dokan_1). Three glides east, each held up by pulses of the stick back: the first to mod -520
+# (dokan_3, to the blue switch mobj02), the second shorter to -730 (dokan_2, to the switch mobj01: both down, the
+# sailors cross), the third the whole way to the barrel west of the dock. Then barrels east to mod_01.
+wait_seq 2 3000
+press_until_control a 20000
+enter dokan_7 3000               # down it: dokan_8 in the back
+press_until_control a 20000
+stick -127 0 6                   # off the pipe top by a running jump west
+stick -127 0 22 a
+wait 20
+walk_to 60 -450 900
+walk_to -55 -450 900
+stick -127 0 4
+stick -127 0 16 a
+walk_to -115 -450 900
+stick -127 0 4
+stick -127 0 16 a
+walk_to -435 -450 900
+run_jump -448                    # the gaps in the path
+walk_to -665 -450 900
+run_jump -700
+walk_to -793 -450 900
+wait 20                          # on the lowest ledge (7)
+walk_to -825 -450 200
+stick -127 0 6 a                 # up through the ledges (32, 67, 102), a jump each
+stick 0 0 14 a
+wait 30
+stick 0 0 24 a
+wait 30
+stick 0 0 24 a
+wait 30
+walk_to -881 -450 300
+enter dokan_4 3000               # down it: dokan_1 on mod_02
+press_until_control a 20000
+walk_to -985 25 200              # up mod_02's steps to the plane panel
+jump_to -1000 -20 150
+wait 20
+jump_to -1048 -20 150
+wait 20
+walk_to -1080 0 300
+stick 127 0 3                    # facing east
+wait 20
+press y                          # Plane Mode
+wait 140
+stick -127 0 8                   # the first glide: it lands beside dokan_3
+wait 20
+stick -127 0 8
+wait 20
+stick -127 0 8
+wait 20
+stick -127 0 8
+wait 20
+stick -127 0 8
+wait 20
+stick -127 0 8
+wait 20
+stick -127 0 8
+wait 20
+stick -127 0 8
+wait 20
+wait 100
+press_until_control a 20000
+where
+enter dokan_3 3000               # dokan_5, in the back
+press_until_control a 20000
+stick 127 0 8
+wait 20
+walk_to -345 -450 300
+stick 127 0 4
+stick 127 0 12 a                 # onto the switch mobj02
+wait 20
+walk_to -320 -450 60
+wait 30
+press_until_control a 20000
+walk_to -266 -450 600
+wait 30
+press_until_control a 6000
+walk_to -435 -450 900
+run_jump -448
+walk_to -665 -450 900
+run_jump -700                    # the gap in the path at -10
+walk_to -793 -450 900
+wait 20                          # on the lowest ledge (7)
+walk_to -825 -450 200
+stick -127 0 6 a                 # up through the ledges (32, 67, 102), a jump each
+stick 0 0 14 a
+wait 30
+stick 0 0 24 a
+wait 30
+stick 0 0 24 a
+wait 30
+walk_to -881 -450 300
+enter dokan_4 3000               # down it: dokan_1 on mod_02
+press_until_control a 20000
+walk_to -985 25 200              # up mod_02's steps to the plane panel
+jump_to -1000 -20 150
+wait 20
+jump_to -1048 -20 150
+wait 20
+walk_to -1080 0 300
+stick 127 0 3                    # facing east
+wait 20
+press y                          # Plane Mode
+wait 140
+stick -127 0 8                   # the second glide, short
+wait 20
+stick -127 0 8
+wait 160
+press_until_control a 20000
+where
+enter dokan_2 3000               # dokan_6, in the back
+press_until_control a 20000
+stick -127 0 8
+wait 20
+walk_to -585 -450 200
+stick -127 0 4
+stick -127 0 12 a                # onto the switch mobj01: the sailors cross
+wait 20
+walk_to -620 -450 60
+wait 40
+wait 100
+press_until_control a 20000
+walk_to -665 -450 900
+run_jump -700                    # the gap in the path at -10
+walk_to -793 -450 900
+wait 20                          # on the lowest ledge (7)
+walk_to -825 -450 200
+stick -127 0 6 a                 # up through the ledges (32, 67, 102), a jump each
+stick 0 0 14 a
+wait 30
+stick 0 0 24 a
+wait 30
+stick 0 0 24 a
+wait 30
+walk_to -881 -450 300
+enter dokan_4 3000               # down it: dokan_1 on mod_02
+press_until_control a 20000
+walk_to -985 25 200              # up mod_02's steps to the plane panel
+jump_to -1000 -20 150
+wait 20
+jump_to -1048 -20 150
+wait 20
+walk_to -1080 0 300
+stick 127 0 3                    # facing east
+wait 20
+press y                          # Plane Mode
+wait 140
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+stick -127 0 12
+wait 18
+wait 150                         # the third glide ends on the barrel west of the dock
+press_until_control a 20000
+where
+# In the water he is put back beside the panel: once more, the nose up a little sooner or later.
+unless mario x>-200; walk_to -1080 0 300
+unless mario x>-200; stick 127 0 3
+unless mario x>-200; wait 20
+unless mario x>-200; press y
+unless mario x>-200; wait 140
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 16
+unless mario x>-200; wait 150
+unless mario x>-200; press_until_control a 20000
+unless mario x>-200; where
+unless mario x>-200; walk_to -1080 0 300
+unless mario x>-200; stick 127 0 3
+unless mario x>-200; wait 20
+unless mario x>-200; press y
+unless mario x>-200; wait 140
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 20
+unless mario x>-200; wait 150
+unless mario x>-200; press_until_control a 20000
+unless mario x>-200; where
+unless mario x>-200; walk_to -1080 0 300
+unless mario x>-200; stick 127 0 3
+unless mario x>-200; wait 20
+unless mario x>-200; press y
+unless mario x>-200; wait 140
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; stick -127 0 12
+unless mario x>-200; wait 14
+unless mario x>-200; wait 150
+unless mario x>-200; press_until_control a 20000
+unless mario x>-200; where
+jump_to 0 0 150                  # the dock
+wait 20
+wait 60
+press_until_control b 3000
+walk_to 58 0 200
+wait 20
+jump_to 114 0 150
+wait 20
+jump_to 180 0 150
+wait 20
+jump_to 250 0 150
+wait 40
+where
+# (who falls in stands on the dock again)
+unless mario x>=230; wait 60
+unless mario x>=230; press_until_control b 3000
+unless mario x>=230; walk_to 58 0 200
+unless mario x>=230; wait 20
+unless mario x>=230; jump_to 114 0 150
+unless mario x>=230; wait 20
+unless mario x>=230; jump_to 180 0 150
+unless mario x>=230; wait 20
+unless mario x>=230; jump_to 250 0 150
+unless mario x>=230; wait 40
+unless mario x>=230; where
+unless mario x>=230; wait 60
+unless mario x>=230; press_until_control b 3000
+unless mario x>=230; walk_to 58 0 200
+unless mario x>=230; wait 20
+unless mario x>=230; jump_to 114 0 150
+unless mario x>=230; wait 20
+unless mario x>=230; jump_to 180 0 150
+unless mario x>=230; wait 20
+unless mario x>=230; jump_to 250 0 150
+unless mario x>=230; wait 40
+unless mario x>=230; where
+unless mario x>=230; wait 60
+unless mario x>=230; press_until_control b 3000
+unless mario x>=230; walk_to 58 0 200
+unless mario x>=230; wait 20
+unless mario x>=230; jump_to 114 0 150
+unless mario x>=230; wait 20
+unless mario x>=230; jump_to 180 0 150
+unless mario x>=230; wait 20
+unless mario x>=230; jump_to 250 0 150
+unless mario x>=230; wait 40
+unless mario x>=230; where
+press_until_story a 250 30000
+press_until_control a 20000
+where
+save
+end

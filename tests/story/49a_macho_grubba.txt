@@ -1,0 +1,36 @@
+#start map=tou_05 story=163 party=5,1,2,4 level=9 hp=20 fp=15 coins=268 maxsp=300 sp=300 stars=7 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_KAITEN_HAMMER,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_MATCH_WIN_R01,GSWF_TOU_MATCH_WIN_R02,GSWF_TOU_MATCH_WIN_R03,GSWF_TOU_MATCH_WIN_R04,GSWF_TOU_MATCH_WIN_R05,GSWF_TOU_MATCH_WIN_R06,GSWF_TOU_MATCH_WIN_R07,GSWF_TOU_10_GET_SYORUI,GSWF_TOU_MATCH_WIN_R08,GSWF_TOU_MATCH_WIN_R09,GSWF_TOU_10_BLOCK_LV2,GSWF_TOU_MATCH_WIN_R10,GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=165 map=aji_16
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none
+# the corridor (tou_04: north, then west, then the door on the west corridor's inner wall), the ring's way
+# (n_bero_2, bero 10, open at 163), the ring (tou_03): up its west steps onto the stage (a_butai) Grubba starts
+# his machine and swells (evt_boss); the fight (battle 23); Jolene, her brother, the Crystal Star (164,
+# evt_sub_starstone); then Peach's interlude in the X-Naut fortress opens (aji_16): her talk with TEC's message (165).
+wait_seq 2 3000
+press_until_control a 20000
+walk_to n_bero stop 900          # the office door
+press a
+press_until_map a tou_04 6000
+press_until_control a 20000
+walk_to -1090 -1000 900          # west along the north corridor (49a-1 walked straight at the door and stood
+walk_to -1090 -490 1200          # against the corner at -270 -459), south down the west one
+walk_to n_bero_2 stop 900        # the red door to the ring (x -500, z -35..15)
+press a
+press_until_map a tou_03 6000
+press_until_control a 20000
+walk_to -320 -540 600            # before the ring's west steps
+walk_to -320 -435 600
+stick 127 0 10 a                 # up the steps onto the stage
+wait 30
+stick 127 0 10 a
+wait 30
+stick 127 0 10 a
+wait 30
+walk_to 0 -440 900               # its middle: Grubba's machine
+press_until_seq a 4 9000 fought  # Grubba's machine; Macho Grubba
+wait_seq 2 40000                 # the fight (TTYD_HANDS)
+press_until_story a 164 30000    # Jolene, Prince Mush, the Crystal Star (164)
+press_until_map a aji_16 12000   # the star's scene; Peach
+press_until_story a 165 30000    # (165)
+press_until_control a 20000
+save
+end

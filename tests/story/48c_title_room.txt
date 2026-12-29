@@ -1,0 +1,86 @@
+#start map=tou_12 story=156 party=5,1,2,4 level=9 hp=20 fp=15 coins=268 maxsp=300 sp=300 stars=7 items=ITEM_KEY_BOOTS_LV2,ITEM_KEY_HAMMER_LV1,ITEM_KEY_KAITEN_HAMMER,ITEM_KEY_SLIT,ITEM_KEY_PLANE,ITEM_KEY_DIAMOND_STAR,ITEM_KEY_EMERALDSTAR flags=GSWF_TOU_MATCH_WIN_R01,GSWF_TOU_MATCH_WIN_R02,GSWF_TOU_MATCH_WIN_R03,GSWF_TOU_MATCH_WIN_R04,GSWF_TOU_MATCH_WIN_R05,GSWF_TOU_MATCH_WIN_R06,GSWF_TOU_MATCH_WIN_R07,GSWF_TOU_10_GET_SYORUI,GSWF_TOU_MATCH_WIN_R08,GSWF_TOU_MATCH_WIN_R09,GSWF_TOU_10_BLOCK_LV2,GSWF_TOU_MATCH_WIN_R10,GSWF_TOU_MATCH_WIN_R11,GSWF_TOU_MATCH_WIN_R12,GSWF_TOU_MATCH_WIN_R13,GSWF_TOU_MATCH_WIN_R14,GSWF_TOU_MATCH_WIN_R15,GSWF_TOU_MATCH_WIN_R16,GSWF_TOU_MATCH_WIN_R17,GSWF_TOU_MATCH_WIN_R18,GSWF_TOU_MATCH_WIN_R19
+#end story=157 map=tou_08
+#env TTYD_GOD_POWER=2 TTYD_GLITZ_RULE=none TTYD_AUTO_CHOICE=stg3_tou_297_yn_doku:1
+# 30 crate x 0..20, z 45..85 is the step onto the 50 wall x -60..-15; west off it to the floor), through the storage
+# room (its upper floor, down the hidden stairs) and the corridor to the major-league locker room (tou_08): at rank 1
+# the terminal books the title match (the next opponent is the champion: GSWF_TOU_TITLE_MATCH_RESERVED, and
+# GSWF_TOU_MATCH_RESERVED, which 48d's ring needs). The guard leads Mario to the empty minor-league locker room
+# (tou_11): locked in (two irises to the ring, tou_03, and back; then control at 30 0 -100). Flurrie (swap_to 5) blows
+# the poster pos_1 (a_pos_1: x 249, z 100..135, facing west) off: behind it the way east to e_bero (x 449): the
+# restroom (tou_09), in through locker 9's door (evt_in: -235 12 135). A at the stall door t_door_2 (x 251, z
+# 89..139, facing west): in (evt_toile: walked to 270 130). A jump onto the toilet (a_benki x 280..321, z 75..121,
+# top 27; its pipe dokan on top) and down: tou_04's toilet scene (evt_toile), tou_08's pipe (toile_in: 157).
+# highest: off the rim only for x 296.5..308.5, z 91.5..107.5 (landed at 304 109 = rim);
+# walking north from there stops 10 short of 303 85: ~303 95, all 5 rays on dokan
+wait_seq 2 3000
+press_until_control a 20000
+if mario x>=80; walk_to 145 30 900               # north of the 30 crate (its north face z 40) (a fresh start stands west of the wall)
+if mario x>=80; walk_to 145 40 60
+if mario x>=80; stick 0 -127 14 a                # south, up onto it
+if mario x>=80; wait 30
+if mario x>=80; walk_to 145 70 60
+if mario x>=80; stick -127 0 14 a                # west, up onto the crate wall (50)
+if mario x>=80; wait 30
+if mario x>=80; walk_to 35 70 900                # west off it to the floor
+walk_to w_bero 1200              # back to the storage room's upper floor (tou_06)
+press_until_map a tou_06 6000
+press_until_control a 20000
+walk_to 10 196 900               # down the hidden stairs
+walk_to -185 196 900
+walk_to -180 155 900
+walk_to -20 155 900
+walk_to -40 -40 900
+walk_to n_bero stop 900          # the storage room's door (north)
+press a
+press_until_map a tou_04 6000
+press_until_control a 20000
+walk_to s_bero_6 stop 1500       # the major-league locker room
+press a
+press_until_map a tou_08 6000
+press_until_control a 20000
+talk Mobj_GBAG 900               # the match terminal (M_make, -70 -144, A in front)
+press_until_control a 20000
+wait 300                         # Mario free a while: the guard comes in
+press_until_control a 20000
+walk_to 40 40 300                # round Jolene, to the guard
+talk ガードマン
+press_until_map a tou_11 6000    # led to the empty minor-league locker room
+press_until_control a 20000      # locked in: the ring (tou_03) and back, twice
+press_until_control a 20000
+swap_to 5                        # Flurrie
+wait 30
+walk_to 150 150 900
+walk_to 200 202 900             # before the poster pos_1 (x 249, z 100..135)
+walk_to 225 202 120
+hold right 6                     # facing it
+hold x 240                       # Flurrie's gust: the poster off
+wait 120
+press_until_control a 20000
+walk_to 300 202 900             # through where it hung
+walk_to e_bero 900               # the restroom (tou_09)
+press_until_map a tou_09 6000
+press_until_control a 20000
+walk_to -150 205 900             # out of locker 9, east along the room's south side
+walk_to 200 200 900
+walk_to 235 199 300              # before the stall door t_door_2 (x 251)
+hold right 8                     # against it, facing it
+wait 15                          # standing: A is the door's (CASE_COND_FRONT_A), not a jump
+press a                          # in (evt_toile: walked to 200 130, the door, then to 270 130)
+wait 30                          # the scene under way before the wait for control
+press_until_control a 20000
+walk_to 275 215 200              # south-west of the toilet
+walk_to 275 175 200              # hops up onto its rim
+stick 0 -127 3
+wait 10
+enter dokan 600                  # down the pipe
+press_until_map a tou_04 6000    # the pipe passes through the corridor
+press_until_map a tou_08 6000    # and ends in the locker room's toilet stall
+press_until_control a 20000
+walk_to -262 199 200             # inside the stall, at its door
+hold right 8                     # against it, facing it
+wait 15                          # standing: A is the door's, not a jump
+press a                          # opened from inside (evt_toile_door, evt_toile)
+press_until_story a 157 30000
+press_until_control a 20000
+save
+end
