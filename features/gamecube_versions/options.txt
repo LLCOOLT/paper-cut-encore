@@ -1,0 +1,6 @@
+# What the Japanese release of the GameCube version had and the later ones changed, each to be had here.
+group = extras
+title = GAMECUBE_VERSIONS_TITLE
+frogs = switch, off, GAMECUBE_VERSIONS_FROGS
+crowd = switch, off, GAMECUBE_VERSIONS_CROWD
+flashes = switch, off, GAMECUBE_VERSIONS_FLASHES

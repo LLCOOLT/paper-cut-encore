@@ -1,0 +1,13 @@
+SAVE_FOLDER_TITLE = Save folder
+SAVE_FOLDER_OPEN = Save folder
+SAVE_FOLDER_OPEN_ABOUT = Opens the folder with your saves and settings.
+SAVE_FOLDER_FAILED = The folder couldn't be opened. It is here:\n%s
+SAVE_FOLDER_PORTABLE = Portable mode
+SAVE_FOLDER_PORTABLE_ABOUT = Keeps everything beside the program, as on a USB stick, or no longer there.
+SAVE_FOLDER_PORTABLE_ALWAYS = Everything is beside the program already:\n%s
+SAVE_FOLDER_PORTABLE_NONE = An app on a phone has no such place.
+SAVE_FOLDER_PORTABLE_ASK = Keep the settings and saves beside the program?\nThey are copied there at the next start.\nThose here stay as they are.
+SAVE_FOLDER_PORTABLE_LEAVE = Leave portable mode?\nFrom the next start, the settings and saves of the system's folder are used again.\nThose beside the program stay there.
+SAVE_FOLDER_PORTABLE_YES = Yes
+SAVE_FOLDER_PORTABLE_DONE = Done. It counts from the next start.
+SAVE_FOLDER_PORTABLE_FAILED = The program's folder can't be written:\n%s

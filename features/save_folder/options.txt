@@ -1,0 +1,5 @@
+# Where the saves are.
+group = saves
+title = SAVE_FOLDER_TITLE
+open = button, SAVE_FOLDER_OPEN
+portable = button, SAVE_FOLDER_PORTABLE

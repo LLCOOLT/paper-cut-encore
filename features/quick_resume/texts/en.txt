@@ -1,0 +1,2 @@
+QUICK_RESUME_DONE = Back where you stopped
+QUICK_RESUME_FAILED = Where you are can't be kept: is the disk full?\nSave at a Save Block.

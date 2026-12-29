@@ -1,0 +1,13 @@
+SAVE_BACKUPS_RESTORE = Restore a backup
+SAVE_BACKUPS_RESTORE_ABOUT = Puts one of a file's dated copies back.\nThe file as it is now becomes a backup too,\nso this can be undone.
+SAVE_BACKUPS_NONE = There is no backup of a file yet.
+SAVE_BACKUPS_FILES = The backups of which file?
+SAVE_BACKUPS_FILE = File %s: %s
+SAVE_BACKUPS_LIST = Which backup of file %s?
+SAVE_BACKUPS_ROW = %s
+SAVE_BACKUPS_ROW_MORE = %s (%s)
+SAVE_BACKUPS_ASK = Put file %s back as it was\nsaved on %s?
+SAVE_BACKUPS_YES = Put it back
+SAVE_BACKUPS_DONE = File %s is as it was then.\nThe game goes to the title screen now.
+SAVE_BACKUPS_FAILED = That didn't work.\nYour save is as it was.
+SAVE_BACKUPS_BACK = File %s is as it was then.

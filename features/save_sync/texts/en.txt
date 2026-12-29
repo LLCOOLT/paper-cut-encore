@@ -1,0 +1,8 @@
+SAVE_SYNC_PUT = Saved to the sync folder, too
+SAVE_SYNC_BROUGHT = Saves brought from the sync folder: %s
+SAVE_SYNC_FAILED = The sync folder couldn't be used.
+SAVE_SYNC_ASK = File %s changed here and in the folder.\nWhich one do you want to keep?\nThe other one stays in the backups.
+SAVE_SYNC_THIS = This device's (%s)
+SAVE_SYNC_THEIRS = The folder's (%s)
+SAVE_SYNC_DONE = File %s is the folder's now.\nThe game goes back to the title.
+SAVE_SYNC_WAITS = A save in the sync folder isn't all there yet.\nIt is left until the next start.

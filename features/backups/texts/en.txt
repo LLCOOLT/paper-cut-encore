@@ -1,0 +1,10 @@
+BACKUPS_MAKE = Make a backup
+BACKUPS_RESTORE = Put a backup back
+BACKUPS_MADE = Backup made
+BACKUPS_NOT_MADE = Backup failed
+BACKUPS_LIST = Which backup?
+BACKUPS_NONE = There is no backup yet.
+BACKUPS_ASK = Put the backup of %s back?\nWhat you have now is backed up first, and the game starts again.
+BACKUPS_YES = Put it back
+BACKUPS_DONE = Close the game and open it again:\neverything is put back as it starts.
+BACKUPS_FAILED = That didn't work.\nYour saves are as they were.

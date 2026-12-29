@@ -1,0 +1,9 @@
+GAMECUBE_VERSIONS_TITLE = From the Japanese release
+GAMECUBE_VERSIONS_ALL = All of these
+GAMECUBE_VERSIONS_ALL_ABOUT = Everything on this page except the screen\nflashes, whatever the other switches say.
+GAMECUBE_VERSIONS_FROGS = Hooktail fears frogs
+GAMECUBE_VERSIONS_FROGS_ABOUT = Hooktail and the message about her speak of\nfrogs, not of crickets. For English texts.
+GAMECUBE_VERSIONS_CROWD = 1000 X-Nauts
+GAMECUBE_VERSIONS_CROWD_ABOUT = The crowd of X-Nauts in Rogueport's harbor\nat the start is 1000 strong instead of 400.
+GAMECUBE_VERSIONS_FLASHES = Screen flashes
+GAMECUBE_VERSIONS_FLASHES_ABOUT = The flashes of the Great Tree's time bomb\nand of the Shadow Queen's return as they\nfirst were. Warning: rapidly flashing light.
