@@ -1,0 +1,20 @@
+# Super Paper Mario and Sticker Star guest links, Pixls, Flip to 3D, bosses, foes, Kersti, Things, and looks.
+group = extras
+title = SPM_GUESTS_TITLE
+hub = button, SPM_GUESTS_HUB
+spm_link = button, SPM_GUESTS_SPM_LINK
+ss_link = button, SPM_GUESTS_SS_LINK
+spm_sprites = switch, off, SPM_GUESTS_SPM_SPRITES
+pixls = switch, on, SPM_GUESTS_PIXLS
+active_pixl = choice none tippi thoreau boomer slim thudley carrie fleep cudge dottie barry dashell piccolo, tippi, SPM_GUESTS_ACTIVE_PIXL
+pixl_moves = choice ttyd own, own, SPM_GUESTS_PIXL_MOVES
+pixl_join = choice bosses partner start, bosses, SPM_GUESTS_PIXL_JOIN
+spm_bosses = switch, on, SPM_GUESTS_SPM_BOSSES
+spm_bosses_hub = button, SPM_GUESTS_SPM_BOSSES_HUB
+spm_foes = switch, on, SPM_GUESTS_SPM_FOES
+ss_kersti = switch, on, SPM_GUESTS_SS_KERSTI
+ss_kersti_ask = button, SPM_GUESTS_SS_KERSTI_ASK
+ss_bosses = switch, on, SPM_GUESTS_SS_BOSSES
+ss_things = switch, on, SPM_GUESTS_SS_THINGS
+ss_things_shop = button, SPM_GUESTS_SS_THINGS_SHOP
+ss_looks = switch, off, SPM_GUESTS_SS_LOOKS

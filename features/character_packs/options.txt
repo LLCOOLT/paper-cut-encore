@@ -1,0 +1,10 @@
+# User-supplied Character Packs (pack.ini + PNG sprite sheets) and Linked Game Texture Packs manager.
+group = extras
+title = CHARACTER_PACKS_TITLE
+enabled = switch, on, CHARACTER_PACKS_ENABLED
+choose = button, CHARACTER_PACKS_CHOOSE
+import_folder = button, CHARACTER_PACKS_IMPORT_FOLDER
+rescan = button, CHARACTER_PACKS_RESCAN
+show_hud_preview = switch, on, CHARACTER_PACKS_SHOW_HUD_PREVIEW
+linked_tex = switch, on, CHARACTER_PACKS_LINKED_TEX
+linked_tex_list = button, CHARACTER_PACKS_LINKED_TEX_LIST

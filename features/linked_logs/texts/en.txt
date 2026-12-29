@@ -1,0 +1,20 @@
+# %1, %2: numbers.
+LINKED_LOGS_TITLE = Linked games
+LINKED_LOGS_PM64 = Paper Mario 64 Tattle Log
+LINKED_LOGS_SPM = Super Paper Mario Tattle Log
+LINKED_LOGS_SS = Sticker Star Tattle Log
+LINKED_LOGS_CARDS = Card players
+LINKED_LOGS_ENEMIES = Enemies
+LINKED_LOGS_BOSSES = Bosses
+LINKED_LOGS_HEAD = Paper Mario 64 Tattle Log\nEnemies met: %1 of %2\nBosses tattled: %3 of %4
+LINKED_LOGS_ENEMIES_HEAD = Enemies met in battle: %1 of %2
+LINKED_LOGS_RIVALS_HEAD = Bosses met: %1 of %2
+LINKED_LOGS_BOSSES_HEAD = Bosses tattled: %1 of %2
+LINKED_LOGS_UNKNOWN = ???
+LINKED_LOGS_HP = HP %1
+LINKED_LOGS_NOT_LINKED = Link your own copy of this game first:\nLinked games in the launcher.
+LINKED_LOGS_NONE = Link your Paper Mario ROM first:\nLinked games in the launcher.
+LINKED_LOGS_PM64_ABOUT = Paper Mario 64's enemies that you have met and its bosses, with their HP and their Tattles.
+LINKED_LOGS_SPM_ABOUT = Super Paper Mario's enemies that you have met and its bosses, with their HP and their Tattles.
+LINKED_LOGS_SS_ABOUT = Sticker Star's bosses that you have met, with their HP and their Tattles.
+LINKED_LOGS_CARDS_ABOUT = Who plays Tattle cards on your journey, where they are and how your duels went.

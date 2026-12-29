@@ -1,0 +1,9 @@
+# External game soundtracks, per-place music overrides, and original GameCube disc (.dsp/.brstm/.stm) reader.
+group = audio
+title = OTHER_SOUNDTRACKS_TITLE
+source = choice off color_splash origami_king sticker_star, off, OTHER_SOUNDTRACKS_SOURCE
+place_music = switch, off, OTHER_SOUNDTRACKS_PLACE_MUSIC
+places_menu = button, OTHER_SOUNDTRACKS_PLACES_MENU
+gc_disc_music = switch, off, OTHER_SOUNDTRACKS_GC_DISC_MUSIC
+gc_disc_pick = button, OTHER_SOUNDTRACKS_GC_DISC_PICK
+rescan = button, OTHER_SOUNDTRACKS_RESCAN

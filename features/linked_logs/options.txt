@@ -1,0 +1,7 @@
+# The Tattle Logs of the linked games.
+group = extras
+title = LINKED_LOGS_TITLE
+pm64 = button, LINKED_LOGS_PM64
+spm = button, LINKED_LOGS_SPM
+ss = button, LINKED_LOGS_SS
+cards = button, LINKED_LOGS_CARDS

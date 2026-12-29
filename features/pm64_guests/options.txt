@@ -1,0 +1,31 @@
+# Paper Mario 64 guest content powered by the player's own linked cartridge (features/linked_cartridge).
+# Zero copyrighted game assets are bundled: sprites, icons, messages, and audio metadata are read live from the ROM.
+group = extras
+title = PM64_GUESTS_TITLE
+everything = switch, off, PM64_GUESTS_EVERYTHING
+partners = choice off boss with_partner all_start, off, PM64_GUESTS_PARTNERS
+partner_roster = button, PM64_GUESTS_PARTNER_ROSTER
+field_abilities = choice full like_partner, full, PM64_GUESTS_FIELD_ABILITIES
+stylish = switch, on, PM64_GUESTS_STYLISH
+star_spirits = switch, on, PM64_GUESTS_STAR_SPIRITS
+spirit_moves = switch, on, PM64_GUESTS_SPIRIT_MOVES
+star_beam = switch, on, PM64_GUESTS_STAR_BEAM
+spirits_open = button, PM64_GUESTS_SPIRITS_OPEN
+reunions = switch, on, PM64_GUESTS_REUNIONS
+bosses = choice off refights rogueport chapters, off, PM64_GUESTS_BOSSES
+boss_list = button, PM64_GUESTS_BOSS_LIST
+dojo = switch, on, PM64_GUESTS_DOJO
+dojo_open = button, PM64_GUESTS_DOJO_OPEN
+enemies = choice off modes bowser_places everywhere, off, PM64_GUESTS_ENEMIES
+enemies_mix = choice quarter half three_quarters all, half, PM64_GUESTS_ENEMIES_MIX
+tattle_log = button, PM64_GUESTS_TATTLE_LOG
+tattle_edit = button, PM64_GUESTS_TATTLE_EDIT
+badges = switch, off, PM64_GUESTS_BADGES
+badges_shop = button, PM64_GUESTS_BADGES_SHOP
+recipes = switch, off, PM64_GUESTS_RECIPES
+recipes_book = button, PM64_GUESTS_RECIPES_BOOK
+ttyd_look = switch, off, PM64_GUESTS_TTYD_LOOK
+sprites = choice sharp smooth, sharp, PM64_GUESTS_SPRITES
+sounds = choice off characters everywhere, off, PM64_GUESTS_SOUNDS
+jump_sound = switch, off, PM64_GUESTS_JUMP_SOUND
+hammer_sound = switch, off, PM64_GUESTS_HAMMER_SOUND

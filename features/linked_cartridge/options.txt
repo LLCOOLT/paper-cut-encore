@@ -1,0 +1,8 @@
+# The player's own cartridge file and save file of Paper Mario 64.
+group = extras
+title = LINKED_CARTRIDGE_TITLE
+link = choice no now, no, LINKED_CARTRIDGE_LINK
+forget = choice no now, no, LINKED_CARTRIDGE_FORGET
+save_link = choice no now, no, LINKED_CARTRIDGE_SAVE_LINK
+save_forget = choice no now, no, LINKED_CARTRIDGE_SAVE_FORGET
+rowf_parcel = switch, off, LINKED_CARTRIDGE_ROWF_PARCEL
