@@ -1,0 +1,6 @@
+WARDROBE_PICKER_HUE = 色あい
+WARDROBE_PICKER_SATURATION = あざやかさ
+WARDROBE_PICKER_BRIGHTNESS = 明るさ
+WARDROBE_PICKER_NAMED = Paper Cutの色
+WARDROBE_PICKER_OWN = ゲームの元の色
+WARDROBE_PICKER_HELP = {L} {R}: ほかの部分。左右: 色を変える。すぐに反映される。{X}: 元の色。{B}: もどる。

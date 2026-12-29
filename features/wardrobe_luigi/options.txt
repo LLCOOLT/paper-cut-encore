@@ -1,0 +1,16 @@
+# Colours of the player's own for Luigi. features/wardrobe does the work.
+group = extras
+title = WARDROBE_LUIGI_TITLE
+others = switch, off, WARDROBE_LUIGI_OTHERS
+cap = choice original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, original, WARDROBE_LUIGI_CAP
+cap_red = number 0 255 5, 60, WARDROBE_LUIGI_CAP_OWN_RED
+cap_green = number 0 255 5, 155, WARDROBE_LUIGI_CAP_OWN_GREEN
+cap_blue = number 0 255 5, 55, WARDROBE_LUIGI_CAP_OWN_BLUE
+overalls = choice original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, original, WARDROBE_LUIGI_OVERALLS
+overalls_red = number 0 255 5, 25, WARDROBE_LUIGI_OVERALLS_OWN_RED
+overalls_green = number 0 255 5, 80, WARDROBE_LUIGI_OVERALLS_OWN_GREEN
+overalls_blue = number 0 255 5, 245, WARDROBE_LUIGI_OVERALLS_OWN_BLUE
+outline = choice auto original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, auto, WARDROBE_LUIGI_OUTLINE
+outline_red = number 0 255 5, 50, WARDROBE_LUIGI_OUTLINE_OWN_RED
+outline_green = number 0 255 5, 50, WARDROBE_LUIGI_OUTLINE_OWN_GREEN
+outline_blue = number 0 255 5, 15, WARDROBE_LUIGI_OUTLINE_OWN_BLUE

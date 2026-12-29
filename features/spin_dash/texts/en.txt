@@ -1,0 +1,7 @@
+SPIN_DASH_TITLE = Spin Dash
+SPIN_DASH_ON = Spin Dash
+SPIN_DASH_ON_ABOUT = Press the left stick in the field: Mario dashes forward spinning, twice as fast as he runs, as in the first Paper Mario. Without a direction he spins on the spot. A jump, the hammer or any other move ends it. Not with the Slow Go badge.
+SPIN_DASH_LOOK = Spin Dash look
+SPIN_DASH_LOOK_ABOUT = Only the look; the dash is the same.
+SPIN_DASH_LOOK_TTYD = TTYD: faster and faster, in the pose of the game's unused spin move
+SPIN_DASH_LOOK_PM64 = PM64: a steady spin like Paper Mario's, with more dust behind him

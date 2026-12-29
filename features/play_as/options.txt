@@ -1,0 +1,5 @@
+# Another character in Mario's place (looks.cpp), and Luigi's jump (jump.cpp).
+group = adventure
+title = PLAY_AS_TITLE
+who = choice mario luigi peach bowser, mario, PLAY_AS_WHO
+high_jump = switch, on, PLAY_AS_HIGH_JUMP

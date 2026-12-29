@@ -1,0 +1,6 @@
+# Skins of the player's own for Mario, his partners and those he can play as. features/wardrobe/skins.cpp does the work.
+group = extras
+title = WARDROBE_SKINS_TITLE
+choose = button, WARDROBE_SKINS_CHOOSE
+paint = button, WARDROBE_SKINS_PAINT
+read = button, WARDROBE_SKINS_READ

@@ -1,0 +1,6 @@
+PLAY_AS_TITLE = Spielen als
+PLAY_AS_WHO = Spielen als
+PLAY_AS_HIGH_JUMP = Luigis höherer Sprung
+PLAY_AS_FIRE_BREATH = Feuerspeien
+PLAY_AS_FIRE_BREATH_ABOUT = Feuer auf alle Bodengegner;\nsetzt sie manchmal in Brand.
+PLAY_AS_FIRE_BREATH_HELP = Halte den linken Stick nach links.\nLass los, wenn der Stern aufleuchtet!

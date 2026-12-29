@@ -1,0 +1,4 @@
+# The costumes are chosen on Paper Cut's Wardrobe page ("costume").
+group = extras
+title = WARDROBE_COSTUMES_TITLE
+

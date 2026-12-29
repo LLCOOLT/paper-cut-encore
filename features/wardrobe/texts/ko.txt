@@ -1,0 +1,6 @@
+WARDROBE_PICKER_HUE = 색조
+WARDROBE_PICKER_SATURATION = 채도
+WARDROBE_PICKER_BRIGHTNESS = 밝기
+WARDROBE_PICKER_NAMED = Paper Cut의 색
+WARDROBE_PICKER_OWN = 게임의 원래 색
+WARDROBE_PICKER_HELP = {L} {R}: 다른 부분. 왼쪽, 오른쪽: 색 조절, 바로 적용된다. {X}: 원래 색. {B}: 뒤로.

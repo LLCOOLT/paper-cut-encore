@@ -1,0 +1,4 @@
+# How the Ultra Boots' Spring Jump starts. The game asks for the option where Mario lands.
+group = adventure
+title = SPRING_JUMP_TITLE
+standing_only = switch, off, SPRING_JUMP_STANDING_ONLY

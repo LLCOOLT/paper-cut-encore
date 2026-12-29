@@ -1,0 +1,15 @@
+# Many colours of the Wardrobe in one press.
+group = extras
+title = WARDROBE_LOOKS_TITLE
+saved = button, WARDROBE_LOOKS_SAVED
+luigi = button, WARDROBE_LOOKS_LUIGI
+wario = button, WARDROBE_LOOKS_WARIO
+waluigi = button, WARDROBE_LOOKS_WALUIGI
+fire_mario = button, WARDROBE_LOOKS_FIRE_MARIO
+ice_mario = button, WARDROBE_LOOKS_ICE_MARIO
+shadow_mario = button, WARDROBE_LOOKS_SHADOW_MARIO
+gold_mario = button, WARDROBE_LOOKS_GOLD_MARIO
+peach = button, WARDROBE_LOOKS_PEACH
+mario = button, WARDROBE_LOOKS_MARIO
+random = button, WARDROBE_LOOKS_RANDOM
+reset = button, WARDROBE_LOOKS_RESET

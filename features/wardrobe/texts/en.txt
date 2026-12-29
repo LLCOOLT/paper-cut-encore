@@ -1,0 +1,7 @@
+
+WARDROBE_PICKER_HUE = Hue
+WARDROBE_PICKER_SATURATION = Saturation
+WARDROBE_PICKER_BRIGHTNESS = Brightness
+WARDROBE_PICKER_NAMED = Paper Cut's colors
+WARDROBE_PICKER_OWN = The game's own color
+WARDROBE_PICKER_HELP = {L} {R}: another part. Left, right: mix the color; it is worn at once. {X}: the game's own. {B}: back.

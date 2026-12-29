@@ -1,0 +1,12 @@
+PLAY_AS_TITLE = Play as
+PLAY_AS_WHO = Play as
+PLAY_AS_WHO_ABOUT = Who takes Mario's place, with Mario's moves, in the field and in battles; the texts call them by their name. Bowser breathes fire where Mario swings the hammer, and has Fire Breath among his hammer moves in battles. As a paper plane, boat, roll or tube it is still Mario, and so are the pictures of the menus. Counts from the next room or battle. Saves are not changed.
+PLAY_AS_WHO_MARIO = Mario
+PLAY_AS_WHO_LUIGI = Luigi
+PLAY_AS_WHO_PEACH = Peach
+PLAY_AS_WHO_BOWSER = Bowser
+PLAY_AS_HIGH_JUMP = Luigi's higher jump
+PLAY_AS_HIGH_JUMP_ABOUT = While Luigi is picked, his jump goes a little higher and hangs a little longer at the top, as in his own games. Battles are unchanged.
+PLAY_AS_FIRE_BREATH = Fire Breath
+PLAY_AS_FIRE_BREATH_ABOUT = Breathe fire on all ground\nenemies, and maybe burn them.
+PLAY_AS_FIRE_BREATH_HELP = Hold the left stick to the left.\nLet go when the star lights up!

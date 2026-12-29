@@ -1,0 +1,3 @@
+SPIN_DASH_TITLE = スピンダッシュ
+SPIN_DASH_ON = スピンダッシュ
+SPIN_DASH_LOOK = スピンダッシュの見た目

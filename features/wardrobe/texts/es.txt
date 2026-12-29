@@ -1,0 +1,6 @@
+WARDROBE_PICKER_HUE = Tono
+WARDROBE_PICKER_SATURATION = Saturación
+WARDROBE_PICKER_BRIGHTNESS = Brillo
+WARDROBE_PICKER_NAMED = Colores de Paper Cut
+WARDROBE_PICKER_OWN = El color del juego
+WARDROBE_PICKER_HELP = {L} {R}: otra parte. Izquierda, derecha: mezclar el color; se lleva al momento. {X}: el del juego. {B}: volver.

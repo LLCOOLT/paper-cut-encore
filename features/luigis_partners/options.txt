@@ -1,0 +1,10 @@
+# Luigi's partners in the places of Mario's: features/play_as/looks.cpp shows them, paper_cut/luigi_join.cpp has them join.
+group = adventure
+title = LUIGIS_PARTNERS_TITLE
+meet = switch, off, LUIGIS_PARTNERS_MEET
+all = switch, off, LUIGIS_PARTNERS_ALL
+blooey = switch, off, LUIGIS_PARTNERS_BLOOEY
+jerry = switch, off, LUIGIS_PARTNERS_JERRY
+torque = switch, off, LUIGIS_PARTNERS_TORQUE
+hayzee = switch, off, LUIGIS_PARTNERS_HAYZEE
+screamy = switch, off, LUIGIS_PARTNERS_SCREAMY

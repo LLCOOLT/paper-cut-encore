@@ -1,0 +1,36 @@
+# The colour of the dark line round each character. features/wardrobe does the work. The first choice changes the line only
+# beside parts that have a new colour, so that the game looks as usual without one.
+group = extras
+title = WARDROBE_OUTLINES_TITLE
+mario = choice auto original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, auto, WARDROBE_OUTLINES_MARIO
+mario_red = number 0 255 5, 50, WARDROBE_OUTLINES_MARIO_OWN_RED
+mario_green = number 0 255 5, 35, WARDROBE_OUTLINES_MARIO_OWN_GREEN
+mario_blue = number 0 255 5, 15, WARDROBE_OUTLINES_MARIO_OWN_BLUE
+goombella = choice auto original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, auto, WARDROBE_OUTLINES_GOOMBELLA
+goombella_red = number 0 255 5, 65, WARDROBE_OUTLINES_GOOMBELLA_OWN_RED
+goombella_green = number 0 255 5, 40, WARDROBE_OUTLINES_GOOMBELLA_OWN_GREEN
+goombella_blue = number 0 255 5, 15, WARDROBE_OUTLINES_GOOMBELLA_OWN_BLUE
+koops = choice auto original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, auto, WARDROBE_OUTLINES_KOOPS
+koops_red = number 0 255 5, 55, WARDROBE_OUTLINES_KOOPS_OWN_RED
+koops_green = number 0 255 5, 55, WARDROBE_OUTLINES_KOOPS_OWN_GREEN
+koops_blue = number 0 255 5, 25, WARDROBE_OUTLINES_KOOPS_OWN_BLUE
+flurrie = choice auto original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, auto, WARDROBE_OUTLINES_FLURRIE
+flurrie_red = number 0 255 5, 70, WARDROBE_OUTLINES_FLURRIE_OWN_RED
+flurrie_green = number 0 255 5, 55, WARDROBE_OUTLINES_FLURRIE_OWN_GREEN
+flurrie_blue = number 0 255 5, 105, WARDROBE_OUTLINES_FLURRIE_OWN_BLUE
+vivian = choice auto original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, auto, WARDROBE_OUTLINES_VIVIAN
+vivian_red = number 0 255 5, 65, WARDROBE_OUTLINES_VIVIAN_OWN_RED
+vivian_green = number 0 255 5, 25, WARDROBE_OUTLINES_VIVIAN_OWN_GREEN
+vivian_blue = number 0 255 5, 65, WARDROBE_OUTLINES_VIVIAN_OWN_BLUE
+bobbery = choice auto original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, auto, WARDROBE_OUTLINES_BOBBERY
+bobbery_red = number 0 255 5, 40, WARDROBE_OUTLINES_BOBBERY_OWN_RED
+bobbery_green = number 0 255 5, 25, WARDROBE_OUTLINES_BOBBERY_OWN_GREEN
+bobbery_blue = number 0 255 5, 10, WARDROBE_OUTLINES_BOBBERY_OWN_BLUE
+mowz = choice auto original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, auto, WARDROBE_OUTLINES_MOWZ
+mowz_red = number 0 255 5, 70, WARDROBE_OUTLINES_MOWZ_OWN_RED
+mowz_green = number 0 255 5, 30, WARDROBE_OUTLINES_MOWZ_OWN_GREEN
+mowz_blue = number 0 255 5, 30, WARDROBE_OUTLINES_MOWZ_OWN_BLUE
+yoshi = choice auto original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, auto, WARDROBE_OUTLINES_YOSHI
+yoshi_red = number 0 255 5, 30, WARDROBE_OUTLINES_YOSHI_OWN_RED
+yoshi_green = number 0 255 5, 50, WARDROBE_OUTLINES_YOSHI_OWN_GREEN
+yoshi_blue = number 0 255 5, 15, WARDROBE_OUTLINES_YOSHI_OWN_BLUE

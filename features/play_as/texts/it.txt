@@ -1,0 +1,6 @@
+PLAY_AS_TITLE = Gioca come
+PLAY_AS_WHO = Gioca come
+PLAY_AS_HIGH_JUMP = Salto più alto di Luigi
+PLAY_AS_FIRE_BREATH = Soffio infuocato
+PLAY_AS_FIRE_BREATH_ABOUT = Sputa fuoco sui nemici di\nterra e può bruciarli.
+PLAY_AS_FIRE_BREATH_HELP = Tieni la levetta sinistra a sinistra.\nLasciala quando la stella si accende!

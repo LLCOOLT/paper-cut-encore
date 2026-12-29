@@ -1,0 +1,20 @@
+# Colours of the player's own for the banners of the status bar and the pages of the menu. features/wardrobe does the work.
+group = extras
+title = WARDROBE_BAR_TITLE
+hp = choice original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, original, WARDROBE_BAR_HP
+hp_red = number 0 255 5, 255, WARDROBE_BAR_HP_OWN_RED
+hp_green = number 0 255 5, 140, WARDROBE_BAR_HP_OWN_GREEN
+hp_blue = number 0 255 5, 150, WARDROBE_BAR_HP_OWN_BLUE
+fp = choice original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, original, WARDROBE_BAR_FP
+fp_red = number 0 255 5, 225, WARDROBE_BAR_FP_OWN_RED
+fp_green = number 0 255 5, 140, WARDROBE_BAR_FP_OWN_GREEN
+fp_blue = number 0 255 5, 30, WARDROBE_BAR_FP_OWN_BLUE
+star_power = choice original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, original, WARDROBE_BAR_STAR_POWER
+star_power_red = number 0 255 5, 110, WARDROBE_BAR_STAR_POWER_OWN_RED
+star_power_green = number 0 255 5, 165, WARDROBE_BAR_STAR_POWER_OWN_GREEN
+star_power_blue = number 0 255 5, 210, WARDROBE_BAR_STAR_POWER_OWN_BLUE
+menu = choice original red luigi_green wario_yellow waluigi_purple white blue navy sky_blue pink orange black gold brown custom, original, WARDROBE_BAR_MENU
+menu_red = number 0 255 5, 110, WARDROBE_BAR_MENU_OWN_RED
+menu_green = number 0 255 5, 90, WARDROBE_BAR_MENU_OWN_GREEN
+menu_blue = number 0 255 5, 180, WARDROBE_BAR_MENU_OWN_BLUE
+theme = choice original night forest ocean candy high_contrast, original, WARDROBE_BAR_THEME

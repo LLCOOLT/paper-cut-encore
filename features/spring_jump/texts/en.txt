@@ -1,0 +1,3 @@
+SPRING_JUMP_TITLE = Spring Jump
+SPRING_JUMP_STANDING_ONLY = Spring Jump from standing only
+SPRING_JUMP_STANDING_ONLY_ABOUT = Turning the stick while Mario comes down no longer springs him up\nas he lands: the Spring Jump is wound up on the ground.

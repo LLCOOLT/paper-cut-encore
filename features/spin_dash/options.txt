@@ -1,0 +1,5 @@
+# Mario dashes forward spinning.
+group = adventure
+title = SPIN_DASH_TITLE
+on = switch, off, SPIN_DASH_ON
+look = choice ttyd pm64, ttyd, SPIN_DASH_LOOK

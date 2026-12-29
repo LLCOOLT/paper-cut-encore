@@ -1,0 +1,6 @@
+PLAY_AS_TITLE = Jouer avec
+PLAY_AS_WHO = Jouer avec
+PLAY_AS_HIGH_JUMP = Saut plus haut de Luigi
+PLAY_AS_FIRE_BREATH = Souffle de feu
+PLAY_AS_FIRE_BREATH_ABOUT = Crache du feu sur les ennemis\nau sol et peut les enflammer.
+PLAY_AS_FIRE_BREATH_HELP = Maintenez le stick gauche à gauche.\nLâchez quand l'étoile s'allume !

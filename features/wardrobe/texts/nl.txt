@@ -1,0 +1,6 @@
+WARDROBE_PICKER_HUE = Tint
+WARDROBE_PICKER_SATURATION = Verzadiging
+WARDROBE_PICKER_BRIGHTNESS = Helderheid
+WARDROBE_PICKER_NAMED = Kleuren van Paper Cut
+WARDROBE_PICKER_OWN = De kleur van het spel
+WARDROBE_PICKER_HELP = {L} {R}: ander deel. Links, rechts: meng de kleur; meteen gedragen. {X}: die van het spel. {B}: terug.

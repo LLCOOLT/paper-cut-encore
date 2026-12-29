@@ -1,0 +1,5 @@
+# Two partners talk while Mario sleeps at an inn.
+group = extras
+title = INN_CHATS_TITLE
+script = inn_chats.as
+on = switch, off, INN_CHATS_ON

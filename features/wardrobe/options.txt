@@ -1,0 +1,2 @@
+# Colours of the player's own for parts of the characters. The choices are Paper Cut's ("cosmetic_cap" and the others),
+# on its Wardrobe page.

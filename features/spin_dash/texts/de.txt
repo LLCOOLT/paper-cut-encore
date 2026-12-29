@@ -1,0 +1,3 @@
+SPIN_DASH_TITLE = Spin Dash
+SPIN_DASH_ON = Spin Dash
+SPIN_DASH_LOOK = Spin-Dash-Look

@@ -1,0 +1,6 @@
+PLAY_AS_TITLE = プレイするキャラクター
+PLAY_AS_WHO = プレイするキャラクター
+PLAY_AS_HIGH_JUMP = ルイージのハイジャンプ
+PLAY_AS_FIRE_BREATH = ファイアブレス
+PLAY_AS_FIRE_BREATH_ABOUT = 地上の　すべての　てきに　ほのおを　はく\nときどき　『ほのお』に　する
+PLAY_AS_FIRE_BREATH_HELP = Lスティックを左にたおし続けて、\n星が光ったらはなそう！
