@@ -1,0 +1,3 @@
+title = TIMED_TITLE
+about = TIMED_TITLE
+script = timed.as

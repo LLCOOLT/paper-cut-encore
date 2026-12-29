@@ -1,0 +1,11 @@
+TITLE_MENU_WHAT = What do you want to do?
+TITLE_MENU_PLAY = Play
+TITLE_MENU_MODES = Modes
+TITLE_MENU_ONLINE = Multiplayer
+TITLE_MENU_SETTINGS = Settings
+TITLE_MENU_NOTE_PLAY = Your save files: go on with one, or start a new adventure.
+TITLE_MENU_NOTE_MODES = Party games and battles, on a file of their own that is never saved.
+TITLE_MENU_NOTE_ONLINE = Play together on this screen or online: the adventure, party games, who plays whom, invites.
+TITLE_MENU_NOTE_SETTINGS = Paper Cut's settings, in the game's own book.
+TITLE_MENU_MODES_ABOUT = Which mode do you want to play? It has a game of its own, which is never saved.
+TITLE_MENU_OPTION_ROW = %s: %s

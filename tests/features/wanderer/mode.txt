@@ -1,0 +1,3 @@
+title = WANDERER_TITLE
+about = WANDERER_TITLE
+script = wanderer.as

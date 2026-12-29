@@ -1,0 +1,5 @@
+group = general
+title = LAUNCHER_PREFS_TITLE
+skip = switch, off, LAUNCHER_PREFS_SKIP
+sounds = switch, on, LAUNCHER_PREFS_SOUNDS
+back = button, LAUNCHER_PREFS_BACK

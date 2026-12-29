@@ -1,0 +1,5 @@
+# %s: bosses beaten, bosses in all, HP left.
+SHORT_RUSH_TITLE = Short Rush
+SHORT_RUSH_ABOUT = Three bosses in a row.\nThe HP you have left is all you get for the next one.
+SHORT_RUSH_WON = Short Rush complete!\nYou beat %s of %s bosses and have %s HP left.
+SHORT_RUSH_LOST = Short Rush is over.\nYou beat %s of %s bosses.

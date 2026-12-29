@@ -1,0 +1,19 @@
+# The button of the controller, or the direction of one of its sticks, that does the job of each of the game's buttons.
+group = controls
+title = BINDINGS_PAD_TITLE
+a = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, a, BINDINGS_PAD_A
+b = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, b, BINDINGS_PAD_B
+x = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, x, BINDINGS_PAD_X
+y = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, y, BINDINGS_PAD_Y
+l = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, lb, BINDINGS_PAD_L
+r = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, rb, BINDINGS_PAD_R
+zl = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, lt, BINDINGS_PAD_ZL
+zr = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, rt, BINDINGS_PAD_ZR
+plus = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, start, BINDINGS_PAD_PLUS
+minus = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, back, BINDINGS_PAD_MINUS
+dpad_up = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, up, BINDINGS_PAD_DPAD_UP
+dpad_down = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, down, BINDINGS_PAD_DPAD_DOWN
+dpad_left = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, left, BINDINGS_PAD_DPAD_LEFT
+dpad_right = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, right, BINDINGS_PAD_DPAD_RIGHT
+stick_press = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, ls, BINDINGS_PAD_STICK_PRESS
+right_stick_press = choice none a b x y lb rb lt rt start back up down left right ls rs ls_left ls_up ls_right ls_down rs_left rs_up rs_right rs_down, rs, BINDINGS_PAD_RIGHT_STICK_PRESS

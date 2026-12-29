@@ -1,0 +1,7 @@
+FIRST_SETUP_TITLE = Before you play
+FIRST_SETUP_AGAIN = Set up again
+FIRST_SETUP_AGAIN_ABOUT = Asks for the options that make the game easy to\nread and comfortable, when you close this menu.
+FIRST_SETUP_AGAIN_NO = Not now
+FIRST_SETUP_AGAIN_NOW = Ask me
+FIRST_SETUP_LIST = Before you play. You can change all of these\nany time in the options.
+FIRST_SETUP_ROW = %s: %s

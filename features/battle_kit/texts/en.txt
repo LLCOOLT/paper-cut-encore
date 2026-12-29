@@ -1,0 +1,128 @@
+BATTLE_KIT_PAGE = -
+BATTLE_KIT_ROWS = -
+BATTLE_KIT_NOTICE = -
+BATTLE_KIT_MORE = More...
+
+# Choices that several modes have.
+BATTLE_KIT_KEEP = Back
+BATTLE_KIT_LOADOUT_OWN = As you are
+BATTLE_KIT_LOADOUT_OWN_ABOUT = You fight with your own level, badges and items.
+BATTLE_KIT_LOADOUT_MIDDLE = Mid-game
+BATTLE_KIT_LOADOUT_MIDDLE_ABOUT = Level 15: 30 HP, 25 FP, Super Boots, Super Hammer, four Crystal Stars, all partners and eight items.
+BATTLE_KIT_LOADOUT_LATE = Late game
+BATTLE_KIT_LOADOUT_LATE_ABOUT = Level 30: 60 HP, 50 FP, Ultra Boots, Ultra Hammer, all Crystal Stars, all partners at their best and eight items.
+BATTLE_KIT_BADGES_OWN = Your badges
+BATTLE_KIT_BADGES_OWN_ABOUT = Your own badges, or none with the other loadouts.
+BATTLE_KIT_BADGES_POWER = Power
+BATTLE_KIT_BADGES_POWER_ABOUT = Power Plus, Power Jump, Power Smash, Charge, Power Rush and Close Call, as far as the BP goes.
+BATTLE_KIT_BADGES_GUARD = Guard
+BATTLE_KIT_BADGES_GUARD_ABOUT = Defend Plus, Damage Dodge, HP Plus, Feeling Fine, Last Stand and Happy Heart, as far as the BP goes.
+BATTLE_KIT_BADGES_FLOWER = Flower
+BATTLE_KIT_BADGES_FLOWER_ABOUT = FP Plus, Flower Saver, Quake Hammer, Multibounce, Happy Flower and Fire Drive, as far as the BP goes.
+BATTLE_KIT_BADGES_SHOW = Showtime
+BATTLE_KIT_BADGES_SHOW_ABOUT = Super Appeal, Timing Tutor, Power Bounce, Refund, Pretty Lucky and Simplifier, as far as the BP goes.
+
+BATTLE_KIT_MEDAL_PAR = Par
+BATTLE_KIT_MEDAL_UNTOUCHED = Untouched
+BATTLE_KIT_MEDAL_ENCORE = Encore
+BATTLE_KIT_MEDAL_NONE = none
+
+# Once a file is played the game's own names stand in the place of those of the bosses and the teams (game_names.cpp).
+BATTLE_KIT_BOSS_CRUMP = Lord Crump
+BATTLE_KIT_BOSS_BLOOPER = Blooper
+BATTLE_KIT_BOSS_GOLD_FUZZY = Gold Fuzzy
+BATTLE_KIT_BOSS_HOOKTAIL = Hooktail
+BATTLE_KIT_BOSS_SIRENS = The Three Shadows
+BATTLE_KIT_BOSS_MAGNUS = Magnus von Grapple
+BATTLE_KIT_BOSS_GRUBBA = Macho Grubba
+BATTLE_KIT_BOSS_DOOPLISS = Doopliss
+BATTLE_KIT_BOSS_CORTEZ = Cortez
+BATTLE_KIT_BOSS_CRUMP_SHIP = Lord Crump at sea
+BATTLE_KIT_BOSS_SMORG = Smorg
+BATTLE_KIT_BOSS_MAGNUS_2 = Magnus von Grapple 2.0
+BATTLE_KIT_BOSS_GLOOMTAIL = Gloomtail
+BATTLE_KIT_BOSS_GRODUS = Sir Grodus
+BATTLE_KIT_BOSS_BOWSER = Bowser and Kammy
+BATTLE_KIT_BOSS_QUEEN = The Shadow Queen
+BATTLE_KIT_BOSS_RAWK_HAWK = Rawk Hawk
+BATTLE_KIT_BOSS_BONETAIL = Bonetail
+BATTLE_KIT_BOSS_WHACKA = Whacka
+BATTLE_KIT_BOSS_PRINCE_MUSH = Prince Mush
+
+BATTLE_KIT_TEAM_CHAMPION = Rawk Hawk
+BATTLE_KIT_TEAM_1 = The Koopinator
+BATTLE_KIT_TEAM_2 = Chomp Country
+BATTLE_KIT_TEAM_3 = Hamma, Bamma, and Flare
+BATTLE_KIT_TEAM_4 = Craw-Daddy
+BATTLE_KIT_TEAM_5 = The Magikoopa Masters
+BATTLE_KIT_TEAM_6 = The Fuzz
+BATTLE_KIT_TEAM_7 = The Shellshockers
+BATTLE_KIT_TEAM_8 = The Poker Faces
+BATTLE_KIT_TEAM_9 = The Tiny Spinies
+BATTLE_KIT_TEAM_10 = The Iron Adonis Twins
+BATTLE_KIT_TEAM_11 = The Hand-It-Overs
+BATTLE_KIT_TEAM_12 = The Bob-omb Squad
+BATTLE_KIT_TEAM_13 = The Punk Rocks
+BATTLE_KIT_TEAM_14 = The Mind-Bogglers
+BATTLE_KIT_TEAM_15 = Spike Storm
+BATTLE_KIT_TEAM_16 = The Dead Bones
+BATTLE_KIT_TEAM_17 = The Pokey Triplets
+BATTLE_KIT_TEAM_18 = The KP Koopas
+BATTLE_KIT_TEAM_19 = The Goomba Bros.
+BATTLE_KIT_TEAM_WINGS = Wings of Night
+BATTLE_KIT_TEAM_DESTRUCTORS = The Destructors
+
+# %s: the number.
+BATTLE_KIT_RULE_HURT = Take damage at least %s times.
+BATTLE_KIT_RULE_NO_JUMP = Don't jump on anyone.
+BATTLE_KIT_RULE_NO_HAMMER = Don't use the hammer.
+BATTLE_KIT_RULE_NO_FP = Don't use FP.
+BATTLE_KIT_RULE_NO_SPECIAL = Don't use special moves.
+BATTLE_KIT_RULE_NO_ITEM = Don't use items.
+BATTLE_KIT_RULE_NO_CHANGE = Don't change partners.
+BATTLE_KIT_RULE_TURNS = Win within %s turns.
+BATTLE_KIT_RULE_SPECIAL = Use a special move.
+BATTLE_KIT_RULE_APPEAL = Appeal to the crowd.
+BATTLE_KIT_RULE_APPEALS = Appeal to the crowd %s times.
+BATTLE_KIT_RULE_DAMAGE = Win before you take %s damage.
+BATTLE_KIT_RULE_WAIT = Don't attack in the first %s turns.
+BATTLE_KIT_RULE_PARTNER_OFF = Your partner must not do damage.
+BATTLE_KIT_RULE_MARIO_OFF = Only your partner may do damage.
+
+# What has to be done in a puzzle or in a battle of one's own. The sentences follow one another.
+BATTLE_KIT_GOAL_WIN = Win within %s turns.
+# %s: waves, turns.
+BATTLE_KIT_GOAL_WAVES = Win %s battles within %s turns.
+BATTLE_KIT_GOAL_SURVIVE = Hold out for %s turns.
+# %s.%s: stars.
+BATTLE_KIT_GOAL_STAR_POWER = Earn %s.%s star power.
+BATTLE_KIT_GOAL_PARTNER = Your partner must not fall.
+BATTLE_KIT_GOAL_NO_HITS = Don't hit anyone yourself: superguards only.
+BATTLE_KIT_GOAL_ITEMS = Use items only.
+BATTLE_KIT_GOAL_NO_COMMANDS = No action command may succeed.
+BATTLE_KIT_GOAL_FINISHER_JUMP = The last blow has to be a jump.
+BATTLE_KIT_GOAL_FINISHER_HAMMER = The last blow has to be the hammer's.
+BATTLE_KIT_GOAL_FINISHER_SPECIAL = The last blow has to be a special move.
+BATTLE_KIT_GOAL_FINISHER_ITEM = The last blow has to come from an item.
+BATTLE_KIT_GOAL_FINISHER_PARTNER = The last blow has to be your partner's.
+BATTLE_KIT_GOAL_FIRST = First to fall: %s.
+BATTLE_KIT_GOAL_LAST = Last to fall: %s.
+BATTLE_KIT_GOAL_SUPERGUARDS = Superguards: at least %s.
+BATTLE_KIT_RULES = Not allowed: %s.
+BATTLE_KIT_NO_ITEMS = items
+BATTLE_KIT_NO_DAMAGE = taking damage
+BATTLE_KIT_NO_JUMP = jumping
+BATTLE_KIT_NO_HAMMER = the hammer
+BATTLE_KIT_NO_SPECIAL = special moves
+BATTLE_KIT_FAULT_ROUNDS = That took too many turns.
+BATTLE_KIT_FAULT_RULE = That was not allowed.
+BATTLE_KIT_FAULT_PARTNER = Your partner has fallen.
+BATTLE_KIT_FAULT_HIT = You hit somebody yourself.
+BATTLE_KIT_FAULT_ITEMS = That was more than items.
+BATTLE_KIT_FAULT_COMMAND = An action command succeeded.
+BATTLE_KIT_FAULT_ORDER = They fell in the wrong order.
+BATTLE_KIT_FAULT_FLED = You ran away.
+BATTLE_KIT_FAULT_LOST = You were beaten.
+BATTLE_KIT_FAULT_SUPERGUARDS = There were not enough superguards.
+BATTLE_KIT_FAULT_STAR_POWER = That was not enough star power.
+BATTLE_KIT_FAULT_FINISHER = The last blow was the wrong one.

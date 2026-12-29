@@ -1,0 +1,2 @@
+WHATS_NEW_HEAD = What's new in Paper Cut Encore %s
+WHATS_NEW_ALL = The full list on the web

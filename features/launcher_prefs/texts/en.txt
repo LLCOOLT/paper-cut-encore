@@ -1,0 +1,7 @@
+LAUNCHER_PREFS_TITLE = Launcher
+LAUNCHER_PREFS_SKIP = Skip the launcher
+LAUNCHER_PREFS_SKIP_ABOUT = Starts straight into your last played game when it is already prepared. Pass --launcher or use Back to the launcher to open it again.
+LAUNCHER_PREFS_SOUNDS = Launcher sounds
+LAUNCHER_PREFS_SOUNDS_ABOUT = Plays soft paper and wooden click sounds while browsing the launcher.
+LAUNCHER_PREFS_BACK = Back to the launcher
+LAUNCHER_PREFS_BACK_ABOUT = Saves your settings and returns to the Paper Cut Encore launcher window.

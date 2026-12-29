@@ -1,0 +1,4 @@
+# A short boss rush: bosses in a row, and the HP that is left goes into the next battle.
+title = SHORT_RUSH_TITLE
+about = SHORT_RUSH_ABOUT
+script = short_rush.as

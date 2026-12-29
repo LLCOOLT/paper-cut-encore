@@ -1,0 +1,3 @@
+title = KINDS_TITLE
+about = KINDS_TITLE
+script = kinds.as

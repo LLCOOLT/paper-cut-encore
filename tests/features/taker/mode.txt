@@ -1,0 +1,4 @@
+# For the test: a mode that spoils the player's file as much as it can.
+title = TAKER_TITLE
+about = TAKER_ABOUT
+script = taker.as

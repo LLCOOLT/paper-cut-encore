@@ -1,0 +1,5 @@
+# The options that make the game readable and comfortable, one after the other (ask.txt). "again" is a button: the program
+# sets it back to "no".
+group = general
+title = FIRST_SETUP_TITLE
+again = choice no now, no, FIRST_SETUP_AGAIN

@@ -1,0 +1,4 @@
+TAKER_TITLE = Taker
+TAKER_ABOUT = Spoils the file.
+TAKER_PRESS = Press me
+TAKER_PRESS_ABOUT = Writes a line in the log.

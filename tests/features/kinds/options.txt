@@ -1,0 +1,8 @@
+# For the test: an option of each kind, and values in the settings file that can't be.
+group = general
+title = KINDS_TITLE
+switch = switch, on, KINDS_SWITCH
+choice = choice easy normal hard, normal, KINDS_CHOICE
+number = number 50 200 25, 100, KINDS_NUMBER
+wrong = choice easy hard, easy, KINDS_CHOICE
+missing = number 0 9 1, 7, KINDS_NUMBER

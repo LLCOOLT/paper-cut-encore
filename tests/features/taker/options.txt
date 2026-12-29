@@ -1,0 +1,4 @@
+group = general
+title = TAKER_TITLE
+script = button.as
+press = button, TAKER_PRESS

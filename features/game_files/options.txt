@@ -1,0 +1,4 @@
+# The player's own copies of games: whether the program can use a file or a folder, and what to do when it can't.
+group = tools
+title = GAME_FILES_TITLE
+check = button, GAME_FILES_CHECK
