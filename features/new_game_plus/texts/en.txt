@@ -1,0 +1,10 @@
+NEW_GAME_PLUS_TITLE = New Game+
+NEW_GAME_PLUS_KEEP = New Game+
+NEW_GAME_PLUS_KEEP_ABOUT = A new file starts with this, copied from the save file chosen below.\nChoose before you start the new file.
+NEW_GAME_PLUS_KEEP_OFF = Off
+NEW_GAME_PLUS_KEEP_STATS = Level and stats
+NEW_GAME_PLUS_KEEP_BADGES = Level, stats and badges
+NEW_GAME_PLUS_KEEP_TATTLES = Level, stats, badges and Tattle Log
+NEW_GAME_PLUS_FROM = New Game+ from file
+NEW_GAME_PLUS_FROM_ABOUT = The save file New Game+ copies from.
+NEW_GAME_PLUS_EMPTY = File %s is empty: nothing was copied for New Game+.

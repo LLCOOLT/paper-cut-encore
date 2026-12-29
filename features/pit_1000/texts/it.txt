@@ -1,0 +1,5 @@
+PIT_1000_DEEPER = Piano %s. Continui?\nSe ti fermi, potrai ripartire da questo piano un'altra volta.
+PIT_1000_DEEPER_BOARD = Piano %s. Continui?\nQuesta partita vale per la classifica e finisce se ti fermi.
+PIT_1000_YES = Più giù!
+PIT_1000_STOP = Fermati qui
+PIT_1000_NEW_RULE = Il piano %s porta una nuova regola: %s.\n%s

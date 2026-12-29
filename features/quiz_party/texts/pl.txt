@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = Quiz
+QUIZ_PARTY_ABOUT = Pytania o przedmioty, odznaki i wrogów\ndla jednego do czterech graczy.

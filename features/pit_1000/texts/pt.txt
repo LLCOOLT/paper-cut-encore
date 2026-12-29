@@ -1,0 +1,5 @@
+PIT_1000_DEEPER = Andar %s. Continuar?\nSe parar aqui, você pode seguir deste andar outra hora.
+PIT_1000_DEEPER_BOARD = Andar %s. Continuar?\nEsta corrida vale para o placar e acaba se você parar.
+PIT_1000_YES = Mais fundo!
+PIT_1000_STOP = Parar aqui
+PIT_1000_NEW_RULE = O andar %s traz uma nova regra: %s.\n%s

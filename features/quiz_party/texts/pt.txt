@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = Festa do quiz
+QUIZ_PARTY_ABOUT = Perguntas sobre itens, insígnias e inimigos\npara um a quatro jogadores.

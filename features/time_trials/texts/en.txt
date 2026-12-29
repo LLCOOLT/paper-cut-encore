@@ -1,0 +1,5 @@
+TIME_TRIALS_TITLE = Time Trials
+TIME_TRIALS_ABOUT = Run a course through the world against the clock.\nYour file is as before when you come back.
+TIME_TRIALS_WHICH = Which course?
+TIME_TRIALS_NONE = No course is open yet.\nThe first opens with chapter 2.
+TIME_TRIALS_NOT_NOW = Not now

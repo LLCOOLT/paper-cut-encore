@@ -1,0 +1,5 @@
+TROPHY_ROOM_TITLE = Trophy room
+TROPHY_ROOM_ABOUT = Crystal Stars, beaten bosses and\neverything else you have achieved.
+TROPHY_ROOM_PLAQUES = Plaques: %s of %s
+TROPHY_ROOM_NO_WAY = There is no way to the room now.
+TROPHY_ROOM_NO = Never mind

@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = クイズパーティー
+QUIZ_PARTY_ABOUT = アイテムやバッジ、てきについての クイズ。\n1人から4人で あそべます。

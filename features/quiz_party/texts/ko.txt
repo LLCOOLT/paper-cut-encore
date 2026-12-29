@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = 퀴즈 파티
+QUIZ_PARTY_ABOUT = 아이템, 배지, 적에 관한 문제를\n1명에서 4명까지 함께 풉니다.

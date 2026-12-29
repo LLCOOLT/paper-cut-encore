@@ -1,0 +1,1 @@
+LUIGI_CHALLENGE_RULE_ABOUT = Mario nunca sube de nivel. A cambio, cada medalla cuesta 1 PM y empieza con más PM.

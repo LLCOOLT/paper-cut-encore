@@ -1,0 +1,17 @@
+THIS_WEEK_TITLE = This week
+THIS_WEEK_ABOUT = What changes with the date:\nthe battle of the week and more.
+THIS_WEEK_STATUS = %s. This week's boss: %s!
+THIS_WEEK_BEST = Your best this week: beaten in %s turns.
+THIS_WEEK_NO_BEST = You haven't beaten it yet this week.
+THIS_WEEK_STREAK = Days in a row: %s. The longest: %s.
+THIS_WEEK_FIGHT = Fight this week's boss
+THIS_WEEK_BINGO = Today's bingo card %s
+THIS_WEEK_BINGO_ON = (yours)
+THIS_WEEK_QUIZ = Today's quiz %s
+THIS_WEEK_QUIZ_BEST = (%s right)
+THIS_WEEK_TOWER = Today's Paper Tower
+THIS_WEEK_PIT = Pit of 1000 Trials
+THIS_WEEK_BILL = This week's bill at the Box Office
+THIS_WEEK_WON = %s is beaten, in %s turns!
+THIS_WEEK_LOST = Not this time. The week is still long!
+THIS_WEEK_NEW_BEST = That's your best this week!

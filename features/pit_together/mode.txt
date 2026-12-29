@@ -1,0 +1,4 @@
+# Pit of 100 Trials in co-op: from the first floor down, with the floor and the time on the screen.
+title = PIT_TOGETHER_TITLE
+about = PIT_TOGETHER_ABOUT
+script = pit_together.as

@@ -1,0 +1,5 @@
+PIT_1000_DEEPER = Étage %s. Continuer ?\nSi tu t'arrêtes, tu pourras repartir de cet étage une autre fois.
+PIT_1000_DEEPER_BOARD = Étage %s. Continuer ?\nCette partie compte pour le classement et finit si tu t'arrêtes.
+PIT_1000_YES = Plus bas !
+PIT_1000_STOP = S'arrêter ici
+PIT_1000_NEW_RULE = L'étage %s apporte une nouvelle règle : %s.\n%s

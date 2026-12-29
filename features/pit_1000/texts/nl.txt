@@ -1,0 +1,5 @@
+PIT_1000_DEEPER = Verdieping %s. Doorgaan?\nStop je hier, dan kun je een andere keer vanaf deze verdieping verder.
+PIT_1000_DEEPER_BOARD = Verdieping %s. Doorgaan?\nDeze poging telt voor de ranglijst en eindigt als je stopt.
+PIT_1000_YES = Dieper!
+PIT_1000_STOP = Hier stoppen
+PIT_1000_NEW_RULE = Verdieping %s brengt een nieuwe regel: %s.\n%s

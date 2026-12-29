@@ -1,0 +1,15 @@
+ENDLESS_PIT_CLOSED = 이야기에서 투기장 장이 끝나면 열립니다.
+ENDLESS_PIT_PAGE = 얼마나 버틸 수 있을까요?\n최고: %s라운드, 팬 %s명
+ENDLESS_PIT_LOADOUT = 장비 구성: %s
+ENDLESS_PIT_MATCH = %s라운드\n상대: %s
+ENDLESS_PIT_TITLE_MATCH = %s라운드: 타이틀전!\n상대: %s
+ENDLESS_PIT_RETIRE = 그만두기
+ENDLESS_PIT_RETIRE_ASK = 여기서 멈출까요?\n번 코인은 그대로 받습니다.
+ENDLESS_PIT_STRIKE = 이겼지만 조건을 어겼습니다.\n경고 %s / %s! 재시합이 있습니다.
+ENDLESS_PIT_WON = %s 격파!\n새 팬 %s명, 코인 %s개.
+ENDLESS_PIT_REST = 타이틀전 뒤에는 대기실에서 쉽니다. 모두 기운이 넘칩니다!
+ENDLESS_PIT_LOST = 녹아웃되었습니다.
+ENDLESS_PIT_OUT = 세 번째 경고: 탈락!
+ENDLESS_PIT_RETIRED = 제 발로 링을 떠납니다.
+ENDLESS_PIT_RESULT = 이긴 라운드: %s\n팬: %s\n가져갈 코인: %s
+ENDLESS_PIT_RECORD = 신기록입니다!

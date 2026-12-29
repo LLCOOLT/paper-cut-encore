@@ -1,0 +1,3 @@
+PIT_RETURN_PAGE = You left the Pit from floor %s.
+PIT_RETURN_DOWN = Down to floor %s
+PIT_RETURN_FIRST = From floor 1

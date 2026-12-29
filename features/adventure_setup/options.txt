@@ -1,0 +1,5 @@
+# New Adventure Setup screen and file card chips on the File Select screen (matching Paper Cut 0.7.1).
+group = adventure
+title = ADVENTURE_SETUP_TITLE
+on = switch, on, ADVENTURE_SETUP_ON
+chips = switch, on, ADVENTURE_SETUP_CHIPS

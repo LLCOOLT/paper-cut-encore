@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = Quiz party
+QUIZ_PARTY_ABOUT = Questions about items, badges and enemies,\nfor one to four players.

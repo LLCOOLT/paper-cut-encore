@@ -1,0 +1,5 @@
+PIT_1000_DEEPER = Ebene %s. Weiter?\nWenn du hier aufhörst, kannst du ein andermal von dieser Ebene aus weitermachen.
+PIT_1000_DEEPER_BOARD = Ebene %s. Weiter?\nDieser Lauf zählt für die Rangliste und endet, wenn du aufhörst.
+PIT_1000_YES = Tiefer!
+PIT_1000_STOP = Hier aufhören
+PIT_1000_NEW_RULE = Ebene %s bringt eine neue Regel: %s.\n%s

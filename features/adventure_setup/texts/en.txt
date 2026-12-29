@@ -1,0 +1,6 @@
+ADVENTURE_SETUP_TITLE = New adventure setup
+ADVENTURE_SETUP_ON = New adventure setup
+ADVENTURE_SETUP_ON_ABOUT = A new file asks first how the adventure is to be: its style, hero, twists and difficulty.
+ADVENTURE_SETUP_CHIPS = What a file was begun with
+ADVENTURE_SETUP_CHIPS_ABOUT = The file select shows it for the file under the hand.
+ADVENTURE_SETUP_HEADING = New adventure: File %s

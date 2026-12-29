@@ -1,0 +1,15 @@
+ENDLESS_PIT_CLOSED = Die Arena öffnet dafür, wenn ihr Kapitel der Geschichte vorbei ist.
+ENDLESS_PIT_PAGE = Wie lange hältst du durch?\nDein Rekord: %s Runden, %s Fans
+ENDLESS_PIT_LOADOUT = Ausrüstung: %s
+ENDLESS_PIT_MATCH = Runde %s\nDeine Gegner: %s
+ENDLESS_PIT_TITLE_MATCH = Runde %s: ein Titelkampf!\nDein Gegner: %s
+ENDLESS_PIT_RETIRE = Aufhören
+ENDLESS_PIT_RETIRE_ASK = Willst du hier aufhören?\nDu behältst die gewonnenen Münzen.
+ENDLESS_PIT_STRIKE = Du hast gewonnen, aber die Bedingung verletzt.\nVerwarnung %s von %s! Es gibt einen Rückkampf.
+ENDLESS_PIT_WON = Du hast %s besiegt!\n%s neue Fans, %s Münzen.
+ENDLESS_PIT_REST = Nach dem Titelkampf ruhst du in der Umkleide aus. Alle sind wieder fit!
+ENDLESS_PIT_LOST = Du wurdest k. o. geschlagen.
+ENDLESS_PIT_OUT = Dritte Verwarnung: Du bist draußen!
+ENDLESS_PIT_RETIRED = Du verlässt den Ring auf eigenen Füßen.
+ENDLESS_PIT_RESULT = Gewonnene Runden: %s\nFans: %s\nMünzen für zu Hause: %s
+ENDLESS_PIT_RECORD = Das ist ein neuer Rekord!

@@ -1,0 +1,1 @@
+LUIGI_CHALLENGE_RULE_ABOUT = Mario stijgt nooit in niveau. In ruil kost elke badge 1 BP en begint hij met meer BP.

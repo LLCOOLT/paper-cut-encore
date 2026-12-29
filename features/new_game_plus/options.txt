@@ -1,0 +1,5 @@
+# What a new file keeps of another.
+group = adventure
+title = NEW_GAME_PLUS_TITLE
+keep = choice off stats badges tattles, off, NEW_GAME_PLUS_KEEP
+from = number 1 4 1, 1, NEW_GAME_PLUS_FROM

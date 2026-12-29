@@ -1,0 +1,15 @@
+ENDLESS_PIT_CLOSED = O Glitz Pit abre para isto quando o capítulo dele na história acaba.
+ENDLESS_PIT_PAGE = Quanto tempo você aguenta?\nSeu recorde: %s rodadas, %s fãs
+ENDLESS_PIT_LOADOUT = Equipamento: %s
+ENDLESS_PIT_MATCH = Rodada %s\nSeus adversários: %s
+ENDLESS_PIT_TITLE_MATCH = Rodada %s: luta pelo título!\nSeu adversário: %s
+ENDLESS_PIT_RETIRE = Parar de vez
+ENDLESS_PIT_RETIRE_ASK = Quer parar aqui?\nVocê fica com as moedas que ganhou.
+ENDLESS_PIT_STRIKE = Você venceu, mas quebrou a condição.\nFalta %s de %s! Haverá revanche.
+ENDLESS_PIT_WON = Você venceu %s!\n%s novos fãs, %s moedas.
+ENDLESS_PIT_REST = Depois da luta pelo título você descansa no vestiário. Todos estão novinhos em folha!
+ENDLESS_PIT_LOST = Você foi nocauteado.
+ENDLESS_PIT_OUT = Terceira falta: você está fora!
+ENDLESS_PIT_RETIRED = Você deixa o ringue andando.
+ENDLESS_PIT_RESULT = Rodadas vencidas: %s\nFãs: %s\nMoedas para levar: %s
+ENDLESS_PIT_RECORD = É um novo recorde!

@@ -1,0 +1,5 @@
+# Paper Cut's battle puzzles, made battles and dojo: they begin on its own pages, never from the list of modes.
+# fights_battles.cpp has the rules.
+title = BATTLE_PUZZLES_TITLE
+about = BATTLE_PUZZLES_ABOUT
+script = fights_battles.as

@@ -1,0 +1,6 @@
+# Paper Cut's Pit of 1000 (Modes on its settings page): 1000 floors of battles, with a rest every 10, a boss every 50 and a
+# new rule every 100. The rules are in pit_1000.cpp.
+title = PIT_1000_TITLE
+about = PIT_1000_ABOUT
+script = pit_1000.as
+listed = no

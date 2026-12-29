@@ -1,0 +1,5 @@
+# Quiz party: questions about the game's own numbers, for one to four players.
+title = QUIZ_PARTY_TITLE
+about = QUIZ_PARTY_ABOUT
+script = quiz_party.as
+listed = no

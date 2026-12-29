@@ -1,0 +1,5 @@
+PIT_1000_DEEPER = Piętro %s. Dalej?\nJeśli tu przerwiesz, możesz kiedyś ruszyć dalej z tego piętra.
+PIT_1000_DEEPER_BOARD = Piętro %s. Dalej?\nTa wyprawa liczy się do rankingu i kończy się, gdy przerwiesz.
+PIT_1000_YES = Głębiej!
+PIT_1000_STOP = Przerwij tutaj
+PIT_1000_NEW_RULE = Piętro %s przynosi nową zasadę: %s.\n%s

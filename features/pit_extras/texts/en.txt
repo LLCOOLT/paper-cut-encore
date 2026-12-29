@@ -1,0 +1,2 @@
+PIT_EXTRAS_COIN = Floor {0} cleared: {1} coin
+PIT_EXTRAS_COINS = Floor {0} cleared: {1} coins

@@ -1,0 +1,5 @@
+# Paper Cut's Paper Tower (Modes on its settings page): 30 floors made of the game's own maps.
+title = PAPER_TOWER_TITLE
+about = PAPER_TOWER_ABOUT
+script = paper_tower.as
+listed = no

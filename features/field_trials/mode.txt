@@ -1,0 +1,5 @@
+# Paper Cut's field trials (Modes on its settings page).
+title = FIELD_TRIALS_TITLE
+about = FIELD_TRIALS_ABOUT
+script = field_trials.as
+listed = no

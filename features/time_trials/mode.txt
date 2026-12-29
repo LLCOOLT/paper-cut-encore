@@ -1,0 +1,5 @@
+# Paper Cut's time trials (Modes on its settings page).
+title = TIME_TRIALS_TITLE
+about = TIME_TRIALS_ABOUT
+script = time_trials.as
+listed = no

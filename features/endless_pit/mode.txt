@@ -1,0 +1,4 @@
+# Endless Glitz Pit: match after match against the Pit's teams, until three strikes. The rules are in endless_pit.cpp.
+title = ENDLESS_PIT_TITLE
+about = ENDLESS_PIT_ABOUT
+script = endless_pit.as

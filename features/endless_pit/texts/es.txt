@@ -1,0 +1,15 @@
+ENDLESS_PIT_CLOSED = El Coliseo abre para esto cuando acaba su capítulo de la historia.
+ENDLESS_PIT_PAGE = ¿Cuánto aguantarás?\nTu récord: %s rondas, %s fans
+ENDLESS_PIT_LOADOUT = Equipo: %s
+ENDLESS_PIT_MATCH = Ronda %s\nTus rivales: %s
+ENDLESS_PIT_TITLE_MATCH = Ronda %s: ¡combate por el título!\nTu rival: %s
+ENDLESS_PIT_RETIRE = Retirarse
+ENDLESS_PIT_RETIRE_ASK = ¿Quieres parar aquí?\nTe quedas las monedas ganadas.
+ENDLESS_PIT_STRIKE = Has ganado, pero incumpliste la condición.\n¡Falta %s de %s! Habrá revancha.
+ENDLESS_PIT_WON = ¡Has vencido a %s!\n%s fans nuevos, %s monedas.
+ENDLESS_PIT_REST = Tras el combate por el título descansas en el vestuario. ¡Todos están como nuevos!
+ENDLESS_PIT_LOST = Te han dejado K. O.
+ENDLESS_PIT_OUT = Tercera falta: ¡eliminado!
+ENDLESS_PIT_RETIRED = Dejas el ring por tu propio pie.
+ENDLESS_PIT_RESULT = Rondas ganadas: %s\nFans: %s\nMonedas para llevar: %s
+ENDLESS_PIT_RECORD = ¡Es un nuevo récord!

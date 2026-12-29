@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = Quizfeest
+QUIZ_PARTY_ABOUT = Vragen over voorwerpen, badges en vijanden\nvoor een tot vier spelers.

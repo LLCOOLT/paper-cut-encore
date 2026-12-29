@@ -1,0 +1,9 @@
+CHAPTER_SELECT_TITLE = Chapter select
+CHAPTER_SELECT_ABOUT = Play one chapter of the story again.\nYour own file waits for you.
+CHAPTER_SELECT_NO_WAY = There is no way to that chapter.
+CHAPTER_SELECT_SAVED = Bookmark set. Your own save stays as it is.
+CHAPTER_SELECT_NOT_SAVED = The bookmark couldn't be written.
+CHAPTER_SELECT_BOOKMARK = You stopped at a Save Block in this chapter. Go on from there?
+CHAPTER_SELECT_GO_ON = Go on from the Save Block
+CHAPTER_SELECT_ANEW = Start the chapter anew
+CHAPTER_SELECT_FILE_CHANGED = You've played your own file since then, so what you win in this chapter stays in the chapter.

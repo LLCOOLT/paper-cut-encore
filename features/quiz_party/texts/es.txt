@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = Concurso
+QUIZ_PARTY_ABOUT = Preguntas sobre objetos, medallas y enemigos\npara uno a cuatro jugadores.

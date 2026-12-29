@@ -1,0 +1,5 @@
+FIELD_TRIALS_TITLE = Field Trials
+FIELD_TRIALS_ABOUT = Your partners' skills against the clock, in the world's\nown places. Each medal pays once for each file:\ncoins for bronze and silver, a badge for gold.
+FIELD_TRIALS_WHICH = Which trial?
+FIELD_TRIALS_NOT_NOW = No more for now
+FIELD_TRIALS_NONE = No trial is open yet.\nThe first opens with chapter 2.

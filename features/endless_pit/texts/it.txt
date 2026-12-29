@@ -1,0 +1,15 @@
+ENDLESS_PIT_CLOSED = Lo Stadio apre per questo quando il suo capitolo della storia è finito.
+ENDLESS_PIT_PAGE = Quanto resisterai?\nIl tuo record: %s round, %s fan
+ENDLESS_PIT_LOADOUT = Equipaggiamento: %s
+ENDLESS_PIT_MATCH = Round %s\nI tuoi avversari: %s
+ENDLESS_PIT_TITLE_MATCH = Round %s: un incontro per il titolo!\nIl tuo avversario: %s
+ENDLESS_PIT_RETIRE = Ritirati
+ENDLESS_PIT_RETIRE_ASK = Vuoi fermarti qui?\nTieni le monete che hai vinto.
+ENDLESS_PIT_STRIKE = Hai vinto, ma hai violato la condizione.\nRichiamo %s di %s! Ci sarà una rivincita.
+ENDLESS_PIT_WON = Hai battuto %s!\n%s nuovi fan, %s monete.
+ENDLESS_PIT_REST = Dopo l'incontro per il titolo riposi nello spogliatoio. Sono tutti come nuovi!
+ENDLESS_PIT_LOST = Sei finito K.O.
+ENDLESS_PIT_OUT = Terzo richiamo: sei fuori!
+ENDLESS_PIT_RETIRED = Lasci il ring sulle tue gambe.
+ENDLESS_PIT_RESULT = Round vinti: %s\nFan: %s\nMonete da portare a casa: %s
+ENDLESS_PIT_RECORD = È un nuovo record!

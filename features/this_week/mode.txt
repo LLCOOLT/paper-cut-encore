@@ -1,0 +1,4 @@
+# This week: what changes with the date, in one place.
+title = THIS_WEEK_TITLE
+about = THIS_WEEK_ABOUT
+script = this_week.as

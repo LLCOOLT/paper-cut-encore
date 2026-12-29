@@ -1,0 +1,5 @@
+# Paper Cut's trophy room (Modes on its settings page): the room of the Thousand-Year Door with what the file has achieved.
+title = TROPHY_ROOM_TITLE
+about = TROPHY_ROOM_ABOUT
+script = trophy_room.as
+listed = no

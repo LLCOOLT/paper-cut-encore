@@ -1,0 +1,4 @@
+# The items for the field without the pause menu.
+group = controls
+title = ITEM_WHEEL_TITLE
+items = switch, off, ITEM_WHEEL_ITEMS

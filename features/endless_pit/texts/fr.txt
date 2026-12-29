@@ -1,0 +1,15 @@
+ENDLESS_PIT_CLOSED = L'arène ouvre pour cela quand son chapitre de l'histoire est fini.
+ENDLESS_PIT_PAGE = Combien de temps tiendras-tu ?\nTon record : %s manches, %s fans
+ENDLESS_PIT_LOADOUT = Équipement : %s
+ENDLESS_PIT_MATCH = Manche %s\nTes adversaires : %s
+ENDLESS_PIT_TITLE_MATCH = Manche %s : un match pour le titre !\nTon adversaire : %s
+ENDLESS_PIT_RETIRE = Abandonner
+ENDLESS_PIT_RETIRE_ASK = Veux-tu t'arrêter ici ?\nTu gardes les pièces gagnées.
+ENDLESS_PIT_STRIKE = Tu as gagné, mais la condition est brisée.\nFaute %s sur %s ! Il y aura une revanche.
+ENDLESS_PIT_WON = Tu as vaincu %s !\n%s nouveaux fans, %s pièces.
+ENDLESS_PIT_REST = Après le match pour le titre, tu te reposes au vestiaire. Tout le monde est en pleine forme !
+ENDLESS_PIT_LOST = Tu as été mis K.-O.
+ENDLESS_PIT_OUT = Troisième faute : tu es éliminé !
+ENDLESS_PIT_RETIRED = Tu quittes le ring sur tes deux jambes.
+ENDLESS_PIT_RESULT = Manches gagnées : %s\nFans : %s\nPièces à rapporter : %s
+ENDLESS_PIT_RECORD = C'est un nouveau record !

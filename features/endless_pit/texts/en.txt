@@ -1,0 +1,25 @@
+ENDLESS_PIT_TITLE = Endless Glitz Pit
+ENDLESS_PIT_ABOUT = Match after match, and the teams get stronger.\nBreak three conditions or lose, and it is over.
+ENDLESS_PIT_CLOSED = The Glitz Pit opens for this when its chapter of the story is over.
+# %s: rounds, fans.
+ENDLESS_PIT_PAGE = How long can you last?\nYour best: %s rounds, %s fans
+ENDLESS_PIT_START = Start
+ENDLESS_PIT_LOADOUT = Loadout: %s
+ENDLESS_PIT_LEAVE = Leave
+# %s: the round, the team. The condition follows on a third line.
+ENDLESS_PIT_MATCH = Round %s\nYour opponents: %s
+ENDLESS_PIT_TITLE_MATCH = Round %s: a title match!\nYour opponent: %s
+ENDLESS_PIT_FIGHT = Fight!
+ENDLESS_PIT_RETIRE = Retire
+ENDLESS_PIT_RETIRE_ASK = Do you want to stop here?\nYou keep the coins you have won.
+# %s: the strike, of how many.
+ENDLESS_PIT_STRIKE = You won, but the condition is broken.\nStrike %s of %s! There is a rematch.
+# %s: the team, fans, coins.
+ENDLESS_PIT_WON = You beat %s!\n%s new fans, %s coins.
+ENDLESS_PIT_REST = After the title match you rest in the locker room. Everybody is as good as new!
+ENDLESS_PIT_LOST = You have been knocked out.
+ENDLESS_PIT_OUT = Strike three: you are out!
+ENDLESS_PIT_RETIRED = You leave the ring on your own feet.
+# %s: rounds, fans, coins.
+ENDLESS_PIT_RESULT = Rounds won: %s\nFans: %s\nCoins to take home: %s
+ENDLESS_PIT_RECORD = That is a new record!

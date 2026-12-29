@@ -1,0 +1,1 @@
+LUIGI_CHALLENGE_RULE_ABOUT = 马力欧永远不升级。作为交换，每个徽章只需 1 BP，而且他一开始就有更多 BP。

@@ -1,0 +1,7 @@
+# New badges, badges folded together, badges of the player's own, new dishes.
+group = extras
+title = NEW_ITEMS_TITLE
+badges = switch, off, NEW_ITEMS_BADGES
+folding = switch, off, NEW_ITEMS_FOLDING
+stall = switch, on, NEW_ITEMS_STALL
+dishes = switch, off, NEW_ITEMS_DISHES

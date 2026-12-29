@@ -1,0 +1,12 @@
+PIT_TOGETHER_TITLE = Pit of 100 Trials in co-op
+PIT_TOGETHER_ABOUT = A run down the Pit of 100 Trials from its first floor,\nfor two to four players. It ends when you leave the Pit.\nYour file is then as it was before.
+PIT_TOGETHER_ALONE = This takes two players. Press + on a second\ncontroller first.
+PIT_TOGETHER_INTRO_NEW = Down together, as deep as you can!
+PIT_TOGETHER_INTRO_BEST = Down together, as deep as you can!\nYour deepest floor so far: {0}.
+PIT_TOGETHER_INTRO = Down together!
+PIT_TOGETHER_RESULT = The run is over.
+PIT_TOGETHER_REACHED = You got to floor {0} in {1}.
+PIT_TOGETHER_BOTTOM = You got to the bottom together, in {0}!
+PIT_TOGETHER_DEEPEST = Your deepest floor: {0}.
+PIT_TOGETHER_FASTEST = Your fastest run to the bottom: {0}.
+PIT_TOGETHER_STATUS = Floor {0}   {1}

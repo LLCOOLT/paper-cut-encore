@@ -1,0 +1,5 @@
+# Levels of the player's own, and changes to the game's maps.
+group = tools
+title = LEVELS_TITLE
+open = switch, off, LEVELS_OPEN
+map_changes = switch, off, LEVELS_MAP_CHANGES

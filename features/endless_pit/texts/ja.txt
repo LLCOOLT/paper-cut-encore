@@ -1,0 +1,15 @@
+ENDLESS_PIT_CLOSED = とうぎじょうの しょうが おわると ここが ひらく。
+ENDLESS_PIT_PAGE = どこまで がんばれる？\nさいこう：%sラウンド ファン%s人
+ENDLESS_PIT_LOADOUT = そうび：%s
+ENDLESS_PIT_MATCH = ラウンド%s\nあいて：%s
+ENDLESS_PIT_TITLE_MATCH = ラウンド%s：タイトルマッチ！\nあいて：%s
+ENDLESS_PIT_RETIRE = やめる
+ENDLESS_PIT_RETIRE_ASK = ここで やめる？\nかせいだ コインは もらえる。
+ENDLESS_PIT_STRIKE = かったが じょうけんを やぶった。\nはんそく %s／%s！ さいせんだ。
+ENDLESS_PIT_WON = %sに かった！\nあたらしい ファン%s人、%sコイン。
+ENDLESS_PIT_REST = タイトルマッチの あとは ひかえしつで やすむ。みんな げんき いっぱい！
+ENDLESS_PIT_LOST = ノックアウトされた。
+ENDLESS_PIT_OUT = はんそく3回：しっかく！
+ENDLESS_PIT_RETIRED = じぶんの あしで リングを おりた。
+ENDLESS_PIT_RESULT = かった ラウンド：%s\nファン：%s\nもちかえる コイン：%s
+ENDLESS_PIT_RECORD = しんきろく！

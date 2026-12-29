@@ -1,0 +1,1 @@
+LUIGI_CHALLENGE_RULE_ABOUT = Mario non sale mai di livello. In cambio ogni tessera costa 1 PT e parte con più PT.

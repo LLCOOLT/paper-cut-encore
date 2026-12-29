@@ -1,0 +1,1 @@
+LUIGI_CHALLENGE_RULE_ABOUT = 마리오는 레벨이 오르지 않습니다. 대신 모든 배지가 1 BP이고, 더 많은 BP로 시작합니다.

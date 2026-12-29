@@ -1,0 +1,5 @@
+BADGE_DRAFT_TITLE = Badge draft
+BADGE_DRAFT_CHOOSE = Badge draft: choose one for this chapter.
+BADGE_DRAFT_TAKE = Take this one
+BADGE_DRAFT_BACK = See the others
+BADGE_DRAFT_BP = BP

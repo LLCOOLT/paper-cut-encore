@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = Quiz entre amis
+QUIZ_PARTY_ABOUT = Des questions sur les objets, les badges et les ennemis,\npour un à quatre joueurs.

@@ -1,0 +1,3 @@
+# At the beginning of each chapter Mario chooses one of three badges.
+group = adventure
+title = BADGE_DRAFT_TITLE

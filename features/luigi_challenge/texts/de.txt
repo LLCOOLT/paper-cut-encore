@@ -1,0 +1,1 @@
+LUIGI_CHALLENGE_RULE_ABOUT = Mario steigt nie auf. Dafür kostet jeder Orden 1 OP, und er beginnt mit mehr OP.

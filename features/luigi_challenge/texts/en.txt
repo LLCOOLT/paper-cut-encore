@@ -1,0 +1,13 @@
+LUIGI_CHALLENGE_TITLE = Luigi's challenge
+LUIGI_CHALLENGE_RULE = Luigi's challenge
+LUIGI_CHALLENGE_RULE_ABOUT = Mario never levels up. In return, every badge costs 1 BP and he starts with more BP.
+LUIGI_CHALLENGE_BP = Starting BP
+LUIGI_CHALLENGE_BP_ABOUT = Set once, when the challenge starts on a file: more BP than that is kept.\nTurned off, BP and costs go back, and badges that no longer fit come off.
+LUIGI_CHALLENGE_BP_BP8 = 8
+LUIGI_CHALLENGE_BP_BP12 = 12
+LUIGI_CHALLENGE_BP_BP16 = 16
+LUIGI_CHALLENGE_BP_BP24 = 24
+LUIGI_CHALLENGE_BP_BP32 = 32
+LUIGI_CHALLENGE_BEGUN = Mario has {number} BP, and every badge costs 1.\nNo more level-ups.
+LUIGI_CHALLENGE_ENDED = It's off: Mario's BP and the badges' costs are back.
+LUIGI_CHALLENGE_ENDED_OFF = It's off: Mario's BP and the badges' costs are back. Badges that no\nlonger fit were taken off.

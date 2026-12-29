@@ -1,0 +1,5 @@
+# Paper Cut's Chapter select (Modes on its settings page): a chapter of the story once more, against the clock.
+title = CHAPTER_SELECT_TITLE
+about = CHAPTER_SELECT_ABOUT
+script = chapter_select.as
+listed = no

@@ -1,0 +1,1 @@
+# None of its own: the row "Start in Rogueport" is Paper Cut's (rogueport_start).

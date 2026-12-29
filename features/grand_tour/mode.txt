@@ -1,0 +1,4 @@
+# The grand tour: a journey over several maps with a battle on each. The example of a mode that changes maps.
+title = GRAND_TOUR_TITLE
+about = GRAND_TOUR_ABOUT
+script = grand_tour.as

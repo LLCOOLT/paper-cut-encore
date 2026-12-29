@@ -1,0 +1,1 @@
+# None of its own: the seed is Paper Cut's (paper_tower_seed).

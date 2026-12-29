@@ -1,0 +1,4 @@
+GRAND_TOUR_TITLE = Grand Tour
+GRAND_TOUR_ABOUT = Two places, and a boss in each.\nCan you beat them on one bar of HP?
+GRAND_TOUR_WON = You have seen it all. Time to go home!
+GRAND_TOUR_LOST = That's the end of the tour. Time to go home!

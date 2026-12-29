@@ -1,0 +1,15 @@
+ENDLESS_PIT_CLOSED = De arena opent hiervoor als haar hoofdstuk van het verhaal voorbij is.
+ENDLESS_PIT_PAGE = Hoe lang houd je vol?\nJe record: %s rondes, %s fans
+ENDLESS_PIT_LOADOUT = Uitrusting: %s
+ENDLESS_PIT_MATCH = Ronde %s\nJe tegenstanders: %s
+ENDLESS_PIT_TITLE_MATCH = Ronde %s: een titelwedstrijd!\nJe tegenstander: %s
+ENDLESS_PIT_RETIRE = Stoppen
+ENDLESS_PIT_RETIRE_ASK = Wil je hier stoppen?\nJe houdt de gewonnen munten.
+ENDLESS_PIT_STRIKE = Je hebt gewonnen, maar de voorwaarde is verbroken.\nWaarschuwing %s van %s! Er komt een herkansing.
+ENDLESS_PIT_WON = Je hebt %s verslagen!\n%s nieuwe fans, %s munten.
+ENDLESS_PIT_REST = Na de titelwedstrijd rust je uit in de kleedkamer. Iedereen is weer als nieuw!
+ENDLESS_PIT_LOST = Je bent knock-out geslagen.
+ENDLESS_PIT_OUT = Derde waarschuwing: je ligt eruit!
+ENDLESS_PIT_RETIRED = Je verlaat de ring op eigen benen.
+ENDLESS_PIT_RESULT = Gewonnen rondes: %s\nFans: %s\nMunten voor thuis: %s
+ENDLESS_PIT_RECORD = Dat is een nieuw record!

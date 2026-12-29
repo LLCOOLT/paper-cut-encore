@@ -1,0 +1,4 @@
+# The map of all rooms for Paper Cut's own row, Practice > Warp to a room (features/paper_cut/world_practice.cpp).
+group = tools
+title = WARPS_TITLE
+map = button, WARPS_MAP

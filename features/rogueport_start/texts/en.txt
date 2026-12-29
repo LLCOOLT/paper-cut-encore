@@ -1,0 +1,3 @@
+ROGUEPORT_START_ASK = Skip the opening and start in Rogueport's plaza?
+ROGUEPORT_START_YES = Start in Rogueport
+ROGUEPORT_START_NO = Play the opening

@@ -1,0 +1,5 @@
+ITEM_WHEEL_TITLE = Quick items
+ITEM_WHEEL_ITEMS = Quick items
+ITEM_WHEEL_ITEMS_ABOUT = In the field, press the left stick in (or R on the keyboard) for a list of the items you can use there.
+ITEM_WHEEL_QUESTION = Which item?
+ITEM_WHEEL_NOTHING = There is no item you can use here.

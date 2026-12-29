@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = Quizparty
+QUIZ_PARTY_ABOUT = Fragen zu Items, Orden und Gegnern\nfür einen bis vier Spieler.

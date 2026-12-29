@@ -1,0 +1,1 @@
+LUIGI_CHALLENGE_RULE_ABOUT = Mario ne monte jamais de niveau. En échange, chaque badge coûte 1 PB et il commence avec plus de PB.

@@ -1,0 +1,5 @@
+PIT_1000_DEEPER = Piso %s. ¿Seguimos?\nSi paras aquí, podrás continuar desde este piso otro día.
+PIT_1000_DEEPER_BOARD = Piso %s. ¿Seguimos?\nEsta partida cuenta para la clasificación y acaba si paras.
+PIT_1000_YES = ¡Más abajo!
+PIT_1000_STOP = Parar aquí
+PIT_1000_NEW_RULE = El piso %s trae una regla nueva: %s.\n%s

@@ -1,0 +1,2 @@
+PAPER_TOWER_TITLE = The Paper Tower
+PAPER_TOWER_ABOUT = A climb of 30 floors made of the world's own places.\nEvery fifth floor is a battle.

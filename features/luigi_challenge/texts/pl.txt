@@ -1,0 +1,1 @@
+LUIGI_CHALLENGE_RULE_ABOUT = Mario nigdy nie awansuje. W zamian każda odznaka kosztuje 1 BP, a on zaczyna z większym BP.

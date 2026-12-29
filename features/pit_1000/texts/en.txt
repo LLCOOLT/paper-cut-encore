@@ -1,0 +1,9 @@
+PIT_1000_TITLE = Pit of 1000
+PIT_1000_ABOUT = Down to floor 1000: a rest every 10 floors,\na boss every 50, a new rule every 100.\nYour file is never touched.
+# %s: the floor just done.
+PIT_1000_DEEPER = Floor %s. Go on?\nIf you stop here, you can go on from this floor another time.
+PIT_1000_DEEPER_BOARD = Floor %s. Go on?\nThis run counts for the board and ends if you stop.
+PIT_1000_YES = Deeper!
+PIT_1000_STOP = Stop here
+# %s: the floor, the rule, what it does.
+PIT_1000_NEW_RULE = Floor %s brings a new rule: %s.\n%s
