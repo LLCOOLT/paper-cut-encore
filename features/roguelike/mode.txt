@@ -1,0 +1,6 @@
+# Paper Cut's roguelike (Modes on its settings page): a run of floors made from a seed, from level 1, with a reward after
+# each battle.
+title = ROGUELIKE_TITLE
+about = ROGUELIKE_ABOUT
+script = roguelike.as
+listed = no

@@ -1,0 +1,4 @@
+RUNS_MORE = More...
+RUNS_NO_WAY = This place can't be reached.\nNothing was started.
+RUNS_ROWS = -
+RUNS_QUESTION = -

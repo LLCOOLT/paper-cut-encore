@@ -1,0 +1,138 @@
+ROGUELIKE_TITLE = Roguelike
+ROGUELIKE_ABOUT = A tour of battles, shops and surprises from level 1,\nwith one of three rewards after each battle.\nYour file is never touched.
+ROGUELIKE_PM64_FLOOR_TAG =  [PM64]
+
+ROGUELIKE_KEPT_LOST = The kept run can't be read any more.
+
+# --- the tour ---
+# %s: the floor, the floors, HP, most HP, FP, most FP, coins.
+ROGUELIKE_TOUR = Floor %s of %s: where to?\nHP %s/%s   FP %s/%s   Coins %s
+ROGUELIKE_LANE_TOP = Up: %s
+ROGUELIKE_LANE_MIDDLE = Ahead: %s
+ROGUELIKE_LANE_BOTTOM = Down: %s
+ROGUELIKE_STOP_FIGHT = A fight
+ROGUELIKE_STOP_TOUGH = A tough fight
+ROGUELIKE_STOP_SHOP = A shop
+ROGUELIKE_STOP_INN = A Toad inn
+ROGUELIKE_STOP_EVENT = Something odd
+ROGUELIKE_STOP_TREASURE = A treasure chest
+ROGUELIKE_STOP_AREA = On location
+ROGUELIKE_STOP_BOSS = A boss
+ROGUELIKE_AREA_MEADOWS = Petal Meadows
+ROGUELIKE_AREA_CASTLE = Hooktail Castle
+ROGUELIKE_AREA_WOODS = Boggly Woods
+ROGUELIKE_AREA_TREE = The Great Tree
+ROGUELIKE_AREA_GLITZ = Glitz Pit
+ROGUELIKE_AREA_TRAIL = Twilight Trail
+ROGUELIKE_AREA_KEY = Keelhaul Key
+ROGUELIKE_AREA_STATION = Riverside Station
+ROGUELIKE_AREA_FORTRESS = The X-Naut Fortress
+ROGUELIKE_AREA_PALACE = The Palace of Shadow
+# %s: the floor, the floors, the stop.
+ROGUELIKE_NOTICE = Floor %s/%s: %s
+ROGUELIKE_WAY = The way ahead
+# %s: the floor, one of its stops.
+ROGUELIKE_WAY_FLOOR = Floor %s   %s
+ROGUELIKE_WAY_MORE = Further ahead
+ROGUELIKE_STOP_OPEN = Stop here
+ROGUELIKE_STOP = Floor %s. Leave the run?
+ROGUELIKE_STOP_LATER = Go on another time
+ROGUELIKE_STOP_GIVE_UP = Give the run up
+ROGUELIKE_REVIVED = Revived! The battle again, with full HP and FP.\nRevives left: %s
+ROGUELIKE_GO_ON = Go on
+ROGUELIKE_BACK = Back
+
+# --- Mario's things ---
+ROGUELIKE_THINGS_OPEN = Mario's things
+# %s: the level, HP, most HP, FP, most FP, coins, revives.
+ROGUELIKE_THINGS = Level %s   HP %s/%s   FP %s/%s\nCoins %s   Revives %s
+ROGUELIKE_THINGS_BADGES = Badges
+ROGUELIKE_THINGS_ITEMS = Items
+ROGUELIKE_THINGS_PARTNERS = Partners
+# %s: the BP left, all BP.
+ROGUELIKE_BADGES = Put badges on or take them off.\nBP left: %s of %s
+# %s: the badge, its BP.
+ROGUELIKE_BADGE = %s (%s BP)
+ROGUELIKE_WORN = On: %s
+ROGUELIKE_NO_BP = There aren't enough BP left for it.
+ROGUELIKE_PARTNERS = Who comes along?
+# %s: the partner, HP, most HP.
+ROGUELIKE_PARTNER_HP = %s: HP %s/%s
+# %s: HP, most HP, FP, most FP.
+ROGUELIKE_ITEMS = HP %s/%s   FP %s/%s
+ROGUELIKE_USE = Use it now
+ROGUELIKE_DISCARD = Throw it away
+
+# --- rewards and shops ---
+# %s: the floor.
+ROGUELIKE_DRAFT = Floor %s: choose your reward.
+ROGUELIKE_RARE = Rare: %s
+ROGUELIKE_TAKE = Take it
+ROGUELIKE_SKIP = Skip it for %s coins
+ROGUELIKE_FULL = The bag is full.
+ROGUELIKE_HP = Max HP +5
+ROGUELIKE_FP = Max FP +5
+ROGUELIKE_BP = BP +3
+ROGUELIKE_RANK = %s: rank up
+ROGUELIKE_HP_ABOUT = Mario's max HP goes up by 5.
+ROGUELIKE_FP_ABOUT = Mario's max FP goes up by 5.
+ROGUELIKE_BP_ABOUT = Mario can wear 3 more BP of badges.
+ROGUELIKE_BOOTS_ABOUT = Better boots: Mario's jumps hit harder.
+ROGUELIKE_HAMMER_ABOUT = A better hammer: Mario's hammer hits harder.
+ROGUELIKE_RANK_ABOUT = This partner's next rank: more HP and stronger moves.
+ROGUELIKE_PARTNER_ABOUT = A partner who joins the run.
+# %s: the floor, the coins.
+ROGUELIKE_SHOP = Floor %s: a shop\nYour coins: %s
+# %s: the ware, its price.
+ROGUELIKE_PRICE = %s: %s coins
+ROGUELIKE_SOLD = %s: sold
+ROGUELIKE_BUY = Buy (%s coins)
+ROGUELIKE_TOO_DEAR = There aren't enough coins for it.
+ROGUELIKE_LEAVE_SHOP = Leave
+
+# --- inns and events ---
+ROGUELIKE_INN = Floor %s: a Toad inn\nStay the night: HP and FP full again. Or train:\nchoose one of the partners and upgrades.
+ROGUELIKE_INN_HALF = Floor %s: a Toad inn\nStay the night: half of HP and FP back. Or train:\nchoose one of the partners and upgrades.
+ROGUELIKE_INN_SLEEP = Stay the night
+ROGUELIKE_INN_TRAIN = Train
+ROGUELIKE_INN_SLEPT = A good night's sleep: HP and FP are full again.
+ROGUELIKE_INN_SLEPT_HALF = A good night's sleep: half of HP and FP is back.
+ROGUELIKE_MOVE_ON = Move on
+ROGUELIKE_NO_THANKS = No thanks
+ROGUELIKE_FOUNTAIN = A fountain. Its water is said to heal:\nHP and FP back to full, for the partners too.
+ROGUELIKE_FOUNTAIN_YES = Drink
+ROGUELIKE_FOUNTAIN_DONE = HP and FP are full again.
+ROGUELIKE_CHANCE = A Toad with a pair of dice: bet %s coins,\nand a lucky roll (one in two) pays twice that back.
+ROGUELIKE_CHANCE_YES = Bet %s coins
+ROGUELIKE_CHANCE_WON = A lucky roll: %s coins!
+ROGUELIKE_CHANCE_LOST = An unlucky roll: the coins are gone.
+# %s: the ware, its price.
+ROGUELIKE_MERCHANT = A travelling merchant has something rare:\n%s, for %s coins.
+ROGUELIKE_MERCHANT_DONE = Sold! %s is yours.
+# %s: what is needed, what is given for it.
+ROGUELIKE_TROUBLE = A Toad has Trouble and needs this: %s.\nIn return there is this: %s.
+ROGUELIKE_TROUBLE_YES = Give it
+ROGUELIKE_TROUBLE_COINS = A Toad has Trouble and needs %s coins.\nIn return there is this: %s.
+ROGUELIKE_TROUBLE_COINS_YES = Give %s coins
+ROGUELIKE_TROUBLE_DONE = Thank you! %s is yours.
+ROGUELIKE_CURSED_HP = A chest wrapped in chains. Inside: %s.\nIts curse takes 5 of Mario's max HP.
+ROGUELIKE_CURSED_COINS = A chest wrapped in chains. Inside: %s.\nIts curse takes every coin.
+ROGUELIKE_CURSED_FP = A chest wrapped in chains. Inside: %s.\nIts curse takes 5 of Mario's max FP.
+ROGUELIKE_CURSED_YES = Open it
+ROGUELIKE_CURSED_NO = Leave it
+ROGUELIKE_CURSED_DONE = %s is yours, and the curse has struck.
+ROGUELIKE_FRIEND = %s would like to come along.
+ROGUELIKE_FRIEND_YES = Welcome!
+ROGUELIKE_FRIEND_DONE = %s joins you!
+ROGUELIKE_TRAINING = %s wants to train here:\nthe next rank, for free.
+ROGUELIKE_TRAINING_DONE = A good training! %s
+# %s: the partner, the price.
+ROGUELIKE_DOJO = A dojo: %s can train\nto the next rank, for %s coins.
+ROGUELIKE_DOJO_MARIO = A dojo: Mario can train\nfor 5 more max HP, for %s coins.
+ROGUELIKE_DOJO_YES = Train (%s coins)
+ROGUELIKE_DOJO_MARIO_DONE = A good training! %s
+# %s: Mario's item, the other.
+ROGUELIKE_BARGAIN = A bargain bin: swap your %s\nfor this: %s?
+ROGUELIKE_BARGAIN_YES = Swap
+ROGUELIKE_BARGAIN_DONE = Swapped: %s is yours.
+ROGUELIKE_BARGAIN_COINS = An empty bargain bin,\nbut for %s coins at its bottom. They are yours.

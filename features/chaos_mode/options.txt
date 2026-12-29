@@ -1,0 +1,5 @@
+# Something odd every half minute.
+group = extras
+title = CHAOS_MODE_TITLE
+script = chaos_mode.as
+on = switch, off, CHAOS_MODE_ON

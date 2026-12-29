@@ -1,0 +1,13 @@
+FINDS_TITLE = Star Pieces and Shine Sprites
+FINDS_TRACKER = Tracker
+FINDS_TRACKER_ABOUT = How many of this room's Star Pieces and Shine\nSprites Mario has found, in the corner you pick.
+FINDS_TRACKER_OFF = Off
+FINDS_TRACKER_TOP_LEFT = Top left
+FINDS_TRACKER_TOP_RIGHT = Top right
+FINDS_TRACKER_BOTTOM_LEFT = Bottom left
+FINDS_TRACKER_BOTTOM_RIGHT = Bottom right
+FINDS_HERE = On this map
+FINDS_HERE_ABOUT = Star Pieces and Shine Sprites found in this room\nand in all.
+FINDS_ROOM = In this room:\nStar Pieces %s of %s, Shine Sprites %s of %s
+FINDS_ROOM_NONE = This room has no Star Pieces or Shine Sprites.
+FINDS_ALL = In all: Star Pieces %s of %s, Shine Sprites %s of %s

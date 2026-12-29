@@ -1,0 +1,13 @@
+# The built-in randomizer: other items at the places of the adventure, from a seed.
+group = adventure
+title = RANDOMIZER_TITLE
+open = switch, off, RANDOMIZER_OPEN
+new_files = switch, off, RANDOMIZER_NEW_FILES
+badges = switch, on, RANDOMIZER_BADGES
+items = switch, on, RANDOMIZER_ITEMS
+star_pieces = switch, on, RANDOMIZER_STAR_PIECES
+shine_sprites = switch, on, RANDOMIZER_SHINE_SPRITES
+pit = switch, off, RANDOMIZER_PIT
+log = switch, off, RANDOMIZER_LOG
+readings = switch, on, RANDOMIZER_READINGS
+importance = switch, on, RANDOMIZER_IMPORTANCE

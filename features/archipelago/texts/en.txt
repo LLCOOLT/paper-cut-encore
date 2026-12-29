@@ -1,0 +1,3 @@
+ARCHIPELAGO_TITLE = Archipelago
+ARCHIPELAGO_OPEN = Server and slot
+ARCHIPELAGO_OPEN_ABOUT = Turn it on and close the menu:\nthe page with the server opens.

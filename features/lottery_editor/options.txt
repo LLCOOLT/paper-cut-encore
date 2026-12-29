@@ -1,0 +1,4 @@
+# The lottery shop's state, to see and to change.
+group = tools
+title = LOTTERY_EDITOR_TITLE
+open = switch, off, LOTTERY_EDITOR_OPEN

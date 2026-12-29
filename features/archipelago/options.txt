@@ -1,0 +1,4 @@
+# Plays a file as a slot of an Archipelago multiworld.
+group = adventure
+title = ARCHIPELAGO_TITLE
+open = switch, off, ARCHIPELAGO_OPEN

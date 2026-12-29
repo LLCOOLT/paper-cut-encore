@@ -1,0 +1,4 @@
+# Bingo: a card of 25 goals for the adventure, the same for everyone who has its code.
+title = BINGO_TITLE
+about = BINGO_ABOUT
+script = bingo.as

@@ -1,0 +1,15 @@
+RUN_RULES_TITLE = Rules for the whole story
+RUN_RULES_PERMADEATH = Partner permadeath
+RUN_RULES_PERMADEATH_ABOUT = A partner knocked out in battle is gone for the file: no more battles.\nStory scenes and puzzles still find them.
+RUN_RULES_FIRST_PARTNER = First partner of each chapter only
+RUN_RULES_FIRST_PARTNER_ABOUT = With Partner permadeath: a partner who joins in a chapter that already gave you one is never in battle.
+RUN_RULES_NO_LEVELS = No level-ups
+RUN_RULES_NO_LEVELS_ABOUT = Battles give no Star Points, so Mario stays at his level.
+RUN_RULES_ONE_PARTNER = One partner only
+RUN_RULES_ONE_PARTNER_ABOUT = Only the file's first partner fights. With another out, Mario fights alone.
+RUN_RULES_NO_BADGES = No badges
+RUN_RULES_NO_BADGES_ABOUT = No badge can be worn; any worn come off.
+RUN_RULES_GONE = {name} was knocked out and goes home for the rest of this file.\nThank you for everything!
+RUN_RULES_BENCHED = {name} joined, but this chapter's first partner came before.\nOnly each chapter's first partner may fight.
+RUN_RULES_ALONE = {name} can't fight under your rules, so Mario fights alone.\nTake out a partner who still may.
+RUN_RULES_BADGES_OFF = No badges: the badges you wore were taken off.

@@ -1,0 +1,5 @@
+# How many of a room's Star Pieces and Shine Sprites Mario has found.
+group = helpers
+title = FINDS_TITLE
+tracker = choice off top_left top_right bottom_left bottom_right, off, FINDS_TRACKER
+here = button, FINDS_HERE

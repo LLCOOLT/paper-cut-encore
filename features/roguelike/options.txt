@@ -1,0 +1,2 @@
+# None of its own: the choices are on Paper Cut's Modes page (rogue_difficulty, rogue_floors, rogue_seed, rogue_unlocks,
+# rogue_encore, rogue_pm64).
