@@ -1,0 +1,7 @@
+<Project>
+  <!-- Nothing is built inside the source tree. It has to stand here: the packages are fetched before the project's own lines are read. -->
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)../../../local/shaders/obj/</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)../../../local/shaders/obj/bin/</BaseOutputPath>
+  </PropertyGroup>
+</Project>
