@@ -1,0 +1,5 @@
+# What the game's data still has but never uses.
+group = adventure
+title = DIRECTORS_CUT_TITLE
+on = switch, off, DIRECTORS_CUT_ON
+journal = button, DIRECTORS_CUT_JOURNAL

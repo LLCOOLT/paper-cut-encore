@@ -1,0 +1,11 @@
+RESTORED_CONTENT_TITLE = Restored content
+RESTORED_CONTENT_ALL = Restore everything
+RESTORED_CONTENT_ALL_ABOUT = Enables every restored regional and classic detail below at once.
+RESTORED_CONTENT_CHALK_OUTLINE = Rogueport's chalk outline
+RESTORED_CONTENT_CHALK_OUTLINE_ABOUT = Restores the classic Rogueport plaza chalk-outline detail.
+RESTORED_CONTENT_BOO_EARS = The Parlor Boo's bunny ears
+RESTORED_CONTENT_BOO_EARS_ABOUT = Restores the classic Pianta Parlor Boo bunny-ear dialogue/detail.
+RESTORED_CONTENT_JP_BAD_ENDING = Japanese bad ending
+RESTORED_CONTENT_JP_BAD_ENDING_ABOUT = Restores the original Japanese bad-ending Shadow Queen dialogue lines.
+RESTORED_CONTENT_JP_RECIPES = Japanese recipes
+RESTORED_CONTENT_JP_RECIPES_ABOUT = Restores classic Japanese recipe names and descriptions.

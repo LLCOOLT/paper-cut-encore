@@ -1,0 +1,5 @@
+# More to do in Zess T.'s kitchen: an order a day, and dishes picked by their names.
+group = extras
+title = KITCHEN_TITLE
+orders = switch, off, KITCHEN_ORDERS
+book = switch, on, KITCHEN_BOOK

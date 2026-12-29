@@ -1,0 +1,3 @@
+group = saves
+title = SHARED_STORAGE_TITLE
+shares = switch, off, SHARED_STORAGE_SHARES

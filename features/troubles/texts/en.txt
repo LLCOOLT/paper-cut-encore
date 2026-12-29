@@ -1,0 +1,5 @@
+TROUBLES_NONE = You haven't taken any Trouble.
+TROUBLES_WHICH = Your Troubles. Which one shall Mario work on?
+TROUBLES_CURRENT = %s (now)
+TROUBLES_CHOSEN = Mario works on this one now:\n%s\nPeople may only know when you enter their room again.
+TROUBLES_NOTE = Trouble of %s

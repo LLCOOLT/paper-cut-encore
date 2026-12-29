@@ -1,0 +1,14 @@
+# %1: a chapter's number or a folder.
+POSTCARDS_TITLE = Postcards
+POSTCARDS_ON = Postcards
+POSTCARDS_ON_ABOUT = At each chapter's end, a postcard of it is kept:\nthe last picture you took in that chapter,\nor what you see when it ends.
+POSTCARDS_SHOW = See the postcards
+POSTCARDS_SHOW_ABOUT = Your postcards from all chapters.
+POSTCARDS_CAME = A postcard from Chapter %1 has come.
+POSTCARDS_CAME_PROLOGUE = A postcard from the prologue has come.
+POSTCARDS_LIST = Postcards: %1 / %2
+POSTCARDS_NOT_YET = Not yet
+POSTCARDS_OPEN_HELP = Look at this postcard.
+POSTCARDS_NONE = No postcard of it yet. One comes when this chapter ends.
+POSTCARDS_CHAPTER = Chapter %1
+POSTCARDS_PROLOGUE = Prologue

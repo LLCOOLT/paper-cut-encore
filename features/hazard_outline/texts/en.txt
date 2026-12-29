@@ -1,0 +1,10 @@
+HAZARD_OUTLINE_TITLE = Hazards
+
+HAZARD_OUTLINE_ON = Hazard outlines
+HAZARD_OUTLINE_ON_ABOUT = Spikes, lava and water that hurts\nare shaded in a bright pink,\nand Bullet Bills have a ring around them.
+
+HAZARD_OUTLINE_MOVING = Moving hazards
+HAZARD_OUTLINE_MOVING_ABOUT = Outlines fire bars, burners, electric\nfloors, spinning blades, and hazard NPCs\nwith colour-coded warnings.
+
+HAZARD_OUTLINE_DEPTH_FADE = Fade behind walls
+HAZARD_OUTLINE_DEPTH_FADE_ABOUT = Checks line of sight from the camera and\nfades hazard outlines that sit behind\nwalls or foreground objects.

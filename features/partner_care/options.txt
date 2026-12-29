@@ -1,0 +1,4 @@
+group = helpers
+title = PARTNER_CARE_TITLE
+heal_all = switch, off, PARTNER_CARE_HEAL_ALL
+never_zero = switch, off, PARTNER_CARE_NEVER_ZERO

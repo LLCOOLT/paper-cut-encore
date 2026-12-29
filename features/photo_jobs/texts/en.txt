@@ -1,0 +1,26 @@
+# %1, %2: coins or numbers.
+PHOTO_JOBS_TITLE = Photo assignments
+PHOTO_JOBS_ON = Photo assignments
+PHOTO_JOBS_ON_ABOUT = A reporter in Rogueport's plaza pays coins\nfor pictures of people all over the world.
+PHOTO_JOBS_SAVED = Picture saved.
+PHOTO_JOBS_FAILED = The picture could not be saved.
+PHOTO_JOBS_GOT_IT = Got it! Show the reporter in Rogueport's plaza.
+PHOTO_JOBS_ASK = I need a picture for the paper:\n%1\nIt pays %2 coins.
+PHOTO_JOBS_TAKE_JOB = I'm on it
+PHOTO_JOBS_OTHER_JOB = A different job
+PHOTO_JOBS_HOW = Get them in view and take a picture:\nphoto mode or the screenshot key.\nThen come back to me!
+PHOTO_JOBS_PAID = What a shot! It's going on the front page.\nHere are %1 coins.
+PHOTO_JOBS_BYLINES = %1 of %2 jobs done.\nCome back for the next one!
+PHOTO_JOBS_ALL = That's every job I had! Take 100 coins more:\nyou're the best photographer in Rogueport.
+PHOTO_JOBS_NONE = No jobs for now. Come back\nonce you've seen more of the world!
+PHOTO_JOBS_AFTER = The best photographer in Rogueport!\nEvery front page this season was yours.
+PHOTO_JOBS_JOB_0 = Two Toads in one shot, in Rogueport.
+PHOTO_JOBS_JOB_1 = Professor Frankly.
+PHOTO_JOBS_JOB_2 = Merluvlee, the fortune teller under the town.
+PHOTO_JOBS_JOB_3 = Two Goombas in Petal Meadows.
+PHOTO_JOBS_JOB_4 = Two Koopas of Petalburg in one shot.
+PHOTO_JOBS_JOB_5 = Two Punies of the Great Tree in one shot.
+PHOTO_JOBS_JOB_6 = Don Pianta himself. Careful!
+PHOTO_JOBS_JOB_7 = Two people of Twilight Town in one shot.
+PHOTO_JOBS_JOB_8 = Three crows in one shot, in Twilight Town.
+PHOTO_JOBS_JOB_9 = Two Bob-ombs of Fahr Outpost in one shot.

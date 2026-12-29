@@ -1,0 +1,5 @@
+# Two jobs in Rogueport beside the story.
+group = extras
+title = SIDE_JOBS_TITLE
+posters = switch, off, SIDE_JOBS_POSTERS
+treasure = switch, off, SIDE_JOBS_TREASURE

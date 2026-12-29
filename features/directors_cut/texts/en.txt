@@ -1,0 +1,6 @@
+DIRECTORS_CUT_TITLE = Director's Cut
+DIRECTORS_CUT_ON = Director's Cut
+DIRECTORS_CUT_ON_ABOUT = Content the game still has but never uses, put back: cut badges sold in Rogueport's plaza from chapter 1 on, Boggly Woods' other enemies, and battles nothing starts. Its enemies come from the next room on.
+DIRECTORS_CUT_JOURNAL = Director's Cut journal
+DIRECTORS_CUT_JOURNAL_ABOUT = A page on each restored thing.
+DIRECTORS_CUT_STALL_TEXT = Hey there! I'm the badge folder.\nI've found some badges that nobody\nelse has ever sold. Take a look!

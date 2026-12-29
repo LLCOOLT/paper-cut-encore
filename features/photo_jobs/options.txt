@@ -1,0 +1,4 @@
+# A reporter in Rogueport who pays for pictures of certain people.
+group = extras
+title = PHOTO_JOBS_TITLE
+on = switch, off, PHOTO_JOBS_ON

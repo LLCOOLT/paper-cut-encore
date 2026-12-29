@@ -1,0 +1,5 @@
+# A picture at each chapter's end, kept with the saves.
+group = extras
+title = POSTCARDS_TITLE
+on = switch, on, POSTCARDS_ON
+show = button, POSTCARDS_SHOW

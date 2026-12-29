@@ -1,0 +1,6 @@
+# Hints, 3D step markers, floor guides, and guided assist for the puzzles of single rooms.
+group = helpers
+title = PUZZLE_HELP_TITLE
+offers = switch, on, PUZZLE_HELP_OFFERS
+markers = switch, off, PUZZLE_HELP_MARKERS
+floor_guide = switch, off, PUZZLE_HELP_FLOOR_GUIDE

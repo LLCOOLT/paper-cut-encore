@@ -1,0 +1,3 @@
+# Paper Cut's own rows switch these: More Special places (settings/features/places_merge.cpp) and the cannon to the Moon.
+group = helpers
+title = SPECIAL_PLACES_TITLE

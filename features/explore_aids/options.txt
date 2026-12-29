@@ -1,0 +1,4 @@
+# What Paper Cut has no row for. Its own rows switch the rest: the landing marker, signposts, partner aids and partner spots.
+group = accessibility
+title = EXPLORE_AIDS_TITLE
+footprints = switch, off, EXPLORE_AIDS_FOOTPRINTS

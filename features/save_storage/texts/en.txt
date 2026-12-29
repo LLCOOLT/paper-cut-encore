@@ -1,0 +1,7 @@
+SAVE_STORAGE_PAGE = Your items: %s of %s.\nStored: %s of %s.\nBack saves the game.
+SAVE_STORAGE_STORE = Store items
+SAVE_STORAGE_TAKE = Take items out
+SAVE_STORAGE_WHICH_STORE = Which item do you want to store?
+SAVE_STORAGE_WHICH_TAKE = Which item do you want to take out?
+SAVE_STORAGE_NONE_STORE = There is nothing to store,\nor no more room for it.
+SAVE_STORAGE_NONE_TAKE = There is nothing to take out,\nor no more room for it.

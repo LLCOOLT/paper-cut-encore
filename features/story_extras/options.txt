@@ -1,0 +1,8 @@
+# New things to do for a file that is far in the story: people who are not in the game, each with an option of their own.
+group = extras
+title = STORY_EXTRAS_TITLE
+dark_boo = switch, off, STORY_EXTRAS_DARK_BOO
+express_dusk = switch, off, STORY_EXTRAS_EXPRESS_DUSK
+express_mysteries = switch, off, STORY_EXTRAS_EXPRESS_MYSTERIES
+field_study = switch, off, STORY_EXTRAS_FIELD_STUDY
+field_trials = switch, off, STORY_EXTRAS_FIELD_TRIALS

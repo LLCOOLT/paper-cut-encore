@@ -1,0 +1,3 @@
+EXPLORE_AIDS_TITLE = Finding your way
+EXPLORE_AIDS_FOOTPRINTS = Footprints
+EXPLORE_AIDS_FOOTPRINTS_ABOUT = Leaves fading 3D perspective-foreshortened\nshoe prints flat on the floor behind Mario\nto trace where you have walked.

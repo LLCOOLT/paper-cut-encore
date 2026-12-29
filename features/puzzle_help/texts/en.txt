@@ -1,0 +1,32 @@
+PUZZLE_HELP_TITLE = Puzzle help
+PUZZLE_HELP_OFFERS = Offer hints
+PUZZLE_HELP_OFFERS_ABOUT = After a few tries that went wrong at a room's puzzle\nyour partner offers a hint, then a bigger one,\nand at last to solve it.
+PUZZLE_HELP_MARKERS = 3D step markers
+PUZZLE_HELP_MARKERS_ABOUT = Floats numbered step markers over puzzle\nswitches, rocks, stars and enemies.
+PUZZLE_HELP_FLOOR_GUIDE = Floor path guide
+PUZZLE_HELP_FLOOR_GUIDE_ABOUT = Marks the safe panels on the electric floors\nof the X-Naut Fortress.
+PUZZLE_HELP_ASK = Give me a hint
+PUZZLE_HELP_ASK_ABOUT = A hint for the puzzle of the room you're in,\nand the answer after that.
+
+PUZZLE_HELP_NONE = There's no puzzle here\nthat I have a hint for.
+PUZZLE_HELP_YES = Yes
+PUZZLE_HELP_LATER = Not now
+
+PUZZLE_HELP_EKI_06_1 = Those three switches count every hit.\nEach one wants just the right number.
+PUZZLE_HELP_EKI_06_2 = The switch on the right wants one hit,\nthe middle one ten and the left one three.
+PUZZLE_HELP_MRI_09_1 = Each red switch turns one of the panels on\nthe wall. Turn them until they match\nthe pattern.
+PUZZLE_HELP_MRI_09_2 = Hits each switch still needs, from the left:\n%s, %s, %s and %s.
+PUZZLE_HELP_MUJ_05_1 = The skull rock's eyes want waking in the right\norder: the red one a few times, then the\nblue one. A wrong order starts a fight!
+PUZZLE_HELP_MUJ_05_2 = Do a Spin Jump on the rock with the red eye\nthree times. Then hit the rock with the blue\neye four times with your hammer.
+PUZZLE_HELP_AJI_02_1 = When you came in, a path of floor panels\nlit up. Step only where the light was.
+PUZZLE_HELP_AJI_05_1 = This floor only lights up under your feet.\nGo one step at a time and remember\nwhich panels are safe.
+PUZZLE_HELP_AJI_12_1 = Stand on the first panel of the path. A little\nlight starts walking the safe way: follow it!
+PUZZLE_HELP_AJI_12_2 = Stay right on the moving light, one step at a\ntime. If you lose it, go back to the first\npanel and start again.
+PUZZLE_HELP_LAS_08_1 = This hall keeps going round and round.\nLook at the torches: something about them\nis different each time.
+PUZZLE_HELP_LAS_08_2 = One torch marks the right door. Take the door\nby it, seven times in a row. A wrong door\nsends you back to the start.
+PUZZLE_HELP_LAS_13_1 = With these two switches the order counts, and\nso does the number of hits. If a try goes\nwrong, leave the room and come back.
+PUZZLE_HELP_LAS_13_2 = Hit the left switch three times first.\nThen hit the right switch twice.
+PUZZLE_HELP_LAS_17_1 = These four have to be beaten in a certain\norder. If it goes wrong, leave the room and\ncome back, and they'll all be here again.
+PUZZLE_HELP_LAS_17_2 = Beat the weakest first, then always the next\nweakest, and the strongest last.
+PUZZLE_HELP_LAS_20_1 = Each switch lights up one of the stars or\nputs it out. Only one pattern is right.
+PUZZLE_HELP_LAS_20_2 = Counting from the left, light the first, third,\nfourth and sixth stars, and leave\nthe rest dark.

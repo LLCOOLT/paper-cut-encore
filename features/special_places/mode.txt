@@ -1,0 +1,5 @@
+# A look at places the story leads to only once. The file comes back as it was.
+title = SPECIAL_PLACES_TITLE
+about = SPECIAL_PLACES_ABOUT
+script = special_places.as
+listed = no

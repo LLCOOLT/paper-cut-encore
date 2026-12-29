@@ -1,0 +1,4 @@
+SHARED_STORAGE_TITLE = Shared storage
+SHARED_STORAGE_SHARES = Shared storage
+SHARED_STORAGE_SHARES_ABOUT = All save files use one item storage: what one\nstores, another can take out. After it is turned\noff, the items stay in it from your next save on.
+SHARED_STORAGE_FULL = The shared storage has no room for all of this\nfile's items. The others are put aside, and come\nback when it leaves the shared storage.

@@ -1,0 +1,5 @@
+# Buying, selling and carrying items. Paper Cut's rows switch them: shop_qty, sell_helper and full_bag_store. The specials are
+# its row too (daily_specials), tied to this option.
+group = helpers
+title = SHOPPING_TITLE
+specials = switch, off, SHOPPING_SPECIALS

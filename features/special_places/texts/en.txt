@@ -1,0 +1,6 @@
+SPECIAL_PLACES_TITLE = Special places
+SPECIAL_PLACES_ABOUT = A visit to a place that the story leaves behind:\nMario's house, or one chosen on the Journal's map.\nYour file comes back as it was.
+SPECIAL_PLACES_HELLO = Look around as long as you like.\nThe Journal's map takes you back.
+SPECIAL_PLACES_LATER = The story hasn't shown this place yet.
+SPECIAL_PLACES_CLOSED = There is no way there now.
+SPECIAL_PLACES_NOT_NOW = Not now

@@ -1,0 +1,4 @@
+# A badge that finds Star Pieces and Shine Sprites by ear.
+group = extras
+title = STAR_FINDER_TITLE
+on = switch, on, STAR_FINDER_ON

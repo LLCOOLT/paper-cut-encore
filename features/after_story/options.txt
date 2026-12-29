@@ -1,0 +1,9 @@
+# People with something new to say or to do once the story is over, or a chapter of it.
+group = extras
+title = AFTER_STORY_TITLE
+rawk_hawk = switch, off, AFTER_STORY_RAWK_HAWK
+moon_cannon = switch, off, AFTER_STORY_MOON_CANNON
+boo_quiz = switch, off, AFTER_STORY_BOO_QUIZ
+newsletter = switch, off, AFTER_STORY_NEWSLETTER
+buy_tokens = switch, off, AFTER_STORY_BUY_TOKENS
+hide_toadsworth = switch, off, AFTER_STORY_HIDE_TOADSWORTH

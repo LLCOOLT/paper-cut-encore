@@ -1,0 +1,1 @@
+# Paper Cut's row "Bag size" (bigger_bag) is the switch.

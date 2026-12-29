@@ -1,0 +1,7 @@
+group = extras
+title = RESTORED_CONTENT_TITLE
+all = switch, off, RESTORED_CONTENT_ALL
+chalk_outline = switch, off, RESTORED_CONTENT_CHALK_OUTLINE
+boo_ears = switch, off, RESTORED_CONTENT_BOO_EARS
+jp_bad_ending = switch, off, RESTORED_CONTENT_JP_BAD_ENDING
+jp_recipes = switch, off, RESTORED_CONTENT_JP_RECIPES

@@ -1,0 +1,8 @@
+SHOPPING_TITLE = Shops and items
+SHOPPING_SPECIALS = Daily shop specials
+SHOPPING_SPECIALS_ABOUT = Five shops each sell one rare item at 30% off, a\nnew one each day and the same for everyone.\nIt takes one shelf. From the next room on.
+SHOPPING_BUY = How many?
+SHOPPING_SELL = Sell how many?
+SHOPPING_COINS = {0} coins
+SHOPPING_NEW_STOCK = Mail: new stock at the Rogueport shop.
+SHOPPING_STORED = {0} is in storage now.

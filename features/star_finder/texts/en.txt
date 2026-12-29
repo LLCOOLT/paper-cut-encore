@@ -1,0 +1,7 @@
+STAR_FINDER_TITLE = Star Finder
+STAR_FINDER_ON = Star Finder
+STAR_FINDER_ON_ABOUT = Dazzle, in the room under Rogueport, has a new badge.\nIt chimes near Star Pieces and Shine Sprites.
+STAR_FINDER_BADGE = Star Finder
+STAR_FINDER_BADGE_ABOUT = Chimes near Star Pieces and Shine Sprites\nthat aren't found yet.
+STAR_FINDER_GIFT = This badge chimes when a Star Piece is near.\nTake it, and come back with what you find!
+STAR_FINDER_NO_ROOM = I have a badge for you that chimes near Star Pieces,\nbut you can't carry any more.

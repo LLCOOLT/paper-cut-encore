@@ -1,0 +1,11 @@
+# What a file has seen and done, beside the game's own Journal: numbers, clues and pictures.
+group = extras
+title = ADVENTURE_BOOK_TITLE
+open = button, ADVENTURE_BOOK_OPEN
+books = switch, on, ADVENTURE_BOOK_BOOKS
+defeats = switch, on, ADVENTURE_BOOK_DEFEATS
+turn = switch, on, ADVENTURE_BOOK_TURN
+sold = choice off visited every, visited, ADVENTURE_BOOK_SOLD
+clues = switch, on, ADVENTURE_BOOK_CLUES
+scrapbook = switch, on, ADVENTURE_BOOK_SCRAPBOOK
+chapters = switch, on, ADVENTURE_BOOK_CHAPTERS

@@ -1,0 +1,5 @@
+PARTNER_CARE_TITLE = Items heal every partner
+PARTNER_CARE_HEAL_ALL = Items heal every partner
+PARTNER_CARE_HEAL_ALL_ABOUT = In the field, an item that heals one partner\nheals all of them.
+PARTNER_CARE_NEVER_ZERO = Partners never at 0 HP
+PARTNER_CARE_NEVER_ZERO_ABOUT = Keeps joined partners at 1 HP or higher instead of letting them fall to 0 HP.

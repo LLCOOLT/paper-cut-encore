@@ -1,0 +1,6 @@
+BIGGER_BAG_TITLE = Bag size
+BIGGER_BAG_SIZE = Bag size
+BIGGER_BAG_SIZE_ABOUT = Sets how many items Mario can carry: 10 (GameCube classic), 15 (Switch default), or 20 (full Strange Sack capacity).
+BIGGER_BAG_SIZE_S10 = 10 items
+BIGGER_BAG_SIZE_S15 = 15 items
+BIGGER_BAG_SIZE_S20 = 20 items

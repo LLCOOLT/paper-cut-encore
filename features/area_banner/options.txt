@@ -1,0 +1,3 @@
+group = display
+title = AREA_BANNER_TITLE
+every_entry = switch, off, AREA_BANNER_EVERY_ENTRY
