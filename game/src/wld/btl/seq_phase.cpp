@@ -80,6 +80,7 @@
 #if ENCORE
 #include "encore/adventure.h"
 #include "encore/allies.h"
+#include "encore/brothers_name.h"
 #include "encore/cards_stage.h"
 #include "encore/coop.h"
 #include "encore/online_battle.h"
@@ -483,6 +484,11 @@ void CommandWork::startCommandInput() {
         if (party != nullptr) {
             ::ui::hud::StatusHpMario();
         }
+#if ENCORE
+        else if (pce_BrothersFillPartnersPlace()) {
+            ::ui::hud::StatusHpDefault();  // another player's partner may have had the bar, and dimmed the brothers' HP
+        }
+#endif
     } else {
         m_ChangeTime = snd::data::GetDefineData("BTL_CMD_CHANGE_TIME_PARTY")->value.f / 16.666666f;
         ::ui::hud::StatusHpParty();

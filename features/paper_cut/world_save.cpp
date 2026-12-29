@@ -48,6 +48,12 @@ const char* FindName(const Pair (&pairs)[COUNT], int number) {
 // The first numbers that are Paper Cut's own (port/save_words.h): the GameCube game uses none from here on.
 const int FIRST_OWN_BYTE = 1475, FIRST_OWN_FLAG = 5667;
 
+/** Archipelago's notes of who gave the slot's own things stand in two gaps between the GameCube game's own words. */
+bool IsOwnByte(int gsw) {
+    return gsw >= FIRST_OWN_BYTE || (gsw >= PORT_GSW_AP_GIVEN_FIRST && gsw <= PORT_GSW_AP_GIVEN_LAST) ||
+           (gsw >= PORT_GSW_AP_COPIED_FIRST && gsw <= PORT_GSW_AP_COPIED_LAST);
+}
+
 bool IsOpen() { return pouch::g_Switch != nullptr && pouch::g_PouchData != nullptr; }
 
 /**
@@ -167,7 +173,7 @@ int portSaveByte(int gsw) {
     if (!IsOpen() || gsw < 0 || gsw >= PORT_GSW_COUNT) {
         return 0;
     }
-    if (gsw >= FIRST_OWN_BYTE) {
+    if (IsOwnByte(gsw)) {
         return s_OwnBytes.read(gsw);
     }
     // Missing: what this game keeps for the numbers without a pair in the table; they read as never set.
@@ -179,7 +185,7 @@ void portSaveBytePut(int gsw, int value) {
     if (!IsOpen() || gsw < 0 || gsw >= PORT_GSW_COUNT) {
         return;
     }
-    if (gsw >= FIRST_OWN_BYTE) {
+    if (IsOwnByte(gsw)) {
         s_OwnBytes.write(gsw, value);
     } else if (const char* const name = FindWord(gsw)) {
         pouch::g_Switch->setGsw(name, value & 0xff);

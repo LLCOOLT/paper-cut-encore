@@ -347,7 +347,7 @@ bool Print(Layer& layer, const char* node, const char* style, const std::vector<
     writer->StartPrint();
     for (const Words& w : words) {
         std::u16string text = Cut(pce::paper_cut::ToLetters(w.text), left);
-        if (text.size() == 7 && text[0] == u'#') {
+        if (text.size() == 7 && text[0] == u'#' && text.find_first_not_of(u"0123456789ABCDEFabcdef", 1) == std::u16string::npos) {
             text.erase(0, 1);  // (the font of the rows has no such letter for a colour's code)
         }
         if (text.empty() || left < 4) {

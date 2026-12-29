@@ -117,12 +117,27 @@ bool IsInRooms(const Place& place, const std::string& room) {
 std::map<std::string, std::string> s_Lying;  // the items that lie in the place, by the flag that says they were taken
 std::vector<std::pair<std::string, std::string>> s_Found;
 
+/** The save's flag that says the item was taken: a script gives it one, the map's own items have it by their place. "": none. */
+std::string GetTakenFlag(const wld::fld::item::Item& item) {
+    if (!item.m_GetFlag.empty()) {
+        return item.m_GetFlag.c_str();
+    }
+    const auto* const place = static_cast<const wld::fld::item::DisposData*>(item.m_Dispos);
+    if (place == nullptr) {
+        return "";
+    }
+    if (place->getFlag != nullptr) {
+        return strncmp(place->getFlag, "GSWF_", 5) == 0 ? place->getFlag : "";  // (the others are the area's own and are forgotten)
+    }
+    return wld::fld::item::MakeDisposGetFlag(place->map, place->name);
+}
+
 void WatchItems() {
     for (wld::chr::Chr& chr : wld::fld::item::g_Manager->m_ChrList) {
         const auto& item = static_cast<const wld::fld::item::Item&>(chr);
-        if (item.m_Data != nullptr && item.m_Data->id != nullptr && !item.m_GetFlag.empty() &&
-            !pouch::g_Switch->getGswf(item.m_GetFlag.c_str())) {
-            s_Lying[item.m_GetFlag.c_str()] = item.m_Data->id;
+        const std::string flag = GetTakenFlag(item);
+        if (item.m_Data != nullptr && item.m_Data->id != nullptr && !flag.empty() && !pouch::g_Switch->getGswf(flag.c_str())) {
+            s_Lying[flag] = item.m_Data->id;
         }
     }
     for (auto it = s_Lying.begin(); it != s_Lying.end();) {

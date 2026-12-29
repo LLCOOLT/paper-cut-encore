@@ -2354,7 +2354,9 @@ const wld::btl::data::WEAPON* winGetWeapon(const char* name) {
         table.Search(table.m_Sorted, table.m_Count, hash, name, 0);
 #if ENCORE
     if (found != nullptr) {
-        return pce_GetShownScriptMove(pce_GetShownMove((*found)->m_Data));
+        const wld::btl::data::WEAPON* own = (*found)->m_Data;
+        const wld::btl::data::WEAPON* scripted = pce_GetShownScriptMove(own);
+        return scripted != own ? scripted : pce_GetShownMove(own);
     }
 #endif
     return found != nullptr ? (*found)->m_Data : nullptr;

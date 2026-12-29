@@ -2,7 +2,8 @@
 // had no letters for Russian, Polish, Chinese or Korean and showed those texts in English. The letters that the messages' font
 // hasn't come from here: from the outlines that the game has for that language, from the outlines that it has open anyway
 // (they hold Russian), and for Polish, which none of its fonts can write, from the font of Paper Cut's page. Buttons and titles have
-// drawn letters of their own, in three fonts; the Korean and the Chinese game have such ones, too.
+// drawn letters of their own, in three fonts. The Korean and the Chinese game have such ones, too, but only of the letters that stand
+// in their own titles: a word of ours would mix them with others, so it is written whole in the outlines, as large as a title.
 #include "other_letters.h"
 
 #include <string.h>
@@ -30,9 +31,9 @@ using nn::font::Font;
 using nn::font::Glyph;
 
 const s32 MESSAGES = 0, OUTLINES = 1;  // among the font files
-const size_t SECOND = 16;              // where a pair keeps its second font, behind its first 8 bytes (font_Font.h)
-const int POLISH = 8;                  // by the numbers of portTrLanguage
-const int FIRST_LENT = 5;              // Japanese: those before it, and Portuguese and Dutch, have all their letters in every font
+const size_t SECOND = 16;  // where a pair keeps its second font, behind its first 8 bytes (font_Font.h)
+const int POLISH = 8, CHINESE = 10, KOREAN = 11;  // by the numbers of portTrLanguage
+const int FIRST_LENT = 5;  // Japanese: those before it, and Portuguese and Dutch, have all their letters in every font
 
 /** The game's outlines for a menu language; those of the languages that aren't here are in its font for Europe. */
 const s32 STYLES[] = {2, 4, 5};  // among the font files: the letters of titles, of buttons, and of large buttons
@@ -40,15 +41,10 @@ const int STYLE_COUNT = static_cast<int>(std::size(STYLES));
 const struct {
     int language;
     const char* outlines;
-    const char* styles[STYLE_COUNT];
 } FILES[] = {
-    {5, "contents:/font/YoshiFont_JP.bfotf", {}},
-    {10,
-     "contents:/font/cn/YoshiFont_CN.bfttf",
-     {"contents:/font/cn/DFP_GBHBC-Solid.bffnt", "contents:/font/cn/DFP_GBHBC-Outline.bffnt", "contents:/font/cn/DFP_GBHBC-OutlineL.bffnt"}},
-    {11,
-     "contents:/font/kr/YoshiFont_KR.bfttf",
-     {"contents:/font/kr/AsiaKPONM-R-Solid.bffnt", "contents:/font/kr/AsiaKPONM-R-Outline.bffnt", "contents:/font/kr/AsiaKPONM-R-OutlineL.bffnt"}},
+    {5, "contents:/font/YoshiFont_JP.bfotf"},
+    {CHINESE, "contents:/font/cn/YoshiFont_CN.bfttf"},
+    {KOREAN, "contents:/font/kr/YoshiFont_KR.bfttf"},
 };
 
 /**
@@ -58,7 +54,9 @@ const struct {
 class LendingFont : public Font {
 public:
     Font* m_Own = nullptr;
-    Font* m_Others[4] = {};
+    Font* m_Others[3] = {};
+    bool m_IsTitle = false;     // lent letters are as large as this font's
+    bool m_LendsWhole = false;  // Chinese and Korean words, also where this font has some of the letters
 
     int GetWidth() const override { return m_Own->GetWidth(); }
     int GetHeight() const override { return m_Own->GetHeight(); }
@@ -81,7 +79,7 @@ public:
     int GetCharWidth(uint32_t c) const override {
         Glyph glyph;
         const Font* const font = choose(c);
-        return font != m_Own && pce::paper_cut::IsSpreadLetter(c) && GetGlyph(&glyph, c) ? glyph.charWidth : font->GetCharWidth(c);
+        return font != m_Own && (m_IsTitle || pce::paper_cut::IsSpreadLetter(c)) && GetGlyph(&glyph, c) ? glyph.charWidth : font->GetCharWidth(c);
     }
     bool GetGlyph(Glyph* glyph, uint32_t c) const override {
         const Font* const font = choose(c);
@@ -92,12 +90,27 @@ public:
                 glyph->charWidth = static_cast<uint16_t>(glyph->glyphWidth + 2 * GAP);
                 glyph->left = GAP;
             }
+            const int size = isThere && m_IsTitle ? getSize(font) : UNIT;
+            if (size != UNIT) {
+                // Its height over the base line grows with it.
+                const int height = glyph->baselinePos + m_Own->GetBaselinePos();
+                glyph->baselinePos = static_cast<int16_t>(height * size / UNIT - m_Own->GetBaselinePos());
+                glyph->left = static_cast<int16_t>(glyph->left * size / UNIT);
+                glyph->charWidth = static_cast<uint16_t>(glyph->charWidth * size / UNIT);
+                glyph->pad2a[0] = static_cast<uint8_t>(size);  // (read by the letters' writer)
+            }
         }
         return isThere;
     }
 
 private:
-    static const int GAP = 2;  // beside a letter, of the 50 that a line is high
+    static const int GAP = 2;    // beside a letter, of the 50 that a line is high
+    static const int UNIT = 64;  // the size of a letter as its font has it
+
+    int getSize(const Font* font) const {
+        const int own = m_Own->GetBaselinePos(), lent = font->GetBaselinePos();
+        return own > 0 && lent > 0 ? std::clamp(own * UNIT / lent, UNIT / 2, 3 * UNIT) : UNIT;
+    }
 
     const Font* find(uint32_t c) const {
         for (const Font* const font : m_Others) {
@@ -109,31 +122,29 @@ private:
     }
     /** The font that draws a letter; one that nobody has is the game's own to show. */
     const Font* choose(uint32_t c) const {
-        const Font* const other = m_Own->HasGlyph(c) ? nullptr : find(c);
+        // The game's fonts of drawn letters say that they have the Polish l with a stroke, but there is only a dot in its place.
+        const Font* const polish = m_Others[std::size(m_Others) - 1];
+        if (m_IsTitle && (c == 0x141 || c == 0x142) && polish != nullptr && polish->HasGlyph(c)) {
+            return polish;
+        }
+        const Font* const other = m_Own->HasGlyph(c) && !(m_LendsWhole && c >= 0x1100) ? nullptr : find(c);
         return other != nullptr ? other : m_Own;
     }
 };
 
 LendingFont s_Font, s_Styles[STYLE_COUNT];
 font::FontFile* s_File = nullptr;
-font::FontFile* s_StyleFiles[STYLE_COUNT] = {};
 int s_Language = -1;
 
 void ReadFile(int language) {
     s_File = nullptr;
-    std::fill(std::begin(s_StyleFiles), std::end(s_StyleFiles), nullptr);
     for (const auto& one : FILES) {
         if (one.language != language) {
             continue;
         }
-        // (they stay: a text may still show them)
+        // (it stays: a text may still show it)
         if (fs::g_Manager->exists(one.outlines)) {
             s_File = fs::g_Manager->open<font::ScalableFontFile>(one.outlines, &fs::g_Memory);
-        }
-        for (int i = 0; i < STYLE_COUNT; i++) {
-            if (one.styles[i] != nullptr && fs::g_Manager->exists(one.styles[i])) {
-                s_StyleFiles[i] = fs::g_Manager->open<font::BitmapFontFile>(one.styles[i], &fs::g_Memory);
-            }
         }
     }
 }
@@ -161,12 +172,13 @@ pce::features::EachFrame s_Frame([] {
         s_Polish = pce::paper_cut::MakeOutlineFont(portFontNoto, portFontNoto_size, *fonts->m_Files[MESSAGES]->getFont());
     }
     // The language's own first: Chinese, Japanese and Korean write some signs in other shapes.
-    Font* const others[4] = {nullptr, GetFont(s_File), fonts->m_Files[OUTLINES]->getFont(), language == POLISH ? s_Polish : nullptr};
+    Font* const others[3] = {GetFont(s_File), fonts->m_Files[OUTLINES]->getFont(), language == POLISH ? s_Polish : nullptr};
     for (int i = 0; i < STYLE_COUNT; i++) {
         font::FontFile* const file = fonts->m_Files[STYLES[i]];
         s_Styles[i].m_Own = file != nullptr ? file->getFont() : nullptr;
         memcpy(s_Styles[i].m_Others, others, sizeof(others));
-        s_Styles[i].m_Others[0] = GetFont(s_StyleFiles[i]);
+        s_Styles[i].m_IsTitle = true;
+        s_Styles[i].m_LendsWhole = language == CHINESE || language == KOREAN;
     }
     u8* const pair = fonts->pairFont(0).storage_08 + SECOND;
     Font* second;

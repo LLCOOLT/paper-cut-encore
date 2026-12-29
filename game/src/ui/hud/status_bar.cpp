@@ -35,6 +35,7 @@
 #include "wld/fld/player/player.h"
 #include "gfx/filters/silhouette_resolver.h"
 #if ENCORE
+#include "encore/brothers_name.h"
 #include "encore/coop.h"
 #endif
 
@@ -170,6 +171,9 @@ void GetStatusValues(StatusValues* values) {
             values->fp = own->m_Fp;
             values->maxFp = own->m_MaxFp;
         }
+        if (pce_BrothersFillPartnersPlace()) {
+            party = nullptr;
+        }
 #endif
         values->ap = pouch::g_PouchData->ap;
         values->maxAp = pouch::g_PouchData->maxAp;
@@ -208,6 +212,9 @@ bool StatusIsIdle() {
     bool hasParty;
     if (wld::fld::g_Manager->isBattle()) {
         hasParty = wld::btl::g_BattleWork->getParty() != nullptr;
+#if ENCORE
+        hasParty = hasParty && !pce_BrothersFillPartnersPlace();
+#endif
     } else {
         hasParty = wld::fld::g_Manager->m_PartyManager->m_Following != nullptr;
     }

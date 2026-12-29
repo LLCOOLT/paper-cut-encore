@@ -26,6 +26,7 @@
 #include "paper_cut/online_versus.h"
 #include "port/crowd.h"
 #include "port/playbill.h"
+#include "port/statesync.h"
 #include "port/tr.h"
 #include "port/versus.h"
 #include "port/versus_rules.h"
@@ -41,6 +42,8 @@
 #include "wld/btl/seq/steps.h"
 #include "wld/btl/unit/btlunit.h"
 #include "wld/btl/unit/constants.h"
+
+bool pce_IsBattleStopped();  // features/battle_kit/battle_kit.cpp
 
 namespace {
 
@@ -355,6 +358,12 @@ as::RegisterGlobalFunction s_End("versus", asFUNCTION(End), "void End()");
 }  // namespace
 
 void pce_VersusCommand(CommandWork* command, BTLUNIT* unit) {
+    if (unit != nullptr && pce_IsBattleStopped() && portStateSyncOn() == 0 && command->m_State != COMMAND_STATE_START &&
+        command->m_State != COMMAND_STATE_DECIDED) {
+        // The game ends a stopped battle after an action. A menu that is open would keep it waiting for one.
+        Decide(command, seq::ACT_OPERATION_NO_ACT);
+        return;
+    }
     if (!s_Match.isOn || !HasSides() || unit == nullptr) {
         return;
     }

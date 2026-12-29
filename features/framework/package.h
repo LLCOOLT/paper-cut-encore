@@ -50,6 +50,8 @@ const Package* FindPackage(const std::string& id);
 void LoadTexts();
 /** Gives the label another text. */
 void SetText(const std::string& label, const std::u16string& text);
+/** The same for a text as it stands in a text file: shown, the character picked in Mario's place has his name in it. */
+void SetFileText(const std::string& label, const std::u16string& text);
 /** Takes it back: the label is the game's own again. */
 void ClearText(const std::string& label);
 std::u16string ToWide(const std::string& text);

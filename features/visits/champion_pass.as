@@ -28,6 +28,7 @@ void OpenDoors() {
 
 /** The terminal books matches: in the room of a league Mario isn't in, its announcer sends him away. */
 void ShutTerminal() {
+    SilenceTerminal();
     cases::Cancel("match_make_default", "");
     cases::EntryAccess("pce_terminal", "Mobj_GBAG", "visits::RefuseMatch", chr::ActionBalloonType_access, hit::HIT_PLACE_ACCESS_RANGE);
 }

@@ -16,6 +16,8 @@ void pce_BrothersHeal(s32 hp, s32 fp);
 const s32 PCE_HEAL_FULL = 9999;
 /** Whether the script that calls is a Heart Block's look at who is hurt, and Luigi is: it doesn't work when everybody is full. */
 bool pce_BrothersNeedHeartBlock();
+/** Whether Luigi has the partner's place in this battle: the status bar has no partner then, in his own turn either, when the first fighter would count as one. */
+bool pce_BrothersFillPartnersPlace();
 /** A file has been loaded. */
 void pce_BrothersFileLoaded();
 

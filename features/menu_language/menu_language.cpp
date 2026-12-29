@@ -55,11 +55,12 @@ int ReadFile(const stdfs::path& file, bool isEnglish = false) {
         for (size_t at = 0; (at = text.find("\\n", at)) != std::string::npos; at++) {
             text.replace(at, 2, "\n");
         }
-        if (isEnglish) {
-            const std::string translated = Translate(text);
-            text = translated.empty() ? text : translated;
+        const std::string translated = isEnglish ? Translate(text) : std::string();
+        if (translated.empty()) {
+            features::SetFileText(label, features::ToWide(text));
+        } else {
+            features::SetText(label, features::ToWide(translated));  // (Paper Cut's translations have the picked one's name already)
         }
-        features::SetText(label, features::ToWide(text));
         count++;
     }
     return count;

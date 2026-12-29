@@ -29,6 +29,9 @@ const char* GetRoomModeRefusal();
 bool IsRoomModeAsked(const char* id);
 /** The mode has newer values of the host's party than those it began with. */
 void ForgetRoomModeParty();
+/** The last mode here was one that this player came into late, and the battle he was on the way to was over first: he fought nothing, so
+ * there are no results. He comes into the next one. */
+bool IsRoomModeMissed();
 /** The mode that is on is everybody's. */
 bool IsRoomModeOn();
 /** The next mode that this player starts in his room has `seat` for its enemies (dungeon_master); -1: nobody. */

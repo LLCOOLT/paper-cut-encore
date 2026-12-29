@@ -19,6 +19,7 @@
 #include "encore/launcher.h"
 #include "launcher.h"
 #include "launcher_game.h"
+#include "enhancement_presets.h"
 #include "port/aurora_pc.h"
 #include "port/link_wait.h"
 #include "port/offscreen.h"
@@ -92,6 +93,9 @@ const char* GetTitle(const std::string& id) {
 void Finish(void* user, int) {
     Job* const job = static_cast<Job*>(user);
     Refresh();
+    if (job->isDone && job->id == "pm64") {
+        portPresetPm64Linked();  // the launcher asks whether all of its content shall be on
+    }
     if (job->isAdded) {
         s_SaidState = job->isDone ? 1 : 0;
         s_Said = job->isDone ? portTrf("%s is linked.", portTr(GetTitle(job->id))) : job->error;

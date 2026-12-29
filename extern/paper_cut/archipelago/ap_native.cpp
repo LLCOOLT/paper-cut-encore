@@ -6,6 +6,7 @@
 
 #include "port/rando_seeds.h"
 #include "port/ap_native.h"
+#include "port/mode_leave.h"
 #include "port/statesync.h"
 #include "port/tr.h"
 #include "port/ui_kit.h"
@@ -111,6 +112,8 @@ void notice(const std::string& text, int icon) {
 bool unnamed(const std::string& name, int64_t id) {
   return name == "item " + std::to_string(id); // (ap_client.cpp's itemName with no DataPackage name)
 }
+
+bool modeHolds() { return portModeLeaveLabel() != nullptr; }
 
 std::string itemShown(port_ap::Client& client, int64_t id, int rom, int* icon) {
   char own[96];

@@ -248,6 +248,7 @@ std::string MakeSeed() {
     return seed;
 }
 
+// A "%3$s" takes the third value: a text may leave some out, and a language may have them in another order.
 std::string Format(const std::string& text, const std::vector<std::string>& values) {
     std::string result;
     size_t value = 0;
@@ -255,6 +256,10 @@ std::string Format(const std::string& text, const std::vector<std::string>& valu
         if (text[i] == '%' && i + 1 < text.size() && text[i + 1] == 's' && value < values.size()) {
             result += values[value++];
             i++;
+        } else if (text[i] == '%' && i + 3 < text.size() && text[i + 1] >= '1' && text[i + 1] <= '9' && text[i + 2] == '$' && text[i + 3] == 's' &&
+                   static_cast<size_t>(text[i + 1] - '1') < values.size()) {
+            result += values[static_cast<size_t>(text[i + 1] - '1')];
+            i += 3;
         } else {
             result += text[i];
         }

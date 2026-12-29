@@ -37,12 +37,21 @@ int portApNativeOn(void);
  * keeps what was sent and received, so nothing may put the game back to before (save states, retries): items
  * would be given twice or lost */
 int portApSessionOn(void);
-/* called with every item the game gives while on (not the client's own gives), and the location
+/* called with every item the game gives while on (not the client's own gives), as it goes into the pouch (never one
+ * there is no room for: that one is asked about, and given or left), and the location
  * it came from when the game's own source for it is known (-1: not known): the field item it was
  * (by its saved flag, or the script word that made it), or the script word the event giving it
  * read (a shop's shelf, an NPC's gift). The client finds the location by that, never by the
- * item's kind alone (two of one item in an area are two places). */
-void portApNativeSetPickup(void (*pickup)(int item, long long location));
+ * item's kind alone (two of one item in an area are two places). 1: the file has that place's item already (the
+ * server gave it first), and nothing goes in. Not only as it goes in (how): also asked as there is no room for it,
+ * and told of the one just found that the player leaves behind. While off, only of an AP
+ * item (PORT_AP_ROM_REMOTE): 1 when a seed file played with no connection yet put it there */
+enum {
+    PORT_AP_GOES_IN = 0,
+    PORT_AP_NO_ROOM = 1, /* the bag is full: the game asks what to leave (nothing is found by this alone) */
+    PORT_AP_LEFT = 2,    /* that one is thrown away: had all the same, and it may never lie there again */
+};
+void portApNativeSetPickup(int (*pickup)(int item, long long location, int how));
 
 /* --- where an item comes from (the pickup's location above) ---
  * The client hands over the area's places as the addresses of their words in the game's data (an
@@ -67,6 +76,9 @@ void portApItemMade(struct ItemEntry* entry);
  * marks taken itself): its place by that flag (a GSWF index), so its pickup checks that place and no other */
 void portApItemMadeBy(struct ItemEntry* entry, int gswf);
 void portApItemPickup(struct ItemEntry* entry);
+/* itemdrv.c, the full bag's list: the item just found is the one that goes. gone: eaten at once or sent to storage,
+ * picked up as far as the place knows; else thrown away */
+void portApItemLeft(struct ItemEntry* entry, int gone);
 /* the place a field item or a shop shelf's word stands for (-1: none known) */
 long long portApItemPlace(const struct ItemEntry* entry);
 long long portApWordPlace(const void* word);
@@ -281,7 +293,8 @@ int portApNativeOpenArm(char* seed, int seedMax, int* doorStars);
  * A slot acts only on its own file: nothing is given, checked, placed or reported on any other. A new file is the
  * connected slot's; an open-world file's stamp names its room and slot (0.6.0 on); a file with neither is asked
  * about once, and the answer is kept in the file (save_words.h's AP_SLOT). */
-/* the slot's key kept in the file (0: none); *no: the player said the file isn't that slot's */
+/* the slot's key kept in the file (0: none); *no: the player said the file isn't that slot's. Another slot's: what
+ * the game gave of the one before (AP_GIVEN, AP_COPIED) isn't this one's, and is forgotten */
 unsigned portApFileSlot(int* no);
 void portApFileSlotSet(unsigned key, int no);
 /* 1: a TTYD slot has played this file (the AP mod's words in use, or items received on it) */

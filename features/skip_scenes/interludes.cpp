@@ -18,7 +18,7 @@
 #include "snd/gogo_s.h"
 #include "wld/fld/maplink/manager.h"
 
-static const pce::paper_cut::Setting s_InterludesSetting("skip_interludes");
+static const pce::paper_cut::Setting s_InterludesSetting("skip_interludes"), s_TripsSetting("pace_trims");
 
 namespace {
 
@@ -76,6 +76,30 @@ pce::features::EachFrame s_Frame([] {
     }
 });
 
+/** The Excess Express after chapter 6: who boards it gets off at the other end, without the compartment and its beds. */
+bool ChangeTrip(LinkNode* link) {
+    const char* const name = link->nameOrNull();
+    if (name == nullptr || !s_TripsSetting.IsOn() || portStateSyncOn() || pouch::g_Switch == nullptr ||
+        pouch::GswEvent().CompareNo("STG6_57") < 0) {
+        return false;
+    }
+    const bool isReturn = strcmp(name, "to_rsh_02_a_nidome_return_start") == 0;
+    if (!isReturn && strcmp(name, "to_rsh_02_a_nidome_start") != 0) {
+        return false;
+    }
+    // As the game leaves them after the second night on the train.
+    pouch::Switch* const flags = pouch::g_Switch;
+    flags->setGswf("GSWF_HOM_TRAIN_RETURN", isReturn);
+    flags->setGswf("GSWF_RSH_GOR_TOUCHAKU", isReturn);
+    flags->setGswf("GSWF_RSH_PIK_TOUCHAKU", !isReturn);
+    flags->setGswf("GSWF_HOM_TRAIN_STOP_GOROTUKI", isReturn);
+    flags->setGswf("GSWF_HOM_TRAIN_STOP_PIKARY", !isReturn);
+    flags->setGsw("GSW_RSH_TIME_ZONE", 0);
+    link->m_NextMap = isReturn ? "gor_04" : "pik_00";
+    link->m_NextName = "n_bero";  // the train's door
+    return true;
+}
+
 }  // namespace
 
 /** For the map links: the player leaves the map by `link`, which may be changed to lead somewhere else. */
@@ -83,7 +107,7 @@ void pce_ChangeExit(LinkNode* link) {
     if (pouch::g_PouchData == nullptr) {
         return;
     }
-    if (pce::paper_cut::ChangeSlotExit(link)) {
+    if (pce::paper_cut::ChangeSlotExit(link) || ChangeTrip(link)) {
         return;
     }
     for (const Interlude& interlude : INTERLUDES) {

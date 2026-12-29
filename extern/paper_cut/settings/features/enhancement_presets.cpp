@@ -509,11 +509,7 @@ void apply(int p) {
   portSettingsSave();
 }
 
-void muted(const char* text) {
-  ImGui::PushStyleColor(ImGuiCol_Text, ImGui::GetStyleColorVec4(ImGuiCol_TextDisabled));
-  ImGui::TextWrapped("%s", text);
-  ImGui::PopStyleColor();
-}
+void muted(const char* text) { portui::hintText(text); }
 
 // --- Setups (0.7.0): a base, a set of rules and packs (port/include/port/presets.h). The old presets above stay
 // as the building blocks (their parts) and for the migrations below; no page shows them as a list any more.

@@ -21,6 +21,7 @@
 #include "hud/hud.h"
 #include "hud/under.h"
 #include "paper_cut/online_rows.h"
+#include "paper_cut/online_seats.h"
 #include "brothers/brothers.h"
 #include "coop/coop.h"
 #include "encore/hero_looks.h"
@@ -609,6 +610,28 @@ void Update() {
 }
 tools::Task s_Task(Update);
 
+/** Where the name of `seat` belongs: over his own Mario, or over whom he plays in the host's game. */
+bool GetNamePlace(int seat, math::Vec3* place) {
+    const int character = GetCharacter(seat);
+    if (character == 0 || character == WATCHER) {
+        // (his own Mario is put out of sight while he only watches, or stands behind a curtain)
+        return s_Others[seat].looks[0].isVisible && GetFigurePlace(seat, place);
+    }
+    if (seat == GetRoom().getSeat() || character == 1) {
+        return false;
+    }
+    if (GetRoom().getSeat() != 0 && !IsRiding()) {
+        return GetFigurePlace(0, place, character - 1);
+    }
+    // The host's own people stand in this game itself.
+    wld::chr::Chr* const body = coop::GetBody(character - 1);
+    if (body == nullptr || !body->isVisible()) {
+        return false;
+    }
+    *place = body->m_Position;
+    return true;
+}
+
 hud::UnderPainter s_Painter([](hud::Canvas& canvas) {
     if (pce::paper_cut::IsFieldCovered()) {
         return;
@@ -619,7 +642,7 @@ hud::UnderPainter s_Painter([](hud::Canvas& canvas) {
     for (int seat = 0; seat < MAX_PLAYERS; seat++) {
         math::Vec3 place;
         hud::Point point;
-        if (!GetFigurePlace(seat, &place) ||
+        if (!GetNamePlace(seat, &place) ||
             !hud::Project(math::Vec3(place.get_x(), place.get_y() + NAME_HEIGHT, place.get_z()), &point) ||
             point.x < 0.0f || point.x > hud::WIDTH || point.y < 0.0f || point.y > hud::HEIGHT) {
             continue;

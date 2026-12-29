@@ -356,7 +356,10 @@ std::vector<game_ui::ListRow> MakeMoreRows() {
     }
     rows.push_back({features::ToWide(portTrGame("Message log")), u"",
                     features::ToWide(portTrGame("The last 200 pages of the message windows, to read again at your own pace: newest at the bottom.")),
-                    [] { pce_OpenPaperCutSettings("Accessibility", "Message log"); }});
+                    [] {
+                        game_ui::CloseAllLists();  // (it would lie over the settings)
+                        pce_OpenPaperCutSettings("Accessibility", "Message log");
+                    }});
     return rows;
 }
 

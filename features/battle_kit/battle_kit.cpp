@@ -1017,6 +1017,9 @@ void pce_BattleKitFrame() {
     }
 }
 
+/** Whether the battle was told to stop: nobody has to choose an action any more. */
+bool pce_IsBattleStopped() { return s_IsFighting && s_IsStopped; }
+
 const btl::data::BattleGroupData* pce_FindBattleGroup(const char* id) {
     if (const btl::data::BattleGroupData* const linked = pce_FindLinkedGroup(id)) {
         return linked;

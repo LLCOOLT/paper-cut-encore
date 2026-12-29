@@ -10,6 +10,7 @@
 #include "coop/coop.h"
 #include "coop/lent.h"
 #include "coop/split.h"
+#include "encore/brothers_name.h"
 #include "framework/kit.h"
 #include "game_ui/game_ui.h"
 #include "gfx/lct/locator.h"
@@ -115,7 +116,7 @@ std::vector<Line> GetLines() {
             BTLUNIT* const other = brothers::IsLuigiActive() ? brothers::GetBrother(luigi) : const_cast<BTLUNIT*>(luigi);
             if (other != nullptr) {
                 lines.push_back({false, brothers::IsLuigiActive() ? ICON_MARIO : ICON_LUIGI, other->m_Hp, other->m_MaxHp});
-                if (!brothers::IsPartner()) {  // (there the FP are Mario's, for both)
+                if (!pce_BrothersFillPartnersPlace()) {  // (there the FP are Mario's, for both)
                     lines.push_back({true, 0, other->m_Fp, other->m_MaxFp});
                 }
             }
@@ -125,7 +126,7 @@ std::vector<Line> GetLines() {
         // that place the bar has none there.
         const bool isFightersTurn = party != nullptr && coop::IsFighter(party);
         for (const BTLUNIT* unit : g_BattleWork->m_Units) {
-            if (unit != nullptr && (isFightersTurn || coop::IsFighter(unit)) && (unit != party || brothers::IsPartner()) && GetPartyOf(unit) != 0) {
+            if (unit != nullptr && (isFightersTurn || coop::IsFighter(unit)) && (unit != party || pce_BrothersFillPartnersPlace()) && GetPartyOf(unit) != 0) {
                 lines.push_back({false, GetIcon(GetPartyOf(unit)), unit->m_Hp, unit->m_MaxHp});
             }
         }

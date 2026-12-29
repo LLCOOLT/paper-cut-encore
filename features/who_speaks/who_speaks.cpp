@@ -1,6 +1,7 @@
 // A name on a plate at each speech balloon.
 #include "who_speaks.h"
 
+#include <stdlib.h>
 #include <string.h>
 
 #include <algorithm>
@@ -14,9 +15,12 @@
 #include "msg/manager.h"
 #include "msg/message.h"
 #include "paper_cut/comfort_setting.h"
+#include "paper_cut/linked_fights.h"
+#include "paper_cut/linked_members.h"
 #include "people.h"
 #include "port/discover.h"
 #include "port/luigi.h"
+#include "port/members.h"
 #include "port/play_as_text.h"
 #include "pouch/pouch.h"
 #include "shared/shared.h"
@@ -133,7 +137,50 @@ std::u16string GetUnitName(wld::btl::unit::BTLUNIT* unit) {
 
 }  // namespace
 
+namespace {
+
+/** Whether he comes from a linked game or is a friend of Luigi's, and his name: his voice or figure would say "Toad" or "Blooper". */
+bool GetLinkedName(const wld::fld::npc::Npc& person, std::u16string* name) {
+    // Luigi's friends stand in Rogueport in any game, each with a figure of their own.
+    static const char* const FRIENDS[] = {"キック", "チェリー", "トルク", "ラクガン", "ス・クリーミ"};
+    const char* const model = person.m_Data != nullptr ? person.m_Data->model : nullptr;
+    for (int i = 0; model != nullptr && i < 5; i++) {
+        if (strcmp(model, FRIENDS[i]) == 0) {
+            *name = pce::features::ToWide(linked::GetName(PORT_MEMBER_LUIGI_FIRST + i));
+            return true;
+        }
+    }
+    const char* const npc = person.m_Name;
+    static const struct {
+        const char* start;
+        int first;  // the member with the number 1; 0: a fight's place
+    } STARTS[] = {{"linked_npc_", PORT_MEMBER_PM64_FIRST}, {"luigi_waits_", PORT_MEMBER_LUIGI_FIRST}, {"linked_boss_", 0}};
+    static const char* const DOJO[] = {"linked_dojo_chan", "linked_dojo_lee", "linked_dojo_master"};
+    for (int i = 0; npc != nullptr && i < 3; i++) {
+        if (strcmp(npc, DOJO[i]) == 0) {
+            *name = pce::features::ToWide(linked::fights::GetName(linked::fights::FIGHT_DOJO + i));
+            return true;
+        }
+    }
+    for (const auto& one : STARTS) {
+        if (npc == nullptr || strncmp(npc, one.start, strlen(one.start)) != 0) {
+            continue;
+        }
+        const int number = atoi(npc + strlen(one.start));
+        *name = pce::features::ToWide(one.first != 0 ? linked::GetName(one.first + number - 1)
+                                                     : linked::fights::GetName(linked::GetPlaceFight(number)));
+        return true;
+    }
+    return false;
+}
+
+}  // namespace
+
 std::u16string who_speaks::GetNpcName(const wld::fld::npc::Npc& npc) {
+    std::u16string linked;
+    if (GetLinkedName(npc, &linked)) {
+        return linked;
+    }
     const std::u16string own = who_speaks::GetOwnName(npc);
     if (!own.empty()) {
         return own;

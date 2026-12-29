@@ -16,21 +16,30 @@ public:
     PageKeys(bool (*isUp)(), void (*play)());
 
     /** To be called as the page opens, by a press of A. */
-    void open() { m_IsLeaving = true; }
+    void open() {
+        m_IsLeaving = true;
+        keep(true);
+    }
 
     bool isPressed(uint32_t button) const { return (m_Pressed & button) != 0; }
     /** The D-pad or the left stick; with `repeats` one that is held counts again and again. */
     bool isPressed(Direction direction, bool repeats) const;
 
 private:
+    void keep(bool keeps);
+
     bool (*m_IsUp)();
     void (*m_Play)();
     uint32_t m_Pressed = 0;  // since the page looked last
     int m_HeldFor[4] = {};
     bool m_IsLeaving = false;
+    bool m_Keeps = false;
     pce::keys::Presses m_Presses;
     pce::keys::Filter m_Filter;
     pce::hud::Updater m_Updater;
 };
+
+/** Whether a page has the buttons now: the game gets none, those of the player whose turn it is neither. */
+bool HasPageKeys();
 
 }  // namespace battle_info

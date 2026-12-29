@@ -2847,6 +2847,11 @@ __attribute__((noinline)) size_t ExpandText(const InsertValues& values, char16_t
                     } else {
                         en = u"a ";
                     }
+#if ENCORE
+                    if (std::strncmp(name.c_str(), "name_party", 10) == 0) {
+                        en = u"";  // (a partner whom a seed put in an item's place: "You got Koops!")
+                    }
+#endif
                     switch (text[2]) {
                     case TAG_ARTICLE:
                         if (nameGender == 0) {

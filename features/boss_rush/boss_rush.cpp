@@ -584,6 +584,10 @@ features::EachFrame s_Frame([] {
         s_HasBegun = false;
         const How how = s_How == HOW_NONE ? HOW_LOST : s_How;
         s_How = HOW_NONE;
+        if (online::IsRoomModeMissed()) {
+            s_Status = PortModeStatus();
+            return;
+        }
         if (how == HOW_LEFT) {
             s_Status.finished = 3;
             if (s_Status.v2 != 0) {

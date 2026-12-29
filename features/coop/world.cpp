@@ -268,7 +268,8 @@ bool Strike(int player, BlowKind kind, const math::Vec3& place) {
 
 bool IsGrabbing() { return s_Grab.item != nullptr || s_GrabRest > 0; }
 
-u32 GetGrabButtons() {
+GrabButtons GetGrabButtons() {
+    static int s_Reader = 0;  // who closes the boxes, also those that explain a first item after its own box
     UpdateBlowPoses();
     if (s_Thing.frames > 0 && --s_Thing.frames == 0) {
         s_Thing = StruckThing();
@@ -280,17 +281,21 @@ u32 GetGrabButtons() {
         s_Opening = Opening();  // (no battle came of it)
     }
     s_GrabRest = s_Grab.item != nullptr ? GRAB_REST_FRAMES : s_GrabRest > 0 ? s_GrabRest - 1 : 0;
-    if (s_Grab.item == nullptr) {
-        return 0;
-    }
     const bool isUp = (sys::GetActiveSystemFlags() & sys::SYSTEM_FLAG_ITEMGET) != 0;
-    s_Grab.frames++;
+    s_Reader = isUp && s_Grab.item != nullptr ? s_Grab.player : IsFieldFree() ? 0 : s_Reader;
     // As long as the box is up its scene is about this character, also after the player has left: player 1 closes it then.
-    if (!isUp && s_Grab.frames > 10) {
+    if (s_Grab.item != nullptr && ++s_Grab.frames > 10 && !isUp) {
         s_Grab = Grab();
-        return 0;
     }
-    return isUp && IsPlaying(s_Grab.player) ? GetPlayerPad(s_Grab.player).m_Trigger & (hid::PAD_A | hid::PAD_B) : 0;
+    GrabButtons buttons;
+    if (s_Reader > 0 && IsPlaying(s_Reader)) {
+        const hid::BasePad& pad = GetPlayerPad(s_Reader);
+        const u32 keys = hid::PAD_A | hid::PAD_B;
+        buttons.hold = pad.m_Hold & keys;
+        buttons.trigger = pad.m_Trigger & keys;
+        buttons.release = pad.m_Release & keys;
+    }
+    return buttons;
 }
 
 }  // namespace coop

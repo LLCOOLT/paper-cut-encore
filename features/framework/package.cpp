@@ -241,9 +241,7 @@ void LoadTexts() {
                 if (text.first.compare(0, start.size(), start) == 0) {
                     // (a help line of the battle, say: its {A} is the game's own picture there)
                     const bool isGameWindow = text.second.compare(0, strlen(WINDOW_MARK), WINDOW_MARK) == 0;
-                    SetText(text.first, isGameWindow ? ToWindowText(text.second.substr(strlen(WINDOW_MARK))) : ToWide(text.second));
-                    std::lock_guard<std::mutex> lock(s_TextMutex);
-                    s_FromFiles.insert(text.first);
+                    SetFileText(text.first, isGameWindow ? ToWindowText(text.second.substr(strlen(WINDOW_MARK))) : ToWide(text.second));
                 } else {
                     Complain(package, "texts", text.first + " has to begin with " + start);
                 }
@@ -272,6 +270,12 @@ void SetText(const std::string& label, const std::u16string& text) {
         s_Strings.push_back(text);
         current = &s_Strings.back();
     }
+}
+
+void SetFileText(const std::string& label, const std::u16string& text) {
+    SetText(label, text);
+    std::lock_guard<std::mutex> lock(s_TextMutex);
+    s_FromFiles.insert(label);
 }
 
 void ClearText(const std::string& label) {

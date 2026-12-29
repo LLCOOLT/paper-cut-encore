@@ -36,7 +36,7 @@ bool s_IsOn = false;
 PortApPlaces s_Places = {};
 int (*s_OpenArm)(char*, int, int*) = nullptr;
 const char* (*s_RemoteText)(long long, int) = nullptr;
-void (*s_Pickup)(int, long long) = nullptr;
+int (*s_Pickup)(int, long long, int) = nullptr;
 
 pouch::PouchData* GetPouch() { return pce::features::IsInGame() ? pouch::g_PouchData : nullptr; }
 
@@ -97,7 +97,7 @@ std::string GetRemoteText(long long place, bool isAbout) {
 
 void TakeRemoteItem(long long place) {
     if (s_IsOn && s_Pickup != nullptr) {
-        s_Pickup(PORT_AP_ROM_REMOTE, place);
+        s_Pickup(PORT_AP_ROM_REMOTE, place, PORT_AP_GOES_IN);
     }
 }
 
@@ -109,6 +109,7 @@ extern "C" {
 void portApNativeSet(int on) { s_IsOn = on != 0; }
 int portApNativeOn(void) { return s_IsOn ? 1 : 0; }
 int portApSessionOn(void) { return portApNativeOn(); }  // (this game has no session of another kind)
+int portApProgressiveItem(int item) { return s_IsOn && GetPouch() != nullptr ? GetNext(GetPouch(), item) : item; }
 
 int portApNativeCanGive(void) { return pce::features::IsFieldFree() ? 1 : 0; }
 
@@ -267,7 +268,7 @@ int portApNativeStartFile(int hp, int fp, int bp, int level, int coins) {
 // What only a slot of the game's own world asks for: where each pickup came from, names of other worlds' items, its places
 // in scenes and shelves. The built-in randomizer's items need none of it (world_placing.cpp): each place gives its item once
 // by its own flag.
-void portApNativeSetPickup(void (*pickup)(int, long long)) { s_Pickup = pickup; }
+void portApNativeSetPickup(int (*pickup)(int, long long, int)) { s_Pickup = pickup; }
 void portApNativeWatch(const unsigned long long*, const long long*, int, long long (*)(int)) {}
 void portApNativeSetPlaces(const PortApPlaces* places) { s_Places = places != nullptr ? *places : PortApPlaces(); }
 long long portApNativePlaceOf(int kind, int key) { return s_IsOn && s_Places.placeOf != nullptr ? s_Places.placeOf(kind, key) : -1; }

@@ -81,6 +81,7 @@ struct Leap {
     f32 step = 0.0f;          // the way to the side in a count as the parasol opened
     f32 top = 0.0f;           // the greatest height
     f32 sink = 0.0f;          // the last fall in a count
+    f32 drop = 0.0f;          // how far below the top it ended
     // The stick's turning.
     f32 angle = 0.0f;
     bool hasAngle = false;
@@ -136,27 +137,38 @@ bool CanFloat(Player& player) {
     return true;
 }
 
-/** How fast Mario falls, in a count, once he is `drop` below the top of the same jump. */
-f32 GetMarioFall(const wld::chr::JumpData* data, f32 drop) {
+/** How many counts Mario takes from the top of the same jump until he is `drop` below it. */
+f32 GetMarioTime(const wld::chr::JumpData* data, f32 drop) {
     f32 params[4];
     memcpy(params, data->fallParams, sizeof(params));
     const f32 most = -0.5f * data->hitObjParam;  // the limit is one for two counts
     f32 fallen = 0.0f;
-    for (s32 count = 1; count < 240 && fallen < drop; count++) {
+    for (s32 count = 1; count < 240; count++) {
         if ((count & 1) != 0) {
             params[2] += params[3];
             params[1] += params[2];
             params[0] += params[1];
         }
-        fallen += std::min(-params[0], most);
+        const f32 fall = std::min(-params[0], most);
+        if (fall > 0.0f && fallen + fall >= drop) {
+            return static_cast<f32>(count - 1) + std::max(0.0f, drop - fallen) / fall;
+        }
+        fallen += fall;
     }
-    return std::min(-params[0], most);
+    return 240.0f;
 }
 
-/** `step` in a count, or as much less as it takes to be no farther than Mario is at this height. */
-f32 LevelWithMario(const Player& player, f32 step) {
-    const f32 fall = GetMarioFall(player.m_Jump.data, s_Leap.top - player.m_Position.get_y());
-    return fall > s_Leap.sink ? step * s_Leap.sink / fall : step;
+/**
+ * `step` in a count, or as much less as it takes to be no farther than Mario is at this height: he moves only for the time
+ * that he takes for the same bit of the way down. At the top, where neither falls, she moves as he does.
+ */
+f32 LevelWithMario(const Player& player, f32 step, f32 counts) {
+    if (s_Leap.sink <= 0.0f || counts <= 0.0f) {
+        return step;
+    }
+    const wld::chr::JumpData* data = player.m_Jump.data;
+    const f32 time = GetMarioTime(data, s_Leap.drop) - GetMarioTime(data, s_Leap.drop - s_Leap.sink * counts);
+    return time < counts ? step * time / counts : step;
 }
 
 bool IsInJump(const Player& player) {
@@ -219,6 +231,7 @@ f32 pce_FloatDown(Player* player, f32 from, f32 to, f32 lastSpeed) {
         jump.speed() = speed;
     }
     s_Leap.sink = std::max(0.0f, (from - to) / counts);
+    s_Leap.drop = s_Leap.top - to;
     return to;
 }
 
@@ -235,10 +248,10 @@ void pce_LimitDrift(Player* player, f32* stepX, f32* stepZ) {
             s_Leap.step = step;
         }
         // Never so little that she comes down before the place that his jump reaches.
-        const f32 level = LevelWithMario(*player, s_Leap.step);
+        const f32 level = LevelWithMario(*player, s_Leap.step, counts);
         most = s_Leap.isReachMarios ? level : std::max(level, 0.5f * player->getWalkSpeed() * DRIFT);
     } else if (s_Leap.hasFloated && s_Leap.isReachMarios && s_Leap.sink > 0.0f) {
-        most = LevelWithMario(*player, step);
+        most = LevelWithMario(*player, step, counts);
     }
     s_Leap.wasOpen = s_Leap.isOpen;
     if (step > most && step > 0.0f) {

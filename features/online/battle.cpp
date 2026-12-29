@@ -104,6 +104,7 @@ enum Step : u8 {
     STEP_BEAT,        // a half of a duo move's beat, to the leader
     STEP_VERDICT,     // and what the beat came to, from him
     STEP_MENU,        // a unit's player: where his command menu is
+    STEP_TOUCH,       // an enemy has touched this player, and his battle is about to begin
 };
 
 enum Phase {
@@ -127,6 +128,7 @@ const double MENU_SECONDS = 0.05;      // between two words of where the menu is
 const int MENU_KEY_FRAMES = 4;         // between two keys of its copy
 const double BEAT_SECONDS = 8.0;       // for a half of a duo move's beat; then it is a miss for all
 const double AFTER_SECONDS = 300.0;
+const double MEET_SECONDS = 12.0;      // touched in the same moment as another player: so long for the word that his battle is ready
 const double COMMAND_DELAY = 0.1;      // a command is carried out so much later, for messages that take longer
 const double FREE_SECONDS = 1.5;       // Mario could walk so shortly before the battle (a jump at most): no scene began it
 const double MASTER_SECONDS = 45.0;    // for a choice of the dungeon master, who is told to be away after a while
@@ -231,6 +233,8 @@ Bytes s_OwnInvite;  // of the leader's battle that is on, for whoever comes into
 Bytes s_Invite;     // until this player is free, or the leader's time is up
 int s_InviteFrom = -1;
 double s_InviteAt = 0.0;
+double s_TouchedAt[MAX_PLAYERS] = {-100.0, -100.0, -100.0, -100.0};  // when each of the others told that his battle is about to begin
+std::string s_TouchedIn[MAX_PLAYERS];                                 // and in which map
 
 const u8 OVER_WON = 1, OVER_LOST = 2, OVER_ESCAPED = 4;
 
@@ -620,7 +624,7 @@ void GiveSetBack() {
     }
 }
 
-/** Somebody of this map for a fight that the leader's scene begins: its enemy, or anybody when that one isn't here. */
+/** Somebody of this map for a fight that the leader's scene begins, or with another set than here: its enemy, or anybody when that one isn't here. */
 wld::fld::npc::Npc* PrepareStoryFight(Invite* invite) {
     wld::fld::npc::Npc* npc = FindNpc(invite->npc);
     if (npc == nullptr && wld::fld::npc::g_Manager != nullptr) {
@@ -659,6 +663,11 @@ bool CanFollow(bool isStory) {
 bool Follow(int leader, u32 id, Invite invite) {
     using namespace wld::fld::npc;
     Npc* npc = invite.map != GetMapName() ? nullptr : invite.isStory ? PrepareStoryFight(&invite) : FindNpc(invite.npc);
+    if (npc != nullptr && !invite.isStory && (npc->m_BattleSetData.m_Group == nullptr || invite.group != npc->m_BattleSetData.m_Group->m_Id)) {
+        // The same enemy with other company: where it has several sets (the Pit's floors), each game has drawn its own. And one that
+        // the leader's scene has only just made an enemy has none here yet.
+        npc = PrepareStoryFight(&invite);
+    }
     if (npc == nullptr || npc->m_BattleSetData.m_Group == nullptr || invite.group != npc->m_BattleSetData.m_Group->m_Id) {
         static u32 s_Told = 0;
         if (s_Told != id) {
@@ -697,11 +706,54 @@ bool Follow(int leader, u32 id, Invite invite) {
     return true;
 }
 
+/** This game has a battle of its own before it, but not begun yet: it can still be another's. */
+bool IsAboutToFight() {
+    return s_Battle.phase == PHASE_NONE && IsWanted() && !IsRiding() && s_IsFieldBattle && tools::IsInBattle() && !wld::fld::g_Manager->m_InBattle;
+}
+
+/** Whether a player before this one in the room was touched as well. Of two who are touched in one moment only one may lead, and both
+ * games have to say the same one. */
+bool IsMetByEarlier() {
+    for (int seat = 0; seat < GetOwnSeat(); seat++) {
+        const Player& player = GetRoom().getPlayer(seat);
+        if (player.isConnected && s_TouchedIn[seat] == GetMapName() && GetTime() - s_TouchedAt[seat] < MEET_SECONDS) {
+            return true;
+        }
+    }
+    return false;
+}
+
+/** The battle of the one who calls in the place of this game's own, whose enemy is left where it is. */
+bool TakeOthersBattle() {
+    if (s_InviteFrom < 0) {
+        return false;
+    }
+    Reader reader(s_Invite);
+    const u32 id = reader.get<u32>();
+    Invite invite;
+    const int from = s_InviteFrom;
+    if (!invite.unpack(reader.rest()) || invite.isStory || invite.isLate || invite.map != GetMapName()) {
+        return false;
+    }
+    std::vector<wld::fld::npc::NpcHandle>& entries = wld::fld::npc::g_Manager->m_BattleEntries;
+    const size_t count = entries.size();
+    if (!Follow(from, id, invite)) {
+        return false;
+    }
+    s_InviteFrom = -1;
+    entries.erase(entries.begin(), entries.begin() + static_cast<ptrdiff_t>(count));
+    fprintf(stderr, "[online] battle: both were touched, player %d's battle it is\n", from + 1);
+    return true;
+}
+
 void AnswerInvite() {
     if (s_InviteFrom < 0) {
         return;
     }
     const int from = s_InviteFrom;
+    if (IsAboutToFight() && GetTime() - s_InviteAt < MEET_SECONDS) {
+        return;  // (pce_SharedBattleMeets takes it as soon as the curtain is down)
+    }
     Reader reader(s_Invite);
     const u32 id = reader.get<u32>();
     Invite invite;
@@ -837,6 +889,20 @@ void Take(const Room::Message& message) {
             s_Invite = writer.bytes;
             s_InviteFrom = message.from;
             s_InviteAt = GetTime();
+            if (IsAboutToFight()) {
+                // Said at once: he waits longer for one who comes than for an answer.
+                Writer answer;
+                answer.put(STEP_ACCEPT).put<u8>(static_cast<u8>(leader)).put<u32>(id);
+                GetRoom().send(MESSAGE_BATTLE, answer.bytes, leader, true);
+            }
+        }
+        return;
+    }
+    if (step == STEP_TOUCH) {
+        const std::string map = reader.text();
+        if (reader.isGood && leader == message.from) {
+            s_TouchedAt[message.from] = GetTime();
+            s_TouchedIn[message.from] = map;
         }
         return;
     }
@@ -1258,6 +1324,11 @@ tools::Task s_Task([] {
     const bool isBattle = tools::IsInGame() && wld::fld::g_Manager->isBattle();
     if (isBattle && !s_WasBattle) {
         s_IsFieldBattle = GetTime() - s_FreeAt < FREE_SECONDS;
+        if (IsAboutToFight()) {
+            Writer writer;
+            writer.put(STEP_TOUCH).put<u8>(static_cast<u8>(GetOwnSeat())).put<u32>(0).text(GetMapName());
+            GetRoom().send(MESSAGE_BATTLE, writer.bytes, EVERYONE, true);
+        }
     }
     s_WasBattle = isBattle;
     s_IsRoomWalk = s_IsRoomWalk && features::IsModeOn();  // (one that was left in the middle of a room)
@@ -1592,6 +1663,14 @@ bool IsInOthersBattle() { return s_Battle.phase != PHASE_NONE && !IsLeader(); }
 
 using namespace pce::online;
 using namespace wld::btl;
+
+bool pce_SharedBattleMeets() {
+    if (s_HasModeBattle || !IsAboutToFight() || TakeOthersBattle()) {
+        return false;
+    }
+    // (his word can still be on its way; with none this game begins its own battle, as before)
+    return IsMetByEarlier();
+}
 
 void pce_SharedBattleBegins(FieldBattleInfo* info) {
     if (s_HasModeBattle) {

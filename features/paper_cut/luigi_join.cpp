@@ -155,6 +155,7 @@ s32 GetWhat() {
     }
     if (s_Talk.isLuigi) {
         SetMessage("pc_lj_point", WithName(PORT_LUIGI_POINT_LINE, number));
+        fprintf(stderr, "[luigi] he points at %s\n", linked::GetName(GetMember(number)).c_str());
         return WHAT_POINT;
     }
     pages::CloseAll();

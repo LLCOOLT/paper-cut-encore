@@ -384,6 +384,9 @@ static bool CheckHitPlaceFlgsAtoB(ChrHandle a, ChrHandle b, s32 place) {
         return false;
     }
 #if ENCORE
+    if (pce_HasLinkedStruck(chrB)) {
+        return place == collision::hit::HIT_PLACE_KOURAHIT;
+    }
     if (place == collision::hit::HIT_PLACE_KOURAHIT && pce_HasFriendTouched(chrB)) {
         return true;
     }

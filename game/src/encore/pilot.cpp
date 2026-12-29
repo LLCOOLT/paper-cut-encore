@@ -440,6 +440,19 @@ void DrawFloor(const char* words) {
     }
 }
 
+/** What a script function calls, in the order of its code. */
+void NameCalls(asIScriptFunction* function) {
+    asUINT length = 0;
+    const asDWORD* const code = function->GetByteCode(&length);
+    for (asUINT i = 0; code != nullptr && i + 1 < length; i += std::max(1, asBCTypeSize[asBCInfo[code[i] & 0xff].type])) {
+        const asDWORD word = code[i] & 0xff;
+        if (word == asBC_CALLSYS || word == asBC_CALL || word == asBC_Thiscall1) {
+            const asIScriptFunction* const called = function->GetEngine()->GetFunctionById(static_cast<int>(code[i + 1]));
+            fprintf(stderr, "    calls %s\n", called != nullptr ? called->GetDeclaration(true, true) : "?");
+        }
+    }
+}
+
 /** The script that a crash came out of: most often one that takes a character that is not there. */
 void NameCrashedScript() {
     asIScriptContext* script = asGetActiveContext();
@@ -448,6 +461,7 @@ void NameCrashedScript() {
         if (function != nullptr) {
             fprintf(stderr, "[pilot] crash in script %s::%s\n", function->GetNamespace() != nullptr ? function->GetNamespace() : "",
                     function->GetName());
+            NameCalls(function);
         }
     }
 }

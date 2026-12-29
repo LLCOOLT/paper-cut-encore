@@ -757,7 +757,7 @@ void portDuelGameHeart(float x, float y, float scale) {
 
 void portDuelGameStar(float x, float y, float scale, int lit, unsigned char alpha) {
     const float size = 32.0f * scale;
-    paper_cut::DrawKitPicture("ICON_ID_GET_STAR_POINT", x - size * 0.5f, y + size * 0.5f, size, size, alpha, lit != 0 ? 255 : 90);
+    paper_cut::DrawKitPicture("menu/MainMenu_MAR/Common_StarPoint_S", x - size * 0.5f, y + size * 0.5f, size, size, alpha, lit != 0 ? 255 : 90);
 }
 
 int portDuelGamePicture(int card, float x, float y, float w, float h, unsigned char alpha) {

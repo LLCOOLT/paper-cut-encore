@@ -115,7 +115,10 @@ bool Talk(int player, bool isAhead);
 enum BlowKind { BLOW_FRONT, BLOW_HAMMER, BLOW_BELOW };
 bool Strike(int player, BlowKind kind, const math::Vec3& place);
 /** Each frame: the buttons of the player whose character is picking an item up, for the box about it. */
-u32 GetGrabButtons();
+struct GrabButtons {
+    u32 hold = 0, trigger = 0, release = 0;
+};
+GrabButtons GetGrabButtons();
 /** Whether an item's scene may still be about the character of one of players 2 to 4: he can't be taken off the map then. */
 bool IsGrabbing();
 /** Whether somebody on the map talks with Mario, or with a player who began it: those who are about stay in the picture. */

@@ -89,6 +89,7 @@
 // features/battle_retry
 void pce_RoomOpens();  // features/owed_scenes
 void pce_KeepBattleStart();
+bool pce_SharedBattleMeets();  // encore/online_battle.h
 bool pce_TakeRetry();
 void pce_RestoreBattleStart();
 #endif
@@ -1747,6 +1748,9 @@ void StateBattle::update() {
     }
     case BATTLE_STEP_STAGE: {
 #if ENCORE
+        if (pce_SharedBattleMeets()) {
+            return;
+        }
         pce_KeepBattleStart();
 #endif
         pouch::PouchData* pouchData = pouch::g_PouchData;

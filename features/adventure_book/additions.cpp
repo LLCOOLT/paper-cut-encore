@@ -201,8 +201,8 @@ void UpdateSold() {
         }
     }
     for (const auto* item = wld::fld::data::GetItemTable(); item != nullptr && item->id != nullptr; item++) {
-        if (item->contentsLabel == nullptr) {
-            continue;
+        if (item->contentsLabel == nullptr || (item->labelName != nullptr && strcmp(item->contentsLabel, item->labelName) == 0)) {
+            continue;  // (also a thing that is described by its name alone: the line would stand in its name)
         }
         const std::string sellers = GetSellers(item->id, choice == SOLD_EVERY);
         if (!sellers.empty()) {

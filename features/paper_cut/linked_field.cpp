@@ -32,6 +32,7 @@
 #include "linked_field.h"
 #include "linked_flip.h"
 #include "linked_gates.h"
+#include "mode_kit/kit.h"
 #include "linked_health.h"
 #include "linked_members.h"
 #include "linked_paper.h"
@@ -101,7 +102,9 @@ const f32 VEIL_FRAMES = 32.0f, VEIL_OPACITY = 0.5f;  // Bow and Mario fade so fa
 const f32 CARRIE_SPEED = 1.275f, DASH_SPEED = 1.7f, SMALL = 0.4f, THIN = 0.12f;
 const int HOLD = 14;
 const int STILL = 8;  // so long he has to stand until nothing can touch him
-const f32 STRIKE_AHEAD = 3.4f, STRIKE_REACH = 3.0f, RING_REACH = 4.0f, SONG_REACH = 11.0f;
+const f32 STRIKE_AHEAD = 3.4f, STRIKE_REACH = 3.0f, RING_REACH = 4.8f, SONG_REACH = 11.0f;
+const f32 SMASH_AHEAD = 4.0f, SMASH_REACH = 3.8f;  // Cudge's hammer, for foes
+const f32 THUD_REACH = 9.0f;  // Thudley's shock ring, for foes
 const f32 FRAME_AHEAD = 6.0f, FRAME_UP = 4.0f, FRAME_REACH = 7.0f;  // what Fleep holds up
 const f32 THROW_REACH = 14.0f, BLAST_REACH = 8.0f;
 const int SLEEP_FRAMES = 150;  // (30 a second)
@@ -168,6 +171,7 @@ struct State {
     bool isRinged = false;
     int carry = 0;        // Parakarry: 1 the button is held and he is about to, 2 he flies, 3 he has let go
     Vec3 from;
+    bool isDashJump = false, wasFast = false, wasInAir = false;  // Dashell
     int still = 0;
     f32 safeY = 0.0f;     // the last floor that does nothing to him
     bool hasSafe = false;
@@ -251,6 +255,49 @@ void RaiseHands(bool isUp) {
 
 int s_LoopMember = 0;  // whose sound goes on now
 void Hum(const char* label);
+
+// Where Mario keeps Dashell's speed as he runs off the edge, from Paper Cut (pixl_dashell_pc.c), in the GameCube version's
+// measures. His gate lies where he lands. Everywhere else he falls as ever: that speed would open places too early.
+const struct TakeOff {
+    const char* map;
+    f32 x0, z0, x1, z1, y0, y1;
+} TAKE_OFFS[] = {{"tik_01", 385.0f, -100.0f, 420.0f, -40.0f, 67.0f, 83.0f}};
+const f32 DASH_JUMP = 2.7f;     // times the speed of Mario's own jump
+const f32 FAST_AT = 1.2f;       // from this times his own run on, he dashes
+const f32 LANDING_REACH = 2.4f;
+
+bool IsAtTakeOff(const Vec3& at) {
+    for (const TakeOff& one : TAKE_OFFS) {
+        if (pouch::g_PouchData->mapName != one.map) {
+            continue;
+        }
+        const Vec3 low = modes::ToRoom(one.map, one.x0, one.y0, one.z0), high = modes::ToRoom(one.map, one.x1, one.y1, one.z1);
+        if (at.get_x() >= low.get_x() && at.get_x() <= high.get_x() && at.get_y() >= low.get_y() && at.get_y() <= high.get_y() &&
+            at.get_z() >= low.get_z() && at.get_z() <= high.get_z()) {
+            return true;
+        }
+    }
+    return false;
+}
+
+/** The dash jump: off the edge at full speed, and the gate where he lands. */
+void UpdateDash(Player* mario) {
+    const bool isDashing = s_State.isRiding && GetPixl(s_State.member) == PIXL_DASHELL;
+    const bool isInAir = !mario->isOnGround();
+    if (isInAir && !s_State.wasInAir && isDashing && s_State.wasFast && IsAtTakeOff(mario->m_Position)) {
+        s_State.isDashJump = true;
+        fprintf(stderr, "[friend] dash jump from %.1f %.1f %.1f\n", mario->m_Position.get_x(), mario->m_Position.get_y(), mario->m_Position.get_z());
+    } else if (s_State.isDashJump && (!isInAir || !isDashing)) {
+        s_State.isDashJump = false;
+        const int opened = isDashing ? linked::OpenGates(PIXL_GATE_SPEED, mario->m_Position, LANDING_REACH) : 0;
+        fprintf(stderr, "[friend] landed at %.1f %.1f %.1f: %d opened\n", mario->m_Position.get_x(), mario->m_Position.get_y(),
+                mario->m_Position.get_z(), opened);
+    }
+    s_State.wasInAir = isInAir;
+    if (!isInAir) {
+        s_State.wasFast = isDashing && mario->m_MoveSpeed > mario->m_Style->m_RunSpeed * FAST_AT;
+    }
+}
 
 void End(const char* why) {
     if (s_State.isHolding) {
@@ -572,10 +619,11 @@ void Carry(Player* mario) {
 
 // ----- what is struck -----
 
+const f32 STRUCK_FRAMES = 4.0f;
 struct Struck {
     const wld::chr::Chr* chr;
     u32 flags;
-    int frames;
+    f32 frames;
 };
 std::vector<Struck>& s_Struck = *new std::vector<Struck>;
 
@@ -590,8 +638,15 @@ const Strike STRIKES[] = {
     {PIXL_CUDGE, 2, 0, false}, {PIXL_THUDLEY, 2, 0, false}, {PIXL_FLEEP, 0, 1, false},   {PIXL_BARRY, 1, 0, true},
     {PIXL_DOTTIE, 1, 0, false}, {PIXL_SLIM, 1, 0, false},   {PIXL_THOREAU, 1, 0, false}, {PIXL_BOOMER, 2, 0, false},
 };
-const int STRIKE_FRAMES = 60;  // so long the battle has to begin
-int s_StrikePixl = 0, s_StrikeFrames = 0;
+const f32 STRIKE_FRAMES = 60.0f;  // so long the battle has to begin
+int s_StrikePixl = 0;
+f32 s_StrikeFrames = 0.0f;
+
+/** The time of this picture in frames of 1/60 second, however many are drawn. */
+f32 GetPictureTime() {
+    const Player* const mario = features::GetPlayer();
+    return mario != nullptr ? mario->m_Owner->m_Clock->m_Frames : 1.0f;
+}
 f32 s_LastY = 0.0f;  // of Mario
 const f32 TOUCH_REACH = 2.2f;
 
@@ -608,7 +663,7 @@ const Strike* FindStrike(int pixl) {
 void StrikeFoe(const Npc* npc, int pixl) {
     s_Struck.push_back({npc, static_cast<u32>(collision::hit::HIT_PLACE_FLAG_KOURAHIT), 0});
     s_StrikePixl = pixl;
-    s_StrikeFrames = 0;
+    s_StrikeFrames = 0.0f;
     fprintf(stderr, "[friend] Pixl %d strikes first\n", pixl);
 }
 
@@ -660,11 +715,13 @@ struct Sleeper {
 std::vector<Sleeper>& s_Sleepers = *new std::vector<Sleeper>;
 int s_SleepFrames = 0;
 
-bool IsFoe(Npc* npc) {
+/** Whether `npc` is a foe that can be met now; `isStrike`: also one in the middle of its own attack, as with the hammer. */
+bool IsFoe(Npc* npc, bool isStrike) {
     const auto* const state = npc->m_StateMachine->m_Current;
     return npc->m_IsEnemy && npc->isVisible() && !npc->isHidden() && npc->m_StateReady && npc->m_ReactionCooldown <= 0.0f && state != nullptr &&
            (state->m_Id == wld::fld::npc::NPC_STATE_NORMAL || state->m_Id == wld::fld::npc::NPC_STATE_FIND_PLAYER ||
-            state->m_Id == wld::fld::npc::NPC_STATE_LOST_PLAYER || state->m_Id == wld::fld::npc::NPC_STATE_RETURN);
+            state->m_Id == wld::fld::npc::NPC_STATE_LOST_PLAYER || state->m_Id == wld::fld::npc::NPC_STATE_RETURN ||
+            (isStrike && state->m_Id == wld::fld::npc::NPC_STATE_RANGE_ACTION));
 }
 
 void Land(int kind) {
@@ -674,14 +731,14 @@ void Land(int kind) {
     if (mario == nullptr) {
         return;
     }
-    const f32 ahead = kind == FLIP ? FRAME_AHEAD : kind == GRAB ? THROW_REACH * 0.5f : STRIKE_AHEAD;
+    const f32 ahead = kind == FLIP ? FRAME_AHEAD : kind == GRAB ? THROW_REACH * 0.5f : kind == SMASH ? SMASH_AHEAD : STRIKE_AHEAD;
     Vec3 at(mario->m_Direction.isLeft() ? -ahead : ahead, kind == FLIP ? FRAME_UP : 0.0f, 0.0f);
     math::RotateDir(at, -wld::cam::GetCamera()->m_View->m_RotDeg._v[1]);
     at = kind == BLAST ? GetParty()->m_Position : mario->m_Position + (kind == LULL || kind == RING ? Vec3(0.0f, 0.0f, 0.0f) : at);
     const f32 reach = kind == LULL ? SONG_REACH : kind == RING ? RING_REACH : kind == FLIP ? FRAME_REACH : kind == BLAST ? BLAST_REACH : kind == GRAB ? THROW_REACH * 0.5f : STRIKE_REACH;
     int foes = 0, things = 0;
     for (Npc* npc : wld::fld::npc::g_Manager->getNpcList()) {
-        if (!IsFoe(npc) || (npc->m_Position - at).Length() > reach) {
+        if (!IsFoe(npc, kind != LULL) || (npc->m_Position - at).Length() > (kind == SMASH ? SMASH_REACH : kind == THUD ? THUD_REACH : reach)) {
             continue;
         }
         if (kind == LULL) {
@@ -875,7 +932,7 @@ bool FindPointed(f32 x, f32 y, f32 z) { return FindPointedWithin(x, y, z, 7.0f);
 bool IsFoeHere(wld::fld::npc::NpcHandle npc) {
     as::Context::current()->done();
     Npc* const one = static_cast<Npc*>(npc.get());
-    return one != nullptr && IsFoe(one);
+    return one != nullptr && IsFoe(one, false);
 }
 const f32 HALF_PICTURE = 0.4f;  // half as wide as it is deep, less a margin
 bool IsOnPicture(const Vec3& at) {
@@ -1053,7 +1110,8 @@ features::EachFrame s_Frame([] {
     UpdateSong();
     s_SinceButton = (hid::g_Manager->m_PadHold & hid::PAD_X) != 0 ? 0 : std::min(s_SinceButton + 1, TAP_FRAMES);
     for (auto struck = s_Struck.begin(); struck != s_Struck.end();) {
-        struck = ++struck->frames > 3 ? s_Struck.erase(struck) : struck + 1;
+        struck->frames += GetPictureTime();
+        struck = struck->frames > STRUCK_FRAMES ? s_Struck.erase(struck) : struck + 1;
     }
     Player* const mario = features::GetPlayer();
     const Party* const party = GetParty();
@@ -1120,15 +1178,25 @@ features::EachFrame s_Frame([] {
         s_State.hasRoom = true;
     }
 
-    if (s_StrikePixl != 0 && ++s_StrikeFrames > STRIKE_FRAMES) {
+    if (s_StrikePixl != 0 && (s_StrikeFrames += GetPictureTime()) > STRIKE_FRAMES) {
         s_StrikePixl = 0;
+    }
+    if (s_State.isRinged && s_StrikePixl == 0) {
+        // Whoever comes into the ring of spikes strikes himself, whenever he comes.
+        for (Npc* npc : wld::fld::npc::g_Manager->getNpcList()) {
+            if (s_StrikePixl == 0 && IsFoe(npc, true) && (npc->m_Position - mario->m_Position).Length() < RING_REACH) {
+                StrikeFoe(npc, PIXL_BARRY);
+            }
+        }
     }
     if (s_State.isSmall || s_State.isThin) {
         // Edge-on into a foe, or tiny onto its head: he strikes first.
         for (Npc* npc : wld::fld::npc::g_Manager->getNpcList()) {
             const Vec3 way = npc->m_Position - mario->m_Position;
-            const bool isTouched = way.get_x() * way.get_x() + way.get_z() * way.get_z() < TOUCH_REACH * TOUCH_REACH;
-            if (s_StrikePixl == 0 && isTouched && IsFoe(npc) &&
+            // (sideways a little past what the bodies touch at, or the plain touch would always come first)
+            const f32 touch = s_State.isThin ? std::max(TOUCH_REACH, (mario->m_HitWidth + npc->m_HitWidth) * 0.5f + 1.0f) : TOUCH_REACH;
+            const bool isTouched = way.get_x() * way.get_x() + way.get_z() * way.get_z() < touch * touch;
+            if (s_StrikePixl == 0 && isTouched && IsFoe(npc, false) &&
                 (s_State.isThin ? mario->m_MoveSpeed > 0.01f && fabsf(way.get_y()) < 3.0f
                                 : !mario->isOnGround() && mario->m_Position.get_y() < s_LastY && way.get_y() < 0.0f && way.get_y() > -npc->m_HitHeight - 1.0f)) {
                 StrikeFoe(npc, s_State.isThin ? PIXL_SLIM : PIXL_DOTTIE);
@@ -1136,6 +1204,7 @@ features::EachFrame s_Frame([] {
         }
     }
     s_LastY = mario->m_Position.get_y();
+    UpdateDash(mario);
     if (s_State.isSmall) {
         SetScale(mario, SMALL, SMALL);
     }
@@ -1296,6 +1365,8 @@ f32 pce_GetFriendSpeed() {
     return pixl == PIXL_DASHELL ? DASH_SPEED : pixl == PIXL_CARRIE ? CARRIE_SPEED : 1.0f;
 }
 
+f32 pce_GetFriendJumpSpeed() { return s_State.isDashJump ? DASH_JUMP : 1.0f; }
+
 bool pce_IsThin() { return s_State.isThin; }
 bool pce_IsSmall() { return s_State.isSmall; }
 int pce_GetRide() { return s_State.isRiding ? GetPixl(s_State.member) : 0; }
@@ -1347,9 +1418,19 @@ u32 pce_LinkedTouchesFoe(Npc* npc, u32 flags) {
     if ((flags & TOUCHED) != 0 && std::any_of(s_Sleepers.begin(), s_Sleepers.end(), [npc](const Sleeper& one) { return one.npc.get() == npc; })) {
         return (flags & ~TOUCHED) | HIT_PLACE_FLAG_STAMP;
     }
-    return s_Struck.empty() ? flags : Touch(npc, flags);
+    if (s_Struck.empty()) {
+        return flags;
+    }
+    // (his strike goes before the touch of Mario's own body in the same moment)
+    return Touch(npc, pce_HasLinkedStruck(npc) ? flags & ~TOUCHED : flags);
 }
 
 bool pce_HasLinkedTouched(const wld::chr::Chr* chr) {
     return chr != nullptr && std::any_of(s_Struck.begin(), s_Struck.end(), [chr](const Struck& one) { return one.chr == chr; });
+}
+
+bool pce_HasLinkedStruck(const wld::chr::Chr* chr) {
+    return chr != nullptr && std::any_of(s_Struck.begin(), s_Struck.end(), [chr](const Struck& one) {
+        return one.chr == chr && one.flags == collision::hit::HIT_PLACE_FLAG_KOURAHIT;  // (what StrikeFoe says)
+    });
 }

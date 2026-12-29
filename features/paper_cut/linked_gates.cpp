@@ -142,6 +142,41 @@ void PutOnGround(Vec3* at) {
     }
 }
 
+/** Where this game has something else standing, or no floor. */
+const struct Moved {
+    const char* map;
+    int kind;
+    f32 x, y, z;
+} MOVED[] = {
+    {"gor_03", PIXL_GATE_SMALL, 0.0f, 0.0f, 5.0f},      // crates
+    {"pik_01", PIXL_GATE_HAZARD, 0.0f, 0.0f, 7.5f},     // the fountain's bowl
+    {"jin_00", PIXL_GATE_SONG, 0.0f, -20.0f, -4.0f},    // the gallery isn't there
+    {"las_01", PIXL_GATE_SONG, -9.0f, 0.0f, 0.0f},      // beside the stairs
+    {"tou_12", PIXL_GATE_SMASH, -17.5f, 0.0f, -7.0f},   // the big yellow block
+    {"muj_04", PIXL_GATE_HAZARD, -31.0f, 0.0f, 27.5f},  // deep water: the ledge before it
+    {"las_24", PIXL_GATE_SMASH, 2.5f, 0.0f, 0.0f},      // the stone block is wider
+    {"aji_12", PIXL_GATE_HINT, 53.0f, 0.0f, -2.0f},     // the floor that throws Mario back: the landing by the door
+};
+
+/** The GameCube version's two rooms beside the pipes are one with them in this game: beside the same big blocks. */
+const struct Merged {
+    const char* map;
+    const char* room;
+    Vec3 at;
+} MERGED[] = {
+    {"tik_16", "tik_22", Vec3(-1.0f, 0.0f, -51.0f)},
+    {"tik_17", "tik_22", Vec3(-27.0f, 0.0f, -51.0f)},
+};
+
+const Merged* FindMerged(const char* map) {
+    for (const Merged& merged : MERGED) {
+        if (map != nullptr && strcmp(merged.map, map) == 0) {
+            return &merged;
+        }
+    }
+    return nullptr;
+}
+
 void Fill(const Player* mario, int pixl) {
     Room& room = GetRoom();
     room.gates.clear();
@@ -152,14 +187,17 @@ void Fill(const Player* mario, int pixl) {
     const int story = story_events::GetHere();
     for (int i = 0; def != nullptr && i < def->gateCount; i++) {
         const PixlGate& gate = def->gates[i];
-        if (gate.map == nullptr || room.map != gate.map || (gate.storyMin >= 0 && story < gate.storyMin) || (gate.storyMax >= 0 && story > gate.storyMax)) {
+        const Merged* const merged = FindMerged(gate.map);
+        if (gate.map == nullptr || room.map != (merged != nullptr ? merged->room : gate.map) || (gate.storyMin >= 0 && story < gate.storyMin) || (gate.storyMax >= 0 && story > gate.storyMax)) {
             continue;
         }
         auto one = std::make_unique<Gate>();
         one->gate = &gate;
-        one->at = modes::ToRoom(gate.map, gate.x, gate.y, gate.z);
-        if (gate.kind == PIXL_GATE_SMALL && room.map == "gor_03") {
-            one->at = one->at + Vec3(0.0f, 0.0f, 5.0f);  // (this game has crates standing there)
+        one->at = merged != nullptr ? merged->at : modes::ToRoom(gate.map, gate.x, gate.y, gate.z);
+        for (const Moved& moved : MOVED) {
+            if (gate.kind == moved.kind && room.map == moved.map) {
+                one->at = one->at + Vec3(moved.x, moved.y, moved.z);
+            }
         }
         if (gate.kind != PIXL_GATE_HINT && gate.kind != PIXL_GATE_GRAB && gate.kind != PIXL_GATE_HAZARD && gate.kind != PIXL_GATE_FLIP) {
             PutOnGround(&one->at);
@@ -199,7 +237,6 @@ bool GoesThrough(int kind) {
         case PIXL_GATE_THIN: return pce_IsThin();
         case PIXL_GATE_SMALL: return pce_IsSmall();
         case PIXL_GATE_HAZARD: return pce_GetRide() == PIXL_CARRIE;
-        case PIXL_GATE_SPEED: return pce_GetRide() == PIXL_DASHELL;
         default: return false;
     }
 }
@@ -236,7 +273,7 @@ features::EachFrame s_Frame([] {
         // Those that are open to a state of his own open as he comes.
         const int kind = one->gate->kind;
         if (IsClosed(*one) && GoesThrough(kind) && GetDistance(*one, mario->m_Position, 2.0f) < one->gate->r * UNIT + 1.8f &&
-            (kind == PIXL_GATE_SMALL || kind == PIXL_GATE_THIN || kind == PIXL_GATE_SPEED || !mario->isOnGround())) {
+            (kind == PIXL_GATE_SMALL || kind == PIXL_GATE_THIN || !mario->isOnGround())) {
             Open(*one);
         }
     }

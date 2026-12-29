@@ -12,6 +12,7 @@
 #include "port/player_trouble.h"
 #include "port/replay.h"
 #include "port/statesync.h"
+#include "port/tr.h"
 #include "pouch/pouch.h"
 #include "shared/places.h"
 #include "shared/shared.h"
@@ -272,12 +273,195 @@ void OpenTrouble(const std::string& code) {
     features::OpenPage(page);
 }
 
+void OpenBoard();
+
+// Writing one, as at Paper Cut's board: a question for each part, B for the one before, and at the end all of it to read.
+const int COUNTS[] = {1, 2, 3, 5, 10, 20}, COINS[] = {5, 10, 20, 30, 50, 100};
+enum Step { STEP_WHO, STEP_GOAL, STEP_TARGET, STEP_COUNT, STEP_PLACE, STEP_REWARD, STEP_VALUE, STEP_GREETING, STEP_REASON, STEP_THANKS, STEP_READ };
+
+std::u16string Tr(const char* english) { return Wide(portTr(english)); }
+
+const char* GetQuestion(Step step, const PortTrouble& draft) {
+    switch (step) {
+    case STEP_WHO: return "Write a request for the board. Who is asking?";
+    case STEP_GOAL: return "What's the job?";
+    case STEP_TARGET:
+        return draft.goal == GOAL_DEFEAT  ? "Which enemy?"
+               : draft.goal == GOAL_REACH ? "Where should Mario go?"
+               : draft.goal == GOAL_FIND  ? "Which item was lost?"
+                                          : "Which item should Mario bring?";
+    case STEP_COUNT: return "How many times?";
+    case STEP_PLACE: return "Where was it lost?";
+    case STEP_REWARD: return "What's the reward?";
+    case STEP_VALUE: return draft.reward == REWARD_COINS ? "How many coins?" : draft.reward == REWARD_ITEM ? "Which item?" : "Which badge?";
+    case STEP_GREETING: return "How does the request begin?";
+    case STEP_REASON: return "And why?";
+    default: return "And when the job is done?";
+    }
+}
+
+Step GetNext(Step step, const PortTrouble& draft) {
+    if (step == STEP_TARGET) {
+        return draft.goal == GOAL_DEFEAT ? STEP_COUNT : draft.goal == GOAL_FIND ? STEP_PLACE : STEP_REWARD;
+    }
+    return step == STEP_COUNT || step == STEP_PLACE ? STEP_REWARD : static_cast<Step>(step + 1);
+}
+
+/** Back at the board, with a word on how it went. */
+void EndWriting(const char* english) {
+    printf("[trouble] write: %s\n", english);
+    fflush(stdout);
+    features::CloseAllPages();
+    OpenBoard();
+    features::Page page;
+    page.text = [english] { return Tr(english); };
+    page.rows = [] { return std::vector<features::Page::Row>(); };
+    features::OpenPage(page);
+}
+
+void Post(PortTrouble draft) {
+    if (!portTroubleNormalize(&draft)) {
+        EndWriting("Something about the request didn't work out. Nothing was posted.");
+        return;
+    }
+    std::vector<PortTrouble> list(MAX_LIST);
+    list.resize(static_cast<size_t>(portTroubleFileRead(list.data(), static_cast<int>(list.size()))));
+    if (std::any_of(list.begin(), list.end(), [&](const PortTrouble& one) { return portTroubleEqual(&one, &draft) != 0; })) {
+        EndWriting("That request is on the board already.");
+    } else if (list.size() >= MAX_LIST) {
+        EndWriting("The board is full. Take a request down first: Start menu, Settings, Modes, Your Troubles.");
+    } else {
+        list.push_back(draft);
+        if (portTroubleFileWrite(list.data(), static_cast<int>(list.size())) == 0) {
+            EndWriting("The board couldn't be written. Nothing was posted.");
+            return;
+        }
+        portTroubleTell(PORT_TROUBLE_EV_MADE, &draft);
+        EndWriting("Your request is on the board! Share its code from the Start menu: Settings, Modes, Your Troubles.");
+    }
+}
+
+void OpenStep(Step step, const PortTrouble& draft);
+
+PortTrouble GetBlank() {
+    PortTrouble draft = {};
+    draft.count = 1;
+    draft.value = COINS[1];
+    return draft;
+}
+
+/** What can be chosen for a part: its name, and what it makes of the draft. */
+std::vector<features::Page::Row> GetChoices(Step step, const PortTrouble& draft) {
+    std::vector<features::Page::Row> rows;
+    const auto add = [&](const std::string& name, int PortTrouble::*part, int value) {
+        rows.push_back({Wide(name), [step, draft, part, value] {
+            PortTrouble next = draft;
+            next.*part = value;
+            OpenStep(GetNext(step, next), next);
+        }});
+    };
+    const auto addAll = [&](const std::vector<const char*>& ids, int PortTrouble::*part) {
+        for (size_t i = 0; i < ids.size(); i++) {
+            add(GetItemName(ids[i]), part, static_cast<int>(i));
+        }
+    };
+    const auto addLines = [&](const char* kind, int PortTrouble::*part) {
+        for (int i = 0; i < LINE_COUNT; i++) {
+            add(GetLine(kind, i), part, i);
+        }
+    };
+    switch (step) {
+    case STEP_WHO:
+        for (size_t i = 0; i < REQUESTERS.size(); i++) {
+            add(GetText(REQUESTERS[i].label), &PortTrouble::requester, static_cast<int>(i));
+        }
+        break;
+    case STEP_GOAL:
+        for (int i = 0; i < GOAL_COUNT; i++) {
+            add(portTr(portTroubleListName(PORT_TROUBLE_LIST_GOALS, i)), &PortTrouble::goal, i);
+        }
+        break;
+    case STEP_TARGET:
+        if (draft.goal == GOAL_DEFEAT) {
+            for (size_t i = 0; i < ENEMIES.size(); i++) {
+                add(GetTargetName(static_cast<int>(i)), &PortTrouble::target, static_cast<int>(i));
+            }
+        } else if (draft.goal == GOAL_REACH) {
+            for (size_t i = 0; i < PLACES.size(); i++) {
+                add(GetPlaceText(PLACES[i]), &PortTrouble::target, static_cast<int>(i));
+            }
+        } else {
+            addAll(ITEMS, &PortTrouble::target);
+        }
+        break;
+    case STEP_COUNT:
+        for (const int count : COUNTS) {
+            add(std::to_string(count), &PortTrouble::count, count);
+        }
+        break;
+    case STEP_PLACE:
+        for (size_t i = 0; i < PLACES.size(); i++) {
+            if (PLACES[i].hasSpot) {
+                add(GetPlaceText(PLACES[i]), &PortTrouble::place, static_cast<int>(i));
+            }
+        }
+        break;
+    case STEP_REWARD:
+        for (int i = 0; i < REWARD_COUNT; i++) {
+            add(portTr(portTroubleListName(PORT_TROUBLE_LIST_REWARDS, i)), &PortTrouble::reward, i);
+        }
+        break;
+    case STEP_VALUE:
+        if (draft.reward == REWARD_COINS) {
+            for (const int coins : COINS) {
+                add(FormatLabel("YOUR_TROUBLES_COINS", {std::to_string(coins)}), &PortTrouble::value, coins);
+            }
+        } else {
+            addAll(draft.reward == REWARD_ITEM ? ITEMS : BADGES, &PortTrouble::value);
+        }
+        break;
+    case STEP_GREETING: addLines("GREETING", &PortTrouble::greet); break;
+    case STEP_REASON: addLines("REASON", &PortTrouble::reason); break;
+    case STEP_THANKS: addLines("THANKS", &PortTrouble::thanks); break;
+    default:
+        rows.push_back({Tr("Post it"), [draft] { Post(draft); }});
+        rows.push_back({Tr("Start over"), [] {
+            features::CloseAllPages();
+            OpenBoard();
+            OpenStep(STEP_WHO, GetBlank());
+        }});
+        break;
+    }
+    return rows;
+}
+
+void OpenStep(Step step, const PortTrouble& draft) {
+    features::Page page;
+    if (step == STEP_READ) {
+        page.text = [draft] {
+            char code[64];
+            Trouble trouble;
+            PortTrouble sound = draft;
+            if (portTroubleNormalize(&sound) == 0 || portTroubleEncode(&sound, code, sizeof(code)) <= 0 || !Decode(code, &trouble)) {
+                return Tr("Something about the request didn't work out. Nothing was posted.");
+            }
+            return Wide(GetLine("GREETING", trouble.greeting) + "\n" + GetLine("REASON", trouble.reason) + "\n") +
+                   Wide(FormatLabel("YOUR_TROUBLES_SUMMARY", {GetText(REQUESTERS[trouble.requester].label), GetGoalText(trouble), GetRewardText(trouble)})) +
+                   Wide("\n" + GetLine("THANKS", trouble.thanks) + "\n") + Tr("Post this request on the board?");
+        };
+    } else {
+        page.text = [step, draft] { return Tr(GetQuestion(step, draft)); };
+    }
+    page.rows = [step, draft] { return GetChoices(step, draft); };
+    features::OpenPage(page);
+}
+
 void OpenBoard() {
     features::Page page;
     page.text = [] {
         Trouble active;
         return GetActive(&active) ? hud::GetText("YOUR_TROUBLES_ACTIVE", {Wide(GetText(REQUESTERS[active.requester].label)), Wide(GetGoalText(active))})
-                                  : hud::GetText("YOUR_TROUBLES_OPEN");
+                                  : GetCodes().empty() ? hud::GetText("YOUR_TROUBLES_NONE") : hud::GetText("YOUR_TROUBLES_OPEN");
     };
     page.rows = [] {
         std::vector<features::Page::Row> rows;
@@ -290,6 +474,9 @@ void OpenBoard() {
                 const std::string mark = IsInList("trouble.paid", code) ? GetText("YOUR_TROUBLES_MARK") + " " : "";
                 rows.push_back({Wide(mark + GetGoalText(trouble)), [code] { OpenTrouble(code); }});
             }
+        }
+        if (!GetActive(&trouble)) {
+            rows.push_back({Tr("Write a request"), [] { OpenStep(STEP_WHO, GetBlank()); }});
         }
         return rows;
     };
@@ -322,7 +509,7 @@ FrameFunction s_AddRequesters(AddRequesters);
 }  // namespace
 
 void troubles::OpenBoardSoon() {
-    if (IsWorldOn() && !features::IsModeOn() && !portStateSyncOn() && !portReplayActive() && (!GetCodes().empty() || !GetSaved("trouble.active").empty())) {
+    if (IsWorldOn() && !features::IsModeOn() && !portStateSyncOn() && !portReplayActive()) {
         OpenBoard();
     }
 }

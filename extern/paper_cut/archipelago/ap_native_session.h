@@ -14,6 +14,9 @@
 
 namespace port_ap_native {
 
+// A mode of Paper Cut's has the game: what it finds may be undone with it, so nothing is noted in the file meanwhile
+bool modeHolds();
+
 // what ttyd_ap.cpp knows of the seed's data
 struct Lookups {
   std::function<int(int64_t item)> romOf;             // the apworld's rom_id of an item of this game (0: none)

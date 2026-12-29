@@ -21,6 +21,9 @@ class BTLUNIT;
 }  // namespace btl
 }  // namespace wld
 
+/** Mario has been touched, the curtain is down and the enemy's stage not made yet. True: not yet, as another player was touched in the
+ * same moment, and his battle is to be this one; asked again. */
+bool pce_SharedBattleMeets();
 /** The battle is about to make its units. */
 void pce_SharedBattleBegins(wld::btl::FieldBattleInfo* info);
 /** Before the curtain, and before each act of `unit`. True: not yet, as another game is not there; asked again. */

@@ -333,6 +333,12 @@ static const char* linkState(const Row* r) {
     return on ? "Linked" : "Not linked";
 }
 
+/* where the "..." of a row that opens something begins, -1 without one. A form's dim row is only read (what a Trouble
+is called: "Safe delivery..."): its dots are part of the words */
+static int rowDots(const Row* r, const char* label) {
+    return r->kind == KIND_FORM && (r->f.flags & PORT_PAUSE_ROW_DIM) != 0 ? -1 : opensDots(label);
+}
+
 /* a row that opens a page or a panel (never one that starts something at once: Photo mode, a mode's Start): no
  * "..." after its name, a small arrow at its right edge, where a value would be (rowOpensDisp) */
 static int rowOpens(const Row* r) {
@@ -354,7 +360,7 @@ static int rowOpens(const Row* r) {
         r->kind == KIND_PANEL) { /* (a panel's rows show on the right page: no arrow, the two-page view) */
         return 0;
     }
-    return opensDots(rowLabelOf(r)) >= 0;
+    return rowDots(r, rowLabelOf(r)) >= 0;
 }
 
 static const char* rowLabel(const Row* r) {
@@ -365,7 +371,7 @@ static const char* rowLabel(const Row* r) {
     if (t == NULL) {
         return rowSaidNull("name", r);
     }
-    cut = opensDots(t);
+    cut = rowDots(r, t);
     if (cut >= 0 && cut < (int)sizeof(sName[0])) {
         char* out = sName[sAt++ & 7];
         memcpy(out, t, (size_t)cut);

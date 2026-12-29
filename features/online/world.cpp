@@ -103,6 +103,11 @@ bool IsShared(const std::string& name) {
     if (std::find(std::begin(OWN), std::end(OWN), first) != std::end(OWN)) {
         return false;
     }
+    // Everybody closes the summary of a chapter himself. Shared, the mark of it could go to and fro between two games, and with each
+    // time the page would be up again.
+    if (name.find("GSW_PCE_BOOK_SEEN") != std::string::npos) {
+        return false;
+    }
     if (first == "mario" && end != std::string::npos) {
         const std::string second = name.substr(end + 1, name.find(FIELD_SEPARATOR, end + 1) - end - 1);
         return std::find(std::begin(OWN_STATUS), std::end(OWN_STATUS), second) == std::end(OWN_STATUS);

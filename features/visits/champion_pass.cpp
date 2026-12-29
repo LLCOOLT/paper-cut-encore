@@ -16,6 +16,7 @@
 #include "story_extras/people.h"
 #include "wld/fld/manager.h"
 #include "wld/fld/maplink/manager.h"
+#include "wld/fld/mobj/mobj.h"
 
 namespace pce {
 namespace {
@@ -66,6 +67,15 @@ bool IsSignedUp() {
     return GetLeague() != LEAGUE_NONE;
 }
 
+/** In two of the rooms the terminal itself starts the booking, not one of the room's cases: it no longer answers. */
+void SilenceTerminal() {
+    as::Context::current()->done();
+    if (wld::fld::mobj::Mobj* const terminal = wld::fld::mobj::GetHandle("Mobj_GBAG", wld::fld::mobj::MobjHandle()).get()) {
+        terminal->m_ReactionMask = 0;
+        terminal->m_ExtraReactionMask = 0;
+    }
+}
+
 void Run(const char* function) {
     static bool s_IsLoaded = false;
     static as::ScriptHandle s_Script;
@@ -107,6 +117,7 @@ features::EachFrame s_Frame(Update);
 
 as::RegisterNamespace s_Namespace("visits");
 as::RegisterGlobalFunction s_IsGuardWanted("visits", asFUNCTION(IsGuardWanted), "bool IsGuardWanted(int league)");
+as::RegisterGlobalFunction s_SilenceTerminal("visits", asFUNCTION(SilenceTerminal), "void SilenceTerminal()");
 as::RegisterGlobalFunction s_IsSignedUp("visits", asFUNCTION(IsSignedUp), "bool IsSignedUp()");
 
 }  // namespace

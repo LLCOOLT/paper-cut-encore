@@ -379,7 +379,15 @@ void OpenFolding() {
         return Format("NEW_ITEMS_FOLD_TEXT", {Number(pouch->coin), Number(pouch->starPiece)});
     };
     page.rows = [] {
-        return std::vector<Row>{{GetText("NEW_ITEMS_FOLD_TWO"), [] { OpenParts(""); }}, {GetText("NEW_ITEMS_FOLD_SPLIT"), OpenSplit}};
+        std::vector<Row> rows;
+        if (GetFoldable("").size() >= 2) {
+            rows.push_back({GetText("NEW_ITEMS_FOLD_TWO"), [] { OpenParts(""); }});
+        }
+        const auto& badges = pouch::g_PouchData->haveBadges;
+        if (std::any_of(std::begin(badges), std::end(badges), [](const auto& badge) { return IsFolded(badge); })) {
+            rows.push_back({GetText("NEW_ITEMS_FOLD_SPLIT"), OpenSplit});
+        }
+        return rows;
     };
     pages::Open(page);
 }

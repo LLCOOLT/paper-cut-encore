@@ -43,6 +43,7 @@ YOUR_TROUBLES_THANKS_5 = Thanks a bunch!
 YOUR_TROUBLES_THANKS_6 = I won't forget this!
 YOUR_TROUBLES_THANKS_7 = My hero!
 YOUR_TROUBLES_OPEN = Troubles from players for players.\nYou have none of them in hand.
+YOUR_TROUBLES_NONE = Requests from players for players.\nNone are up yet. Would you like\nto write one?
 YOUR_TROUBLES_ACTIVE = %s asks for your help:\n%s
 YOUR_TROUBLES_GIVE_UP = Give up the one in hand
 YOUR_TROUBLES_MARK = [x]

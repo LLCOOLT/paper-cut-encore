@@ -102,7 +102,8 @@ void NoteSeed() {
     played.slot = field::GetSlot() + 1;
     played.chapters = story_events::CountChapters();
     played.stars = portOpenStarsIn();
-    played.finished = played.chapters >= 8;
+    // (not "all eight chapters": an open world's seed can end with fewer)
+    played.finished = story_events::IsAtOrPast("STG8_END");
     played.seconds = static_cast<int>(nn::os::ConvertToTimeSpan(nn::os::Tick{pouch::g_PouchData->playTime}).m_NanoSeconds / 1000000000);
     portRandoPlayedNote(&played);
     portDiscoverReady("seeds_played");

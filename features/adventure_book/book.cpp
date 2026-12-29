@@ -120,6 +120,12 @@ game_ui::ListRow MakeRecapRow() {
     return row;
 }
 
+/** A page of the settings, which this list would lie over. */
+void OpenSettings(const char* tab, const char* label) {
+    game_ui::CloseAllLists();
+    pce_OpenPaperCutSettings(tab, label);
+}
+
 std::vector<game_ui::ListRow> MakeRows() {
     const auto text = [](const char* label) { return features::ToWide(GetText(label)); };
     if (!features::IsInGame()) {
@@ -181,11 +187,11 @@ std::vector<game_ui::ListRow> MakeRows() {
     if (s_HasPaperNotes.IsOn()) {
         rows.push_back({features::ToWide(portTrGame("Your notes...")), u"",
                         features::ToWide(portTrGame("Leave a note where Mario stands for other players, and rate the ones they left in this room.")),
-                        [] { pce_OpenPaperCutSettings("Multiplayer", "Paper notes"); }});
+                        [] { OpenSettings("Multiplayer", "Paper notes"); }});
     }
     static const paper_cut::Setting s_HasJukebox("jukebox");
     if (s_HasJukebox.IsOn()) {
-        rows.push_back({features::ToWide(portTrGame("Jukebox")), u"", u"", [] { pce_OpenPaperCutSettings("Audio", "Jukebox"); }});
+        rows.push_back({features::ToWide(portTrGame("Jukebox")), u"", u"", [] { OpenSettings("Audio", "Jukebox"); }});
     }
     static const paper_cut::Setting s_HasRelay("relay_play");
     if (s_HasRelay.IsOn()) {

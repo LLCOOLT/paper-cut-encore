@@ -11,6 +11,9 @@
 #include "port/labs.h"
 #include "port/settings.h"
 #include "port/statesync.h"
+#include "pouch/pouch.h"
+#include "wld/fld/npc/manager.h"
+#include "wld/fld/npc/npc.h"
 #include "world_entrances/host_talk.h"
 
 namespace pce {
@@ -111,6 +114,30 @@ void AddHosts(bool) {
     }
 }
 FrameFunction s_AddHosts(AddHosts);
+
+/** A host leaves the room at once when the row is switched off, and is back when it is on: else that waited for the next visit. */
+void HideOrShow(bool isFree) {
+    if (!isFree || features::IsModeOn() || wld::fld::npc::g_Manager == nullptr) {
+        return;
+    }
+    static std::string s_Hidden;  // the one hidden here: somebody hidden by the game isn't shown
+    for (const Host& host : HOSTS) {
+        const std::string name = std::string("world_entrances_") + host.id;
+        wld::fld::npc::Npc* const npc = pouch::g_PouchData->mapName == host.map ? wld::fld::npc::g_Manager->find(name.c_str()) : nullptr;
+        if (npc == nullptr || !npc->m_StateReady) {
+            continue;
+        }
+        const bool isWanted = IsOn() && IsThere(host);
+        if (!isWanted && npc->isVisible()) {
+            npc->hide();
+            s_Hidden = name;
+        } else if (isWanted && !npc->isVisible() && s_Hidden == name) {
+            npc->show();
+            s_Hidden.clear();
+        }
+    }
+}
+FrameFunction s_HideOrShow(HideOrShow);
 
 }  // namespace
 }  // namespace pce

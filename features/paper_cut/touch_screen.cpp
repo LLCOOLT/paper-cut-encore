@@ -12,6 +12,7 @@
 #include "pce/window.h"
 #include "port/screen_mm.h"
 #include "port/settings.h"
+#include "wide_picture/wide_picture.h"
 
 namespace pce {
 namespace paper_cut {
@@ -123,7 +124,8 @@ void PlacePicture(bool hasControls) {
         // The picture too keeps off the camera's cutout and the round corners. It stays in the middle, so what one side has
         // to leave is left at both.
         const float beside = std::max(safe.left, safe.right), above = std::max(safe.top, safe.bottom);
-        part = std::min((width - 2.0f * beside) / shape, height - 2.0f * above) / height;
+        const float whole = shape * wide_picture::GetWidth() / wide_picture::GetHeight();  // (the picture's own, 4:3 or wide too)
+        part = std::min((width - 2.0f * beside) / whole, height - 2.0f * above) / height;
         part = std::clamp(part, 0.5f, 1.0f);
         top = (1.0f - part) * 0.5f;
     }

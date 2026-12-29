@@ -43,6 +43,7 @@
 #include "wld/fld/player/player.h"
 #include "wld/fld/state.h"
 
+extern "C" int portSettingsIsOpen(void);
 namespace {
 
 using namespace pce;
@@ -68,6 +69,7 @@ int s_FileStory = 0, s_Story = 0;
 
 bool s_IsGoing = false, s_IsThere = false;
 std::string s_GoRoom, s_GoPlace;
+float s_GoAt[3] = {};  // in the GameCube room's units
 
 PortLevelStatus s_Status = {};
 bool s_IsPlaying = false, s_IsEditable = false, s_IsAdded = false, s_IsResultShown = false;
@@ -190,8 +192,17 @@ void SetGoal(const std::string& room, const float at[3]) {
     snprintf(place, sizeof(place), "*%.2f,%.2f,%.2f,%.2f", to.get_x(), to.get_y(), to.get_z(), 90.0f);
     s_GoRoom = room;
     s_GoPlace = place;
+    memcpy(s_GoAt, at, sizeof(s_GoAt));
     s_IsGoing = true;
     s_IsThere = false;
+}
+
+/** This game's floor is a little higher in places than the GameCube's, where a level may have been made: Mario would sink through it. */
+void StandOnFloor() {
+    float at[3] = {s_GoAt[0], s_GoAt[1], s_GoAt[2]};
+    if (portMapEditsFloor(at) != 0 && at[1] > s_GoAt[1] + 0.5f) {
+        portMapEditsPutMario(at, 0.0f);
+    }
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -382,7 +393,7 @@ float s_KeysLeft = 0.0f, s_KeysTop = 0.0f;
 float GetKeyLeft(int key) { return s_KeysLeft + static_cast<float>(key) * (KEY_WIDTH + KEY_GAP); }
 
 bool StepOverGame() {
-    if (!s_IsPlaying || s_Status.result != PORT_LEVEL_RUNNING || s_Status.started == 0 || !hud::IsFieldFree() || portReplayActive() != 0) {
+    if (!s_IsPlaying || s_Status.result != PORT_LEVEL_RUNNING || s_Status.started == 0 || !hud::IsFieldFree() || portSettingsIsOpen() != 0 || portReplayActive() != 0) {
         return false;
     }
     const float bottom = portModeHudBoxesBottom();  // (the timer's box, as a part of the picture's height)
@@ -406,7 +417,7 @@ void DrawOverGame() {
         const float edge = portUiHalfWidth() - 20.0f, unit = hud::HEIGHT / 480.0f;
         const float x = std::clamp((at.x - hud::WIDTH * 0.5f) / unit, -edge, edge), y = (hud::HEIGHT * 0.5f - at.y) / unit;
         const float size = 45.0f * (1.0f + 0.12f * sinf(static_cast<float>(s_Status.frames) * 0.1f));
-        paper_cut::DrawKitPicture("ICON_ID_GET_STAR_POINT", x - size * 0.5f, y + size * 0.5f, size, size, 0xff);
+        paper_cut::DrawKitPicture("menu/MainMenu_MAR/Common_StarPoint_S", x - size * 0.5f, y + size * 0.5f, size, size, 0xff);
         portUiText(x, y - 18.0f, 0.7f, PORT_UI_WHITE, PORT_UI_CENTRE | PORT_UI_EDGE, 0.0f, portUiGameText("Goal"));
     }
     for (int key = 0; key < 2; key++) {
@@ -479,7 +490,11 @@ features::EachFrame s_Frame([] {
         s_IsThere = false;
         return;
     }
-    s_IsThere = s_IsThere || (!s_IsGoing && isFree && pouch::g_PouchData->mapName == s_GoRoom);
+    // (an enemy beside the start may touch him before he is free: the clock counts that battle, too)
+    if (!s_IsThere && !s_IsGoing && (isFree || tools::IsInBattle()) && pouch::g_PouchData->mapName == s_GoRoom) {
+        s_IsThere = true;
+        StandOnFloor();
+    }
     if (s_IsPlaying && !s_IsGoing) {
         Play(isFree);
     }

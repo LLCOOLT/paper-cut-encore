@@ -3,7 +3,9 @@
  * GlobalWork past what the game uses, in one table, so two features never share one.
  *
  * The game names GSWs up to 1474 and GSWFs up to 5666 (include/evt/evt_story.h); the words below are past
- * those, or (Archipelago) where the TTYD AP mod has always kept them. A feature takes its words from here
+ * those, or (Archipelago) where the TTYD AP mod has always kept them, and AP_GIVEN and AP_COPIED in two long gaps
+ * between the game's own (online_share.h's FREE: no script of the game's touches them, online_share.py --check). A
+ * feature takes its words from here
  * (PORT_<KIND>_<NAME>_FIRST/_LAST), and asserts its own layout fits (_Static_assert / static_assert).
  * Chapter select's end puts the file's words back as they were: a range for something Mario keeps (a prize, a rank, a
  * record) goes into chapters_aurora.c's kPortWordsStay or kPortFlagsStay as well.
@@ -15,6 +17,8 @@
  *
  * X(kind, name, first, last, what): inclusive; kind GSW, GSWF, LSW or LSWF. Keep it sorted by kind and first. */
 #define PORT_SAVE_WORDS(X)                                                                                   \
+    X(GSW, AP_GIVEN, 150, 288, "Archipelago: the places (a bit each, by location id) whose item, this slot's own, the game gave on this file") \
+    X(GSW, AP_COPIED, 310, 448, "Archipelago: the places still to be found whose item, this slot's own, came from the server on this file") \
     X(GSW, PLAYER_TROUBLE, 1476, 1549, "Player Troubles: the one taken, its progress, the 26 paid for (0.6.0)")  \
     X(GSW, WRAPPED, 1550, 1687, "Your TTYD Wrapped: Game Overs, partners, boss tries, badges worn (wrapped.h)") \
     X(GSW, TROUBLES_MORE, 1688, 1691, "Several Troubles at once: who holds the working flags now, the three held (troubles_more.h)") \

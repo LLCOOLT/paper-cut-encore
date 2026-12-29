@@ -26,9 +26,40 @@ void portui::hint(const char* text) {
   portui::hintText(portTr(text));
 }
 
+namespace {
+// ImGui may end a line after any full stop, "Tayce T." | "'s recipes" too. A text with such a name gets its line ends
+// here, between words only and never inside the name; any other is left to ImGui.
+std::string wrapNames(const char* text) {
+  std::string out = text;
+  if (std::strstr(text, ".'") == nullptr && std::strstr(text, ".\u2019") == nullptr) {
+    return out;
+  }
+  const float room = ImGui::GetContentRegionAvail().x;
+  size_t line = 0, blank = std::string::npos;
+  for (size_t i = 0; i <= out.size(); i++) {
+    if (i < out.size() && out[i] != ' ' && out[i] != '\n') {
+      continue;
+    }
+    if (i + 2 < out.size() && out[i] == ' ' && out[i + 1] >= 'A' && out[i + 1] <= 'Z' && out[i + 2] == '.') {
+      continue; // (the name's initial stays with it)
+    }
+    if (blank != std::string::npos && ImGui::CalcTextSize(out.c_str() + line, out.c_str() + i).x > room) {
+      out[blank] = '\n';
+      line = blank + 1;
+    }
+    blank = i;
+    if (i < out.size() && out[i] == '\n') {
+      line = i + 1;
+      blank = std::string::npos;
+    }
+  }
+  return out;
+}
+} // namespace
+
 void portui::hintText(const char* text) {
   ImGui::PushStyleColor(ImGuiCol_Text, ImGui::GetStyleColorVec4(ImGuiCol_TextDisabled));
-  ImGui::TextWrapped("%s", text);
+  ImGui::TextWrapped("%s", wrapNames(text).c_str());
   ImGui::PopStyleColor();
 }
 

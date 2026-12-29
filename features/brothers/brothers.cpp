@@ -19,6 +19,7 @@
 
 #include <algorithm>
 #include <deque>
+#include <map>
 
 #include "as/context.h"
 #include "as/manager.h"
@@ -43,6 +44,7 @@
 #include "port/gameplus.h"
 #include "snd/snd.h"
 #include "versus/sides.h"
+#include "sys/system.h"
 #include "wld/btl/battle.h"
 #include "wld/btl/constants.h"
 #include "wld/btl/seq/steps.h"
@@ -353,6 +355,7 @@ namespace {
 
 const size_t STEPS_BEHIND = 14;   // of Mario's steps, one for each frame that he moves
 const f32 STEP_LEAST = 0.02f;     // less is standing still
+const f32 PART_LEAST = 0.0005f;   // of a moving platform: less is the rounding of its matrix
 const f32 STEP_MOST = 8.0f;       // more is no step: a scene or a pipe has moved him
 const int TRY_FRAMES = 60;        // a figure that hasn't come by then won't on this map
 const char WAIT_POSE[] = "N_WaitA2", RUN_POSE[] = "N_RunA2", JUMP_POSE[] = "N_JumpA2";
@@ -385,6 +388,7 @@ struct Figure {
     std::string map;       // where one was asked for
     int waitFrames = 0;
     bool isHidden = false;
+    bool hasCome = false;  // since this was asked for
     int restFrames = 0;
     std::deque<Step> steps;
     bool isWalked = false;  // player 2 walks him; else he follows Mario
@@ -427,6 +431,7 @@ void TakeFigure(npc::NpcHandle handle) {
     as::Context::current()->done();
     GetFigure().handle = handle;
     GetFigure().steps.clear();
+    GetFigure().hasCome = true;
 }
 
 void SetPose(npc::Npc* figure, const char* pose) {
@@ -457,13 +462,30 @@ math::Vec3 GetFloorMove(const math::Vec3& place) {
     if (index < 0 || tree == nullptr) {
         return none;  // the ground of the map itself
     }
-    // The game keeps with each moving part what its last move was, and takes Mario along by it.
-    const auto* const motion = static_cast<const math::Mtx43*>(tree->m_MeshData->m_Scene->GetMesh(index)->GetWork());
-    if (motion == nullptr) {
-        return none;
+    // The game keeps a part's last move only while it moves its people, before this: so it is where the part was in the frame before.
+    struct Part {
+        u32 frame = 0;
+        math::Mtx43 before, now;
+    };
+    static std::map<s16, Part> s_Parts;
+    Part& part = s_Parts[index];
+    if (const u32 frame = sys::g_Counter; part.frame != frame) {
+        const CMeshWiiU* const mesh = tree->m_MeshData->m_Scene->GetMesh(index);
+        math::Mtx43 now = mesh->m_Matrix;
+        now.set_axis_w(mesh->m_Origin);
+        part.before = part.frame + 1 == frame ? part.now : now;
+        part.now = now;
+        part.frame = frame;
     }
-    const math::Vec3 move = motion->Transform(place) - place;
-    return move.Length() < STEP_MOST ? move : none;
+    math::Mtx43 toPart = part.before;
+    toPart.Inverse();
+    math::Vec3 onPart;
+    onPart = toPart.Transform(place);
+    math::Vec3 after;
+    after = part.now.Transform(onPart);
+    const math::Vec3 move = after - place;
+    const f32 length = move.Length();
+    return length > PART_LEAST && length < STEP_MOST ? move : none;
 }
 
 const f32 BESIDE = 4.4f, BESIDE_DEPTH = 0.8f, BESIDE_BEHIND = -3.0f;  // from Mario
@@ -556,6 +578,25 @@ void LeaveBeside(const Step& mario) {
         state.steps.push_back({at.get_x(), at.get_y(), at.get_z(), way.get_x() > 0.0f ? 90.0f : 270.0f});
     }
     // (from farther away he has more steps to go than he keeps behind Mario, and catches up: UpdateFigure)
+}
+
+/** On a platform that takes Mario along, what lies on it goes along too: Mario's steps, which Luigi takes after him, and Luigi's own place. */
+void RideAlong(const math::Vec3& mario) {
+    if (GetFloorMove(mario).Length() == 0.0f) {
+        return;
+    }
+    Figure& state = GetFigure();
+    for (Step& step : state.steps) {
+        const math::Vec3 move = GetFloorMove(math::Vec3(step.x, step.y, step.z));
+        step.x += move.get_x();
+        step.y += move.get_y();
+        step.z += move.get_z();
+    }
+    if (state.isBeside) {
+        const math::Vec3 move = GetFloorMove(state.place);
+        state.place = state.place + move;
+        state.besidePlace = state.besidePlace + move;
+    }
 }
 
 /** As npc::Delete: the manager takes him away when nothing draws or moves him. Taken away here, he left the next room change a model without memory. */
@@ -862,7 +903,8 @@ void UpdateFigure() {
         return;
     }
     if (figure == nullptr) {
-        if (state.map != pouch::g_PouchData->mapName) {
+        // (the same room again, after a file was loaded: he comes to Mario, not to where he was left before)
+        if (state.map != pouch::g_PouchData->mapName || state.hasCome) {
             state = Figure();
             state.map = pouch::g_PouchData->mapName;
         }
@@ -900,6 +942,7 @@ void UpdateFigure() {
         state.isBeside = false;
         return;
     }
+    RideAlong(place);
     const Step now = {place.get_x(), place.get_y(), place.get_z(), mario->m_Dir};
     if (state.steps.empty()) {
         state.steps.push_back(now);
@@ -909,6 +952,7 @@ void UpdateFigure() {
     const f32 way = sqrtf((now.x - last.x) * (now.x - last.x) + (now.y - last.y) * (now.y - last.y) + (now.z - last.z) * (now.z - last.z));
     if (way > STEP_MOST) {
         state.steps.clear();
+        state.isBeside = false;  // he is with Mario at once, not where he stood beside him before
         return;
     }
     if (way > STEP_LEAST) {
@@ -1045,6 +1089,8 @@ const char* pce_BrothersName(const wld::btl::unit::BTLUNIT* unit, const char* la
 }
 
 void pce_BrothersHeal(s32 hp, s32 fp) { pce::brothers::Heal(hp, fp); }
+
+bool pce_BrothersFillPartnersPlace() { return pce::brothers::GetLuigi() != nullptr && pce::brothers::s_Battle.isPartner; }
 
 bool pce_BrothersNeedHeartBlock() {
     using namespace pce::brothers;

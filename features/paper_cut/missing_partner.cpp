@@ -3,9 +3,11 @@
 // and the game's functions for that look into the character without asking whether there is one. Such a call is left out here.
 #include "missing_partner.h"
 
+#include <stdio.h>
 #include <string.h>
 
 #include <algorithm>
+#include <atomic>
 #include <iterator>
 #include <string>
 #include <vector>
@@ -20,6 +22,7 @@
 #include "wld/chr/chr.h"
 #include "wld/chr/chr_handle.h"
 #include "wld/fld/party/party.h"
+#include "wld/fld/player/player.h"
 
 namespace pce {
 namespace paper_cut {
@@ -84,11 +87,18 @@ bool IsAboutEnd(const asIScriptFunction* function) {
            (name.find("End") != std::string::npos || name.find("Stop") != std::string::npos || name.find("Finish") != std::string::npos);
 }
 
+std::atomic<bool> s_IsOnlyAway(false);  // and no rule has a hand in it: then the game answers every question itself
+
 }  // namespace
 
 bool IsPartnerMissing() {
-    return features::IsInGame() && pouch::g_PouchData != nullptr && pouch::g_PouchData->followingParty <= 0 &&
-           (pce_IsOpenWorld() || pce_IsMarioAlone() || features::IsModeOn());  // (a run begins without one, too)
+    const wld::fld::player::Player* const player = features::GetPlayer();
+    const bool isByRule = features::IsInGame() && pouch::g_PouchData != nullptr && pouch::g_PouchData->followingParty <= 0 &&
+                          (pce_IsOpenWorld() || pce_IsMarioAlone() || features::IsModeOn());  // (a run begins without one, too)
+    // The file names a partner, but nobody came along: the princess or Bowser was still played as one of Mario's scenes began.
+    const bool isAway = player != nullptr && player->m_Party == nullptr && pouch::g_PouchData != nullptr && pouch::g_PouchData->followingParty > 0;
+    s_IsOnlyAway.store(isAway && !isByRule, std::memory_order_relaxed);
+    return isByRule || isAway;
 }
 
 pce_CallAnswer AskMissingPartner(asIScriptFunction* function, const u32* args, u64* answer) {
@@ -101,6 +111,9 @@ pce_CallAnswer AskMissingPartner(asIScriptFunction* function, const u32* args, u
         s_Cares[id] = FindCare(function);
     }
     if (s_Cares[id] == CARE_NONE) {
+        return PCE_CALL_RUN;
+    }
+    if (s_IsOnlyAway.load(std::memory_order_relaxed) && s_Cares[id] != CARE_CHR && s_Cares[id] != CARE_PARTY) {
         return PCE_CALL_RUN;
     }
     if (s_Cares[id] == CARE_SPEAKER || s_Cares[id] == CARE_PARTY_SPEAKS) {  // in a battle: the partner's lines aren't said
@@ -133,6 +146,16 @@ pce_CallAnswer AskMissingPartner(asIScriptFunction* function, const u32* args, u
                                                                        : static_cast<const wld::fld::party::PartyHandle*>(handle)->get() == nullptr);
     if (!isEmpty) {
         return PCE_CALL_RUN;
+    }
+    if (s_IsOnlyAway.load(std::memory_order_relaxed)) {
+        if (function->GetReturnTypeId() != asTYPEID_VOID) {
+            return PCE_CALL_RUN;
+        }
+        static std::atomic<int> s_Said(0);
+        if (s_Said++ < 20) {
+            fprintf(stderr, "[missing partner] %s::%s left out\n", function->GetNamespace(), function->GetName());
+        }
+        return PCE_CALL_LEAVE_OUT;
     }
     if (IsAboutEnd(function)) {
         *answer = 1;

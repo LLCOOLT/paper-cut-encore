@@ -176,6 +176,8 @@ extern "C" {
 #include "wld/fld/player/player.h"
 #include "wld/fld/state.h"
 
+bool pce_HasGswEvent(const char* name);  // pouch/script.cpp
+
 namespace pce {
 void LookForKeptPit();  // features/pit_1000/pit_1000.cpp
 namespace online {
@@ -787,10 +789,17 @@ bool pce_PilotCheck(const std::string& what) {
             badges += badge.empty() || badge == pouch::ITEM_NULL ? "" : " " + badge;
         }
         SAY("bag items%s | badges%s", items.c_str(), badges.c_str());
-    } else if (command == "gsw") {  // one of the story's numbers
-        pouch::g_Switch->setGsw(text(0).c_str(), number(1));
+    } else if (command == "gsw") {  // one of the story's numbers; without a second word it is only said
+        if (!text(1).empty()) {
+            pouch::g_Switch->setGsw(text(0).c_str(), number(1));
+        }
+        SAY("gsw %s %d", text(0).c_str(), pouch::g_Switch->getGsw(text(0).c_str()));
     } else if (command == "event") {  // where the story is, by the name
-        pouch::GswEvent().set_v_direct(text(0).c_str());
+        const bool isKnown = pce_HasGswEvent(text(0).c_str());
+        if (isKnown) {
+            pouch::GswEvent().set_v_direct(text(0).c_str());
+        }
+        SAY("event %s %s", text(0).c_str(), isKnown ? "set" : "FAILED: the story has none of that name");
     } else if (command == "flag") {
         pouch::g_Switch->setGswf(text(0).c_str(), number(1) != 0);
     } else if (command == "item") {

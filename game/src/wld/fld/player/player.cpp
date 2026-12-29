@@ -1583,6 +1583,9 @@ f32 Player::getMoveSpeedMax() {
         std::string_view(m_Jump.data->name) == "mario_jumpstand") {
         return FindPlayerData("NormalMario")->m_SpeedMax;
     }
+#if ENCORE
+    return m_Style->m_SpeedMax * pce_GetFriendJumpSpeed();
+#endif
     return m_Style->m_SpeedMax;
 }
 

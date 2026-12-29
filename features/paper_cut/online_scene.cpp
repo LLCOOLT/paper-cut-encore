@@ -77,6 +77,7 @@ enum Step : u8 {
 const double SCENE_SECONDS = 0.5;  // Mario has to stand so long before a scene without words counts as one
 const double RIDE_SECONDS = 0.05;
 const double VIEW_SECONDS = 0.1, VIEW_LOST_SECONDS = 3.0;
+const double BARS_SECONDS = 1.0;
 const double CLOSE_SECONDS = 1.5;  // a window that is behind the host's has so long to end by itself
 const s32 END_FRAMES = 6;          // between two of a scene's stops
 const f32 VIEW_EASE = 0.3f, VIEW_JUMP = 25.0f;
@@ -115,7 +116,7 @@ int s_NextFree = 0;
 bool s_IsOn = false;           // this player's scene is told
 double s_StoppedAt = 0.0;      // Mario stands since; 0: he can walk
 s32 s_FreeFrames = 0;
-double s_ViewAt = 0.0;
+double s_ViewAt = 0.0, s_BarsAt = 0.0;
 const Selector* s_LastChoice = nullptr;
 u32 s_Choices = 0;
 Choice s_SaidChoice;
@@ -148,6 +149,20 @@ std::map<u32, Choice> s_HeardChoices;
 const Selector* s_ShownChoice = nullptr;
 u32 s_ShownChoices = 0;
 bool s_HasFade[fade::Manager::CHANNEL_COUNT] = {};  // of the host's
+std::string s_WaitingBars;     // the bars of his scene, until it is seen here
+
+/** The bars of a scene over the picture, which goes "out" with them; null: none. */
+const fade::Fade* GetBars() {
+    const fade::Fade* const bars = fade::g_Manager != nullptr ? fade::g_Manager->m_Fades[fade::CH_Cinema] : nullptr;
+    return bars != nullptr && bars->m_Name.find("cinema_out_") != std::string::npos ? bars : nullptr;
+}
+
+/** A scene that a room begins with runs before Mario has come in for good. He stands at every entrance for a moment, so there it takes
+ * words or the bars to be one. */
+bool IsSceneOfEntrance() {
+    return s_IsOn || !s_Held.empty() || !s_Spoken.empty() || GetBars() != nullptr ||
+           std::any_of(std::begin(s_Told), std::end(s_Told), [](const Told& one) { return one.isOpen; });
+}
 
 fld::player::Player* GetStopped() {
     const fld::Manager* const field = fld::g_Manager;
@@ -155,7 +170,8 @@ fld::player::Player* GetStopped() {
     const bool isField = tools::IsInGame() && !tools::IsLoadingMap() && !tools::IsInBattle() && field != nullptr && mario != nullptr &&
                          field->m_StateManager != nullptr && field->m_StateManager->m_Current != nullptr &&
                          field->m_StateManager->m_Current->m_Id == fld::STATE_FIELD_MAIN && field->m_MaplinkManager != nullptr &&
-                         field->m_MaplinkManager->m_Step == fld::maplink::Manager::STEP_FIELD;
+                         (field->m_MaplinkManager->m_Step == fld::maplink::Manager::STEP_FIELD ||
+                          (field->m_MaplinkManager->m_Step == fld::maplink::Manager::STEP_ENTER && IsSceneOfEntrance()));
     return isField && mario->m_StopWait != nullptr && mario->m_StopWait->isStop() ? mario : nullptr;
 }
 
@@ -197,6 +213,7 @@ void Begin() {
     if (!s_IsOn) {
         s_IsOn = true;
         s_FreeFrames = 0;
+        s_BarsAt = 0.0;
         fprintf(stderr, "[online] scene: the others see this one\n");
         SayView(true);
         for (const auto& [step, writer] : s_Held) {
@@ -393,6 +410,12 @@ void UpdateHost() {
     if (GetTime() >= s_ViewAt) {
         s_ViewAt = GetTime() + VIEW_SECONDS;
         SayView(false);
+    }
+    // The bars often come before the scene is one to tell of, or while the others still load the room: so they are told again and again.
+    const fade::Fade* const bars = GetBars();
+    if (bars != nullptr && GetTime() >= s_BarsAt) {
+        s_BarsAt = GetTime() + BARS_SECONDS;
+        Say(STEP_FADE, Writer().put<u8>(static_cast<u8>(fade::CH_Cinema)).put<s32>(300).put<f32>(0.0f).put<f32>(0.0f).put<f32>(0.0f).text(bars->m_Name));
     }
     TellWindows();
 }
@@ -671,6 +694,7 @@ void ForgetShown(bool areWindowsThere) {
     s_ShownChoices = 0;
     s_From = -1;
     s_IsWatching = s_IsAsked = s_HasView = false;
+    s_WaitingBars.clear();
 }
 
 /** Those who come late see what is open from the next window on. */
@@ -717,6 +741,11 @@ void UpdateGuest() {
                 return;
             }
             s_IsAsked = s_IsWatching = true;
+            if (!s_WaitingBars.empty() && fade::g_Manager != nullptr && fade::g_Manager->findData(s_WaitingBars.c_str()) != nullptr) {
+                s_HasFade[fade::CH_Cinema] = true;
+                fade::g_Manager->run(fade::CH_Cinema, s_WaitingBars.c_str(), 300, math::Vec3());
+            }
+            s_WaitingBars.clear();
             s_HasView = false;
             fprintf(stderr, "[online] scene: sees that of player %d\n", s_From + 1);
             static uint32_t s_ToldBy = 0;  // once for each host is enough
@@ -846,6 +875,12 @@ void Take(const Room::Message& message) {
             const f32 x = reader.get<f32>(), y = reader.get<f32>(), z = reader.get<f32>();
             const std::string name = reader.text();
             const bool isKnown = channel == fade::CH_Field || channel == fade::CH_Cinema || channel == fade::CH_Event;
+            if (!s_IsWatching && reader.isGood && channel == fade::CH_Cinema) {
+                s_WaitingBars = name;
+            }
+            if (channel == fade::CH_Cinema && GetBars() != nullptr && GetBars()->m_Name == name) {
+                return;  // told again
+            }
             if (s_IsWatching && reader.isGood && isKnown && msec >= 0 && msec < 60000 && isfinite(x) && isfinite(y) && isfinite(z) &&
                 fade::g_Manager != nullptr && fade::g_Manager->findData(name.c_str()) != nullptr) {
                 s_HasFade[channel] = true;

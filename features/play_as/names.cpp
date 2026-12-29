@@ -20,6 +20,7 @@
 #include "framework/ready.h"
 #include "port/luigi.h"
 #include "port/play_as_text.h"
+#include "port/tr.h"
 #include "shared/shared.h"
 #include "script/game.h"
 #include "types.h"
@@ -155,7 +156,7 @@ void RepairWords(std::string_view source, std::string* text, int place) {
 }
 
 /** `text` with the names swapped, or null when it has none. */
-std::unique_ptr<std::u16string> Swap(const std::u16string& text, int pick, const std::string& label) {
+std::unique_ptr<std::u16string> Swap(const std::u16string& text, int pick, const std::string& label, int language) {
     std::u16string plain;
     std::vector<std::u16string_view> tags;
     for (size_t i = 0; i < text.size();) {
@@ -174,16 +175,16 @@ std::unique_ptr<std::u16string> Swap(const std::u16string& text, int pick, const
     std::u16string swapped = plain;
     if (portPlayAsHasName(utf8.c_str(), pick)) {
         std::vector<char> out(utf8.size() * 2 + 64);
-        portPlayAsSwapTextTag(utf8.c_str(), out.data(), pick, PORT_TEXT_UTF8, portPlayAsGameTextLang(), label.empty() ? nullptr : label.c_str());
+        portPlayAsSwapTextTag(utf8.c_str(), out.data(), pick, PORT_TEXT_UTF8, language, label.empty() ? nullptr : label.c_str());
         std::string words = out.data();
-        RepairWords(utf8, &words, portPlayAsGameTextLang());
+        RepairWords(utf8, &words, language);
         swapped = pce::features::ToWide(words);
     }
     // (a pack's character is known to the rules above only)
-    const int language = sys::g_Language;
-    const int row = language == nn::settings::Language_Korean ? 0
-                    : language == nn::settings::Language_Taiwanese || language == nn::settings::Language_TraditionalChinese ? 2
-                    : language == nn::settings::Language_Chinese || language == nn::settings::Language_SimplifiedChinese ? 1 : -1;
+    const int gameLanguage = sys::g_Language;
+    const int row = gameLanguage == nn::settings::Language_Korean ? 0
+                    : gameLanguage == nn::settings::Language_Taiwanese || gameLanguage == nn::settings::Language_TraditionalChinese ? 2
+                    : gameLanguage == nn::settings::Language_Chinese || gameLanguage == nn::settings::Language_SimplifiedChinese ? 1 : -1;
     if (row >= 0 && pick < PORT_PLAY_AS_COUNT) {
         SwapOtherScripts(&swapped, pick, row);
     }
@@ -221,7 +222,7 @@ const void* pce_SwapNames(const void* text, std::string (*getLabel)(const void* 
     std::lock_guard<std::mutex> lock(s_Mutex);
     const auto made = s_Texts[{pick, static_cast<int>(sys::g_Language)}].try_emplace(std::u16string(source, length));
     if (made.second) {
-        made.first->second = Swap(made.first->first, pick, getLabel(file, index));
+        made.first->second = Swap(made.first->first, pick, getLabel(file, index), portPlayAsGameTextLang());
     }
     return made.first->second != nullptr ? made.first->second->c_str() : text;
 }
@@ -257,7 +258,7 @@ const std::u16string* pce::play_as::SwapOwnText(const std::string& label, const 
     std::lock_guard<std::mutex> lock(s_Mutex);
     const auto made = s_Texts[{pick, static_cast<int>(sys::g_Language)}].try_emplace(*text);
     if (made.second) {
-        made.first->second = Swap(made.first->first, pick, "");
+        made.first->second = Swap(made.first->first, pick, "", portTrLanguage());
     }
     return made.first->second != nullptr ? made.first->second.get() : text;
 }

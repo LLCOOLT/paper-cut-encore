@@ -349,6 +349,15 @@ void pce_OpenExit(wld::fld::maplink::LinkNode* link) {
             gcWay = names.gcWay;
         }
     }
+    // A ride whose scene is skipped has a way of its own, past the arrival. Shuffled, it is the ride like any other, and the one it
+    // leads to begins with its own scene, which can be skipped in turn.
+    if (link->m_Name == "to_muj_skip") {
+        gcMap = "muj_20";
+        gcWay = "";
+    } else if (link->m_Name == "hikousen_go_exit_skip") {
+        gcMap = "tou_00";
+        gcWay = nullptr;
+    }
     if (from == "gor_04" && map.compare(0, 4, "rsh_") == 0 && name.find("nidome") != std::string::npos) {
         gcMap = "rsh_02_a";
         gcWay = "nidome_start";

@@ -82,7 +82,7 @@ enum MessageType : uint8_t {
 };
 
 /** Games with another one don't meet, in rooms as in the lists. */
-const char BUILD[] = "encore-10";
+const char BUILD[] = "encore-11";
 
 /** The room; there is always one object, which may be in no room. */
 Room& GetRoom();

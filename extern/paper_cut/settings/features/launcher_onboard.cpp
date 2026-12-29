@@ -139,11 +139,7 @@ void closeOverlay() {
   launcherSound(LauncherSound::Back);
 }
 
-void muted(const char* text) {
-  ImGui::PushStyleColor(ImGuiCol_Text, ImGui::GetStyleColorVec4(ImGuiCol_TextDisabled));
-  ImGui::TextWrapped("%s", text);
-  ImGui::PopStyleColor();
-}
+void muted(const char* text) { portui::hintText(text); }
 
 // --- What's new ---
 

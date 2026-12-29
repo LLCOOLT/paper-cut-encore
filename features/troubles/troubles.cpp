@@ -54,8 +54,8 @@ const char TEXT_FILE[] = "gor_shop";
 
 /** The rooms each Trouble has to do with, from the game's scripts; the client is in the first. */
 const char* const ROOMS[TROUBLE_COUNT] = {
-    "gor_02",                                             // 1
-    "gor_01",
+    "gor_02 gor_01",                                             // 1
+    "gor_01 gor_02",
     "gor_02",
     "gor_02 gor_00 gor_01",
     "gor_01",
@@ -65,8 +65,8 @@ const char* const ROOMS[TROUBLE_COUNT] = {
     "gor_01",
     "mri_01",                                             // 10
     "gor_03",
-    "tik_06 jon_00",
-    "tou_04 tou_05",
+    "tik_06 jon_00 jon_01 jon_02 jon_03 jon_04 jon_05 jon_06",
+    "tou_04 tou_05 tou_01 tou_06 gor_02",
     "nok_01 tik_12",
     "nok_00",
     "gor_01 gon_11",
@@ -76,14 +76,14 @@ const char* const ROOMS[TROUBLE_COUNT] = {
     "usu_01 gor_01",                                      // 20
     "dou_04",
     "rsh_03",
-    "pik_00 tou_01",
+    "pik_00 tou_01 tou_04 tou_05",
     "tou_01",
     "bom_01 bom_02 pik_00 tou_01 gor_01",
     "bom_02",
     "pik_01",
     "win_00",
     "pik_00 pik_01",
-    "bom_02",                                             // 30
+    "bom_02 jon_00 jon_01 jon_02 jon_03 jon_04 jon_05 jon_06",                                             // 30
 };
 
 /** Ours, in the save: the Troubles that are held, the one Mario works on among them. */

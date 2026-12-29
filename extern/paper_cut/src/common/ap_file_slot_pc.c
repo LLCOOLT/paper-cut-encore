@@ -302,9 +302,18 @@ unsigned portApFileSlot(int* no) {
 }
 
 void portApFileSlotSet(unsigned key, int no) {
+    const unsigned was = portApFileSlot(NULL);
     int i;
     if (!portSaveOpen()) {
         return;
+    }
+    if (key != was && was != 0) { /* (another slot: what the game gave of the one before isn't this one's) */
+        for (i = PORT_GSW_AP_GIVEN_FIRST; i <= PORT_GSW_AP_GIVEN_LAST; i++) {
+            portSaveBytePut(i, 0);
+        }
+        for (i = PORT_GSW_AP_COPIED_FIRST; i <= PORT_GSW_AP_COPIED_LAST; i++) {
+            portSaveBytePut(i, 0);
+        }
     }
     for (i = 0; i <= 32; i++) {
         if (i < 32 ? (key >> i) & 1u : key != 0 && no) {

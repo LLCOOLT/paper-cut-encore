@@ -4,6 +4,7 @@
 #include <stdio.h>
 #include <string.h>
 
+#include "battle_info/page_keys.h"
 #include "buttons.h"
 #include "coop.h"
 #include "encore/adventure.h"
@@ -231,8 +232,10 @@ void Route(hid::Manager* input) {
         s_Muted = pad.m_Hold;
     }
     // A button that is let go stays muted for that frame, so that its release does not count either.
-    const u32 muted = s_Muted;
-    s_Muted &= pad.m_Hold;
+    // While one of the pages over Tactics has the buttons, none is the game's.
+    const bool isPages = battle_info::HasPageKeys();
+    const u32 muted = isPages ? ~0u : s_Muted;
+    s_Muted = isPages ? pad.m_Hold : s_Muted & pad.m_Hold;
     if (player > 0) {
         Replace(input, pad, muted);
     } else if (muted != 0) {
@@ -241,6 +244,9 @@ void Route(hid::Manager* input) {
         input->m_PadRepeat &= ~muted;
         input->m_PadTrigger &= ~muted;
         input->m_PadRelease &= ~muted;
+    }
+    if (isPages) {
+        input->m_Sticks = vdupq_n_f32(0.0f);  // (the battle's lists read the sticks themselves)
     }
 }
 
@@ -445,7 +451,11 @@ void pce_CoopInput(hid::Manager* input) {
     input->m_PadHold |= ability.hold;
     input->m_PadTrigger |= ability.trigger;
     input->m_PadRelease |= ability.release;
-    input->m_PadTrigger |= GetGrabButtons();
+    const GrabButtons grabbed = GetGrabButtons();
+    const GrabButtons grab = IsListUp() ? GrabButtons() : grabbed;  // (what leaves a full bag is player 1's choice)
+    input->m_PadHold |= grab.hold;
+    input->m_PadTrigger |= grab.trigger;
+    input->m_PadRelease |= grab.release;
     UpdateActions();
     UpdateCrowd();
     UpdateFighters();

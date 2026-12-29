@@ -535,7 +535,7 @@ pce::features::EachFrame s_Frame([] {
         return;
     }
     s_HasBegun = false;
-    if (s_Outcome != 0 && pce::hud::IsInGame()) {
+    if (s_Outcome != 0 && !pce::online::IsRoomModeMissed() && pce::hud::IsInGame()) {
         Finish();
     }
     // (left in another way, such as a return to the title: nothing of it counts)

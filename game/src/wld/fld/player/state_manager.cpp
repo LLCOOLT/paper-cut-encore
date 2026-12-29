@@ -42,6 +42,7 @@ inline Handle<Context>& Handle<Context>::operator=(const Handle& handle) {
 #include "gfx/script_targets.h"
 #include "wld/chr/color.h"
 #if ENCORE
+#include "encore/linked_field.h"
 #include "hold_spring/hold_spring.h"
 #endif
 #include "wld/chr/pera_model.h"
@@ -1593,6 +1594,11 @@ void PlayerStateManager::updateStickMove() {
         if (m_Player->m_Pera->m_Type == chr::PERA_ROLL && IsMapEki04()) {
             rate = 1.0f;
         }
+#if ENCORE
+        if (pce_GetFriendJumpSpeed() > 1.0f) {
+            rate = 1.0f;
+        }
+#endif
         limit = limit * rate;
         if (dist > limit) {
             dx = dx * limit / dist;

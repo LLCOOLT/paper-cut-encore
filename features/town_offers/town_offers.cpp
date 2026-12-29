@@ -9,11 +9,14 @@
 #include <vector>
 
 #include "as/context.h"
+#include "as/handle.h"
 #include "as/manager.h"
+#include "as/register.h"
 #include "as/script.h"
 
 #include "../framework/kit.h"
 #include "../framework/mode.h"
+#include "../framework/scripts.h"
 #include "../mode_kit/kit.h"
 #include "../world_entrances/host_talk.h"
 #include "mode_kit/story.h"
@@ -21,6 +24,8 @@
 #include "port/settings.h"
 #include "port/statesync.h"
 #include "pouch/pouch.h"
+#include "wld/fld/manager.h"
+#include "wld/fld/maplink/manager.h"
 #include "wld/fld/npc/npc.h"
 
 namespace pce {
@@ -99,6 +104,49 @@ features::EachFrame s_Counter([] {
         EndTalk("盗賊団３");
     }
 });
+
+// ---- The quiz Thwomp: a statue of the room, so his talk is a thing to be put there ----
+
+const char THWOMP[] = "シンエモン1";
+
+bool IsThwompWanted() {
+    for (const Offer& offer : OFFERS) {
+        if (strcmp(offer.npc, THWOMP) == 0) {
+            return pouch::g_PouchData->mapName == offer.map && IsOn() && modes::HasReached(offer.since) && !GetPicks(offer).empty();
+        }
+    }
+    return false;
+}
+
+void EndThwompTalk() {
+    as::Context::current()->done();
+    EndTalk(THWOMP);
+}
+
+void RunThwomp(const char* function) {
+    static const as::ScriptHandle s_Script = features::LoadScript("town_offers/town_offers.as");
+    if (s_Script.get() != nullptr) {
+        as::g_Manager->createNamedContext("town_offers", s_Script, function, 0, 0, as::CONTEXT_MAIN_THREAD);
+    }
+}
+
+features::EachFrame s_Thwomp([] {
+    static bool s_CanTalk = false;
+    const wld::fld::Manager* const field = wld::fld::g_Manager;
+    // (a room that is entered again is a new one, without what was put there)
+    if (!features::IsInGame() || pouch::g_PouchData->mapName != "hei_07" ||
+        (field->m_MaplinkManager != nullptr && field->m_MaplinkManager->m_Step != wld::fld::maplink::Manager::STEP_FIELD)) {
+        s_CanTalk = false;
+        return;
+    }
+    if (features::IsFieldFree() && !features::IsModeOn() && s_CanTalk != IsThwompWanted()) {
+        s_CanTalk = !s_CanTalk;
+        RunThwomp(s_CanTalk ? "void town_offers::LetThwompTalk()" : "void town_offers::SilenceThwomp()");
+    }
+});
+
+as::RegisterNamespace s_Namespace("town_offers");
+as::RegisterGlobalFunction s_EndThwompTalk("town_offers", asFUNCTION(EndThwompTalk), "void EndThwompTalk()");
 
 }  // namespace
 }  // namespace pce

@@ -22,6 +22,8 @@ bool pce_IsCarried();
 /** How much higher than he stands he is drawn. */
 f32 pce_GetCarriedHeight();
 f32 pce_GetFriendSpeed();
+/** The same for his speed in the air: Dashell's dash jump. */
+f32 pce_GetFriendJumpSpeed();
 /** What Mario is by a Pixl's doing, and which Pixl he rides on or runs with (0: none). */
 bool pce_IsThin();
 bool pce_IsSmall();
@@ -38,3 +40,5 @@ bool pce_HoldsFlight(bool isHeld);
 u32 pce_LinkedTouchesThing(wld::fld::mobj::Mobj* thing, u32 flags);
 u32 pce_LinkedTouchesFoe(wld::fld::npc::Npc* npc, u32 flags);
 bool pce_HasLinkedTouched(const wld::chr::Chr* chr);
+/** Whether a Pixl has just struck this foe: its reaction script asks for the shell's touch, and the battle begins as after that. */
+bool pce_HasLinkedStruck(const wld::chr::Chr* chr);

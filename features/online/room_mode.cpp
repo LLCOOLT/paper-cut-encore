@@ -74,6 +74,7 @@ struct Run {
 };
 Run s_Run;
 int s_NextMaster = -1;
+bool s_IsMissed = false;
 
 const double BEGIN_SECONDS = 60.0;  // a guest's mode begins once he can walk
 const u32 SEED_STEP = 0x9e3779b9u;
@@ -126,6 +127,7 @@ void Take(const Room::Message& message) {
     }
     if (step == STEP_MISSED) {
         if (message.from == 0 && s_Run.isOn && s_Run.isLate) {
+            s_IsMissed = true;
             features::LeaveMode();  // (the host tells him again of what comes next)
         }
         return;
@@ -218,6 +220,7 @@ tools::Task s_Task([] {
         TellNewcomers();
     } else if (s_Run.isOn && s_Run.isLate) {
         if (IsModeBattleAbandoned()) {
+            s_IsMissed = true;
             features::LeaveMode();  // he never came in: not a fight of his own
         } else if (s_Run.hasBattle && coop::IsInTurn()) {
             s_Run.isLate = false;  // he is in
@@ -269,7 +272,10 @@ const char* StartRoomPit() {
     return why;
 }
 
+bool IsRoomModeMissed() { return s_IsMissed; }
+
 void BeginRoomMode(const char* id) {
+    s_IsMissed = false;
     if (s_Run.isAsked && s_Run.id == id) {
         s_Run.isAsked = false;
         s_Run.isOn = IsTogether();

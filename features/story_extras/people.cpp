@@ -37,6 +37,7 @@ namespace {
 struct Known {
     Person person;
     bool isGone = false;      // dismissed, or handed back to the game
+    int tries = 0;            // how often he was to come into this room, and did not
     bool isSwitched = false;  // somebody of the game's own has our talk
     // The talk that he had before: a function of the map's script, and that script.
     std::string usualTalk;
@@ -48,6 +49,7 @@ std::vector<Known>& GetPeople() {
     return s_People;
 }
 
+const int MOST_TRIES = 20;
 Known* s_Coming = nullptr;   // the one the script is putting on the map
 Known* s_Talking = nullptr;  // the one Mario talks to
 std::string s_Battle;
@@ -106,6 +108,7 @@ void Update() {
         s_Rest = BUMP_REST;
         for (Known& known : GetPeople()) {
             known.isGone = known.isSwitched = false;
+            known.tries = 0;
         }
         return;
     }
@@ -147,7 +150,16 @@ void Update() {
             if (known.person.ready == nullptr && known.person.findPlace == nullptr) {
                 known.place = FindClearSpot(known.place, known.person.name);
             }
-            Run("void people::Enter()", &known);
+            const as::Context* const context = s_Context.get();
+            if (context == nullptr || context->m_State != as::Context::STATE_RUNNING) {
+                // The next one in the row comes in once he is there. Whom the map does not take must not keep the others out.
+                if (++known.tries > MOST_TRIES) {
+                    fprintf(stderr, "[people] %s can't come in\n", known.person.name);
+                    known.isGone = true;
+                    continue;
+                }
+                Run("void people::Enter()", &known);
+            }
             return;
         }
     }
