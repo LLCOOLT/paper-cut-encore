@@ -882,6 +882,11 @@ after_io_coin:
                                          : "Unit_Status_Key_Hide",
                                      0, false, false, false);
                 wld::fld::player::Player* m2 = wld::fld::g_Manager->m_PlayerManager->find("mario");
+#if ENCORE
+                // The original reads him unchecked. While a room loads there is no Mario yet, and HP or Star Power that a
+                // feature changes then opens the bar just the same.
+                showKey = showKey && m2 != nullptr;
+#endif
                 if (showKey && m2->m_Direction.m_PeraType != wld::chr::PeraType_DotMode &&
                     pouch::g_PouchData->getPartyCount() > 0) {
                     status->playPartAnim("Lct_KeyAssign_2", "Unit_Status_Key_M_In", 0, false, false, false);

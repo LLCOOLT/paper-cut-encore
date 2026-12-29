@@ -202,10 +202,16 @@ f32 pce_FloatDown(Player* player, f32 from, f32 to, f32 lastSpeed) {
     s_Leap.isOpen = CanFloat(*player);
     if (s_Leap.isOpen) {
         f32 speed = std::min(lastSpeed, 0.0f);
-        to = from;
-        for (s32 i = 0; i < static_cast<s32>(counts); i++) {
-            speed = speed < -SINK ? speed + (-SINK - speed) * BRAKE : -SINK;
-            to += speed;
+        if (speed < -SINK) {
+            to = from;
+            for (s32 i = 0; i < static_cast<s32>(counts); i++) {
+                speed += (-SINK - speed) * BRAKE;
+                to += speed;
+            }
+        } else {
+            // At the top of the jump she falls as slowly as Mario does, or a ledge that he just clears would stop her.
+            speed = std::clamp((to - from) / counts, -SINK, 0.0f);
+            to = from + speed * counts;
         }
         // The fall's curve begins anew at this speed, so that she falls as from the top once the parasol closes.
         memcpy(jump.params, jump.data->fallParams, sizeof(jump.params));
