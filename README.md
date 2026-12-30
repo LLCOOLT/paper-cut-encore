@@ -2,14 +2,14 @@
 
 # Paper Cut Encore
 
-Paper Cut Encore is a reverse-engineered reimplementation of the Nintendo Switch platform that the decompilation of the Switch version of Paper Mario: The Thousand-Year Door runs on. It builds that decompiled game code ([LLCOOLT/ttyd-nx](https://github.com/LLCOOLT/ttyd-nx)) for Windows, macOS, Linux, iOS and Android, with the Switch's graphics, audio, input and storage provided by a platform layer written for this project. It is not an emulator.
+Paper Cut Encore is a reverse-engineered reimplementation of the platform that the decompilation of the Switch version of Paper Mario: The Thousand-Year Door runs on. It builds that decompiled game code ([LLCOOLT/ttyd-nx](https://github.com/LLCOOLT/ttyd-nx)) for Windows, macOS, Linux, iOS and Android, with the graphics, audio, input and storage provided by a platform layer written for this project. It is not an emulator.
 
 It is the companion to [Paper Cut](https://github.com/LLCOOLT/paper-cut), which does the same for the GameCube version.
 
 [Join the Paper Cut Discord](https://discord.gg/qkSQuRPzcQ)
 
 > [!IMPORTANT]
-> This repository does **not** contain or provide any copyrighted game assets or any console keys. You are required to provide a supported copy of the game, dumped from a Switch and a game you own. Paper Cut Encore reads it on your device and never downloads game content.
+> This repository does **not** contain or provide any copyrighted game assets or any console keys. You are required to provide a supported copy of the game you own. Paper Cut Encore reads it on your device and never downloads game content.
 
 > [!WARNING]
 > Paper Cut Encore is in development. Expect bugs, and keep copies of your saves.
