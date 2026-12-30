@@ -77,4 +77,4 @@ Exit codes: 1 the folder can't be used, 2 the data folder can't be written, 4 th
 
 **Settings.** The launcher's page writes `settings.txt`. `recomplauncher.json` may only name settings that the program has; `python tools/release.py --check` compares names, values, defaults and exit codes.
 
-**Achievements.** The launcher's own list is not in this repository's profile: it is uploaded in the launcher's developer hub. Its events are the names that the game gives to `TellEarned`.
+**Achievements.** The launcher's own list is not in this repository's profile: it is uploaded in the launcher's developer hub. It is `docs/recomp_achievements.json`, which `python tools/recomp_achievements.py` makes from the game's own table (`kList` in `extern/paper_cut/src/common/achievements_pc.c`). Its events are the names that the game sends (`recomp_ach_pc.c`). When an achievement is added or changed, make the list again and upload it with the release that has it.

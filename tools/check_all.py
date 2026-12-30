@@ -37,6 +37,7 @@ def main():
     checks = [('options, texts and scripts', lambda: run(sys.executable, 'tools/check_features.py')),
               ('licences', lambda: run(sys.executable, 'tools/licences.py', '--check')),
               ('RecompLauncher', lambda: run(sys.executable, 'tools/release.py', '--check')),
+              ('achievements', lambda: run(sys.executable, 'tools/recomp_achievements.py', '--check')),
               ('the source', source)]
     if '--tests' in sys.argv:
         for name in TESTS:

@@ -9,6 +9,7 @@ copy of the game (`PCE_ROM`, the folder; `PCE_SHADERS`, the translated shaders).
 | `python tools/check_features.py` | the options, texts and scripts of `features/` fit together |
 | `python tools/licences.py --check` | every library that is linked has its licence text |
 | `python tools/release.py --check` | RecompLauncher's settings are the program's own |
+| `python tools/recomp_achievements.py --check` | RecompLauncher's list of achievements is the game's own |
 | `tests/*/build.sh`, `run.py` | small programs for one part each: sound, files, fonts, models, scripts |
 | `tests/features/live.py` | plays the game from a list of steps: `start FOLDER`, then `do FOLDER "STEP" ...` |
 
