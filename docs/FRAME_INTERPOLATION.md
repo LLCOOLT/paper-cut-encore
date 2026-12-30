@@ -25,6 +25,9 @@ with other numbers. The second was taken, for what the code looks like:
 2. `Plan` finds each range in the frame before and sorts out which numbers are to be part of the way. Integers, colours in one word and
    handles stay as they are. A camera is put together again from its view and projection. Matrices that turn or go too far at once, texture
    moves that aren't steady (drawings of a sheet) and things without a partner stay as the game's frame has them.
+   Lists that only hold what is in view (plants, crowds, lamps, decals, reflected shapes) say which thing is where in them
+   (`TellOrder`, `TellLists`, `TellThing`), as one that leaves the view moves all after it. The parts of a paper character all move or
+   none does (`TellFigure`), and handles of textures, which look like numbers, are known by `TellHandle`.
 3. The list is recorded a second time, with those ranges in a buffer of ours and a double of every target.
 4. The frame's own commands run as always. Before them, what is in the targets that count is copied, so that every picture in between
    begins with it: effects that use the frame before run on from the same state each time and never twice in a row.

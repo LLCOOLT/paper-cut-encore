@@ -15,6 +15,9 @@
 #include "nn/g3d/g3d_Bounding.h"
 #include "nn/g3d/g3d_ResShader.h"
 #include "nn/util/util_MathTypes.h"
+#if ENCORE
+#include "pce/in_between.h"
+#endif
 
 namespace gfx {
 namespace models {
@@ -45,6 +48,15 @@ struct MatricesBlock {
 struct MaterialsBlock {
     nn::util::Float4 m_Rows[BatchObj::INSTANCE_MAX][3];  // 0x0000
 };
+
+#if ENCORE
+/** Tells the pictures between the game's which instances are in the list now: one that comes into view moves all after it. */
+void TellInstances(const UniformBuffer& buffer, const u32* instances, s32 count) {
+    nn::gfx::GpuAddress address;
+    buffer.m_Buffers[buffer.m_Current].m_Buffer.GetGpuAddress(&address);
+    pce::gfx::TellOrder(address.ToData()->value, 0x30, BatchObj::INSTANCE_MAX, instances, count);
+}
+#endif
 
 /** The collect type the batch draws for. */
 const CollectType COLLECT_BATCH = COLLECT_TYPE_DEFAULT;
@@ -171,6 +183,9 @@ void BatchObj::calcWorld() {
     bool hasCamera = m_Scene != nullptr && m_Scene->m_Camera != nullptr;
     u64 flags = m_Manager->m_UpdateFlags;
     s32 first = 0;
+#if ENCORE
+    u32 shown[INSTANCE_MAX];
+#endif
     for (Group& group : m_Groups) {
         s32 count = group.m_Count;
         if (m_Source != nullptr && !m_Source->isShapeVisible(group.m_Shape)) {
@@ -253,6 +268,11 @@ void BatchObj::calcWorld() {
             vst1q_f32(reinterpret_cast<f32*>(&materials->m_Rows[m_InstanceCount][0]), row0);
             vst1q_f32(reinterpret_cast<f32*>(&materials->m_Rows[m_InstanceCount][1]), row1);
             vst1q_f32(reinterpret_cast<f32*>(&materials->m_Rows[m_InstanceCount][2]), row2);
+#if ENCORE
+            if (m_InstanceCount < INSTANCE_MAX) {
+                shown[m_InstanceCount] = first + i;
+            }
+#endif
             if (++m_InstanceCount == INSTANCE_MAX) {
                 break;
             }
@@ -261,6 +281,11 @@ void BatchObj::calcWorld() {
     }
     m_Matrices.unmap();
     m_Materials.unmap();
+#if ENCORE
+    const s32 shownCount = m_InstanceCount < INSTANCE_MAX ? m_InstanceCount : INSTANCE_MAX;
+    TellInstances(m_Matrices, shown, shownCount);
+    TellInstances(m_Materials, shown, shownCount);
+#endif
 }
 
 /** Draws the instances added this frame. */

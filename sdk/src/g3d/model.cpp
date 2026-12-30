@@ -269,6 +269,21 @@ void ModelObj::SetupBlockBuffer(nn::gfx::Device* device, nn::gfx::MemoryPool* po
         TellTwins(model.shapes[i].blocks, model.bufferCount, ShapeBlockSize, pce::gfx::BYTES_SHAPE);
         model.shapes[i].flag |= ShapeObj::BLOCK_BUFFER_VALID;
     }
+    // A character, but not a room: there one door that swings open at once should not hold up all else that moves. Most of the paper
+    // characters have a matrix for each shape and no others, as many rooms do, but only they are drawn without depth.
+    const bool hasBones = model.skeleton->blockSize != 0;
+    const bool isFigure = model.bufferCount == 2 && (hasBones || model.shapeCount != 0);
+    uint64_t figure = 0;
+    if (isFigure) {
+        figure = AddressOf(hasBones ? model.skeleton->blocks[0] : model.shapes[0].blocks[0]);
+        figure |= hasBones && model.skeleton->blockSize <= 160 * 48 ? 0 : 1;
+    }
+    if (isFigure && hasBones) {
+        pce::gfx::TellFigure(figure & ~1ull, figure);
+    }
+    for (int i = 0; isFigure && i < model.shapeCount; i++) {
+        pce::gfx::TellFigure(AddressOf(model.shapes[i].blocks[0]), figure);
+    }
     for (int i = 0; i < model.materialCount; i++) {
         MaterialData& material = model.materials[i];
         if (material.blockSize != 0) {

@@ -8,6 +8,7 @@
 #include <algorithm>
 
 #include "nv/nv_Graphics.h"
+#include "pce/in_between.h"
 
 using namespace pce;
 using namespace pce::nvn;
@@ -158,7 +159,9 @@ static void DeviceGetInteger(const NVNdevice*, int name, int* value) {
 }
 static NVNtextureHandle DeviceGetTextureHandle(const NVNdevice*, int texture, int sampler) {
     Renderer().NoteTextureHandle(texture);
-    return MakeHandle(texture, sampler);
+    const NVNtextureHandle handle = MakeHandle(texture, sampler);
+    pce::gfx::TellHandle(static_cast<uint32_t>(handle));
+    return handle;
 }
 // Hints for the console's compressed targets.
 static void DeviceRegisterFastClearColor(NVNdevice*, const float*, int) {}

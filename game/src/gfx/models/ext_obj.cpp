@@ -28,6 +28,9 @@
 #include "nn/util/util_StringUtil.h"
 #include "nn/util/util_Vector.h"
 #include "sys/time/manager.h"
+#if ENCORE
+#include "pce/in_between.h"
+#endif
 
 extern "C" {
 extern void (*pfnc_nvnCommandBufferBindVertexBuffer)(NVNcommandBuffer* commandBuffer, int index,
@@ -749,6 +752,13 @@ void ExtObj::calcWorld() {
         }
 
         UnmapCurrent(*set.m_Matrices);
+#if ENCORE
+        std::vector<u32> shown(opaqueInstances.begin(), opaqueInstances.end());
+        shown.insert(shown.end(), translucentInstances.begin(), translucentInstances.end());
+        nn::gfx::GpuAddress address;
+        set.m_Matrices->m_Buffers[set.m_Matrices->m_Current].m_Buffer.GetGpuAddress(&address);
+        pce::gfx::TellOrder(address.ToData()->value, sizeof(float32x4x4_t), 0x10000 / sizeof(float32x4x4_t), shown.data(), shown.size());
+#endif
     }
 }
 

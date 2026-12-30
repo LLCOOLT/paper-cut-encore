@@ -36,6 +36,10 @@
 #include "nn/g3d/g3d_ShapeObj.h"
 #include "nn/g3d/g3d_SkeletonObj.h"
 
+#if ENCORE
+#include "pce/in_between.h"
+#endif
+
 namespace gfx {
 
 // Manager::setViewport.
@@ -237,6 +241,9 @@ struct ReflectionShapeList {
     s32 m_ImageCount = 0;   // 0x1014
     s32 m_ShapeCount = 0;   // 0x1018: every shape added (calc's counts for draw)
     u8 pad_101c[0x1020 - 0x101c];
+#if ENCORE
+    u32 m_Things[32] = {};  // what each volume is of, for the pictures between the game's
+#endif
 
     ReflectionShapeList(s32 images, s32 volumes) : m_ImageCapacity(images), m_VolumeCapacity(volumes) {}
     bool isFull() const { return m_VolumeCount >= m_VolumeCapacity || m_ImageCount >= m_ImageCapacity; }
@@ -251,7 +258,14 @@ struct ReflectionShapeList {
 static_assert(offsetof(ReflectionShapeList, m_Images) == 0x810, "");
 static_assert(offsetof(ReflectionShapeList, m_VolumeCount) == 0x1010, "");
 static_assert(sizeof(ReflectionShapeList::Image) == 0x40, "");
+#if ENCORE
+/** A number for the shape at `shape`. */
+inline u32 MakeThing(const void* shape) {
+    return static_cast<u32>(reinterpret_cast<uintptr_t>(shape) >> 3);
+}
+#else
 static_assert(sizeof(ReflectionShapeList) == 0x1020, "");
+#endif
 static_assert(offsetof(AfterReflectionSetting::Link::Target, m_ImageMatrix) == 0x50, "");
 static_assert(offsetof(AfterReflectionSetting::Link::Target, m_ImageSlot) == 0x130, "");
 static_assert(offsetof(ModelReflectionRect, m_ImageSlot) == 0x130, "");
@@ -518,6 +532,9 @@ void AddFaceShape(ReflectionShapeList* list, const ReflectionMapComponent* compo
     }
     s32 material = (&g3d->GetShape(0)[shape->m_ShapeIndex])->GetResource()->GetMaterialIndex();
     nn::gfx::DescriptorSlot slot = GetG3dModel(component)->GetMaterial(material)->GetTexture(sampler).descriptorSlot;
+#if ENCORE
+    list->m_Things[list->m_VolumeCount] = MakeThing(shape);
+#endif
     ReflectionShapeList::Image& image = list->m_Images[list->m_VolumeCount];
     image.m_Texture = slot;
     s32 bone = GetG3dModel(component)->GetShape(shape->m_ShapeIndex)->GetResource()->GetBoneIndex();
@@ -572,6 +589,9 @@ void AddForwardShape(f32 intensity, f32 alpha, ReflectionShapeList* list, const 
     if (!slot.IsValid()) {
         return;
     }
+#if ENCORE
+    list->m_Things[list->m_VolumeCount] = MakeThing(component);
+#endif
     ReflectionShapeList::Image& image = list->m_Images[list->m_VolumeCount];
     image.m_Texture = slot;
     const u8* srcBytes = reinterpret_cast<const u8*>(link->m_Target->m_ImageMatrix);
@@ -710,6 +730,9 @@ __attribute__((noinline)) void AddPlaneShape(ReflectionShapeList* list, const Re
         GetG3dModel(component)->GetSkeleton()->GetWorldMtxArray()[bone];
     SetVolume(list->m_Volumes[list->m_VolumeCount], worldMtx);
     InvertVolumePlane(list->m_Volumes[list->m_VolumeCount]);
+#if ENCORE
+    list->m_Things[list->m_VolumeCount] = MakeThing(shape);
+#endif
     list->m_VolumeCount++;
     list->m_ShapeCount++;
 }
@@ -2993,6 +3016,9 @@ void ReflectionObj::calc() {
                 if (!slot.IsValid()) {
                     continue;
                 }
+#if ENCORE
+                modelList.m_Things[modelList.m_VolumeCount] = MakeThing(component);
+#endif
                 ReflectionShapeList::Image& image = modelList.m_Images[modelList.m_VolumeCount];
                 image.m_Texture = slot;
                 std::memcpy(&modelList.m_Volumes[modelList.m_VolumeCount], component->m_Ctrl->m_ScreenMatrix,
@@ -3062,6 +3088,9 @@ void ReflectionObj::calc() {
                     image.m_Params.y = 0.0f;
                     image.m_Params.z = 0.0f;
                     image.m_Params.w = 1.0f;
+#if ENCORE
+                    modelList.m_Things[modelList.m_VolumeCount] = MakeThing(this);
+#endif
                     s32 index = modelList.m_VolumeCount;
                     modelList.m_ImageCount += 1 + zero;
                     modelList.m_VolumeCount = index + 1;
@@ -3339,6 +3368,19 @@ void ReflectionObj::calc() {
         constants->m_PlaneDepthYBase = m_PlaneDepthYBase;
         constants->m_PlaneDepthYRange = m_PlaneDepthYRange;
         buffer.unmap();
+#if ENCORE
+        using pce::gfx::ListPart;
+        const ListPart parts[] = {
+            {offsetof(ReflectionConstants, m_ImageTextures), 8, ReflectionConstants::IMAGE_COUNT, pce::gfx::BYTES_CUES},
+            {offsetof(ReflectionConstants, m_ImageBounds), 0x10, ReflectionConstants::IMAGE_COUNT, pce::gfx::BYTES_CUES},
+            {offsetof(ReflectionConstants, m_ImagePositions), 0x10, ReflectionConstants::VOLUME_COUNT, pce::gfx::BYTES_NUMBERS},
+            {offsetof(ReflectionConstants, m_ImageRays), 0x10, ReflectionConstants::VOLUME_COUNT, pce::gfx::BYTES_NUMBERS},
+            {offsetof(ReflectionConstants, m_VolumeMtx), 0x30, ReflectionConstants::VOLUME_COUNT, pce::gfx::BYTES_MATRICES},
+        };
+        nn::gfx::GpuAddress address;
+        buffer.m_Buffers[buffer.m_Current].m_Buffer.GetGpuAddress(&address);
+        pce::gfx::TellLists(address.ToData()->value, parts, 5, shapes.m_Things, shapes.m_VolumeCount);
+#endif
     };
     upload(m_SceneUniforms, sceneList, false);
     upload(m_ModelUniforms, modelList, true);
@@ -3364,6 +3406,17 @@ void ReflectionObj::calc() {
     nn::util::VectorStore(&coating->m_RmapIntensity, rmapIntensity);
     coating->m_RmapUsesDetailTex = m_RmapUsesDetailTex ? 1.0f : 0.0f;
     m_CoatingUniforms.unmap();
+#if ENCORE
+    {
+        const pce::gfx::ListPart parts[] = {
+            {offsetof(CoatingConstants, m_Textures), 8, CoatingConstants::SHAPE_COUNT, pce::gfx::BYTES_CUES},
+            {offsetof(CoatingConstants, m_VolumeMtx), 0x30, CoatingConstants::SHAPE_COUNT, pce::gfx::BYTES_MATRICES},
+        };
+        nn::gfx::GpuAddress address;
+        m_CoatingUniforms.m_Buffers[m_CoatingUniforms.m_Current].m_Buffer.GetGpuAddress(&address);
+        pce::gfx::TellLists(address.ToData()->value, parts, 2, coatingList.m_Things, coatingList.m_VolumeCount);
+    }
+#endif
     reserved_708 = -1;
     m_FaceTargetIndex = -1;
 }

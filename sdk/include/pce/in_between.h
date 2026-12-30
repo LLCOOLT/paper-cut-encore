@@ -23,6 +23,26 @@ enum BytesKind : uint8_t {
  */
 void AddTwinBytes(uint64_t a, uint64_t b, size_t size, BytesKind kind, const uint16_t* scrolls = nullptr, size_t scrollCount = 0);
 void RemoveTwinBytes(uint64_t a);
+/**
+ * The matrices at `address` are a part of `figure` (any number but 0), whose parts all move together or not at all.
+ * An odd number: only where they are drawn without depth, as the paper characters are.
+ */
+void TellFigure(uint64_t address, uint64_t figure);
+/** The bytes at `address` are about `thing` now (any number but 0): in the frame before they may have been about another. */
+void TellThing(uint64_t address, uint64_t thing);
+/**
+ * The bytes at `address` are a list with only what is seen in it, so that one thing has another place in each frame: which things its
+ * first `count` elements of `stride` bytes are. The list may be there several times, each `room` elements after the one before.
+ */
+void TellOrder(uint64_t address, uint32_t stride, uint32_t room, const uint32_t* things, size_t count);
+/** Several lists of the same things in one buffer, by their offsets: each with room for `room` elements. BYTES_CUES: not moved. */
+struct ListPart {
+    uint32_t offset, stride, room;
+    BytesKind kind;
+};
+void TellLists(uint64_t address, const ListPart* parts, size_t partCount, const uint32_t* things, size_t count);
+/** A texture's handle, as the game writes it into its buffers: it looks like a number, and there is nothing between two of them. */
+void TellHandle(uint32_t handle);
 
 /** Bytes that have a new place each frame, and which of them are the same: those with the same `name`. For the next submission. */
 struct BytesName {

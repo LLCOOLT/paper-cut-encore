@@ -43,6 +43,10 @@ struct Known {
         size_t size;
         gfx::BytesKind kind;
         std::vector<uint16_t, gfx::SystemAllocator<uint16_t>> scrolls;
+        uint64_t figure = 0, thing = 0;
+        uint32_t stride = 0, room = 0;  // of a list with only what is seen in it, whose elements are these things
+        std::vector<gfx::ListPart, gfx::SystemAllocator<gfx::ListPart>> parts;  // ..or of several
+        std::vector<uint32_t, gfx::SystemAllocator<uint32_t>> things;
     };
     std::mutex mutex;
     std::map<uint64_t, Twin, std::less<uint64_t>, gfx::SystemAllocator<std::pair<const uint64_t, Twin>>> twins;
@@ -64,6 +68,35 @@ Known& GetKnown() {
     static Known* s_Known = new Known;
     return *s_Known;
 }
+
+/** The handles of textures that the game was given (gfx::TellHandle). */
+class Handles {
+public:
+    void Add(uint32_t handle) {
+        for (uint32_t i = 0; handle != 0 && i < 64; i++) {
+            std::atomic<uint32_t>& place = m_Places[(Start(handle) + i) % SIZE];
+            uint32_t was = place.load(std::memory_order_relaxed);
+            if (was == handle || (was == 0 && place.compare_exchange_strong(was, handle)) || was == handle) {
+                return;
+            }
+        }
+    }
+    bool Has(uint32_t handle) const {
+        for (uint32_t i = 0; handle != 0 && i < 64; i++) {
+            const uint32_t was = m_Places[(Start(handle) + i) % SIZE].load(std::memory_order_relaxed);
+            if (was == handle || was == 0) {
+                return was == handle;
+            }
+        }
+        return false;
+    }
+
+private:
+    static const uint32_t SIZE = 0x20000;
+    static uint32_t Start(uint32_t handle) { return handle * 0x9e3779b1u >> 15; }
+    std::atomic<uint32_t> m_Places[SIZE] = {};
+};
+Handles s_Handles;
 
 /** A number that can be part of the way to another one: not a small integer, a handle or packed colours. */
 bool IsNumber(float v) {
@@ -248,6 +281,8 @@ void Replayer::Snapshot::Clear() {
     byAddress.Clear();
     byName.Clear();
     layouts.clear();
+    orders.clear();
+    figures.clear();
 }
 
 void Replayer::Moves::Clear() {
@@ -554,6 +589,26 @@ void Replayer::FindBefore(Snapshot* now, const Snapshot& before) {
         if (piece.layout >= 0) {
             piece.name.kind = gfx::BYTES_VERTICES;
         }
+        if (twin != nullptr && into == 0 && twin->figure != 0 && ((twin->figure & 1) == 0 || piece.isFlat)) {
+            const auto it = std::find_if(now->figures.begin(), now->figures.end(), [&](const Snapshot::Figure& f) { return f.name == twin->figure; });
+            piece.figure = static_cast<int32_t>(it - now->figures.begin());
+            if (it == now->figures.end()) {
+                now->figures.emplace_back();
+                now->figures.back().name = twin->figure;
+            }
+        }
+        if (twin != nullptr && into == 0 && (twin->stride != 0 || !twin->parts.empty())) {
+            piece.order = static_cast<int32_t>(now->orders.size());
+            now->orders.emplace_back();
+            Snapshot::Order& order = now->orders.back();
+            order.stride = twin->stride;
+            order.room = twin->room;
+            order.parts.assign(twin->parts.begin(), twin->parts.end());
+            order.things.assign(twin->things.begin(), twin->things.end());
+        }
+        if (twin != nullptr && into == 0 && twin->thing != 0) {
+            piece.name.name = twin->thing;
+        }
         if (piece.name.name != 0) {
             now->byName.Set(piece.name.name, i);
             piece.before = static_cast<int32_t>(before.byName.Find(piece.name.name));
@@ -576,6 +631,12 @@ void Replayer::PlanNumbers(const float* older, const float* before, const float*
         if (memcmp(&a, &b, 4) == 0 || !IsNumber(a) || !IsNumber(b)) {
             continue;
         }
+        uint32_t handles[2];
+        memcpy(&handles[0], &a, 4);
+        memcpy(&handles[1], &b, 4);
+        if (s_Handles.Has(handles[1]) && (a == 0.0f || s_Handles.Has(handles[0]))) {
+            continue;
+        }
         if (older != nullptr && IsNumber(older[i])) {
             // Something that goes round has come to its end: it goes on from the start, not back through all of it.
             const float last = a - older[i], move = b - a;
@@ -588,16 +649,14 @@ void Replayer::PlanNumbers(const float* older, const float* before, const float*
     }
 }
 
-void Replayer::PlanMatrix(const float* older, const float* before, const float* now, uint32_t at, float jump, Moves* moves) {
-    if (memcmp(before, now, 48) == 0) {
-        return;
-    }
+/** Whether a matrix is on its way from `before` to `now`, and was not put there. */
+bool Replayer::GoesOn(const float* older, const float* before, const float* now, float jump) {
     float way = 0.0f;
     for (int r = 0; r < 3; r++) {
         way += (now[r * 4 + 3] - before[r * 4 + 3]) * (now[r * 4 + 3] - before[r * 4 + 3]);
     }
     if (!(way <= jump * jump)) {
-        return;
+        return false;
     }
     if (jump == MODEL_JUMP && way > MODEL_DASH * MODEL_DASH) {
         float change = 0.0f;
@@ -606,7 +665,7 @@ void Replayer::PlanMatrix(const float* older, const float* before, const float* 
             change += (b - a) * (b - a);
         }
         if (older == nullptr || change > 0.5f * way) {
-            return;
+            return false;
         }
     }
     for (int c = 0; c < 3; c++) {
@@ -618,13 +677,145 @@ void Replayer::PlanMatrix(const float* older, const float* before, const float* 
         }
         // Turned over at once: half of the way would be an edge.
         if (a > 1.0e-6f && b > 1.0e-6f && dot < 0.4f * sqrtf(a * b)) {
-            return;
+            return false;
         }
+    }
+    return true;
+}
+
+void Replayer::PlanMatrix(const float* older, const float* before, const float* now, uint32_t at, float jump, Moves* moves) {
+    if (memcmp(before, now, 48) == 0 || !GoesOn(older, before, now, jump)) {
+        return;
     }
     for (int i = 0; i < 12; i++) {
         if (memcmp(&before[i], &now[i], 4) != 0) {
             moves->from[at + i] = before[i];
             moves->isMoved[at + i] = ~0u;
+        }
+    }
+}
+
+/**
+ * A figure is of many parts, and some have a new pose at once or are drawn for the first time, which are not put halfway. With the
+ * others halfway it would come apart, so all of it has the new pose then and goes the way that most of it goes.
+ */
+void Replayer::PlanFigures(Snapshot* now, const Snapshot& before, const Snapshot& older) {
+    SystemVector<SystemVector<float>> ways(now->figures.size() * 6);  // of each part, by axis; then the same of the frame before
+    SystemVector<uint8_t> isFlat(now->figures.size());
+    for (const Piece& piece : now->pieces) {
+        if (piece.figure < 0 || (piece.name.kind != gfx::BYTES_MATRICES && piece.name.kind != gfx::BYTES_SHAPE)) {
+            continue;
+        }
+        Snapshot::Figure& figure = now->figures[piece.figure];
+        isFlat[piece.figure] |= piece.isFlat;
+        const Piece* old = piece.before >= 0 ? &before.pieces[piece.before] : nullptr;
+        if (old == nullptr || old->size != piece.size) {
+            figure.isWhole = true;
+            continue;
+        }
+        const Piece* third = old->before >= 0 && old->before < static_cast<int32_t>(older.pieces.size()) ? &older.pieces[old->before] : nullptr;
+        const float *b = reinterpret_cast<const float*>(&now->bytes[piece.at]), *a = reinterpret_cast<const float*>(&before.bytes[old->at]);
+        const float* c = third != nullptr && third->size == piece.size ? reinterpret_cast<const float*>(&older.bytes[third->at]) : nullptr;
+        const uint32_t words = piece.name.kind == gfx::BYTES_SHAPE ? 12 : piece.size / 4;
+        for (uint32_t i = 0; i + 12 <= words; i += 12) {
+            figure.isWhole |= memcmp(a + i, b + i, 48) != 0 && !GoesOn(c != nullptr ? c + i : nullptr, a + i, b + i, piece.isFlat ? FLAT_JUMP : MODEL_JUMP);
+            for (int r = 0; r < 3; r++) {
+                ways[piece.figure * 6 + r].push_back(b[i + r * 4 + 3] - a[i + r * 4 + 3]);
+                if (c != nullptr) {
+                    ways[piece.figure * 6 + 3 + r].push_back(a[i + r * 4 + 3] - c[i + r * 4 + 3]);
+                }
+            }
+        }
+    }
+    for (size_t f = 0; f < now->figures.size(); f++) {
+        Snapshot::Figure& figure = now->figures[f];
+        float last[3] = {}, way = 0.0f, change = 0.0f;
+        for (int r = 0; r < 6 && figure.isWhole; r++) {
+            SystemVector<float>& all = ways[f * 6 + r];
+            if (!all.empty()) {
+                std::nth_element(all.begin(), all.begin() + all.size() / 2, all.end());
+                (r < 3 ? figure.way[r] : last[r - 3]) = all[all.size() / 2];
+            }
+        }
+        for (int r = 0; r < 3; r++) {
+            way += figure.way[r] * figure.way[r];
+            change += (figure.way[r] - last[r]) * (figure.way[r] - last[r]);
+        }
+        const float jump = isFlat[f] ? FLAT_JUMP : MODEL_JUMP;
+        if (!(way <= jump * jump) || (!isFlat[f] && way > MODEL_DASH * MODEL_DASH && change > 0.5f * way)) {
+            figure.way[0] = figure.way[1] = figure.way[2] = 0.0f;
+        }
+    }
+}
+
+/** A list with only what is seen in it: each thing goes on from where it was itself, not from what had its place in the list. */
+void Replayer::PlanList(const Snapshot& now, const Piece& piece, const Snapshot& before, const Snapshot& older, uint32_t at, Moves* moves) {
+    const Piece& old = before.pieces[piece.before];
+    if (old.order < 0) {
+        return;
+    }
+    const Snapshot::Order &order = now.orders[piece.order], &oldOrder = before.orders[old.order];
+    const Piece* third = old.before >= 0 && old.before < static_cast<int32_t>(older.pieces.size()) ? &older.pieces[old.before] : nullptr;
+    const Snapshot::Order* thirdOrder = third != nullptr && third->order >= 0 ? &older.orders[third->order] : nullptr;
+    const uint32_t words = order.stride / 4;
+    if (oldOrder.stride != order.stride || oldOrder.room != order.room || oldOrder.parts.size() != order.parts.size() ||
+        (order.parts.empty() ? order.room == 0 : old.size != piece.size)) {
+        return;
+    }
+    // Most things keep their order: the one after the last that was found is looked at first.
+    const auto placeOf = [](const Snapshot::Order& list, uint32_t thing, uint32_t* next) {
+        const uint32_t count = static_cast<uint32_t>(list.things.size());
+        for (uint32_t k = 0; k < count; k++) {
+            const uint32_t place = (*next + k) % count;
+            if (list.things[place] == thing) {
+                *next = place + 1;
+                return place;
+            }
+        }
+        return ~0u;
+    };
+    uint32_t nextOld = 0, nextThird = 0;
+    const float *b = reinterpret_cast<const float*>(&now.bytes[piece.at]), *a = reinterpret_cast<const float*>(&before.bytes[old.at]);
+    if (!order.parts.empty()) {
+        const float* c = third != nullptr && third->size == piece.size ? reinterpret_cast<const float*>(&older.bytes[third->at]) : nullptr;
+        uint32_t done = 0;
+        for (const gfx::ListPart& part : order.parts) {
+            PlanNumbers(c != nullptr ? c + done : nullptr, a + done, b + done, part.offset / 4 - done, at + done, moves);
+            done = (part.offset + part.stride * part.room) / 4;
+        }
+        PlanNumbers(c != nullptr ? c + done : nullptr, a + done, b + done, piece.size / 4 - done, at + done, moves);
+        for (uint32_t i = 0; i < order.things.size(); i++) {
+            const uint32_t from = placeOf(oldOrder, order.things[i], &nextOld);
+            const uint32_t first = thirdOrder != nullptr ? placeOf(*thirdOrder, order.things[i], &nextThird) : ~0u;
+            for (const gfx::ListPart& part : order.parts) {
+                if (part.kind == gfx::BYTES_CUES || i >= part.room || from >= part.room) {
+                    continue;
+                }
+                const uint32_t start = part.offset / 4, size = part.stride / 4, to = start + i * size;
+                const float* oldest = c != nullptr && first < part.room ? c + start + first * size : nullptr;
+                if (part.kind == gfx::BYTES_MATRICES) {
+                    PlanMatrix(oldest, a + start + from * size, b + to, at + to, MODEL_JUMP, moves);
+                } else {
+                    PlanNumbers(oldest, a + start + from * size, b + to, size, at + to, moves);
+                }
+            }
+        }
+        return;
+    }
+    for (uint32_t i = 0; i < std::min<size_t>(order.things.size(), order.room); i++) {
+        const uint32_t from = placeOf(oldOrder, order.things[i], &nextOld);
+        if (from == ~0u) {
+            continue;  // not seen in the frame before: it is where it is now
+        }
+        const uint32_t first = thirdOrder != nullptr ? placeOf(*thirdOrder, order.things[i], &nextThird) : ~0u;
+        for (uint32_t list = 0; (list * order.room + std::max(i, from) + 1) * order.stride <= std::min(piece.size, old.size); list++) {
+            const uint32_t to = (list * order.room + i) * words, was = (list * order.room + from) * words, wasFirst = (list * order.room + first) * words;
+            const float* c = first != ~0u && (wasFirst + words) * 4 <= third->size ? reinterpret_cast<const float*>(&older.bytes[third->at]) + wasFirst : nullptr;
+            if (piece.name.kind == gfx::BYTES_MATRICES) {
+                PlanMatrix(c, a + was, b + to, at + to, MODEL_JUMP, moves);
+            } else {
+                PlanNumbers(c, a + was, b + to, words, at + to, moves);
+            }
         }
     }
 }
@@ -703,11 +894,29 @@ bool Replayer::Plan(const Snapshot& now, const Snapshot& before, const Snapshot&
             paired += piece.before >= 0;
         }
         bool isMoved = false;
-        if (piece.before >= 0) {
+        const bool isPart = piece.figure >= 0 && (kind == gfx::BYTES_MATRICES || kind == gfx::BYTES_SHAPE) && now.figures[piece.figure].isWhole;
+        if (isPart) {
+            const float* way = now.figures[piece.figure].way;
+            const uint32_t at = static_cast<uint32_t>(moves.to.size()), count = kind == gfx::BYTES_SHAPE ? 12 : words;
+            if (way[0] != 0.0f || way[1] != 0.0f || way[2] != 0.0f) {
+                moves.to.resize(at + room);
+                memcpy(&moves.to[at], b, piece.size);
+                moves.from.resize(at + room);
+                moves.isMoved.resize(at + room);
+                for (uint32_t i = 0; i + 12 <= count; i += 12) {
+                    for (int r = 0; r < 3; r++) {
+                        moves.from[at + i + r * 4 + 3] = b[i + r * 4 + 3] - way[r];
+                        moves.isMoved[at + i + r * 4 + 3] = ~0u;
+                    }
+                }
+                piece.offset = at * 4;
+                isMoved = true;
+            }
+        } else if (piece.before >= 0) {
             const Piece& old = before.pieces[piece.before];
             const float* a = reinterpret_cast<const float*>(&before.bytes[old.at]);
             const bool isList = kind == gfx::BYTES_VERTICES;
-            if ((old.size == piece.size || isList) && kind != gfx::BYTES_CUES && (old.size != piece.size || memcmp(a, b, piece.size) != 0)) {
+            if ((old.size == piece.size || isList || piece.order >= 0) && kind != gfx::BYTES_CUES && (old.size != piece.size || memcmp(a, b, piece.size) != 0)) {
                 const uint32_t at = static_cast<uint32_t>(moves.to.size());
                 moves.to.resize(at + room);
                 memcpy(&moves.to[at], b, piece.size);
@@ -715,7 +924,8 @@ bool Replayer::Plan(const Snapshot& now, const Snapshot& before, const Snapshot&
                 moves.isMoved.resize(at + room);
                 const Piece* third = old.before >= 0 && old.before < static_cast<int32_t>(older.pieces.size()) ? &older.pieces[old.before] : nullptr;
                 const float* c = third != nullptr && third->size == piece.size ? reinterpret_cast<const float*>(&older.bytes[third->at]) : nullptr;
-                switch (kind) {
+                switch (piece.order >= 0 ? gfx::BYTES_CUES : kind) {
+                case gfx::BYTES_CUES: PlanList(now, piece, before, older, at, &moves); break;
                 case gfx::BYTES_MATRICES:
                     for (uint32_t i = 0; i + 12 <= words; i += 12) {
                         PlanMatrix(c != nullptr ? c + i : nullptr, a + i, b + i, at + i, piece.isFlat ? FLAT_JUMP : MODEL_JUMP, &moves);
@@ -910,15 +1120,18 @@ Texture* Replayer::Written(Texture* texture) {
 }
 
 BufferPlace Replayer::Locate(uint64_t address, uint64_t size, bool isWritten) {
+    const BufferPlace place = m_Renderer.memory.Resolve(address);
+    size = std::min<uint64_t>(size, place.available) & ~3ull;
     for (DoubleBuffer& own : m_DoubleBuffers) {
-        if (address >= own.address && address < own.address + own.size && (isWritten || own.frame == m_FrameNumber)) {
+        // All of it, or it is another one: a room before this one may have had a smaller buffer at the same place, and what is
+        // past its end would be missing from every picture between.
+        if (address >= own.address && address < own.address + own.size && address + size <= own.address + own.size &&
+            (isWritten || own.frame == m_FrameNumber)) {
             own.frame = m_FrameNumber;
             return {own.now.buffer, address - own.address, own.size - (address - own.address)};
         }
     }
     if (isWritten) {
-        const BufferPlace place = m_Renderer.memory.Resolve(address);
-        size = std::min<uint64_t>(size, place.available) & ~3ull;
         if (place.buffer == VK_NULL_HANDLE || size == 0) {
             return place;
         }
@@ -938,7 +1151,7 @@ BufferPlace Replayer::Locate(uint64_t address, uint64_t size, bool isWritten) {
         const Piece& piece = m_CurrentSnapshot->pieces[index];
         return {m_Current->buffer.buffer, piece.offset, piece.size};
     }
-    return m_Renderer.memory.Resolve(address);
+    return place;
 }
 
 /** All of `from` to `to`, which is the same but for what is in it. */
@@ -1013,6 +1226,7 @@ bool Replayer::Record(const CommandStream& stream) {
     }
     m_FrameNumber++;
     FindBefore(&now, before);
+    PlanFigures(&now, before, older);
     now.isValid = true;
     m_Tally.scan += Since(start);
     const Clock::time_point planned = Clock::now();
@@ -1249,8 +1463,57 @@ void AddTwinBytes(uint64_t a, uint64_t b, size_t size, BytesKind kind, const uin
         twin.size = size;
         twin.kind = kind;
         twin.scrolls.assign(scrolls, scrolls + scrollCount);
+        twin.stride = 0;
+        twin.parts.clear();
+        twin.figure = 0;
+        twin.thing = 0;
     }
 }
+
+void TellFigure(uint64_t address, uint64_t figure) {
+    vk::Known& known = vk::GetKnown();
+    std::lock_guard<std::mutex> lock(known.mutex);
+    const auto it = known.twins.find(address);
+    if (it != known.twins.end()) {
+        it->second.figure = figure;
+        const auto other = known.twins.find(it->second.other);
+        if (other != known.twins.end()) {
+            other->second.figure = figure;
+        }
+    }
+}
+
+void TellThing(uint64_t address, uint64_t thing) {
+    vk::Known& known = vk::GetKnown();
+    std::lock_guard<std::mutex> lock(known.mutex);
+    const auto it = known.twins.find(address);
+    if (it != known.twins.end()) {
+        it->second.thing = thing;
+    }
+}
+
+void TellOrder(uint64_t address, uint32_t stride, uint32_t room, const uint32_t* things, size_t count) {
+    vk::Known& known = vk::GetKnown();
+    std::lock_guard<std::mutex> lock(known.mutex);
+    const auto it = known.twins.find(address);
+    if (it != known.twins.end()) {
+        it->second.stride = stride;
+        it->second.room = room;
+        it->second.things.assign(things, things + count);
+    }
+}
+
+void TellLists(uint64_t address, const ListPart* parts, size_t partCount, const uint32_t* things, size_t count) {
+    vk::Known& known = vk::GetKnown();
+    std::lock_guard<std::mutex> lock(known.mutex);
+    const auto it = known.twins.find(address);
+    if (it != known.twins.end()) {
+        it->second.parts.assign(parts, parts + partCount);
+        it->second.things.assign(things, things + count);
+    }
+}
+
+void TellHandle(uint32_t handle) { vk::s_Handles.Add(handle); }
 
 void RemoveTwinBytes(uint64_t a) {
     vk::Known& known = vk::GetKnown();

@@ -137,6 +137,8 @@ private:
         int32_t layout = -1;           // in Snapshot::layouts
         uint8_t layoutBuffer = 0;
         bool isFlat = false;           // drawn with a camera without depth, whose lengths are the screen's
+        int32_t order = -1;            // in Snapshot::orders
+        int32_t figure = -1;           // in Snapshot::figures
     };
     struct Snapshot {
         bool isValid = false;
@@ -144,6 +146,20 @@ private:
         SystemVector<Piece> pieces;
         AddressMap byAddress, byName;
         SystemVector<CmdVertexLayout> layouts;
+        /** Of a list with only what is seen in it (gfx::TellOrder). */
+        struct Order {
+            uint32_t stride = 0, room = 0;
+            SystemVector<gfx::ListPart> parts;  // or several lists (gfx::TellLists)
+            SystemVector<uint32_t> things;
+        };
+        SystemVector<Order> orders;
+        /** Of matrices that move together (gfx::TellFigure). */
+        struct Figure {
+            uint64_t name = 0;
+            bool isWhole = false;  // a part has a new pose or was not there before: all go the same way, in the new pose
+            float way[3] = {};
+        };
+        SystemVector<Figure> figures;
         void Clear();
     };
     struct TwinBytes {
@@ -208,6 +224,9 @@ private:
     bool Plan(const Snapshot& now, const Snapshot& before, const Snapshot& older, Recording* recording, bool* isCut);
     void PlanNumbers(const float* older, const float* before, const float* now, uint32_t words, uint32_t at, Moves* moves);
     void PlanMatrix(const float* older, const float* before, const float* now, uint32_t at, float jump, Moves* moves);
+    static bool GoesOn(const float* older, const float* before, const float* now, float jump);
+    void PlanFigures(Snapshot* now, const Snapshot& before, const Snapshot& older);
+    void PlanList(const Snapshot& now, const Piece& piece, const Snapshot& before, const Snapshot& older, uint32_t at, Moves* moves);
     void PlanVertices(const Snapshot& now, const Piece& piece, const Snapshot& before, uint32_t at, Moves* moves);
     static void Mix(const Moves& moves, float time, float* out);
     Double* MakeDouble(Texture* texture, bool isKept);

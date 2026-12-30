@@ -38,6 +38,9 @@
 #include "nn/g3d/g3d_ModelObj.h"
 #include "nn/g3d/g3d_ShapeObj.h"
 #include "nn/g3d/g3d_SkeletonObj.h"
+#if ENCORE
+#include "pce/in_between.h"
+#endif
 #include "nn/gfx/gfx_Nvn.h"
 #include "nn/util/util_MathTypes.h"
 
@@ -1904,6 +1907,13 @@ void DecalRenderer::calc() {
 
             // The decal's constants (the buffer flipped above).
             UniformBuffer& constants = m_DecalConstants[m_DecalTableCount];
+#if ENCORE
+            // One that is no longer in view moves all after it in the table.
+            nn::gfx::GpuAddress address;
+            constants.m_Buffers[constants.m_Current].m_Buffer.GetGpuAddress(&address);
+            pce::gfx::TellThing(address.ToData()->value,
+                                (reinterpret_cast<uintptr_t>(&decal) * 0x9e3779b97f4a7c15ull ^ reinterpret_cast<uintptr_t>(this)) | 1);
+#endif
             if (UniformBlock* block = static_cast<UniformBlock*>(constants.m_Buffers[constants.m_Current].m_Buffer.Map())) {
                 nn::util::MatrixStore(&block->m_Matrices[0], box);
                 nn::util::MatrixStore(&block->m_Matrices[1], invBox);

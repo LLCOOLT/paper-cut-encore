@@ -47,6 +47,10 @@ static inline bool IsZero(const math::Vec3& v) {
     return v.get_z() == zero.get_z();
 }
 
+#if ENCORE
+#include "pce/in_between.h"
+#endif
+
 namespace gfx {
 
 /**
@@ -590,6 +594,25 @@ static inline void RotationRows(float32x4_t q, float32x4_t& row0, float32x4_t& r
     row2 = Lookup(diagonal, last, row2Low, row2High);
 }
 
+#if ENCORE
+/** Which lamps are in a list now, for the pictures between the game's: one that goes out moves all after it. */
+struct LampOrder {
+    u32 m_Lamps[TileBasedObj::MAX_LIGHTS];
+    s32 m_Count = 0;
+
+    void add(const LightInfo* lamp) {
+        if (m_Count < TileBasedObj::MAX_LIGHTS) {
+            m_Lamps[m_Count++] = static_cast<u32>(reinterpret_cast<uintptr_t>(lamp) >> 4);
+        }
+    }
+    void tell(const UniformBuffer& buffer, size_t stride, s32 room) const {
+        nn::gfx::GpuAddress address;
+        buffer.m_Buffers[buffer.m_Current].m_Buffer.GetGpuAddress(&address);
+        pce::gfx::TellOrder(address.ToData()->value, static_cast<uint32_t>(stride), room, m_Lamps, std::min(m_Count, room));
+    }
+};
+#endif
+
 /** Writes the lights' constants and the light primitives. */
 void TileBasedObj::calcPost() {
     m_LightCount = 0;
@@ -613,6 +636,9 @@ void TileBasedObj::calcPost() {
         LmtxCaustics* matrices = static_cast<LmtxCaustics*>(
             m_ParamBuffer.m_Buffers[m_ParamBuffer.m_Current].m_Buffer.Map());
         Renderer* renderer = m_Manager->m_Renderer;
+#if ENCORE
+        LampOrder order;
+#endif
         s32 matrixSlot = 0;
         f32 degToRad = nn::util::detail::FloatPi / nn::util::detail::FloatDegree180;
         f32 invReference = 1.0f / lightReference;
@@ -716,6 +742,9 @@ void TileBasedObj::calcPost() {
                     } else {
                         continue;
                     }
+#if ENCORE
+                    order.add(light.get());
+#endif
                     m_LightCount++;
                     if (m_LightCount == MAX_LIGHTS) {
                         break;
@@ -731,6 +760,9 @@ void TileBasedObj::calcPost() {
             buffer.FlushMappedRange(0, size);
             buffer.Unmap();
         }
+#if ENCORE
+        order.tell(m_LightListBuffer, sizeof(LightRecord), MAX_LIGHTS);
+#endif
     }
 
     // The pass's constants: the lamp count and the dark flame's colour.
@@ -758,6 +790,9 @@ void TileBasedObj::calcPost() {
             PrimitiveMatrices* primitives = static_cast<PrimitiveMatrices*>(
                 m_PrimitiveBuffer.m_Buffers[m_PrimitiveBuffer.m_Current].m_Buffer.Map());
             f32 degToRad = nn::util::detail::FloatPi / nn::util::detail::FloatDegree180;
+#if ENCORE
+            LampOrder order;
+#endif
             for (const std::shared_ptr<LightGroup>& entry : m_Manager->m_Renderer->m_LightGroups) {
                 LightGroup* group = entry.get();
                 if (!group->m_IsEnabled) {
@@ -786,10 +821,16 @@ void TileBasedObj::calcPost() {
                         nn::util::MatrixStore(&primitives->m_Matrices[m_PrimitiveCount],
                                               matrix);
                     }
+#if ENCORE
+                    order.add(light.get());
+#endif
                     m_PrimitiveCount++;
                 }
             }
             m_PrimitiveBuffer.unmap();
+#if ENCORE
+            order.tell(m_PrimitiveBuffer, sizeof(nn::util::FloatColumnMajor4x3), MAX_PRIMITIVES);
+#endif
             if (m_PrimitiveCount > MAX_PRIMITIVES) {
                 m_PrimitiveCount = 0;
             }
