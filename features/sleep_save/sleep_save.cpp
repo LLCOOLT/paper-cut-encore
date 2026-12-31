@@ -89,6 +89,7 @@ void Update() {
         s_IsListening = true;
         host::SetBackgroundSave([] { s_IsAsked = true; }, [] { return !s_IsAsked; });
     }
+    host::SetKeepsRunning(online::GetRoom().isInRoom());
     if (s_IsAsked) {
         // Where Mario isn't free, the last state that quick resume has kept counts.
         const bool isKept = quick_resume::IsOn() && quick_resume::KeepNow();

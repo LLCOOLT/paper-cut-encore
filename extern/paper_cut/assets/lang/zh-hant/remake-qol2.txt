@@ -1,0 +1,122 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The remake's comfort changes, second part: descriptions, Notes, shops, roster (port/settings/features/qol.cpp, port/src/common/qol_pc.c, gameplus2_pc.c)
+
+None: the Trouble Center in Rogueport has jobs.
+無：惡棍鎮的 Trouble Center 有委託。
+
+The job you took at the Trouble Center.
+你在 Trouble Center 接下的委託。
+
+Merluvlee's predictions
+Merluvlee的預言
+
+What Merluvlee foretold, newest first.
+Merluvlee預言過的內容，最新的在前。
+
+Not solved yet: its job may not be on the board yet.
+尚未解開：它的委託可能還沒出現在告示板上。
+
+Change them on the Bindings page.
+在按鍵綁定頁面更改。
+
+Zess T. has cooked it for you.
+Zess T. 已經為你做過這道菜。
+
+Not cooked yet: a hint.
+還沒做過：給你個提示。
+
+You.
+你。
+
+Champion
+冠軍
+
+Shown in Glitzville, once the Glitz Pit has a ranking.
+鬥技場有了排名後，在烏龍街顯示。
+
+Mario carries up to 9,999 coins (a fourth digit on the screen), and a battle with Money Money pays up to 99. A copy for Dolphin or a GameCube keeps 999.
+瑪利歐最多可攜帶9,999金幣（螢幕上多一位數），裝備 Money Money 的戰鬥最多得到99金幣。給Dolphin或GameCube用的副本保持999。
+
+When the bag is full, the item you choose to leave behind is eaten instead if it heals Mario or the partner.
+揹包滿時，如果你選擇丟棄的道具能回復瑪利歐或同伴，就改為吃掉它。
+
+A level-up fills every partner's HP, not only the one in battle (HP Plus P counted).
+升級時所有同伴的HP都會回滿，不只是參戰的那位（計入 HP Plus P）。
+
+The Partner hint key or button (H; Controls > Bindings) has the partner say where the story goes next.
+按同伴提示鍵（H；操作 > 按鍵綁定），同伴會告訴你接下來劇情去哪裡。
+
+New mail is a notice in the corner and a chime: Mario walks on. The first mails still play the scene, as they teach the Mailbox SP.
+新郵件以角落通知和提示音告知：瑪利歐繼續走。最初幾封郵件仍會播放劇情，因為它們在教你使用 Mailbox SP。
+
+In shops, how many of the item you hold and your shop points under its name; selling, storing and taking out go straight back to the list; selling from storage too; a storage box at the Howz of Badges; a notice when the Rogueport shop has new stock.
+商店中，道具名下顯示你持有的數量和商店積分；出售、寄放和取出後直接回到列表；也可從寄放處出售；Howz of Badges有寄放箱；惡棍鎮商店進新貨時會通知。
+
+The "!" over Mario shows at every spot the A button acts on, not only the ones the game marks.
+瑪利歐頭上的「!」會在每個能按A鍵互動的地方顯示，不只是遊戲標記的那些。
+
+The file screen shows each file's partner and the date it was saved, a colour per file, and a gold star on a finished story.
+存檔畫面顯示每個存檔的同伴和儲存日期，每個存檔一種顏色，通關的存檔有金色星星。
+
+In the Start menu's items and badges, Left and Right turn the page (past the edge of the items' two columns).
+開始選單的道具和徽章中，左右鍵翻頁（越過道具兩列的邊緣時）。
+
+In Bowser's side-scrolling stages, {Y} on the pause screen plays the stage again from its start (a save state taken as it begins). From the next stage.
+在庫巴的橫版關卡中，暫停畫面按{Y}從頭重玩該關（關卡開始時的即時存檔）。從下一關起生效。
+
+Shorter Glitz Pit and train trips
+縮短鬥技場和列車行程
+
+After your first Glitz Pit match, no guard walks you to the ring: straight there. Every Excess Express trip after chapter 6 goes straight to the other station. Not online.
+鬥技場第一場比賽後，不再有守衛帶你去擂台：直接過去。第6章之後的每次豪華高速列車旅程都直達另一站。連線時無效。
+
+The Trouble you took, Merluvlee's predictions and the open Troubles.
+你接下的委託、Merluvlee的預言和未完成的委託。
+
+What each key and button does now.
+現在每個按鍵和按鈕的作用。
+
+Every dish, and a hint for the ones not cooked yet.
+所有料理，以及未做過料理的提示。
+
+Glitz Pit roster
+鬥技場選手名單
+
+Every fighter and rank, as the lobby's board shows them.
+大廳告示板上顯示的所有選手和排名。
+
+Where a Star Piece or a Shine Sprite is still hidden.
+哪裡還藏著 Star Pieces 或 Shine Sprites。
+
+%d coins
+%d金幣
+
+The last hint you bought.
+你最後買的提示。
+
+Held: %d
+持有：%d
+
+Stored:
+寄放：
+
+Shop points:
+商店積分：
+
+Mail: new stock at the Rogueport shop.
+郵件：惡棍鎮商店進新貨了。
+
+Mail arrived: read it from the Start menu's items.
+收到郵件：在開始選單的道具中閱讀。
+
+Shop
+商店
+
+From the bag
+從揹包
+
+From storage
+從寄放處
+
+Sell from your bag\nor from storage?
+從揹包還是從寄放處出售？

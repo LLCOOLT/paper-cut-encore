@@ -1,0 +1,32 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The title menu (port/src/aurora/title_menu_aurora.c, port/settings/features/title_menu.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Title menu
+標題選單
+
+After Press Start, a menu before the files: Play, Modes (party games and battles on a file that is never saved), Online and Settings. Off: straight to the files, as the original.
+按下 Start 後，在選擇存檔之前顯示一個選單：開始遊戲、模式（在永不儲存的存檔上進行的派對遊戲和對戰）、連線和設定。關：與原版一樣直接進入存檔。
+
+Your save files: go on with one, or start a new adventure.
+你的存檔：繼續遊玩，或開始新的冒險。
+
+Party games and battles, on a file of their own that is never saved.
+派對遊戲和對戰，使用獨立的存檔，永不儲存。
+
+Paper Cut's settings, in the game's own book.
+Paper Cut 的設定，在遊戲自己的書本裡。
+
+This one works on the file in play: load a file, then find it in the Start menu.
+此項作用於正在遊玩的存檔：請讀取存檔，然後在開始選單中找到它。
+
+Modes use a ready-made Mario. Your saves aren't touched.
+模式使用現成的瑪利歐，不會改動你的存檔。
+
+Press {A} again: a ready-made Mario, your saves untouched.
+再按一次{A}確認：使用現成的瑪利歐，不會改動存檔。
+
+Tap again: a ready-made Mario, your saves untouched.
+再次輕觸確認：使用現成的瑪利歐，不會改動存檔。
+
+Click again: a ready-made Mario, your saves untouched.
+再次點擊確認：使用現成的瑪利歐，不會改動存檔。

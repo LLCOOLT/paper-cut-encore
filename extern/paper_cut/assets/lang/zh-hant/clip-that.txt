@@ -1,0 +1,46 @@
+# Clip that in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Clip that
+即時剪輯
+
+Keeps the last 30 seconds of play: K, Back + the left stick, or the Start menu's Clip that key saves them as a video in the Videos folder.
+保留最近 30 秒的遊戲過程：按 K、Back + 左搖桿，或開始選單的「即時剪輯」鍵，即可將其儲存為影片到影片資料夾。
+
+Saves the moments before this menu opened as a video in the Videos folder. The menu closes while it is made.
+將開啟此選單之前的片段儲存為影片，存入影片資料夾。製作期間選單會關閉。
+
+Start menu > Settings: the Clip that key (touch: a tap on it), with Clip that on
+開始選單 > 設定：「即時剪輯」鍵（觸控螢幕：點按它），需開啟即時剪輯
+
+Save the last half minute of play as a video on one key: Settings, Tools, Clip that.
+一鍵將最近半分鐘的遊戲儲存為影片：設定，工具，即時剪輯。
+
+The last 30 seconds of play saved as a video on one press.
+按一下，即可把最近 30 秒的遊戲儲存為影片。
+
+The clip couldn't be saved: this device has no video encoder Paper Cut can use.
+無法儲存剪輯：此裝置沒有 Paper Cut 可用的影片編碼器。
+
+Clip saved (%d s): %s
+剪輯已儲存（%d 秒）：%s
+
+The clip couldn't be saved: the encoder stopped.
+無法儲存剪輯：編碼器已停止。
+
+Clip that is off: Settings, Tools, Editors.
+即時剪輯已關閉：設定，工具，編輯器。
+
+Clip that is off: this device is short of memory.
+即時剪輯已關閉：此裝置記憶體不足。
+
+Not while a replay is saved as a video.
+重播正儲存為影片時不可用。
+
+A clip is being saved: a moment.
+正在儲存剪輯：請稍候。
+
+Nothing to clip yet: play a moment first.
+還沒有可剪輯的內容：請先玩一會兒。
+
+Saving the clip...
+正在儲存剪輯...

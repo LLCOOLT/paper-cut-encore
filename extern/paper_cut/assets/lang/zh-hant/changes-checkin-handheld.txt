@@ -1,0 +1,82 @@
+# Changed settings, Try changes, Check-in and Handheld setup (changed_settings.cpp, try_changes.cpp, checkin.cpp, handheld_pc.cpp, ask_card_aurora.c's cards, discover_pc.c's Things to try), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Changed settings
+已更改的設定
+
+Settings you've changed from their defaults, each with a Reset. A dot marks them on their pages.
+你改過預設值的設定，每項都有重置。設定頁上會用圓點標出。
+
+Not at its default: {A} puts it back.
+不是預設值：{A} 恢復預設。
+
+Back to its default.
+已恢復預設值。
+
+Nothing changed
+沒有更改
+
+Every setting is at its default.
+所有設定都是預設值。
+
+Show them
+顯示
+
+Changed
+已更改
+
+A dot marks each setting you've changed: Settings, General, Changed settings puts them back.
+圓點標出你改過的每項設定：設定 > 常規 > 已更改的設定 可以恢復。
+
+Try changes
+試用更改
+
+After you change how the game looks or sounds, a few seconds of play, then Keep or Undo.
+更改畫面或聲音後，先玩幾秒，再選保留或撤銷。
+
+Keep the change to %s?
+保留對 %s 的更改？
+
+Keep these %d changes?
+保留這 %d 項更改？
+
+Check-in
+問候
+
+After your first hour, one question: too hard, too slow or just right. Each answer turns on a fitting help, with Undo.
+玩滿第一個小時後，問一個問題：太難、太慢還是剛好。每個回答都會開啟合適的幫助，可以撤銷。
+
+How's it going?
+玩得怎麼樣？
+
+Too hard
+太難了
+
+Too slow
+太慢了
+
+Just right
+剛剛好
+
+You've played about an hour. How's it going?
+你已經玩了大約一小時。玩得怎麼樣？
+
+Those are on already. Settings, Helpers and Accessibility have more.
+這些已經開啟了。設定的輔助和輔助功能裡還有更多。
+
+Changed: %s.
+已更改：%s。
+
+Handheld setup
+掌機設定
+
+This handheld's own settings, as on its first start: full screen in its screen's shape, larger text, its buttons, Battery saver on battery.
+這台掌機自己的設定，和首次啟動時一樣：按螢幕比例全螢幕、更大的文字、它的按鍵、使用電池時省電。
+
+Use its settings
+使用它的設定
+
+Done: this handheld's settings are on.
+完成：這台掌機的設定已開啟。
+
+Your settings
+你的設定

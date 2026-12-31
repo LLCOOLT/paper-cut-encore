@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# skip-auto-060: see tools/port/gen_lang.py
+
+Hold Start
+按住 Start
+
+Hold Start: during a scene, hold {START} until the ring fills to jump to its end. Automatic: skips every scene that can be skipped, as soon as it starts. Whatever a scene gives or changes still happens; it stops at choices and battles, and {B} stops it. Not online.
+按住 Start：劇情中按住{START}直到圓環填滿，即可跳到結尾。自動：每段可跳過的劇情一開始就自動跳過。劇情給予或改變的內容照常發生；遇到選項和戰鬥會停下，按{B}可停止。不可線上使用。

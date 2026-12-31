@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper echoes (port/settings/features/echoes.cpp, port/settings/settings_layout.cpp's kLabs), in Deutsch: an English line, then its translation, then a blank line.
+
+Paper echoes
+紙片迴響
+
+Faint paper silhouettes of other players passing through the room you're in; once on: Multiplayer > Notes and echoes.
+其他玩家穿過你所在房間時的淡淡紙片剪影；開啟後：多人遊戲 > 留言與迴響。
+
+Faint paper silhouettes of other players passing through the room you're in. Now and then a few seconds of your own walk are shared the same way, with no name. Off, nothing is fetched or sent.
+其他玩家穿過你所在房間時的淡淡紙片剪影。你自己行走的幾秒鐘偶爾也會以同樣方式分享，不帶名字。關閉時不會獲取或傳送任何內容。

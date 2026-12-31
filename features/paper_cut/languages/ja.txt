@@ -258,8 +258,8 @@ A file...
 Missing folder
 フォルダーがありません
 
-None yet. Add the folder that you extracted from your own copy of the game.
-まだありません。自分のゲームから取り出したフォルダーを追加してください。
+None yet. Add the folder that you extracted from your own copy of the game, its RomFS image (romfs.bin) or its .nup file.
+まだありません。自分のゲームから取り出したフォルダー、そのRomFSイメージ（romfs.bin）、または.nupファイルを追加してください。
 
 Add the folder of your copy of the game to play.
 遊ぶには、自分のゲームのフォルダーを追加してください。
@@ -411,12 +411,6 @@ The file can't be read, or it is too large.
 The game's files can't be read any more:
 ゲームのファイルが読めなくなりました：
 
-The graphics card stopped twice in a few minutes.
-数分のあいだにグラフィックカードが2回止まりました。
-
-The graphics card stopped, so Paper Cut has to close. Open it again to go on.
-グラフィックカードが止まったため、Paper Cutを閉じます。もう一度開くと続けられます。
-
 The key fits, but this door isn't meant to open yet. Win more matches first!
 カギは合いますが、このとびらはまだ開かないようです。もっと試合に勝ちましょう！
 
@@ -440,9 +434,6 @@ This picture can't be read.
 
 Using the host's settings
 ホストの設定を使用中
-
-Where you were is kept.
-いた場所は残っています。
 
 You have a bad feeling about this... Something you'll need after this fight isn't with you yet!
 いやな予感がします……。この戦いのあとに必要なものを、まだ持っていません！
@@ -503,9 +494,6 @@ Paper Cut独自の世界
 
 Slots of the game "Paper Cut" play here: achievements and Paper Cut's own places. The game's own places need the open world, which this game hasn't got.
 ゲーム「Paper Cut」のスロットがここで遊べます: 実績とPaper Cut独自の場所。ゲーム本来の場所にはオープンワールドが必要で、このゲームにはありません。
-
-%s: no room for %d. Remove some of yours, and they join at the next start.
-%s: %d個は入りません。自分の物を削除すると、次の起動で加わります。
 
 What's new in Paper Cut Encore %s
 Paper Cut Encore %sの新着情報
@@ -957,8 +945,8 @@ Looking for your game's files.
 Reading your own files, on this device only.
 自分のファイルをこのデバイス内で読み込み中です。
 
-Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.
-Paper Cut Encoreは、ペーパーマリオRPGをエミュレーターなしでネイティブに動かします。自分のNintendo Switch版(1.0.0か1.0.1)から取り出したフォルダが必要です。
+Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it, its RomFS image or its .nup file.
+Paper Cut Encoreは、ペーパーマリオRPGをエミュレーターなしでネイティブに動かします。自分のNintendo Switch版(1.0.0か1.0.1)から取り出したフォルダ、そのRomFSイメージ、または.nupファイルが必要です。
 
 Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.
 リメイク版にPaper Cutの設定、モード、おまけを追加。何も変えなければ、ゲームはいつものままです。
@@ -2013,21 +2001,6 @@ The game's (900 lines)
 6K (3240 lines)
 6K (3240ライン)
 
-Side bar counters
-サイドバーのカウンター
-
-Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, Tattles and recipes too.
-画面の横に帯があると、見つけたほしのかけらとシャインを数えます。「ゲーム全体」はバッジ、ものしり、レシピも数えます。
-
-Tracker counts
-トラッカーの対象
-
-What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.
-ほしのかけらとシャインのトラッカーが数える対象。「ゲーム全体」はバッジとものしりも数えます。
-
-Whole game
-ゲーム全体
-
 Pictures a second
 毎秒のコマ数
 
@@ -2067,17 +2040,14 @@ Too late
 Mario can't go there now.
 今はそこへ行けません。
 
-Not yet: a match is booked. Go with the guard.
-まだです: 試合の予約があります。ガードと一緒に行こう。
-
 The game's (16:9)
 ゲームのまま(16:9)
 
 Paper Cut Encore could not start
 Paper Cut Encoreを起動できませんでした
 
-That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your own copy into a folder first, and choose that folder.
-これはゲームのパッケージです。Paper Cut Encoreはパッケージを開けません。先に自分のゲームのファイル（RomFS）をフォルダーに展開して、そのフォルダーを選んでください。
+That is a game package, and those are encrypted. Paper Cut Encore opens none and asks for no keys. It needs the game's files from your own copy: extracted into a folder, as one plain RomFS image (romfs.bin) or in a .nup file.
+これはゲームのパッケージで、暗号化されています。Paper Cut Encoreはパッケージを開かず、キーも求めません。自分のゲームのファイルを、フォルダーに展開したもの、1つのそのままのRomFSイメージ（romfs.bin）、または.nupファイルで用意してください。
 
 The game isn't in that folder. Choose the folder you extracted from your own copy of the game: sound, ui, character and map are right inside it.
 そのフォルダーにゲームがありません。自分のゲームから展開したフォルダーを選んでください。sound、ui、character、mapがその直下にあるフォルダーです。
@@ -2087,3 +2057,102 @@ This version of the game isn't supported. Paper Cut Encore needs version 1.0.0 o
 
 This device's graphics chip can't draw all of the game: characters and objects will be missing.
 この端末のグラフィックチップではゲームのすべてを描画できません。キャラクターや物が表示されません。
+
+Erase
+消す
+
+Some of what you changed counts from the next start: close the app and open it again.
+変更の一部は次の起動から有効になります。アプリを閉じて、もう一度開いてください。
+
+You chose another copy of the game. Close the app and open it again to play that one. Until then the one from before goes on.
+別のゲームデータを選びました。それで遊ぶには、アプリを閉じてもう一度開いてください。それまでは前のデータのままです。
+
+Press <icon PAD_Z_ON 0.6 1 2 6>\nwhen the gauge is high!
+ゲージが高いときに\n<icon PAD_Z_ON 0.6 1 2 6>を押そう！
+
+The game's RomFS image (romfs.bin) or .nup file, a Paper Mario 64 ROM, or a file of another of your games
+ゲームのRomFSイメージ（romfs.bin）か.nupファイル、マリオストーリーのROM、またはほかの自分のゲームのファイル
+
+That file isn't the game. Choose the folder you extracted from your own copy of the game, its plain RomFS image (romfs.bin) or its .nup file.
+そのファイルはゲームではありません。自分のゲームから取り出したフォルダー、そのままのRomFSイメージ（romfs.bin）、または.nupファイルを選んでください。
+
+That file is damaged, or wasn't copied to its end. Make it again from your own copy of the game.
+このファイルは壊れているか、最後までコピーされていません。自分のゲームからもう一度作ってください。
+
+That file can't be read. Close other programs that use it, or copy it here again.
+そのファイルは読み込めません。使っているほかのプログラムを閉じるか、もう一度ここにコピーしてください。
+
+Android doesn't let Paper Cut Encore read that file where it is. Choose the folder that it lies in instead, and allow the access to files.
+Androidの制限で、Paper Cut Encoreはその場所のファイルを読めません。代わりにファイルの入っているフォルダーを選び、ファイルへのアクセスを許可してください。
+
+Put that file into this app's own folder first (Files, On My iPhone, PC Encore). It is found there by itself.
+先にそのファイルをこのアプリのフォルダー（ファイル、このiPhone内、PC Encore）に入れてください。そこにあれば自動で見つかります。
+
+That is only the update. The folder of the game itself is needed as well.
+これは更新データだけです。ゲーム本体のフォルダーも必要です。
+
+Some of the game's files are missing in that folder. Extract the whole game again, together with its update.
+そのフォルダーにはゲームのファイルが足りません。更新データと一緒に、ゲーム全体をもう一度展開してください。
+
+The folder with your game isn't there any more. Choose it again.
+ゲームのフォルダーが見つかりません。もう一度選んでください。
+
+The game and its update are read together, as version 1.0.1.
+ゲームと更新データを合わせて、バージョン1.0.1として読み込みます。
+
+This is version 1.0.0, and it plays as it is. If you have extracted the update as well, add its folder the same way.
+これはバージョン1.0.0で、このまま遊べます。更新データも展開してあれば、同じようにそのフォルダーを追加してください。
+
+This is version 1.0.0, and it plays as it is. The update lies beside it. To play version 1.0.1, add that folder as well: %s
+これはバージョン1.0.0で、このまま遊べます。更新データがとなりにあります。バージョン1.0.1で遊ぶには、そのフォルダーも追加してください: %s
+
+The update is added to your game, which is version 1.0.1 now.
+更新データをゲームに追加しました。これでバージョン1.0.1になりました。
+
+Your game has this update already.
+このゲームにはこの更新データがもう入っています。
+
+That is only the update. It is remembered: now add the folder of the game itself.
+これは更新データだけです。覚えておくので、次にゲーム本体のフォルダーを追加してください。
+
+Paper Cut Encore needs a graphics card with Vulkan 1.3.
+Paper Cut Encoreには、Vulkan 1.3に対応したグラフィックカードが必要です。
+
+No graphics card with Vulkan was found.
+Vulkanに対応したグラフィックカードが見つかりません。
+
+Found: %s, without Vulkan.
+見つかったカード: %s（Vulkanなし）。
+
+Found: %s, with Vulkan %s.
+見つかったカード: %s（Vulkan %s）。
+
+Its driver lacks: %s.
+ドライバーに足りないもの: %s。
+
+On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it.
+スマートフォンやタブレットでは、新しいドライバーはシステムの更新でしか入りません。古い機種の多くには提供されません。
+
+This card is too old: no driver for it has Vulkan 1.3. The game needs a newer card or another computer.
+このカードは古すぎます。Vulkan 1.3に対応したドライバーがありません。新しいカードか別のパソコンが必要です。
+
+The card is new enough, but its driver is too old or isn't installed. Get the newest driver from the maker of the card, then try again.
+カードは対応していますが、ドライバーが古いか、入っていません。カードのメーカーから最新のドライバーを入れて、もう一度試してください。
+
+Update the driver of your graphics card and try again. If this message comes back, the card is too old.
+グラフィックカードのドライバーを更新して、もう一度試してください。またこのメッセージが出る場合は、カードが古すぎます。
+
+Paper Cut Encore's settings: the gear in the Start menu, or {SETTINGS}.
+Paper Cut Encoreの設定：スタートメニューの歯車、または{SETTINGS}。
+
+Paper Cut Encore's settings: the gear in the Start menu, or the three-bar button.
+Paper Cut Encoreの設定：スタートメニューの歯車、または三本線ボタン。
+
+Menus in Traditional Chinese, and fan translations of the game under Text language.
+メニューの繁体字中国語と、ファンによる翻訳の選択に対応しました。
+
+The game and its update can stay in two folders, and a RomFS image or a .nup works too.
+本編と更新データは別々のフォルダーのままで使えます。RomFSイメージや.nupも使えます。
+
+The game no longer closes in rooms where no partner is with Mario.
+仲間がマリオと一緒にいない部屋でゲームが終了しなくなりました。

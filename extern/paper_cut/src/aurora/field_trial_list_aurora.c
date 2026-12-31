@@ -71,16 +71,18 @@ static void filePath(char* out, size_t size) {
     snprintf(out, size, "%s/field_trials.txt", portSettingsUserPath());
 }
 
+/* (again: it couldn't be read before, and what was won meanwhile stands beside it: the better of each) */
 void portTrialRecords(void) {
     char p[1024], line[256];
     FILE* f;
+    int again;
     if (sRead) {
         return;
     }
     sRead = 1;
-    memset(gPortTrialBests, 0, sizeof(gPortTrialBests));
     filePath(p, sizeof(p));
-    f = portFopen(p, "r");
+    again = portKeptHeld(p);
+    f = portKeptOpen(p, "r", &sRead);
     if (f == NULL) {
         return;
     }
@@ -92,12 +94,15 @@ void portTrialRecords(void) {
             continue;
         }
         for (i = 0; i < TRIALS; i++) {
-            if (strcmp(key, gPortTrials[i].key) == 0) {
+            if (strcmp(key, gPortTrials[i].key) == 0 && (gPortTrialBests[i] == 0 || (frames != 0 && frames < gPortTrialBests[i]))) {
                 gPortTrialBests[i] = frames;
             }
         }
     }
     fclose(f);
+    if (again) {
+        portTrialWriteRecords();
+    }
 }
 
 void portTrialWriteRecords(void) {

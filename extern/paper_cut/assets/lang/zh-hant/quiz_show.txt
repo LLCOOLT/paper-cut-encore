@@ -1,0 +1,239 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Thwomp's Quiz Show (port/src/aurora/quiz_show_aurora.c, port/settings/features/quiz.cpp)
+
+Whose silhouette is this?
+這是誰的剪影？
+
+Which one is %s?
+哪個是%s？
+
+Which item is described here?
+這裡描述的是哪個道具？
+
+Whose Tattle is this?
+這是誰的 Tattle？
+
+Where does the Tattle Log say %s is found?
+Tattle Log 說%s在哪裡出現？
+
+Where does this tune play?
+這首曲子在哪裡播放？
+
+Put the Crystal Stars in the order Mario finds them.
+按瑪利歐找到的順序排列 Crystal Stars。
+
+Put these partners in the order they join Mario.
+按加入瑪利歐的順序排列這些同伴。
+
+True or false: %s restores more HP than %s.
+對還是錯：%s回復的HP比%s多。
+
+True or false: %s has more HP than %s.
+對還是錯：%s的HP比%s多。
+
+True or false: %s costs more BP than %s.
+對還是錯：%s需要的BP比%s多。
+
+How much HP does %s have?
+%s有多少HP？
+
+True
+對
+
+False
+錯
+
+P%d
+P%d
+
+locked
+已鎖定
+
+Lock it in
+鎖定答案
+
+The answer: %d
+答案：%d
+
+Quick (8 questions)
+快速（8題）
+
+Full (13 questions)
+完整（13題）
+
+Length
+長度
+
+Spoiler-safe
+防劇透
+
+Start Thwomp's Trial
+開始 Thwomp 的試煉
+
+Start the show!
+節目開始！
+
+The host starts it
+由房主開始
+
+{A}: join (each controller)   Up/Down, Left/Right: pick   {B}: leave
+{A}：加入（每個控制器）   上/下、左/右：選擇   {B}：離開
+
+{A}: join   {B} or {Z}: leave
+{A}：加入   {B}或{Z}：離開
+
+Thwomp's Quiz Show
+Thwomp 問答秀
+
+Thwomp's Trial: %d right, %d of 3 strikes
+Thwomp 的試煉：答對%d題，失誤%d / 3次
+
+Round 1: Warm-up
+第1輪：熱身
+
+Round 2: Pictures and tunes
+第2輪：圖片與曲子
+
+Round 3: Closest number
+第3輪：最接近的數字
+
+The final: Thwomp Stomp
+決賽：Thwomp 重壓
+
+Thwomp: %s
+Thwomp：%s
+
+Everyone answers at once: 100 points a right answer, up to 50 more for speed, more for a streak.
+所有人同時作答：答對100分，速度快最多再加50分，連續答對還有更多。
+
+Pictures, music and Tattles. The same points.
+圖片、音樂和 Tattle。得分相同。
+
+Dial in a number: spot on is 200 points, the nearest 150, then 100 and 50.
+調出一個數字：完全正確200分，最接近的150分，然後是100分和50分。
+
+The first right answer takes 300 points. A wrong one costs 100 and you're out of that question.
+第一個答對的得300分。答錯扣100分，並失去該題的作答資格。
+
+Five right before three wrong opens the gate. Then keep going for a record!
+在答錯三題前答對五題即可開啟大門。然後繼續挑戰紀錄吧！
+
+Thwomp's Trial
+Thwomp 的試煉
+
+The gate opened!
+大門開啟了！
+
+The gate stayed shut.
+大門緊閉。
+
+Right answers
+答對數
+
+Longest streak
+最長連續
+
+Points
+得分
+
+%d points
+%d分
+
+Fastest finger: player %d (%d.%d s)
+最快搶答：玩家%d（%d.%d秒）
+
+Longest streak: player %d (%d in a row)
+最長連續：玩家%d（連續%d題）
+
+Closest guess: player %d (off by %d)
+最接近：玩家%d（相差%d）
+
+Back to the show
+回到節目
+
+Thwomp's Quiz Show for one to four players, once the menu closes.
+一到四名玩家的 Thwomp 問答秀，關閉選單後開始。
+
+Thwomp's Quiz Show: the game's own quiz host asks about the game itself, from its own items, badges, enemies, Tattles, places, music, Crystal Stars and partners. Two to four players play rounds (pictures and tunes, closest number, a final where the first right answer wins); one player alone takes Thwomp's Trial: five right before three wrong. Answer with {A}, {B}, {X} or {Y}, or a click or a tap.
+Thwomp 問答秀：遊戲自己的問答主持人，以遊戲中的道具、徽章、敵人、Tattle、地點、音樂、Crystal Stars 和同伴出題。兩到四名玩家進行多輪比賽（圖片與曲子、最接近的數字、最先答對者獲勝的決賽）；單人則挑戰 Thwomp 的試煉：在答錯三題前答對五題。用{A}、{B}、{X}或{Y}作答，或點擊、輕觸。
+
+The quiz party as a quiz show hosted by the Thwomp: rounds of picture, music, Tattle and number questions, a final, and Thwomp's Trial alone; in Modes > Party.
+由 Thwomp 主持的問答秀版問答派對：圖片、音樂、Tattle 和數字題的多輪比賽、決賽，以及單人的 Thwomp 的試煉；位於模式 > 同伴。
+
+Welcome to THWOMP'S QUIZ SHOW! Answer right, or get STOMPED!
+歡迎來到 Thwomp 問答秀！答對，否則就被踩扁！
+
+Alone? Then it's my trial: five right before three wrong!
+一個人？那就接受我的試煉：答錯三題前答對五題！
+
+Round one: a warm-up. Don't embarrass yourselves!
+第一輪：熱身。別丟人現眼！
+
+Round two: pictures and tunes. Eyes AND ears open!
+第二輪：圖片與曲子。眼睛和耳朵都要開啟！
+
+Round three: closest number wins. Guess, but guess WELL!
+第三輪：最接近的數字獲勝。猜吧，但要猜得準！
+
+The final! The first right answer takes it. A wrong one costs you!
+決賽！第一個答對的贏。答錯可要付出代價！
+
+Player %d, you're last... Take the Underdog Star. Don't waste it!
+玩家%d，你墊底了……拿去這顆逆轉之星。別浪費了！
+
+Think fast!
+快想！
+
+Well? WELL?
+怎麼樣？怎麼樣？！
+
+Hmph. An easy one.
+哼。簡單的一題。
+
+Let's see you get THIS one!
+看你答不答得出這題！
+
+Listen closely...
+仔細聽……
+
+CORRECT! ...Hmph. Lucky.
+正確！……哼。運氣好。
+
+RIGHT! I'm almost impressed!
+答對了！我都快佩服了！
+
+Correct! The crowd goes wild! ...I'm the crowd.
+正確！觀眾沸騰了！……觀眾就是我。
+
+WRONG! STOMP!
+錯！踩扁！
+
+Nope! Not even close!
+不對！差得遠呢！
+
+WRONG! Do you even play this game?
+錯！你到底玩沒玩過這遊戲？
+
+Nobody? NOBODY?! Unbelievable!
+沒人？沒人答得出？！難以置信！
+
+FIVE RIGHT! My gate opens... but can you keep going?
+答對五題！我的大門開啟了……但你還能繼續嗎？
+
+Strike %d! Three and you're OUT!
+第%d次失誤！三次就出局！
+
+Three strikes! OUT! Come back when you've studied!
+三次失誤！出局！好好複習再來吧！
+
+Player %d wins! Take your applause and GO!
+玩家%d獲勝！帶著掌聲走吧！
+
+A draw?! I demand a rematch!
+平局？！我要求重賽！
+
+EXACTLY right! Who told you?!
+完全正確！誰告訴你的？！
+
+Not bad... for a solo act.
+還不錯……以單人表演來說。

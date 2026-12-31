@@ -258,8 +258,8 @@ A file...
 Missing folder
 文件夹不存在
 
-None yet. Add the folder that you extracted from your own copy of the game.
-还没有。请添加从你自己的游戏中提取的文件夹。
+None yet. Add the folder that you extracted from your own copy of the game, its RomFS image (romfs.bin) or its .nup file.
+还没有。请添加从你自己的游戏中提取的文件夹、它的 RomFS 镜像（romfs.bin）或它的 .nup 文件。
 
 Add the folder of your copy of the game to play.
 添加你的游戏文件夹即可开始游玩。
@@ -411,12 +411,6 @@ The file can't be read, or it is too large.
 The game's files can't be read any more:
 无法再读取游戏文件：
 
-The graphics card stopped twice in a few minutes.
-显卡在几分钟内停止了两次。
-
-The graphics card stopped, so Paper Cut has to close. Open it again to go on.
-显卡已停止，Paper Cut必须关闭。重新打开即可继续。
-
 The key fits, but this door isn't meant to open yet. Win more matches first!
 钥匙合适，但这扇门现在还不该打开。先多赢几场比赛吧！
 
@@ -440,9 +434,6 @@ This picture can't be read.
 
 Using the host's settings
 正在使用房主的设置
-
-Where you were is kept.
-你所在的位置已保留。
 
 You have a bad feeling about this... Something you'll need after this fight isn't with you yet!
 你有种不祥的预感……这场战斗之后需要的东西，你还没有带上！
@@ -509,9 +500,6 @@ Paper Cut 自有世界
 
 Slots of the game "Paper Cut" play here: achievements and Paper Cut's own places. The game's own places need the open world, which this game hasn't got.
 游戏 "Paper Cut" 的栏位在此游玩：成就和 Paper Cut 自有地点。游戏原有地点需要开放世界，本作没有。
-
-%s: no room for %d. Remove some of yours, and they join at the next start.
-%s：放不下%d个。删掉一些你自己的，下次启动时加入。
 
 What's new in Paper Cut Encore %s
 Paper Cut Encore %s 的新内容
@@ -963,8 +951,8 @@ Looking for your game's files.
 Reading your own files, on this device only.
 读取你自己的文件，仅在本机。
 
-Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.
-Paper Cut Encore 以原生程序运行 Paper Mario: The Thousand-Year Door，无需模拟器。你需要自己的 Nintendo Switch 版（1.0.0 或 1.0.1）解包出的文件夹。
+Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it, its RomFS image or its .nup file.
+Paper Cut Encore 以原生程序运行 Paper Mario: The Thousand-Year Door，无需模拟器。你需要自己的 Nintendo Switch 版（1.0.0 或 1.0.1）解包出的文件夹、它的 RomFS 镜像或它的 .nup 文件。
 
 Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.
 在重制版中加入 Paper Cut 的设置、模式和附加内容。只要不改动，游戏就和原来一样。
@@ -2025,21 +2013,6 @@ The game's (900 lines)
 6K (3240 lines)
 6K（3240线）
 
-Side bar counters
-侧边栏计数
-
-Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, Tattles and recipes too.
-画面两侧有边栏时，显示已找到的星星碎片和太阳之力。整个游戏还包括徽章、百科知识和食谱。
-
-Tracker counts
-追踪器计数
-
-What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.
-星星碎片和太阳之力追踪器统计什么。整个游戏还包括徽章和百科知识。
-
-Whole game
-整个游戏
-
 Pictures a second
 每秒画面数
 
@@ -2079,17 +2052,14 @@ Too late
 Mario can't go there now.
 马力欧现在去不了那里。
 
-Not yet: a match is booked. Go with the guard.
-还不行：已约好比赛。跟警卫走吧。
-
 The game's (16:9)
 游戏原版（16:9）
 
 Paper Cut Encore could not start
 Paper Cut Encore 无法启动
 
-That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your own copy into a folder first, and choose that folder.
-这是游戏的安装包。Paper Cut Encore无法打开安装包：请先从你自己的游戏中将文件（RomFS）提取到文件夹，再选择该文件夹。
+That is a game package, and those are encrypted. Paper Cut Encore opens none and asks for no keys. It needs the game's files from your own copy: extracted into a folder, as one plain RomFS image (romfs.bin) or in a .nup file.
+这是游戏的安装包，而安装包是加密的。Paper Cut Encore 不会打开安装包，也不会索要密钥。它需要你自己的游戏中的文件：提取到文件夹、作为一个未加密的 RomFS 镜像（romfs.bin），或放在 .nup 文件中。
 
 The game isn't in that folder. Choose the folder you extracted from your own copy of the game: sound, ui, character and map are right inside it.
 该文件夹中没有游戏。请选择从你自己的游戏中提取的文件夹：sound、ui、character和map应直接位于其中。
@@ -2099,3 +2069,102 @@ This version of the game isn't supported. Paper Cut Encore needs version 1.0.0 o
 
 This device's graphics chip can't draw all of the game: characters and objects will be missing.
 此设备的图形芯片无法绘制整个游戏：角色和物体将不会显示。
+
+Erase
+删除
+
+Some of what you changed counts from the next start: close the app and open it again.
+部分更改从下次启动起生效：请关闭应用后重新打开。
+
+You chose another copy of the game. Close the app and open it again to play that one. Until then the one from before goes on.
+你选择了另一份游戏。要玩它，请关闭应用后重新打开。在那之前继续使用原来的那份。
+
+Press <icon PAD_Z_ON 0.6 1 2 6>\nwhen the gauge is high!
+量表高时按下\n<icon PAD_Z_ON 0.6 1 2 6>！
+
+The game's RomFS image (romfs.bin) or .nup file, a Paper Mario 64 ROM, or a file of another of your games
+游戏的 RomFS 镜像（romfs.bin）或 .nup 文件、《纸片马力欧 64》的 ROM，或你其他游戏的文件
+
+That file isn't the game. Choose the folder you extracted from your own copy of the game, its plain RomFS image (romfs.bin) or its .nup file.
+这个文件不是游戏。请选择从你自己的游戏中提取的文件夹、未加密的 RomFS 镜像（romfs.bin）或它的 .nup 文件。
+
+That file is damaged, or wasn't copied to its end. Make it again from your own copy of the game.
+这个文件已损坏，或没有复制完整。请用你自己的游戏重新制作。
+
+That file can't be read. Close other programs that use it, or copy it here again.
+无法读取这个文件。请关闭正在使用它的其他程序，或重新复制到这里。
+
+Android doesn't let Paper Cut Encore read that file where it is. Choose the folder that it lies in instead, and allow the access to files.
+Android 不允许 Paper Cut Encore 读取该位置的文件。请改为选择它所在的文件夹，并允许访问文件。
+
+Put that file into this app's own folder first (Files, On My iPhone, PC Encore). It is found there by itself.
+请先把这个文件放进本应用自己的文件夹（文件、我的 iPhone、PC Encore）。放在那里会自动找到。
+
+That is only the update. The folder of the game itself is needed as well.
+这只是更新。还需要游戏本体的文件夹。
+
+Some of the game's files are missing in that folder. Extract the whole game again, together with its update.
+该文件夹中缺少部分游戏文件。请连同更新一起重新提取整个游戏。
+
+The folder with your game isn't there any more. Choose it again.
+你的游戏文件夹已经不在了。请重新选择。
+
+The game and its update are read together, as version 1.0.1.
+游戏和更新会一起读取，作为版本 1.0.1。
+
+This is version 1.0.0, and it plays as it is. If you have extracted the update as well, add its folder the same way.
+这是版本 1.0.0，可以直接游玩。如果你也提取了更新，请用同样的方法添加它的文件夹。
+
+This is version 1.0.0, and it plays as it is. The update lies beside it. To play version 1.0.1, add that folder as well: %s
+这是版本 1.0.0，可以直接游玩。更新就在它旁边。要玩版本 1.0.1，请把这个文件夹也添加进来：%s
+
+The update is added to your game, which is version 1.0.1 now.
+更新已添加到你的游戏，现在是版本 1.0.1。
+
+Your game has this update already.
+你的游戏已经有这个更新了。
+
+That is only the update. It is remembered: now add the folder of the game itself.
+这只是更新。它已被记住：现在请添加游戏本体的文件夹。
+
+Paper Cut Encore needs a graphics card with Vulkan 1.3.
+Paper Cut Encore 需要支持 Vulkan 1.3 的显卡。
+
+No graphics card with Vulkan was found.
+没有找到支持 Vulkan 的显卡。
+
+Found: %s, without Vulkan.
+找到：%s，不支持 Vulkan。
+
+Found: %s, with Vulkan %s.
+找到：%s，Vulkan %s。
+
+Its driver lacks: %s.
+它的驱动程序缺少：%s。
+
+On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it.
+在手机或平板上，只有系统更新才能带来更新的驱动程序，许多旧设备永远不会得到。
+
+This card is too old: no driver for it has Vulkan 1.3. The game needs a newer card or another computer.
+这块显卡太旧了：它的驱动程序都不支持 Vulkan 1.3。游戏需要更新的显卡或另一台电脑。
+
+The card is new enough, but its driver is too old or isn't installed. Get the newest driver from the maker of the card, then try again.
+这块显卡足够新，但驱动程序太旧或没有安装。请从显卡厂商处获取最新的驱动程序，然后再试一次。
+
+Update the driver of your graphics card and try again. If this message comes back, the card is too old.
+请更新显卡的驱动程序，然后再试一次。如果这条消息再次出现，说明显卡太旧了。
+
+Paper Cut Encore's settings: the gear in the Start menu, or {SETTINGS}.
+Paper Cut Encore的设置：开始菜单里的齿轮，或{SETTINGS}。
+
+Paper Cut Encore's settings: the gear in the Start menu, or the three-bar button.
+Paper Cut Encore的设置：开始菜单里的齿轮，或三横线按钮。
+
+Menus in Traditional Chinese, and fan translations of the game under Text language.
+新增繁体中文菜单，并可在“文本语言”中选择玩家制作的游戏翻译。
+
+The game and its update can stay in two folders, and a RomFS image or a .nup works too.
+游戏本体和更新可以分别放在两个文件夹里，也可以使用RomFS映像或.nup文件。
+
+The game no longer closes in rooms where no partner is with Mario.
+在没有伙伴跟随马力欧的房间里，游戏不会再退出。

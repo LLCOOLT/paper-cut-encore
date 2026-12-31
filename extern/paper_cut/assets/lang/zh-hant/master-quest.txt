@@ -1,0 +1,68 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Master Quest (port/settings/features/master_quest.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Master Quest
+大師任務
+
+The story's fights remixed: more enemies, mixed from each area's own, and attacks with the game's own statuses, harder chapter by chapter. Bosses stay as they are. From the next room.
+劇情戰鬥重新混編：敵人更多，從各區域自己的敵人中混合，攻擊附帶遊戲自身的狀態，隨章節逐漸變難。頭目保持原樣。從下一個房間開始。
+
+Master Quest set
+大師任務組合
+
+Master Quest sets
+大師任務組合
+
+The curated set
+精選組合
+
+The curated set remixes the whole story, the prologue to chapter 8, and the Pit of 100 Trials. Make more on the Challenges tab. Online, the host's set is played.
+精選組合重新混編整個劇情（序幕到第8章）以及100層地下城。可在「挑戰」頁製作更多。連線時使用房主的組合。
+
+%s: %d fight lines, %d enemy lines.
+%s：%d 條戰鬥行，%d 條敵人行。
+
+Master Quest sets of your own: which enemies each area's fights have and how they attack, written as text, checked as you type, and shared as codes.
+你自己的大師任務組合：各區域的戰鬥有哪些敵人、如何攻擊，以文字寫成，輸入時即時檢查，可用代碼分享。
+
+Start from the curated set
+從精選組合開始
+
+Start an empty set
+新建空組合
+
+My Master Quest
+我的大師任務
+
+ (in play)
+ （使用中）
+
+Play this set
+玩這個組合
+
+Master Quest is on with this set, from the next room.
+大師任務已用此組合開啟，從下一個房間開始。
+
+That isn't a Master Quest code.
+這不是大師任務代碼。
+
+Added to your sets.
+已新增到你的組合。
+
+Save to your sets
+儲存到你的組合
+
+Saved. Choose it on the Modes tab (Master Quest set).
+已儲存。在「模式」頁（大師任務組合）中選擇。
+
+How a set is written
+組合的寫法
+
+The enemies a set can use
+組合可用的敵人
+
+A line each; # starts a note.\nname <the set's name>\nfight <area> <lead> = <enemy> <enemy> ...: in that area (hei, gon, win...; jon is the Pit), a fight led by <lead> becomes one of its lines (1-5 enemies, only the area's own).\nenemy <area or *> <enemy> <changes>: hp+N, hp*P (percent), atk+N, hit=<status>:<chance>:<turns>[:<strength>] (sleep stop dizzy poison confuse burn freeze tiny attack_down defense_down slow), start=<status>:<turns>[:<strength>] (dodgy huge attack_up defense_up charge invisible fast payback hold_fast hp_regen electric), element=fire|ice|explosion|electric, pierce.
+每行一條；# 開頭為註解。\nname <the set's name>（組合名稱）\nfight <area> <lead> = <enemy> <enemy> ...：在該區域（hei、gon、win……；jon 為 Pit），由 <lead> 帶領的戰鬥變為其中一行（1-5 個敵人，僅限該區域自己的）。\nenemy <area or *> <enemy> <changes>：hp+N、hp*P（百分比）、atk+N、hit=<status>:<chance>:<turns>[:<strength>]（sleep stop dizzy poison confuse burn freeze tiny attack_down defense_down slow），start=<status>:<turns>[:<strength>]（dodgy huge attack_up defense_up charge invisible fast payback hold_fast hp_regen electric），element=fire|ice|explosion|electric，pierce。
+
+variant=PCFOE1:...: an enemy variant's code from the Enemy maker, for that enemy (its stats, colour, size, borrowed move, coins, name and Tattle), with the line's other changes.
+variant=PCFOE1:...：敵人製作器中敵人變體的代碼，用於該敵人（屬性、顏色、大小、借用招式、金幣、名字和 Tattle），並帶上該行的其他更改。

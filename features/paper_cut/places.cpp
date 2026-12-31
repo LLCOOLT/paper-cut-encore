@@ -300,3 +300,38 @@ int portGameWaitPlayed(int sequence) { return sequence > 0; }
 int portGame50Hz(void) { return 0; }
 
 }  // extern "C"
+
+// ---------------------------------------------------------------------------------------------------------------------
+// What the file has collected (port/gameplus.h). Its pictures are this game's own: side_bars/side_bars.cpp.
+// ---------------------------------------------------------------------------------------------------------------------
+
+extern "C" {
+
+int portCollectInField(void) { return pce::features::IsInGame() && !pce::hud::IsInBattle() && pouch::g_PouchData != nullptr ? 1 : 0; }
+
+int portCollected(int scope, int kind, int* found, int* total) {
+    *found = *total = 0;
+    if (!pce::features::IsInGame() || pouch::g_PouchData == nullptr) {
+        return 0;
+    }
+    if (kind == PORT_COLLECT_PIECES || kind == PORT_COLLECT_SPRITES) {
+        const std::string map = pouch::g_PouchData->mapName.c_str();
+        pce::finds::Found counts[2];
+        pce::finds::Count(scope == PORT_COLLECT_ROOM ? map.substr(0, 6) : scope == PORT_COLLECT_AREA ? map.substr(0, 3) : "", &counts[0], &counts[1]);
+        const pce::finds::Found& count = counts[kind == PORT_COLLECT_PIECES ? 0 : 1];
+        *found = count.found;
+        *total = count.all;
+    } else if (scope == PORT_COLLECT_GAME) {
+        const pce::modes::Count count = kind == PORT_COLLECT_BADGES    ? pce::modes::CountBadges()
+                                        : kind == PORT_COLLECT_TATTLES ? pce::modes::CountTattles()
+                                                                       : pce::modes::CountRecipes();
+        *found = count.have;
+        *total = kind == PORT_COLLECT_RECIPES && count.have == 0 ? 0 : count.all;  // (none before the first)
+    }
+    return *total > 0 ? 1 : 0;
+}
+
+int portCollectIcon(int) { return -1; }
+int portCollectBanner(int) { return 0; }
+
+}  // extern "C"

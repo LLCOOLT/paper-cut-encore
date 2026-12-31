@@ -1,0 +1,67 @@
+# Device check (port/settings/features/device_check.cpp). An English line, then its translation, then a blank line.
+
+Device check
+裝置檢測
+
+About a minute while you play: it measures this device in the room you are in (a busy one is best, like Rogueport's plaza), then suggests graphics settings and says why.
+邊玩邊測約一分鐘：在你所在的房間測量這台裝置（熱鬧的地方最好，比如惡棍鎮廣場），然後推薦圖形設定並說明原因。
+
+Check this device
+檢測這台裝置
+
+Start a game first: the check measures the game as it plays.
+請先開始遊戲：檢測會在遊戲執行時測量。
+
+Device check: not online or in a replay.
+裝置檢測：連線或重播中不可用。
+
+{A}: use these. {B}: keep yours.
+{A}：使用這些。{B}：保留你的設定。
+
+{A} or {B}: close.
+{A} 或 {B}：關閉。
+
+Use these
+使用這些
+
+Keep mine
+保留我的
+
+Device check: it starts once you are back in the game.
+裝置檢測：回到遊戲後開始。
+
+Device check %d of %d: play on as usual.
+裝置檢測 %d/%d：照常遊玩即可。
+
+Your settings keep up here: %d frames a second.
+你的設定在這裡執行流暢：每秒 %d 幀。
+
+The costly effects slow this device: %d frames a second with them, %d without. Suggested: off.
+高開銷效果拖慢了這台裝置：開啟時每秒 %d 幀，關閉時 %d 幀。建議：關閉。
+
+Even without the costly effects it is slow; at 480 lines it keeps up: %d frames a second, from %d. Suggested: both.
+即使關閉高開銷效果仍然較慢；480 線時流暢：每秒 %d 幀，原為 %d 幀。建議：兩者都用。
+
+This room is slow here even at the lightest settings: %d frames a second, from %d. Suggested: the lightest.
+即使用最輕的設定，這個房間在這裡仍然較慢：每秒 %d 幀，原為 %d 幀。建議：最輕的設定。
+
+Little graphics memory here: leave the remake look and HD textures off.
+這裡的視訊記憶體較少：請保持重製版外觀和 HD 材質關閉。
+
+Room to spare: HD textures and the remake look fit.
+還有餘量：HD 材質和重製版外觀都可以用。
+
+HD textures fit; the remake look may be too heavy here.
+HD 材質可以用；重製版外觀在這裡可能太重。
+
+The remake look is too heavy here; HD textures fit.
+重製版外觀在這裡太重；HD 材質可以用。
+
+The check starts once the menu is closed. Play on as usual.
+選單關閉後開始檢測。照常遊玩即可。
+
+A check of about a minute picks graphics settings for this device and says why.
+約一分鐘的檢測會為這台裝置選擇圖形設定並說明原因。
+
+Let the game suggest graphics settings for this device: Settings, Graphics, Quality, Device check.
+讓遊戲為這台裝置推薦圖形設定：設定，圖形，畫質，裝置檢測。

@@ -39,6 +39,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <iterator>
 
 extern "C" void portSettingsShowTab(const char* tab);     // settings_ui.cpp
 extern "C" void portSettingsShowSearch(const char* label); // (the same: one setting found)
@@ -72,6 +73,13 @@ int versionNumber(const char* v) {
   return n[0] * 10000 + n[1] * 100 + n[2];
 }
 
+// this build's version, whose news the card is ($TTYD_NEWS_BUILD, tests: as if this build were that version: a test's
+// build has none, and a row that waited for the real one would be right for one release only)
+const char* newsBuild() {
+  static const char* sAs = SDL_getenv("TTYD_NEWS_BUILD");
+  return sAs != nullptr ? sAs : portWhatsNewBuild;
+}
+
 int* newsSeen() {
   static int* sSeen = portSettingsDeclare("launcher_news_seen", 0, 0, 999999);
   return sSeen;
@@ -94,6 +102,7 @@ void beginOverlay(const char* id, float scale, ImVec2 a, ImVec2 b, float maxW, f
   if (sFocus) {
     ImGui::SetNextWindowFocus();
   }
+  launcherPointOver(); // (its first line scrolled out of sight, a phone: the glove pointed at the disc behind the card)
   ImGui::Begin(id, nullptr,
                ImGuiWindowFlags_NoDecoration | ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoSavedSettings |
                    ImGuiWindowFlags_NoBackground | ImGuiWindowFlags_NoScrollbar);
@@ -124,7 +133,7 @@ bool backPressed() {
 void closeOverlay() {
   if (sUp == Overlay::News) {
     // seen: this build's version (and the game's own window for it: the same news once)
-    const int current = versionNumber(portWhatsNewBuild);
+    const int current = versionNumber(newsBuild());
     if (current != 0) {
       *newsSeen() = current;
       if (int* game = portSettingsDeclare("whats_new_seen", 0, 0, 999999); game != nullptr && *game < current) {
@@ -147,7 +156,8 @@ using NewsLine = LauncherNewsLine; // (the lines are the game's: launcherNews)
 
 // one line: a gold sparkle, the text wrapped, its button at the right (under the text where it's narrow);
 // true when its button was pressed
-bool newsLine(const NewsLine& n, float scale, bool first) {
+bool newsLine(const NewsLine& n, float scale, int at) {
+  const bool first = at == 0;
   ImDrawList* dl = ImGui::GetWindowDrawList();
   const bool hasButton = n.button != nullptr; // (a line without a page of its own)
   const char* label = hasButton ? portTrLabel(n.button) : "";
@@ -173,7 +183,17 @@ bool newsLine(const NewsLine& n, float scale, bool first) {
                                   : ImVec2(start.x + avail - bw, start.y));
   const bool pressed = launcherButton(label, ImVec2(0, 0), scale);
   if (const char* id = std::strstr(n.button, "##"); id != nullptr) {
-    portLauncherTestItemHere(id + 2); // (tests: click:news_daynight, tap:news_packs...)
+    portLauncherTestItemHere(id + 2); // (tests: click:news_night, tap:news_screen...)
+  }
+  if (SDL_getenv("TTYD_LAUNCHER_INPUT") != nullptr) { // (and by its place, whatever a release's lines are)
+    char place[24];
+    std::snprintf(place, sizeof(place), "news_line_%d", at + 1);
+    portLauncherTestItemHere(place);
+    int count = 0;
+    launcherNews(&count);
+    if (at == count - 1) {
+      portLauncherTestItemHere("news_line_last");
+    }
   }
   if (portTextFitOn()) {
     // (tests, $TTYD_TEXT_FIT: the line's longest word against its column, as wrapped; a word wider than the
@@ -212,7 +232,7 @@ int drawNews(float scale, ImVec2 a, ImVec2 b) {
   int count = 0;
   const NewsLine* const news = launcherNews(&count);
   for (int i = 0; i < count; i++) {
-    if (newsLine(news[i], scale, i == 0)) {
+    if (newsLine(news[i], scale, i)) {
       go = static_cast<int>(i);
     }
   }
@@ -223,7 +243,8 @@ int drawNews(float scale, ImVec2 a, ImVec2 b) {
   portLauncherTestItemHere("news_close");
   static bool sSized;
   if (!sSized && (SDL_getenv("TTYD_LAUNCHER_INPUT") != nullptr || portTextFitOn())) {
-    // (tests: the card's size once; taller than the stage it scrolls, its first line focused)
+    // (tests: the card's size once, and how many of its lines are another text than the English one; taller than the
+    // stage it scrolls, its first line focused)
     sSized = true;
     std::printf("[launcher] news card: %d lines, content %.0f of %.0f high, %.0f wide\n",
                 count, ImGui::GetCursorPosY(), ImGui::GetWindowHeight(),
@@ -514,7 +535,7 @@ bool launcherNewsDue() {
   static int sDue = -1;
   if (sDue < 0) {
     const char* force = SDL_getenv("TTYD_LAUNCHER_NEWS");
-    const int current = versionNumber(portWhatsNewBuild);
+    const int current = versionNumber(newsBuild());
     // ($TTYD_LAUNCHER_NEWS: 1 shows it, 0 not; "auto" (tests) decides as a player's launch does, without the
     // test runs' own skip for TTYD_FAST and a shot)
     const bool natural = force != nullptr && std::strcmp(force, "auto") == 0;
@@ -534,7 +555,7 @@ bool launcherNewsDue() {
       sDue = 1;
     }
     if (natural) {
-      std::printf("[launcher] news due: %d (build %s = %d, seen %d)\n", sDue, portWhatsNewBuild, current, *newsSeen());
+      std::printf("[launcher] news due: %d (build %s = %d, seen %d)\n", sDue, newsBuild(), current, *newsSeen());
       std::fflush(stdout);
     }
   }

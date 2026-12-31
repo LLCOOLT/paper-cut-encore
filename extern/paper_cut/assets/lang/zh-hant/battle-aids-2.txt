@@ -1,0 +1,115 @@
+# Ballot 2's battle aids (port/src/common/battle_aids_pc.c, port/src/common/battle_badges_pc.c, port/settings/features/battle_aids.cpp, port/src/common/discover_pc.c): Status odds, Badges in battle, Easier First Strikes, Danger lines, Low HP warnings. An English line, then its translation, then a blank line.
+
+Status odds
+狀態機率
+
+While you pick a target whose HP shows, a move that can make it sleep, dizzy, stop and the like shows its chance there: sure, likely, unlikely or immune.
+選擇能看到HP的目標時，能讓其睡眠、暈眩、停止等的招式會在旁邊顯示機率：必定、容易、不易或免疫。
+
+See them
+檢視
+
+Change them
+更換
+
+Tactics gets Badges: the badges you're wearing and what each does. Change them: on Mario's turn, put badges on or take them off; a change uses his turn.
+戰術中多出「徽章」：檢視裝備的徽章及各自效果。更換：在瑪利歐的回合裝上或卸下徽章，更換會用掉他的回合。
+
+Easier First Strikes
+更易先制攻擊
+
+Your hammer and stomps reach enemies in the field a little farther, so fast and flying ones are easier to hit first. Enemies' own reach stays the same.
+在場景中，鎚子和踩踏能稍遠一點打到敵人，更容易對快速或飛行的敵人先制攻擊。敵人自身的範圍不變。
+
+Danger lines
+危險線
+
+With a badge on that works in Danger or Peril, like Power Rush or Last Stand, a bar under the HP shows where Danger (5 HP) and Peril (1 HP) begin.
+裝備在危險或大危險時生效的徽章時，HP下方的條會標出危險（5 HP）和大危險（1 HP）的起點。
+
+While you pick a target, a move's chance to give it a status shows there.
+選擇目標時，會在旁邊顯示招式造成狀態的機率。
+
+Tactics gets Badges: the badges worn and what each does; on Mario's turn, change them for the turn.
+戰術中多出「徽章」：裝備的徽章及其效果；在瑪利歐的回合可用掉該回合來更換。
+
+Your field hits reach enemies a little farther.
+場景中的攻擊能稍遠一點打到敵人。
+
+With a Danger or Peril badge on, a bar under the HP marks where they begin.
+裝備危險徽章時，HP下方的條會標出危險和大危險的起點。
+
+Picking a target, see a move's chance to make it sleep, dizzy and the like: Settings, Accessibility, Ways to play.
+選擇目標時可看到招式造成睡眠、暈眩等的機率：設定，輔助功能，遊玩方式。
+
+Tactics has Badges: see what you're wearing, or change badges for a turn. Settings, Accessibility, Ways to play.
+戰術中有「徽章」：檢視裝備的徽章，或用掉一回合更換。設定，輔助功能，遊玩方式。
+
+Your hammer and stomps reach field enemies a little farther, for easier First Strikes: Settings, Adventure, Style and hero.
+鎚子和踩踏能稍遠一點打到敵人，更易先制攻擊：設定，冒險，風格與主角。
+
+With Power Rush, Last Stand or the like on, a bar under the HP marks Danger and Peril: Settings, Accessibility, Ways to play.
+裝備危險徽章時，HP下方的條會標出危險和大危險：設定，輔助功能，遊玩方式。
+
+Needs a battle.
+需要一場戰鬥。
+
+Needs the hammer.
+需要鎚子。
+
+Needs a Danger or Peril badge on.
+需要裝備危險徽章。
+
+Attack down
+攻擊力下降
+
+Defense down
+防禦力下降
+
+Instant KO
+一擊必殺
+
+Status
+狀態
+
+%s: sure
+%s：必定
+
+%s: immune
+%s：免疫
+
+%s: likely (%d%%)
+%s：容易（%d%%）
+
+%s: unlikely (%d%%)
+%s：不易（%d%%）
+
+See the badges you're wearing\nand what each one does.
+檢視裝備的徽章\n及各自的效果。
+
+See your badges, or put some on or\ntake them off. A change uses this turn.
+檢視徽章，或裝上、卸下徽章。\n更換會用掉這個回合。
+
+Every badge Mario has
+瑪利歐的全部徽章
+
+The badges worn
+已裝備的徽章
+
+BP left: %d of %d
+剩餘BP：%d / %d
+
+No badges are worn.
+沒有裝備徽章。
+
+{A} Wear or take off   {B} Done: a change uses Mario's turn
+{A} 裝上或卸下   {B} 完成：更換會用掉瑪利歐的回合
+
+Mario has no badges yet.
+瑪利歐還沒有徽章。
+
+Low HP warnings
+低HP警告
+
+At 5 HP or less, Mario pants, he and his partner look tired, and battles show Danger or Peril with a beep. Off: none of that. Badges work the same.
+HP為5或更低時，瑪利歐會喘氣，他和夥伴會顯得疲憊，戰鬥中會顯示危險或大危險併發出提示音。關閉：以上都沒有。徽章效果不變。

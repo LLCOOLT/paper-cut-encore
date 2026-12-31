@@ -1,0 +1,19 @@
+# tattle-headsup: the in-battle card for a foe that may never be met again: see tools/port/gen_lang.py
+
+Tattle heads-up
+Tattle 提醒
+
+A card says so when a fight's foe may never be met again and isn't in the Tattle Log yet. It never names the foe.
+戰鬥中的敵人可能再也遇不到、且還沒記入 Tattle Log 時，會有卡片提醒。卡片不會說出是哪個敵人。
+
+A card says so when a fight's foe may never be met again and isn't in the Tattle Log yet.
+戰鬥中的敵人可能再也遇不到、且還沒記入 Tattle Log 時，會有卡片提醒。
+
+A card warns you when a foe may never be met again: Settings, Helpers, Saving and collecting.
+敵人可能再也遇不到時，卡片會提醒你：設定、輔助、存檔與收集。
+
+Heads-up!
+注意！
+
+You may never meet a foe here again. Tattle it while you can!
+這裡的某個敵人可能再也遇不到了。趁現在用 Tattle 調查吧！

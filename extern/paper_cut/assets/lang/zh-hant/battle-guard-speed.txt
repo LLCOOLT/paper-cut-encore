@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Real-time guards (简体中文)
+
+Real-time guards
+即時防禦
+
+With Faster battles on, an enemy's attack on Mario or his partner plays at normal speed, from its start until just after each guard, so you see it coming as in the original game.
+開啟「更快的戰鬥」時，敵人對瑪利歐或其夥伴的攻擊以正常速度進行，從開始直到每次防禦之後，讓你像原版遊戲一樣看清攻擊。

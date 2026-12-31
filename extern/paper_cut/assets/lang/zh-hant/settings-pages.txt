@@ -1,0 +1,86 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Remake page and Enhancements' pages, their groups and the remake's one switch (port/settings/settings_layout.cpp, enhancement_presets.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Remake
+重製版
+
+Field
+場上
+
+Paper Mario 64
+Paper Mario 64
+
+Enemies and bosses
+敵人和頭目
+
+Maps and places
+地圖和地點
+
+Items and coins
+道具和金幣
+
+Quality of life
+便利功能
+
+Scenes and text
+劇情和文字
+
+Help in battle
+戰鬥輔助
+
+Pace
+節奏
+
+Battle rules
+戰鬥規則
+
+Play it like the remake
+像重製版一樣玩
+
+Every change the remake made that Paper Cut has, on or off together: the remake's field moves, battle rules, maps, items and comforts. Each one is also below, to change on its own.
+Paper Cut具備的所有重製版改動，一起開或關：重製版的場上動作、戰鬥規則、地圖、道具和便利功能。每一項也在下方，可單獨更改。
+
+%d of the remake's %d changes are on.
+已開啟%d項，重製版共%d項改動。
+
+Console-accurate mode is on: these stay as on the console until it is off.
+主機還原模式已開啟：在關閉它之前，這些保持與主機相同。
+
+Light
+燈光
+
+Battle music
+戰鬥音樂
+
+Characters
+角色
+
+Items and badges
+道具和徽章
+
+Story
+劇情
+
+Rewards
+獎勵
+
+Lists
+列表
+
+The original rules with the comfort changes: quick-swap, faster menus and text, scenes skipped once seen, hints, prompts.
+原版規則加上便利改動：快速切換、更快的選單和文字、看過的劇情可跳過、提示、互動提示。
+
+Every change the remake made that Paper Cut has: bag sizes, coins, balance, hints and the rest.
+Paper Cut具備的所有重製版改動：揹包容量、金幣、平衡、提示等。
+
+Vanilla+ with fast travel, a bigger bag and storage anywhere. Pick the seed on the Randomizer tab.
+原版+，加上快速旅行、更大的揹包和隨處寄放。在隨機器頁選擇種子。
+
+Every enhancement off, the speedrun timer on, with load removal and a start at a new file.
+關閉所有增強功能，開啟速通計時器，帶讀取時間去除，從新存檔開始。
+
+How many items Mario can carry. A save holding more than 10 items without the Strange Sack may not load right on a GameCube.
+瑪利歐最多能攜帶多少道具。沒有 Strange Sack 卻持有超過10個道具的存檔，在GameCube上可能無法正確讀取。
+
+How many items Mario can carry.
+瑪利歐最多能攜帶多少道具。

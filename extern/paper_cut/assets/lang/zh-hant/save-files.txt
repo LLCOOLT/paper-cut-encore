@@ -1,0 +1,107 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# save files: see tools/port/gen_lang.py
+
+Keep every save file
+保留所有存檔
+
+Each save the game writes is also kept in the library below, with a picture of where it was made, so there is no limit of four files.
+遊戲寫入的每個存檔也會保留在下方的存檔庫中，附帶儲存地點的圖片，因此不再限於四個存檔。
+
+Settings per save file
+每個存檔單獨設定
+
+The difficulty, the helpers and the challenge rules are saved with each file and come back when it is loaded. Display, sound and controls stay the same for every file.
+難度、輔助和挑戰規則隨每個存檔儲存，讀取時恢復。畫面、聲音和操作對所有存檔保持一致。
+
+Save files
+存檔
+
+Add the card's saves to the library
+將記憶卡中的存檔加入存檔庫
+
+%d added.
+已新增%d個。
+
+File 1
+存檔1
+
+File 2
+存檔2
+
+File 3
+存檔3
+
+File 4
+存檔4
+
+Play in
+遊玩位置
+
+No save files yet: each save the game writes is kept here.
+還沒有存檔：遊戲寫入的每個存檔都會保留在這裡。
+
+Chapter 1
+第1章
+
+Chapter 2
+第2章
+
+Chapter 3
+第3章
+
+Chapter 4
+第4章
+
+Chapter 5
+第5章
+
+Chapter 6
+第6章
+
+Chapter 7
+第7章
+
+Chapter 8
+第8章
+
+The end
+結局
+
+Saved %s on %s · in File %d
+儲存於%s，%s · 存檔%d
+
+Saved %s on %s
+儲存於%s，%s
+
+Replace that file and restart
+替換該存檔並重新開始
+
+Replace that file
+替換該存檔
+
+Play in that file and restart
+在該存檔中遊玩並重新開始
+
+Play in that file
+在該存檔中遊玩
+
+Delete it for good
+永久刪除
+
+It stays in File %d of the memory card.
+它仍保留在記憶卡的存檔%d中。
+
+Put a file in the memory card from the launcher, before the game starts.
+請在遊戲啟動前，從啟動器把存檔放入記憶卡。
+
+Put in File %d.
+已放入存檔%d。
+
+The memory card has no save file yet: start a game and save once first.
+記憶卡中還沒有存檔：請先開始遊戲並儲存一次。
+
+That save file can't be read.
+無法讀取該存檔。
+
+Put a copy in File %d (it is in File %d too: each file now saves on its own).
+在存檔%d中放入一份副本（它也在存檔%d中：現在每個存檔各自儲存）。

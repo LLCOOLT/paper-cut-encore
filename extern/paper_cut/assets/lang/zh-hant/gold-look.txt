@@ -1,0 +1,20 @@
+# Gold, the Journal's reward look (port/src/aurora/wardrobe_aurora.c, wardrobe_looks_aurora.c, port/src/common/gold_look_pc.c): an English line, then its translation, then a blank line.
+
+Locked
+未解鎖
+
+Earned with every Tattle, badge and recipe.
+集齊所有 Tattle、徽章和料理即可獲得。
+
+Gold paper, everywhere: the reward for a complete Journal.
+處處都是金紙：完成日誌的獎勵。
+
+Your reward for a complete Journal: gold paper.
+完成日誌的獎勵：金紙。
+
+Gold unlocked: wear it from the Wardrobe.
+金色已解鎖：可在衣櫥中穿上。
+
+Worn, but Gold isn't unlocked on this file yet.
+已穿上，但此存檔尚未解鎖金色。
+

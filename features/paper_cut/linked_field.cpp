@@ -781,11 +781,12 @@ void Land(int kind) {
     }
 }
 
-void Sleep() {
+/** `isOver`: they wake now, as the partner has gone. */
+void Sleep(bool isOver = false) {
     if (s_Sleepers.empty()) {
         return;
     }
-    const bool isOver = features::GetPlayer() == nullptr || wld::fld::g_Manager->isBattle() || ++s_SleepFrames > SLEEP_FRAMES;
+    isOver = isOver || features::GetPlayer() == nullptr || wld::fld::g_Manager->isBattle() || ++s_SleepFrames > SLEEP_FRAMES;
     for (Sleeper& one : s_Sleepers) {
         Npc* const npc = one.npc.get();
         if (npc == nullptr) {
@@ -1126,7 +1127,7 @@ features::EachFrame s_Frame([] {
         s_LitMap.clear();
         s_State = State();
         s_Press = Press();
-        s_Sleepers.clear();
+        Sleep(true);
         return;
     }
     if (wld::fld::g_Manager->isBattle()) {

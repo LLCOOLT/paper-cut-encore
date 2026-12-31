@@ -37,6 +37,11 @@ update::Program GetProgram() {
 
 update::Install GetInstall() {
     update::Install install = update::GetInstall("paper-cut-encore");
+    install.version = PCE_VERSION;
+    if (install.isApp) {
+        // Where the start looks for what waits (stageDir in extern/paper_cut/settings/features/update_install.cpp).
+        install.stage = install.root.substr(0, install.root.rfind('/')) + "/.papercut-update";
+    }
     // Beside the program when nobody says otherwise (host/src/launch.cpp, mods/mods.cpp).
     for (const char* folder : {"data", "save", "mods"}) {
         install.keeps.push_back(install.root + "/" + folder);

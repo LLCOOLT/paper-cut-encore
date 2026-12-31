@@ -1,0 +1,196 @@
+# Super Paper Mario's bosses in Star Haven (port/src/aurora/spm_bosses_aurora.c, port/settings/features/spm_bosses.cpp). An English line, then its translation, then a blank line.
+
+Super Paper Mario bosses
+Super Paper Mario 頭目
+
+Super Paper Mario's bosses wait in Star Haven, above the clouds, reached from Rogueport's plaza: Settings, Games and mods, Your games.
+Super Paper Mario 的頭目們在 從惡棍鎮廣場可達、雲端之上的星之港灣等你：設定，遊戲與模組，你的遊戲。
+
+STAR HAVEN\nA quiet plaza above the clouds, where old rivals wait. Go there now?<o>
+STAR HAVEN\n雲端之上的一個安靜廣場，老對手們在這裡等你。現在過去嗎？<o>
+
+O'Chunks
+O'Chunks
+
+Mimi
+Mimi
+
+Dimentio
+Dimentio
+
+Let's fight!
+來戰吧！
+
+Star Haven
+星之港灣
+
+Oi! The name's O'Chunks, and I've come a long way to find a proper scrap!<p>Have ye got the chunks for it, Mario?<o>
+喂！我叫 O'Chunks，大老遠跑來就是為了好好打一架！<p>你有這個力氣嗎，瑪利歐？<o>
+
+Bah! Come back when ye've had yer porridge!<k>
+哼！先回去把你的粥喝完再來！<k>
+
+Och... ye've got real chunks, ye have! Here, take this. I'll be needin' a lie-down.<k>
+唉喲……你還真有兩下子！給，拿著這個。我得去躺一會兒了。<k>
+
+Now I'm proper cross! Brace yerself for a CHUNKING!<k>
+這下我真的火了！準備好吃我一記重擊！<k>
+
+That's O'Chunks, a big bruiser who works for Count Bleck.<p>Max HP is 80, Attack is 3, and Defense is 0.<p>He rams, throws blocks, and every third turn he bounces and shakes the whole stage.<p>When he beats his chest, his next charge hits hard. Guard it, Mario!<k>
+這是 O'Chunks，為 Count Bleck效力的大塊頭打手。<p>最大 HP 80，攻擊 3，防禦 0。<p>他會衝撞、扔方塊，每三回合還會跳起來震動整個舞台。<p>他捶胸之後，下一次衝撞會很重。要防住啊，瑪利歐！<k>
+
+Mimi saw you come in! Mimi is SO bored down here.<p>Wanna play with Mimi? Mimi plays rough!<o>
+Mimi 看到你進來了！Mimi 在下面好無聊啊。<p>要跟 Mimi 玩嗎？Mimi 玩起來可不客氣！<o>
+
+Hmph! Mimi will wait. Mimi is great at pretending to be patient.<k>
+哼！Mimi 會等的。Mimi 最會裝作很有耐心了。<k>
+
+Ugh! Not fair! Fine, take this shiny thing. Mimi has LOTS of shiny things.<k>
+呃！不公平！好吧，這個亮晶晶的給你。Mimi 有好多好多亮晶晶的東西。<k>
+
+That's it! Mimi is done being cute! Look at the REAL Mimi!<k>
+夠了！Mimi 不裝可愛了！看看真正的 Mimi 吧！<k>
+
+That's Mimi. She can look like anyone, and she loves rubees.<p>Max HP is 95, Attack is 3, and Defense is 0.<p>She throws rubees, kicks, and plays tricks that make her hard to hit.<p>At half her HP she shows her true form: Defense 1, and a whole lot of legs. Ew!<k>
+這是 Mimi。她能變成任何人的樣子，還特別喜歡紅寶石。<p>最大 HP 95，攻擊 3，防禦 0。<p>她會扔紅寶石、踢人，還會耍花招讓人很難打中她。<p>HP 剩一半時她會現出真身：防禦 1，還有一大堆腿。好惡心！<k>
+
+Ah, a visitor! Welcome to my little show, Mario.<p>Shall we play a game? The prize is... your pride!<o>
+啊，有客人！歡迎來看我的小小表演，瑪利歐。<p>我們來玩個遊戲吧？獎品是……你的自尊！<o>
+
+Another time, then. I'll keep the stage warm. Ciao!<k>
+那就下次吧。我會把舞台留著。Ciao！<k>
+
+Bravo! A fine performance. Do take this little souvenir... and keep looking over your shoulder. Ciao!<k>
+Bravo！精彩的演出。收下這份小小紀念品吧……還有，記得常回頭看看哦。Ciao！<k>
+
+Enough of the warm-up! Let's make the next act... explosive!<k>
+熱身到此為止！下一幕就來點……爆炸性的吧！<k>
+
+That's Dimentio, a jester who plays with whole dimensions.<p>Max HP is 110, Attack is 5, and Defense is 1.<p>His magic boxes burst, and his snap can stop you cold.<p>Below half his HP he hangs a box over all of us that bursts on his next turn. Defend or heal first!<k>
+這是 Dimentio，一個玩弄整個維度的小丑。<p>最大 HP 110，攻擊 5，防禦 1。<p>他的魔法箱會爆炸，一個響指就能讓你動彈不得。<p>HP 低於一半時，他會在我們所有人頭上掛一個箱子，並在他的下一回合爆炸。先防禦或回復！<k>
+
+With your Super Paper Mario linked, its bosses wait in Star Haven, above the clouds, reached from Rogueport's plaza, one more after each chapter: Fracktail, O'Chunks, Francis, Mimi, Mr. L, Dimentio, Bonechill, then Count Bleck after the last. Talk to one to fight; the first win over each gives a badge.
+關聯 Super Paper Mario 後，它的頭目們會在 從惡棍鎮廣場可達、雲端之上的星之港灣等你，每過一章多一個：Fracktail、O'Chunks、Francis、Mimi、Mr. L、Dimentio、Bonechill，最後一章之後是 Count Bleck。和其中一個說話即可開戰；每個首次獲勝可得一枚徽章。
+
+Eight bosses from your linked Super Paper Mario, as turn-based fights in Star Haven.
+來自你關聯的 Super Paper Mario 的八位頭目，在星之港灣進行回合制戰鬥。
+
+Fracktail
+Fracktail
+
+Francis
+Francis
+
+Mr. L
+Mr. L
+
+Bonechill
+Bonechill
+
+Count Bleck
+Count Bleck
+
+INTRUDER FOUND. GUARD MODE: ON.<p>The old dragon's eyes glow red. Fight it?<o>
+發現入侵者。守衛模式：開啟。<p>老龍的眼睛亮起了紅光。要戰鬥嗎？<o>
+
+GUARD MODE: STANDBY.<k>
+守衛模式：待機。<k>
+
+SYSTEM... RESTORED. GOOD HERO. TAKE THIS.<k>
+系統……已恢復。好英雄。收下這個。<k>
+
+WARNING: DAMAGE HIGH. RAMPAGE MODE: ON!<k>
+警告：損傷過高。狂暴模式：開啟！<k>
+
+That's Fracktail, a huge old dragon built to guard a faraway land.<p>Max HP is 75, Attack is 3, and Defense is 0.<p>It bites, sweeps its tail over everyone, and pounds the ground so fliers fall.<p>Below half its HP it goes on a rampage and acts twice a turn. Keep your HP up!<k>
+這是 Fracktail，一條為守護遠方土地而造的巨大古龍。<p>最大 HP 75，攻擊 3，防禦 0。<p>它會撕咬、用尾巴橫掃所有人，還會猛擊地面讓飛著的人掉下來。<p>HP 低於一半時它會暴走，每回合行動兩次。保持好你的 HP！<k>
+
+No way. Is that... MARIO?! This is going straight into my collection!<p>Battle me! I've studied all your moves!<o>
+不會吧。那是……瑪利歐？！這必須馬上收進我的收藏！<p>跟我對戰！你的招式我全都研究過了！<o>
+
+Fine. I'll just add you to my list for later.<k>
+好吧。我先把你記在清單上。<k>
+
+Ugh, that was SO unfair! Whatever. Here, it's a rare one. Don't tell anyone.<k>
+呃，這也太不公平了！算了。給，這是稀有貨。別告訴別人。<k>
+
+Now you've done it! Nerd rage, ON!<k>
+你惹毛我了！宅男之怒，開啟！<k>
+
+That's Francis, a chameleon who collects everything and loves to show off.<p>Max HP is 85, Attack is 4, and Defense is 1.<p>He lashes with his tongue, throws little bombs, and blends in so he's hard to hit.<p>Below half his HP he flies into a rage, and his attacks get stronger for a while.<k>
+這是 Francis，一隻什麼都收集、特別愛炫耀的變色龍。<p>最大 HP 85，攻擊 4，防禦 1。<p>他會用舌頭抽打、扔小炸彈，還會偽裝起來讓人很難打中。<p>HP 低於一半時他會暴怒，一段時間內攻擊變強。<k>
+
+Well, well, Mario. Anything you can do, the Green Thunder does better.<p>Jump, hammer, the works. Wanna see?<o>
+哎呀哎呀，瑪利歐。你會的一切，綠色雷霆都做得更好。<p>跳躍、鎚子，樣樣都行。想見識一下嗎？<o>
+
+Scared, huh? The Green Thunder can wait.<k>
+害怕了吧？綠色雷霆可以等。<k>
+
+Not bad... not bad at all. Take this, and remember the name: Mr. L!<k>
+不錯……真不錯。拿著這個，記住這個名字：Mr. L！<k>
+
+Time for plan B! Brobot, come to me!<k>
+B 計劃！Brobot，過來！<k>
+
+Ooh, nice move. Mine now! Watch how it's really done.<k>
+哦，好招式。現在歸我了！看看真正的高手怎麼做。<k>
+
+What, too scared to swing? Fine. Mr. L will just stand here looking great.<k>
+怎麼，怕得不敢出手？好吧。Mr. L 就站在這裡，帥氣就夠了。<k>
+
+That's Mr. L, the Green Thunder. He fights like a dark copy of you, Mario!<p>Max HP is 95, Attack is 5, and Defense is 0.<p>He scans you, then copies the last move you used on him. A plain jump or hammer gets one back, and a move that cost FP gets his spin version. Every fourth turn he does a big green flame jump that can burn.<p>If nobody attacks him, he shows off and powers up. At half his HP he jumps into his robot, Brobot: Defense 2.<k>
+那是 Mr. L，綠色雷霆。他像你的黑暗複製品一樣戰鬥，瑪利歐！<p>最大 HP 95，攻擊力 5，防禦力 0。<p>他會先掃描你，再模仿你最後一次對他用的招式。普通的跳躍或鎚子會被原樣還回來，消耗 FP 的招式則會變成他的旋轉版本。每四個回合，他會在綠色火焰中大跳一次，可能會燒傷。<p>如果沒人攻擊他，他就會炫耀並蓄力。HP 剩一半時，他會跳進他的機器人 Brobot：防禦力 2。<k>
+
+Who walks so far below the world...? A living hero. How warm. How rare.<p>Let us see how long that warmth lasts.<o>
+是誰走到了世界深處……？一個活著的英雄。多麼溫暖。多麼少見。<p>讓我們看看這份溫暖能撐多久。<o>
+
+Then go. The cold will wait for you.<k>
+那就走吧。寒冷會等著你。<k>
+
+So... the warmth wins. Take this, little hero, and leave me to the frost.<k>
+原來……是溫暖贏了。收下這個，小英雄，把我留給冰霜吧。<k>
+
+Enough! Feel the deep freeze!<k>
+夠了！感受深寒吧！<k>
+
+That's Bonechill, a giant beast of bone and ice from the deep below.<p>Max HP is 95, Attack is 6, and Defense is 2.<p>Its icy breath hits everyone and can freeze you. It also throws ice and swipes with its claws.<p>Below half its HP it gathers the cold for a turn, then a blizzard hits everyone. Defend!<k>
+這是 Bonechill，來自深處的骨與冰的巨獸。<p>最大 HP 95，攻擊 6，防禦 2。<p>它的冰息會打到所有人，還可能把你凍住。它也會扔冰塊、用爪子揮擊。<p>HP 低於一半時它會花一回合聚集寒氣，然後暴風雪打向所有人。快防禦！<k>
+
+So the hero comes before Count Bleck at last!<p>Will you face the void, Mario?<o>
+英雄終於來到 Count Bleck 面前了！<p>你敢面對虛無嗎，瑪利歐？<o>
+
+The void is patient. As is Count Bleck.<k>
+虛無很有耐心。Count Bleck 也一樣。<k>
+
+Count Bleck... is beaten. Take this, hero, and live well.<k>
+Count Bleck……輸了。收下這個吧，英雄，好好活下去。<k>
+
+Count Bleck has played with you long enough! Behold the void!<k>
+Count Bleck 已經陪你玩夠了！見識虛無吧！<k>
+
+That's Count Bleck, a sorcerer who once wanted to erase every world.<p>Max HP is 105, Attack is 8, and Defense is 2.<p>He throws void orbs, sends dark waves at everyone, and curses you to lower your Attack.<p>Below half his HP the void opens: it pulls at everyone after each of his moves, and he builds up to a big blast.<k>
+這是 Count Bleck，一位曾想抹去所有世界的魔法師。<p>最大 HP 105，攻擊 8，防禦 2。<p>他會扔虛無之球、向所有人放出黑暗波，還會詛咒你降低攻擊。<p>HP 低於一半時虛無會開啟：他每次行動後都會拉扯所有人，而且他會蓄力放出大爆炸。<k>
+
+Brobot L-type
+Brobot L型
+
+Brobot L-type!
+Brobot L型！
+
+Just Mr. L
+只打 Mr. L
+
+Back for more, Mario? Good timing. Mr. L's been busy.<p>Say hello to Brobot L-type: new fists, new missiles, new mustache! Or do you want the Green Thunder on his own?<o>
+又來了，瑪利歐？來得正好。Mr. L 可沒閒著。<p>來見見 Brobot L型：新拳頭、新導彈、新鬍子！還是你想單挑綠色雷霆？<o>
+
+My beautiful robot... Fine, you win this one. Take this, and don't get used to it!<k>
+我漂亮的機器人……好吧，這次算你贏。拿著，別習慣了！<k>
+
+Argh, my robot! Fine! The Green Thunder will beat you himself!<k>
+啊，我的機器人！好！綠色雷霆親自來打敗你！<k>
+
+That's Brobot L-type, Mr. L's rebuilt robot, with Mr. L inside!<p>Max HP is 110, Attack is 6, and Defense is 2.<p>Its fists fly off to punch, its mustache spins out and back like a boomerang, and it fires missiles. Every third turn it slams its fists down on everyone on the ground.<p>At half its HP the robot breaks and Mr. L jumps out: Defense 1, and his copied moves hit a bit harder than last time.<k>
+那是 Brobot L型，Mr. L 重新造的機器人，裡面坐著 Mr. L！<p>最大 HP 110，攻擊力 6，防禦力 2。<p>它會把拳頭髮射出去打人，鬍子會像迴旋鏢一樣飛出去再飛回來，還會發射導彈。每三個回合，它會用拳頭砸向地面上的所有人。<p>HP 剩一半時機器人會壞掉，Mr. L 會跳出來：防禦力 1，他模仿的招式比上次更強一點。<k>
+
+Hold still, Mario... Scanning... Got it!<p>Every move you make, Mr. L makes better. Go on, show me one!<k>
+別動，瑪利歐……掃描中……好了！<p>你的每一招，Mr. L 都能做得更好。來吧，使一招給我看看！<k>

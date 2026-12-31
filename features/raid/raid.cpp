@@ -18,6 +18,7 @@
 #include "framework/mode.h"
 #include "hud/hud.h"
 #include "online/room_mode.h"
+#include "owed_prizes/owed_prizes.h"
 #include "paper_cut/own_foes.h"
 #include "paper_cut/runs_start.h"
 #include "port/achievements.h"
@@ -474,6 +475,17 @@ void PayPlaybill(bool isWon) {
     }
 }
 
+/** The file was never saved with a week's Star Piece, and the week pays only once: the same file gets it again. */
+bool GiveAgain(int count, unsigned, bool isSameFile) {
+    if (!isSameFile) {
+        return false;
+    }
+    pouch::g_PouchData->starPiece = static_cast<s16>(std::min(pouch::g_PouchData->starPiece + count, 999));
+    pce::owed_prizes::Pay("RAID", count, 0);
+    return true;
+}
+const pce::owed_prizes::Kind s_Owed("RAID", GiveAgain);
+
 void Finish() {
     const bool isWon = s_Outcome == PORT_RESULTS_WON;
     s_Last.result = isWon ? 1 : 2;
@@ -500,6 +512,7 @@ void Finish() {
             if (portAchievementCounter("raid_v2_week") < s_Status.week + 1) {
                 portAchievementCounterMax("raid_v2_week", s_Status.week + 1);
                 pouch::g_PouchData->getItem("ITEM_USE_STARPIECE");
+                pce::owed_prizes::Pay("RAID", 1, 0);
                 s_Last.starPiece = 1;
             }
             if (s_Last.stars >= 3) {

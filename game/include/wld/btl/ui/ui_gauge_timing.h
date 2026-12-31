@@ -45,8 +45,18 @@ public:
     f32 m_PressDelay = 0.0f;  // 0x224
     // GAUGE_TIMING_STATE_*
     s32 m_State = 0;  // 0x228
+#if ENCORE
+    UILayer* m_Key = nullptr;  // AC_Parts_Key: A in the stick's place, for a move that A stops
+
+    // Whether A stops the gauge of this command and not the stick.
+    static bool IsKeyUsed();
+    // The part of draw for A.
+    void drawKey();
+#endif
 };
+#if !ENCORE
 static_assert(sizeof(UIGaugeTiming) == 0x230, "UIGaugeTiming layout");
+#endif
 static_assert(offsetof(UIGaugeTiming, m_Base) == 0x1f0, "UIGaugeTiming layout");
 static_assert(offsetof(UIGaugeTiming, m_State) == 0x228, "UIGaugeTiming layout");
 

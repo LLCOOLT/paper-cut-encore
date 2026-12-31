@@ -1,0 +1,11 @@
+# Paper Cut: Randomizer seeds: the history rows: an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+First played %s. Press {A} twice to put this seed's settings in place and play it again; the Permalink row then shows its code to share.
+首次遊玩：%s。按兩次 {A} 套用此種子的設定並再玩一次；之後「永久連結」一行會顯示可分享的代碼。
+
+Seed %s
+種子 %s
+
+Ch %d/8, %s
+第 %d/8 章，%s

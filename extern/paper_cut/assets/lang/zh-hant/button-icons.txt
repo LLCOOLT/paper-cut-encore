@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Button icons: the words for the buttons with no icon in the game's font (Deutsch)
+
+stick
+搖桿
+
+right stick
+右搖桿
+
+D-pad
+十字鍵

@@ -182,7 +182,7 @@ bool IsOwnPage(const std::string& name) {
     return std::any_of(std::begin(OWN), std::end(OWN), [&](const char* one) { return name == one; });
 }
 
-bool IsTeller() { return IsTogether() && IsWorldShared() && GetRoom().isHost() && !features::IsModeOn(); }
+bool IsTeller() { return IsTogether() && IsWorldShared() && GetRoom().isHost() && !IsFileLent(); }
 bool CanTell() { return IsTeller() && GetStopped() != nullptr && !IsOwnPage(GetStopped()->m_StopWait->name); }
 
 void Say(Step step, const Writer& rest, bool isReliable = true) {

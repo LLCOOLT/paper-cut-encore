@@ -1,0 +1,80 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Start menu's forms and colour picker (port/include/port/pause_forms.h): an English line, then its translation, then a blank line.
+
+Opens Paper Cut's full settings page on this category: this one isn't in the Start menu.
+在此類別開啟Paper Cut的完整設定頁：這一項不在開始選單中。
+
+On the full page
+在完整設定頁中
+
+Full settings page...
+完整設定頁...
+
+Paper Cut's full settings page, over the game: every setting, and remapping, mods and practice.
+Paper Cut的完整設定頁，覆蓋在遊戲上：所有設定，以及按鍵重設、模組和練習。
+
+Press {A} again to confirm.
+再按一次{A}確認。
+
+The window this many times the game's picture; left and right change it.
+視窗為遊戲畫面的多少倍；左右鍵更改。
+
+That size is larger than this screen.
+該尺寸大於此螢幕。
+
+Your settings as a code, copied to paste wherever you share it.
+把你的設定變成代碼並複製，可貼上到任何分享的地方。
+
+Put the copied code in place
+套用已複製的代碼
+
+Someone's preset code, copied: the settings that change the game put in place.
+別人的預設集代碼，已複製：套用會改變遊戲的設定。
+
+Preset put in place. Some settings apply from the next start.
+預設集已套用。部分設定從下次啟動起生效。
+
+No backups yet
+還沒有備份
+
+One is kept each time the game saves.
+每次遊戲儲存時保留一份。
+
+This game's save copied there, in place of the save it has; a backup of that one is kept.
+本遊戲的存檔已複製到那裡，替換原有的存檔；原存檔已備份。
+
+This game's save copied there.
+本遊戲的存檔已複製到那裡。
+
+That file isn't a save of this game.
+該檔案不是本遊戲的存檔。
+
+Copied.
+已複製。
+
+The save couldn't be written there.
+存檔無法寫入那裡。
+
+No controller connected
+未連線控制器
+
+Any Xbox, PlayStation, Switch or GameCube controller works.
+任何Xbox、PlayStation、Switch或GameCube控制器都可以用。
+
+Which player it plays as; left and right change it.
+作為哪位玩家；左右鍵更改。
+
+Part
+部位
+
+Which part the colour is for: left and right change it.
+顏色用於哪個部位：左右鍵更改。
+
+{A} puts this colour on.
+{A}套用此顏色。
+
+Left and right make it more or less; it's on as it changes.
+左右鍵調多或調少；更改即時生效。
+
+Each part's own colour: a swatch, or red, green and blue.
+每個部位自己的顏色：色板，或紅、綠、藍數值。

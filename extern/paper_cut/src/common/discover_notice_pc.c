@@ -1,6 +1,7 @@
 /* Finding features (core/include/port/discover.h): the ready notice, and what is ready from the start. No game here: when
  * the rest is ready and when a notice may come are the game's own (discover_list.h). The list and its marks:
  * discover_list.c. */
+#include "port/mode_lending.h"
 #include "port/discover.h"
 #include "port/discover_list.h"
 #include "port/replay.h"
@@ -93,6 +94,9 @@ void portDiscoverReadyInTown(void) {
 
 /* the game's own checks, then the settings' */
 static void pollReady(void) {
+    if (portGameLends(PORT_LEND_WORDS | PORT_LEND_POUCH)) {
+        return; /* (a lent story, hammer or partners: asked again once the file's own are back) */
+    }
     portDiscoverPollGame();
     { /* (one turned on from its own row: used, out of Things to try) */
         int i;

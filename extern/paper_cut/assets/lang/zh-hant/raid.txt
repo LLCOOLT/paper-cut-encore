@@ -1,0 +1,460 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The raid boss (port/settings/features/raid.cpp, port/src/aurora/raid_aurora.c, docs/RAID.md)
+# Raid 2.0 (Showdown): menu strings, then the game's Start menu rows and notices
+# Raid 2.0: the results screen (raid_aurora.c showResultsV2)
+
+Raid boss
+團隊頭目
+
+A boss of the game's own, much stronger, for a full party: two to four players online, with controllers on this computer, or with Brothers mode's Luigi. Four phases: a duo move breaks its shell, everyone's Superguards stop its fury, and its attacks borrow other bosses'. A new boss every Monday (UTC), the same for everyone.
+遊戲中的一名頭目，大幅強化，需要滿員隊伍挑戰：兩到四名玩家連線、用本電腦上的控制器，或與兄弟模式的路易吉一起。共四個階段：雙人招式擊破它的外殼，每個人的 Superguard 平息它的狂怒，它的攻擊借用其他頭目的招式。每週一（UTC）更換頭目，所有人相同。
+
+This week (from %s, UTC): %s
+本週（自%s起，UTC）：%s
+
+HP: %d with two players, %d with three, %d with four
+HP：兩人%d，三人%d，四人%d
+
+The shell's attacks borrow %s
+外殼階段的攻擊借用%s
+
+The last stand's borrow %s and %s
+最後階段的攻擊借用%s和%s
+
+Next week: %s
+下週：%s
+
+Mario's side is lent the boss rush's late-game loadout for the fight (level 30, every partner upgraded); your badges stay as they are. Win or lose, Mario is back where he was.
+戰鬥中瑪利歐一方借用頭目連戰後期的配置（等級30，所有同伴已升級）；你的徽章保持不變。無論勝負，瑪利歐都會回到原處。
+
+Start this week's raid
+開始本週的團隊戰
+
+The raid begins once this page is closed (with two players or more).
+關閉此頁面後團隊戰開始（需兩名或以上玩家）。
+
+Online, start it from the Start menu (Settings, Modes; or the Multiplayer tab), so it starts in every game at once.
+連線時，請從開始選單（設定，模式；或多人遊戲分頁）開始，以便在所有人的遊戲中同時開始。
+
+Last raid: %s beaten in %d turns (%s), %d players
+上次團隊戰：%s，%d回合擊敗（%s），%d名玩家
+
+Your party's name
+你的隊伍名稱
+
+Send our clear
+提交我們的通關記錄
+
+Last raid: %s, not beaten (it ended in phase %d)
+上次團隊戰：%s，未擊敗（結束於第%d階段）
+
+This week's board
+本週排行榜
+
+Week of %s: %d parties cleared it
+%s那一週：%d支隊伍通關
+
+The relay has another boss this week: is this computer's date right?
+中繼伺服器顯示本週是另一個頭目：這台電腦的日期正確嗎？
+
+%2d. %d turns  %s  %dP  %s
+%2d. %d回合  %s  %dP  %s
+
+Phase 1: the warm-up
+第1階段：熱身
+
+Phase 2: the shell
+第2階段：外殼
+
+Phase 3: the fury
+第3階段：狂怒
+
+Phase 4: the last stand
+第4階段：最後的抵抗
+
+Raid: %s
+團隊戰：%s
+
+Its shell takes 1 damage a hit: break it with a duo move.
+它的外殼每次攻擊只受1點傷害：用雙人招式擊破。
+
+Superguard its fury, everyone: %d of %d
+所有人 Superguard 它的狂怒：%d / %d
+
+Staggered: hit it hard!
+它踉蹌了：狠狠打！
+
+Duo moves do double damage.
+雙人招式造成雙倍傷害。
+
+Raid plaque: %d raids won
+團隊戰銘牌：贏得%d場團隊戰
+
+Hooktail's flame
+Hooktail 的火焰
+
+Gloomtail's poison breath
+Gloomtail 的毒氣吐息
+
+Bonetail's sleepy breath
+Bonetail 的催眠吐息
+
+Macho Grubba's Power Lift
+Macho Grubba 的 Power Lift
+
+Smorg's miasma
+Smorg 的瘴氣
+
+Magnus 2.0's lasers
+Magnus 2.0 的雷射
+
+Beldam's Ice Blast
+Beldam 的冰凍魔法
+
+Doopliss's tricks
+Doopliss 的把戲
+
+Sir Grodus's staff
+Grodus 的權杖
+
+the Shadow Queen's curse
+Shadow Queen 的詛咒
+
+This week's raid for two to four players: it begins once the menu is closed. Win or lose, Mario is back here after.
+兩到四名玩家的本週團隊戰：關閉選單後開始。無論勝負，瑪利歐之後都會回到這裡。
+
+This week's raid
+本週團隊戰
+
+The boss, its phases and what they borrow.
+頭目、各階段及其借用的招式。
+
+The raid begins once the menu is closed.
+關閉選單後團隊戰開始。
+
+A raid is already on.
+團隊戰已在進行中。
+
+Another mode is running: finish it first.
+另一個模式正在執行：請先完成它。
+
+A raid needs two players or more: online, a second controller, or Brothers mode's Luigi.
+團隊戰需要兩名或以上玩家：連線、第二個控制器，或兄弟模式的路易吉。
+
+From %s: %s
+自%s起：%s
+
+HP: %d (two players) to %d (four)
+HP：%d（兩人）至%d（四人）
+
+1: the boss as it fights, stronger.
+1：頭目照常戰鬥，但更強。
+
+2: a shell (1 damage) a duo move breaks; %s.
+2：外殼（受1點傷害），用雙人招式擊破；%s。
+
+3: fury: piercing hits; half damage until
+3：狂怒：穿透攻擊；傷害減半，直到
+
+   everyone has Superguarded once.
+   所有人都 Superguard 過一次。
+
+4: %s and %s; duo moves x2.
+4：%s和%s；雙人招式x2。
+
+Raid boss of the week
+本週團隊頭目
+
+This week's raid boss, for everyone in the game: it begins once the menu is closed.
+本週團隊頭目，遊戲中所有人參加：關閉選單後開始。
+
+Raid Party
+團隊派對
+
+Beat a raid boss.
+擊敗一名團隊頭目。
+
+Weekly Regulars
+每週常客
+
+Beat five raid bosses.
+擊敗五名團隊頭目。
+
+Full House
+滿座
+
+Beat a raid boss with four players.
+四名玩家擊敗團隊頭目。
+
+Every Boss in Turn
+逐一擊敗
+
+Beat each of the raid rotation's six bosses.
+擊敗團隊戰輪換中的全部六名頭目。
+
+Raid won: %s beaten in %d turns (%s)
+團隊戰勝利：%s，%d回合擊敗（%s）
+
+Raid over: %s not beaten (it ended in phase %d)
+團隊戰結束：%s未被擊敗（結束於第%d階段）
+
+Showdown
+對決
+
+The weekly raid in three acts with telegraphed attacks, an applause meter, open lobbies online and a real solo; once on: Modes > Party.
+分三幕進行的每週團隊戰，攻擊會提前預告，還有掌聲計量表、連線公開大廳和真正的單人模式；開啟後：模式 > 同伴。
+
+Showdown: one of the game's bosses in three acts, for one to four players. Its box shows its next attack each turn; Stylish moves, guards and duo moves fill the applause meter for a standing ovation. Open a lobby anyone can join, or play with friends or alone, from the Start menu: Modes, Party games, Raid boss. A new boss every Monday (UTC).
+對決：遊戲中的一名頭目，分三幕，一到四名玩家。它的資訊框每回合顯示下一次攻擊；華麗動作、格擋和雙人招式會填滿掌聲計量表，贏得全場起立鼓掌。可開設任何人都能加入的大廳，或與朋友一起、或單人遊玩，從開始選單：模式，派對遊戲，團隊頭目。每週一（UTC）更換頭目。
+
+HP: %d alone, %d with two, %d with three, %d with four
+HP：單人%d，兩人%d，三人%d，四人%d
+
+Its cues borrow %s and %s
+它的預告借用%s和%s
+
+Par: %d turns for three stars
+標準：%d回合內獲得三星
+
+Act I: the opening number
+第一幕：開場節目
+
+Act II: the twist
+第二幕：轉折
+
+Act III: the finale
+第三幕：終場
+
+Next: a heavy hit. Superguard it!
+下一招：重擊。Superguard 它！
+
+Next: %s. Guard it!
+下一招：%s。格擋它！
+
+Next: it pierces defence. Guard it!
+下一招：穿透防禦。格擋它！
+
+Next: it's winded. Set up!
+下一招：它喘不過氣。做好準備！
+
+Next: %s and %s at once!
+下一招：%s和%s同時來！
+
+Standing ovation!
+全場起立鼓掌！
+
+Applause %d/%d
+掌聲 %d/%d
+
+It's dazed: hit it hard!
+它暈了：狠狠打！
+
+Turn %d (par %d): the crowd grows restless
+第%d回合（標準%d）：觀眾開始不耐煩了
+
+The show must go on
+演出必須繼續
+
+Mixed reviews
+褒貶不一
+
+Good reviews
+好評
+
+Rave reviews
+盛讚
+
+%s: %s beaten in %d turns (%s, par %d). %d coins%s
+%s：%s，%d回合擊敗（%s，標準%d）。%d金幣%s
+
+ and a Star Piece
+和一個 Star Pieces
+
+%s: %s not beaten (it ended in act %d)
+%s：%s未被擊敗（結束於第%d幕）
+
+%d open this week
+本週開放%d個
+
+Asking for lobbies...
+正在查詢大廳……
+
+Raid board
+團隊戰榜
+
+Start menu: Modes, Party games, Raid boss
+開始選單：模式，派對遊戲，團隊頭目
+
+Raid: watching
+團隊戰：觀戰中
+
+Raid lobby
+團隊戰大廳
+
+Friends join with %s
+朋友用%s加入
+
+HP: %d alone to %d with four. Par: %d turns.
+HP：單人%d至四人%d。標準：%d回合。
+
+Three acts. Its box shows its next attack:
+三幕。它的資訊框顯示下一次攻擊：
+
+   %s, %s, heavy hits.
+   %s、%s、重擊。
+
+Stylish moves, guards and duo moves fill
+華麗動作、格擋和雙人招式會填滿
+
+   the applause: a standing ovation dazes it,
+   掌聲：全場起立鼓掌會讓它眩暈，
+
+   pays Star Power and throws a Life Shroom.
+   給予 Star Power 並扔出一個 Life Shroom。
+
+A lobby starts in 90 s, or once four are in.
+大廳在90秒後開始，或四人到齊時開始。
+
+Looking for a lobby
+正在尋找大廳
+
+This week's open lobbies are being asked for.
+正在查詢本週的公開大廳。
+
+Start now
+立即開始
+
+Start the raid with everyone in the lobby now (alone, it is a solo raid).
+與大廳中的所有人立即開始團隊戰（單人則為單人團隊戰）。
+
+Waiting for the host
+等待房主
+
+The host's game starts the raid: when four are in, when they say, or when its clock runs out.
+由房主的遊戲開始團隊戰：四人到齊時、房主決定時，或倒計時結束時。
+
+Leave the lobby
+離開大廳
+
+Leave this raid lobby (the host's leaving passes it on).
+離開此團隊戰大廳（房主離開時會轉交給他人）。
+
+Leave this lobby. Friends join it by its code from the Multiplayer tab.
+離開此大廳。朋友可在多人遊戲分頁用代碼加入。
+
+Quick join
+快速加入
+
+Join this week's open raid lobby with room for you; if none is open, yours opens for others to find.
+加入本週有空位的公開團隊戰大廳；如果沒有，你的大廳會開放供他人尋找。
+
+Open a lobby
+開設大廳
+
+Open this week's raid to anyone online: it starts in 90 s, once four are in, or when you say.
+向所有連線玩家開放本週團隊戰：90秒後、四人到齊時，或你決定時開始。
+
+Friends only
+僅限好友
+
+A lobby that isn't listed: friends join it by its code from the Multiplayer tab.
+不公開的大廳：朋友在多人遊戲分頁用代碼加入。
+
+Watch a raid
+觀看團隊戰
+
+Watch an open lobby's raid as a spectator.
+以觀眾身份觀看公開大廳的團隊戰。
+
+Play here
+在本機遊玩
+
+Alone, or with the players on this computer and Brothers mode's Luigi: it begins once the menu is closed.
+單人，或與本電腦上的玩家及兄弟模式的路易吉一起：關閉選單後開始。
+
+The boss, its acts and its cues.
+頭目、各幕及其預告。
+
+Join this lobby.
+加入此大廳。
+
+This lobby is full: watch its raid.
+此大廳已滿：觀看其團隊戰。
+
+Refresh the board
+重新整理列表
+
+Ask again for this week's open raid lobbies.
+重新查詢本週的公開團隊戰大廳。
+
+%d open
+開放%d個
+
+Looking for this week's lobbies...
+正在尋找本週的大廳……
+
+Looking for a raid to watch...
+正在尋找可觀看的團隊戰……
+
+Your lobby is open: the raid starts in 90 s, or once four are in.
+你的大廳已開放：團隊戰在90秒後或四人到齊時開始。
+
+Friends only: they join with the code beside Leave the lobby.
+僅限好友：他們用「離開大廳」旁邊的代碼加入。
+
+You left the lobby.
+你已離開大廳。
+
+Asking for this week's lobbies...
+正在查詢本週的大廳……
+
+That lobby is gone: refresh the board.
+該大廳已不存在：請重新整理列表。
+
+Joining the lobby...
+正在加入大廳……
+
+Raid lobbies are Showdown's.
+團隊戰大廳屬於對決。
+
+You're in a raid lobby already.
+你已在團隊戰大廳中。
+
+You're in an online room: start the raid from Raid boss there, or leave the room first.
+你在連線房間中：請在那裡從團隊頭目開始團隊戰，或先離開房間。
+
+The lobby couldn't open.
+無法開設大廳。
+
+That lobby couldn't be joined.
+無法加入該大廳。
+
+No raid to watch right now.
+現在沒有可觀看的團隊戰。
+
+The lobby list couldn't be reached.
+無法獲取大廳列表。
+
+No lobby was open: yours is, for others to find.
+沒有開放的大廳：你的大廳已開放，供他人尋找。
+
+The lobby closed.
+大廳已關閉。
+
+Reviews
+評價
+
+Standing ovations
+全場起立鼓掌次數
+
+Act I
+第一幕
+
+Act II
+第二幕
+
+Act III
+第三幕
+
+Raid again
+再來一次團隊戰

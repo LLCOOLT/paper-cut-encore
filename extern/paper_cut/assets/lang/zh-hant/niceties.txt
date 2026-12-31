@@ -1,0 +1,73 @@
+# Small comforts (port/src/common/niceties_pc.c, port/settings/features/niceties.cpp): See enemy HP, Longer timers, Warp home, Music carries on, Music on the map, Partner voices. An English line, then its translation, then a blank line.
+
+See enemy HP
+顯示敵人 HP
+
+Every enemy's HP shows as a Tattled one's does, before Goombella has Tattled it. Tattling still fills the Tattle Log.
+在 Goombella 用 Tattle 調查之前，每個敵人的 HP 也像調查過一樣顯示。Tattle 仍會記入 Tattle Log。
+
+Every enemy's HP shows before Goombella has Tattled it.
+在 Goombella 調查之前，每個敵人的 HP 也會顯示。
+
+See every enemy's HP before it's Tattled: Settings, Display, HUD and pop-ups.
+調查之前就能看到每個敵人的 HP：設定，畫面，HUD 與彈窗。
+
+Longer timers
+更長的計時
+
+The story's countdowns, like the Great Tree's time bomb, give twice the time. They already stop while a menu is open.
+劇情中的倒計時（比如大樹裡的定時炸彈）時間加倍。開啟選單時它們本來就會暫停。
+
+The story's countdowns give twice the time.
+劇情中的倒計時時間加倍。
+
+Warp home
+回家
+
+On the Journal's map, {Z} or its key takes Mario straight to Rogueport's plaza, when fast travel could.
+在旅行記錄的地圖上，按 {Z} 或點它的按鍵，只要能快速移動，瑪利歐就會直接回到惡棍鎮的廣場。
+
+On the Journal's map, {Z} takes Mario straight to Rogueport's plaza.
+在旅行記錄的地圖上，按 {Z} 瑪利歐就會直接回到惡棍鎮的廣場。
+
+Warp home: {Z} on the Journal's map takes Mario straight to Rogueport. Settings, Helpers, Travel and maps.
+回家：在旅行記錄的地圖上按 {Z}，瑪利歐直接回到惡棍鎮。設定，輔助，旅行與地圖。
+
+Needs Fast travel on.
+需要開啟快速移動。
+
+Music carries on
+音樂接著放
+
+Back in an area, its music picks up where it left off instead of starting over. The disc's soundtrack only.
+回到一個區域時，它的音樂從停下的地方接著放，而不是從頭開始。僅限光碟的配樂。
+
+Back in an area, its music picks up where it left off.
+回到一個區域時，它的音樂從停下的地方接著放。
+
+An area's music can pick up where it left off: Settings, Audio, Soundtrack.
+區域的音樂可以從停下的地方接著放：設定，聲音，配樂。
+
+Music on the map
+地圖上的音樂
+
+On the Journal's map, the place you pick plays its music softly. The room's own comes back as you leave the map.
+在旅行記錄的地圖上，選中的地點會輕輕播放它的音樂。離開地圖時，房間自己的音樂會回來。
+
+On the Journal's map, the place you pick plays its music softly.
+在旅行記錄的地圖上，選中的地點會輕輕播放它的音樂。
+
+Hear each place's music on the Journal's map: Settings, Audio, Soundtrack.
+在旅行記錄的地圖上聽每個地點的音樂：設定，聲音，配樂。
+
+Partner voices
+夥伴的聲音
+
+A partner makes a sound of its own when swapped in, on a level-up and when a duo move lands: now and then, at this volume. 0: off.
+夥伴換上場、升級以及雙人招式命中時，會發出自己的聲音：偶爾一次，按此音量。0：關閉。
+
+A partner makes a sound of its own when swapped in, on a level-up and when a duo move lands.
+夥伴換上場、升級以及雙人招式命中時，會發出自己的聲音。
+
+Partners can make sounds of their own as they join a fight or level up: Settings, Audio, Volume.
+夥伴在加入戰鬥或升級時可以發出自己的聲音：設定，聲音，音量。

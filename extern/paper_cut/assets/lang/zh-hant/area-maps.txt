@@ -1,0 +1,62 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Area maps (port/settings/features/area_maps.cpp, the second screen's Map page)
+
+Area map
+區域地圖
+
+Load a save file to see its maps.
+讀取存檔以檢視其地圖。
+
+%s: %d of %d rooms visited
+%s：已到訪 %d / %d 個房間
+
+Where Mario is
+瑪利歐所在位置
+
+(here)
+（此處）
+
+Area
+區域
+
+Mario isn't in an area with a map (a mode's room, a cutscene).
+瑪利歐不在有地圖的區域（模式的房間、過場動畫）。
+
+%d of %d rooms visited
+已到訪 %d / %d 個房間
+
+Still to find: %d Star Pieces, %d Shine Sprites
+尚未找到：%d 個 Star Pieces，%d 個 Shine Sprites
+
+Visited
+已到訪
+
+Not visited yet
+尚未到訪
+
+Exits not taken: %d
+未走過的出口：%d
+
+Star Pieces to find: %d
+待尋找的 Star Pieces：%d
+
+Shine Sprites to find: %d
+待尋找的 Shine Sprites：%d
+
+Walked
+已走過
+
+Not taken yet
+尚未走過
+
+Star Piece
+Star Pieces
+
+Shine Sprite
+Shine Sprites
+
+This area
+此區域
+
+Mario's house
+瑪利歐的家

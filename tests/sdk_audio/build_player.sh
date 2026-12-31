@@ -20,11 +20,12 @@ o=$OUT/$(echo "$f" | tr / _).o
 [ "$o" -nt "$f" ] && [ -z "$(find sdk/src/audio sdk/include/pce tests/sdk_audio -name '*.h' -newer "$o")" ] && exit 0
 case $f in
     extern/opus/*) [ -f "$o" ] || nice -n 10 "$CC" $OPUS -c "$f" -o "$o" ;;
+    extern/zstd/*) [ -f "$o" ] || nice -n 10 "$CC" -O2 -w -DZSTD_DISABLE_ASM -c "$f" -o "$o" ;;
     sdk/src/os/*|local/*|sdk/src/fs/*|host/*) nice -n 10 "$CXX" $FLAGS -c "$f" -o "$o" ;;
     *) nice -n 10 "$CXX" $FLAGS -include-pch $OUT/prefix.pch -c "$f" -o "$o" ;;
 esac
 X
-SOURCES="$(find extern/opus -name '*.c') $(ls sdk/src/audio/*.cpp sdk/src/os/*.cpp sdk/src/fs/*.cpp) \
+SOURCES="$(find extern/opus -name '*.c') $(ls extern/zstd/lib/common/*.c extern/zstd/lib/decompress/*.c sdk/src/audio/*.cpp sdk/src/os/*.cpp sdk/src/fs/*.cpp) \
 game/src/snd/target/audio_system.cpp game/src/snd/sound_3d_engine_gogo_s.cpp host/src/audio_output.cpp tests/sdk_audio/sound_check.cpp"
 SOURCES=$(echo $SOURCES | sed "s#sdk/src/os/internal.cpp#${INTERNAL:-sdk/src/os/internal.cpp}#")
 echo $SOURCES | tr ' ' '\n' | grep -v 'fiber\|_posix' | xargs -P "${1:-6}" -n 1 sh $OUT/one.sh || exit 1

@@ -1,0 +1,128 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Leaderboards (port/settings/features/boards.cpp, board_run_aurora.c, replay.cpp's run), in Deutsch: an English line, then its translation, then a blank line.
+
+Leaderboards
+排行榜
+
+Boss rush (mid-game)
+頭目連戰（遊戲中期）
+
+Boss rush (late game)
+頭目連戰（遊戲後期）
+
+Run finished and saved: check and upload it in Modes > Leaderboards.
+挑戰完成並已儲存：請在「模式 > 排行榜」中驗證並上傳。
+
+The run ended before its end: saved as a replay, not for the board.
+挑戰未完成就結束了：已儲存為重播，不計入排行榜。
+
+Your run on this board is as fast or faster.
+你在此排行榜上的記錄同樣快或更快。
+
+The board's runs are all faster.
+排行榜上的記錄都比這更快。
+
+No more of those today: try tomorrow.
+今天不能再上傳了：請明天再試。
+
+That replay is larger than a board keeps.
+該重播超出了排行榜可儲存的大小。
+
+That run isn't on the board any more.
+該記錄已不在排行榜上。
+
+Leaderboards aren't on this relay yet.
+此中繼伺服器暫不支援排行榜。
+
+The run's replay couldn't be read.
+無法讀取該記錄的重播。
+
+Uploaded: number %d on the board.
+已上傳：排行榜第 %d 名。
+
+The replay couldn't be downloaded.
+無法下載重播。
+
+The game can't start again here to play it.
+遊戲無法在此重新啟動來播放它。
+
+Checked: the run took the same %s here.
+已驗證：該記錄在此同樣用時 %s。
+
+Checked: the run didn't play out the same here.
+已驗證：該記錄在此的結果不同。
+
+Uploading...
+上傳中...
+
+%s: %s so far (the run: %s)
+%s：目前 %s（該記錄：%s）
+
+the clock starts on floor 1
+計時從第1層開始
+
+starting in the field
+從野外開始
+
+Leaderboards need the online relay, which this build has none of.
+排行榜需要連線中繼伺服器，而此版本沒有。
+
+Board
+排行榜
+
+Fetching the board...
+正在獲取排行榜...
+
+The board couldn't be fetched.
+無法獲取排行榜。
+
+No runs on this board yet: be the first.
+此排行榜還沒有記錄：來當第一個吧。
+
+checked by %d, differed for %d
+%d 人驗證，%d 人結果不同
+
+checked by %d
+%d 人驗證
+
+Watch plays the run's replay (the game starts again); as it ends, this game tells the board whether it played out the same here.
+「觀看」會播放該記錄的重播（遊戲將重新開始）；結束時，本遊戲會告訴排行榜在此是否結果相同。
+
+Downloading the replay...
+正在下載重播...
+
+Record a run
+錄製挑戰
+
+Restart and record a run
+重新開始並錄製挑戰
+
+The game starts again from where you are, recording; the clock starts as you enter the Pit's floor 1 and stops on floor 100. Then check and upload it below.
+遊戲將從當前位置重新開始並錄製；進入 Pit 第1層時開始計時，到第100層停止。然後在下方驗證並上傳。
+
+The game starts again from where you are, recording, and the boss rush starts in the field with this board's loadout; the clock stops as the last boss falls. Then check and upload it below.
+遊戲將從當前位置重新開始並錄製，頭目連戰以此排行榜的配置在野外開始；最後一個頭目倒下時計時停止。然後在下方驗證並上傳。
+
+Recording needs a file in play (quick resume's save) and a game that can start itself again (not on phones and tablets).
+錄製需要正在遊玩的存檔（快速繼續的存檔），且遊戲能自行重新啟動（手機和平板不支援）。
+
+Your runs
+你的記錄
+
+checked
+已驗證
+
+didn't play out the same
+結果不同
+
+not checked yet
+尚未驗證
+
+Check and upload
+驗證並上傳
+
+None for this board yet (finished runs of this version are kept in the replays folder).
+此排行榜還沒有（此版本完成的記錄儲存在重播資料夾中）。
+
+Check and upload plays the run back (the game starts again): only a run that plays out the same goes on the board, with your name from the Multiplayer tab.
+「驗證並上傳」會重新播放該記錄（遊戲將重新開始）：只有結果相同的記錄才會上榜，並使用「多人遊戲」頁中的名字。

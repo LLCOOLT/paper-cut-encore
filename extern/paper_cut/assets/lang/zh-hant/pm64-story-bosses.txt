@@ -1,0 +1,14 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper Mario 64 bosses in the story (port/src/aurora/pm64_story_aurora.c, pm64_media.cpp)
+
+Paper Mario 64 bosses in the story
+劇情中的 Paper Mario64頭目
+
+With your Paper Mario ROM linked: each Paper Mario boss comes to Rogueport as the story reaches it (Jr. Troopa once Goombella joins, the Koopa Bros. once Koops does, and so on; the Crystal King, Kammy Koopa and Bowser near the end) and waits there until it's beaten. Walk into it or talk to it to fight, scaled to your level; lose and it's still there. Off: they're fought from the Paper Mario 64 boss list and the board.
+關聯 Paper Mario ROM 後：劇情進行到時，每個 Paper Mario 頭目都會來到惡棍鎮（Goombella 加入後是 Jr. Troopa，Koops 加入後是 Koopa Bros.，以此類推；Crystal King、Kammy Koopa 和庫巴在接近結局時），並一直等到被擊敗。走過去碰它或和它說話即可戰鬥，強度按你的等級調整；輸了它也還在。關：從 Paper Mario64頭目列表和公告板挑戰。
+
+Koopa Bros., ready to strike a pose! Which of our fights is it this time?<o>
+Koopa Bros.，擺好姿勢準備出擊！這次要打我們的哪一場？<o>
+
+Our fortress
+我們的要塞

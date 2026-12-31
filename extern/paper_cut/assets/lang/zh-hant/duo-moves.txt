@@ -1,0 +1,123 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Duo moves (port/settings/features/duo_moves.cpp, port/src/common/duo_pc.c) (Deutsch)
+
+Duo moves
+雙人招式
+
+Co-op and versus
+合作與對戰
+
+Always
+總是
+
+Team attacks where Mario and the partner strike together, at the end of their move lists. With two players each presses {A}; alone, {A} is Mario's and {B} the partner's.
+瑪利歐與同伴一同出手的組合攻擊，位於他們招式列表的末尾。兩名玩家時各按{A}；單人時，{A}為瑪利歐，{B}為同伴。
+
+Twin Bonk
+雙重頭鎚
+
+Shell Stomp
+龜殼踩踏
+
+Flutter Drop
+翩翩落下
+
+Cloud Crush
+雲朵碾壓
+
+Shade Smash
+黑影重擊
+
+Blast Bounce
+爆炸彈跳
+
+Slap Smash
+巴掌重擊
+
+Mario and Goombella stomp the same\nenemy, one right after the other.
+瑪利歐和 Goombella 接連\n踩踏同一個敵人。
+
+Koops's shell slams in as Mario\nlands on top. Press together!
+瑪利歐落在敵人身上時，Koops 的\n龜殼撞過來。一起按！
+
+Yoshi pounds the enemy first,\nthen Mario stomps it.
+耀西先猛擊敵人，\n瑪利歐再踩上去。
+
+Mash together, then Flurrie and\nMario drop onto one enemy.
+一起連打，然後 Flurrie 和\n瑪利歐落向同一個敵人。
+
+Vivian's Shade Fist and Mario's\nhammer. It can burn the enemy.
+Vivian 的 Shade Fist 加上瑪利歐的\n鎚子。可能使敵人燒傷。
+
+Mash to light the fuse: Bobbery\nblows up as Mario lands.
+連打點燃引線：瑪利歐落地時\nBobbery 隨之爆炸。
+
+Ms. Mowz slaps the enemy, then\nMario's hammer follows through.
+Ms. Mowz 扇敵人巴掌，\n瑪利歐的鎚子緊隨其後。
+
+A duo move needs Mario and the\npartner both still to have their move.
+雙人招式需要瑪利歐和\n同伴都還未行動。
+
+Press {A} as Mario hits and {B} as your partner hits!
+瑪利歐命中時按{A}，同伴命中時按{B}！
+
+Each player presses {A} as their hero hits!
+各玩家在自己的角色命中時按{A}！
+
+Mash {A} for Mario and {B} for your partner!
+連打{A}操作瑪利歐，連打{B}操作同伴！
+
+Both players mash {A}!
+兩名玩家一起連打{A}！
+
+Bonk Barrage
+連環頭鎚
+
+Mash together, then both stomp.\nIt can leave the enemy dizzy.
+一起連打，然後兩人一起踩下。\n可能使敵人暈眩。
+
+Shell Quake
+龜殼震地
+
+Koops's shell and Mario's hammer\nat once. It can daze the enemy.
+Koops 的龜殼與瑪利歐的鎚子\n同時出擊。可能使敵人暈眩。
+
+Yoshi Rush
+耀西衝擊
+
+Mash together, then Yoshi and\nMario pound one enemy hard.
+一起連打，然後耀西和\n瑪利歐一起重擊一個敵人。
+
+Gale Crush
+狂風碾壓
+
+Mario stomps, Flurrie slams down.\nIt can put the enemy to sleep.
+瑪利歐踩下，Flurrie 壓下。\n可能使敵人睡著。
+
+Inferno Smash
+烈焰重擊
+
+Mash together: Vivian's fire and\nMario's hammer. It burns.
+一起連打：Vivian 的火焰加上\n瑪利歐的鎚子。會造成燒傷。
+
+Mega Blast
+超級爆破
+
+Bobbery's big blast as Mario\nlands. Press together!
+瑪利歐落地時 Bobbery\n大爆炸。一起按！
+
+Dizzy Smash
+暈眩重擊
+
+Ms. Mowz's slap and Mario's hammer.\nIt can leave the enemy dizzy.
+Ms. Mowz 的巴掌加上瑪利歐的鎚子。\n可能使敵人暈眩。
+
+# 0.6.0: the duo moves played as the Bros. Attacks are (a cue over each one, duo_pc.c)
+Press {A} on Mario's cue and {B} on your partner's!
+瑪利歐的提示時按{A}，同伴的提示時按{B}！
+
+Each player presses {A} on their own cue!
+每位玩家在自己的提示時按{A}！
+
+Only Mario's partner can.
+只有瑪利歐的夥伴可以。

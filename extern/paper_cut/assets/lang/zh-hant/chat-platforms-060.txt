@@ -1,0 +1,110 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Crowd Control's chat from other sites (Kick, Rumble, Pomf.tv, Social Stream Ninja, several at once) (port/settings/features/crowd_control.cpp, crowd_chat.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Chat from
+聊天來源
+
+Kick channel
+Kick頻道
+
+The channel's name, as in kick.com/<name>, or its chatroom number. Its public chat is read as a guest: no account needed.
+頻道名稱，如kick.com/<name>中的名稱，或其聊天室編號。以訪客身份讀取公開聊天：無需帳號。
+
+Rumble API address
+Rumble API位址
+
+That isn't a Rumble Live Stream API address (https://rumble.com/...).
+這不是Rumble直播API位址（https://rumble.com/...）。
+
+Your Live Stream API address, from rumble.com/account/livestream-api. It holds your key: kept on this device only, hidden here and never written to the log. Read every 10 seconds.
+你的直播API位址，來自rumble.com/account/livestream-api。它包含你的金鑰：僅儲存在此裝置上，在此隱藏顯示，絕不寫入日誌。每10秒讀取一次。
+
+Connecting to Kick's chat of %s...
+正在連線%s的Kick聊天...
+
+Reading the Kick chat of %s.
+正在讀取%s的Kick聊天。
+
+Kick's chat server didn't take the connection
+Kick的聊天伺服器拒絕了連線
+
+Kick's chat server closed the chat
+Kick的聊天伺服器關閉了聊天
+
+no channel by that name on Kick
+Kick上沒有這個名稱的頻道
+
+Kick's site turned the channel lookup away; type the channel's chatroom number instead
+Kick網站拒絕了頻道查詢；請改為輸入頻道的聊天室編號
+
+that isn't a Rumble Live Stream API address
+這不是Rumble直播API位址
+
+Connecting to your Rumble live stream...
+正在連線你的Rumble直播...
+
+Rumble asks to slow down; reading every %d seconds.
+Rumble要求放慢速度；改為每 %d 秒讀取一次。
+
+Rumble didn't take the address; copy it again from your account's Live Stream API page
+Rumble不接受該位址；請從你帳號的直播API頁面重新複製
+
+Rumble's answer wasn't readable
+無法讀取Rumble的回應
+
+Reading your Rumble live stream's chat.
+正在讀取你的Rumble直播聊天。
+
+No live stream on Rumble right now; looking again every %d seconds.
+Rumble上目前沒有直播；每 %d 秒重新尋找。
+
+Where viewers' commands come from: one site's chat, or several sites' at once when you stream to them all.
+觀眾指令的來源：一個網站的聊天，或同時向多個網站直播時的多個聊天。
+
+Chat from other sites
+來自其他網站的聊天
+
+The Streaming tab's chat can come from Kick, Rumble, Pomf.tv or Social Stream Ninja too, or several at once; once on: Streaming.
+「直播」分頁的聊天也可以來自Kick、Rumble、Pomf.tv或Social Stream Ninja，或同時來自多個；開啟後：直播。
+
+Several at once
+同時多個
+
+Social Stream Ninja session ID
+Social Stream Ninja會話ID
+
+Your session's ID from Social Stream Ninja, with Send chat messages to API server on there. It gathers the chats of the sites you add to it (Feednom sends its own). Kept on this device only, hidden here and never written to the log.
+你在Social Stream Ninja的會話ID，需在那裡開啟「Send chat messages to API server」。它會彙集你新增的網站的聊天（Feednom會自行傳送）。僅儲存在此裝置上，在此隱藏顯示，絕不寫入日誌。
+
+Pomf.tv channel
+Pomf.tv頻道
+
+The channel's name, as in pomf.tv/stream/<name>. Its chat is read as the site's guests read it: no account needed.
+頻道名稱，如pomf.tv/stream/<name>中的名稱。以網站訪客的方式讀取聊天：無需帳號。
+
+Every site below with a channel set is read at once; one cooldown for them all.
+下方所有設定了頻道的網站會同時讀取；共用一個冷卻時間。
+
+Connecting to Pomf.tv's chat of %s...
+正在連線%s的Pomf.tv聊天...
+
+Reading the Pomf.tv chat of %s.
+正在讀取%s的Pomf.tv聊天。
+
+no Social Stream Ninja session ID
+沒有Social Stream Ninja會話ID
+
+Connecting to your Social Stream Ninja session...
+正在連線你的Social Stream Ninja會話...
+
+Reading your Social Stream Ninja session's chat.
+正在讀取你的Social Stream Ninja會話聊天。
+
+Kick's chat server didn't answer (%s)
+Kick 的聊天伺服器沒有回應（%s）
+
+Kick's chat server turned the connection away (Kick may have changed its chat)
+Kick 的聊天伺服器拒絕了連線（Kick 可能更改了聊天）
+
+Connected to Social Stream Ninja; waiting for chat (Send chat messages to API server must be on)
+已連線到 Social Stream Ninja，正在等待聊天（需要開啟 Send chat messages to API server）

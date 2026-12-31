@@ -35,6 +35,7 @@ Mods and patches for the GameCube game can't work: this is another program with 
     mods/NAME/lua/main.lua       a script: LUA_MODDING.md
     mods/NAME/lib/SYSTEM/...     a library: MOD_LIBRARIES.md
     mods/NAME/lang/...           the program's own menus in another language: LANGUAGE_PACKS.md
+    mods/NAME/translation.txt    makes the mod a translation of the game: TRANSLATIONS.md
 
 `examples/mods` has a small mod of each kind to copy from. "New mod" on the page writes one of your own to begin
 with, and with it a folder `names`: what the game calls its items, enemies, attacks, shops and rooms, and the sounds you have
@@ -55,7 +56,7 @@ program (`exefs`, `.ips`, `.pchtxt`) mean nothing here and are left out.
 
 ### texts/: text
 
-Also for a translation into another language. Each line is `LABEL = text`, in UTF-8, with the labels of the
+Also for a translation into another language ([Translations](TRANSLATIONS.md)). Each line is `LABEL = text`, in UTF-8, with the labels of the
 game's message files. `\n` is a new line and `\p` a new page. The game's tags are `{GROUP.TYPE}` or `{GROUP.TYPE:BYTES}`,
 with the bytes in hexadecimal; `{/GROUP.TYPE}` ends a stretch. Letters that the game's font of your language doesn't have
 need a font in `romfs`. Settings, General, Language can write a mod with all of the game's texts and their labels to begin

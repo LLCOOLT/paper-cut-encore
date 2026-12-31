@@ -3,6 +3,7 @@
 // they are, and the switch of it, is Paper Cut's (Saves > Settings per save file).
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 
 #include <algorithm>
 #include <filesystem>
@@ -19,6 +20,9 @@
 #include "port/save_files.h"
 #include "port/settings.h"
 #include "port/statesync.h"
+
+extern "C" int portConsoleAccurateCovers(const char* key);                // extern/paper_cut/settings/features/console_accurate.cpp
+extern "C" int portConsoleAccurateKept(const char* key, int* value);
 
 namespace pce {
 namespace file_settings {
@@ -47,6 +51,18 @@ void RemoveOldest() {
     }
 }
 
+// A day's seed has put its own rules in place of the player's (port/save_files.h). Until they are back this file is there: what the
+// saves keep is their own, and what is set is no change of the player's.
+stdfs::path GetDayFile() { return shared::GetSaveFolder() / "file_settings_day.txt"; }
+bool IsDay() {
+    std::error_code error;
+    return stdfs::exists(GetDayFile(), error);
+}
+bool s_IsLoadedSince = false;  // a file was loaded since then: its rules are its own
+bool s_IsOwnBack = false;      // the settings that are put back are another file's
+
+std::string GetPlayed() { return shared::IsInGame() ? "file " + std::to_string(shared::GetSlot()) : "title"; }
+
 /** The values as they are now, a line each. */
 std::vector<std::string> GetLines() {
     std::vector<std::string> lines;
@@ -54,7 +70,9 @@ std::vector<std::string> GetLines() {
     for (int i = 0; const char* key = portSaveFilesPerFileKeyAt(i); i++) {
         const int* const value = portSettingsFind(key);
         if (value != nullptr) {
-            lines.push_back(std::string(key) + "=" + std::to_string(*value));
+            int own = *value;
+            portConsoleAccurateKept(key, &own);  // (while the original's are in place, the player's own)
+            lines.push_back(std::string(key) + "=" + std::to_string(own));
         }
     }
     return lines;
@@ -66,7 +84,7 @@ stdfs::path GetSeenFile() { return shared::GetSaveFolder() / "file_settings_seen
 std::vector<std::string> s_Seen;  // while a file is played: what was written last
 
 void Keep(int slot, const std::string&) {
-    if (IsOthers()) {
+    if (IsOthers() || (IsDay() && !s_IsLoadedSince)) {
         return;
     }
     const std::vector<std::string> lines = GetLines();
@@ -92,25 +110,17 @@ std::map<std::string, std::string> ReadValues(const stdfs::path& file) {
     return values;
 }
 
-/** A setting the save knows nothing of (saved before there was one, or elsewhere) stays as it is set now. */
-void Load(int slot) {
-    if (IsOthers() || portSaveFilesPerFileKeyAt(0) == nullptr) {
-        return;
-    }
-    const std::string mark = shared::GetSaveMark(slot);
-    const stdfs::path file = GetFolder() / (mark + ".txt");
-    std::error_code error;
-    if (mark.empty() || !stdfs::exists(file, error)) {
-        return;
-    }
+/** The settings that a save has, put in place; what was changed since it was played stays, if `keepsNewer`. */
+int Put(const stdfs::path& file, bool keepsNewer) {
     const std::map<std::string, std::string> values = ReadValues(file), seen = ReadValues(GetSeenFile());
     int changed = 0;
     for (int i = 0; const char* key = portSaveFilesPerFileKeyAt(i); i++) {
         const auto found = values.find(key);
         int* const value = portSettingsFind(key);
         const auto before = seen.find(key);
-        const bool isNewer = value != nullptr && before != seen.end() && atoi(before->second.c_str()) != *value;
-        if (found != values.end() && value != nullptr && !isNewer && *value != atoi(found->second.c_str())) {
+        const bool isNewer = keepsNewer && value != nullptr && before != seen.end() && atoi(before->second.c_str()) != *value;
+        if (found != values.end() && value != nullptr && !isNewer && portConsoleAccurateCovers(key) == 0 &&
+            *value != atoi(found->second.c_str())) {
             *value = atoi(found->second.c_str());
             changed++;
         }
@@ -119,6 +129,22 @@ void Load(int slot) {
         portSettingsApply();
         portSettingsSaveSoon();
     }
+    return changed;
+}
+
+/** A setting the save knows nothing of (saved before there was one, or elsewhere) stays as it is set now. */
+void Load(int slot) {
+    if (IsOthers() || portSaveFilesPerFileKeyAt(0) == nullptr) {
+        return;
+    }
+    s_IsLoadedSince = true;
+    const std::string mark = shared::GetSaveMark(slot);
+    const stdfs::path file = GetFolder() / (mark + ".txt");
+    std::error_code error;
+    if (mark.empty() || !stdfs::exists(file, error)) {
+        return;
+    }
+    const int changed = Put(file, !IsDay());
     fprintf(stderr, "[file settings] file %d: its settings are set, %d are others than before\n", slot, changed);
 }
 
@@ -157,3 +183,59 @@ int GetOfFile(int slot, const char* key, int otherwise) {
 
 }  // namespace file_settings
 }  // namespace pce
+
+extern "C" {
+
+const char* portSaveFilesSettingsOf(void) {
+    static std::string s_Of;
+    s_Of = pce::file_settings::GetPlayed();
+    return s_Of.c_str();
+}
+
+int portSaveFilesSettingsDay(void) {
+    using namespace pce::file_settings;
+    if (pce::shared::IsInGame() && !IsDay()) {
+        Keep(pce::shared::GetSlot(), "");  // (as they are now, before the day's)
+    }
+    s_IsLoadedSince = false;
+    return pce::shared::WriteLines(GetDayFile(), {"day"}) ? 1 : 0;
+}
+
+int portSaveFilesPutBackBegin(const char* of, int day) {
+    using namespace pce::file_settings;
+    std::error_code error;
+    const std::string mark = pce::shared::IsInGame() ? pce::shared::GetSaveMark(pce::shared::GetSlot()) : "";
+    s_IsOwnBack = of[0] != '\0' && GetPlayed() != of && !mark.empty() && (day == 0 || s_IsLoadedSince) &&
+                  stdfs::exists(GetFolder() / (mark + ".txt"), error) && portSaveFilesPerFileKeyAt(0) != nullptr;
+    return s_IsOwnBack ? 0 : 1;
+}
+
+int portSaveFilesPerFile(const char* key) {
+    for (int i = 0; const char* own = portSaveFilesPerFileKeyAt(i); i++) {
+        if (strcmp(own, key) == 0) {
+            return 1;
+        }
+    }
+    return 0;
+}
+
+int portSaveFilesPutBackEnd(void) {
+    using namespace pce::file_settings;
+    std::error_code error;
+    if (s_IsOwnBack) {
+        Put(GetFolder() / (pce::shared::GetSaveMark(pce::shared::GetSlot()) + ".txt"), false);
+        portSettingsSave();
+    }
+    s_IsOwnBack = false;
+    if (portSettingsSaved() == 0) {
+        return 0;
+    }
+    stdfs::remove(GetDayFile(), error);
+    const std::vector<std::string> lines = GetLines();
+    if (!lines.empty()) {
+        pce::shared::WriteLines(GetSeenFile(), lines);  // (no change of the player's: the next file has its own)
+    }
+    return 1;
+}
+
+}  // extern "C"

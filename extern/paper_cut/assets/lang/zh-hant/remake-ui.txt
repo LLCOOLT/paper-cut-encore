@@ -1,0 +1,109 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Remake menus and windows (port/settings/features/remake_ui.cpp, Experimental with "remake_icons"; docs/REMAKE_ICONS.md)
+# The Start menu's labels over the remake's blank tabs (port/src/aurora/remake_labels_aurora.c)
+# The file select's and name entry's labels over the remake's blank tabs (w/us/name.tpl)
+
+Remake menus and windows
+重製版選單和視窗
+
+Speech balloons and menu frames rebuilt from the remake's, made once on this device from the folder you extracted from your own copy of the remake. The game's text and menus stay where they are. They show from the next start.
+對話氣泡和選單邊框按重製版重建，在本裝置上用你從自己的重製版中提取的資料夾製作一次。遊戲的文字和選單位置不變。從下次啟動起顯示。
+
+The remake's windows are there.
+重製版的視窗已就緒。
+
+The remake's windows aren't in that folder. Pick the remake's whole romfs folder: ui/cmn is one of the folders in it.
+該資料夾中沒有重製版的視窗。請選擇重製版的整個 romfs 資料夾：ui/cmn 是其中的一個資料夾。
+
+Ready: %d window pieces.
+就緒：%d個視窗部件。
+
+Done: %s window pieces made; the rest stay the game's own.
+完成：已製作%s個視窗部件；其餘保持遊戲原樣。
+
+Prepare remake windows
+準備重製版視窗
+
+Delete these windows
+刪除這些視窗
+
+Couldn't read your disc's windows.
+無法讀取光碟中的視窗。
+
+Not enough free space: about 0.1 GB needed.
+可用空間不足：約需0.1 GB。
+
+Gear
+持有物品
+
+Important Things
+重要道具
+
+All Badges
+所有徽章
+
+Equipped Badges
+已裝備的徽章
+
+ABC
+ABC
+
+BP Needed
+所需BP
+
+Types (sort)
+種類（排序）
+
+Number (sort)
+編號（排序）
+
+Place (sort)
+獲得地點（排序）
+
+Mono
+單聲道
+
+Surround
+環繞聲
+
+Erase Data
+刪除資料
+
+Copy Data
+複製資料
+
+Sound Settings
+聲音設定
+
+Rumble Settings
+震動設定
+
+On (rumble)
+開（震動）
+
+Off (rumble)
+關（震動）
+
+Eastern Hills
+東邊的山丘
+
+The Arena
+鬥技場
+
+Snowfield
+雪原
+
+Rolling hills on the road east, toward an old stone fortress.
+東行路上起伏的丘陵，通往一座古老的石頭要塞。
+
+An old stone fortress standing in the eastern hills.
+矗立在東部丘陵中的古老石頭要塞。
+
+Where fighters battle their way up the ranks, high above the clouds.
+鬥士們在雲端之上一路戰鬥、攀升排名的地方。
+
+A luxury train running east to faraway towns.
+開往東方遙遠城鎮的豪華列車。
+
+A snowy field where a pipe comes out, west of a little village.
+一片雪原，有根水管通到這裡，位於一個小村莊的西邊。

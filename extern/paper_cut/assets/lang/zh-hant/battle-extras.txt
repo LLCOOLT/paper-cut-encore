@@ -1,0 +1,896 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Battle extras: grades, the Paper Cut badge set and dishes, the badge maker, battle puzzles, the Enemy maker (port/settings/features/battlex.cpp) (Deutsch)
+
+Battle grades
+戰鬥評價
+
+Each battle won is graded D to S for its Stylish moves, Superguards, damage taken and turns, shown for a moment after it; an S pays a few more coins, an A one more.
+每場勝利的戰鬥按華麗動作、Superguard、所受傷害和回合數評為 D 到 S 級，戰鬥後短暫顯示；S 級多給幾枚金幣，A 級多給一枚。
+
+Paper Cut badge set
+Paper Cut 徽章系列
+
+Twelve new badges, each mixing two or three of the game's, sold by a Toad in Rogueport's plaza after the prologue. A save holding them no longer works on a GameCube.
+十二個新徽章，每個融合兩三個遊戲原有徽章，序幕後由惡棍鎮廣場的 Toad 出售。持有它們的存檔無法再在 GameCube 上使用。
+
+Paper Cut badges
+Paper Cut 徽章
+
+Zess T.'s new dishes
+Zess T. 的新料理
+
+Sixteen new dishes from pairs of ingredients with no recipe of their own (they made a Mistake before), to be found by trying: attack, defence, regeneration, dodging, moving twice. They aren't in the Recipe Log.
+用沒有專屬食譜的食材組合（以前會做出失敗料理）做出的十六道新料理，需要嘗試才能發現：攻擊、防禦、回復、閃避、行動兩次。不會收錄在料理列表中。
+
+Badge maker
+徽章製作器
+
+Battle puzzles
+戰鬥謎題
+
+Use my enemies
+使用我的敵人
+
+Every enemy of a kind changed in the Enemy maker below is your version, in every battle (online, the host's).
+在下方敵人製作器中修改過的每種敵人，在每場戰鬥中都是你的版本（連線時以房主的為準）。
+
+Enemy maker
+敵人製作器
+
+Badge
+徽章
+
+ (%d BP, %d coins)
+ （%d BP，%d 金幣）
+
+Make a badge out of up to four of the game's badges: it does all they do, for the BP they cost together (one less for each past the first). The Paper Cut merchant in Rogueport's plaza sells it.
+用最多四個遊戲原有徽章製作一個徽章：具備它們的全部效果，BP 為它們的總和（第一個之外每個減一）。惡棍鎮廣場的 Paper Cut 商人會出售它。
+
+Effect
+效果
+
+Looks like
+外觀
+
+Saved: the merchant has it now.
+已儲存：商人現在有貨了。
+
+(empty)
+（空）
+
+Make
+製作
+
+My badge
+我的徽章
+
+(no name)
+（無名稱）
+
+That isn't a badge code.
+這不是徽章代碼。
+
+Every slot is full: clear one first.
+所有欄位已滿：請先清空一個。
+
+Added: the merchant has it now.
+已新增：商人現在有貨了。
+
+Online, made badges are called Custom Badge 1-8 and do what the host's do.
+連線時，製作的徽章稱為自訂徽章 1-8，效果以房主的為準。
+
+The badges
+徽章列表
+
+Win in 1 turn
+1 回合內獲勝
+
+Win in %d turns
+%d 回合內獲勝
+
+, without items
+，不使用道具
+
+, without being hurt
+，不受傷害
+
+, without jumping
+，不使用跳躍
+
+, without the hammer
+，不使用鎚子
+
+No such puzzle.
+沒有這個謎題。
+
+Solved "%s" in %d turns!
+解開了「%s」，用了 %d 回合！
+
+"%s" not solved: try again.
+「%s」未解開：再試一次。
+
+Fixed battles to win under a condition, like chess puzzles: Mario's level, partner, badges and items are set for each. Mario comes back as he was, where he was, won or lost.
+在條件下獲勝的固定戰鬥，類似國際象棋殘局：每題設定瑪利歐的等級、同伴、徽章和道具。無論勝負，瑪利歐都會恢復原樣，回到原處。
+
+Today's puzzle
+今日謎題
+
+Load a file to play them.
+讀取存檔後即可遊玩。
+
+Show the hints
+顯示提示
+
+%d of %d solved
+已解開 %d / %d
+
+ (solved)
+ （已解開）
+
+Give up
+放棄
+
+Today's puzzle: 
+今日謎題：
+
+%s  Turn %d of %d
+%s  第 %d / %d 回合
+
+Enemy
+敵人
+
+HP %d%% %+d, attack %+d, defence %+d, size %d%%
+HP %d%% %+d，攻擊 %+d，防禦 %+d，大小 %d%%
+
+, %d more coins
+，多 %d 金幣
+
+Name (empty: its own)
+名稱（留空：原名）
+
+HP added
+HP 增加
+
+Attack
+攻擊
+
+Defence
+防禦
+
+Size
+大小
+
+Move
+招式
+
+Coins when beaten
+打敗後的金幣
+
+Tattle (empty: its own)
+Tattle（留空：原內容）
+
+Your own versions of the game's enemies: stronger, tougher, bigger, another colour, with a move taken from another enemy and your own Tattle. With the switch below on, every enemy of a kind you changed is your version, in the story, challenges and battle puzzles (online, the host's).
+你自己版本的遊戲敵人：更強、更耐打、更大、換顏色、使用其他敵人的招式以及你自己的 Tattle。開啟下方開關後，你修改過的每種敵人在故事、挑戰和戰鬥謎題中都是你的版本（連線時以房主的為準）。
+
+New enemy
+新敵人
+
+That isn't an enemy code.
+這不是敵人代碼。
+
+Eight is the most: remove one first.
+最多八個：請先移除一個。
+
+Added.
+已新增。
+
+Battle grade: %s
+戰鬥評價：%s
+
+%d Stylish, %d Superguards, %d damage taken, %d turns
+華麗動作 %d 次，Superguard %d 次，受到 %d 傷害，%d 回合
+
+ (+%d coins)
+ （+%d 金幣）
+
+Custom Badge %d
+自訂徽章 %d
+
+A badge made with the badge maker: the effects of the badges it was made from.
+用徽章製作器製作的徽章：具備其原料徽章的效果。
+
+Hey there! I'm a travelling badge folder.<p>Every badge I sell is folded from two or three you know, so one does the work of all of them.<p>Take a look!<k>
+你好！我是旅行的徽章摺紙師。<p>我賣的每個徽章都由兩三個你熟悉的徽章折成，一個就能頂它們全部。<p>來看看吧！<k>
+
+Come back any time!<k>
+隨時歡迎再來！<k>
+
+Not enough coins, I'm afraid.<k>
+恐怕金幣不夠哦。<k>
+
+You can't carry any more badges!<k>
+你帶不了更多徽章了！<k>
+
+Thanks! Fold it with care.<p>Anything else?<k>
+謝謝！請好好使用。<p>還需要什麼嗎？<k>
+
+Sorry, I'm all sold out for now.<k>
+抱歉，現在全賣光了。<k>
+
+Glass Cannon
+玻璃大炮
+
+Mario's attack goes up by 2, but he takes double damage.
+瑪利歐的攻擊力提升 2，但受到的傷害加倍。
+
+Paper Armor
+紙鎧甲
+
+Mario's defence goes up by 2, but his attack drops by 1.
+瑪利歐的防禦力提升 2，但攻擊力下降 1。
+
+Second Wind
+重振旗鼓
+
+Now and then, Mario gets back 1 HP and 1 FP at the start of a turn.
+有時瑪利歐會在回合開始時恢復 1 HP 和 1 FP。
+
+Charmed Life
+吉星高照
+
+Enemies miss Mario more often, far more when he's in Danger.
+敵人更常打不中瑪利歐，危險狀態下更是如此。
+
+Leech Fold
+吸取摺紙
+
+Mario's attacks heal him 1 HP and 1 FP, but hit 2 weaker.
+瑪利歐的攻擊為他恢復 1 HP 和 1 FP，但傷害減少 2。
+
+Showstopper
+一鳴驚人
+
+Appeals fill far more Star Power, and items used give coins back.
+Appeal 時 Star Power 大幅增加，使用道具會返還金幣。
+
+Rush Hour
+高峰時刻
+
+Mario's attack goes up by 2 in Danger and by 5 in Peril.
+危險狀態下瑪利歐的攻擊力提升 2，極度危險狀態下提升 5。
+
+Charge Kit
+蓄力套裝
+
+Charge and Super Charge in Mario's Tactics menu.
+瑪利歐的戰術選單中加入蓄力和 Super Charge。
+
+Stomp Kit
+踩踏套裝
+
+Power Jump and Multibounce, one badge.
+Power Jump 和 Multibounce，合為一個徽章。
+
+Hammer Kit
+鎚子套裝
+
+Power Smash and Hammer Throw, one badge.
+Power Smash 和 Hammer Throw，合為一個徽章。
+
+Treasure Nose
+尋寶鼻
+
+More hearts, flowers and items from enemies Mario beats.
+瑪利歐打敗的敵人掉落更多愛心、花朵和道具。
+
+Paper Shield P
+紙盾 P
+
+The partner's defence goes up by 1; enemies miss them more in Danger.
+同伴的防禦力提升 1；危險狀態下敵人更常打不中同伴。
+
+Glass Cannon Cake
+玻璃大炮蛋糕
+
+Attack +2 for 3 turns, but defence -1. Restores 5 HP.
+3 回合內攻擊 +2，但防禦 -1。恢復 5 HP。
+
+Paper Armor Stew
+紙鎧甲燉菜
+
+Defence +2 for 3 turns. Restores 5 HP.
+3 回合內防禦 +2。恢復 5 HP。
+
+Second Wind Tea
+重振旗鼓茶
+
+Restores 2 HP and 2 FP each turn for 5 turns.
+5 回合內每回合恢復 2 HP 和 2 FP。
+
+Charmed Crepe
+吉星可麗餅
+
+Makes you hard to hit for 3 turns. Restores 5 HP.
+3 回合內難以被擊中。恢復 5 HP。
+
+Leech Linguine
+吸取意麵
+
+Restores 10 HP and 5 FP, then 1 HP a turn for 4 turns.
+恢復 10 HP 和 5 FP，之後 4 回合內每回合恢復 1 HP。
+
+Encore Parfait
+安可芭菲
+
+Lets you move twice a turn for 2 turns.
+2 回合內每回合可行動兩次。
+
+Rush Hour Curry
+高峰咖哩
+
+Attack +3 for 2 turns. Restores 3 HP.
+2 回合內攻擊 +3。恢復 3 HP。
+
+Charge Cookies
+蓄力餅乾
+
+Charges your next attack by 3. Restores 5 FP.
+下一次攻擊蓄力 3。恢復 5 FP。
+
+Stomp Stew
+踩踏燉菜
+
+Attack +1 for 4 turns. Restores 10 HP.
+4 回合內攻擊 +1。恢復 10 HP。
+
+Thorny Hash
+荊棘雜燴
+
+Enemies that hit you take the damage back for 3 turns.
+3 回合內擊中你的敵人會受到反彈傷害。
+
+Treasure Tart
+寶藏撻
+
+Restores 15 HP and 15 FP.
+恢復 15 HP 和 15 FP。
+
+Ghost Gelato
+幽靈冰淇淋
+
+Makes you invisible for 2 turns. Restores 5 FP.
+2 回合內隱身。恢復 5 FP。
+
+Iron Omelette
+鋼鐵煎蛋捲
+
+Defence +3 for 2 turns. Restores 5 HP.
+2 回合內防禦 +3。恢復 5 HP。
+
+Paper Plane Pie
+紙飛機派
+
+Makes you hard to hit for 3 turns. Restores 5 FP.
+3 回合內難以被擊中。恢復 5 FP。
+
+Heartbeat Jelly
+心跳果凍
+
+Restores 20 HP and 20 FP, then 3 HP a turn for 3 turns.
+恢復 20 HP 和 20 FP，之後 3 回合內每回合恢復 3 HP。
+
+Slow Simmer
+文火慢燉
+
+Restores 3 HP and 3 FP each turn for 5 turns.
+5 回合內每回合恢復 3 HP 和 3 FP。
+
+Burn (like a Lava Bubble's flame)
+燒傷（如 Lava Bubble 的火焰）
+
+Freeze (like a Frost Piranha's breath)
+凍結（如 Frost Piranha 的吐息）
+
+Poison (like a Poison Pokey's needles)
+中毒（如 Poison Pokey 的尖刺）
+
+Electrify (like a Dark Puff's charge)
+帶電（如 Dark Puff 的電擊）
+
+Sleep (like a Crazee Dayzee's song)
+睡眠（如 Crazee Dayzee 的歌聲）
+
+Dizzy
+暈眩
+
+Confuse
+混亂
+
+Shrink (like a Magikoopa's spell)
+縮小（如 Magikoopa 的魔法）
+
+Soften (defence down)
+軟化（防禦下降）
+
+Immobilize
+定身
+
+Drain (heals by the damage done)
+吸取（按造成的傷害恢復）
+
+First Steps
+第一步
+
+Jump on it: a timed press lands the second hit.
+跳到它身上：按準時機再打一下。
+
+a Goomba
+一隻 Goomba
+
+Spike Sense
+尖刺感應
+
+Spikes on top: the hammer, then.
+頭上有刺：那就用鎚子。
+
+a Spiky Goomba
+一隻 Spiky Goomba
+
+Two at Once
+一次兩個
+
+Mario takes one, Goombella the other. Mind the spikes.
+瑪利歐打一個，Goombella 打另一個。小心尖刺。
+
+two Spiky Goombas
+兩隻 Spiky Goomba
+
+Wings First
+先折翅膀
+
+A jump clips its wings; a timed press lands the second hit.
+跳躍打掉它的翅膀；按準時機再打一下。
+
+a Paragoomba
+一隻 Paragoomba
+
+Paper Thin
+薄如紙片
+
+Both of you, on the same one.
+你們兩個，打同一個。
+
+a Spinia
+一隻 Spinia
+
+Shell Shock
+龜殼衝擊
+
+Turn the Koopa over first; then it's soft.
+先把 Koopa Troopa 翻過來；然後它就軟了。
+
+a Koopa Troopa and a Goomba
+一隻 Koopa Troopa 和一隻 Goomba
+
+Bristle Wall
+尖刺之牆
+
+Piercing Blow goes through defence.
+Piercing Blow 可以無視防禦。
+
+two Bristles
+兩個 Bristle
+
+Fuzzy Swarm
+Fuzzy 群
+
+Hit the whole row at once.
+一次攻擊整排。
+
+four Fuzzies
+四隻 Fuzzy
+
+Gold Rush
+淘金熱
+
+Charge first; it can't run from a charged hammer.
+先蓄力；它逃不過蓄力後的鎚子。
+
+the Gold Fuzzy
+Gold Fuzzy
+
+Bone Dry
+乾巴巴的骨頭
+
+One item does it.
+一個道具就夠了。
+
+four Dull Bones
+四隻 Dull Bones
+
+Red Alert
+紅色警報
+
+The red one leads: down it first, then sweep the rest.
+紅色的是頭領：先打倒它，再掃平其餘的。
+
+Red Bones and four Dull Bones
+Red Bones 和四隻 Dull Bones
+
+Flying Circus
+飛行馬戲團
+
+Bounce from one to the next.
+從一個彈到下一個。
+
+three Paratroopas
+三隻 Paratroopa
+
+Dragon's Bark
+龍之咆哮
+
+Charge, and save the Star Power for Sweet Treat.
+蓄力，把 Star Power 留給「Sweet Treat」。
+
+Hooktail
+Hooktail
+
+Crumpled
+揉成一團
+
+He hits hard but can't take much: all in.
+他攻擊力強但不耐打：全力進攻。
+
+Lord Crump
+Lord Crump
+
+Kingdom of Ink
+墨水王國
+
+Its arms first, or the head is out of reach.
+先打它的觸手，否則夠不到頭。
+
+Blooper
+Blooper
+
+Spider Den
+蜘蛛巢穴
+
+They come down to bite: a bounce across all four.
+它們會下來咬人：連續跳過全部四隻。
+
+four Piders
+四隻 Pider
+
+Pale Garden
+蒼白花園
+
+Biting plants don't like the cold.
+吞食花不喜歡寒冷。
+
+four Pale Piranhas
+四棵 Pale Piranha
+
+Shield Wall
+護盾之牆
+
+The little ones shield the big one: clear them first.
+小的為大的提供護盾：先清掉它們。
+
+three Yuxes
+三隻 Yux
+
+X-Factor
+X 因素
+
+Two X-Nauts: no time to waste.
+兩名 X-Naut：別浪費時間。
+
+two X-Nauts
+兩名 X-Naut
+
+Grapple Tackle
+機器人擒抱
+
+Its Mini-Yuxes heal it; strike when they're gone.
+Mini-Yux 會為它回復；等它們消失再出手。
+
+Magnus von Grapple
+Magnus
+
+Hard Hats
+硬頭盔
+
+They're hard on top; turn them over.
+它們頭頂很硬；把它們翻過來。
+
+four Buzzy Beetles
+四隻 Buzzy Beetle
+
+Spiked Hats
+尖刺頭盔
+
+No jumping on these.
+不能跳到這些身上。
+
+two Spike Tops
+兩隻 Spike Top
+
+Air Raid
+空襲
+
+Clip both their wings, then they're grounded.
+打掉兩者的翅膀，它們就落地了。
+
+a Paragoomba and a Paratroopa
+一隻 Paragoomba 和一隻 Paratroopa
+
+Atomic Boo
+Atomic Boo
+
+One big Boo is still a Boo: patience, and Star Power.
+再大的 Boo 也是 Boo：要耐心，還有 Star Power。
+
+the Atomic Boo
+Atomic Boo
+
+Mirror Match
+鏡像對決
+
+He copies you: hit before he's ready.
+他會模仿你：趁他還沒準備好就出手。
+
+Doopliss
+Doopliss
+
+Hot Foot
+熱腳
+
+Fight fire with ice.
+以冰克火。
+
+four Lava Bubbles
+四個 Lava Bubble
+
+Short Fuse
+短引信
+
+Too slow and they go off; win before they do.
+太慢它們就會爆炸；在那之前獲勝。
+
+four Bulky Bob-ombs
+四個重型 Bob-omb
+
+Blaster Duo
+大炮二人組
+
+Their shells are tough; their cannons tougher.
+它們的外殼很硬；大炮更硬。
+
+two Bill Blasters
+兩門 Bullet Bill 大炮
+
+Ember Glow
+餘燼之光
+
+Cold steel puts them out.
+冰冷的鋼鐵能熄滅它們。
+
+three Embers
+三個 Ember
+
+Flying Hard Hats
+飛行硬頭盔
+
+Knock them out of the air first.
+先把它們從空中打下來。
+
+three Parabuzzies
+三隻 Parabuzzy
+
+Bone Collector
+收骨人
+
+His weapons first; his bones last.
+先打武器；最後打骨頭。
+
+Cortez
+Cortez
+
+Crump's Crew
+Lord Crump 的手下
+
+Scatter the X-Nauts, then the boss.
+先打散 X-Naut，再打頭目。
+
+Lord Crump and his X-Nauts
+Lord Crump 和他的 X-Naut
+
+Static Cling
+靜電吸附
+
+Touch them and you get a shock: Zap Tap's the other way round.
+碰到它們會觸電：Zap Tap 正好反過來。
+
+three Dark Puffs
+三隻 Dark Puff
+
+Mummy's Curse
+木乃伊的詛咒
+
+Poisonous on top: keep your feet off them.
+頭頂有毒：別用腳碰。
+
+three Poison Pokeys
+三個 Poison Pokey
+
+Spiky Fliers
+尖刺飛行者
+
+Spikes and wings: the partner gets them down.
+尖刺加翅膀：讓同伴把它們打下來。
+
+three Spiky Parabuzzies
+三隻 Spiky Parabuzzy
+
+Train Cloud
+列車烏雲
+
+The hands guard it; strike through them.
+手在保護它；穿過手攻擊。
+
+Smorg
+Smorg
+
+Frozen Garden
+冰凍花園
+
+Biting plants like heat even less than cold.
+吞食花比起寒冷更討厭高溫。
+
+four Frost Piranhas
+四棵 Frost Piranha
+
+Big Guns
+重型火炮
+
+The cannons fire Bombshell Bills; take the cannons out.
+大炮會發射 Bombshell Bill ；先除掉大炮。
+
+two Bombshell Bill Blasters
+兩門 Bombshell Bill 大炮
+
+Moon Rocks
+月之岩石
+
+Defence 5: only piercing hits get through.
+防禦 5：只有貫穿攻擊才有效。
+
+three Moon Clefts
+三隻月 Cleft
+
+Z-Barrier
+Z 屏障
+
+Break the shield-makers first.
+先打破製造護盾的。
+
+two Z-Yuxes
+兩隻 Yux Z
+
+Elite Squad
+精英小隊
+
+Four of the best: a Star Power evens it.
+四名精英：用 Star Power 扳平局面。
+
+four Elite X-Nauts
+四名 Elite X-Naut
+
+Mad Scientists
+瘋狂科學家
+
+They buff each other; don't give them the time.
+它們會互相強化；別給它們時間。
+
+four X-Naut PhDs
+四名 X-Naut PhD
+
+Grapple 2.0
+機器人 2.0
+
+Its fists come back; its head doesn't.
+它的拳頭會回來；頭不會。
+
+Magnus von Grapple 2.0
+Magnus 2.0
+
+Hyper Hype
+超絕蓄力
+
+They charge up; hit them before they let go.
+它們會蓄力；在釋放前打倒它們。
+
+three Hyper Goombas
+三隻 Hyper Goomba
+
+Hyper Spikes
+超絕尖刺
+
+Charged and spiked.
+蓄力加尖刺。
+
+three Hyper Spiky Goombas
+三隻超絕 Spiky Goomba
+
+Haunted Hall
+鬧鬼大廳
+
+Dark Boos vanish: hit them while you see them.
+暗色 Boo 會消失：趁看得見時攻擊。
+
+four Dark Boos
+四隻暗色 Boo
+
+Phantom Fire
+幻影之火
+
+Fire can't hurt them: ice can.
+火傷不了它們：冰可以。
+
+three Phantom Embers
+三個 Phantom Ember
+
+Chain Gang
+鎖鏈幫
+
+Defence 5 and big teeth.
+防禦 5，還有大牙齒。
+
+three Chain Chomps
+三隻 Chain Chomp
+
+Night Flight
+夜間飛行
+
+They drain what they bite: don't let them.
+它們會吸取咬到的東西：別讓它們得逞。
+
+four Swoopulas
+四隻 Swoopula
+
+Gloom and Doom
+陰霾與末日
+
+Its breath is the danger: guard it, then strike.
+它的吐息最危險：先格擋，再攻擊。
+
+Gloomtail
+Gloomtail
+
+Queen's Gambit
+女王的開局
+
+Hold on through her first form; the real fight starts after.
+撐過她的第一形態；真正的戰鬥在之後才開始。
+
+the Shadow Queen
+Shadow Queen
+
+Mario comes back as he was, where he was.
+瑪利歐會恢復原樣，回到原處。
+
+The same puzzle for everyone today: it begins once the menu is closed.
+今天所有人都是同一道謎題：關閉選單後開始。
+
+Left and right: another puzzle. {A}: play it, once the menu is closed.
+左右：其他謎題。{A}：關閉選單後開始。
+
+The puzzle begins once the menu is closed.
+關閉選單後謎題開始。
+
+Solved
+已解開
+
+Twelve new badges, each mixing two or three of the game's, sold by a Toad in Rogueport's plaza after the prologue.
+十二個新徽章，每個融合兩三個遊戲原有徽章，序幕後由惡棍鎮廣場的 Toad 出售。

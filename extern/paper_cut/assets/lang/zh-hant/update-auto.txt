@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Install updates automatically (port/settings/features/update_check.cpp): see tools/port/gen_lang.py
+
+Install updates automatically
+自動安裝更新
+
+A new version found at start downloads in the background, is checked, and is put in place the next time the game starts. Never while playing online.
+啟動時發現的新版本會在後台下載並校驗，在下次啟動遊戲時替換。連線時不會進行。
+
+The update replaced docs, examples and mod_sdk. Files you changed or added there are kept in %s
+更新替換了 docs、examples 和 mod_sdk。你在其中修改或新增的檔案儲存在 %s

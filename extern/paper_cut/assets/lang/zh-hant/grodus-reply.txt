@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Grodus's reply (port/settings/features/grodus_reply.cpp, port/src/common/grodus_reply_pc.c), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Grodus's reply
+Grodus 的回答
+
+Before the Grodus fight, Attack! and Don't attack. each get their own reply. The original English game gives each one the other's.
+與 Grodus 戰鬥前，「攻擊」和「不攻擊」各自得到對應的回答。原版英文遊戲中兩者的回答互換了。

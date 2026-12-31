@@ -1,0 +1,56 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0 Labs: the Scrapbook and the Adventure in numbers (port/include/port/scrapbook.h)
+
+Scrapbook
+剪貼本
+
+Adventure in numbers
+冒險資料
+
+At the story's big moments a picture goes into the Journal's Scrapbook, to look back on or copy to Pictures.
+在劇情的重要時刻，一張圖片會放進旅行記錄的剪貼本，供回顧或複製到圖片。
+
+A card of each chapter's numbers at its end, one for the whole adventure after the credits; also in the Scrapbook.
+每個章節結束時一張該章節的資料卡片，片尾後一張整個冒險的；也在剪貼本中。
+
+%s defeated!
+擊敗了%s！
+
+End of the prologue
+序幕結束
+
+End of chapter %d
+第%d章結束
+
+Back in Rogueport
+回到惡棍鎮
+
+Mario's adventure in numbers
+瑪利歐的冒險資料
+
+The prologue in numbers
+序幕資料
+
+Chapter %d in numbers
+第%d章資料
+
+Coins spent
+花費的金幣
+
+A copy is in Pictures, Paper Cut.
+副本已儲存在圖片中的Paper Cut資料夾。
+
+The copy could not be saved.
+副本無法儲存。
+
+Nothing yet.
+還沒有內容。
+
+The story's big moments go here.
+劇情的重要時刻會放在這裡。
+
+Pictures of the story's big moments, and each chapter in numbers.
+劇情重要時刻的圖片，以及每個章節的資料。
+
+{L}{R}: turn the page. {A}: a copy to Pictures.
+{L}{R}：翻頁。{A}：複製到圖片。

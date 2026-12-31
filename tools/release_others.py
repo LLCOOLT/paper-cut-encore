@@ -155,6 +155,7 @@ def ios(o):
     if os.path.exists(app + '/embedded.mobileprovision'): stop('this app is signed for certain phones and names its owner: build it without a signature')
     if info['CFBundleSupportedPlatforms'] != ['iPhoneOS']: stop('this app is for the simulator')
     if not os.path.exists(app + '/Frameworks/ShaderTool.framework/ShaderTool'): stop('the app has no ShaderTool.framework, so it could not make the shaders')
+    if not os.path.exists(app + '/Settings.bundle/Root.plist'): stop('the app has no Settings.bundle/Root.plist, so it would have no page in the Settings app')
     if sys.platform == 'darwin':
         # As for the Mac: the names of all object files go, with this computer's folders. The functions' names stay.
         for program in (info['CFBundleExecutable'], 'Frameworks/ShaderTool.framework/ShaderTool'): subprocess.run(['strip', '-S', app + '/' + program], check=True)

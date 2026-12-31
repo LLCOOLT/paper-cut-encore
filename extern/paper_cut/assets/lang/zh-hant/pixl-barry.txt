@@ -1,0 +1,40 @@
+# Pixls v2: Barry (port/src/common/pixl_barry_pc.c)
+
+The barrier Pixl. His spikes ring Mario: foes that touch him get hurt and shots shatter.
+屏障皮克爾。他的尖刺環繞瑪利歐：碰到他的敵人會受傷，飛來的東西會被擊碎。
+
+Put up Barry's barrier. Foes that touch it get hurt first.
+張開巴瑞的屏障。碰到屏障的敵人會先捱打。
+
+Spike Rush
+尖刺衝撞
+
+Barry rams the front enemy. Press A as he hits. Spiky foes are no problem.
+巴瑞撞向最前面的敵人。命中時按A。帶刺的敵人也不在話下。
+
+Barrier
+屏障
+
+Spikes wrap Mario: he takes less damage, and foes that touch him get hurt.
+用尖刺包住瑪利歐：他受到的傷害減少，碰到他的敵人會受傷。
+
+Spike Spray
+尖刺亂射
+
+Wind Barry up and let go: spikes hit every enemy through Defense.
+讓巴瑞轉起來再鬆開：尖刺無視防禦打中所有敵人。
+
+Counterspin
+反擊旋轉
+
+Mario and Barry take less damage, and foes that touch them get hurt.
+瑪利歐和巴瑞受到的傷害減少，碰到他們的敵人會受傷。
+
+Barry's spikes struck first!
+巴瑞的尖刺搶先出擊！
+
+Press A just as Barry hits the enemy!
+在巴瑞撞到敵人的瞬間按A！
+
+Press A just as Barry wraps Mario!
+在巴瑞包住瑪利歐的瞬間按A！

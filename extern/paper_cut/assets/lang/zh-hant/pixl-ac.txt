@@ -1,0 +1,34 @@
+# Pixls v2: what to press in each move's action command (pixl_battle_pc.c kAcHelp)
+
+Press A as the ring closes\nand the A lights up!
+在圓環合攏、A亮起時\n按下A！
+
+Hold A and let go when\nthe light comes on!
+按住A，\n燈亮起時鬆開！
+
+Hold R and let go when\nthe light comes on!
+按住R，\n燈亮起時鬆開！
+
+Hold the stick left and let\ngo of it with good timing!
+將搖桿推向左邊，\n看準時機鬆開！
+
+Hold the stick left and let go\nwhen the last light comes on!
+將搖桿推向左邊，\n最後一盞燈亮起時鬆開！
+
+Tap A as fast as you can!
+儘快連按A！
+
+Press the buttons in order\nas they appear on-screen!
+按照畫面上出現的順序\n按下按鍵！
+
+Press the button that\nappears on-screen!
+按下畫面上\n出現的按鍵！
+
+Press A when the light\ncomes on!
+燈亮起時\n按下A！
+
+Line up the two cursors!
+對準兩個游標！
+
+Hold and release A to fill the\ngauge. Don't let it overflow!
+按住再鬆開A來填滿計量槽，\n不要讓它溢位！

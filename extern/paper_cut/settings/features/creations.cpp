@@ -15,7 +15,10 @@
 #include "../file_util.h"
 #include "../hd/hd_core.h"
 
+#include "port/code64.h"
+#include "port/code_seal.h"
 #include "port/discover.h"
+#include "port/levels.h"
 #include "port/mods.h"
 #include "port/photo.h"
 #include "port/png_read.h"
@@ -69,6 +72,23 @@ std::vector<std::string> codes(const std::string& text, const char* prefix) {
     at = end + 1;
   }
   return out;
+}
+
+// a battle's or an enemy's code as the player's own list has it: one copied to share starts with a check
+// (port/code_seal.h), so the same one compares as another. (One cut short stays as it is: no list takes it.)
+std::string listed(const std::string& code) {
+  const size_t body = code.find(':') + 1;
+  std::string text(code.size() + 1, '\0');
+  const int n = body == 0 ? 0 : portCode64Decode(code.c_str() + body, reinterpret_cast<unsigned char*>(&text[0]), int(text.size()));
+  for (const char* key : {"zz", "z"}) {
+    const char* pairs = n > 0 ? portCodeUnseal(key, text.c_str()) : nullptr;
+    if (pairs != nullptr && pairs != text.c_str()) {
+      std::string out(code.size() + 1, '\0');
+      const int len = portCode64Encode(reinterpret_cast<const unsigned char*>(pairs), int(std::strlen(pairs)), &out[0], int(out.size()));
+      return len > 0 ? code.substr(0, body) + out.substr(0, size_t(len)) : code;
+    }
+  }
+  return code;
 }
 
 std::vector<std::string> levelFiles(const std::string& dir) {
@@ -193,14 +213,6 @@ uint32_t fnv(const std::vector<uint8_t>& bytes, uint32_t h) {
 
 std::string joinedPath() { return portfile::join(portModsDir(), "creations_joined.txt"); }
 
-// a file's text; read: it could be read, or isn't there. One that is there and can't be read now isn't an empty one
-std::string readKept(const std::string& path, bool& read) {
-  SDL_PathInfo info;
-  std::string text = portfile::readFile(path);
-  read = !text.empty() || !SDL_GetPathInfo(path.c_str(), &info) || info.size == 0;
-  return text;
-}
-
 // a code's name among those that found a list full (creations_joined.txt's "*room" lines: no mod's id has a star)
 std::string roomLine(const std::string& code) {
   char line[24];
@@ -237,10 +249,7 @@ bool join(int index, int added[4], std::set<std::string>& room, bool rest) {
     if (base.size() > 32) {
       base.resize(32);
     }
-    std::string name = base;
-    for (int k = 2; SDL_GetPathInfo(portfile::join(levels, name + ".pclevel").c_str(), nullptr) && k < 100; k++) {
-      name = base + "-" + std::to_string(k);
-    }
+    const std::string name = portLevelFreeId(base);
     if (portfile::writeAll(portfile::join(levels, name + ".pclevel"), text.data(), text.size())) {
       have.insert(text);
       added[0]++;
@@ -256,7 +265,7 @@ bool join(int index, int added[4], std::set<std::string>& room, bool rest) {
     }
     const std::string path = userPath(kLists[l][0]);
     bool read = false;
-    std::string mine = readKept(path, read);
+    std::string mine = portfile::readKept(path, read);
     if (!read) {
       whole = false; // (there and can't be read now: joined at the next start)
       continue;
@@ -264,7 +273,8 @@ bool join(int index, int added[4], std::set<std::string>& room, bool rest) {
     std::vector<std::string> now = codes(mine, kLists[l][1]);
     std::set<std::string> in; // (out of room once the list is written)
     int more = 0;
-    for (const std::string& code : codes(std::string(bytes.begin(), bytes.end()), kLists[l][1])) {
+    for (const std::string& shared : codes(std::string(bytes.begin(), bytes.end()), kLists[l][1])) {
+      const std::string code = l == 0 ? shared : listed(shared); // (a Trouble's has a check of its own)
       if (rest && room.count(roomLine(code)) == 0) {
         continue;
       }
@@ -300,7 +310,7 @@ bool join(int index, int added[4], std::set<std::string>& room, bool rest) {
 // the creations mods on now, and their contents' marks ("id hash"), joined once each
 void joinAll() {
   bool read = false;
-  std::string joined = readKept(joinedPath(), read);
+  std::string joined = portfile::readKept(joinedPath(), read);
   if (!read) {
     return; // (what was joined before isn't known now: what the player deleted since would come back. The next start)
   }
@@ -525,8 +535,9 @@ bool bundle(const std::string& name, const std::string& author, bool picture, st
   const std::string dir = portfile::join(portModsDir(), folder);
   const std::string manifest = portfile::join(dir, "mod.json");
   const std::string id = "creations." + folder;
-  const std::string existing = portfile::readFile(manifest);
-  if (!existing.empty() && manifestId(existing) != id) {
+  bool read = false;
+  const std::string existing = portfile::readKept(manifest, read);
+  if (!read || (!existing.empty() && manifestId(existing) != id)) { // (whose it is can't be told: not taken for ours)
     why = "A mod of that name is there already: choose another name.";
     return false;
   }

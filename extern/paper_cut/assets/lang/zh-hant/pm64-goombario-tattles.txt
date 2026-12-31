@@ -1,0 +1,13 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md). Goombario's Tattles of his Paper Mario 64 friends (port/src/common/pm64_field_pc.c). {N}: the partner's name, keep it.
+
+That's {N}! He got his shell back and turned into a real adventurer.<p>Someday he wants to be a famous archaeologist. I bet he will be!<k>
+這是{N}！他找回了自己的龜殼，成了真正的冒險家。<p>他的夢想是成為著名的考古學家。我敢打賭他一定能做到！<k>
+
+That's {N}. She's just a baby, but she can light up the darkest room.<p>Careful, though. Hug her too tight and... ZAP!<k>
+這是{N}。她還只是個小寶寶，卻能照亮最黑暗的房間。<p>不過要小心：抱得太緊的話……滋啦！<k>
+
+That's {N}. He talks like a tough guy, but don't let him fool you.<p>Under that cloud, he's a big softie.<k>
+這是{N}。他說話像個硬漢，可別被他騙了。<p>那朵雲底下，其實是個心軟的傢伙。<k>
+
+That's {N}, the princess of the Boos.<p>She's proud and a little bossy, but she never leaves a friend behind.<k>
+這是{N}，Boo 們的公主。<p>她驕傲又有點霸道，但從不丟下朋友。<k>

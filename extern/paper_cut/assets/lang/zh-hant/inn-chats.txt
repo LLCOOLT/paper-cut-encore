@@ -1,0 +1,347 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Partner chats at inns (port/src/common/inn_chats_pc.c, the Lab "inn_chats") in Deutsch: an English line, then its translation, then a blank line. {1}..{7} are the partners' names from the disc (1 Goombella, 2 Koops, 3 Bobbery, 4 Yoshi, 5 Flurrie, 6 Vivian, 7 Ms. Mowz): keep them. Never "he" or "she" for Mario (Play as).
+
+Partner chats at inns
+旅店的同伴閒聊
+
+Now and then, while Mario sleeps at an inn, two partners talk about the chapter before morning.
+瑪利歐在旅店睡覺時，偶爾會有兩位同伴在天亮前聊起這一關的事。
+
+{2}, still awake? It's so quiet tonight.
+{2}，還醒著嗎？今晚好安靜。
+
+I can't sleep. That castle on the hill is all I see when I close my eyes.
+我睡不著。一閉上眼睛，滿腦子都是山丘上的那座城堡。
+
+Being scared and going anyway is the bravest kind of brave, you know.
+你知道嗎，害怕卻依然前進，才是最勇敢的勇敢。
+
+Th-thanks. I'll try to remember that around the next creaky door.
+謝、謝謝。下次聽到吱呀作響的門時，我會試著記住這句話。
+
+Deal. Now hush, or we'll wake Mario.
+一言為定。好了安靜點，不然會吵醒瑪利歐。
+
+That giant tree out in the woods... it's older than any book in the professor's library.
+森林裡那棵巨大的樹……比教授圖書館裡的任何一本書都要古老。
+
+I felt like an ant standing next to it.
+站在它旁邊，我感覺自己像只螞蟻。
+
+Something tells me we're going inside it.
+我有種預感，我們得進到它裡面去。
+
+Inside a tree. Sure. Nothing about this trip has been normal anyway.
+進到樹裡面。好吧。反正這趟旅程本來就沒有一件正常事。
+
+Darling, this pillow is a crime. I've slept on softer clouds. Literally.
+親愛的，這個枕頭簡直是犯罪。我睡過比這軟的雲。字面意思。
+
+You're a wind spirit. Isn't every pillow lumpy to you?
+你是風之精靈。對你來說哪個枕頭不硌人？
+
+Ha! Clever girl. But I'd trade every pillow for the stage lights again.
+哈！聰明的姑娘。不過我願意拿所有枕頭換回舞台的燈光。
+
+Stick with us. Mario draws a crowd everywhere we go.
+跟著我們吧。瑪利歐走到哪兒都能吸引一大群人。
+
+Then I need my beauty sleep. Good night, dear!
+那我得睡個美容覺了。晚安，親愛的！
+
+Um, {5}? How did you get so... confident?
+呃，{5}？你是怎麼變得這麼……自信的？
+
+Years on the stage, sweetie. You pretend until the pretending comes true.
+在舞台上待了好多年呀，甜心。一直假裝，直到假裝成真。
+
+Pretend to be brave until I am. Huh.
+假裝勇敢，直到真的勇敢。嗯。
+
+And when your knees shake, make it look like a dance step!
+膝蓋發抖的時候，就讓它看起來像舞步！
+
+My knees are very good at shaking. So, lots of dancing.
+我的膝蓋很擅長髮抖。所以，要跳好多舞。
+
+Mario is fighting under a made-up name now. That's going in my notes.
+瑪利歐現在用化名參加比賽。這個得記進我的筆記。
+
+Oh, a stage name is all the rage, darling. I adore it.
+哦，藝名現在可流行了，親愛的。我超喜歡。
+
+The crowd cheered so loud tonight, the walls were shaking.
+今晚觀眾的歡呼聲好大，牆都在震。
+
+That sound is the sweetest lullaby there is. Mmm... good night.
+那聲音是世上最甜美的搖籃曲。嗯……晚安。
+
+Hey, {2}! When do I get a turn in the ring? I'm ready right now!
+嘿，{2}！什麼時候輪到我上擂台？我現在就準備好了！
+
+You hatched, like, a few days ago. Shouldn't you be napping?
+你才孵出來沒幾天吧。不該去睡午覺嗎？
+
+Naps are for eggs. I'm a champion in training!
+午覺是蛋才睡的。我可是見習冠軍！
+
+Well, champion, you're sleeping on my shell.
+好吧，冠軍，你正睡在我的龜殼上。
+
+Oh. Heh. It's comfy, though.
+哦。嘿嘿。不過挺舒服的。
+
+Little one, you have star quality. The way you strut into that ring!
+小傢伙，你有明星氣質。看你昂首走上擂台的樣子！
+
+Star quality? Ha! I knew it! ...What does that mean?
+明星氣質？哈！我就知道！……那是什麼意思？
+
+It means everyone watches you. So never let them see you sweat.
+意思是大家都在看你。所以千萬別讓他們看到你緊張。
+
+Got it. No sweat. Even when I'm totally sweating.
+明白。不緊張。就算我緊張得要命也不緊張。
+
+Especially then, darling.
+尤其是那個時候，親愛的。
+
+This town gives me the creeps. Nobody even smiles here.
+這個村子讓我毛骨悚然。這裡的人連笑都不笑。
+
+And that bell... I swear it rang just for us.
+還有那口鐘……我發誓它就是為我們響的。
+
+Old towns have old stories. I'd love to study this one. From far away.
+古老的村子有古老的故事。我很想研究這一個。從遠處研究。
+
+Far away sounds perfect.
+遠處聽起來很完美。
+
+That tower out in the woods? Not scary. Not even a little.
+森林裡那座塔？不可怕。一點都不可怕。
+
+Then why are you hiding under my blanket, dear?
+那你為什麼躲在我的毯子底下，親愛的？
+
+It's... a strategy. A very smart strategy.
+這是……一種策略。非常聰明的策略。
+
+Of course it is. Scoot over, little general.
+當然是了。挪過去點，小將軍。
+
+{1}... um, thank you for letting me stay. After everything I did...
+{1}……呃，謝謝你們讓我留下。在我做了那些事之後……
+
+Hey. You helped Mario when nobody else could. That counts for a lot.
+嘿。你在沒人能幫瑪利歐的時候幫了他。這很了不起。
+
+My sisters never said anything like that to me.
+我的姐姐們從來沒對我說過這樣的話。
+
+Then they were wrong. Get some sleep, OK? You're one of us now.
+那是她們錯了。快睡吧，好嗎？你現在是我們的一員了。
+
+One of us... Hee hee. Good night.
+我們的一員……嘻嘻。晚安。
+
+Hear that, lad? The waves. Never thought I'd want to hear them again.
+聽到了嗎，小夥子？是海浪聲。沒想到我還會想再聽到它。
+
+Is it hard? Being back out on the sea?
+很難受嗎？重新回到海上？
+
+Aye. But a sailor who hides from the sea is just a fellow in a hat.
+是啊。可是躲著大海的水手，不過是個戴帽子的傢伙罷了。
+
+I hide in my shell a lot. Does that count?
+我經常躲進龜殼裡。那算嗎？
+
+Bwahaha! Not if you poke your head out when it matters, lad.
+哇哈哈！只要關鍵時刻你肯把頭探出來，就不算，小夥子。
+
+This jungle heat is simply ruining my complexion.
+這叢林的熱氣簡直毀了我的皮膚。
+
+I like it. My flames never go out here.
+我喜歡。在這裡我的火焰永遠不會熄滅。
+
+Then lend me some shade, my little shadow.
+那借我點陰涼吧，我的小影子。
+
+Hee hee. I'm a shadow, not a parasol... but OK.
+嘻嘻。我是影子，不是遮陽傘……不過好吧。
+
+Pirate treasure, {3}! This is the field trip of my dreams.
+海盜寶藏，{3}！這是我夢寐以求的野外考察。
+
+Treasure, eh? In my day we found more trouble than gold.
+寶藏，嗯？我們那時候找到的麻煩比金子還多。
+
+Trouble is kind of our specialty. Mario attracts it.
+惹麻煩算是我們的專長。瑪利歐會招來麻煩。
+
+Then we'd have made a fine crew, the lot of us. Rest well, lass.
+那我們這幫人當年準能湊成一支好船隊。好好休息，姑娘。
+
+A train full of rich passengers and their jewels... it's like a dream.
+滿滿一列車的有錢乘客和他們的珠寶……簡直像做夢一樣。
+
+Don't you dare, {7}. We're taking a break from stealing, remember?
+你敢，{7}。我們說好暫停偷東西的，記得嗎？
+
+Who said anything about stealing, sweetie? I'm only admiring.
+誰說要偷了，甜心？我只是欣賞一下。
+
+Admire with your hands in your pockets.
+欣賞的時候把手插在口袋裡。
+
+I don't have pockets. Tee hee.
+我沒有口袋哦。嘻嘻。
+
+{3}, why does this bed keep rocking? I'm getting dizzy.
+{3}，這張床為什麼一直在晃？我頭都暈了。
+
+That's the rails, lad. A ship rolls far worse.
+那是鐵軌，小夥子。船晃得可比這厲害多了。
+
+Worse?! How did you ever sleep at sea?
+更厲害？！你在海上到底是怎麼睡著的？
+
+One eye open and a song in my head. Give it a try.
+睜一隻眼，腦子裡哼首歌。試試看吧。
+
+La la la... nope. Still dizzy.
+啦啦啦……不行。還是暈。
+
+{6}, did you hear someone walk past the door just now?
+{6}，你剛才聽到有人從門外走過去嗎？
+
+Maybe it's a ghost. Hee hee.
+也許是幽靈哦。嘻嘻。
+
+Not funny! Things keep going missing on this train!
+一點都不好笑！這列車上老是丟東西！
+
+Don't worry. If it's a ghost, I'll ask it nicely to go away.
+別擔心。如果是幽靈，我會好好請它離開的。
+
+...Somehow that's scarier.
+……不知為何這更可怕了。
+
+A dining car, velvet seats, a conductor in a fine hat... my kind of travel!
+餐車、天鵝絨座椅、戴著漂亮帽子的列車長……這才是我喜歡的旅行！
+
+It's so fancy. I've never been anywhere this nice.
+好豪華啊。我從來沒去過這麼好的地方。
+
+Stick with me, darling. We'll make an entrance at every station.
+跟著我吧，親愛的。我們要在每一站都閃亮登場。
+
+Even if I stay in the shadows?
+就算我躲在影子裡也行？
+
+Especially then. Mystery is glamorous!
+尤其是那樣。神秘就是魅力！
+
+Oooh, this cold! My clouds are turning to frost.
+哦哦，好冷！我的雲朵都要結霜了。
+
+Bah, a little snow is good for you. Puts a spark in your fuse.
+哼，下點雪對身體有好處。能給你的引線添點火花。
+
+I don't have a fuse, dear.
+我沒有引線呀，親愛的。
+
+Then borrow some of my spark. I've plenty left.
+那就借你一些我的火花。我還剩很多。
+
+The next Crystal Star is on the moon. The MOON, {2}!
+下一顆 Crystal Star 在月亮上。月亮啊，{2}！
+
+Th-there's no air up there! Is there? {1} would know...
+那、那上面沒有空氣吧！有嗎？{1}應該知道……
+
+Who needs air? I'll hold my breath the whole way.
+誰需要空氣？我一路憋著氣就行。
+
+I'll be holding mine too. For very different reasons.
+我也會憋著氣。不過理由完全不同。
+
+That general we're looking for sure gets around for an old guy.
+我們要找的那位將軍，一把年紀了還真能到處跑。
+
+Maybe he just likes walking. It's peaceful here, with all the snow.
+也許他只是喜歡散步。這裡到處是雪，很寧靜。
+
+Peaceful and freezing. Scoot closer, I'm cold.
+寧靜又凍人。靠過來點，我好冷。
+
+Hee hee. I run a little warm.
+嘻嘻。我體溫有點高。
+
+Brr. Even my whiskers are frozen.
+嗚。連我的鬍鬚都凍住了。
+
+Run in circles! That's what I do. Then you're warm!
+繞圈跑！我就是這麼做的。跑完就暖和了！
+
+How athletic. I'll just curl up right here instead, sweetie.
+真有運動精神。我還是在這裡縮成一團吧，甜心。
+
+Suit yourself. More snow for me!
+隨你。雪就都歸我啦！
+
+Remember our first night at an inn, way back at the start?
+還記得我們在旅店的第一晚嗎，在剛出發的時候？
+
+I was shaking so much the bed rattled.
+我抖得整張床都在響。
+
+And now look at you, about to walk into the scariest place we've ever seen.
+看看你現在，就要走進我們見過的最可怕的地方。
+
+Still shaking. But I'm going in anyway.
+還是在發抖。但我還是要進去。
+
+That's my brave Koopa.
+這才是我勇敢的 Koopa Troopa。
+
+My sisters might be in there... I don't know what I'll say to them.
+我的姐姐們可能在裡面……我不知道該對她們說什麼。
+
+Say what's true, lass. Folks can surprise you when you do.
+說真心話吧，姑娘。你這麼做的時候，人們常常會讓你驚喜。
+
+And if they don't listen?
+要是她們不聽呢？
+
+Then you'll still have us. That's a promise from an old sailor.
+那你還有我們。這是一個老水手的承諾。
+
+We're gonna save Princess Peach, right? Like, for real?
+我們會救出碧姬公主的，對吧？真的會吧？
+
+Of course, darling. Every great show ends with a rescue.
+當然了，親愛的。每一場精彩的演出都以營救收場。
+
+And then a party?
+然後開派對？
+
+Then a party. With cake. I insist.
+然後開派對。要有蛋糕。我堅持。
+
+So, after all this... what will you do, {5}?
+那麼，這一切結束之後……你打算做什麼，{5}？
+
+Return to the stage, of course. And you, my dear thief?
+當然是回到舞台上。你呢，我親愛的小偷？
+
+Oh, there are always more treasures. Maybe I'll steal a curtain call.
+哦，寶藏永遠都有。也許我會偷走一次謝幕。
+
+Ha! Come to my theater. I'll save you the best seat.
+哈！來我的劇場吧。我給你留最好的座位。
+
+I'll take it, whether you save it or not.
+不管你留不留，我都會坐。

@@ -103,16 +103,16 @@ JNIEXPORT jboolean JNICALL Java_io_github_papercutencore_SecondScreen_buttonsSho
     return portCompanionButtonsShown() != 0;
 }
 
-// Tests: $TTYD_COMPANION_ANY_DISPLAY=1 (env.txt) takes any second display that
-// can show a presentation, such as the emulator's (not built in).
-JNIEXPORT jboolean JNICALL Java_io_github_papercutencore_SecondScreen_anyDisplay(JNIEnv*, jclass) {
+// Tests: $TTYD_COMPANION_ANY_DISPLAY (env.txt) takes any second display that can show a presentation, such as the
+// emulator's (a virtual one), as a built-in one (1) or a plugged-in one (2).
+JNIEXPORT jint JNICALL Java_io_github_papercutencore_SecondScreen_anyDisplay(JNIEnv*, jclass) {
     const char* v = getenv("TTYD_COMPANION_ANY_DISPLAY");
-    return v != nullptr && atoi(v) != 0;
+    return v != nullptr ? atoi(v) : 0;
 }
 
-// The device has a second display of its own: the setting shows.
-JNIEXPORT void JNICALL Java_io_github_papercutencore_SecondScreen_setDualScreen(JNIEnv*, jclass, jboolean dual) {
-    portCompanionSetDualScreen(dual ? 1 : 0);
+// The second display there is (portCompanionSetDualScreen's kinds): the setting shows.
+JNIEXPORT void JNICALL Java_io_github_papercutencore_SecondScreen_setDualScreen(JNIEnv*, jclass, jint kind) {
+    portCompanionSetDualScreen(kind);
 }
 
 // Second screen background: black (1) or the purple (0) behind the menu.

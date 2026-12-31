@@ -1,0 +1,9 @@
+BOSS_REFIGHTS_TITLE = 頭目再戰
+BOSS_REFIGHTS_ABOUT = 再次挑戰你在故事中打敗過的頭目。\n你的存檔不會有任何得失。
+BOSS_REFIGHTS_PAGE = 挑戰哪個頭目？\n故事中已打敗：%s / %s
+BOSS_REFIGHTS_NONE = 你在故事中還沒有打敗過頭目。
+BOSS_REFIGHTS_LOADOUT = 配置：%s
+BOSS_REFIGHTS_BOSS = %s\n標準：%s 回合。你的獎牌：%s / 3。\n達到標準、毫髮無傷、座無虛席各得一枚。
+BOSS_REFIGHTS_WON = 你打敗了 %s！\n回合：%s（標準 %s）\n受到傷害：%s
+BOSS_REFIGHTS_LOST = 這次 %s 太強了。
+BOSS_REFIGHTS_FLED = 你從 %s 面前逃走了。

@@ -3,6 +3,7 @@
 // here draws or knows a backend: the page over it (settings_ui.cpp, or another game's) gives its own rows by own().
 #pragma once
 
+#include "port/companion.h"
 #include "port/settings.h"
 
 #include <cstddef>

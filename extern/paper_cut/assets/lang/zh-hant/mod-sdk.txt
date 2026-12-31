@@ -1,0 +1,5 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# mod-sdk: native mods on the stable mod API (port/mods/mod_api.cpp, docs/MOD_SDK.md); see tools/port/gen_lang.py
+
+Built for the old code-mod API: it runs in this release only. Its maker can rebuild it with the mod SDK.
+為舊的程式碼模組 API 構建：僅在此版本中執行。作者可用模組 SDK 重新構建。

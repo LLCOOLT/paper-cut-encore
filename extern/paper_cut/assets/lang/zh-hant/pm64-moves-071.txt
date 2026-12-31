@@ -1,0 +1,202 @@
+# Paper Mario 64's partners in battle and on the Party tab, in Paper Cut's own words, for when the linked game has no text in the game's language (port/src/common/pm64_text_pc.c)
+
+Headbonk
+Headbonk
+
+Jump on one enemy's head, twice with good timing.
+跳到一個敵人頭上，時機準就跳兩次。
+
+Save up strength for the next attack.
+為下一次攻擊積蓄力量。
+
+Multibonk
+Multibonk
+
+Keep bouncing on one enemy as long as the timing holds.
+只要時機準，就在一個敵人頭上連續彈跳。
+
+Slide a shell into the first enemy on the ground.
+把龜殼甩向地面上最前面的敵人。
+
+Power Shell
+Power Shell
+
+Sweep a shell through every enemy on the ground.
+用龜殼貫穿地面上的所有敵人。
+
+Dizzy Shell
+Dizzy Shell
+
+Spin past every enemy on the ground to make them dizzy.
+從地面上的敵人之間旋轉而過，讓他們頭暈。
+
+Fire Shell
+Fire Shell
+
+Roll a burning shell through every enemy on the ground.
+用燃燒的龜殼滾過地面上的所有敵人。
+
+Body Slam
+Body Slam
+
+Ram one enemy at full tilt.
+全力衝撞一個敵人。
+
+Bomb
+Bomb
+
+Run up to one enemy and explode.
+跑到一個敵人面前爆炸。
+
+Power Bomb
+Power Bomb
+
+Blast every enemy on the ground.
+炸飛地面上的所有敵人。
+
+Mega Bomb
+Mega Bomb
+
+Blast every enemy with a giant explosion.
+用巨大的爆炸攻擊所有敵人。
+
+Sky Dive
+Sky Dive
+
+Swoop down on one enemy and kick it.
+俯衝向一個敵人並踢上一腳。
+
+Shell Shot
+Shell Shot
+
+Shoot a winged shell at any one enemy.
+向任意一個敵人發射帶翅膀的龜殼。
+
+Air Lift
+Air Lift
+
+Grab one enemy and carry it out of the battle.
+抓住一個敵人，把它帶離戰鬥。
+
+Race through the air and ram every enemy.
+在空中疾馳，衝撞所有敵人。
+
+Electro Dash
+Electro Dash
+
+Zap one enemy with a shock that ignores Defense.
+用無視防禦力的電流攻擊一個敵人。
+
+Power Shock
+Power Shock
+
+Try to paralyze one enemy with a strong shock.
+試著用強力電擊麻痺一個敵人。
+
+Turbo Charge
+Turbo Charge
+
+Raise Mario's Attack for a few turns.
+幾個回合內提高瑪利歐的攻擊力。
+
+Mega Shock
+Mega Shock
+
+Try to paralyze every enemy at once.
+試著同時麻痺所有敵人。
+
+Belly Flop
+Belly Flop
+
+Leap up and land flat on one enemy.
+高高跳起，重重壓在一個敵人身上。
+
+Squirt
+Squirt
+
+Spray one enemy with a strong jet of water.
+用強力水柱噴射一個敵人。
+
+Water Block
+Water Block
+
+Raise Mario's Defense for a few turns.
+幾個回合內提高瑪利歐的防禦力。
+
+Tidal Wave
+Tidal Wave
+
+Wash over every enemy with a big wave.
+用大浪衝擊所有敵人。
+
+Spiny Flip
+Spiny Flip
+
+Throw a Spiny at one enemy.
+向一個敵人投擲Spiny。
+
+Spiny Surge
+Spiny Surge
+
+Throw a whole heap of Spinies at every enemy.
+向所有敵人投擲一大堆Spiny。
+
+Cloud Nine
+Cloud Nine
+
+Wrap Mario in a cloud so that attacks may miss him.
+用雲裹住瑪利歐，讓攻擊可能落空。
+
+Hurricane
+Hurricane
+
+Try to blow the enemies out of the battle.
+試著把敵人吹出戰鬥。
+
+Smack
+Smack
+
+Slap one enemy again and again.
+連續扇一個敵人耳光。
+
+Outta Sight
+Outta Sight
+
+Hide Mario from every attack. Bow skips her next turn.
+讓瑪利歐躲開所有攻擊。Bow下回合不能行動。
+
+Spook
+Spook
+
+Scare the enemies so much that they run away.
+把敵人嚇得逃跑。
+
+Fan Smack
+Fan Smack
+
+Strike one enemy again and again with a paper fan.
+用紙扇連續拍打一個敵人。
+
+A Goomba who jumps hard and knows every enemy. Press {X} and he tells you about this place or who's nearby.
+跳躍有力、熟知所有敵人的Goomba。按{X}，他會講講這個地方或附近的人。
+
+A Koopa who fights with his shell. Press {X} to send it out to hit switches and fetch things out of reach.
+用龜殼戰鬥的Koopa。按{X}派出龜殼，按開關，拿回夠不著的東西。
+
+A Bob-omb who blows up in the enemies' faces. Press {X} to set her off and blast cracked walls open.
+在敵人面前爆炸的Bob-omb。按{X}讓她炸開有裂縫的牆。
+
+A Paratroopa mail carrier who attacks from the air. Press {X} and he carries Mario over gaps.
+從空中攻擊的郵差Paratroopa。按{X}，他會帶瑪利歐飛過大溝。
+
+A little ball of light whose shocks ignore Defense. Press {X} and Mario holds her up to light the dark.
+電擊無視防禦力的小光球。按{X}，瑪利歐會舉起她照亮黑暗。
+
+A Cheep Cheep who attacks and protects with water. Press {X} at the water and she carries Mario across.
+用水攻擊和保護同伴的Cheep Cheep。在水邊按{X}，她會載瑪利歐過去。
+
+A cloud rider who throws Spinies. Press {X} and Mario rides along, even over spikes and lava.
+投擲Spiny的駕雲者。按{X}，瑪利歐會一起乘上，連尖刺和岩漿都能越過。
+
+A Boo with a fast and furious slap. Press {X} and she makes Mario vanish from sight.
+耳光又快又狠的Boo。按{X}，她會讓瑪利歐隱去身影。

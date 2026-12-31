@@ -15,6 +15,7 @@
 #include "backends/imgui_impl_sdl3.h"
 #include "backends/imgui_impl_sdlrenderer3.h"
 #include "imgui.h"
+#include "port/tr.h"
 
 extern "C" {
 extern const unsigned char portFontMedium[];
@@ -86,11 +87,11 @@ void DrawLetters(std::string* text, int maxLength, bool* isUpper, float scale) {
         *isUpper = !*isUpper;
     }
     ImGui::SameLine();
-    if (ImGui::Button("Space", ImVec2(wide + size.x + ImGui::GetStyle().ItemSpacing.x, size.y)) && CountLetters(*text) < maxLength) {
+    if (ImGui::Button(portTrLabel("Space"), ImVec2(wide + size.x + ImGui::GetStyle().ItemSpacing.x, size.y)) && CountLetters(*text) < maxLength) {
         *text += ' ';
     }
     ImGui::SameLine();
-    if (ImGui::Button("Erase", ImVec2(wide, size.y))) {
+    if (ImGui::Button(portTrLabel("Erase"), ImVec2(wide, size.y))) {
         EraseLast(text);
     }
 }
@@ -201,7 +202,7 @@ bool ShowAskWindow(SDL_Window* parent, const std::string& question, int maxLengt
         }
         const ImVec2 size(150.0f * scale, 40.0f * scale);
         ImGui::SetCursorPos(ImVec2(io.DisplaySize.x - 2.0f * size.x - 26.0f * scale, io.DisplaySize.y - size.y - 18.0f * scale));
-        if (ImGui::Button("Cancel", size)) {
+        if (ImGui::Button(portTrLabel("Cancel"), size)) {
             isDone = true;
         }
         ImGui::SameLine();

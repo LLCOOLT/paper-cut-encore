@@ -1,0 +1,65 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# results: the shared end-of-run results screen (port/include/port/results.h); see tools/port/gen_lang.py
+
+New best!
+新紀錄！
+
+Previous best
+之前的最佳
+
+Best
+最佳
+
+Fell at
+倒在
+
+Fell to
+被擊敗於
+
+The run was left.
+已離開本局。
+
+The run is over.
+本局結束。
+
+Summary
+總結
+
+Fell
+倒下
+
+Star Power used
+使用的 Star Power
+
+Retry
+重試
+
+Next
+下一個
+
+Back to Modes
+返回模式
+
+Defeated
+被擊敗
+
+Share code
+分享代碼
+
+Bosses beaten
+擊敗的頭目
+
+Left the run
+離開了本局
+
+Left here
+離開於此
+
+Deepest floor
+最深樓層
+
+New run
+新的一局
+
+Round %d
+第%d回合

@@ -1,0 +1,22 @@
+# Stick spin and Hold to spin (port/src/common/assist_pc.c, bindings.cpp, access_assists.cpp; GitHub #129): an English line, then its translation, then a blank line.
+
+Stick spin (hold)
+轉動搖桿（按住）
+
+Hold to spin
+按住即轉動
+
+Hold {B} with the Super Hammer, or {R} in Paper Mode with Tube Mode, and let go of the stick: after a second it spins for you. {SPIN} spins it while held.
+持有 Super Hammer 時按住 {B}，或在有 Tube Mode 時於 Paper Mode 中按住 {R}，並鬆開搖桿：一秒後搖桿會替你轉動。按住 {SPIN} 時也會轉動。
+
+Keep holding {B}: the stick spins for you
+繼續按住 {B}：搖桿會替你轉動
+
+Keep holding {R}: the stick spins for you
+繼續按住 {R}：搖桿會替你轉動
+
+Tube Mode and the spin hammer without spinning the stick: hold {B} or {R} and let go of it. Settings, Accessibility, Ways to play.
+不轉動搖桿也能使用 Tube Mode 和旋轉鎚子：按住 {B} 或 {R} 並鬆開搖桿。設定，輔助功能，遊玩方式。
+
+Needs the Super Hammer or Tube Mode.
+需要 Super Hammer 或 Tube Mode。

@@ -1,0 +1,197 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Play modes: chapter select, remix modes, hardcore, the challenge editor, splits, trick practice
+
+Chapter select
+章節選擇
+
+Chapter
+章節
+
+Chapter %d played again in %s.
+重玩了第%d章，用時 %s。
+
+The replay was left: the file's story is as it was.
+已離開重玩：存檔的劇情保持原樣。
+
+Once a file has finished the game, play any chapter's story again with this file's Mario: his level, badges and items. When the chapter ends, the file's story is put back as it was and Mario returns to the room he left; the levels, items and coins won stay.
+存檔通關遊戲後，可以用此存檔的瑪利歐（等級、徽章和道具）重玩任意章節的劇情。章節結束時，存檔的劇情會恢復原樣，瑪利歐回到他離開的房間；獲得的等級、道具和金幣會保留。
+
+Playing chapter %d again: %s
+正在重玩第%d章：%s
+
+Leave the chapter
+離開章節
+
+The file's story is put back as it was.
+存檔的劇情會恢復原樣。
+
+It opens once this file has finished the game (saved after the credits).
+此存檔通關遊戲後（在工作人員名單之後存檔）開放。
+
+A save made during the replay goes on with it when loaded. Leave the chapter from here to end it early.
+重玩期間的存檔讀取後會繼續重玩。從這裡離開章節可以提前結束。
+
+No such chapter.
+沒有這個章節。
+
+Start it in the field, with a file loaded.
+請在場景中、讀取存檔後開始。
+
+A chapter is being played again already.
+已經在重玩一個章節了。
+
+Chapter select opens once this file has finished the game.
+此存檔通關遊戲後，章節選擇才會開放。
+
+Not while another mode runs.
+其他模式進行中時無法使用。
+
+Remix: enemies
+混搭：敵人
+
+Each field enemy leads to a random fight from its area (never a boss), the same every time for a room and seed. From the next room.
+每個場景中的敵人都會引發該區域的隨機戰鬥（不會是頭目），同一房間和種子每次都相同。從下一個房間開始生效。
+
+Remix: badge draft
+混搭：徽章選秀
+
+Each chapter's title card offers three badges: pick one.
+每個章節的標題卡提供三個徽章：選一個。
+
+Remix seed
+混搭種子
+
+Same seed, same remix: share it with a challenge code. From the next room.
+相同種子，相同混搭：用挑戰代碼分享。從下一個房間開始生效。
+
+Hardcore
+硬核
+
+One life: no Retry on Game Over and no save states. A Game Over ends the file for good: it can't be loaded again.
+只有一條命：遊戲結束時不能重試，也不能用即時存檔。遊戲結束會讓存檔永久終結：無法再次讀取。
+
+This file is a hardcore file.
+這是硬核存檔。
+
+The next new file is a hardcore file
+下一個新存檔為硬核存檔
+
+Restart and record a hardcore run
+重新開始並錄製硬核挑戰
+
+Recording isn't possible here.
+此處無法錄製。
+
+The game starts again at the title, recording (Tools > Replays): start a new file. The Game Over saves the run, a ghost to race in Ghost races.
+遊戲會從標題畫面重新開始並錄製（工具 > 重播）：請新建存檔。遊戲結束時會儲存這次挑戰，作為幽靈競速中的幽靈。
+
+Badge draft: choose one for this chapter
+徽章選秀：為本章節選擇一個
+
+This hardcore file fell: it can't be played again.
+這個硬核存檔已經倒下：無法再遊玩。
+
+Trick practice
+技巧練習
+
+Warps to set-ups: a room with the story where it is for a known trick or fight, and your own spots. A warp counts as practice (no achievements until a file is loaded).
+傳送到預設集場景：劇情處於對應進度的房間，用於練習已知技巧或戰鬥，也可以用你自己儲存的地點。傳送算作練習（讀取存檔前沒有成就）。
+
+Warp
+傳送
+
+Keep this spot
+儲存此地點
+
+Kept in tricks.txt (marked *).
+已儲存到 tricks.txt（標記為 *）。
+
+Read tricks.txt again
+重新讀取 tricks.txt
+
+tricks.txt in the user folder: a line each, name|map|entrance|story|x y z.
+使用者資料夾中的 tricks.txt：每行一條，格式為 name|map|entrance|story|x y z。
+
+Warp in the field, with a file loaded.
+請在場景中、讀取存檔後傳送。
+
+Not while a mode runs.
+模式進行中時無法使用。
+
+No such set-up.
+沒有這個預設集。
+
+Personal best: %s
+個人最佳：%s
+
+Each attempt is kept for LiveSplit (Open Splits): %s
+每次嘗試都會儲存給 LiveSplit（Open Splits）：%s
+
+Your challenges
+你的挑戰
+
+Your own rule sets: the difficulty, the assists, the challenge rules and the remix modes together, named, and shared as codes.
+你自己的規則組合：難度、輔助、挑戰規則和混搭模式合在一起，可以命名，並以代碼分享。
+
+The game as it was made.
+遊戲原本的樣子。
+
+Save to your challenges
+儲存到你的挑戰
+
+Saved.
+已儲存。
+
+New, from the settings now
+新建（使用當前設定）
+
+My challenge
+我的挑戰
+
+ (in place)
+ （已套用）
+
+Put in place: it applies from the next battle.
+已套用：從下一場戰鬥開始生效。
+
+Copy the code
+複製代碼
+
+The code is copied: paste it anywhere to share it.
+代碼已複製：貼上到任何地方即可分享。
+
+Edit
+編輯
+
+Remove
+刪除
+
+Add from the code
+從代碼新增
+
+Shared challenge
+共享的挑戰
+
+Added to your challenges.
+已新增到你的挑戰。
+
+That isn't a challenge code.
+這不是挑戰代碼。
+
+The chapter's story again with this file's Mario. It begins once the menu is closed.
+用此存檔的瑪利歐再玩一次該章節的劇情。關閉選單後開始。
+
+The chapter begins once the menu is closed.
+關閉選單後章節開始。
+
+Not in the Pit: leave it first.
+不能在 Pit 中：請先離開。
+
+Not as the boat: go ashore first.
+不能以紙船的樣子：請先上岸。
+
+Not indoors: step outside first.
+不能在室內：請先到外面。
+
+A mode is on: nothing is saved, and the file stays as it was.
+模式進行中：不會存檔，存檔保持原樣。

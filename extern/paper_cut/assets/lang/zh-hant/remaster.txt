@@ -1,0 +1,44 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Remaster (port/settings/features/remaster.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Remaster
+高畫質重製
+
+One choice for all the graphics upgrades below (phones and tablets get a lighter set); changing any of them shows Custom.
+一次選擇下方所有圖形升級（手機和平板使用較輕的一套）；更改其中任意一項會顯示自訂。
+
+High-resolution shadows
+高解析度陰影
+
+The shadows the game draws from its lamps (some rooms', and the characters' in some places) drawn several times finer, with soft edges.
+遊戲由燈光投下的陰影（部分房間的，以及某些地方角色的）以數倍精細度繪製，邊緣柔和。
+
+Ambient occlusion
+環境光遮蔽
+
+A soft shade, in an ink colour, where things meet: the floor at a wall, under a ledge, behind a character. Costs graphics card time.
+物體相接處的柔和墨色陰影：牆角地面、台階下方、角色身後。消耗顯示卡效能。
+
+Depth of field
+景深
+
+What is nearer or farther than what the camera looks at gently blurred, in the story's scenes and photo mode (where its own depth of field choice uses the scene's depth). Never while you play.
+在劇情場景和拍照模式中，比鏡頭焦點更近或更遠的物體會輕微模糊（拍照模式自帶的景深選項使用場景深度）。遊玩時不啟用。
+
+Scenes and photo mode
+劇情場景和拍照模式
+
+Photo mode only
+僅拍照模式
+
+Area colours
+區域色調
+
+Colour grading for each area from its own lamps, light and fog: warmer where the lamps are warm, cooler in the cold, eased from room to room.
+根據每個區域的燈光、光照和霧氣進行調色：燈光溫暖處更暖，寒冷處更冷，房間之間平滑過渡。
+
+Rim light
+輪廓光
+
+A thin light in the colour of the room's main lamp along the edges of the paper characters and things in front of the scenery, on the lamp's side.
+在場景前方的紙片角色和物體邊緣、朝向主燈的一側，加一道房間主燈顏色的細光。

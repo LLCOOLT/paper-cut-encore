@@ -1,0 +1,71 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# deadends-files: pickers, folders and links that couldn't open, restarts, warps, replays, the voice; see tools/port/gen_lang.py
+
+no reason given
+未給出原因
+
+Couldn't open the file picker: %s
+無法開啟檔案選擇器：%s
+
+Or put the file in this folder instead: %s
+或者把檔案放到此資料夾：%s
+
+On Linux the picker needs xdg-desktop-portal or zenity (Steam Deck: Desktop Mode).
+在Linux上，檔案選擇器需要xdg-desktop-portal或zenity（Steam Deck：桌面模式）。
+
+Couldn't open the file picker.
+無法開啟檔案選擇器。
+
+Couldn't open the folder. It is here: %s
+無法開啟資料夾。它在這裡：%s
+
+Couldn't open the link. Go to: %s
+無法開啟連結。請前往：%s
+
+Couldn't open the folder: its path is shown above.
+無法開啟資料夾：路徑顯示在上方。
+
+Couldn't open the folder: it is the mods folder in Paper Cut's user folder.
+無法開啟資料夾：它是Paper Cut使用者資料夾中的mods資料夾。
+
+Not restarted: the save couldn't be changed.
+未重啟：無法更改存檔。
+
+The save is changed, but the game couldn't start again (%s). Quit and open the game again.
+存檔已更改，但遊戲無法重新啟動（%s）。請退出後重新開啟遊戲。
+
+The game couldn't start again (%s). Quit and open it again yourself.
+遊戲無法重新啟動（%s）。請退出後自行重新開啟。
+
+Could not restore it: that isn't a backup's name.
+無法恢復：那不是備份的名稱。
+
+%s: not a %.4s save file (.gci)
+%s：不是 %.4s 存檔檔案（.gci）
+
+%s: no valid save in it
+%s：其中沒有有效存檔
+
+No voice found: install one in the system's speech settings (Linux: speech-dispatcher).
+找不到語音：請在系統的語音設定中安裝（Linux：speech-dispatcher）。
+
+Recording and playing start the game again, which this app can't do by itself.
+錄製和播放需要重新啟動遊戲，而此應用程式無法自行重啟。
+
+Not during online play.
+連線遊戲時不可用。
+
+Not while recording: stop and save first.
+錄製時不可用：請先停止並儲存。
+
+Couldn't open %s (is it installed?). Add this source in it by hand: %s
+無法開啟%s（是否已安裝？）。請手動在其中新增此來源：%s
+
+Couldn't open the release page: it is on Paper Cut's GitHub.
+無法開啟發布頁面：它在Paper Cut的GitHub上。
+
+Couldn't open AltStore: is it installed?
+無法開啟AltStore：是否已安裝？
+
+Couldn't open SideStore: is it installed?
+無法開啟SideStore：是否已安裝？

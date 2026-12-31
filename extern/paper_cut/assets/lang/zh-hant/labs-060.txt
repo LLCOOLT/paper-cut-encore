@@ -1,0 +1,359 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Labs (port/include/port/labs.h, port/settings/settings_layout.cpp's kLabs) and 0.6.0's settings text pass, in Deutsch: an English line, then its translation, then a blank line.
+
+Roguelike mode
+Roguelike 模式
+
+Seeded runs of Pit floors and chapter areas, a reward picked after each fight; once on: Modes > Runs.
+Pit 樓層和章節區域的種子挑戰，每場戰鬥後挑選一個獎勵；開啟後：模式 > 挑戰次數。
+
+This week page
+本週頁面
+
+The week's raid boss, daily seed, puzzle and daily run on one page; once on: Modes > Daily.
+本週的團戰頭目、每日種子、謎題和每日挑戰集中在一個頁面；開啟後：模式 > 每日。
+
+Ghost races and race rooms
+幽靈競速和競速房間
+
+Race a replay's ghost with splits (Modes > Runs), or friends in a race room (below once on).
+與重播的幽靈分段競速（模式 > 挑戰次數），或在競速房間與好友比賽（開啟後見下方）。
+
+Build rooms and challenges and share them as codes; once on: Tools > Editors.
+製作房間和挑戰，並以代碼分享；開啟後：工具 > 編輯器。
+
+Place pipes, blocks, items, NPCs and doors in the room you're in, and save them as a mod; once on: Tools > Editors.
+在你所在的房間放置水管、磚塊、道具、NPC 和門，並儲存為模組；開啟後：工具 > 編輯器。
+
+Your own Troubles
+你自己的煩惱委託
+
+Make Trouble Center requests and share them as codes; once on: Modes > Story.
+製作 Trouble Center 的委託並以代碼分享；開啟後：模式 > 劇情。
+
+Curtain call after the credits
+片尾後的謝幕
+
+The cast takes a bow after the credits, and Your TTYD Wrapped sums up your file (also in the Journal).
+片尾字幕後全體演員謝幕，「你的 TTYD 年度回顧」會總結你的存檔（旅行記錄中也有）。
+
+Modes on the title screen
+標題畫面上的模式
+
+A Modes button on the title screen: play a mode without loading a save file.
+標題畫面上的模式按鈕：無需讀取存檔即可遊玩模式。
+
+Replays as videos
+重播匯出為影片
+
+Save a replay as a video file to share; once on: Tools > Practice states.
+將重播儲存為影片檔案以便分享；開啟後：工具 > 練習存檔。
+
+Paper Mario 64 bosses in their chapters
+Paper Mario 64 的頭目出現在各自章節
+
+Paper Mario 64's bosses can also wait in the chapters they belong to, not only in Rogueport.
+Paper Mario 64 的頭目也可以在它們所屬的章節等候，而不僅限於惡棍鎮。
+
+TTYD look for Paper Mario 64 partners
+紙片瑪利歐64夥伴的千年之門風格
+
+The Paper Mario 64 partners drawn as Thousand-Year Door paper models; once on: Games and mods.
+將 Paper Mario 64 的同伴繪製為千年之門的紙片模型；開啟後：遊戲與模組。
+
+Star Rod Veteran plaque
+Star Rod 老玩家獎牌
+
+A Paper Mario 64 save file of your own earns a plaque in Achievements.
+你自己的 Paper Mario 64 存檔可在成就中獲得一塊獎牌。
+
+Paper Mario 64 at home in the story
+Paper Mario 64 融入劇情
+
+Its partners in their own Thousand-Year Door models, waiting in Star Haven; its bosses fought there as memories, and its foes only where they fit.
+它的同伴以 Thousand-Year Door 風格的模型在星之港灣等候；它的頭目作為回憶在那裡交戰，它的敵人只出現在合適的地方。
+
+Higher stat caps
+更高的能力上限
+
+Level-ups can raise HP, FP and BP past the game's own limits.
+升級可以讓HP、FP和BP超過遊戲原本的上限。
+
+Brothers mode: Luigi as a partner
+兄弟模式：路易吉作為同伴
+
+In Brothers mode, Luigi can take the partner's place.
+在兄弟模式中，路易吉可以代替同伴的位置。
+
+Badges for each co-op player
+每位合作玩家各自的徽章
+
+In co-op, players 2 to 4 each pick badges of their own.
+合作時，玩家2至4各自選擇自己的徽章。
+
+Your own Play as looks
+你自己的扮演外觀
+
+Play as looks made by players, from the mods folder.
+玩家製作的扮演外觀，來自模組資料夾。
+
+Saved looks and badge loadouts
+儲存外觀和徽章配置
+
+Save Wardrobe looks, switch badge loadouts on the Badges page, and hear when a costume unlocks.
+儲存衣櫥外觀，在徽章頁面切換徽章配置，服裝解鎖時會有提示音。
+
+Mr. L as a Wardrobe look for Luigi.
+Mr. L 作為路易吉的衣櫥外觀。
+
+Find in item and badge menus
+在道具和徽章選單中尋找
+
+Y, or a tap on its hint, in the item and badge menus finds one by name.
+在道具和徽章選單中按 Y 或輕觸其提示，即可按名稱尋找。
+
+Quick item wheel
+快捷道具輪盤
+
+Hold R in the field to pick an item from a wheel.
+在場景中按住 R，從輪盤中選擇道具。
+
+Map pins and quests
+地圖示記和任務
+
+Pin places on the Journal's map, and a Quests page in the Journal.
+在旅行記錄的地圖上標記地點，並在旅行記錄中加入任務頁面。
+
+Storage shared by every file
+所有存檔共用倉庫
+
+One item storage for every save file.
+所有存檔共用一個道具倉庫。
+
+Backups from the file select
+從存檔選擇處恢復備份
+
+Bring back a file's backup right from the file select.
+直接在存檔選擇畫面恢復存檔的備份。
+
+Two languages at once
+同時顯示兩種語言
+
+Each message also in a second language, under its window.
+每條資訊還會在視窗下方以第二種語言顯示。
+
+Battles that play themselves
+自動進行的戰鬥
+
+For playing for the story: battles can play themselves.
+適合專注劇情的玩家：戰鬥可以自動進行。
+
+Taps for held buttons
+輕觸代替長按
+
+A tap starts what you would hold a button for, and a tap ends it.
+輕觸一下開始需要長按按鈕的動作，再輕觸一下結束。
+
+Cues by shape
+用形狀區分提示
+
+Cues told apart by their shape as well as their colour.
+提示不僅用顏色，也用形狀加以區分。
+
+Easy-to-read letters
+易讀字型
+
+The game's messages and menus, and Paper Cut's pages, in a typeface made to be easy to read.
+遊戲的資訊和選單以及 Paper Cut 的頁面，使用專為易讀設計的字型。
+
+Turn order in battle
+戰鬥中的行動順序
+
+A list in battle of who acts next, and what the enemies plan.
+戰鬥中顯示接下來由誰行動，以及敵人的計劃。
+
+Bigger text
+更大的文字
+
+Text up to twice its size, on Paper Cut's pages and in the game's messages.
+Paper Cut 頁面和遊戲資訊中的文字最多可放大到兩倍。
+
+Play with one button
+單鍵遊玩
+
+Play with a single button that picks from a moving highlight.
+只用一個按鍵遊玩，從移動的高亮中選擇。
+
+More read aloud
+更多朗讀
+
+With Read text aloud set to Messages and menus, battle targets and the names in menus are read aloud too.
+當「朗讀文字」設為「資訊和選單」時，戰鬥目標和選單中的名稱也會被朗讀。
+
+Calmer fades
+更柔和的淡入淡出
+
+With Less flashing on, flashing fades are softened too.
+開啟「減少閃爍」時，閃爍的淡入淡出也會變得柔和。
+
+Room developer view
+房間開發者檢視
+
+Draws a room's collision, triggers and hitboxes, with noclip; once on: Tools > Streaming.
+顯示房間的碰撞、觸發區和判定框，並可穿牆；開啟後：工具 > 直播。
+
+Stream overlay for OBS
+OBS 直播疊加層
+
+A web page of your run's splits and stats for a streaming program; once on: Tools > Streaming.
+為直播軟體提供顯示你的分段和統計資料的網頁；開啟後：工具 > 直播。
+
+Named practice states
+命名的練習狀態
+
+Save states named by trick, in folders, to keep and share; once on: Tools > Practice states.
+按技巧命名、分資料夾儲存的即時存檔，便於保留和分享；開啟後：工具 > 練習存檔。
+
+Practice with lag
+帶延遲練習
+
+Practise battles with input lag, as on a slow online link; once on: Tools > Practice states.
+在有輸入延遲的情況下練習戰鬥，就像網路較慢的連線；開啟後：工具 > 練習存檔。
+
+Lua mod live reload
+Lua 模組即時過載
+
+For mod makers: a Lua mod reloads as soon as its files change; once on: Games and mods > Mods.
+供模組製作者使用：Lua 模組的檔案一更改就會重新載入；開啟後：遊戲與模組 > 模組。
+
+Split-screen co-op
+分割畫面合作
+
+When co-op players wander apart, the screen splits in two.
+合作玩家走散時，畫面會一分為二。
+
+Rooms on your network
+你網路中的房間
+
+Find and join rooms on your own network without a code.
+無需代碼即可尋找並加入你自己網路中的房間。
+
+Meet other players in a shared Rogueport before playing; once on: the Multiplayer page.
+遊玩前在共享的惡棍鎮與其他玩家見面；開啟後：多人遊戲頁面。
+
+Friends and letters
+好友和信件
+
+Players you played with are remembered, to invite again or write letters to; once on: the Multiplayer page.
+會記住一起玩過的玩家，可以再次邀請或給他們寫信；開啟後：多人遊戲頁面。
+
+Hides room codes and names on screen while you stream; once on: the Multiplayer page.
+直播時隱藏畫面上的房間代碼和名字；開啟後：多人遊戲頁面。
+
+Choose whom to watch
+選擇觀看對象
+
+Watching an online game, switch between the players with L and R, a tap or a click.
+觀看連線遊戲時，用 L 和 R、輕觸或點擊在玩家之間切換。
+
+Pass the room
+轉讓房間
+
+The host can hand the room to a guest, who hosts on from the host's save.
+房主可以將房間交給一位客人，由其接著用房主的存檔繼續主持。
+
+Direct connections by default
+預設直接連線
+
+Online rooms connect straight to the other games when both networks allow it, without switching Direct connection on.
+當雙方網路都允許時，連線房間會直接連線其他遊戲，無需開啟「直接連線」。
+
+The room goes on without its host
+房主離開後房間繼續
+
+When the host leaves or drops in co-op online, a guest hosts on and the others play on with it.
+連線合作中房主離開或掉線時，由一位客人接任房主，其他人繼續遊玩。
+
+Party modes from Lua mods
+Lua 模組的派對模式
+
+Play Lua mods' party modes online, such as tag and coin rush.
+連線遊玩 Lua 模組的派對模式，例如捉人和搶金幣。
+
+Archipelago built in
+內建 Archipelago
+
+Join an Archipelago room with just the server, slot and password: no mod needed.
+只需伺服器、槽位和密碼即可加入 Archipelago 房間：無需模組。
+
+Labs
+實驗室
+
+Experimental features: unfinished, may change or go.
+實驗性功能：尚未完成，可能會更改或移除。
+
+Ways to play
+遊玩方式
+
+Developer
+開發者
+
+Stream overlay
+直播疊加層
+
+Roguelike mode is in Labs: switch it on there first.
+Roguelike 模式在實驗室中：請先在那裡開啟。
+
+Hub lobbies are in Labs: switch them on there first.
+大廳在實驗室中：請先在那裡開啟。
+
+Party games online are in Labs: switch them on there first.
+連線派對遊戲在實驗室中：請先在那裡開啟。
+
+Passing the room is in Labs: switch it on there first.
+轉讓房間在實驗室中：請先在那裡開啟。
+
+An endless Pit down to floor 1000, with rests and bosses on the way; once on: Modes > Runs.
+一直到第1000層的無盡 Pit，途中有休息處和頭目；開啟後：模式 > 挑戰次數。
+
+Every story boss remixed with new phases, in a rush of its own; once on: Modes > Battles.
+每個劇情頭目都經過改編並加入新階段，各自組成連戰；開啟後：模式 > 戰鬥。
+
+Legend partner rank
+傳說同伴階級
+
+A fourth partner rank after Ultra, with a new move for each partner.
+究極之後的第四個同伴階級，每位同伴都有一個新招式。
+
+Mario & Luigi Bros. Attacks
+瑪利歐和路易吉的兄弟攻擊
+
+In Brothers mode, combo moves for Mario and Luigi from a Bros. entry in battle.
+在兄弟模式中，戰鬥裡的「兄弟」項可使用瑪利歐和路易吉的組合招式。
+
+Combining badges
+合成徽章
+
+Combine two badges into one that does both, and split it back.
+將兩枚徽章合成為一枚兼具兩者效果的徽章，也可以再拆開。
+
+Remaster graphics
+重製畫面
+
+Sharper shadows, ambient occlusion, depth of field in scenes, each area's colours and a rim light.
+更銳利的陰影、環境光遮蔽、場景中的景深、各區域的色彩和輪廓光。
+
+Tattle cards on the stage
+舞台上的 Tattle 卡牌
+
+Card duels become a card battle on the battle stage: a hand, Star Power, enemies that walk on and fight; once on: the Westside's card players and Modes > Party.
+卡牌對決變為戰鬥舞台上的卡牌戰鬥：手牌、Star Power、走上舞台戰鬥的敵人；開啟後：惡棍鎮西區的卡牌玩家，以及模式 > 同伴。
+
+Show advanced settings
+顯示進階設定
+
+Off: only the settings most players change. On: every setting. The search finds them all.
+關：只顯示大多數玩家會更改的設定。開：顯示所有設定。搜尋可以找到全部設定。
+
+Turn on Roguelike mode first.
+請先開啟 Roguelike 模式。

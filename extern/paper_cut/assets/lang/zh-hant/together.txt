@@ -1,0 +1,206 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Multiplayer page, the party picks, Who's who and the team bonus (port/include/port/together.h, port/src/aurora/pause_online_aurora.c), in Deutsch: an English line, then its translation, then a blank line.
+
+Party...
+派對...
+
+Who's who...
+誰是誰...
+
+Who's who
+誰是誰
+
+Leave the room
+離開房間
+
+Team bonus
+團隊獎勵
+
+Team bonus!
+團隊獎勵！
+
+Swap seats: yes
+交換位置：是
+
+Swap seats: no
+交換位置：否
+
+The partner
+同伴
+
+Companion
+夥伴
+
+Second companion
+第二夥伴
+
+Open
+空位
+
+Versus
+對戰
+
+Tattle-card duel
+Tattle 卡牌 對決
+
+Mario's side against Luigi's, on the Versus page's set-up.
+瑪利歐一方對路易吉一方，使用對戰頁面的設定。
+
+This week's raid boss, everyone against it together.
+本週的突襲頭目，所有人一起對抗。
+
+The story's bosses one after another, against the clock.
+劇情中的頭目一個接一個，與時間賽跑。
+
+Trivia from the game's own data: A, B, X or Y answers, ten questions a round.
+來自遊戲自身資料的問答：用 A、B、X 或 Y 作答，每輪十道題。
+
+Draft five cards each from the same twelve, then best of five rounds.
+每人從同樣的十二張卡中選五張，然後五局三勝。
+
+One card for everyone: filled together in the adventure; each in their own game, a square goes to whoever reaches it first.
+所有人共用一張卡：冒險中一起完成；各玩各的遊戲時，格子歸最先達成的人。
+
+One of you commands the enemies: a boss rush where the bosses' moves are that player's picks.
+由你們中的一人指揮敵人：頭目由該玩家選擇招式的頭目連戰。
+
+The host chooses what you play: you go straight in.
+由房主選擇玩什麼：你會直接加入。
+
+Versus, the raid boss, a boss rush, the quiz, card duels, bingo or a dungeon master: everyone goes straight in, no save needed.
+對戰、突襲頭目、頭目連戰、問答、卡牌對決、賓果或地下城主：所有人直接加入，無需存檔。
+
+Who plays Mario, the partner and the companions, and swaps between you.
+誰來操作瑪利歐、同伴和夥伴，以及你們之間的交換。
+
+The room's code, the invite link, and leaving.
+房間代碼、邀請連結以及離開。
+
+When everyone in a turn lands their action command, a little extra Star Power. Two players or more.
+當一回合中所有人都成功完成動作指令時，獲得少量額外的 Star Power。需要兩名或以上玩家。
+
+Another player asks for your seat: yours becomes theirs.
+另一名玩家請求你的位置：你的位置將變成他們的。
+
+You keep your seat.
+你保留了你的位置。
+
+{A} asks for this seat: its player says yes or no. The swap happens at the next calm moment.
+{A} 請求這個位置：該位置的玩家選擇是或否。交換在下一個平靜時刻進行。
+
+{A} on one seat, then {A} on another swaps them, at the next calm moment (in the field, no scene or battle). An open seat: {PADSTART} on a controller joins.
+在一個位置上按 {A}，再在另一個位置上按 {A} 即可交換，在下一個平靜時刻進行（場景中，沒有過場或戰鬥時）。空位：在控制器上按 {PADSTART} 加入。
+
+This seat's player commands the bosses: on each of their turns, which move and on whom.
+此位置的玩家指揮頭目：在他們的每個回合選擇用什麼招式、攻擊誰。
+
+The host chooses: you go straight in.
+由房主選擇：你會直接加入。
+
+Online, the host plays Mario.
+連線時，房主操作瑪利歐。
+
+Choose two seats to swap.
+選擇要交換的兩個位置。
+
+That seat has no controller.
+該位置沒有控制器。
+
+Asked: the swap happens once they say yes.
+已請求：對方同意後即交換。
+
+Now {A} on the seat to swap with.
+現在在要交換的位置上按 {A}。
+
+Swapped at the next calm moment: in the field, no scene or battle.
+將在下一個平靜時刻交換：場景中，沒有過場或戰鬥時。
+
+That isn't one of the party games.
+這不是派對遊戲之一。
+
+Console-accurate mode is on: rules that change play stay as the original's.
+主機還原模式已開啟：改變玩法的規則保持原版。
+
+Opens a room with a code to give your friends: up to four play.
+建立一個帶代碼的房間，把代碼告訴朋友：最多四人遊玩。
+
+Type the room code your friend gives you.
+輸入朋友給你的房間代碼。
+
+Room open: waiting for friends.
+房間已建立：正在等待朋友。
+
+Playing with %s.
+正在與 %s 一起遊玩。
+
+Playing together online.
+正在連線一起遊玩。
+
+Watching another player's scene: you can move again once it's over.
+正在觀看另一名玩家的過場：結束後你就能再次移動。
+
+Waiting for the host to choose.
+正在等待房主選擇。
+
+The host chose %s: you go straight in.
+房主選擇了%s：你會直接加入。
+
+%d players on this screen. Another controller joins with {PADSTART}.
+此螢幕上有 %d 名玩家。其他控制器按 {PADSTART} 加入。
+
+Who commands the enemies?
+誰來指揮敵人？
+
+A swap waits for the next calm moment: in the field, no scene or battle.
+交換會等到下一個平靜時刻：場景中，沒有過場或戰鬥時。
+
+Everyone goes straight in. No save needed.
+所有人直接加入。無需存檔。
+
+Play together, on this screen or online: the adventure, party games, who's who.
+一起遊玩，同螢幕或連線：冒險、派對遊戲、誰是誰。
+
+Play together on this screen or online: the adventure, party games, who plays whom, invites.
+同螢幕或連線一起遊玩：冒險、派對遊戲、誰扮演誰、邀請。
+
+Choose your disc in Play first: playing together uses it.
+請先在「開始遊戲」中選擇光碟：一起遊玩時會使用它。
+
+This is %s: it plays in its own build.
+這是%s：它在自己的版本中執行。
+
+With two players or more: when everyone who acts in a turn lands their action command, a "Team bonus!" and a little extra Star Power. Online, the host's setting.
+兩名或以上玩家時：當一回合中所有行動者都成功完成動作指令，會出現「團隊獎勵！」並獲得少量額外的 Star Power。連線時以房主的設定為準。
+
+Another player plays the enemies in the story's battles: on each enemy's turn they pick one of its own moves and its target, and can hold its wind-up before the strike. Mario's side plays as ever. Needs that player's controller. As a party game: the Multiplayer page, Party.
+另一名玩家在劇情戰鬥中操作敵人：在每個敵人的回合，選擇它自己的一個招式和目標，還能在出招前延長蓄勢。瑪利歐一方照常遊玩。需要該玩家的控制器。作為派對遊戲：多人遊戲頁面，派對。
+
+Invite friends online (a room code)
+邀請朋友連線（房間代碼）
+
+New adventure
+新的冒險
+
+File %d: %s, chapter %d, level %d
+存檔 %d：%s，第%d章，等級 %d
+
+Offer
+詢問
+
+Skip the opening: a new file starts in Rogueport's plaza with Goombella and everything the opening gives. Offer: the file menu asks ({A} for the beginning, {Y} for Rogueport). Always: every new file. Not in Console-accurate mode.
+跳過開場：新存檔從惡棍鎮廣場開始，Goombella 已在隊中，並擁有開場給予的一切。詢問：存檔選單會詢問（{A} 從頭開始，{Y} 從惡棍鎮開始）。總是：所有新存檔。主機還原模式下不可用。
+
+You're in the host's adventure.
+你在房主的冒險中。
+
+Everyone plays your adventure. Party... starts a game for all of you.
+所有人一起玩你的冒險。「派對...」可為你們所有人開始一個遊戲。
+
+Room open. Party... starts a game for everyone, no save needed. Or close this page and choose Play: once you're in a file, everyone joins your adventure.
+房間已建立。「派對...」可為所有人開始一個遊戲，無需存檔。或者關閉此頁並選擇「開始遊戲」：你進入存檔後，所有人都會加入你的冒險。
+
+Everyone plays your adventure.
+所有人一起玩你的冒險。
+
+Watching the host's game.
+正在觀看房主的遊戲。

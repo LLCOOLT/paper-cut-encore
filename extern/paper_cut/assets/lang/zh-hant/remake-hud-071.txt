@@ -1,0 +1,4 @@
+# Remake HUD's why-off line (port/src/aurora/remake_labels_aurora.c HUD_WHY, the notice and Remake menus' panel), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Remake HUD off: its files couldn't be read from your remake folder. Settings, Graphics, Remake menus: Rebuild remake art.
+重製版HUD已關閉：無法從你的重製版資料夾讀取它的檔案。設定，圖形，重製版選單：重新生成重製版影像。

@@ -1,0 +1,13 @@
+# PM64 jump and PM64 hammer (port/settings/features/pm64_media.cpp: Mario's PM64 jump and hammer sounds, each on its own, in PM64 sounds' panel), in 简体中文: an English line, then its translation, then a blank line.
+
+PM64 jump
+PM64 跳躍
+
+With your Paper Mario ROM linked: Mario's jumps sound as in Paper Mario, whatever PM64 sounds is set to. On when Everywhere is picked. Only you hear it.
+連結你的紙片瑪利歐 ROM 後，瑪利歐的跳躍音效與紙片瑪利歐相同，不論 PM64 音效如何設定。選擇所有地方時開啟。只有你能聽到。
+
+PM64 hammer
+PM64 鎚子
+
+With your Paper Mario ROM linked: Mario's hammer swings sound as in Paper Mario, whatever PM64 sounds is set to. On when Everywhere is picked. Only you hear it.
+連結你的紙片瑪利歐 ROM 後，瑪利歐的鎚子音效與紙片瑪利歐相同，不論 PM64 音效如何設定。選擇所有地方時開啟。只有你能聽到。

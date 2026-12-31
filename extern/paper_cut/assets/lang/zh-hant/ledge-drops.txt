@@ -1,0 +1,7 @@
+# ledge-drops: see tools/port/gen_lang.py
+
+Ledge drops
+跳下欄杆
+
+Where the remake lets Mario jump over a railing on a balcony or stairs and drop to the floor below, the walls over the railing are gone. Walking still stops at the railing.
+在重製版中瑪利歐可以跳過陽台或樓梯的欄杆、落到下層的地方，欄杆上方的牆會消失。走過去時仍會被欄杆擋住。

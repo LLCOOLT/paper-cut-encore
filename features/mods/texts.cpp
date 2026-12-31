@@ -295,7 +295,16 @@ int ReadTexts(const std::string& language, bool isMenu) {
             continue;
         }
         int count = 0;
-        for (const stdfs::path& file : FindTextFiles(*mod, language)) {
+        // (a translation has the folder of its own code, too, besides that of the language in whose place it is)
+        std::vector<stdfs::path> files = FindTextFiles(*mod, language);
+        if (!mod->translation.code.empty() && !isMenu) {
+            for (const stdfs::path& file : FindTextFiles(*mod, mod->translation.code)) {
+                if (std::find(files.begin(), files.end(), file) == files.end()) {
+                    files.push_back(file);
+                }
+            }
+        }
+        for (const stdfs::path& file : files) {
             for (const std::string& line : ReadModFile(file)) {
                 const size_t equals = line.find('=');
                 std::string label = Trim(line.substr(0, equals));

@@ -150,6 +150,11 @@ void fetchBoard(std::string url, unsigned sending) {
     sBoardError = "The board's answer wasn't understood.";
     return;
   }
+  if (sending != 0) {
+    sSentSerial = sending; // (only now it is on the board: a relay that couldn't be reached leaves the button to try again)
+    std::printf("[raid] our clear is on the board (week %d)\n", week);
+    std::fflush(stdout);
+  }
   sBoard = got;
   sBoardWeek = week;
   sBoardBoss = boss;

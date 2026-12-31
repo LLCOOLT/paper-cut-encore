@@ -1,16 +1,16 @@
-// The ROM mount (a folder, read-only) and the save data mount (a staging copy that Commit swaps in).
+// The ROM mount (read-only, what it reads: rom_layers.h) and the save data mount (a staging copy that Commit swaps in).
 
 #include <atomic>
 #include <algorithm>
 #include <chrono>
 #include <system_error>
 #include <thread>
-#include <unordered_map>
 
 #include "pce/test_faults.h"
 #include "host_file.h"
+#include "host_node.h"
 #include "mount.h"
-#include "pce/lost_files.h"
+#include "rom_layers.h"
 
 namespace pce {
 namespace fs {
@@ -41,6 +41,8 @@ private:
     host::File m_File;
 };
 
+}  // namespace
+
 Error OpenNode(const stdfs::path& path, bool write, std::unique_ptr<Node>* node) {
     std::error_code error;
     if (!stdfs::is_regular_file(path, error)) {
@@ -70,76 +72,11 @@ Error ListHost(const stdfs::path& path, std::vector<Entry>* entries) {
     return error ? Error_Unexpected : Error_None;
 }
 
-std::string Lower(std::string text) {
-    for (char& c : text) {
-        if (c >= 'A' && c <= 'Z') {
-            c += 'a' - 'A';
-        }
-    }
-    return text;
-}
-
-std::atomic<bool (*)(const std::string&)> s_AskLost{nullptr};
-
-/**
- * `work` reads something of the game that was there when it was looked for. While it fails, the card or the drive is
- * gone: it is tried for two seconds, then the player is asked. False: nobody can be asked.
- */
-template <class Work>
-bool UntilRead(const stdfs::path& file, const Work& work) {
-    if (work()) {
-        return true;
-    }
-    static std::mutex s_Mutex;  // one question for all
-    std::lock_guard<std::mutex> lock(s_Mutex);
-    for (;;) {
-        for (int i = 0; i < 10; i++) {
-            if (work()) {
-                return true;
-            }
-            std::this_thread::sleep_for(std::chrono::milliseconds(200));
-        }
-        bool (*const ask)(const std::string&) = s_AskLost.load();
-        fprintf(stderr, "[fs] can't be read: %s\n", file.u8string().c_str());
-        if (ask == nullptr || !ask(file.u8string())) {
-            return false;
-        }
-    }
-}
-
-/** A file of the game: opened again when what it lay on comes back. */
-class RomNode : public Node {
-public:
-    RomNode(const stdfs::path& path, std::unique_ptr<Node> node) : m_Path(path), m_Node(std::move(node)) {}
-    Error Read(int64_t offset, void* buffer, size_t size, size_t* readSize) override {
-        std::lock_guard<std::mutex> lock(m_Mutex);
-        Error result = m_Node->Read(offset, buffer, size, readSize);
-        if (result != Error_None) {
-            UntilRead(m_Path, [&] {
-                std::unique_ptr<Node> next;
-                if (OpenNode(m_Path, false, &next) == Error_None) {
-                    m_Node = std::move(next);
-                    result = m_Node->Read(offset, buffer, size, readSize);
-                }
-                return result == Error_None;
-            });
-        }
-        return result;
-    }
-    Error Write(int64_t, const void*, size_t) override { return Error_WriteNotPermitted; }
-    Error Size(int64_t* size) override { return m_Node->Size(size); }
-    Error SetSize(int64_t) override { return Error_WriteNotPermitted; }
-    Error Flush() override { return Error_None; }
-
-private:
-    stdfs::path m_Path;
-    std::unique_ptr<Node> m_Node;
-    std::mutex m_Mutex;
-};
+namespace {
 
 class RomMount : public Mount {
 public:
-    RomMount(const std::string& root, bool redirects) : m_Root(stdfs::u8path(root)), m_Redirects(redirects) {}
+    RomMount(RomLayers layers, bool redirects) : m_Layers(std::move(layers)), m_Redirects(redirects) {}
 
     Error Open(const std::string& path, bool write, std::unique_ptr<Node>* node) override {
         if (write) {
@@ -149,23 +86,7 @@ public:
         if (m_Redirects && RedirectRom(path, &redirected)) {
             return OpenNode(stdfs::u8path(redirected), false, node);
         }
-        stdfs::path found;
-        bool isDirectory;
-        if (!Find(path, &found, &isDirectory) || isDirectory) {
-            return Error_PathNotFound;
-        }
-        // (it stands in its folder's list)
-        std::unique_ptr<Node> opened;
-        Error result = Error_None;
-        const auto open = [&] { return (result = OpenNode(found, false, &opened)) == Error_None; };
-        if (!m_Redirects) {  // (a folder of the player's own, which he may change)
-            return OpenNode(found, false, node);
-        }
-        UntilRead(found, open);
-        if (result == Error_None) {
-            node->reset(new RomNode(found, std::move(opened)));
-        }
-        return result;
+        return OpenInLayers(m_Layers, path, node);
     }
 
     Error EntryType(const std::string& path, bool* isDirectory) override {
@@ -175,84 +96,14 @@ public:
             *isDirectory = false;
             return stdfs::is_regular_file(stdfs::u8path(redirected), error) ? Error_None : Error_PathNotFound;
         }
-        stdfs::path found;
-        return Find(path, &found, isDirectory) ? Error_None : Error_PathNotFound;
+        return FindInLayers(m_Layers, path, isDirectory) ? Error_None : Error_PathNotFound;
     }
 
-    Error List(const std::string& path, std::vector<Entry>* entries) override {
-        stdfs::path found;
-        bool isDirectory;
-        if (!Find(path, &found, &isDirectory) || !isDirectory) {
-            return Error_PathNotFound;
-        }
-        return ListHost(found, entries);
-    }
+    Error List(const std::string& path, std::vector<Entry>* entries) override { return ListLayers(m_Layers, path, entries); }
 
 private:
-    struct Child {
-        std::string name;
-        bool isDirectory;
-    };
-    typedef std::unordered_map<std::string, std::vector<Child>> Folders;
-
-    // The console's ROM is case-sensitive, so the names on disk are compared: an exact match first. A folder that
-    // was extracted or copied with other letter case still works, the same way on every platform.
-    bool Find(const std::string& path, stdfs::path* found, bool* isDirectory) {
-        std::lock_guard<std::mutex> lock(m_Mutex);
-        stdfs::path current = m_Root;
-        std::string key;
-        bool directory = true;
-        for (size_t begin = 0; begin < path.size();) {
-            size_t end = path.find('/', begin);
-            end = end == std::string::npos ? path.size() : end;
-            const std::string name = path.substr(begin, end - begin);
-            begin = end + 1;
-            if (!directory) {
-                return false;
-            }
-            const Child* match = nullptr;
-            for (const Child& child : Children(key, current)) {
-                if (child.name == name) {
-                    match = &child;
-                    break;
-                }
-                if (match == nullptr && Lower(child.name) == Lower(name)) {
-                    match = &child;
-                }
-            }
-            if (match == nullptr) {
-                return false;
-            }
-            current /= stdfs::u8path(match->name);
-            key += match->name + '/';
-            directory = match->isDirectory;
-        }
-        *found = current;
-        *isDirectory = directory;
-        return true;
-    }
-
-    // The ROM does not change, so each folder is read once: the game looks files up all the time.
-    const std::vector<Child>& Children(const std::string& key, const stdfs::path& path) {
-        Folders::iterator known = m_Folders.find(key);
-        if (known != m_Folders.end()) {
-            return known->second;
-        }
-        // (what isn't there would be missing for ever)
-        std::vector<Entry> entries;
-        const auto list = [&] { return ListHost(path, &entries) == Error_None; };
-        m_Redirects ? UntilRead(path, list) : list();
-        std::vector<Child>& children = m_Folders[key];
-        for (const Entry& entry : entries) {
-            children.push_back({entry.name, entry.isDirectory});
-        }
-        return children;
-    }
-
-    stdfs::path m_Root;
+    RomLayers m_Layers;
     bool m_Redirects;
-    std::mutex m_Mutex;
-    Folders m_Folders;
 };
 
 bool SyncTree(const stdfs::path& root) {
@@ -441,21 +292,21 @@ private:
 
 }  // namespace
 
-namespace {
+std::shared_ptr<Mount> MakeRomMount(const std::string& game, const std::string& update) {
+    files::RomProblem problem;
+    RomLayers layers = MakeRomLayers({game, update}, true, &problem);
+    return layers.empty() ? nullptr : std::make_shared<RomMount>(std::move(layers), true);
+}
 
-std::shared_ptr<Mount> MakeReadOnlyMount(const std::string& directory, bool redirects) {
+std::shared_ptr<Mount> MakeFolderMount(const std::string& directory) {
     std::error_code error;
     if (directory.empty() || !stdfs::is_directory(stdfs::u8path(directory), error)) {
         return nullptr;
     }
-    return std::make_shared<RomMount>(directory, redirects);
+    // (a folder of the player's own, which may change: nobody waits for what is missing)
+    files::RomProblem problem;
+    return std::make_shared<RomMount>(MakeRomLayers({directory, ""}, false, &problem), false);
 }
-
-}  // namespace
-
-std::shared_ptr<Mount> MakeRomMount(const std::string& directory) { return MakeReadOnlyMount(directory, true); }
-
-std::shared_ptr<Mount> MakeFolderMount(const std::string& directory) { return MakeReadOnlyMount(directory, false); }
 
 std::shared_ptr<Mount> MakeSaveMount(const std::string& directory) {
     if (directory.empty()) {
@@ -470,7 +321,5 @@ std::shared_ptr<Mount> MakeSaveMount(const std::string& directory) {
 static std::atomic<bool> s_IsTestDiskFull{false};
 void files::SetTestDiskFull(bool isFull) { s_IsTestDiskFull = isFull; }
 bool files::IsTestDiskFull() { return s_IsTestDiskFull; }
-
-void files::SetLostFileQuestion(bool (*ask)(const std::string& file)) { fs::s_AskLost = ask; }
 
 }  // namespace pce

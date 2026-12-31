@@ -1,0 +1,194 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# roguelike: see tools/port/gen_lang.py
+
+Roguelike
+Roguelike
+
+Roguelike difficulty
+Roguelike 難度
+
+How hard a run is. Easy: a stronger start, weaker enemies. Normal: the game's own numbers. Hard: stronger enemies, fewer rests. Your own rules: your difficulty and challenges.
+一局有多難。簡單：開局更強，敵人更弱。普通：遊戲原本的數值。困難：敵人更強，休息更少。你的規則：你的難度和挑戰。
+
+Roguelike floors
+Roguelike 樓層
+
+How long a run is: a boss every tenth floor and on the last.
+一局有多長：每第十層和最後一層有頭目。
+
+Roguelike seed
+Roguelike 種子
+
+0: a new run each time. Any other number: that same run every time, to share.
+0：每次都是新的一局。其他數字：每次都是同一局，便於分享。
+
+Easy
+簡單
+
+Your own rules
+你的規則
+
+5 floors
+5層
+
+10 floors
+10層
+
+20 floors
+20層
+
+30 floors
+30層
+
+Won
+勝利
+
+Lost
+失敗
+
+Left early
+提前離開
+
+Battle floor
+戰鬥樓層
+
+Rest floor
+休息樓層
+
+Boss floor
+頭目樓層
+
+Chapter area
+章節區域
+
+No runs yet.
+還沒有任何一局。
+
+Runs: %d, won: %d, best floor: %d
+局數：%d，勝利：%d，最佳樓層：%d
+
+Fastest win: %s
+最快勝利：%s
+
+Most runs ended by: %s (%d)
+結束最多局的：%s（%d）
+
+Date
+日期
+
+Floor
+樓層
+
+Result
+結果
+
+Time
+時間
+
+Ended by
+結束於
+
+Clear the history
+清除歷史
+
+A run of floors from the game's own rooms, enemies and bosses, made from a seed. Mario starts alone at level 1; after each fight, pick one of three rewards: a badge, an item, a partner or an upgrade. A Game Over ends the run. Your file is never touched: Mario is as he was when the run ends.
+由種子生成的一系列樓層，使用遊戲自身的房間、敵人和頭目。瑪利歐從1級單獨開始；每場戰鬥後從三個獎勵中選一個：徽章、道具、同伴或升級。遊戲結束即本局結束。你的存檔不受影響：本局結束時瑪利歐恢復原樣。
+
+Load a save file to start a run.
+請先讀取存檔再開始一局。
+
+(seed %u)
+（種子%u）
+
+Leave the run
+離開本局
+
+Start a run
+開始一局
+
+Continue the run
+繼續本局
+
+Mario goes back to the room he started from, as he was.
+瑪利歐回到他出發的房間，恢復原樣。
+
+Floors of the game's rooms, enemies and bosses, from level 1 with Mario alone; pick one of three rewards after each fight. Your file is never touched.
+用遊戲的房間、敵人和頭目組成的樓層，瑪利歐從1級單獨開始；每場戰鬥後三選一獎勵。你的存檔不受影響。
+
+The run left when the game was closed, from its next floor.
+關閉遊戲時離開的一局，從下一層繼續。
+
+The runs played: the floor reached, the result, the time and what ended them.
+玩過的各局：到達的樓層、結果、時間以及結束原因。
+
+The run goes on once the menu is closed.
+關閉選單後本局繼續。
+
+Roguelike: floor %d/%d   %s
+Roguelike：第%d/%d層   %s
+
+Run won: %d floors in %s
+本局勝利：%d層，用時%s
+
+Run lost on floor %d after %s
+本局失敗於第%d層，用時%s
+
+Run left on floor %d after %s
+本局離開於第%d層，用時%s
+
+Ended by %s
+結束於%s
+
+A run is under way.
+有一局正在進行。
+
+No run is kept to continue.
+沒有可繼續的局。
+
+Max HP +5
+最大HP +5
+
+Max FP +5
+最大FP +5
+
+BP +3
+BP +3
+
+%s: rank up
+%s：升階
+
+%d BP
+%d BP
+
+An item
+道具
+
+A partner
+同伴
+
+An upgrade
+升級
+
+Mario's max HP goes up by 5.
+瑪利歐的最大HP增加5。
+
+Mario's max FP goes up by 5.
+瑪利歐的最大FP增加5。
+
+Mario can wear 3 more BP of badges.
+瑪利歐可多裝備3 BP的徽章。
+
+Better boots: Mario's jumps hit harder.
+更好的靴子：瑪利歐的跳躍更有力。
+
+A better hammer: Mario's hammer hits harder.
+更好的鎚子：瑪利歐的鎚子更有力。
+
+This partner's next rank: more HP and stronger moves.
+該同伴的下一階：HP更多，招式更強。
+
+Floor %d: choose one
+第%d層：選一個
+
+A run is kept to continue.
+有一次遊玩已儲存，可以繼續。

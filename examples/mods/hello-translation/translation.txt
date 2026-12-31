@@ -1,0 +1,6 @@
+# The name in the list "Text language", the language's code (the menus follow it when they have it),
+# and the game's language that shows wherever a text isn't translated yet
+name = Esperanto
+code = eo
+over = en-US
+credits = Paper Cut

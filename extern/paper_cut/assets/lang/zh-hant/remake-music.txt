@@ -1,0 +1,142 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Switch remake's soundtrack from the player's own files (port/settings/features/music.cpp, gameplus2.cpp; docs/REMAKE_MUSIC.md)
+# Link the Switch remake (0.6.0: BFSTM, BWAV and BARS too; the remake's titles by area)
+
+The remake's
+重製版的
+
+Remake music
+重製版音樂
+
+Pick the folder
+選擇資料夾
+
+Look again
+重新尋找
+
+Forget the folder
+忘記資料夾
+
+No folder picked.
+未選擇資料夾。
+
+That folder can't be read. Pick it again.
+無法讀取該資料夾。請重新選擇。
+
+No remake music in that folder. Pick the folder with the extracted music.
+該資料夾中沒有重製版音樂。請選擇包含已提取音樂的資料夾。
+
+The files in that folder aren't music Paper Cut can read. Pick the folder with the extracted music.
+該資料夾中的檔案不是 Paper Cut 能讀取的音樂。請選擇包含已提取音樂的資料夾。
+
+Music found, but none of it matches one of the game's tracks yet: remake_tracks.txt in the user folder says which file plays for which track.
+找到了音樂，但還沒有與遊戲曲目匹配的：使用者資料夾中的 remake_tracks.txt 說明哪個檔案對應哪首曲目。
+
+Music found: the game's tracks it matches play from it.
+找到了音樂：匹配的遊戲曲目將使用它播放。
+
+Pick the folder with the music you extracted from your own copy of the remake. Paper Cut only reads the files there: nothing is copied or shared.
+選擇包含你從自己的 重製版中提取的音樂的資料夾。Paper Cut 只讀取其中的檔案：不會複製或分享任何內容。
+
+%d music files, %d of the game's tracks matched
+%d個音樂檔案，匹配了%d首遊戲曲目
+
+Couldn't open the folder picker.
+無法開啟資料夾選擇器。
+
+Folder
+資料夾
+
+Tracks matched
+已匹配曲目
+
+Looks at the folder again, for files added since.
+重新尋找資料夾中之後新增的檔案。
+
+Paper Cut stops reading it. Nothing in it changes.
+Paper Cut 停止讀取它。其中的內容不會改變。
+
+The remake's tracks
+重製版的曲目
+
+Remake track
+重製版曲目
+
+Left and right: the remake's tracks. {A} plays one until the next room's music.
+左右：重製版的曲目。{A}播放，直到下一個房間的音樂響起。
+
+The remake's and the game's, by area
+重製版與原版，按區域
+
+That folder has packed game files, which Paper Cut never opens. Pick the folder with the music already extracted from your copy.
+該資料夾中是打包的遊戲檔案，Paper Cut 絕不會開啟它們。請選擇已從你的副本中提取好音樂的資料夾。
+
+Remake music linked: %d of the game's tracks.
+已關聯重製版音樂：%d首遊戲曲目。
+
+Everywhere
+所有地方
+
+In about half the areas
+約一半的區域
+
+1. Pick the folder with the music you extracted from your own copy of the remake.
+1. 選擇包含你從自己的重製版中提取的音樂的資料夾。
+
+Pick another folder...
+選擇其他資料夾……
+
+Pick the remake's folder...
+選擇重製版的資料夾……
+
+2. What Paper Cut found there:
+2. Paper Cut 在那裡找到的內容：
+
+3. Play it:
+3. 播放：
+
+Remake soundtrack
+重製版原聲
+
+Paper Cut only reads the files there, on this device: nothing is decrypted, copied, shared or downloaded, and packed game files are never opened.
+Paper Cut 只在本裝置上讀取其中的檔案：不解密、不復制、不分享、不下載任何內容，也絕不開啟打包的遊戲檔案。
+
+Off: the game's own music. Everywhere, or in about half the areas (the game's in the rest). Also Audio > Soundtrack.
+關：遊戲原本的音樂。所有地方，或約一半的區域（其餘為原版）。也在聲音 > 配樂中。
+
+Link the remake
+關聯 重製版
+
+The music you extracted from your own copy of the remake, read from the folder you pick, on this device only. Its tracks play in place of the game's, the remake's battle themes by area. Nothing is decrypted, copied or downloaded.
+你從自己的 重製版中提取的音樂，從你選擇的資料夾中讀取，僅限本裝置。其曲目代替遊戲的曲目播放，重製版的戰鬥主題按區域播放。不解密、不復制、不下載任何內容。
+
+The remake's soundtrack
+重製版原聲
+
+Link the music you extracted from your own copy of the remake; once on: Games and mods > Remake, and Audio > Soundtrack.
+關聯你從自己的 重製版中提取的音樂；開啟後：遊戲與模組 > 重製版，以及聲音 > 配樂。
+
+The remake's music isn't playing, so the game's own plays.
+重製版的音樂無法播放，因此播放遊戲原本的音樂。
+
+# The remake's sound effects: its sound files checked (port/src/common/remake_sfx_pc.c)
+
+The remake's sound files don't match, so the game's sounds play.
+重製版的聲音檔案不一致，因此播放遊戲原本的音效。
+
+Some of the remake's sound files are missing.
+缺少部分重製版的聲音檔案。
+
+Extract the remake again.
+請重新提取重製版。
+
+# The remake's music with no sound archive and no loop found from its own sound (port/src/common/remake_music_pc.c)
+
+The remake's music has no loop points here, so it starts over from the top.
+這裡的重製版音樂沒有循環點，所以會從頭重新播放。
+
+Put the remake's sound.bfsar (in its sound folder) beside the music.
+請把重製版 sound 資料夾中的 sound.bfsar 放到音樂旁邊。
+
+That folder has only the remake's update. Extract the full game with the update merged in, and pick that folder.
+該資料夾裡只有重製版的更新。請提取已合併更新的完整遊戲，然後選擇那個資料夾。

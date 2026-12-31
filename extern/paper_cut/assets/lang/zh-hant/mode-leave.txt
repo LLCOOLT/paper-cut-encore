@@ -1,0 +1,69 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# mode-leave: see tools/port/gen_lang.py
+
+Leave the boss rush
+退出頭目連戰
+
+Leave the endless Glitz Pit
+退出無盡鬥技場
+
+Leave the refight
+退出再戰
+
+Leave the puzzle
+退出謎題
+
+Leave the Paper Tower
+退出紙片塔
+
+Leave the Pit in co-op
+退出合作 Pit
+
+Leave the versus
+退出對戰
+
+Ends it as its own Stop does: the lent loadout given back and Mario back where it started. Press {A} twice.
+與其自身的「停止」一樣結束：歸還借出的搭配，瑪利歐回到開始的地方。按兩次 {A}。
+
+Tap again to confirm.
+再次輕觸以確認。
+
+Tap again to leave it.
+再次輕觸以退出。
+
+Press {A} again to leave it.
+再按一次 {A} 退出。
+
+Tap again to leave %s and start %s.
+再次輕觸以退出%s並開始%s。
+
+Press {A} again to leave %s and start %s.
+再按一次 {A} 退出%s並開始%s。
+
+The host's mode: only the host can leave it.
+房主的模式：只有房主可以退出。
+
+No mode is running.
+沒有正在進行的模式。
+
+Press {START} again to leave, or wait to play on.
+再按一次 {START} 退出，或等待繼續遊玩。
+
+It begins once this page is closed.
+關閉此頁後開始。
+
+Leave %s and start %s
+退出%s並開始%s
+
+It is left, and this one begins, once this page is closed.
+關閉此頁後，退出當前模式並開始這個。
+
+Click again to confirm.
+再次點擊以確認。
+
+Click again to leave it.
+再次點擊以退出。
+
+Click here to leave, or wait to play on.
+點擊這裡退出，或等待繼續遊玩。
+

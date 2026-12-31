@@ -1,0 +1,38 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Stereoscopic 3D (port/settings/features/stereo.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Stereoscopic 3D
+立體3D
+
+Side by side
+左右並排
+
+Side by side (half)
+左右並排（半寬）
+
+Top and bottom
+上下排列
+
+Top and bottom (half)
+上下排列（半高）
+
+Anaglyph (red-cyan)
+紅藍立體（紅-青）
+
+Anaglyph (green-magenta)
+紅藍立體（綠-品紅）
+
+Draws the game for two eyes: for a 3D TV or monitor, a phone in a VR viewer, a headset's virtual screen or coloured 3D glasses. Side by side and Top and bottom keep each eye's shape; the (half) modes squeeze each eye into half the screen, as 3D TVs expect (set the TV to the same 3D mode). The HUD and menus stay at screen depth. The scene is drawn twice, about doubling the graphics card's work; soft shadows and bounce light are off while it is on.
+為雙眼繪製遊戲畫面：用於3D電視或顯示器、VR眼鏡中的手機、頭顯的虛擬螢幕或彩色3D眼鏡。左右並排和上下排列保持每隻眼的比例；（半寬/半高）模式把每隻眼壓縮到半個螢幕，符合3D電視的要求（把電視設為相同的3D模式）。HUD和選單保持在螢幕深度。場景繪製兩次，顯示卡負擔約翻倍；開啟時柔和陰影與反射光關閉。
+
+3D depth
+3D深度
+
+How far apart the two eyes are: more is deeper. Lower it if the picture is hard to see as one.
+兩隻眼睛相距多遠：越大越深。如果畫面難以看成一個，請調低。
+
+Screen distance
+螢幕距離
+
+How far the picture comes out of the screen: at 100, Mario sits at the screen's depth; higher brings more of the scene out towards you.
+畫面從螢幕中凸出多少：100時瑪利歐位於螢幕深度；更高會讓更多場景向你凸出。

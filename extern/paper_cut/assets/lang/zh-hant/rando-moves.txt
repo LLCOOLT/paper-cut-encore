@@ -1,0 +1,13 @@
+# Partner moves as items (port/settings/features/randomizer.cpp, randomizer_menu.cpp, port/archipelago/ttyd_ap.cpp's movesFrame)
+
+Each partner's Super and Ultra rank moves wait at places around the world instead, so Rally Wink can come early or late. Merlon's ranks still raise HP and power.
+每位夥伴的超級與究極招式改為放在世界各處：最強的招式可能來得早也可能來得晚。Merlon的升級仍會提升HP和威力。
+
+Each partner's Super and Ultra rank moves are found around the world. Merlon's ranks still raise HP.
+每位夥伴的超級與究極招式散落在世界各處。梅隆的升級仍會提升HP。
+
+%s learned %s!
+%s學會了%s！
+
+Partner moves: the randomizer can hide each partner's rank-up moves around the world. Settings, Adventure, Randomizer.
+夥伴招式：隨機化可以把每位夥伴的升級招式藏在世界各處。設定 > 冒險 > 隨機器。

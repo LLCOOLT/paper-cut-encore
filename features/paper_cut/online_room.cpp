@@ -24,6 +24,7 @@
 #include "coop/struck.h"
 #include "online_scene.h"
 #include "pouch/pouch.h"
+#include "pouch/switch.h"
 #include "tool_kit/tools.h"
 #include "wld/fld/item/data.h"
 #include "wld/fld/item/item.h"
@@ -83,6 +84,7 @@ struct Presence {
     f32 seconds = 0.0f;
     f32 place[3] = {};
     u8 side = 0;  // whom he plays, pouch::SIDE_*
+    s32 floor = -1;  // of the Pit, as his game has it; -1: he doesn't say (0.1.0)
     double at = -100.0;
 };
 Presence s_Others[MAX_PLAYERS];
@@ -188,9 +190,12 @@ void Forget() {
     s_IsHolding = false;
 }
 
+/** Two in one map of the Pit are in one room only on the same floor. */
+bool IsElsewhereInPit(const Presence& other) { return IsInPit(s_Map) && other.floor >= 0 && GetRoomFloor() >= 0 && other.floor != GetRoomFloor(); }
+
 bool IsHereToo(int seat) {
     const Presence& other = s_Others[seat];
-    return seat != GetRoom().getSeat() && GetRoom().getPlayer(seat).isHere && other.map == s_Map && !s_Map.empty() &&
+    return seat != GetRoom().getSeat() && GetRoom().getPlayer(seat).isHere && other.map == s_Map && !s_Map.empty() && !IsElsewhereInPit(other) &&
            GetTime() - other.at < HERE_LOST_SECONDS;
 }
 
@@ -729,9 +734,11 @@ void Take(const Room::Message& message) {
             value = isfinite(value) ? value : 0.0f;
         }
         other.side = std::min<u8>(reader.get<u8>(), pouch::SIDE_KOOPA);
+        const s32 floor = reader.left() != 0 ? reader.get<s16>() : -1;
+        other.floor = floor < 100 ? floor : -1;
         other.map = map;
         other.at = GetTime();
-        if (map == s_Map && other.seconds < 4.0f && IsWorldShared()) {
+        if (map == s_Map && other.seconds < 4.0f && IsWorldShared() && !IsElsewhereInPit(other)) {
             // Who has just come has them all again. Said more than once, as his map may not be up yet.
             for (const std::string& name : s_Beaten) {
                 Say(STEP_BEATEN, Writer().text(name));
@@ -746,7 +753,7 @@ void Take(const Room::Message& message) {
         }
         return;
     }
-    if (map != s_Map || !tools::IsInGame() || tools::IsLoadingMap() || !IsWorldShared()) {
+    if (map != s_Map || IsElsewhereInPit(s_Others[message.from]) || !tools::IsInGame() || tools::IsLoadingMap() || !IsWorldShared()) {
         return;  // (a room that is entered later is built from the story's flags, which came by themselves)
     }
     if (step == STEP_FOES) {
@@ -857,6 +864,26 @@ void Take(const Room::Message& message) {
     }
 }
 
+/**
+ * Down the Pit everybody is on the host's floor: a floor's room is mostly the map of the one before, so that no change of the map says
+ * that the host has gone on.
+ */
+void FollowInPit() {
+    static double s_At = 0.0;
+    const Presence& host = s_Others[0];
+    if (!IsInPit(s_Map) || !IsInPit(host.map) || host.floor < 0 || GetRoomFloor() < 0 || host.floor == GetRoomFloor() || host.seconds < FOLLOW_SECONDS ||
+        GetTime() - host.at > HERE_LOST_SECONDS || GetTime() - s_At < AFTER_SECONDS || !FollowsHost() || !tools::IsFieldFree()) {
+        return;
+    }
+    s_At = GetTime();
+    const f32 at[4] = {host.place[0], host.place[1], host.place[2], 90.0f};
+    fprintf(stderr, "[online] room: after the host from floor %d to %d\n", static_cast<int>(GetRoomFloor()) + 1, static_cast<int>(host.floor) + 1);
+    pouch::g_Switch->setGsw(PIT_FLOOR, host.floor);
+    if (tools::Warp(host.map, "", at)) {
+        s_FollowTo.clear();
+    }
+}
+
 /** A guest who was in the map that the host has left goes after him, as soon as the host stands in the new one. */
 void Follow() {
     if (s_FollowTo.empty() || GetRoom().isHost()) {
@@ -889,20 +916,31 @@ tools::Task s_Task([] {
         return true;
     }();
     (void)s_IsListening;
-    if (!IsTogether() || !IsWorldShared() || !tools::IsInGame() || features::IsModeOn()) {
+    if (!IsTogether() || !IsWorldShared() || !tools::IsInGame() || IsFileLent()) {
         LetGo();
         Forget();
         s_Map.clear();
         s_FollowTo.clear();
         return;
     }
+    static bool s_IsLoading = false;
     if (tools::IsLoadingMap() || fld::g_Manager == nullptr) {
         // The map's things are gone or not there yet.
         Forget();
+        s_IsLoading = true;
         return;
     }
     const double now = GetTime();
     const std::string map = GetMapName();
+    if (s_IsLoading && map == s_Map && IsInPit(map)) {
+        s_Since = now;  // (another floor in the same map: he has only just come)
+        s_HereAt = 0.0;
+    }
+    s_IsLoading = false;
+    if (const s32 hosts = GetHostsFloor(); hosts >= 0 && IsInPit(s_Others[0].map) && pouch::g_Switch->getGsw(PIT_FLOOR) != hosts) {
+        // Before his next room is made from it: his own way down goes where the host is, and counts for nobody.
+        pouch::g_Switch->setGsw(PIT_FLOOR, hosts);
+    }
     if (map != s_Map) {
         if (GetRoom().isHost() && !s_Map.empty() && !map.empty()) {
             Say(STEP_LEFT, Writer().text(map));
@@ -916,9 +954,13 @@ tools::Task s_Task([] {
     if (now >= s_HereAt) {
         s_HereAt = now + HERE_SECONDS;
         const math::Vec3 place = tools::GetMario() != nullptr ? tools::GetMario()->m_Position : math::Vec3(0.0f, 0.0f, 0.0f);
-        Say(STEP_HERE, Writer().put<f32>(static_cast<f32>(now - s_Since)).put(place.get_x()).put(place.get_y()).put(place.get_z()).put<u8>(pouch::g_PouchData->side), false);
+        Say(STEP_HERE, Writer().put<f32>(static_cast<f32>(now - s_Since)).put(place.get_x()).put(place.get_y()).put(place.get_z()).put<u8>(pouch::g_PouchData->side)
+                           .put<s16>(static_cast<s16>(GetRoomFloor() >= 0 ? GetRoomFloor() : pouch::g_Switch->getGsw(PIT_FLOOR))), false);
     }
     Follow();
+    if (!GetRoom().isHost()) {
+        FollowInPit();
+    }
     if (map.empty() || !IsAnyoneHere()) {
         LetGo();
         ForgetStrays();
@@ -953,6 +995,8 @@ tools::Task s_Task([] {
 });
 
 }  // namespace
+
+s32 GetHostsFloor() { return !GetRoom().isHost() && GetRoom().isInRoom() ? s_Others[0].floor : -1; }
 
 void GoAfter(int seat) {
     static double s_At = 0.0;

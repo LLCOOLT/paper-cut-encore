@@ -1,0 +1,31 @@
+# Other soundtracks (port/include/port/more_music.h, port/settings/features/more_music.cpp) (zh-hant): an English line, then its translation, then a blank line.
+
+Other soundtracks
+其他原聲
+
+Another Paper Mario's music in place of this one's, from files you extract from your own copy into the music folder's color_splash, origami_king or sticker_star folder. Its tracks.txt pairs a track with a file; the rest pick by kind.
+用你從自己的遊戲中提取的檔案，以另一部紙片瑪利歐的音樂代替本作的音樂。放進音樂資料夾裡的 color_splash、origami_king 或 sticker_star 資料夾。其中的 tracks.txt 把曲目和檔案配對；其餘按類型挑選。
+
+Color Splash
+色彩噴繪
+
+The Origami King
+摺紙國王
+
+Sticker Star
+貼紙星球
+
+Color Splash's, The Origami King's or Sticker Star's music, from files you extract from your own copy.
+用你從自己的遊戲中提取的檔案，播放色彩噴繪、摺紙國王或貼紙星球的音樂。
+
+Another Paper Mario's music can play here, from files of your own copy: Settings, Audio, Soundtrack.
+這裡可以用你自己遊戲的檔案播放另一部紙片瑪利歐的音樂：設定，聲音，配樂。
+
+Needs music files you extracted from your own copy, in the music folder.
+需要把從自己的遊戲中提取的音樂檔案放進音樂資料夾。
+
+No music files in %s yet: put the files you extracted from your own copy there. They play from the next track; until then the game's own music plays.
+%s 中還沒有音樂檔案：請把從自己的遊戲中提取的檔案放進去。它們從下一首曲子開始播放；在此之前播放遊戲本身的音樂。
+
+%d music files found in %s.
+找到 %d 個音樂檔案，位於 %s。

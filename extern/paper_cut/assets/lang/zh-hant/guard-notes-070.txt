@@ -1,0 +1,23 @@
+# Paper Cut: Guard notes: element and status names, the list's footers: an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+Fire
+火焰
+
+Ice
+冰凍
+
+Electrified
+觸電
+
+KO
+KO
+
+Damage %d
+傷害 %d
+
+{Y} More (%d/%d)
+{Y} 更多 (%d/%d)
+
+No moves seen yet. Guard its attacks in battle to fill this in.
+還沒有見過任何招式。在戰鬥中防禦它的攻擊就會記錄在這裡。

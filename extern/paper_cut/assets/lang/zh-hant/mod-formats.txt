@@ -1,0 +1,293 @@
+# Mods made for Dolphin, installed as they come (port/settings/features/mods_formats.cpp, mods_install.cpp): an English line, then its translation, then a blank line.
+
+Installed as a disc-file mod (%d files).
+已作為光碟檔案模組安裝（%d 個檔案）。
+
+%d of them aren't on your disc: they're added, and listed in its details.
+其中 %d 個不在你的光碟上：會作為新檔案新增，並列在詳情中。
+
+Its Riivolution XML's memory patches aren't applied, only its files.
+其 Riivolution XML 的記憶體補丁不會套用，只套用其檔案。
+
+A disc-file mod (made for Dolphin): %d files over your disc's, no rebuild needed.
+光碟檔案模組（為 Dolphin 製作）：%d 個檔案覆蓋在你光碟的檔案之上，無需重建。
+
+It couldn't be checked against your disc's files (start the game once, then install it again to check).
+無法與你光碟的檔案核對（先啟動一次遊戲，再重新安裝即可核對）。
+
+and %d more
+還有 %d 個
+
+Not on your disc (added as new files): %d.
+不在你的光碟上（作為新檔案新增）：%d 個。
+
+An option of %s: off at first; turned on, its files win over %s's.
+%s 的選項：起初關閉；開啟後，其檔案優先於 %s 的檔案。
+
+An option of %s, off: turn it on in the list to use it.
+%s 的選項（已關閉）：在列表中開啟即可使用。
+
+Options beside it, in the list and off: %d.
+旁邊的選項（在列表中，已關閉）：%d 個。
+
+Memory patches in its Riivolution XML, not applied (code changes need a Paper Cut version of the mod): %d.
+其 Riivolution XML 中的記憶體補丁，未套用（程式碼修改需要該模組的 Paper Cut 版本）：%d 個。
+
+The mod's files couldn't be written (is the storage full?).
+無法寫入模組的檔案（儲存空間滿了嗎？）。
+
+The disc images couldn't be compared.
+無法比較光碟映像檔。
+
+It only changes the game's code, which Paper Cut doesn't run: there's nothing to add. Look for a Paper Cut version of this mod.
+它只修改遊戲代碼，而 Paper Cut 不執行這些代碼：沒有可新增的內容。請尋找該模組的 Paper Cut 版本。
+
+It doesn't change any of the game's files: there's nothing to add.
+它沒有修改遊戲的任何檔案：沒有可新增的內容。
+
+A disc patch goes on a plain disc image (.iso or .gcm) of your game: add one on the Play tab first. (A compressed image, .rvz or .ciso, can't take a patch.)
+光碟補丁要打在你遊戲的普通光碟映像檔（.iso 或 .gcm）上：請先在「開始遊戲」分頁新增一個。（壓縮映像檔 .rvz 或 .ciso 無法打補丁。）
+
+It isn't a plain disc image of the game.
+這不是本遊戲的普通光碟映像檔。
+
+A modded disc image is compared with your own disc to keep only what it changes: add your plain disc image (.iso) of the same release (%s) on the Play tab first.
+修改過的光碟映像檔會與你自己的光碟比較，只保留改動：請先在「開始遊戲」分頁新增同一版本（%s）的普通光碟映像檔（.iso）。
+
+The modded image or your disc image couldn't be opened.
+無法開啟修改過的映像檔或你的光碟映像檔。
+
+It's the same as your disc image, not a mod: a disc to play goes on the Play tab.
+它與你的光碟映像檔相同，不是模組：要遊玩的光碟請放在「開始遊戲」分頁。
+
+Made from the disc patch %s: the %d disc files it changes on your disc.
+由光碟補丁 %s 製作：它在你的光碟上修改的 %d 個光碟檔案。
+
+Made from the modded disc image %s: the %d disc files it changes from your disc.
+由修改過的光碟映像檔 %s 製作：它相對你的光碟修改的 %d 個光碟檔案。
+
+It also changes the game's code, which Paper Cut doesn't run: those changes aren't in Paper Cut (look for a Paper Cut version of the mod).
+它還修改了遊戲代碼，而 Paper Cut 不執行這些代碼：這些改動不會出現在 Paper Cut 中（請尋找該模組的 Paper Cut 版本）。
+
+Files it removes stay as your disc has them: %d.
+它刪除的檔案保持你光碟上的原樣：%d 個。
+
+The patched disc image isn't kept.
+打過補丁的光碟映像檔不會保留。
+
+The disc image itself isn't kept or needed: it can be deleted.
+光碟映像檔本身不會保留，也不再需要：可以刪除。
+
+%s is a compressed disc image: to make a mod of what it changes, convert it to a plain .iso first (in Dolphin: right-click it, Convert File), then add that. A disc to play goes on the Play tab as it is.
+%s 是壓縮的光碟映像檔：要用它的改動製作模組，請先將它轉換為普通 .iso（在 Dolphin 中：右鍵，轉換檔案），再新增轉換後的檔案。要遊玩的光碟可原樣放在「開始遊戲」分頁。
+
+%s isn't a disc image of this game.
+%s 不是本遊戲的光碟映像檔。
+
+Mods made for Dolphin work too: an extracted disc's files, a Riivolution pack, a disc patch (.xdelta, .bps, .ips, .ppf) or a modded .iso. Only the files they change are kept, made from your own disc.
+為 Dolphin 製作的模組也能用：解包的光碟檔案、Riivolution 包、光碟補丁（.xdelta、.bps、.ips、.ppf）或修改過的 .iso。只保留它們修改的檔案，並由你自己的光碟生成。
+
+%s: compiled codes (a .gct) have no names, so Paper Cut can't tell which they are: add the codes' .txt or Dolphin's .ini instead.
+%s：編譯後的代碼（.gct）沒有名稱，Paper Cut 無法判斷它們是哪些代碼：請改為新增代碼的 .txt 或 Dolphin 的 .ini。
+
+Turned on: %s.
+已開啟：%s。
+
+Paper Cut has its own for: %s.
+Paper Cut 自帶對應功能的有：%s。
+
+Not known to Paper Cut, %d: %s. Codes change the GameCube game's code, which Paper Cut doesn't run; those need a Paper Cut version (a Lua mod).
+Paper Cut 不認識的代碼 %d 個：%s。程式碼修改的是 GameCube 遊戲的代碼，而 Paper Cut 不執行這些代碼；它們需要 Paper Cut 版本（Lua 模組）。
+
+%s: a cheat code list.
+%s：作弊碼列表。
+
+Codes from %s
+來自 %s 的代碼
+
+%s: can't make the folder %s: %s
+%s：無法建立資料夾 %s：%s
+
+Made from the cheat code list %s: the codes Paper Cut knows, done in Lua: %s.
+由作弊碼列表 %s 生成：Paper Cut 認識的代碼已用 Lua 實現：%s。
+
+Made a Lua mod for: %s.
+已製作 Lua 模組：%s。
+
+%s is %s for the GameCube's REL loader: Paper Cut doesn't run GameCube code, so it can't be installed.
+%s 是用於 GameCube REL 載入器的%s：Paper Cut 不執行 GameCube 代碼，因此無法安裝。
+
+Paper Cut has its own: %s.
+Paper Cut 自帶：%s。
+
+Look for a Paper Cut version of the mod (a Lua or code mod).
+請尋找該模組的 Paper Cut 版本（Lua 模組或程式碼模組）。
+
+Infinite partner HP: the partner's HP stays full
+同伴 HP 無限：同伴的 HP 保持全滿
+
+Infinite HP: Mario's HP stays full
+HP 無限：瑪利歐的 HP 保持全滿
+
+Infinite FP: Mario's FP stays full
+FP 無限：瑪利歐的 FP 保持全滿
+
+Max coins: Mario keeps 999 coins
+金幣最大：瑪利歐保持 999 枚金幣
+
+Moon jump
+月球跳躍
+
+Faster walking
+走得更快
+
+Faster text
+文字更快
+
+Walk through walls
+穿牆
+
+Widescreen
+寬螢幕
+
+60 FPS
+60 FPS
+
+Skipping scenes
+跳過劇情
+
+Action commands done for you
+自動完成動作指令
+
+Star Points and levels
+Star Points 和等級
+
+Star Power, Badge Points, Star Pieces or Shine Sprites
+Star Power、Badge Points、Star Pieces 或 Shine Sprites
+
+Warps and map select
+傳送和地圖選擇
+
+Enemy strength
+敵人強度
+
+Random numbers
+隨機數
+
+Timers and frame advance
+計時器和逐幀
+
+Debug views
+除錯檢視
+
+Moon gravity (Settings > Extras)
+月球重力（設定 > 額外內容）
+
+Walk-speed boost: hold the Boost key or button (Settings > Helpers)
+步行加速：按住加速鍵或加速按鈕（設定 > 輔助）
+
+Faster text outside battle (Settings > Helpers)
+戰鬥外文字更快（設定 > 輔助）
+
+Noclip, in Tools > Developer tools
+穿牆，位於 工具 > 開發者工具
+
+Paper Cut draws widescreen itself: Settings > Display > Aspect ratio
+Paper Cut 自己繪製寬螢幕：設定 > 畫面 > 畫面比例
+
+Settings > Display > Frame rate (60 and more)
+設定 > 畫面 > 幀率（60 及以上）
+
+Skip any scene (Settings > Helpers) and Start in Rogueport (Settings > Adventure)
+跳過任意劇情（設定 > 輔助）和從惡棍鎮開始（設定 > 冒險）
+
+Action commands: attacks and guards (Settings > Accessibility)
+動作指令：攻擊和防禦（設定 > 輔助功能）
+
+Star Points from battles (Settings > Adventure), and Tools > Stats
+戰鬥 Star Points（設定 > 冒險），以及 工具 > 資料
+
+Tools > Stats sets each of them
+工具 > 資料 可逐項設定
+
+Tools > Items gives any item or badge
+工具 > 道具 可獲得任意道具或徽章
+
+Tools > Warp to a room
+工具 > 傳送到房間
+
+Enemy HP and Enemy attack (Settings > Adventure), and the Challenges tab
+敵人 HP 和敵人攻擊力（設定 > 冒險），以及挑戰分頁
+
+Fixed random numbers, in Tools
+固定隨機數，位於工具
+
+The speedrun timer and frame advance, in Tools
+速通計時器和逐幀，位於工具
+
+The Endless Pit and Pit of 1000 modes (Modes), and Tools > Warp to a room for any floor
+無盡 Pit 和 Pit of 1000 模式（模式），以及可前往任意樓層的 工具 > 傳送到房間
+
+The developer view, in Tools > Developer tools
+開發者檢視，位於 工具 > 開發者工具
+
+Infinite Pit
+無限 Pit
+
+the Endless Pit and Pit of 1000 modes (Modes)
+無盡 Pit 和 Pit of 1000 模式（模式）
+
+Practice Codes
+Practice Codes
+
+the Tools tab: warps, practice states, timers, frame advance
+工具分頁：傳送、練習狀態、計時器、逐幀
+
+a randomizer
+隨機器
+
+the Randomizer mode (Modes)
+隨機器模式（模式）
+
+a REL mod
+REL 模組
+
+it has a password
+它設有密碼
+
+files packed with a filter (as 7-Zip packs programs)
+用過濾器打包的檔案（就像 7-Zip 打包程式那樣）
+
+a part too big to unpack here: unpack it with 7-Zip, then add the folder
+有一部分太大，無法在這裡解壓：請用 7-Zip 解壓，然後新增該資料夾
+
+This archive is damaged.
+此壓縮檔已損壞。
+
+This archive ends too soon: it's incomplete.
+此壓縮檔提前結束：它不完整。
+
+a way of packing Paper Cut doesn't read (7-Zip's LZMA and LZMA2 are read)
+Paper Cut 無法讀取的打包方式（可讀取 7-Zip 的 LZMA 和 LZMA2）
+
+The archive couldn't be opened.
+無法開啟該壓縮檔。
+
+This isn't a 7z archive.
+這不是 7z 壓縮檔。
+
+Its list of files can't be read
+無法讀取其檔案列表
+
+The unpacked files couldn't be written (is the storage full?).
+無法寫入解壓的檔案（儲存空間滿了嗎？）。
+
+Cancelled.
+已取消。
+
+This kind of archive isn't read: unpack it, then add the folder.
+無法讀取這種壓縮檔：請先解壓，然後新增該資料夾。
+
+Also a .7z/.rar of a mod, and cheat code lists (Dolphin's .ini, a Gecko .txt): the codes Paper Cut knows become its own settings or a small Lua mod; GameCube code itself never runs.
+也支援模組的 .7z/.rar，以及作弊碼列表（Dolphin 的 .ini、Gecko 的 .txt）：Paper Cut 認識的代碼會變成它自己的設定或一個小型 Lua 模組；GameCube 代碼本身永遠不會執行。
+

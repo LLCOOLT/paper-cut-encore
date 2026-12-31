@@ -1,0 +1,97 @@
+# Archipelago setup in the game: Your YAML (port/archipelago/ap_yaml.cpp, port/settings/features/archipelago_page.cpp, port/settings/settings_ui.cpp)
+
+Your YAML
+你的YAML
+
+Your name in the multiworld (16 letters at most). {A}: type it.
+你在多世界中的名字（最多16個字母）。{A}：輸入。
+
+What finishes your game: the Shadow Queen, Crystal Stars, Bonetail or Zess T.'s recipes.
+遊戲的終點：Shadow Queen、Crystal Star、Bonetail，或Zess T.的食譜。
+
+How many Crystal Stars finish your game.
+收集多少顆Crystal Star即完成遊戲。
+
+How many of Zess T.'s recipes cooked finish your game.
+做出多少道Zess T.的食譜即完成遊戲。
+
+Stars for the door
+開門所需星星
+
+The Crystal Stars the Thousand-Year Door asks for.
+Thousand-Year Door要求的Crystal Star。
+
+First partner
+初始夥伴
+
+The partner who is with Mario from the start.
+一開始就和瑪利歐在一起的夥伴。
+
+Tattlesanity
+Tattlesanity
+
+Each enemy's first Tattle is a check too.
+每種敵人的第一次調查也算一個檢查點。
+
+Open West Side
+開放西區
+
+Rogueport's west side is open from the start.
+惡棍鎮的西區一開始就開放。
+
+The Thousand-Year Door leads straight to the Shadow Queen.
+Thousand-Year Door直通Shadow Queen。
+
+Save the YAML
+儲存YAML
+
+Writes your YAML, with every other option at the apworld's default, to the archipelago folder in the user folder.
+把你的YAML（其他選項為apworld預設值）寫入使用者資料夾中的archipelago資料夾。
+
+Next: give this file to the room's host (or put it in your Archipelago's Players folder and generate), then type the room's server and your name above and Connect.
+接下來：把這個檔案交給房間主持人（或放進你的Archipelago的Players資料夾並生成），然後在上方輸入伺服器和名字並連線。
+
+Saved: %s
+已儲存：%s
+
+Copy the YAML
+複製YAML
+
+Puts the YAML's text on the clipboard, to paste into a message to the host.
+把YAML的文字放到剪貼簿，方便貼上到給主持人的訊息裡。
+
+Open the YAML folder
+開啟YAML資料夾
+
+Shows the archipelago folder in the user folder, where the YAML is.
+開啟使用者資料夾中存放YAML的archipelago資料夾。
+
+Type your name first.
+請先輸入名字。
+
+The YAML couldn't be written.
+無法寫入YAML。
+
+Saved. Next: give it to the room's host, or put it in Archipelago's Players folder and generate.
+已儲存。接下來：交給房間主持人，或放進Archipelago的Players資料夾並生成。
+
+The YAML is on the clipboard.
+YAML已在剪貼簿上。
+
+The clipboard didn't take it.
+剪貼簿沒有接收。
+
+The folder didn't open: it is the archipelago folder in the user folder.
+資料夾沒有開啟：它是使用者資料夾中的archipelago資料夾。
+
+The file the room's host needs to make the multiworld: choose here, save, and give it to the host (or put it in your Archipelago's Players folder and generate). Every other option is the apworld's default.
+房間主持人建立多世界所需的檔案：在這裡選擇、儲存，然後交給主持人（或放進你的Archipelago的Players資料夾並生成）。其他選項都是apworld的預設值。
+
+Saved to %s. Next: give it to the room's host, or put it in Archipelago's Players folder and generate; then connect here.
+已儲存到%s。接下來：交給房間主持人，或放進Archipelago的Players資料夾並生成；然後在這裡連線。
+
+The file couldn't be written.
+無法寫入檔案。
+
+Make your Archipelago YAML in the game, from a few choices: Settings, Adventure, Randomizer, Archipelago.
+在遊戲裡做選擇即可生成你的Archipelago YAML：設定 > 冒險 > 隨機器 > Archipelago。

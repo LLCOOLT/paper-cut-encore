@@ -62,6 +62,7 @@ paper_cut_embed(${PAPER_CUT_ASSETS}/fonts/AtkinsonHyperlegible-Bold.ttf portFont
 paper_cut_embed(${PAPER_CUT_ASSETS}/fonts/NotoSans-Medium-pc.ttf portFontNoto)
 paper_cut_embed(${PAPER_CUT_ASSETS}/fonts/NotoSansKR-Medium-pc.otf portFontNotoKr)
 paper_cut_embed(${PAPER_CUT_ASSETS}/fonts/NotoSansSC-Medium-pc.otf portFontNotoSc)
+paper_cut_embed(${PAPER_CUT_ASSETS}/fonts/NotoSansTC-Medium-pc.otf portFontNotoTc)
 paper_cut_embed(${CMAKE_SOURCE_DIR}/features/paper_cut/icon/encore-512.png portLogo512)
 paper_cut_embed(${CMAKE_SOURCE_DIR}/features/paper_cut/icon/encore-64.rgba portIcon64)
 paper_cut_embed(${PAPER_CUT_ASSETS}/controllers/gamecontrollerdb.txt portControllerDb)
@@ -119,7 +120,14 @@ string(REGEX REPLACE ".*\"(.*)\".*" "\\1" PAPER_CUT_VERSION "${PAPER_CUT_VERSION
 set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${PROJECT_SOURCE_DIR}/game/include/encore/version.h)
 target_compile_definitions(pce_settings INTERFACE PORT_GAME_ID="NXTE01")
 target_compile_definitions(paper_cut PRIVATE TARGET_PC=1 PORT_GAME_TEXT_UTF8=1 VERSION_G8ME01=1 PORT_VERSION="${PAPER_CUT_VERSION}"
-  PORT_HAVE_ZSTD=1 _USE_MATH_DEFINES=1 PORT_DISCORD_APP_ID="1567620424886657085" PORT_GAMEBANANA_ID=19143 $<$<COMPILE_LANGUAGE:C>:TTYD_BACKEND_AURORA=1>)
+  PORT_STATE_DATA= PORT_HOST_DATA=  # (what the GameCube game's save states hold and leave; there are none of that kind here)
+  PORT_HAVE_ZSTD=1 _USE_MATH_DEFINES=1 PORT_GAMEBANANA_ID=19143 $<$<COMPILE_LANGUAGE:C>:TTYD_BACKEND_AURORA=1>)
+# The Discord status: this game's own application there.
+set_source_files_properties(${PAPER_CUT}/settings/features/discord.cpp PROPERTIES
+  COMPILE_DEFINITIONS "PORT_DISCORD_APP_ID=\"1587988407806722283\";PORT_DISCORD_NAME=\"Paper Cut Encore\"")
+# RecompLauncher's achievements: this game's name in its catalogue.
+set_source_files_properties(${PAPER_CUT}/src/common/recomp_ach_pc.c PROPERTIES
+  COMPILE_DEFINITIONS "PORT_RECOMP_GAME=\"paper-cut-encore\"")
 # Newer versions: this game's releases, packages and program, and what lies beside the program and is the player's.
 set_source_files_properties(${PAPER_CUT}/settings/features/update_check.cpp PROPERTIES
   COMPILE_DEFINITIONS "PORT_UPDATE_REPOSITORY=\"LLCOOLT/paper-cut-encore\"")

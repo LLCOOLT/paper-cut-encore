@@ -56,6 +56,10 @@ int portMemberJoined(int m);
 int portMemberFileJoined(int m);
 void portMemberSetJoined(int m); /* (on the file, and with a mode's lend too while one runs) */
 int portMemberAvailable(int m);
+/* 1 while Doopliss has Mario's name and party and Mario is in Twilight Town, its trail or the steeple: nobody comes
+ * without his place's partner then (one of Luigi's, a randomizer's find): the scenes and the second fight there go by
+ * Mario being alone, or with Vivian */
+int portMembersTaken(void);
 int portMemberEngineUsable(int engine);
 int portMemberStandIn(int engine);
 void portMemberPartyJoined(int engine);
@@ -110,6 +114,10 @@ struct BattleUnit;
  * place on the sprite never runs. A Paper Mario 64 partner's, a Pixl's or a Luigi's partner's unit is set back to how
  * it waits, before the hurt plays (partner_move_cut_pc.c); the game's own partners as the game has them */
 void portPartnerMoveCut(struct BattleUnit* unit);
+/* a script's: waits while an added partner's move or a Bros. Attack is still under way (they can have several last hits,
+ * each of which starts the target's hurt over, and with it a scene played in it); no wait in the game's own attacks */
+struct EventEntry;
+int portAddedAttackWait(struct EventEntry* event, int isFirstCall);
 /* battle_seq.c: unit's act starts (its attack event made): how every other unit stands is kept for a cut */
 void portPartnerMoveBegin(struct BattleUnit* unit);
 
@@ -172,7 +180,8 @@ int portMemberHookMaxHp(int engine, int* outBaseMaxHp);
  *                       in that pouch can come (none of Luigi's without his place's partner), Legend rank is off;
  *     PORT_LEND_OWN     the pouch is a copy of the file's: every member as he is on the file (a run continued: as he was
  *                       in it), whatever changes put back.
- *   portMembersReturn(who): right after the file's pouch is back, before anything syncs. Nothing if not lent.
+ *   portMembersReturn(who): right after the file's pouch is back, before anything syncs. Nothing if not lent. Who was out
+ *                       with Mario at the lend is out again (port/walkers.h): the last fighter of a mode's battle stayed.
  * A co-op guest's save words are the host's world's: only the reading changes there, nothing is put back. */
 enum { PORT_LEND_PLACES = 1, PORT_LEND_OWN = 2 };
 void portMembersLend(const char* who, int kind);

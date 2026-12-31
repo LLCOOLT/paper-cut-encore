@@ -1,0 +1,122 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# After a crash: crash-safe snapshots, undoing a setting, Report a problem (port/settings/features/soft_crash.cpp, report_problem.cpp, crash_report.cpp): see tools/port/gen_lang.py
+
+Crash-safe snapshots
+防崩潰快照
+
+Keeps a copy of where you are every few minutes and at room changes; after a crash, the next start offers to continue from it. Not online, in leaderboard runs, the daily seed or bingo, or on a Hardcore file.
+每隔幾分鐘及切換房間時儲存一份當前狀態；崩潰後，下次啟動時可從中繼續。連線、排行榜挑戰、每日種子、賓果或硬核存檔中不可用。
+
+Undone: it is back as it was. A setting used at start takes effect from the next start.
+已撤銷：已恢復原樣。啟動時使用的設定從下次啟動起生效。
+
+Paper Cut closed after you changed %s. Undo it?
+你更改%s後Paper Cut關閉了。要撤銷嗎？
+
+Paper Cut closed after you changed %s and %d other settings. Undo them?
+你更改%s和其他%d項設定後Paper Cut關閉了。要撤銷嗎？
+
+Last time the game stopped with no crash report: the system or the graphics driver ended it.
+上次遊戲停止時沒有崩潰報告：是系統或圖形驅動結束了它。
+
+Load your save as usual
+照常讀取存檔
+
+at %s
+於%s
+
+Continue from a few minutes ago: %s, %s.
+從幾分鐘前繼續：%s，%s。
+
+An earlier snapshot: %s, %s.
+更早的快照：%s，%s。
+
+Continue from a few minutes ago
+從幾分鐘前繼續
+
+Continue from the earlier one
+從更早的快照繼續
+
+No snapshots were made while playing online: the world was the host's, not yours to come back to alone.
+連線遊玩時不會製作快照：世界屬於房主，不能獨自回來。
+
+No snapshots were made during a replay or a ghost race: it plays from its own start.
+重播或幽靈競速中不會製作快照：它從自己的起點播放。
+
+No snapshots were made during a leaderboard run: its replay is what counts.
+排行榜挑戰中不會製作快照：它的重播才算數。
+
+No snapshots were made on the daily seed: its clock is a race against everyone's.
+每日種子中不會製作快照：它的計時是與所有人的比賽。
+
+No snapshots were made in a bingo lockout room: it is a race against the others.
+賓果封鎖房間中不會製作快照：這是與其他人的比賽。
+
+No snapshots were made on a hardcore file: it has one life.
+硬核存檔中不會製作快照：它只有一條命。
+
+the version, the build, the system and the graphics card
+版本、構建、系統和顯示卡
+
+the last crash report
+最近的崩潰報告
+
+what the graphics were doing as the last run ended
+上次執行結束時圖形在做什麼
+
+the memory record of the last run (phones and tablets)
+上次執行的記憶體記錄（手機和平板）
+
+the online diagnostics: the connection, no names or codes
+連線診斷：連線情況，不含名稱或代碼
+
+your settings' values (numbers only)
+你的設定值（僅數字）
+
+the settings you changed lately, and when
+你最近更改的設定及時間
+
+the last lines of this run's log
+本次執行日誌的最後幾行
+
+%d bytes
+%d位元組
+
+%d KB
+%d KB
+
+The zip couldn't be made in the save folder.
+無法在存檔資料夾中建立zip。
+
+Made %s in the save folder. Add what happened on the GitHub page and attach the zip there.
+已在存檔資料夾中建立%s。在GitHub頁面上描述發生了什麼，並附上zip。
+
+Saved a copy of the zip.
+已儲存zip副本。
+
+Report a problem...
+報告問題...
+
+One zip of what helps a bug report, shown before it is made. Nothing is sent: you attach it on GitHub yourself.
+一個有助於錯誤報告的zip，製作前會先展示內容。不會傳送任何東西：你自己在GitHub上附加。
+
+The zip will hold:
+zip將包含：
+
+Taken out first: your name in folder paths, online names, the secret half of room codes and IP addresses. Nothing is sent anywhere: you attach the zip to the GitHub issue yourself.
+事先去除：資料夾路徑中你的名字、連線名稱、房間代碼的秘密部分和IP位址。不會傳送到任何地方：你自己把zip附加到GitHub問題中。
+
+Make the zip and open GitHub
+建立zip並開啟GitHub
+
+Save a copy of the zip...
+儲存zip副本...
+
+It is here: %s
+位置：%s
+
+Report a problem
+報告問題
+
+One zip of what helps a bug report (the records, your settings' values, the last log lines), shown before it is made; then GitHub's page for a new issue, to attach it to.
+一個有助於錯誤報告的zip（記錄、你的設定值、最後幾行日誌），製作前會先展示；然後開啟GitHub新建問題的頁面來附加它。

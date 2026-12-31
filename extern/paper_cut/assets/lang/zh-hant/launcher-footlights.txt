@@ -1,0 +1,85 @@
+# The launcher's Play tab as footlights and Add a game (port/settings/launcher_ui.cpp, port/settings/features/your_games.cpp), in 简体中文: an English line, then its translation, then a blank line.
+
+Found Paper Mario: The Thousand-Year Door (%s). It's in your discs.
+找到了 Paper Mario: The Thousand-Year Door（%s）。已加入你的光碟。
+
+Found Paper Mario: The Thousand-Year Door (%s), a release Paper Cut doesn't know.
+找到了 Paper Mario: The Thousand-Year Door（%s），但 Paper Cut 不認識這個版本。
+
+Found Super Paper Mario (%s) as a plain disc image (.iso or .wbfs): its game data is encrypted, and Paper Cut never decrypts. In Dolphin, right-click it, choose Convert File..., set Format to RVZ, then add the .rvz file.
+找到了 Super Paper Mario（%s），但它是普通光碟映像檔（.iso 或 .wbfs）：遊戲資料是加密的，而 Paper Cut 從不解密。在 Dolphin 中右鍵點擊它，選擇 Convert File...，把 Format 設為 RVZ，然後新增 .rvz 檔案。
+
+Found Super Paper Mario (%s). Linked.
+找到了 Super Paper Mario（%s）。已連接。
+
+Found Super Paper Mario, but it didn't link: %s
+找到了 Super Paper Mario，但沒有連接成功：%s
+
+Reading the Paper Mario 64 ROM...
+正在讀取 Paper Mario 64 的 ROM……
+
+Found the remake's files. Linked.
+找到了重製版的檔案。已連接。
+
+Found some of the remake's files, but not the folder they're all in. Add the folder with sound, ui, character and map in it.
+找到了重製版的部分檔案，但不是包含全部檔案的資料夾。請新增裡面有 sound、ui、character 和 map 的資料夾。
+
+This isn't one of the games Paper Cut can use. Add a disc image of Paper Mario: The Thousand-Year Door, Super Paper Mario (RVZ, WIA or a folder Dolphin extracted), a Paper Mario 64 ROM, a decrypted Paper Mario: Sticker Star file, or the folder extracted from the remake.
+這不是 Paper Cut 能使用的遊戲。請新增 Paper Mario: The Thousand-Year Door 的光碟映像檔、Super Paper Mario（RVZ、WIA 或 Dolphin 提取的資料夾）、Paper Mario 64 的 ROM、已解密的 Paper Mario: Sticker Star 檔案，或從重製版提取的資料夾。
+
+Found Paper Mario 64 (%s). Linked.
+找到了 Paper Mario 64（%s）。已連接。
+
+Found Paper Mario 64 (%s), but it didn't link: %s
+找到了 Paper Mario 64（%s），但沒有連接成功：%s
+
+None yet. Add the disc image of your copy of the game.
+還沒有。請新增你所擁有遊戲的光碟映像檔。
+
+Add a game...
+新增遊戲……
+
+A folder...
+資料夾……
+
+Super Paper Mario as Dolphin extracted it, or the remake's files
+Dolphin 提取的 Super Paper Mario，或重製版的檔案
+
+Or drop a game's file or folder on this window.
+也可以把遊戲的檔案或資料夾拖到這個視窗。
+
+Add the disc image of your copy of the game to play.
+新增你所擁有遊戲的光碟映像檔來遊玩。
+
+Add a game first.
+請先新增遊戲。
+
+Your adventure, as you left it
+你的冒險，停在你離開的地方
+
+No save yet
+還沒有存檔
+
+A new file, straight into the story
+新的存檔，直接進入故事
+
+Skip next time
+下次跳過
+
+Skip to this disc next time. To see this screen again: Settings > General in the game.
+下次直接進入這張光碟。要再次看到這個畫面：遊戲中的 設定 > 常規。
+
+Add a game
+新增遊戲
+
+That's an N64 ROM, but not Paper Mario 64. Only an unmodified Paper Mario ROM links.
+這是 N64 的 ROM，但不是 Paper Mario 64。只有未經修改的 Paper Mario ROM 才能連接。
+
+How mods work
+模組的用法
+
+Link or change your games on the Play page.
+在「開始遊戲」頁面中連接或更換你的遊戲。
+
+File %d on the memory card has changed since you left off here. Continue goes back to where you left off, and your next save then replaces the changed file.
+自你在這裡停下後，記憶卡中的存檔%d已有變化。「繼續」會回到你停下的地方，之後的下一次儲存會覆蓋已變化的存檔。

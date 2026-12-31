@@ -1,0 +1,85 @@
+# The settings table regrouped for 0.6.0 (port/settings/settings_layout.cpp, port/settings/settings_ui.cpp, port/settings/launcher_ui.cpp): the 13 tabs' and their pages' new names; in 简体中文: an English line, then its translation, then a blank line.
+
+Style and hero
+風格與主角
+
+Difficulty and battle rules
+難度與戰鬥規則
+
+Helpers
+輔助
+
+Skip and rewind
+跳過與倒帶
+
+Travel and maps
+旅行與地圖
+
+Saving and collecting
+存檔與收集
+
+Partners and badges
+同伴與徽章
+
+Restored content
+還原內容
+
+New badges and dishes
+新徽章與料理
+
+Notes and echoes
+留言與迴響
+
+Games and mods
+遊戲與模組
+
+Paper Mario 64: link and partners
+Paper Mario 64：關聯與同伴
+
+Paper Mario 64: bosses and world
+Paper Mario 64：頭目與世界
+
+Frames and RNG
+幀與隨機數
+
+Edit the file
+編輯存檔
+
+Editors
+編輯器
+
+HUD and pop-ups
+HUD 與彈窗
+
+Remake look and HD
+重製版外觀與高畫質
+
+Remaster and light
+高畫質重製與燈光
+
+Loading and drivers
+載入與驅動
+
+Touch layout
+觸控佈局
+
+Touch play
+觸控遊玩
+
+Mouse and more
+滑鼠及其他
+
+Sync and backups
+同步與備份
+
+Updates and help
+更新與幫助
+
+Daily
+每日
+
+Keep the game as on the console. The presets stay under Settings, Adventure.
+保持與主機版相同。預設集仍在設定，冒險中。
+
+Link your Paper Mario ROM first: Settings, Games and mods, Link Paper Mario 64.
+請先關聯你的 Paper Mario ROM：設定，遊戲與模組，關聯 Paper Mario64。

@@ -461,6 +461,7 @@ extern char** environ;
 #include "pce/window.h"
 #if defined(PCE_USE_SDL3)
 #include <SDL3/SDL_audio.h>
+#include <SDL3/SDL_timer.h>
 #endif
 
 namespace pce {
@@ -491,7 +492,21 @@ public:
     bool WaitForRoom(int milliseconds) override {
 #if defined(PCE_USE_SDL3)
         if (m_Stream == nullptr) {
-            return true;
+            // There was no device to play on (headphones plugged in later): asked for again now and then.
+            const Uint64 now = SDL_GetTicks();
+            if (now - m_AskedAt < 2000) {
+                return true;
+            }
+            m_AskedAt = now;
+            int count = 0;
+            SDL_free(SDL_GetAudioPlaybackDevices(&count));
+            if (count == 0) {
+                return true;
+            }
+            Open(2);
+            if (m_Stream == nullptr) {
+                return true;
+            }
         }
         const Speakers speakers = GetSpeakers();
         const int channels = speakers == Speakers_Device ? 6 : speakers == Speakers_Sides ? 8 : 2;
@@ -620,6 +635,7 @@ private:
     Headphones m_Headphones;
 #if defined(PCE_USE_SDL3)
     SDL_AudioStream* m_Stream = nullptr;
+    Uint64 m_AskedAt = 0;  // when a device was last asked for while there is none
     int m_Channels = 2;  // as the player's choice asked for
     int m_Sent = 2;      // as the open stream has them; it changes only while none is open
 #endif

@@ -1,0 +1,5 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# tattle-view: see tools/port/gen_lang.py
+
+{STICK}: turn   {L}, {R}: in and out   {A}: as it was
+{STICK}：旋轉   {L}、{R}：拉近拉遠   {A}：復原

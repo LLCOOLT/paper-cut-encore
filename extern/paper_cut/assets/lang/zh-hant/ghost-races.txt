@@ -1,0 +1,26 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Ghost races (port/settings/features/replay.cpp, play_modes.cpp)
+
+Racing the ghost of '%s'.
+正在與「%s」的幽靈競速。
+
+Stop the race
+停止競速
+
+The game starts again as it was before the race (also Shift+Esc).
+遊戲將恢復到競速之前的狀態（也可按 Shift+Esc）。
+
+Race its ghost
+與它的幽靈競速
+
+Race its ghost: the game starts again from the replay's start with you in control, and the replay's Mario runs beside you, see-through, in the same rooms. Each room says how far ahead or behind you are.
+與它的幽靈競速：遊戲從重播的起點重新開始並由你操控，重播中的瑪利歐以半透明的樣子在同樣的房間裡與你並肩奔跑。每個房間都會顯示你領先或落後多少。
+
+Ghost race
+幽靈競速
+
+%.2f s ahead of the ghost
+領先幽靈%.2f秒
+
+%.2f s behind the ghost
+落後幽靈%.2f秒

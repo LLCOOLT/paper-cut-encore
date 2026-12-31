@@ -1,0 +1,173 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Leaving and coming back online, the players list, the host's rules, the online service, co-op copies (port/src/common/online_end_pc.c, statesync_coop_pc.inc, pause_online_aurora.c, save_files.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+%s left the room.
+%s 離開了房間。
+
+The host removed you from the room.
+房主把你移出了房間。
+
+You left the room.
+你離開了房間。
+
+Can't reach the online service. Try again, or play on one computer.
+無法連線連線服務。請重試，或在一台電腦上遊玩。
+
+Your copy of the adventure is kept.
+你的冒險副本已保留。
+
+Back to your own adventure
+回到你自己的冒險
+
+Title screen
+標題畫面
+
+Try again
+重試
+
+Welcome back: you're 2P again.
+歡迎回來：你又是 2P 了。
+
+Welcome back: you're 3P again.
+歡迎回來：你又是 3P 了。
+
+Welcome back: you're 4P again.
+歡迎回來：你又是 4P 了。
+
+Welcome back: you're 2P now.
+歡迎回來：你現在是 2P。
+
+Welcome back: you're 3P now.
+歡迎回來：你現在是 3P。
+
+Welcome back: you're 4P now.
+歡迎回來：你現在是 4P。
+
+Welcome back: you're Mario again.
+歡迎回來：你又是瑪利歐了。
+
+Same rules as yours.
+規則與你的相同。
+
+Playing on %s's rules: Rules, on the Multiplayer page, lists them.
+按 %s 的規則遊玩：多人頁面中的「規則」會列出。
+
+the host
+房主
+
+Players...
+玩家...
+
+Everyone in the room: their seat, their computer and their connection. You can remove a player.
+房間裡的所有人：座位、電腦和連線。你可以移出玩家。
+
+Everyone in the room: their seat, their computer and their connection.
+房間裡的所有人：座位、電腦和連線。
+
+Rules...
+規則...
+
+The host's rule settings that differ from yours: the room plays on the host's.
+房主與你不同的規則設定：房間按房主的規則進行。
+
+Play on this computer: the room is let go.
+在這台電腦上遊玩：放棄房間。
+
+What the others see in the room: at first a made-up name. Up to 24 letters.
+其他人在房間中看到的名字：預設為一個隨機的名字。最多 24 個字。
+
+The host
+房主
+
+Their seat, their computer and their connection. {A} removes them from the room (asked twice).
+座位、電腦和連線。{A} 將其移出房間（詢問兩次）。
+
+Their seat, their computer and their connection.
+座位、電腦和連線。
+
+Yours, then the host's
+你的，然後是房主的
+
+The room plays on the host's while you're in it; yours come back when you leave.
+你在房間裡時按房主的規則進行；離開後恢復你的規則。
+
+Watching
+觀戰中
+
+Windows
+Windows
+
+Mac
+Mac
+
+Linux
+Linux
+
+iPhone or iPad
+iPhone 或 iPad
+
+Android
+Android
+
+Browser
+瀏覽器
+
+good
+良好
+
+fair
+一般
+
+poor
+差
+
+Remove?
+移出？
+
+Same as yours
+與你的相同
+
+Remove this player from the room? {A} again to go on, {B} to keep them.
+將這位玩家移出房間？再按 {A} 繼續，按 {B} 保留。
+
+Sure? They go back to their own adventure and can't come back in this time. {A} removes them.
+確定嗎？對方會回到自己的冒險，這次無法再回來。{A} 移出。
+
+Removed: they're told, and their copy of the adventure is kept.
+已移出：已通知對方，其冒險副本會保留。
+
+They're not in the room any more.
+對方已不在房間裡。
+
+Trying again...
+正在重試...
+
+The host left the room.
+房主離開了房間。
+
+What the others see in the room: at first this computer's user name (or Player). Change it any time; up to 24 letters.
+其他人在房間中看到的名字：預設為這台電腦的使用者名稱（或 Player）。可隨時更改；最多 24 個字。
+
+Co-op copies
+合作副本
+
+None yet: playing together online as a guest keeps a copy of the host's adventure here.
+還沒有：作為客人連線一起遊玩時，會在這裡保留房主冒險的副本。
+
+With %s, room %s
+與 %s，房間 %s
+
+(kept in a file already)
+（已儲存為存檔）
+
+Keep as a file
+儲存為存檔
+
+Keep one as a file from the launcher, before the game starts.
+在遊戲開始前，從啟動器將其儲存為存檔。
+
+No empty file on the memory card: delete one first.
+記憶卡上沒有空存檔位：請先刪除一個。
+
+Your copy of the adventure is kept: the launcher offers to put it in a file of your own.
+你的冒險副本已保留：啟動器會提供將其放入你自己存檔的選項。

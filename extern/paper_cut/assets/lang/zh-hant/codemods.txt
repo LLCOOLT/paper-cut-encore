@@ -1,0 +1,92 @@
+# GameCube code mods' import (port/mods/code_import.cpp; mods_install.cpp's notes, mods_manager.cpp's card) and Mods > Browse's Gameplay mods list (mods_browse.cpp, port/assets/gameplay_mods.txt; discover_pc.c's Things to try), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Applies fully
+完全適用
+
+Partly applies: %d changes don't run
+部分適用：有 %d 項更改無法執行
+
+From its code files: %d data changes and %d code tweaks apply.
+來自其代碼檔案：%d 項資料更改和 %d 項程式碼調整已適用。
+
+Nothing in its code files can apply in Paper Cut.
+其代碼檔案中的內容都無法在 Paper Cut 中適用。
+
+%d changes don't run in Paper Cut: not_imported.txt in the mod's folder lists each one.
+有 %d 項更改無法在 Paper Cut 中執行：模組資料夾裡的 not_imported.txt 列出了每一項。
+
+From its code files: %d data changes and %d code tweaks apply; %d changes don't run (not_imported.txt).
+來自其代碼檔案：%d 項資料更改和 %d 項程式碼調整已適用；有 %d 項更改無法執行（not_imported.txt）。
+
+Find mods to download, and gameplay mods picked by hand: Settings, Games and mods, Mods, Browse.
+尋找可下載的模組和手工挑選的玩法模組：設定、遊戲與模組、模組、瀏覽。
+
+Gameplay mods
+玩法模組
+
+All mods
+所有模組
+
+Mods that change how the game plays, picked by hand. Open page opens its maker's page in your web browser; you download it there yourself.
+手工挑選的、會改變玩法的模組。「開啟頁面」會在網頁瀏覽器中開啟作者的頁面；請在那裡自行下載。
+
+Installed:
+已安裝：
+
+Works
+可用
+
+Partly works
+部分可用
+
+Needs a Paper Cut version
+需要 Paper Cut 版本
+
+Any release
+任意版本
+
+Open page
+開啟頁面
+
+# the Gameplay mods list's lines (port/assets/gameplay_mods.txt)
+A harder game with new events, dialogue, items, badges, music and reworked battles.
+更難的遊戲，有新的事件、對話、道具、徽章、音樂和重做的戰鬥。
+
+A new tower of floors to climb, with its own maps, rules and rewards.
+一座可以攀登的新塔，有自己的地圖、規則和獎勵。
+
+The Pit of 100 Trials made endless, with randomised rewards on the way down.
+無盡版的100層地下城，向下的路上有隨機獎勵。
+
+Shuffles items and rebalances enemies and stacked badges.
+打亂道具，並重新平衡敵人和疊加的徽章。
+
+Item and loading-zone randomizers.
+道具和載入區域的隨機化器。
+
+A randomizer made on its website, with Archipelago multiworld play.
+在其網站上製作的隨機化器，支援 Archipelago 多世界連線。
+
+Practice tools for speedrunners: warps, saved states and timers.
+給速通玩家的練習工具：傳送、存檔狀態和計時器。
+
+An in-game menu to edit the story, stats and partners and to move the camera freely.
+一個遊戲內選單，可編輯劇情、數值和夥伴，並自由移動鏡頭。
+
+Text and script fixes, the original translation brought back, and some enemy and item updates.
+文字和腳本修正、找回的原版翻譯，以及對部分敵人和道具的更新。
+
+Gecko codes that change enemies' HP and attack power.
+可改變敵人HP和攻擊力的 Gecko 代碼。
+
+Codes that change charges, the audience, stage hazards, coins and more.
+可改變蓄力、觀眾、舞台危險、金幣等的代碼。
+
+Play as Rosalina, with her own model, textures, text and a wand for the hammer.
+扮演 Rosalina，有專屬模型、貼圖和文字，並用魔杖代替鎚子。
+
+Play as Toadette, with her own model, textures and text.
+扮演 Toadette，有專屬模型、貼圖和文字。
+
+Koopie Koo takes Koops's place as a partner.
+Koopie Koo 代替 Koops 成為夥伴。

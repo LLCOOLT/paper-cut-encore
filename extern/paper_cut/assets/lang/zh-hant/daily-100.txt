@@ -1,0 +1,15 @@
+# The daily seed and Console-accurate mode: Restart now, and settings that couldn't be kept (port/settings/features/daily.cpp,
+# console_accurate.cpp)
+# An English line, then its translation, then a blank line.
+
+Press {A} twice to restart at the title. Continue brings this game back.
+按兩次 {A} 在標題畫面重啟。「繼續」會回到這局遊戲。
+
+Your settings couldn't be saved, so the seed isn't set.
+無法儲存你的設定，因此未設定種子。
+
+Your settings are back but couldn't be saved. Try again.
+你的設定已恢復，但無法儲存。請再試一次。
+
+Your settings couldn't be saved, so this mode stays off.
+無法儲存你的設定，因此此模式保持關閉。

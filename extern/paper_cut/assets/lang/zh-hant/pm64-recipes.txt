@@ -1,0 +1,26 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Tayce T.'s recipes: Paper Mario 64's dishes at Zess T.'s (docs/ROM_EXTRAS.md)
+
+Tayce T.'s recipes
+Tayce T. 的食譜
+
+With your Paper Mario ROM linked: Zess T. cooks Paper Mario's dishes from its recipes too. Their icons and effects come from your ROM, and so do their names and descriptions if it has the game's language; if not, they are Paper Cut's own. Rowf (Star Haven corner, Rogueport's plaza) sells the Paper Mario ingredients they need. In the Start menu's recipe book. Online only when every player has a ROM linked.
+關聯 Paper Mario ROM 後：Zess T. 也會按照 Paper Mario 的食譜烹飪料理。圖示和效果取自你的 ROM；如果 ROM 含有遊戲的語言，名稱和說明也取自它，否則由 Paper Cut 提供。Rowf（惡棍鎮廣場的星之港灣角落）出售所需的 Paper Mario 食材。在開始選單的料理列表中。連線時僅當所有玩家都關聯了 ROM 才可用。
+
+You can't carry\nany more items!<k>
+你帶不了\n更多道具了！<k>
+
+Throw it to damage an enemy.
+扔出去可以對敵人造成傷害。
+
+Electrifies you, hides you or puts you to sleep.
+讓你帶電、隱藏起來或者睡著。
+
+Restores %d HP and %d FP.
+恢復 %d HP 和 %d FP。
+
+Restores %d HP.
+恢復 %d HP。
+
+Restores %d FP.
+恢復 %d FP。

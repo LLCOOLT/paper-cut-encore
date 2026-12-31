@@ -1,0 +1,28 @@
+# Settings Plan 2, G5: Your games' checklist with Go there (port/settings/features/your_games.cpp), in zh-hant: an English line, then its translation, then a blank line.
+
+The remake's rules need nothing linked. Its look, icons and music need your remake folder.
+重製版的規則無需連結任何東西。它的外觀、圖示和音樂需要你的重製版資料夾。
+
+Needs nothing - %d of %d on
+無需任何東西 - 已開啟 %d/%d
+
+Needs only your disc: Prepare, in the launcher
+只需要你的光碟：在啟動器中準備
+
+Needs only your disc
+只需要你的光碟
+
+Prepare (about %d min)
+準備（約 %d 分鐘）
+
+Off - needs only your disc
+關閉 - 只需要你的光碟
+
+The remake's rules need nothing linked: they are on the Remake rules page. {A}: go there.
+重製版的規則無需連結任何東西：它們在「重製版規則」頁面。{A}：前往。
+
+HD textures are made from this game's own disc, not the remake's: prepared in the launcher. {A}: go to them in Graphics.
+HD 材質由本遊戲自己的光碟製作，而非重製版：在啟動器中準備。{A}：前往「圖形」中的它們。
+
+Preparing
+正在準備

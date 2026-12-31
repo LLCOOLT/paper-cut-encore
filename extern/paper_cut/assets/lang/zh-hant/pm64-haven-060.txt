@@ -1,0 +1,38 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Star Haven, the Paper Mario 64 partners' room (port/src/aurora/pm64_haven_aurora.c; the Lab pm64_integration): an English line, then its translation, then a blank line.
+
+STAR HAVEN\nA quiet room where your old friends wait. Go there now?<o>
+STAR HAVEN\n老朋友們在這個安靜的房間裡等你。現在過去嗎？<o>
+
+Go there
+過去
+
+Mario! You found us! This is our Star Haven, where we wait for you.<k>
+瑪利歐！你找到我們了！這裡是我們的星之港灣，我們在這裡等你。<k>
+
+Talk to any of us and we'll come along. Rowf and the old fights' board are here too!<k>
+和我們任何一個說話，我們就會跟你走。Rowf 和舊戰鬥的公告板也在這裡！<k>
+
+Ready when you are, Mario! Shall I come along?<o>
+隨時準備好了，瑪利歐！要我跟你一起走嗎？<o>
+
+Come along
+一起走
+
+Off we go!<k>
+出發吧！<k>
+
+I'm right here with you, Mario!<k>
+我就在你身邊，瑪利歐！<k>
+
+Paper Mario 64 bosses in Star Haven
+星之港灣中的 Paper Mario64頭目
+
+On: Paper Mario 64's bosses wait in Star Haven as memories of old fights, once the story reaches them. Off: in Rogueport or their chapters, as before.
+開：劇情進行到時，Paper Mario64的頭目會作為舊戰鬥的回憶在星之港灣等候。關：和以前一樣在惡棍鎮或它們的章節中。
+
+Enemies only where they fit
+敵人只在合適的地方出現
+
+On: in the story, Paper Mario 64's enemies come only to Bowser's places (the Palace of Shadow); the modes and the Pit keep theirs. Off: every area they fit, as before.
+開：劇情中，Paper Mario64的敵人只出現在庫巴的地方（暗影宮殿）；模式和 Pit 保持原樣。關：和以前一樣出現在所有合適的區域。

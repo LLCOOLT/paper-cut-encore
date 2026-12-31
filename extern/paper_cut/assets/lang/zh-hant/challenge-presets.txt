@@ -1,0 +1,47 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Challenges' presets and the tracker's and loadouts' texts (port/settings/features/challenges.cpp, gameplus2.cpp, achievements.cpp): an English line, then its translation, then a blank line.
+
+Hard
+困難
+
+Expert
+專家
+
+Glass cannon
+玻璃大炮
+
+One hit
+一擊
+
+The game as it was made: no challenge rules, the original difficulty, no assists.
+遊戲原本的樣子：無挑戰規則，原始難度，無輔助。
+
+Enemies have half again their HP and hit half again as hard.
+敵人HP增加一半，攻擊力也增加一半。
+
+Enemies have double HP and hit twice as hard, attack commands are as with two Unsimplifiers, and there's no retry at a Game Over.
+敵人HP加倍、攻擊力加倍，動作指令如同裝備兩個 Unsimplifier，遊戲結束時無法重試。
+
+Enemies have half their HP, but hit three times as hard.
+敵人HP減半，但攻擊力變為三倍。
+
+A Guard does nothing: only a Superguard stops a hit. Items can't be used in battle.
+格擋無效：只有 Superguard 能擋住攻擊。戰鬥中不能使用道具。
+
+Any hit that does damage knocks Mario or the partner out. Superguard, dodge, or win first. Retry on Game Over is on, as a mercy.
+任何造成傷害的攻擊都會擊倒瑪利歐或同伴。Superguard、閃避或搶先獲勝。作為寬容，遊戲結束時可重試。
+
+done
+已完成
+
+not yet
+未完成
+
+Star Pieces %d/%d
+Star Pieces %d/%d
+
+Shine Sprites %d/%d
+Shine Sprites %d/%d
+
+Loadout %d: the %d badges worn now.
+配置 %d：當前裝備的 %d 個徽章。

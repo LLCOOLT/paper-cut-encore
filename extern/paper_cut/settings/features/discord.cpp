@@ -40,6 +40,10 @@
 #ifndef PORT_DISCORD_APP_ID
 #define PORT_DISCORD_APP_ID ""
 #endif
+// what the picture says
+#ifndef PORT_DISCORD_NAME
+#define PORT_DISCORD_NAME "Paper Cut"
+#endif
 
 #if PORT_DISCORD
 
@@ -192,7 +196,7 @@ std::string currentActivity() {
     appendJson(a, line.c_str());
   }
   a += ",\"timestamps\":{\"start\":" + std::to_string(sStart) + "}";
-  a += ",\"assets\":{\"large_image\":\"logo\",\"large_text\":\"Paper Cut\"}";
+  a += ",\"assets\":{\"large_image\":\"logo\",\"large_text\":\"" PORT_DISCORD_NAME "\"}";
   a += ",\"instance\":false}";
   return a;
 }

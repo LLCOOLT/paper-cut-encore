@@ -1,0 +1,22 @@
+# damaged-files: a damaged or huge file that can't be installed (port/settings/features/mods_install.cpp, translations.cpp, gpu_driver.cpp, update_check.cpp): see tools/port/gen_lang.py
+
+%s: there isn't enough memory to install it.
+%s：記憶體不足，無法安裝。
+
+%s: it couldn't be read.
+%s：無法讀取。
+
+There isn't enough memory to add it.
+記憶體不足，無法新增。
+
+Not fully copied
+未完整複製
+
+%s is damaged and isn't used.
+%s 已損壞，未使用。
+
+%s can't be read and isn't used.
+%s 無法讀取，未使用。
+
+The last update isn't finished: start the game again.
+上次更新尚未完成：請重新啟動遊戲。

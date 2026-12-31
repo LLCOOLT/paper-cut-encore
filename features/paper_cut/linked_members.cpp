@@ -13,6 +13,7 @@
 #include "character_packs.h"
 #include "encore/lent_places.h"
 #include "encore/linked.h"
+#include "encore/open_world.h"
 #include "encore/texts.h"
 #include "framework/kit.h"
 #include "framework/mode.h"
@@ -290,6 +291,13 @@ int GetWorn(int place) {
 
 namespace {
 
+/** Doopliss has Mario's name and his party, and Mario is in Twilight, where that plays: the scenes and the fight there go by his being alone. */
+bool IsPartyTaken() {
+    const std::string map = pouch::g_PouchData->mapName;
+    const std::string area = map.substr(0, 4);
+    return (area == "usu_" || area == "gra_" || area == "jin_") && pce_HasStoryReached("STG4_10_02") && !pce_HasStoryReached("STG4_15_02");
+}
+
 /** Gives a place to the friends who come first, and takes it back when none of them is there any more. */
 features::EachFrame s_Places([] {
     static int s_Wait = 0;
@@ -300,6 +308,7 @@ features::EachFrame s_Places([] {
     if (!features::IsFieldFree() || features::IsModeOn()) {
         return;
     }
+    const bool isTaken = IsPartyTaken();
     for (int place = 1; place < pouch::PARTY_COUNT; place++) {
         pouch::PouchParty& party = pouch::g_PouchData->party[place];
         const std::string mark = "lent" + std::to_string(place);
@@ -307,7 +316,7 @@ features::EachFrame s_Places([] {
             continue;
         }
         int first = 0;
-        for (int member = PORT_MEMBER_PM64_FIRST; member < PORT_MEMBER_COUNT && first == 0; member++) {
+        for (int member = PORT_MEMBER_PM64_FIRST; member < PORT_MEMBER_COUNT && first == 0 && !isTaken; member++) {
             first = GetPlace(member) == place && IsAvailable(member) ? member : 0;
         }
         if (first != 0 && !party.joined) {

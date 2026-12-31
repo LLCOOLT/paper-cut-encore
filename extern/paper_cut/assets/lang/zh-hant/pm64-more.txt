@@ -1,0 +1,29 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper Mario 64, 0.6.0: the bosses in their own chapters (pm64_story_aurora.c, pm64_media.cpp) and the partners' paper look (pm64_partner_pc.c, GitHub #58)
+
+Paper Mario 64 boss places
+Paper Mario64頭目所在地
+
+Where Paper Mario 64's bosses wait for you: in Rogueport as the story reaches them, in the chapter they belong to once it's over (a Shine Sprite when beaten there), or both.
+Paper Mario64的頭目在哪裡等你：劇情進行到時在惡棍鎮，章節結束後在它們所屬的章節中（在那裡擊敗可獲得 Shine Sprites），或者兩處都有。
+
+Their chapters
+它們的章節
+
+Both
+兩處都有
+
+A Shine Sprite, for beating it in its own chapter!
+在它自己的章節中擊敗它，獲得一個 Shine Sprites！
+
+TTYD look
+千年之門風格
+
+Draws the Paper Mario 64 partners as Thousand-Year Door paper models. Off: their own sprites.
+將紙片瑪利歐64的夥伴繪製為千年之門的紙片模型。關閉：使用它們自己的精靈圖。
+
+Paper Mario 64 bosses: where they wait
+Paper Mario64頭目：等候地點
+
+Paper Mario 64 partners in a paper look
+紙片外觀的 Paper Mario64同伴

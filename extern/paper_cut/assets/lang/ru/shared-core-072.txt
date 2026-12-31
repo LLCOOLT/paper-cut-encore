@@ -1,25 +1,10 @@
 # shared-core-072: see tools/port/gen_lang.py
 
-DeathLink: another player fell before this file was loaded.
-DeathLink: другой игрок пал до того, как этот файл был загружен.
-
-Those are two permalinks: paste one of them alone.
-Это две пермассылки: вставь только одну из них.
-
 Put mine back
 Вернуть мои
 
-Your settings as they were before the last code.
-Твои настройки, какими они были до последнего кода.
-
 Your settings couldn't be saved, so this mode stays off.
 Не удалось сохранить твои настройки, поэтому этот режим остаётся выключенным.
-
-The run is here, but you played on. Choose it again to start it.
-Прохождение загружено, но игра уже продолжилась. Выбери его ещё раз, чтобы начать.
-
-It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
-Не хватило памяти. Поможет закрыть другие программы или уменьшить Суперсэмплинг и Увеличение текстур в Настройки > Графика.
 
 Dutch
 Нидерландский
@@ -51,9 +36,6 @@ The largest size a texture pack's pictures load at: lower saves graphics memory 
 The stage attacks.
 Сцена атакует.
 
-The crowd throws something.
-Публика что-то бросает.
-
 Today's quiz
 Викторина дня
 
@@ -62,9 +44,6 @@ Today's quiz: %d of %d, %d right
 
 The same ten questions for everyone today. The first try counts.
 Сегодня у всех одни и те же десять вопросов. Считается первая попытка.
-
-Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
-На улице наступают утро, закат и звёздная ночь; дома и битвы получают подходящий мягкий свет. «Реальное время» идёт по твоим часам; «Цикл» проходит день за «Длину дня». Меняется только вид: места со своим временем суток его сохраняют.
 
 Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
 Меню и настройки Paper Cut. Сюжет и диалоги самой игры остаются на языке игры.

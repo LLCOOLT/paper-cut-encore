@@ -1,0 +1,19 @@
+# Pixl moves (port/settings/features/pixls.cpp's pixl_moves, your_games.cpp's row: the Pixls' own battle moves or their partners' TTYD ones), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Pixl moves
+Pixl招式
+
+Own
+自有
+
+TTYD
+千年之門
+
+Use TTYD moves
+使用千年之門的招式
+
+Use their own moves
+使用自有招式
+
+Own: each Pixl fights with moves of its own. TTYD: with the moves of the partner whose place it takes.
+自有：每個Pixl用自己的招式戰鬥。千年之門：用它所代替的夥伴的招式戰鬥。

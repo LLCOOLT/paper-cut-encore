@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0 Luigi as the partner in Brothers mode (port/settings/features/brothers.cpp, port/src/common/brothers_pc.c)
+
+Luigi as the partner
+路易吉作為同伴
+
+With Brothers mode on, Luigi takes the partner's place beside Mario, and the partner comes out only when it's needed. Not online.
+開啟兄弟模式後，路易吉代替同伴站在瑪利歐身旁，同伴只在需要時出現。連線時不可用。

@@ -1,0 +1,62 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper Mario 64, 0.6.0: a Paper Mario save of the player's own (pm64_save.cpp, achievements_pc.c) and a changed ROM's refusal (pm64_link.cpp)
+
+That's Paper Mario (%s), but not an unmodified copy: a hack, a patched or translated ROM or a bad dump doesn't link. Dump your cartridge again, or use the ROM as it came.
+這是 Paper Mario（%s），但不是未經修改的版本：改版、打過補丁或漢化的 ROM，或損壞的轉儲都無法關聯。請重新轉儲你的卡帶，或使用原始的 ROM。
+
+That Paper Mario ROM was changed: only an unmodified one links.
+這個 Paper Mario ROM 被修改過：只有未經修改的才能關聯。
+
+A Paper Mario save: found. The Star Rod Veteran achievement is yours (with achievements on, once a file is loaded).
+Paper Mario 存檔：已找到。你獲得了 Star Rod Veteran 成就（需開啟成就，並在讀取存檔後）。
+
+That file has no Paper Mario save in it. Choose your emulator's save for Paper Mario (a .fla or .srm file).
+該檔案中沒有 Paper Mario 存檔。請選擇你的模擬器中 Paper Mario 的存檔（.fla 或 .srm 檔案）。
+
+That file couldn't be read, or is too big to be a save.
+無法讀取該檔案，或檔案太大，不可能是存檔。
+
+Forgotten: point to your save again any time.
+已忘記：隨時可以重新指定你的存檔。
+
+Nintendo 64 save
+Nintendo 64 存檔
+
+A Paper Mario save: found.
+Paper Mario 存檔：已找到。
+
+A Paper Mario save: not found yet.
+Paper Mario 存檔：尚未找到。
+
+Choose your Paper Mario save...
+選擇你的 Paper Mario 存檔……
+
+Check
+檢查
+
+A Paper Mario save
+Paper Mario 存檔
+
+Point Paper Cut at your own Paper Mario 64 emulator save (.fla or .srm) to earn the Star Rod Veteran plaque. Read once on this device: only that a save was found is kept.
+讓 Paper Cut 讀取你自己的 Paper Mario64模擬器存檔（.fla 或 .srm），獲得 Star Rod Veteran 紀念牌。僅在本裝置上讀取一次：只保留「找到了存檔」這一資訊。
+
+Your Paper Mario save
+你的 Paper Mario 存檔
+
+An emulator's save file of your own Paper Mario, read once on this device: only that one was found is kept, never the file. It unlocks the Star Rod Veteran achievement, whose plaque shows in the trophy room.
+你自己的 Paper Mario 的模擬器存檔檔案，僅在本裝置上讀取一次：只保留「找到了存檔」這一資訊，絕不保留檔案本身。它會解鎖 Star Rod Veteran 成就，其紀念牌顯示在獎盃室中。
+
+Opens the system's file picker. Or put the save (.fla or .srm) in Paper Cut's user folder or in Downloads: it's listed below, to check with {A}.
+開啟系統的檔案選擇器。也可以把存檔（.fla 或 .srm）放到 Paper Cut 的使用者資料夾或「下載」資料夾：它會列在下方，按 {A} 檢查。
+
+A save file found in the user folder or Downloads: {A} checks it.
+在使用者資料夾或「下載」中找到的存檔檔案：按 {A} 檢查。
+
+Paper Cut no longer counts a Paper Mario save as found here.
+Paper Cut 不再將此處的 Paper Mario 存檔視為已找到。
+
+Star Rod Veteran
+Star Rod Veteran
+
+Show Paper Cut a Paper Mario 64 save of your own (Games and mods: A Paper Mario save).
+向 Paper Cut 出示你自己的 Paper Mario64存檔（遊戲與模組：Paper Mario 存檔）。

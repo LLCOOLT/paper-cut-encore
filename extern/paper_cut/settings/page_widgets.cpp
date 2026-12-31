@@ -7,6 +7,7 @@
 
 #include "port/tr.h"
 #include "port/ui_click.h"
+#include "game_look.h"
 
 #include <SDL3/SDL.h>
 #include <imgui.h>

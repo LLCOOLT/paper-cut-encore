@@ -76,6 +76,8 @@ typedef struct PortTowerSeedBest {
 /* the seed's, made when make and there is none; NULL without */
 PortTowerSeedBest* portTowerSeedBest(unsigned seed, int make);
 void portTowerReadSeeds(void);
+/* what was given before could be read (0: another program has the file, so nothing is given until it lets go) */
+int portTowerSeedsKnown(void);
 void portTowerWriteSeeds(void);
 /* the rewards given once (bits 0-5 each act's Star Piece, 8-13 each act's cue's, 16 the Shine Sprite), whatever
    the seed: a new seed is a new climb to time, not a new store of power */

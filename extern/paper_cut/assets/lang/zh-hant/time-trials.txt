@@ -1,0 +1,158 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Time trials, 0.6.0 (courses_aurora.c, courses.cpp, race_room.cpp)
+
+Course
+賽道
+
+Left and right choose the course: a run through the game's own rooms, each room on the way a checkpoint.
+左右選擇賽道：穿過遊戲自己房間的路線，沿途每個房間都是一個檢查點。
+
+Medals from the course's par: Star Piece, Shine Sprite, and a Crystal Star for par or better.
+根據賽道標準時間頒發獎牌：Star Pieces、Shine Sprites，達到或超過標準時間則為 Crystal Star。
+
+Left and right: race your best run, your last one, or no ghost.
+左右：與你的最佳記錄、上一次記錄比賽，或不顯示幽靈。
+
+Your best
+你的最佳
+
+Your last run
+你的上一次
+
+No ghost
+不顯示幽靈
+
+Start the trial
+開始計時賽
+
+The game as it is now is kept: leaving the trial puts it back exactly.
+遊戲當前的狀態會被保留：離開計時賽後會完全恢復原樣。
+
+This course opens later in the story.
+此賽道在劇情後期開放。
+
+Back to the course's start at once; the clock starts on your first step.
+立即回到賽道起點；邁出第一步時開始計時。
+
+Leave the trial
+離開計時賽
+
+The game goes back to just as it was before the trial.
+遊戲會回到計時賽開始前的狀態。
+
+No such run of this course yet: the course is run without a ghost.
+此賽道還沒有這樣的記錄：將不帶幽靈進行比賽。
+
+The trial is set up: close the menu and go!
+計時賽已準備好：關閉選單出發吧！
+
+Back to the start: close the menu and go!
+已回到起點：關閉選單出發吧！
+
+The trial is over: the game is back as it was.
+計時賽結束：遊戲已恢復原樣。
+
+Not here: time trials need save states (not online or in a replay).
+此處不可用：計時賽需要即時存檔（連線或重播中不可用）。
+
+Not on a hardcore file.
+硬核存檔中不可用。
+
+Start a time trial in the field, with a file loaded.
+請在讀取存檔後，於場景中開始計時賽。
+
+Not while a mode or a race runs.
+模式或競速進行中不可用。
+
+No such course.
+沒有該賽道。
+
+Wait a moment: the course is still setting up.
+請稍等：賽道仍在準備中。
+
+No time trial to start again.
+沒有可以重新開始的計時賽。
+
+The course's start wasn't kept.
+賽道的起點沒有被儲存。
+
+No time trial runs.
+沒有正在進行的計時賽。
+
+Petal Meadows Dash
+朵拉朵拉平原衝刺
+
+Shhwonk Road
+石咚之路
+
+Rogueport Rush
+惡棍鎮疾走
+
+Boggly Woods Run
+神秘森林奔跑
+
+Twilight Trail
+陰暗小徑
+
+Keelhaul Jungle
+熱帶小島叢林
+
+Fahr Outpost Loop
+邊境之村環線
+
+Sewer Sprint
+下水道衝刺
+
+Crystal Star
+Crystal Star
+
+No medal
+無獎牌
+
+One moment...
+請稍候...
+
+Go when you're ready: the clock starts on your first step.
+準備好就出發：邁出第一步時開始計時。
+
+Checkpoint %d of %d
+檢查點 %d / %d
+
+Off the course: find the way back.
+偏離賽道：請找回原路。
+
+Try again or leave: Start menu, Modes, Time trials.
+重試或離開：開始選單，模式，計時賽。
+
+Short courses through the game's own rooms, raced against a paper ghost of your best run. Start one from the Start menu: Settings, Modes, Time trials.
+穿過遊戲自己房間的短賽道，與你最佳記錄的紙片幽靈競速。從開始選單開始：設定，模式，計時挑戰。
+
+not run yet
+尚未挑戰
+
+Against your last run
+對戰上一次記錄
+
+Against your best
+對戰最佳記錄
+
+Finish
+終點
+
+Checkpoint %d
+檢查點 %d
+
+%+.2f s against the ghost
+與幽靈相差 %+.2f 秒
+
+Next course
+下一條賽道
+
+Left and right: the story, or a time trial's course (every runner's game starts it; each checkpoint is a split).
+左右：劇情，或計時賽的賽道（每位跑者的遊戲都從這裡開始；每個檢查點為一個分段）。
+
+The story
+劇情
+
+Start the race: every runner's game starts this course.
+開始競速：每位跑者的遊戲都從此賽道開始。

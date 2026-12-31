@@ -1,0 +1,48 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Online play in the game's Multiplayer page only: Online..., its way out, the launcher's notes on
+# invites (launcher_ui.cpp, pause_online_aurora.c, launcher_onboard.cpp)
+
+Online...
+連線……
+
+Host a room or join one: by code, from the room list, or by address.
+建立房間或加入房間：透過代碼、房間列表或位址。
+
+Join by code: Online, then Join by code, and type your friend's code.
+透過代碼加入：選擇「連線」，再選「透過代碼加入」，輸入朋友的代碼。
+
+Copied: send it to your friends (Online, Join by code).
+已複製：發給你的朋友（連線，透過代碼加入）。
+
+Tell your friends this code: Online, then Join by code.
+把這個代碼告訴朋友：連線，然後透過代碼加入。
+
+Give your friends this address: Online, then Join by address.
+把這個位址給朋友：連線，然後透過位址加入。
+
+A controller joins with {PADSTART}. Online brings in friends from other computers.
+控制器按 {PADSTART} 加入。「連線」可以邀請其他電腦上的朋友。
+
+Open seats: %s. A controller joins with {PADSTART}.
+空位：%s。控制器按 {PADSTART} 加入。
+
+{B} Close
+{B} 關閉
+
+Close
+關閉
+
+{B} Back
+{B} 返回
+
+In the game: Start menu, Multiplayer, Online. Host a room there: you get a code to read out.
+在遊戲中：開始選單，多人遊戲，連線。在那裡建立房間：你會得到一個可以念給朋友聽的代碼。
+
+An invite link came: once your disc is added, the game opens on its Multiplayer page, the room offered there.
+收到了邀請連結：新增光碟後，遊戲會開啟「多人遊戲」頁，並提供那個房間。
+
+Your room is open: its code is in the Start menu, Multiplayer, Online.
+你的房間已開放：代碼在開始選單的「多人遊戲」中的「連線」。
+
+An invite link came: the Start menu's Multiplayer page offers its room.
+收到了邀請連結：開始選單的「多人遊戲」頁會提供那個房間。

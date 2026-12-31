@@ -90,7 +90,7 @@ std::set<std::string> GetMarksThere() {
     for (int slot = 0; slot < 4; slot++) {
         marks.insert(shared::GetSaveMark(slot));
     }
-    for (const char* const name : {"library", "file_backups", "backups"}) {
+    for (const char* const name : {"library", "file_backups", "backups_import", "backups"}) {
         std::error_code error;
         stdfs::recursive_directory_iterator it(shared::GetSaveFolder() / name, error);
         for (; !error && it != stdfs::recursive_directory_iterator(); it.increment(error)) {
@@ -297,6 +297,18 @@ void portSaveFilesRunBoot(void) {
     }
     fprintf(stderr, "[open] this start is a file's own: randomizer %s, seed file %s\n", s_Made.rando.c_str(), s_Made.ap.c_str());
 }
+
+// The seed of a save's randomizer. The plan it may name ("Plan your own") lies in this device's list of plans.
+const char* portOpenSlotSeed(int slot) {
+    static std::string s_Seed;
+    const std::vector<Run> runs = ReadRuns(GetList());
+    const Run* const own = slot >= 0 && slot < 4 ? Find(runs, shared::GetSaveMark(slot)) : nullptr;
+    s_Seed = own != nullptr && own->rando != NONE ? own->rando : "";
+    return s_Seed.c_str();
+}
+// (the GameCube's save has room of the port's own that the plan goes into; this game's save has none)
+void (*gPortCardPlanSave)(char*, int, const char*, int, int) = nullptr;
+void (*gPortCardPlanLoaded)(const char*) = nullptr;
 
 const char* portSaveFilesRunApSeed(void) { return !s_IsMade ? nullptr : s_Made.ap == NONE ? "" : s_Made.ap.c_str(); }
 

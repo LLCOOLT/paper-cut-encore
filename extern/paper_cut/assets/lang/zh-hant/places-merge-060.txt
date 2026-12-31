@@ -1,0 +1,13 @@
+# Settings merge 9 (port/settings/features/places_merge.cpp: More Special places and After-the-story touches), in 简体中文: an English line, then its translation, then a blank line.
+
+More Special places
+更多特殊地點
+
+After-the-story touches
+通關後的小變化
+
+With fast travel on, the Journal's map's Special places also lists Bowser's places, Peach's rooms in the X-Naut Fortress and more (the stations, the ship, the scenes), each once the story has shown it; at Mario's house, A at the bunk bed rests on the top bunk, as at an inn. A visit changes nothing: the file comes back as it was.
+開啟快速旅行時，日誌地圖的特殊地點還會列出庫巴的地方、X 納茲要塞裡桃花公主的房間等（車站、船、場景），各在故事展示之後出現；在瑪利歐家，在雙層床按 A 可以像在旅館一樣在上鋪休息。造訪不會改變任何事：存檔會恢復原樣。
+
+Small changes to the world after the story: Fahr Outpost's cannon flies to the Moon again, Rawk Hawk trains in the Glitz Pit's locker room after chapter 3, and after chapter 6 a ride on the Excess Express starts at dusk. The story stays as it was.
+通關後世界的小變化：法爾前哨的大炮再次飛向月球，第 3 章後洛克霍克在閃耀競技場的更衣室訓練，第 6 章後乘坐豪華特快列車的旅程從黃昏開始。故事保持不變。

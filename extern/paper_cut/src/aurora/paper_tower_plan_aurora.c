@@ -3,6 +3,7 @@
 #include "port/date_seed.h"
 #include "port/file_pc.h"
 #include "port/file_write.h"
+#include "port/record_file.h"
 #include "port/settings.h"
 
 #include <stdio.h>
@@ -206,24 +207,32 @@ static void bestPath(char* out, size_t size) {
     snprintf(out, size, "%s/paper_tower.txt", portSettingsUserPath());
 }
 
+/* (again: it couldn't be read before, and what was reached meanwhile stands beside it: the better of the two) */
 void portTowerReadBest(void) {
     char p[1024];
+    unsigned long long ms;
+    int floor, again;
     FILE* f;
     if (sBestRead) {
         return;
     }
     sBestRead = 1;
     bestPath(p, sizeof(p));
-    f = portFopen(p, "r");
+    again = portKeptHeld(p);
+    f = portKeptOpen(p, "r", &sBestRead);
     if (f != NULL) {
-        if (fscanf(f, "floor %d ms %llu", &gPortTowerBestFloor, &gPortTowerBestMs) != 2) {
-            gPortTowerBestFloor = 0;
-            gPortTowerBestMs = 0;
+        if (fscanf(f, "floor %d ms %llu", &floor, &ms) == 2) {
+            gPortTowerBestFloor = floor > gPortTowerBestFloor ? floor : gPortTowerBestFloor;
+            gPortTowerBestMs = gPortTowerBestMs == 0 || (ms != 0 && ms < gPortTowerBestMs) ? ms : gPortTowerBestMs;
         }
         fclose(f);
+        if (again) {
+            portTowerWriteBest();
+        }
     }
 }
 
+/* (a replay's or a race's climb changes none of them, but one owed from before is written during it all the same) */
 void portTowerWriteBest(void) {
     char p[1024];
     FILE* f;
@@ -231,7 +240,9 @@ void portTowerWriteBest(void) {
     f = portFileWriteOpen(p, "w");
     if (f != NULL) {
         fprintf(f, "floor %d ms %llu\n", gPortTowerBestFloor, gPortTowerBestMs);
-        portFileWriteClose(f, p);
+    }
+    if (f == NULL || !portFileWriteClose(f, p)) {
+        portRecordOwedDevice(portTowerWriteBest);
     }
 }
 
@@ -263,15 +274,18 @@ PortTowerSeedBest* portTowerSeedBest(unsigned seed, int make) {
     return &sSeeds[sSeedCount++];
 }
 
+/* (again: as portTowerReadBest) */
 void portTowerReadSeeds(void) {
     char p[1024], line[256];
+    int again;
     FILE* f;
     if (sSeedsRead) {
         return;
     }
     sSeedsRead = 1;
     seedsPath(p, sizeof(p));
-    f = portFopen(p, "r");
+    again = portKeptHeld(p);
+    f = portKeptOpen(p, "r", &sSeedsRead);
     if (f == NULL) {
         return;
     }
@@ -280,21 +294,32 @@ void portTowerReadSeeds(void) {
         int act, falls, floor;
         unsigned long long ms;
         if (sscanf(line, "given %u", &seed) == 1) {
-            gPortTowerGiven = seed;
+            gPortTowerGiven |= seed;
         } else if (sscanf(line, "seed %u act %d total %llu falls %d", &seed, &act, &ms, &falls) == 4) {
             PortTowerSeedBest* b = portTowerSeedBest(seed, 1);
-            b->act = act < 1 ? 1 : act > PORT_TOWER_ACTS ? PORT_TOWER_ACTS : act;
-            b->total = ms;
-            b->falls = falls;
+            act = act < 1 ? 1 : act > PORT_TOWER_ACTS ? PORT_TOWER_ACTS : act;
+            b->act = act > b->act ? act : b->act;
+            if (b->total == 0 || (ms != 0 && ms < b->total)) {
+                b->total = ms;
+                b->falls = falls;
+            }
         } else if (sscanf(line, "seg %u %d %llu", &seed, &floor, &ms) == 3 && floor >= 1 &&
                    floor <= PORT_TOWER_FLOORS) {
             PortTowerSeedBest* b = portTowerSeedBest(seed, 0);
-            if (b != NULL) {
+            if (b != NULL && (b->seg[floor] == 0 || (ms != 0 && ms < b->seg[floor]))) {
                 b->seg[floor] = ms;
             }
         }
     }
     fclose(f);
+    if (again) {
+        portTowerWriteSeeds();
+    }
+}
+
+int portTowerSeedsKnown(void) {
+    portTowerReadSeeds();
+    return sSeedsRead;
 }
 
 void portTowerWriteSeeds(void) {
@@ -304,6 +329,7 @@ void portTowerWriteSeeds(void) {
     seedsPath(p, sizeof(p));
     f = portFileWriteOpen(p, "w");
     if (f == NULL) {
+        portRecordOwedDevice(portTowerWriteSeeds);
         return;
     }
     fprintf(f, "given %u\n", gPortTowerGiven);
@@ -316,7 +342,9 @@ void portTowerWriteSeeds(void) {
             }
         }
     }
-    portFileWriteClose(f, p);
+    if (!portFileWriteClose(f, p)) {
+        portRecordOwedDevice(portTowerWriteSeeds);
+    }
 }
 
 /* a floor's par (ms): a walk across and a few seconds an obstacle */

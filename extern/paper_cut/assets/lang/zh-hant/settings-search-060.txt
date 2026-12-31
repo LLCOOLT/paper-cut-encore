@@ -1,0 +1,19 @@
+# Settings Plan 2, G1: the Start menu's search (port/src/aurora/pause_settings_aurora.c), in zh-hant: an English line, then its translation, then a blank line.
+
+Search settings...
+搜尋設定...
+
+Find any setting by its name, or by where it used to be: type, then change it right here or go to its page.
+按名稱或舊位置尋找任意設定:輸入後可直接在這裡修改,或前往它所在的頁面。
+
+Search:
+搜尋:
+
+Change a setting right here, or {X} Go there for its own page. {A} here: search again.
+直接在這裡修改設定,或按 {X} 前往它所在的頁面。在此按 {A}:重新搜尋。
+
+Nothing found for these words. {A}: search again.
+沒有找到與這些詞相符的設定。{A}:重新搜尋。
+
+{X} Go there
+{X} 前往

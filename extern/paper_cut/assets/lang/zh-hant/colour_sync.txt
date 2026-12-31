@@ -1,0 +1,17 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Other players' Wardrobe colours online (port/settings/features/cosmetics.cpp, docs/ONLINE_COLOURS.md), in Deutsch: an English line, then its translation, then a blank line.
+
+Show other players' colours
+顯示其他玩家的顏色
+
+Online, the characters other players play wear the Wardrobe colours those players picked. Off: they are drawn in the game's own colours on this screen. Yours are not affected.
+連線時，其他玩家操作的角色會穿上他們在衣櫥中選擇的顏色。關：在此畫面上以遊戲原本的顏色顯示。不影響你自己的顏色。
+
+Played by %s
+由%s操作
+
+%s plays this character: their colours show here. Yours are kept for when you do.
+%s正在操作這個角色：此處顯示他們的顏色。你的顏色會保留到你操作時使用。
+
+%s plays this character: the game's own colours show here (Show other players' colours is off). Yours are kept.
+%s正在操作這個角色：此處顯示遊戲原本的顏色（「顯示其他玩家的顏色」已關閉）。你的顏色會保留。

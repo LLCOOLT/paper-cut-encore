@@ -1,0 +1,158 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# deadends-menus: see tools/port/gen_lang.py
+
+Not in a replay.
+重播中不可用。
+
+No sticker in this room.
+此房間沒有貼紙。
+
+No sticker of this kind yet.
+還沒有此種類的貼紙。
+
+Only in the field, out of battle.
+僅限在野外、戰鬥之外。
+
+Load a save file first.
+請先載入存檔。
+
+Not in the host's world.
+不在房主的世界中。
+
+No room for more stickers.
+無法再放更多貼紙。
+
+This room is full of stickers.
+此房間貼滿了貼紙。
+
+Can't do that now.
+現在無法這樣做。
+
+Not while Brothers mode is on.
+兄弟模式開啟時不可用。
+
+The invite has expired.
+邀請已過期。
+
+Only the host can remove a player.
+只有房主能移除玩家。
+
+You can't remove yourself.
+你不能移除自己。
+
+Type a name first.
+請先輸入名字。
+
+Connect a controller first.
+請先連線控制器。
+
+Wait: a download or upload is under way.
+請稍候：正在下載或上傳。
+
+No runs on this board yet.
+此排行榜還沒有記錄。
+
+A template is there already: writing it again loses the changes made in it.
+範本已存在：再次寫入會丟失其中的更改。
+
+Written, but some files could not be written.
+已寫入，但部分檔案無法寫入。
+
+Written to the mods folder. Turn it on in the mod manager.
+已寫入模組資料夾。請在模組管理器中開啟。
+
+Not enough BP to wear it.
+BP不足，無法裝備。
+
+Not enough BP for this badge.
+BP不足，無法裝備此徽章。
+
+No room for more badges.
+無法再放更多徽章。
+
+None of these to take back.
+沒有可取回的。
+
+The bag is full: six items at most.
+揹包已滿：最多六個道具。
+
+There's no text on the clipboard.
+剪貼簿中沒有文字。
+
+The text is as long as it can be.
+文字已達最大長度。
+
+Only plain letters and numbers can be pasted.
+只能貼上普通字母和數字。
+
+That profile couldn't be deleted.
+無法刪除該配置。
+
+The Pit Mover can't run now: stand by the Pit's entrance.
+Pit 傳送器現在無法使用：請站在 Pit 入口旁。
+
+Save states: not in a replay.
+即時存檔：重播中不可用。
+
+Save states: not in a shared battle.
+即時存檔：共享戰鬥中不可用。
+
+Looks are for Mario and Luigi: change the parts below.
+外觀僅適用於瑪利歐和路易吉：請更改下方部位。
+
+Quick swap: not in battle.
+快速切換：戰鬥中不可用。
+
+Quick swap: only in the field.
+快速切換：僅限在野外。
+
+Quick swap: only Mario has partners.
+快速切換：只有瑪利歐有同伴。
+
+Quick swap: not right now.
+快速切換：現在不可用。
+
+Quick swap: no partner to swap to.
+快速切換：沒有可切換的同伴。
+
+Rewind is off: turn it on in Settings, Helpers, Skip and rewind.
+倒帶已關閉：請在「設定 > 輔助 > 跳過與倒帶」中開啟。
+
+Rewind: not in a replay.
+倒帶：重播中不可用。
+
+Rewind: not while playing online.
+倒帶：連線遊戲時不可用。
+
+Photo mode: not in a replay.
+拍照模式：重播中不可用。
+
+Photo mode: only in the field or a battle.
+拍照模式：僅限在野外或戰鬥中。
+
+It couldn't be deleted: is the folder open elsewhere?
+無法刪除：資料夾是否在別處開啟？
+
+The name couldn't be saved.
+無法儲存名字。
+
+Not in full screen: F11 leaves it.
+不在全螢幕：按F11退出全螢幕。
+
+This system doesn't let a window keep itself above others.
+此系統不允許視窗保持在其他視窗之上。
+
+Stereoscopic 3D can't be drawn on this device: off for this run.
+此裝置無法繪製立體3D：本次執行關閉。
+
+Not in a shared battle: the other games can't wait.
+共享戰鬥中不可用：其他遊戲無法等待。
+
+Your settings from before couldn't be read.
+無法讀取你之前的設定。
+
+Your challenges couldn't be written to their file.
+無法將你的挑戰寫入檔案。
+
+The code couldn't be copied.
+無法複製代碼。

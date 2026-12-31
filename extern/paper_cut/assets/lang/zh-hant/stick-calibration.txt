@@ -1,0 +1,119 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# stick-calibration (port/settings/features/stick_cal.cpp, port/src/aurora/pause_stickcal_aurora.c), Deutsch: see tools/port/gen_lang.py
+
+Stick calibration
+搖桿校準
+
+For a stick that doesn't reach full speed in every direction (a worn stick, a GameCube controller through an adapter) or that rests off centre: each controller's sticks measured and stretched to the game's full range.
+適用於無法在各個方向都達到全速的搖桿（磨損的搖桿、經轉接器連線的 GameCube 控制器）或靜止時偏離中心的搖桿：測量每個控制器的搖桿，並拉伸到遊戲的完整範圍。
+
+Measure a controller's sticks so a full push runs in every direction, with a GameCube controller preset; once on, Calibrate sticks... is below.
+測量控制器的搖桿，讓推到底在每個方向都能全速移動，附帶 GameCube 控制器預設集；開啟後，下方會出現「校準搖桿...」。
+
+GameCube controller preset
+GameCube 控制器預設集
+
+Inner dead zone
+內側死區
+
+Outer range
+外側範圍
+
+No controller is connected.
+沒有連線控制器。
+
+To measure a controller's sticks step by step, open the Start menu: Settings, Controls, Calibrate sticks...
+要逐步測量控制器的搖桿，請開啟開始選單：設定，操作，校準搖桿...
+
+To measure a controller's sticks step by step, start the game and open the Start menu: Settings, Controls, Calibrate sticks...
+要逐步測量控制器的搖桿，請開始遊戲並開啟開始選單：設定，操作，校準搖桿...
+
+Calibrate sticks...
+校準搖桿...
+
+Measure a controller's sticks so a full push is a full push in every direction: for worn sticks, and GameCube controllers that can't make Mario run every way.
+測量控制器的搖桿，讓推到底在每個方向都是真正的推到底：適用於磨損的搖桿，以及無法讓瑪利歐向各方向奔跑的 GameCube 控制器。
+
+Measured
+已測量
+
+By hand
+手動
+
+Calibrate
+校準
+
+The controller these rows are for. Calibration is kept for each kind of controller.
+這些設定對應的控制器。每種控制器分別儲存校準。
+
+{A} measures this controller's sticks: where they rest and how far they go in every direction.
+{A} 測量此控制器的搖桿：靜止位置以及各方向能推多遠。
+
+{A} sets this controller as a GameCube controller: an eight-cornered gate that reaches about three quarters.
+{A} 將此控制器設為 GameCube 控制器：八角形限位，約能達到四分之三。
+
+How far the stick moves from rest before it counts. More hides a stick that drifts.
+搖桿離開靜止位置多遠才算輸入。調大可掩蓋漂移的搖桿。
+
+How much of the stick's reach is a full push. Less reaches full speed sooner.
+搖桿行程中多少算推到底。調小則更早達到全速。
+
+{A} forgets this controller's calibration: it is read as it is again.
+{A} 清除此控制器的校準：恢復按原樣讀取。
+
+Back to the settings.
+返回設定。
+
+Let go of both sticks and wait a moment.
+鬆開兩個搖桿，稍等片刻。
+
+Push the stick all the way and roll it around the edge twice. {B} cancels.
+將搖桿推到底，沿邊緣轉兩圈。{B} 取消。
+
+Now the C-stick: all the way, around the edge twice. {A} skips it.
+接下來是 C 搖桿：推到底，沿邊緣轉兩圈。{A} 跳過。
+
+Try the stick: a mark turns green when Mario would run that way. {A} saves, {B} cancels.
+試試搖桿：瑪利歐會朝某方向奔跑時，該標記變綠。{A} 儲存，{B} 取消。
+
+Step 1 of 3
+第 1 步，共 3 步
+
+Step 2 of 3
+第 2 步，共 3 步
+
+Step 3 of 3
+第 3 步，共 3 步
+
+Try it
+試一試
+
+Let go of both sticks.
+鬆開兩個搖桿。
+
+Push the stick all the way and roll it around the edge twice.
+將搖桿推到底，沿邊緣轉兩圈。
+
+Now the C-stick: all the way, around the edge twice.
+接下來是 C 搖桿：推到底，沿邊緣轉兩圈。
+
+Push the stick every way. Each mark turns green when Mario would run that way.
+將搖桿推向各個方向。瑪利歐會朝某方向奔跑時，該標記變綠。
+
+Turns: %d.%d of 2
+圈數：%d.%d / 2
+
+{B} Cancel
+{B} 取消
+
+{A} Save
+{A} 儲存
+
+Full run speed: %d of 8 directions
+全速奔跑：%d / 8 個方向
+
+A red mark: pushed that way, Mario only walks.
+紅色標記：推向該方向時，瑪利歐只會走。
+
+Grey dot: the stick itself. Red dot: what the game gets.
+灰點：搖桿本身。紅點：遊戲接收到的輸入。

@@ -1,0 +1,74 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Archipelago's tracker, hints and server commands on its Start menu page (port/settings/features/archipelago_page.cpp), and another world's item as the game shows it (port/archipelago/ttyd_ap.cpp)
+
+Checks
+檢查點
+
+Its checks: found and still to find. A, a tap or a click lists them.
+此處的檢查點：已找到和尚未找到的。按 A、輕點或點擊可列出。
+
+Other
+其他
+
+Hints
+提示
+
+What the server has told you: where your items are, and what's in your places.
+伺服器告訴你的內容：你的道具在哪裡，以及你的位置上有什麼。
+
+Ask for a hint
+請求提示
+
+Type an item's name: the server says where it is (it costs hint points).
+輸入道具名稱：伺服器會告訴你它在哪裡（消耗提示點數）。
+
+Get an item
+獲取道具
+
+Type an item's name: the server sends it to you, when the room allows it (!getitem).
+輸入道具名稱：在房間允許時伺服器會發給你（!getitem）。
+
+Release
+釋放
+
+Sends every item still in your places to its owner (!release). Press {A} twice.
+將你所有位置上剩餘的道具傳送給其主人（!release）。按兩次 {A}。
+
+Server messages
+伺服器訊息
+
+Finds, chat and the server's answers to your commands.
+發現、聊天以及伺服器對你指令的回覆。
+
+Connect first.
+請先連線。
+
+This room doesn't allow a release.
+此房間不允許釋放。
+
+Asked the server to release your items.
+已請求伺服器釋放你的道具。
+
+No checks here.
+此處沒有檢查點。
+
+[x]: found. Up and down scroll; left and right turn a page; {B}: back.
+[x]：已找到。上下滾動；左右翻頁；{B}：返回。
+
+No hints yet: ask for one from the Archipelago page.
+還沒有提示：在 Archipelago 頁面請求一個。
+
+[x]: found already. {B}: back.
+[x]：已找到。{B}：返回。
+
+Nothing from the server yet.
+伺服器尚無訊息。
+
+%s's %s
+%s 的 %s
+
+An item from another world: %s's. Picking it up sends it to them.
+來自另一個世界的道具：屬於 %s。撿起後會傳送給對方。
+
+An item from another world: %s's, for %s. Picking it up sends it to them.
+來自另一個世界的道具：屬於 %s，給 %s。撿起後會傳送給對方。

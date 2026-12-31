@@ -1,0 +1,140 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The connection as the player sees it: the join's steps, the connection icon, Copy diagnostics, Check for updates after a refusal (port/src/common/online_status_pc.c, pause_online_aurora.c, port/settings/features/online_status.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Copy diagnostics
+複製診斷資訊
+
+A short text about this connection for a report: your build, the join's steps, the last online lines (no names, no room code). Only to the clipboard: nothing is sent anywhere.
+一段關於此連線的簡短文字，用於報告：你的版本、加入的步驟、最近的連線記錄（不含名字和房間代碼）。僅複製到剪貼簿：不會傳送到任何地方。
+
+Check for updates
+檢查更新
+
+Your friend's Paper Cut is newer: {A} asks for the newest version. Once it's found, {A} opens Settings, General, where New version downloads it.
+你朋友的 Paper Cut 較新：{A} 查詢最新版本。找到後，{A} 開啟「設定」的「常規」，在「新版本」中下載。
+
+Checking...
+檢查中...
+
+None found
+未找到
+
+Copied: paste it into your report. Nothing was sent anywhere.
+已複製：貼上到你的報告中。沒有傳送任何內容。
+
+Couldn't copy it.
+無法複製。
+
+Still asking for the newest Paper Cut...
+仍在查詢最新的 Paper Cut...
+
+Asking for the newest Paper Cut...
+正在查詢最新的 Paper Cut...
+
+Connected through the relay. Times are round trips over the last 10 seconds (the slowest tenth).
+透過中繼伺服器連線。時間為最近 10 秒內的往返時間（最慢的十分之一）。
+
+Connected directly, by address. Times are round trips over the last 10 seconds (the slowest tenth).
+透過位址直接連線。時間為最近 10 秒內的往返時間（最慢的十分之一）。
+
+Joining stopped at step %d of %d: %s.
+加入在第 %d 步（共 %d 步）停止：%s。
+
+Joining is taking a while at step %d of %d: %s.
+加入在第 %d 步（共 %d 步）耗時較長：%s。
+
+In the room: waiting for the host to choose Play or Party...
+已在房間中：等待房主選擇「遊玩」或「派對」...
+
+Joining (%d/%d): %s...
+正在加入（%d/%d）：%s...
+
+reaching the online service
+連線連線服務
+
+reaching the host's game
+連線房主的遊戲
+
+making a secure connection
+建立安全連線
+
+checking you have the same version
+確認你們的版本相同
+
+getting the host's adventure
+獲取房主的冒險
+
+going into the host's world
+進入房主的世界
+
+The online service hasn't let this game into the room. Check your internet connection and the code, or try again later.
+連線服務尚未讓此遊戲進入房間。請檢查網路連線和代碼，或稍後再試。
+
+The host's game hasn't answered at that address. Check the address and the port, and that the host chose Host by address (on the same network, or with the port forwarded or a VPN).
+房主的遊戲沒有在該位址響應。請檢查位址和連接埠，並確認房主選擇了「用位址建立房間」（在同一網路中，或已轉發連接埠或使用 VPN）。
+
+The host's game hasn't answered in the room. Check that your friend is still hosting, and the code's second half.
+房主的遊戲沒有在房間中響應。請確認你的朋友仍在主持房間，並檢查代碼的後半部分。
+
+The host's game hasn't said which version it plays. It may be busy or still loading: wait a little, or leave and join again.
+房主的遊戲尚未告知其版本。它可能正忙或仍在讀取：請稍等，或離開後重新加入。
+
+The host's adventure hasn't come yet. The host may be in a menu, a scene or loading: wait a little, or leave and join again.
+房主的冒險尚未傳來。房主可能在選單、過場或讀取中：請稍等，或離開後重新加入。
+
+Your game hasn't reached the host's room yet. If the screen stays black, leave and join again, and copy the diagnostics for a report.
+你的遊戲尚未到達房主的房間。如果畫面一直是黑的，請離開後重新加入，並複製診斷資訊用於報告。
+
+%s's connection is unstable.
+%s 的連線不穩定。
+
+The connection to the host is unstable.
+與房主的連線不穩定。
+
+Reconnecting...
+正在重新連線...
+
+Keep waiting
+繼續等待
+
+Paper Cut %s is out: get it from the Start menu's Settings, General, New version.
+Paper Cut %s 已發布：在 Start 選單的「設定」>「常規」>「新版本」中獲取。
+
+Connection icon
+連線圖示
+
+Online, a small icon in the field and in battle: three bars for your connection (green good, yellow fair, red poor) and Reconnecting... while it's down. When it's bad: only then.
+連線時，在場景和戰鬥中顯示的小圖示：三格表示你的連線（綠色良好，黃色一般，紅色差），斷開時顯示「正在重新連線...」。「連線差時」：僅在那時顯示。
+
+When it's bad
+連線差時
+
+Online diagnostics
+連線診斷
+
+Copy diagnostics: a short text about your online connection for a report (your build, the connection, the join's steps and the last online lines; no names, no room code). It only goes to the clipboard.
+複製診斷資訊：一段關於你連線連線的簡短文字，用於報告（你的版本、連線、加入的步驟和最近的連線記錄；不含名字和房間代碼）。僅複製到剪貼簿。
+
+The online service is busy today: new rooms may be turned away until midnight UTC. Connecting by address still works.
+連線服務今天很忙：UTC 午夜前新房間可能被拒絕。透過位址連線仍可使用。
+
+Your room plays on. The free relay's day starts again at %s your time.
+你的房間繼續進行。免費中繼伺服器的一天將在你當地時間 %s 重新開始。
+
+The free relay is busy today: new rooms may be turned away. Yours plays on.
+免費中繼伺服器今天很忙：新房間可能被拒絕。你的房間繼續進行。
+
+The room is full: trying again...
+房間已滿：正在重試...
+
+Copied for your report. Nothing was sent.
+已複製，可用於報告。沒有傳送任何內容。
+
+Online play stops in about %d minutes, for today. Save now.
+今天的連線遊戲大約 %d 分鐘後結束。請現在儲存。
+
+Online play stops in a moment, for today. Save now.
+今天的連線遊戲馬上就要結束。請現在儲存。
+
+Online play stops soon: the free relay's day is used up. It starts again at %s your time.
+連線遊戲即將結束：免費中繼伺服器今天的用量已用完。將在你當地時間 %s 重新開始。

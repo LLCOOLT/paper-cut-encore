@@ -1,0 +1,62 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Remake icons (port/settings/features/remake_icons.cpp, Experimental "remake_icons"; docs/REMAKE_ICONS.md)
+
+Remake icons
+重製版圖示
+
+Item and badge icons as the remake draws them, made once on this device from the folder you extracted from your own copy of the remake. They show from the next start.
+以 重製版的畫法顯示道具和徽章圖示，在本裝置上根據你從自己的重製版中提取的資料夾生成一次。下次啟動時顯示。
+
+Item and badge icons as the remake draws them, from the folder you extracted from your own copy; once on: Graphics > Remake look and HD.
+以 重製版的畫法顯示道具和徽章圖示，來自你從自己的副本中提取的資料夾；開啟後：圖形 > 重製版外觀與高畫質。
+
+No folder picked. Pick the folder you extracted from your own copy of the remake.
+未選擇資料夾。請選擇你從自己的 重製版中提取的資料夾。
+
+The remake's icons are there.
+重製版的圖示在此。
+
+That folder has packed game files, which Paper Cut never opens. Pick the folder already extracted from your copy.
+該資料夾中是打包的遊戲檔案，Paper Cut 絕不會開啟它們。請選擇已從你的副本中提取好的資料夾。
+
+The remake's icons aren't in that folder. Pick the remake's whole romfs folder: ui/icon is one of the folders in it.
+該資料夾中沒有重製版的圖示。請選擇重製版的整個 romfs 資料夾：ui/icon 是其中的一個資料夾。
+
+Ready: %d icons.
+就緒：%d個圖示。
+
+Done: %s icons made; the rest stay the game's own.
+完成：生成了%s個圖示；其餘保持遊戲原樣。
+
+Prepare remake icons
+準備重製版圖示
+
+Delete these icons
+刪除這些圖示
+
+Made on this device from your own copy of the remake: nothing is decrypted, downloaded or shared, and packed game files are never opened.
+在本裝置上根據你自己的重製版生成：不解密、不下載、不分享任何內容，也絕不開啟打包的遊戲檔案。
+
+Couldn't read your disc's icons.
+無法讀取你光碟中的圖示。
+
+Couldn't read the remake's icons in that folder.
+無法讀取該資料夾中的重製版圖示。
+
+Remake status bar icons
+重製版狀態列圖示
+
+Remake battle icons
+重製版戰鬥圖示
+
+Remake Tattle pictures
+重製版 Tattle 圖片
+
+With Remake icons on: the heart, flower, coins, Star Points, Star Power and crystal stars as the remake draws them.
+開啟重製版圖示時：愛心、花朵、金幣、Star Points、Star Power 和 Crystal Stars 以重製版的畫法顯示。
+
+With Remake icons on: battle's command icons, status bubbles, partner pictures and bingo reels as the remake draws them.
+開啟重製版圖示時：戰鬥指令圖示、狀態氣泡、同伴圖片和轉盤圖案以重製版的畫法顯示。
+
+With Remake icons on: the Tattle Log's and Goombella's pictures of enemies as the remake draws them, where the remake has that enemy's.
+開啟重製版圖示時：Tattle Log 和 Goombella 的敵人圖片以重製版的畫法顯示（重製版有該敵人圖片時）。

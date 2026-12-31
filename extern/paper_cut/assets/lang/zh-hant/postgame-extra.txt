@@ -1,0 +1,707 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# More after the story (port/settings/features/postgame_extra.cpp, port/src/aurora/*_aurora.c)
+
+Once Bonetail has fallen and Keelhaul Key's Whacka has given his last bump, Whacka waits at the bottom of the Pit of 100 Trials for a fight of his own. Each win gives a Whacka Bump.
+Bonetail 倒下、熱帶小島上的 Whacka 給出最後一個包之後，Whacka 會在100層地下城的底層等著和你單獨一戰。每次獲勝都會得到一個 Whacka Bump。
+
+Whacka has been beaten in the Pit on this file.
+此存檔已在 Pit 中擊敗 Whacka。
+
+Whacka hasn't been beaten in the Pit on this file yet.
+此存檔尚未在 Pit 中擊敗 Whacka。
+
+Take the Pit Mover to the 50th floor
+乘坐 Pit 電梯前往第50層
+
+Down to the 50th floor once the menu is closed.
+關閉選單後前往第50層。
+
+Pit Mover: to the 50th floor
+Pit 電梯：前往第50層
+
+From the Pit's entrance, straight to the 50th floor, once the Pit has been cleared.
+通關 Pit 後，可以從入口直達第50層。
+
+Pit Mover
+Pit 電梯
+
+A match against any Glitz Pit team ranked below Mario, with no conditions: the only way to meet Wings of Night and the Destructors again. Back where you started after it, won or lost.
+與鬥技場中排名低於瑪利歐的任意隊伍進行一場無條件比賽：這是再次遇到 Wings of Night 和 The Destructors 的唯一方法。比賽結束後，無論輸贏都回到出發的地方。
+
+Team
+隊伍
+
+Start the match
+開始比賽
+
+The match starts once the menu is closed.
+關閉選單後比賽開始。
+
+After the credits: the Golden Talon, the champion who left before Rawk Hawk, back for his belt; and Nighttail, who wakes in the Palace of Shadow.
+通關後：在 Rawk Hawk 之前離開的冠軍「黃金利爪」回來奪回腰帶；還有在暗影宮殿中甦醒的 Nighttail。
+
+Fight the returning champion
+挑戰歸來的冠軍
+
+Fight Nighttail
+挑戰 Nighttail
+
+The returning champion
+歸來的冠軍
+
+After the credits: the Golden Talon, back for his belt.
+通關後：黃金利爪回來奪回他的腰帶。
+
+Nighttail
+Nighttail
+
+After the credits: a super-boss in the Palace of Shadow.
+通關後：暗影宮殿中的超級頭目。
+
+Exhibition matches
+表演賽
+
+A match with no conditions; back where you started after it.
+一場無條件的比賽；結束後回到出發的地方。
+
+It starts once the menu is closed.
+關閉選單後開始。
+
+The disc's own enemy and boss models, turning round, chapter by chapter, on the Start menu's Settings tab (Modes, Gallery). A chapter opens once its story is done and half the Star Pieces of its areas are found. Your own pictures are in the Journal's Photos book.
+光碟中原有的敵人和頭目模型，按章節旋轉展示，位於開始選單的「設定」頁（模式，畫廊）。章節的劇情完成並找到其區域一半的 Star Pieces 後開放。你自己的照片在旅行記錄的「照片」冊中。
+
+Opens once the chapter is done and half its Star Pieces are found.
+章節完成並找到一半的 Star Pieces 後開放。
+
+The Photos book
+照片冊
+
+Your own pictures: in the Journal, under Photos.
+你自己的照片：在旅行記錄的「照片」中。
+
+Gallery
+畫廊
+
+Every Tattle, every badge and every recipe: the Gold Medal, a plaque in the trophy room, and a gold look for Mario (and Luigi) in the Wardrobe.
+所有 Tattle、所有徽章和所有料理：Gold Medal、獎盃室中的紀念牌，以及衣櫥中瑪利歐（和路易吉）的金色外觀。
+
+Tattles
+Tattle
+
+Recipes
+料理
+
+This file has the Gold Medal.
+此存檔擁有 Gold Medal。
+
+Whacka in the Pit
+Pit 中的 Whacka
+
+Once Bonetail has fallen and Keelhaul Key's Whacka is gone, Whacka waits on the Pit of 100 Trials' 100th floor; a Whacka Bump for each win. Not online.
+Bonetail 倒下、熱帶小島上的 Whacka 離開之後，Whacka 會在100層地下城的第100層等著你；每次獲勝得到一個 Whacka Bump。連線時不可用。
+
+Gold Medal
+Gold Medal
+
+Second-fight Tattles
+第二戰的 Tattle
+
+Doopliss's second fight and the Shadow Queen's true form can be Tattled, in Paper Cut's own words.
+Doopliss 的第二戰和 Shadow Queen 的真正形態都可以使用 Tattle，內容由 Paper Cut 撰寫。
+
+Boo quiz in Creepy Steeple
+驚魂寺院的 Boo 問答
+
+After the story, a Boo in the steeple's hall asks 15 questions; all right, and a prize.
+劇情結束後，Steeple 大廳裡的一隻 Boo 會問15個問題；全部答對有獎品。
+
+Newsletter Trouble
+報紙委託
+
+After chapter 7, the Rogueport paper's editor in the plaza needs three newsletters delivered.
+第7章之後，廣場上惡棍鎮報社的編輯需要你送三份報紙。
+
+Crane game prizes
+抓娃娃機獎品
+
+After the story, the X-Naut crane game's coins are prizes, a new batch each visit. From the next room.
+劇情結束後，X-Nauts 抓娃娃機裡的金幣會變成獎品，每次來訪都換一批。從下一個房間開始生效。
+
+Buy Pianta tokens
+購買 Pianta 代幣
+
+A Pianta in the Pianta Parlor sells tokens: 50 for 150 coins, or 250 and 500 at once.
+Pianta Parlor 裡的一位 Pianta 出售代幣：150金幣買50枚，也可以一次買250枚或500枚。
+
+Japanese recipes
+日版料理
+
+Zess T. cooks the Japanese release's Trial Stew from a Thunder Rage and a Thunder Bolt.
+Zess T. 會用 Thunder Rage 和 Thunder Bolt 做出日版中的 Trial Stew。
+
+Japanese bad ending
+日版壞結局
+
+Say yes to the Shadow Queen and Mario stays in the room at her side, as in the Japanese release.
+對 Shadow Queen 說「是」，瑪利歐就會留在房間裡待在她身邊，和日版一樣。
+
+Hooktail fears frogs
+Hooktail 怕青蛙
+
+As in the Japanese release: Attack FX R's croak, and the texts about it, are a frog's, not a cricket's.
+和日版一樣：Attack FX R 的叫聲以及相關文字是青蛙的，而不是蟋蟀的。
+
+Talk blips
+對話音效
+
+A blip every few letters while someone speaks, in a voice for each kind of speaker, made from the game's own message sounds.
+有人說話時每隔幾個字發出一聲提示音，每類說話者有各自的聲音，由遊戲本身的訊息音效製作。
+
+The music of the usual battles here, from the disc's own battle tracks. A pick here stays when the music is shuffled.
+這裡普通戰鬥的音樂，取自光碟中的戰鬥曲目。這裡的選擇在音樂打亂時也會保留。
+
+Whacka
+Whacka
+
+That's Whacka! He came all the way down here?<p>Max HP is 108, Attack is 10, and Defense is 1.<p>He butts, he shakes the whole floor, and once a fight he snacks on one of his own bumps!<p>Hit him hard and finish it fast, Mario!<k>
+那是 Whacka！它居然一路下到這裡來了？<p>最大HP是108，攻擊力10，防禦力1。<p>它會衝撞，會震動整個地面，每場戰鬥還會吃一次自己的包！<p>狠狠地打，速戰速決，瑪利歐！<k>
+
+Whacka! You made it all the way down? Whacka followed the bumps in the rock.<p>Whacka is strong down here. Give Whacka a whack with your hammer, and Whacka will play with you!<k>
+Whacka！你一路下到這裡了？Whacka 是順著岩石裡的包找來的。<p>Whacka 在這下面很強哦。用鎚子敲 Whacka 一下，Whacka 就陪你玩！<k>
+
+Whacka! Ow! Whacka felt that!<p>Whacka likes it! Let's play, let's play! Whacka will show you how strong Whacka is!<k>
+Whacka！哎喲！Whacka 感覺到了！<p>Whacka 喜歡！來玩吧，來玩吧！Whacka 讓你看看 Whacka 有多強！<k>
+
+Whacka! Ow ow ow... That was a good fight. Take a bump, it fell off just now.<p>Whacka goes home to the island now. Whacka's bumps grow back fast there, you'll see!<k>
+Whacka！好痛好痛好痛……打得真好。拿個包吧，剛剛掉下來的。<p>Whacka 現在要回島上了。在那裡 Whacka 的包長得很快，你會看到的！<k>
+
+Yes
+是
+
+No
+否
+
+Use it in the field, with a file loaded.
+請在場景中、讀取存檔後使用。
+
+The Pit Mover runs once the Pit has been cleared.
+通關 Pit 後，Pit 電梯才會執行。
+
+Stand by the Pit's entrance, under Rogueport.
+請站在惡棍鎮地下的 Pit 入口旁。
+
+Not online or in a replay.
+連線或重播中無法使用。
+
+Rawk Hawk
+Rawk Hawk
+
+The Koopinator
+The Koopinator
+
+Chomp Country
+Chomp Country
+
+Hamma, Bamma, and Flare
+Hamma, Bamma, and Flare
+
+Craw-Daddy
+Craw-Daddy
+
+The Magikoopa Masters
+The Magikoopa Masters
+
+The Fuzz
+The Fuzz
+
+The Shellshockers
+The Shellshockers
+
+The Poker Faces
+The Poker Faces
+
+The Tiny Spinies
+The Tiny Spinies
+
+The Armored Harriers
+The Armored Harriers
+
+The Hand-It-Overs
+The Hand-It-Overs
+
+The Bob-omb Squad
+The Bob-omb Squad
+
+The Punk Rocks
+The Punk Rocks
+
+The Mind-Bogglers
+The Mind-Bogglers
+
+Spike Storm
+Spike Storm
+
+The Dead Bones
+The Dead Bones
+
+The Pokey Triplets
+The Pokey Triplets
+
+The KP Koopas
+The KP Koopas
+
+The Goomba Bros.
+The Goomba Bros.
+
+Wings of Night
+Wings of Night
+
+The Destructors
+The Destructors
+
+A fight is already on.
+已經在戰鬥中了。
+
+Only a team ranked below Mario: beat it in the Glitz Pit first.
+只能選擇排名低於瑪利歐的隊伍：請先在鬥技場擊敗它。
+
+The champion comes back once the story is over.
+劇情結束後冠軍才會回來。
+
+Nighttail stirs once the story is over.
+劇情結束後 Nighttail 才會甦醒。
+
+The Golden Talon
+黃金利爪
+
+That's the Golden Talon, the champion who went away before Rawk Hawk ever wore the belt.<p>He's back, and he wants it all back too.<p>Max HP is three times Rawk Hawk's, and his kicks burn!<p>Take out his Chomps first, or they'll wear us down while he shows off.<k>
+那是黃金利爪，在 Rawk Hawk 戴上腰帶之前就離開了的冠軍。<p>他回來了，而且想把一切都奪回去。<p>最大HP是 Rawk Hawk 的三倍，他的踢擊還會著火！<p>先解決他的 Chain Chomp，不然他炫技的時候它們會把我們耗垮。<k>
+
+Talon's Chomp
+利爪的 Chain Chomp
+
+One of the Golden Talon's Chomps. He had them painted to match his feathers.<p>They're tougher than the Chomp Country's, and they bite just as hard.<k>
+黃金利爪的 Chain Chomp 之一。他讓人把它們塗成和自己羽毛一樣的顏色。<p>它們比 Chomp Country 的更結實，咬起來也一樣狠。<k>
+
+Nighttail... the eldest of the three, so they say. Hooktail and Gloomtail never talked about her.<p>She breathes the dark itself, and it puts you to sleep like Bonetail's did.<p>Her HP is way past Gloomtail's. Keep your HP up, and don't nap in front of her!<k>
+Nighttail……據說是三兄妹中最年長的。Hooktail 和 Gloomtail 從來沒提過她。<p>她吐出的是黑暗本身，會像 Bonetail 那樣讓你睡著。<p>她的HP遠遠超過 Gloomtail。保持HP充足，別在她面前打瞌睡！<k>
+
+Rogueport
+惡棍鎮
+
+Chapter 1: Castle and Dragon
+第1章：Castle and Dragon
+
+Chapter 2: The Great Boggly Tree
+第2章：The Great Boggly Tree
+
+Chapter 3: Of Glitz and Glory
+第3章：Of Glitz and Glory
+
+Chapter 4: For Pigs the Bell Tolls
+第4章：For Pigs the Bell Tolls
+
+Chapter 5: The Key to Pirates
+第5章：The Key to Pirates
+
+Chapter 6: 3 Days of Excess
+第6章：3 Days of Excess
+
+Chapter 7: Mario Shoots the Moon
+第7章：Mario Shoots the Moon
+
+The Palace of Shadow and the Pit
+暗影宮殿與 Pit
+
+Left and right: the next model. Up and down: nearer and farther. {B}: back.
+左右鍵：下一個模型。上下鍵：拉近和拉遠。{B}：返回。
+
+It's Doopliss again, and this time he knows your name, Mario. Ugh, he even wears your face!<p>He copies whoever he fights, so don't let his tricks fool you.<p>Now that we know who he is, his spell is broken. Let's finish this!<k>
+又是 Doopliss，這次他知道你的名字了，瑪利歐。呃，他連你的臉都頂著！<p>他會模仿對手，所以別被他的把戲騙了。<p>既然我們知道了他是誰，他的咒語就破了。一口氣解決他吧！<k>
+
+This is the Shadow Queen's true form... the darkness that's been inside Peach all along.<p>Her hands attack on their own, and she can heal herself.<p>We've got everyone cheering for us now. Don't give up, Mario!<k>
+這就是 Shadow Queen 的真正形態……一直藏在碧姬體內的黑暗。<p>她的雙手會自己發動攻擊，她還能給自己回復。<p>現在大家都在為我們加油。別放棄，瑪利歐！<k>
+
+Boo! Did I scare you? No? Hmph.<p>Up here in the steeple I've had a thousand years to read every book. Want to take my quiz? Fifteen questions!<o>
+哇！嚇到你了嗎？沒有？哼。<p>我在這座 Steeple 上面待了一千年，讀遍了所有的書。要來挑戰我的問答嗎？十五道題！<o>
+
+Suit yourself. I'll be floating right here.<k>
+隨你吧。我就在這裡飄著。<k>
+
+That's right! Booo-tiful!<k>
+答對了！真是太「幽」秀了！<k>
+
+Nope! Not even close.<k>
+錯！差得遠呢。<k>
+
+All fifteen! You know more than a ghost who never leaves home.<p>Here, take these. A Boo doesn't need coins, and that sheet was never my size.<k>
+十五道全對！你知道的比一個從不出門的幽靈還多。<p>來，拿著這些。Boo 用不著金幣，那塊布也從來不合我的身。<k>
+
+All fifteen again! You really have been everywhere, haven't you?<k>
+又是十五道全對！你真的哪裡都去過了，對吧？<k>
+
+Not bad, not bad. Come back and try for all fifteen!<k>
+不錯，不錯。下次再來挑戰十五道全對吧！<k>
+
+Question one! What does Goombella study at the University of Goom?<o>
+第一題！Goombella 在 Goomba 大學學的是什麼？<o>
+
+Archaeology
+考古學
+
+Cooking
+烹飪
+
+Question two! Who lived in Hooktail Castle?<o>
+第二題！誰住在轟巴巴城堡裡？<o>
+
+Bonetail
+Bonetail
+
+Question three! Who lives inside the Great Boggly Tree?<o>
+第三題！誰住在 Great Boggly Tree 裡？<o>
+
+Piantas
+Pianta
+
+Bub-ulbers
+Bub-ulbers
+
+Punies
+Punies
+
+Question four! Who was the Glitz Pit's champion before you?<o>
+第四題！在你之前，鬥技場的冠軍是誰？<o>
+
+Macho Grubba
+Macho Grubba
+
+King K
+King K
+
+Question five! Who took your name in Twilight Town?<o>
+第五題！在陰暗村奪走你名字的是誰？<o>
+
+A Boo
+一隻 Boo
+
+Beldam
+Beldam
+
+Question six! Whose treasure was hidden in the Pirate's Grotto?<o>
+第六題！海盜洞窟裡藏的是誰的寶藏？<o>
+
+Flavio's
+Flavio 的
+
+Cortez's
+Cortez 的
+
+Bobbery's
+Bobbery 的
+
+Question seven! What was the name of the train in chapter six?<o>
+第七題！第六關的火車叫什麼名字？<o>
+
+The Excess Express
+豪華高速列車
+
+The Poshley Express
+Poshley Express
+
+The Moon Express
+月亮特快
+
+Question eight! Who leads the X-Nauts?<o>
+第八題！誰是 X-Nauts 的首領？<o>
+
+Sir Grodus
+Grodus
+
+Grubba
+Grubba
+
+Question nine! How many Crystal Stars are there?<o>
+第九題！Crystal Stars 一共有幾顆？<o>
+
+Five
+五顆
+
+Eight
+八顆
+
+Seven
+七顆
+
+Question ten! What do Vivian and her sisters call themselves?<o>
+第十題！Vivian 和她的姐姐們自稱什麼？<o>
+
+The Night Witches
+黑夜魔女
+
+The Three Shades
+三道暗影
+
+The Shadow Sirens
+Shadow Sirens
+
+Question eleven! Which friend can hide you in the shadows?<o>
+第十一題！哪位夥伴能把你藏進影子裡？<o>
+
+Vivian
+Vivian
+
+Flurrie
+Flurrie
+
+Ms. Mowz
+Ms. Mowz
+
+Question twelve! Who cooks dishes for you in Rogueport?<o>
+第十二題！在惡棍鎮為你做料理的是誰？<o>
+
+Charlieton
+Charlieton
+
+Zess T.
+Zess T.
+
+Frankly
+Professor Frankly
+
+Question thirteen! Which friend is a Bob-omb?<o>
+第十三題！哪位夥伴是 Bob-omb？<o>
+
+Koops
+Koops
+
+Admiral Bobbery
+Bobbery
+
+Goombella
+Goombella
+
+Question fourteen! Which move of Flurrie's blows enemies away?<o>
+第十四題！Flurrie 的哪個招式能把敵人吹飛？<o>
+
+Gale Force
+Gale Force
+
+Shell Toss
+Shell Toss
+
+Earth Tremor
+Earth Tremor
+
+Last question! Who did the Shadow Queen take over?<o>
+最後一題！Shadow Queen 附身在誰身上？<o>
+
+Princess Peach
+碧姬公主
+
+Mario! The Rogueport paper's in a pickle. Our delivery Koopa went to the moon to see what all the fuss was about!<p>Could you take this week's newsletter to Petalburg, Glitzville and Twilight Town?<o>
+瑪利歐！惡棍鎮的報社遇到麻煩了。我們的送報 Koopa Troopa 跑去月亮上看熱鬧了！<p>你能把這周的報紙送到花花村、烏龍街和陰暗村嗎？<o>
+
+Thank you! Give one to the Toad who reads it in each town. Come back when they've all got theirs!<k>
+謝謝！給每個鎮上讀報的 Toad 一份。等他們都拿到了再回來！<k>
+
+Oh... The news waits for no one, you know. Ask me again if you change your mind.<k>
+哦……新聞可是不等人的。改變主意的話再來找我。<k>
+
+Still some towns without the news! Petalburg, Glitzville and Twilight Town, please.<k>
+還有鎮子沒收到報紙！花花村、烏龍街和陰暗村，拜託了。<k>
+
+Every town has the news! You're faster than any Koopa I've hired.<p>Here, your pay, and a jar of something sweet for the road.<k>
+每個鎮子都收到報紙了！你比我僱過的任何 Koopa Troopa 都快。<p>給，這是你的報酬，還有一罐甜食路上吃。<k>
+
+Next week's paper? Ha! You're in it. Front page!<k>
+下週的報紙？哈！你就在上面。頭版！<k>
+
+Oh, the newsletter from Rogueport! Thanks, I've been waiting all week.<k>
+哦，惡棍鎮來的報紙！謝謝，我等了一整週。<k>
+
+I'm reading it now. Did you know a hero saved the whole world?<k>
+我正在讀呢。你知道嗎，有位英雄拯救了整個世界？<k>
+
+Hm? I'm waiting for the paper from Rogueport. It's late again.<k>
+嗯？我在等惡棍鎮的報紙。又遲到了。<k>
+
+Hey, pal. Short on tokens? I'll sell you some. Three coins a token, and no questions asked.<o>
+嘿，朋友。代幣不夠？我賣你一些。3金幣一枚，什麼都不問。<o>
+
+50 tokens (150 coins)
+50枚代幣（150金幣）
+
+250 tokens (750 coins)
+250枚代幣（750金幣）
+
+300 tokens (900 coins)
+300枚代幣（900金幣）
+
+No thanks
+不用了
+
+Come back when you're feeling lucky.<k>
+等你覺得運氣來了再來吧。<k>
+
+You don't have the coins, pal. No coins, no tokens.<k>
+你的金幣不夠，朋友。沒有金幣就沒有代幣。<k>
+
+There you go. Good luck in there!<k>
+給你。祝你好運！<k>
+
+<boss>BLECH! That noise!<wait 250> That's... a FROG!<wait 250> How did you know?!<p>Make it stop! Make it stop this instant!<p>Urrgh...<wait 250> Long ago I swallowed a frog by mistake,<wait 250> and it croaked all the way down. I HATE them!<p>Steady, Hooky...<wait 250> One little croak and my head spins!<k>
+<boss>呸！那是什麼聲音！<wait 250>那是……青蛙！<wait 250>你怎麼知道的？！<p>快停下！馬上給我停下！<p>嗚呃……<wait 250>很久以前我不小心吞下了一隻青蛙，<wait 250>它一路叫著滑下去。我最討厭青蛙了！<p>穩住，Hooktail……<wait 250>只要一聲蛙叫，我就頭暈目眩！<k>
+
+<boss>BLURGH!<wait 250> Why does every single croak make me feel so faint?<k>
+<boss>嘔！<wait 250>為什麼每一聲蛙叫都讓我這麼頭暈？<k>
+
+<!STG1_07><plate>Hooktail is terrorizing Petal Meadows! If she spots you, croak like a frog!<p>It might even work!<k>
+<!STG1_07><plate>Hooktail 正在朵拉朵拉平原肆虐！如果被她發現，就學青蛙叫！<p>說不定真的有用！<k>
+
+The game's own
+遊戲原有
+
+Strong foe
+強敵
+
+Big battle
+大型戰鬥
+
+Doopliss as Mario
+變成瑪利歐的 Doopliss
+
+The pirate ship
+海盜船
+
+The Shadow Sirens, again
+再戰 Shadow Sirens
+
+The Shadow Queen
+Shadow Queen
+
+The Shadow Queen's last stand
+Shadow Queen 的最後抵抗
+
+Rogueport and its underground
+惡棍鎮及其地下
+
+Petal Meadows and Hooktail Castle
+朵拉朵拉平原與轟巴巴城堡
+
+Boggly Woods and the Great Tree
+神秘森林與大樹
+
+Glitzville
+烏龍街
+
+Twilight Town and Creepy Steeple
+陰暗村與驚魂寺院
+
+Keelhaul Key and Pirate's Grotto
+熱帶小島與海盜洞窟
+
+The Excess Express, Riverside and Poshley Heights
+豪華高速列車、河畔與比亮麗山莊
+
+Fahr Outpost, the moon and the X-Naut Fortress
+邊境之村、月亮與X軍團的根據地
+
+The Palace of Shadow
+暗影宮殿
+
+The Pit of 100 Trials
+100層地下城
+
+Battle music: Rogueport and its underground
+戰鬥音樂：惡棍鎮及其地下
+
+Battle music: Petal Meadows and Hooktail Castle
+戰鬥音樂：朵拉朵拉平原與轟巴巴城堡
+
+Battle music: Boggly Woods and the Great Tree
+戰鬥音樂：神秘森林與大樹
+
+Battle music: Glitzville
+戰鬥音樂：烏龍街
+
+Battle music: Twilight Town and Creepy Steeple
+戰鬥音樂：陰暗村與驚魂寺院
+
+Battle music: Keelhaul Key and Pirate's Grotto
+戰鬥音樂：熱帶小島與海盜洞窟
+
+Battle music: The Excess Express, Riverside and Poshley Heights
+戰鬥音樂：豪華高速列車、河畔與比亮麗山莊
+
+Battle music: Fahr Outpost, the moon and the X-Naut Fortress
+戰鬥音樂：邊境之村、月亮與X軍團的根據地
+
+Battle music: The Palace of Shadow
+戰鬥音樂：暗影宮殿
+
+Battle music: The Pit of 100 Trials
+戰鬥音樂：100層地下城
+
+Tattle every enemy, find every badge and have every recipe cooked.
+對所有敵人使用 Tattle，找到所有徽章，並做出所有料理。
+
+Bump in the Road
+路上的包
+
+Beat Whacka at the bottom of the Pit of 100 Trials.
+在100層地下城的底層擊敗 Whacka。
+
+Talon Tamer
+馴服利爪
+
+Beat the returning champion in the Glitz Pit.
+在鬥技場擊敗歸來的冠軍。
+
+Lights Out
+熄燈
+
+Beat Nighttail in the Palace of Shadow.
+在暗影宮殿擊敗 Nighttail。
+
+Ghost Scholar
+幽靈學者
+
+Answer every question of the Boo quiz in Creepy Steeple.
+答對驚魂寺院 Boo 問答的所有問題。
+
+Extra! Extra!
+號外！號外！
+
+Deliver every newsletter for the Rogueport paper.
+為惡棍鎮報社送完所有報紙。
+
+Hottest Dog
+Hottest Dog
+
+So spicy it burns! Restores 15 HP and 5 FP. Attack +2 for 3 turns.
+辣到冒火！恢復15 HP和5 FP。攻擊力+2，持續3回合。
+
+Gold Mario
+金色瑪利歐
+
+Gold Luigi
+金色路易吉
+
+open
+開放
+
+closed
+關閉
+
+Well, look who's here! You've been to the bottom of this Pit and back!<p>For somebody like that, my work is free. Shall I send you straight down to floor 50?<o>
+哎呀，看看是誰來了！Pit 的最底層你都去過了！<p>我分文不收。要我直接送你去第50層嗎？<o>
+
+Floor 50, coming right up! Hold on tight!<k>
+第50層，馬上就到！抓穩了！<k>
+
+No rush at all. I'll be right here if you change your mind.<k>
+不著急。改變主意的話，我就在這裡。<k>
+
+That's a Mover. For coins, he sends people around the Pit of 100 Trials.<p>You cleared it, so he'll take us to floor 50 for free. Nice perk, Mario!<k>
+那是傳送者。付金幣，他就送人去100層地下城的各層。<p>你已經通關，去第50層免費。真划算，瑪利歐！<k>

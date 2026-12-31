@@ -197,7 +197,11 @@ const nn::font::Font* Manager::getFont(u32 index) {
         case 23:
         case 28:
         case 35:
+#if ENCORE
+            return pce_LendLetters(2, &pairFont(3));
+#else
             return &pairFont(3);
+#endif
         case 3:
         case 19:
         case 24:
@@ -209,13 +213,21 @@ const nn::font::Font* Manager::getFont(u32 index) {
         case 25:
         case 30:
         case 37:
+#if ENCORE
+            return pce_LendLetters(4, &pairFont(5));
+#else
             return &pairFont(5);
+#endif
         case 5:
         case 21:
         case 26:
         case 31:
         case 38:
+#if ENCORE
+            return pce_LendLetters(5, &pairFont(6));
+#else
             return &pairFont(6);
+#endif
         case 6:
         case 22:
         case 27:

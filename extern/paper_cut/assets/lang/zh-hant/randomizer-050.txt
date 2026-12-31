@@ -1,0 +1,237 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The randomizer's 0.5.0 additions: logic levels and tricks, presets and permalinks, the tracker, more pools, music and sound, the chapter gates (Deutsch)
+
+Logic
+邏輯
+
+Glitchless
+無漏洞
+
+No logic
+無邏輯
+
+Glitchless: every item is placed where the game can be played to it without tricks. Tricks: the tricks chosen below count too, so an item may wait behind one. No logic: items go anywhere, and a seed may not be finishable.
+無漏洞：每件道具都放在不用技巧就能通過正常遊玩拿到的地方。技巧：下方選擇的技巧也會計入，因此道具可能需要用某個技巧才能拿到。無邏輯：道具可在任何地方，種子可能無法通關。
+
+Yoshi Skip
+跳過耀西
+
+Early Ultra Hammer
+提前 Ultra Hammer
+
+Palace Skip
+跳過宮殿
+
+Yoshi Skip: the west sewers' gap to Twilight Town's and Fahr Outpost's pipes without Yoshi. Early Ultra Hammer: Rogueport's roof chest with the Super Boots' spin jump. Palace Skip: from the palace's first rooms to the Shadow Queen. Paper Cut's open world only; the TTYD AP mod's logic has its own.
+跳過耀西：不用耀西，越過西側下水道的缺口，到達通往陰暗村和邊境之村的水管。提前 Ultra Hammer：用 Super Boots 的 Spin Jump 拿到惡棍鎮屋頂的寶箱。跳過宮殿：從宮殿最初的房間直達 Shadow Queen。僅限 Paper Cut 的開放世界；TTYD AP 模組的邏輯另有規定。
+
+Preset
+預設集
+
+Use preset
+使用預設集
+
+Delete preset
+刪除預設集
+
+Save as a preset
+儲存為預設集
+
+A preset is everything that makes the game but the seed: applying one keeps the seed.
+預設集是除種子外決定遊戲內容的一切：套用預設集會保留種子。
+
+Permalink
+永久連結
+
+Copy the permalink
+複製永久連結
+
+Paste a permalink
+貼上永久連結
+
+Use it
+使用
+
+The seed and settings are the permalink's.
+種子和設定來自永久連結。
+
+One text for the seed and every choice that makes the game: share it, and the same game comes out on any computer or phone of the same version.
+一段文字包含種子和決定遊戲的每項選擇：分享它，在同一版本的任何電腦或手機上都會生成相同的遊戲。
+
+Not a permalink (they start with PC and a number, like PC1-).
+不是永久連結（應以 PC 加數字開頭，如 PC1-）。
+
+This permalink is from a newer Paper Cut: update to play it.
+此永久連結來自更新版本的 Paper Cut：請更新後再玩。
+
+An older seed: its places are as in 0.7.0 and before. A new seed uses the newest logic.
+較舊的種子：其放置與 0.7.0 及更早版本相同。新種子使用最新的邏輯。
+
+Not a permalink: its settings can't be read.
+不是永久連結：無法讀取其設定。
+
+Not a permalink: its seed is too long.
+不是永久連結：種子過長。
+
+The session's settings can't be changed here.
+此處無法更改本次會話的設定。
+
+Casual
+休閒
+
+The game's own story: badges, items, Star Pieces and Shine Sprites move.
+遊戲原本的劇情：徽章、道具、Star Pieces 和 Shine Sprites 位置打亂。
+
+Open world
+開放世界
+
+Paper Cut's open world, every chapter in any order, all seven stars, glitchless.
+Paper Cut 的開放世界，各章節任意順序，集齊全部七顆星，無漏洞。
+
+Short open world
+短開放世界
+
+Paper Cut's open world with a goal of three Crystal Stars.
+Paper Cut 的開放世界，目標為三顆 Crystal Stars。
+
+Speedrunner
+速通玩家
+
+The open world with every trick counted on and shops shuffled.
+開放世界，計入所有技巧，並打亂商店。
+
+Chaos
+混沌
+
+The open world with no logic, its pipes shuffled, shops and troubles too, mystery items, the music and sounds shuffled.
+無邏輯的開放世界，水管打亂，商店和委託也打亂，神秘道具，音樂和音效打亂。
+
+Tracker
+追蹤器
+
+No seed is being played: start a new file with the randomizer on.
+沒有正在遊玩的種子：請在隨機器開啟時新建存檔。
+
+Found %d of %d places; %d more reachable now.
+已找到%d / %d個地點；現在還能到達%d個。
+
+Found %d of %d places.
+已找到%d / %d個地點。
+
+Search
+搜尋
+
+Reachable now only
+僅顯示現在可到達
+
+Green: reachable now with what Mario holds. Red: not yet. Grey: found. Place names are the TTYD apworld's.
+綠色：以瑪利歐現有的東西現在可到達。紅色：尚不可到達。灰色：已找到。地點名稱來自 TTYD apworld。
+
+Trouble rewards
+委託獎勵
+
+Shop stock
+商店商品
+
+Mystery items
+神秘道具
+
+Trouble rewards: the troubles that hand over an item take part (the ones that pay coins don't). Shop stock: the shops' items swap shelves among all the shops, each at its new item's own price (badges stay out: a shop would sell one again and again). Mystery items: an item lying in a place shows as a Mystery until it is picked up.
+委託獎勵：給予道具的委託參與隨機（給金幣的不參與）。商店商品：商店的商品在所有商店之間互換貨架，各按新商品自身的價格出售（徽章除外：否則商店會反覆出售同一個徽章）。神秘道具：放置在某處的道具在拾取前顯示為神秘道具。
+
+Music shuffle
+音樂打亂
+
+Sound shuffle
+音效打亂
+
+Music: the areas' themes swap among themselves, and the battle and boss themes among theirs (fanfares and scenes' music stay). Sounds: each sound effect plays another of its own family (enemies', Mario's...). From the seed, while the randomizer is on; only what is heard changes, at once.
+音樂：各區域的主題曲互相交換，戰鬥和頭目主題曲在各自之間交換（號角曲和過場音樂不變）。音效：每個音效改為播放同類中的另一個（敵人的、瑪利歐的……）。由種子決定，隨機器開啟時有效；只改變聽到的內容，立即生效。
+
+Sound editor
+音效編輯器
+
+Replace a piece of music, or a sound effect, with another of the game's: pick one in the list, press "Replace this", pick its replacement, press "With this", then "Add". It applies at once and every start, over the shuffle; it changes only what is heard.
+將一段音樂或一個音效替換為遊戲中的另一個：在列表中選一個，按「替換此項」，選擇替換內容，按「替換為此項」，然後按「新增」。立即生效，每次啟動都有效，優先於打亂；只改變聽到的內容。
+
+Replace this
+替換此項
+
+With this
+替換為此項
+
+Add
+新增
+
+Shuffle the chapter gates
+打亂章節入口
+
+The sewers' four chapter pipes (to Petal Meadows, Boggly Woods, Twilight Town and Fahr Outpost) lead to one another's chapters, both ways, by the seed; each pipe still needs what its own room needs, and the logic places the items by where the pipes lead. The spoiler log says which goes where.
+下水道的四根章節水管（通往朵拉朵拉平原、神秘森林、陰暗村和邊境之村）按種子通往彼此的章節，雙向相連；每根水管仍需要其原房間所需的條件，邏輯會按水管的去向放置道具。劇透日誌會說明哪根通往哪裡。
+
+Glitchless: every item where the game can be played to it. Tricks: the chosen tricks count too. No logic: items anywhere; a seed may not be finishable.
+無漏洞：每件道具都在能正常遊玩拿到的地方。技巧：所選技巧也計入。無邏輯：道具可在任何地方；種子可能無法通關。
+
+Counted on by the logic when on (Paper Cut's open world).
+開啟時計入邏輯（Paper Cut 的開放世界）。
+
+Left and right choose a preset; {A} uses it (the seed stays).
+左右選擇預設集；{A}使用（種子不變）。
+
+The seed and every choice in one text. {A}: type one in.
+種子和每項選擇合為一段文字。{A}：輸入一段。
+
+The troubles that hand over an item take part.
+給予道具的委託參與隨機。
+
+The shops' items swap shelves, each at its own price.
+商店的商品互換貨架，各按自身價格出售。
+
+An item lying in a place shows as a Mystery until picked up.
+放置在某處的道具在拾取前顯示為神秘道具。
+
+The areas' themes swap among themselves, the battle themes among theirs.
+各區域的主題曲互相交換，戰鬥主題曲在各自之間交換。
+
+Each sound effect plays another of its own family.
+每個音效改為播放同類中的另一個。
+
+The sewers' four chapter pipes lead to one another's chapters, both ways, by the seed.
+下水道的四根章節水管按種子通往彼此的章節，雙向相連。
+
+No seed is being played.
+沒有正在遊玩的種子。
+
+Found
+已找到
+
+Reachable now
+現在可到達
+
+Can reach
+可到達
+
+Every place
+所有地點
+
+Not found yet
+尚未找到
+
+The randomizer's places: found, reachable now, or not yet.
+隨機器的地點：已找到、現在可到達，或尚不可到達。
+
+{L}{R}: turn the page. {A}: every place, the ones reachable now, the ones not found yet.
+{L}{R}：翻頁。{A}：所有地點、現在可到達的、尚未找到的。
+
+No enabled code mod looks like the TTYD AP mod.
+已啟用的程式碼模組中沒有類似 TTYD AP 模組的。
+
+PM64 partners
+PM64夥伴
+
+Eight filler items' places each hold a Paper Mario 64 partner, who joins once it is found.
+八個填充道具的位置各藏著一名紙片瑪利歐64的夥伴，找到後加入隊伍。
+
+PM64 partners: eight places whose item is filler each hold one of the Paper Mario 64 partners, who joins once that place is found (the place still gives its item). Not in Paper Cut's open world.
+PM64夥伴：八個放有填充道具的位置各藏著一名紙片瑪利歐64的夥伴，找到該位置後加入隊伍（該位置仍會給出原來的道具）。不適用於 Paper Cut 的開放世界。
+

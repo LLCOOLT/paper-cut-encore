@@ -1,0 +1,92 @@
+# rando-seeds: Importance colours, Seeds you've played, the Shine Sprite hunt (port/src/common/rando_finds_pc.c); see tools/port/gen_lang.py
+
+Importance colours
+重要度顏色
+
+A randomizer find's notice says, in words and its colour, what it means for the seed: needed to win, useful, or filler, as Archipelago colours them.
+隨機器找到物品的提示會用文字和顏色說明它對種子的意義：通關必需、有用或填充物，顏色與 Archipelago 一致。
+
+A randomizer find's notice says, in words and colour, whether the seed needs it to win, it helps, or it's filler.
+隨機器找到物品的提示會用文字和顏色說明種子是否需要它來通關、它是否有幫助，還是只是填充物。
+
+A randomizer find's notice says whether the seed needs it to win: Settings, Adventure, Randomizer.
+隨機器找到物品的提示會說明種子是否需要它來通關：設定，冒險，隨機器。
+
+Filler
+填充物
+
+Useful
+有用
+
+Needed to win
+通關必需
+
+Trap
+陷阱
+
+Seeds you've played
+玩過的種子
+
+Every save file played on a seed: the day, its settings, how far it got and its time.
+每個用某個種子玩過的存檔：日期、設定、進度和用時。
+
+The Randomizer page keeps your seeds: the date, the settings, how far you got and your time; play one again or share its code.
+隨機器頁面會保留你的種子：日期、設定、進度和用時；可以再玩一次，或分享它的代碼。
+
+The seeds you've played, to play again or share: Settings, Adventure, Randomizer.
+你玩過的種子，可再玩或分享：設定，冒險，隨機器。
+
+None yet: a save file played on a seed is kept here, with how far it got and its time.
+暫無：用某個種子玩過的存檔會儲存在這裡，附帶進度和用時。
+
+%s; played %s
+%s；遊玩：%s
+
+Copied: %s
+已複製：%s
+
+Show more
+顯示更多
+
+%d chapters done, %d Crystal Stars
+已完成 %d 章，%d Crystal Stars
+
+Its settings are in place: start a new file to play it again.
+它的設定已就位：開始新存檔即可再玩一次。
+
+Its settings are in place: it plays from the next start.
+它的設定已就位：從下次開始遊戲時生效。
+
+A save file played on a seed is kept here.
+用某個種子玩過的存檔會儲存在這裡。
+
+Press {A} twice to put this seed's settings in place and play it again; the Permalink row then shows its code to share.
+按兩次 {A} 可套用此種子的設定並再玩一次；永久連結一行隨後會顯示可分享的代碼。
+
+Shine Sprite hunt
+Shine Sprites 收集
+
+%d Shine Sprites
+%d Shine Sprites
+
+A goal of Shine Sprites instead of Crystal Stars: this many, found anywhere, open the Thousand-Year Door. The logic places them so that many can be reached first; spent ones still count.
+以 Shine Sprites 代替 Crystal Stars 作為目標：在任何地方找到這麼多，就能開啟 Thousand-Year Door。邏輯會這樣放置它們，使這個數量能先拿到；已花掉的仍然計數。
+
+A goal of Shine Sprites instead of Crystal Stars: this many, found anywhere, open the Thousand-Year Door. The logic places them so that many can be reached first.
+以 Shine Sprites 代替 Crystal Stars 作為目標：在任何地方找到這麼多，就能開啟 Thousand-Year Door。邏輯會這樣放置它們，使這個數量能先拿到。
+
+This file's goal: %d Shine Sprites (%d found)
+本存檔的目標：%d Shine Sprites（已找到 %d 個）
+
+The Shine Sprite hunt is done: %d Shine Sprites! The Thousand-Year Door opens.
+Shine Sprites 收集完成：%d Shine Sprites！Thousand-Year Door 開啟了。
+
+Paper Cut's open world with a goal of 20 Shine Sprites instead of Crystal Stars.
+Paper Cut 的開放世界，目標為 20 Shine Sprites，而不是 Crystal Stars。
+
+A goal for the open world: a number of Shine Sprites opens the Thousand-Year Door, not Crystal Stars.
+開放世界的目標：一定數量的 Shine Sprites 就能開啟 Thousand-Year Door，不需要 Crystal Stars。
+
+The open world can ask for Shine Sprites instead of Crystal Stars: Settings, Adventure, Randomizer.
+開放世界可以要求 Shine Sprites 代替 Crystal Stars：設定，冒險，隨機器。
+

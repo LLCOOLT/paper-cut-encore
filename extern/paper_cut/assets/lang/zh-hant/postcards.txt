@@ -1,0 +1,16 @@
+# postcards: Postcards from the journey (port/include/port/scrapbook.h); see tools/port/gen_lang.py
+
+Postcards
+明信片
+
+At each chapter's end a postcard of it comes by Mailbox SP, from a picture you took in that chapter or a still of its end; they go in the Journal's Scrapbook.
+每章結束時，會用你在該章拍的照片（沒有就用章末的畫面）做成明信片，經 Mailbox SP 寄來；放進旅行記錄的剪貼本。
+
+A postcard came by Mailbox SP: it's in the Journal's Scrapbook.
+Mailbox SP 寄來了一張明信片：在旅行記錄的剪貼本裡。
+
+Greetings from %s!
+來自%s的問候！
+
+Each chapter's end sends a postcard of it, from a picture you took there: the Journal's Scrapbook.
+每章結束時會用你在那裡拍的照片寄來明信片：旅行記錄的剪貼本。

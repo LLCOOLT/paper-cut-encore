@@ -1,4 +1,5 @@
 # DRAFT, review: pending. Machine-assisted Polish for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, pl/GLOSSARY.md).
+
 # replay: see tools/port/gen_lang.py
 
 Replays
@@ -9,6 +10,9 @@ Nagraj sterowanie z przejścia do małego pliku i odtwórz je dokładnie: od bie
 
 Record a run's input to a small file, and play it back exactly.
 Nagraj sterowanie z przejścia do małego pliku i odtwórz je dokładnie.
+
+The recording ends with the chapter. The replay is saved.
+Nagranie kończy się wraz z rozdziałem. Powtórka została zapisana.
 
 The replay couldn't be saved.
 Nie udało się zapisać powtórki.

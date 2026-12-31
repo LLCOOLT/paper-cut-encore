@@ -1,0 +1,25 @@
+# Battle review fixes (Retry's ask, the quiet retry, the Battle log, the Badges window): an English line, then its translation, then a blank line.
+
+Choose Retry again to start this\nbattle over from its first turn.
+再選一次重試，這場戰鬥\n就會從第一回合重來。
+
+Trying again.
+重新挑戰。
+
+This stage again from its start.
+從頭再玩一次這一關。
+
+Online, the game goes on under it.
+連線時，遊戲會在下面繼續。
+
+{A} Wear or take off. A change uses Mario's turn.
+{A} 裝上或卸下。更換會用掉瑪利歐的回合。
+
+What each badge does
+每個徽章的效果
+
+{B} Done
+{B} 完成
+
+{START} Close
+{START} 關閉

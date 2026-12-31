@@ -1,0 +1,110 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# online: see tools/port/gen_lang.py
+
+Choose your disc in Play first: online play uses it.
+請先在「遊戲」中選擇你的光碟：連線遊戲會用到它。
+
+This is %s: online play runs in its own build.
+這是 %s：連線遊戲在它自己的版本中執行。
+
+Open its build
+開啟它的版本
+
+Online
+連線
+
+The other player
+對方
+
+Play online
+連線遊戲
+
+Your name
+你的名字
+
+Host
+建立房間
+
+Address
+位址
+
+Join
+加入
+
+Connecting...
+正在連線……
+
+The other player has different mods on (both need the same).
+對方開啟的模組與你不同（雙方需要一致）。
+
+Host by address
+透過位址建立房間
+
+Room code or address
+房間代碼或位址
+
+Copy
+複製
+
+There's no relay in this build: connect by address.
+此版本沒有中繼伺服器：請透過位址連線。
+
+That room code isn't from this version of Paper Cut: check it.
+該房間代碼不屬於此版本的 Paper Cut：請檢查。
+
+The relay wasn't found (no internet?).
+找不到中繼伺服器（沒有網路？）。
+
+The relay couldn't be reached (no internet?).
+無法連線到中繼伺服器（沒有網路？）。
+
+The relay couldn't be reached.
+無法連線到中繼伺服器。
+
+A secure connection couldn't be set up.
+無法建立安全連線。
+
+The relay's certificate wasn't recognised: is the computer's clock right?
+無法識別中繼伺服器的證書：電腦的時鐘是否正確？
+
+A secure connection to the relay failed.
+與中繼伺服器的安全連線失敗。
+
+The relay didn't answer.
+中繼伺服器沒有響應。
+
+The relay is full for today: it opens again at midnight UTC. Connecting by address still works.
+中繼伺服器今天已滿：將在 UTC 午夜重新開放。仍可透過位址連線。
+
+That room already has its second player: play as player 3 or 4, or watch.
+該房間已有第二名玩家：可以作為玩家3或4加入，或者觀戰。
+
+That room code is taken.
+該房間代碼已被佔用。
+
+The relay refused the connection.
+中繼伺服器拒絕了連線。
+
+That isn't Paper Cut's relay.
+那不是 Paper Cut 的中繼伺服器。
+
+The relay sent something that isn't Paper Cut's.
+中繼伺服器發來了不屬於 Paper Cut 的資料。
+
+The relay closed the room.
+中繼伺服器關閉了房間。
+
+The connection to the relay was lost.
+與中繼伺服器的連線已斷開。
+
+The relay's address isn't right.
+中繼伺服器的位址不正確。
+
+That code isn't right: check its second half.
+代碼不正確：請檢查後半部分。
+
+As many are watching that room as can: try again later.
+觀戰該房間的人數已滿：請稍後再試。
+
+That room has as many players as it can: watch it instead.
+該房間玩家已滿：可以改為觀戰。

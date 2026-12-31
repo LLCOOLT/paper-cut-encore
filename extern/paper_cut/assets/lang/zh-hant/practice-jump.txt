@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Practice: Jump to chapter (port/settings/features/practice.cpp, port/src/aurora/practice_jump_aurora.c)
+
+Jump to chapter
+跳到章節
+
+The story, partners, level, gear, badges, Star Powers and key items a file has at that point, and Mario in its first room. The game asks first; nothing is saved until you save. Changes count as practice: no achievements until a file is loaded.
+存檔在該時間點的劇情、同伴、等級、持有物品、徽章、Star Power 和重要道具，瑪利歐位於該處的第一個房間。遊戲會先確認；在你存檔前不會儲存任何內容。更改視為練習：讀取存檔前不計成就。
+
+End of the Prologue (Rogueport)
+序幕結束（惡棍鎮）
+
+Start of Chapter %d
+第%d章開始
+
+Just before the Shadow Queen
+Shadow Queen 之戰前
+
+Postgame (after the credits)
+通關後（工作人員名單之後）
+
+Jump there
+跳到該處
+
+Not while a mode or a chapter replay is running.
+模式或章節重玩進行中時不可用。
+
+Not during %s: leave it first (Start menu, Settings).
+%s期間不可用：請先退出（開始選單，設定）。
+
+Not on an open-world randomizer file.
+開放世界隨機器存檔中不可用。
+
+Jump to %s? Story, party and items change. Not saved until you save.<o>
+跳到%s？劇情、同伴和道具都會改變。存檔前不會儲存。<o>

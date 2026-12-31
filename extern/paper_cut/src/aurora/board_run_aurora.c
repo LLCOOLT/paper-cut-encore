@@ -39,8 +39,20 @@ static unsigned sFrames;
 static char sRogueKey[24];   /* the rogue run's board, named as it started (its day's code) */
 static int sRogueSeen;       /* portRogueResult's count when it started */
 static int sPit1000Seen;     /* portPit1000Result's count when it started */
+static int sChapterAsked;    /* the run asked for its chapter's start */
+static const char* sWhy;     /* why its start was refused (portBoardRunWhy) */
 
 static void end(int state);
+
+/* a start asked for each free frame until it's taken: why it isn't yet is shown meanwhile (it may be for good on this
+   file, or gone as he steps outside), and logged as it changes */
+static void refused(const char* why) {
+    if (why != NULL && why != sWhy) {
+        printf("[boards] %s can't start yet: %s\n", kKeys[sBoard], why);
+        fflush(stdout);
+    }
+    sWhy = why;
+}
 
 /* the Pit of 1000's run (docs/PIT_OF_1000.md), started on the first frame Mario is free in the field (the same frame
    in the playback); done when it ends however it ends (its score: the deepest floor, then the frames) */
@@ -51,12 +63,14 @@ static void pit1000Frame(void) {
     if (sState == PORT_BOARD_RUN_ARMED) {
         if (portPit1000Active()) {
             sState = PORT_BOARD_RUN_RUNNING;
+            sWhy = NULL;
             sPit1000Seen = count;
             printf("[boards] pit1000 run started\n");
             fflush(stdout);
         } else if (portRunMarioFree()) {
             const char* why = NULL;
-            (void)portPit1000StartBoard(&why); /* (asked each free frame until it's taken) */
+            (void)portPit1000StartBoard(&why);
+            refused(why);
         }
     } else if (!portPit1000Active()) {
         if (count != sPit1000Seen && floor >= 1) {
@@ -75,15 +89,16 @@ static void pit1000Frame(void) {
 static void chapterFrame(void) {
     const int chapter = portBoardChapter(sBoard);
     if (sState == PORT_BOARD_RUN_ARMED) {
-        if (portChapterActive() == chapter) {
+        if (sChapterAsked && portChapterActive() == chapter) {
             sState = PORT_BOARD_RUN_RUNNING;
             printf("[boards] chapter %d run started\n", chapter);
             fflush(stdout);
         } else if (portRunMarioFree()) {
             const char* why = NULL;
             portChapterSetKit(PORT_CHAPTER_KIT_STAGE);
-            if (!portChapterStart(chapter, &why)) {
-                printf("[boards] chapter %d can't start: %s\n", chapter, why != NULL ? why : "?");
+            sChapterAsked = portChapterStart(chapter, &sWhy);
+            if (!sChapterAsked) {
+                printf("[boards] chapter %d can't start: %s\n", chapter, sWhy != NULL ? sWhy : "?");
                 fflush(stdout);
                 end(PORT_BOARD_RUN_FAILED);
             }
@@ -125,6 +140,8 @@ void portBoardRunArm(int board) {
     sBoard = board;
     sState = PORT_BOARD_RUN_ARMED;
     sFrames = 0;
+    sChapterAsked = 0;
+    sWhy = NULL;
     sRogueKey[0] = '\0';
     if (board == PORT_BOARD_RUSH_MID || board == PORT_BOARD_RUSH_LATE) {
         /* started on the first frame in the field (the modes' own frame) */
@@ -175,13 +192,15 @@ void portBoardRunFrame(void) {
         if (sState == PORT_BOARD_RUN_ARMED) {
             if (portRogueActive()) {
                 sState = PORT_BOARD_RUN_RUNNING;
+                sWhy = NULL;
                 sRogueSeen = count;
                 rogueKey(portDateDay(), sRogueKey, sizeof(sRogueKey));
                 printf("[boards] rogue run started: %s\n", sRogueKey);
                 fflush(stdout);
             } else if (portRunMarioFree()) {
                 const char* why = NULL;
-                (void)portRogueStartDaily(&why); /* (asked each free frame until it's taken) */
+                (void)portRogueStartDaily(&why);
+                refused(why);
             }
         } else if (!portRogueActive()) {
             if (count != sRogueSeen && (result == ROGUE_WON || result == ROGUE_LOST) && floor >= 1 && floor <= 30) {
@@ -247,4 +266,8 @@ int portBoardRunBoard(void) {
 
 unsigned portBoardRunFrames(void) {
     return sFrames;
+}
+
+const char* portBoardRunWhy(void) {
+    return sWhy;
 }

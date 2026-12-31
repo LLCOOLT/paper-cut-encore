@@ -1,0 +1,68 @@
+# The Journal's eight books of 0.6.0 (port/src/aurora/journal_notes_aurora.c, progress_hub_aurora.c): an English line, then its translation, then a blank line.
+
+This game
+本作
+
+Where next?
+接下來去哪？
+
+Your notes...
+你的留言...
+
+Your quests and map pins.
+你的任務和地圖示記。
+
+Where the story goes next.
+故事接下來的去處。
+
+What the randomizer placed, and what you have found.
+隨機器放置的東西，以及你已找到的。
+
+Notes other players left on the ground, and yours for them.
+其他玩家留在地上的留言，以及你給他們的留言。
+
+Play the music heard on this file.
+播放這個存檔裡聽過的音樂。
+
+Not available now.
+現在不可用。
+
+Quests are off. Turn them on in Settings.
+任務已關閉。請在設定中開啟。
+
+Only in a randomizer game.
+僅限隨機模式遊戲。
+
+Paper notes are off.
+紙片留言已關閉。
+
+Not in an online room.
+線上房間中不可用。
+
+The Jukebox is off. Turn it on in Settings.
+點唱機已關閉。請在設定中開啟。
+
+Left and right, or {A}: on and off.
+左右或{A}：開和關。
+
+{A}: ask. {B}: back.
+{A}：詢問。{B}：返回。
+
+{A}: open. {B}: back.
+{A}：開啟。{B}：返回。
+
+Quests, hints, paper notes, the message log and the Jukebox.
+任務、提示、紙片留言、訊息記錄和點唱機。
+
+Show the recap
+檢視回顧
+
+The story so far, told again. It opens once the menu is closed.
+把到目前為止的故事再講一遍。關閉選單後開始。
+
+Left and right, or {A}: change it.
+左右或{A}：更改。
+
+Plaques, pictures, numbers, this week's challenges and the story so far, all in one book.
+銘牌、圖片、資料、本週挑戰和到目前為止的故事，全在一本書裡。
+

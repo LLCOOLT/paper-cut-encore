@@ -342,12 +342,12 @@ static const LookEntry kLook[] = {
     {"M_U_2", AT_FB, LK_PLAIN, W1, W1_PICK_UP},
     {"M_O_1", AT_F, LK_PLAIN, W2, W2_SHOVE_SIDE},
     {"M_O_2", AT_F, LK_PLAIN, W1, W1_SHOVE_FRONT},
-    /* riding: Yoshi, Flurrie */
+    /* riding Yoshi; by Flurrie as she blows (standing, his hands together, as TTYD's) */
     {"M_Y_1", AT_F, LK_YOSHI, W2, W2_ON_YOSHI},
     {"M_Y_2", AT_F, LK_YOSHI, W2, W2_ON_YOSHI},
     {"M_Y_3", AT_F, LK_YOSHI, W2, W2_ON_YOSHI},
-    {"M_A_2A", AT_F, LK_PLAIN, W2, W2_CLINGS},
-    {"M_A_2B", AT_F, LK_PLAIN, W2, W2_CLINGS},
+    {"M_A_2A", AT_F, LK_PLAIN, M1, M1_HANDS_FOLDED},
+    {"M_A_2B", AT_F, LK_PLAIN, M1, M1_HANDS_FOLDED},
     {"M_A_2C", AT_F, LK_PLAIN, W2, W2_CLINGS},
     /* the crowd, special moves, the victory */
     {"M_N_8", AT_B, LK_PLAIN, B1, B1_WIN_LEAP},
@@ -764,11 +764,11 @@ static int knockedLook(const LookEntry* e, int t, int* sprite, Pm64LookMove* mv)
  * PM64 has no spring; its Mario coils on bent knees and is squashed down on an eased curve as each charge level
  * is reached (TTYD's PM_J_<n>A coiling to level n, PM_J_<n>B held there, a tremble at the top level), shoots up
  * stretched (PM_J_1C: his Jump, easing back to his shape; in battle, turned round by the move, PM64's curled up),
- * falls (PM_J_1D), is squashed against a ceiling and recovers (PM_J_1F / 1G), and wobbles to a stop on landing
- * (PM_J_1H: a sway easing out). Grabbing a spring hook in the field (M_J_5A with no paper, the motion still the
- * spring's): PM64's hang, swinging his legs. */
+ * falls (PM_J_1D), is squashed against a ceiling and recovers (PM_J_1F / 1G), and floats down from it (PM_J_1H,
+ * TTYD's long slow way down on the swaying spring: his floating, arms and legs moving). Grabbing a spring hook in
+ * the field (M_J_5A with no paper, the motion still the spring's): PM64's hang, swinging his legs. */
 /* the paper effects over Mario's pose, not a fold of his own (the "p_" files the look draws as his pose's look):
- * battle's p_b_st, and p_bibi, the shimmer of Vivian's Veil as he sinks into her shadow (party_vivian.c) */
+ * battle's p_b_st, and p_bibi, Vivian's Veil as he sinks into her shadow (party_vivian.c) */
 int portPm64MarioPaperOver(const char* paperFile) {
     return paperFile != NULL && (strcmp(paperFile, "p_b_st") == 0 || strcmp(paperFile, "p_bibi") == 0);
 }
@@ -800,7 +800,7 @@ static const float kCoil[4] = {0.96f, 0.9f, 0.83f, 0.76f}; /* (his height at eac
 int portPm64MarioPaperLook(const char* paperFile, const char* paperAnim, const char* poseAnim, int battle,
                            int frames, int* sprite, Pm64LookMove* mv) {
     const float t = (float)frames;
-    float sy = 1.0f, roll = 0.0f;
+    float sy = 1.0f;
     int anim, level;
     char c;
     if (mv != NULL) {
@@ -865,17 +865,19 @@ int portPm64MarioPaperLook(const char* paperFile, const char* paperAnim, const c
         anim = M1_TOUCH_DOWN;
         sy = 0.78f + 0.22f * easeOut(t / 12.0f);
         break;
-    case 'H': /* the wobble to a stop */
-        anim = M1_STAND;
-        roll = t < 60.0f ? 9.0f * sinf(t * 0.35f) * (1.0f - easeOut(t / 60.0f)) : 0.0f;
-        sy = t < 12.0f ? 0.9f + 0.1f * easeOut(t / 12.0f) : 1.0f;
+    case 'H': /* down from the ceiling, slowly */
+        if (portPm64PlayerSprite(PM64_PLAYER_MARIOW2) != NULL) {
+            *sprite = PM64_PLAYER_MARIOW2;
+            anim = W2_ADRIFT;
+        } else {
+            anim = M1_DROP;
+        }
         break;
     default:
         return -1;
     }
     if (mv != NULL) {
-        mv->roll = roll;
-        mv->spin = mv->lift = 0.0f;
+        mv->roll = mv->spin = mv->lift = 0.0f;
         mv->from = 0;
         mv->sy = sy;
         mv->sx = 1.0f + 0.6f * (1.0f - sy); /* (wider as he is squashed, narrower stretched) */

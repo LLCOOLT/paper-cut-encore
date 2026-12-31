@@ -1,0 +1,161 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Boss modes 2.0 (Lab boss_modes2: port/src/aurora/modes_aurora.c, port/settings/features/modes.cpp): medals, badge kits, rests, twists, refights as practice, the endless Pit's strikes and fans
+
+Boss modes
+頭目模式
+
+Medals for every boss fight, badge kits, rests and twists in the boss rush, refights as practice, and an endless Glitz Pit with strikes, title matches and fans; once on: Modes > Battles.
+每場頭目戰的獎牌、徽章套裝、頭目連戰中的休息與變化、作為練習的重新挑戰，以及帶有罷賽、頭銜賽和粉絲的無盡鬥技場；開啟後：模式 > 戰鬥。
+
+Flower
+花朵
+
+Showtime
+表演時間
+
+The badges you wear now, as far as the BP goes.
+當前裝備的徽章，在BP允許範圍內。
+
+Power Plus, Power Jump, Power Smash, Charge, Power Rush and Close Call, as far as the BP goes.
+Power Plus、Power Jump、Power Smash、Charge、Power Rush 和 Close Call，在BP允許範圍內。
+
+Defend Plus, Damage Dodge, HP Plus, Feeling Fine, Last Stand and Happy Heart, as far as the BP goes.
+Defend Plus、Damage Dodge、HP Plus、Feeling Fine、Last Stand 和 Happy Heart，在BP允許範圍內。
+
+FP Plus, Flower Saver, Quake Hammer, Multibounce, Happy Flower and Fire Drive, as far as the BP goes.
+FP Plus、Flower Saver、Quake Hammer、Multibounce、Happy Flower 和 Fire Drive，在BP允許範圍內。
+
+Super Appeal, Timing Tutor, Power Bounce, Refund, Pretty Lucky and Simplifier, as far as the BP goes.
+Super Appeal、Timing Tutor、Power Bounce、Refund、Pretty Lucky 和 Simplifier，在BP允許範圍內。
+
+Half
+一半
+
+After each boss, Mario and his partners get back half their HP and FP, all of it, or nothing.
+每個頭目之後，瑪利歐和同伴恢復一半HP和FP、全部恢復或不恢復。
+
+No items
+無道具
+
+Double Pain
+Double Pain
+
+No items: the run starts with none. Double Pain: the badge is worn for free, every hit hurts twice. Both, with no rest, is Grubba's Gauntlet.
+無道具：開始時沒有任何道具。兩倍傷害：免費裝備該徽章，每次受到的傷害加倍。兩者兼有且不休息，即為 Grubba 的試煉。
+
+Each boss has three medals: Par (win within its par rounds), Untouched (Mario and his partner take no damage) and Encore (the crowd at least 3/4 full at the end).
+每個頭目有三枚獎牌：標準（在標準回合數內獲勝）、無傷（瑪利歐和同伴未受傷害）和安可（結束時觀眾至少坐滿3/4）。
+
+Grubba's ladder: the Pit's teams one after another, Rawk Hawk every 5th round and Macho Grubba every 10th. A broken condition is a strike and a rematch; three strikes and you're out. Fans are your score.
+Grubba 的天梯：Pit 的隊伍接連登場，每5輪出現 Rawk Hawk，每10輪出現 Macho Grubba。違反條件記一次罷賽並重賽；三次罷賽即出局。粉絲數就是你的得分。
+
+Superstar
+超級巨星
+
+Major league
+大聯盟
+
+Minor league
+小聯盟
+
+Rookie
+新人
+
+Par
+標準
+
+Untouched
+無傷
+
+Encore
+安可
+
+Endless Glitz Pit: %d rounds, %d fans, %d strikes: a new best!
+無盡鬥技場：%d 輪，%d 名粉絲，%d 次罷賽：新紀錄！
+
+Endless Glitz Pit: %d rounds, %d fans, %d strikes.
+無盡鬥技場：%d 輪，%d 名粉絲，%d 次罷賽。
+
+%s: left. Try again from the Boss refights page.
+%s：已離開。可在「頭目重戰」頁面再次挑戰。
+
+%s: beaten again in %s, %d rounds (par %d). Medals: %s.
+%s：用時 %s 再次擊敗，%d 回合（標準 %d）。獎牌：%s。
+
+Boss rush done in %s: %d of %d medals, %s. A new best!
+頭目連戰完成，用時 %s：獲得 %d / %d 枚獎牌，%s。新紀錄！
+
+Boss rush done in %s: %d of %d medals, %s.
+頭目連戰完成，用時 %s：獲得 %d / %d 枚獎牌，%s。
+
+Boss rush over at %s (%d of %d): %d medals.
+頭目連戰於 %s 結束（%d / %d）：%d 枚獎牌。
+
+%d gold splits.
+%d 個金色分段。
+
+Strikes %d/%d  Fans %d
+罷賽 %d/%d  粉絲 %d
+
+Title match
+頭銜賽
+
+Par %d  Round %d
+標準 %d  第 %d 回合
+
+Par %d
+標準 %d
+
+Badge kit
+徽章套裝
+
+Rest between fights
+戰鬥間休息
+
+Twists
+變化
+
+Medals
+獎牌
+
+Win within this many rounds for the Par medal.
+在此回合數內獲勝可得「標準」獎牌。
+
+%d rounds
+%d 回合
+
+Practice: fought again, then back to this room. Nothing you spend is lost, and losing just brings you back.
+練習：再戰一次，然後回到這個房間。消耗的東西不會失去，失敗也只是回到這裡。
+
+Practice any boss you've beaten in this file's story: then back to the room you were in. Nothing you spend is lost, and losing just brings you back.
+練習本存檔劇情中擊敗過的任意頭目：結束後回到你原來所在的房間。消耗的東西不會失去，失敗也只是回到這裡。
+
+Best: %d rounds, %d fans
+最佳：%d 輪，%d 名粉絲
+
+par %d, medals %d/3
+標準 %d，獎牌 %d/3
+
+Condition kept
+條件已遵守
+
+Condition broken: a strike
+違反條件：記一次罷賽
+
+No condition
+無條件
+
++%d fans
++%d 名粉絲
+
+Rounds won
+獲勝輪數
+
+Fans
+粉絲
+
+Strikes
+罷賽
+
+Title
+頭銜

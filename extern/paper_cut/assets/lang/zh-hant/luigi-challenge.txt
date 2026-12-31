@@ -1,0 +1,28 @@
+# luigi-challenge: Luigi's challenge (port/include/port/luigi_challenge.h); see tools/port/gen_lang.py
+
+Luigi's challenge
+路易吉的挑戰
+
+Mario never levels up. In return, every badge costs 1 BP and he starts with more BP. It doesn't change who you play as.
+瑪利歐永遠不會升級。作為交換，每枚徽章只需 1 BP，開始時的 BP 也更多。你操作的角色不會改變。
+
+Starting BP
+初始 BP
+
+Set once, when the challenge starts on a file: more BP than that is kept. Turned off, BP and costs go back, and badges that no longer fit come off.
+只在存檔開始挑戰時設定一次：若你的 BP 更多則保留。關閉後，BP 和費用恢復原樣，放不下的徽章會被摘下。
+
+Mario has %d BP, and every badge costs 1. No more level-ups.
+瑪利歐有 %d BP，每枚徽章只需 1 BP。不再升級。
+
+It's off: Mario's BP and the badges' costs are back.
+已關閉：瑪利歐的 BP 和徽章費用已恢復。
+
+It's off: Mario's BP and the badges' costs are back. Badges that no longer fit were taken off.
+已關閉：瑪利歐的 BP 和徽章費用已恢復。放不下的徽章已被摘下。
+
+No level-ups, but every badge costs 1 BP and you start with more BP.
+不升級，但每枚徽章只需 1 BP，開始時的 BP 也更多。
+
+No level-ups, but every badge costs 1 BP: Settings, Adventure, Challenges, Rule sets.
+不升級，但每枚徽章只需 1 BP：設定，冒險，挑戰，規則組。

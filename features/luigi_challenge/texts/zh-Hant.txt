@@ -1,0 +1,1 @@
+LUIGI_CHALLENGE_RULE_ABOUT = 瑪利歐永遠不升級。作為交換，每個徽章只需 1 BP，而且他一開始就有更多 BP。

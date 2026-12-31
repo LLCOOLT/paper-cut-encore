@@ -1,0 +1,70 @@
+# album: the Journal Progress book Album tab (badges, items, key items, hints): see tools/port/gen_lang.py
+
+Album
+圖鑑
+
+The Journal's Progress book gets an Album tab: every badge, item and key item, with a hint for the ones still out there.
+旅行記錄的進度冊多出「圖鑑」分頁：所有徽章、道具和重要道具，尚未找到的附有提示。
+
+An Album tab in the Journal's Progress book: every badge, item and key item, with hints.
+旅行記錄進度冊中的「圖鑑」分頁：所有徽章、道具和重要道具，附有提示。
+
+Every badge, item and key item, with hints for the missing ones: the Journal's Progress book, Album.
+所有徽章、道具和重要道具，缺少的附有提示：旅行記錄、進度、圖鑑。
+
+somewhere on the way
+旅途中的某處
+
+Found in %s.
+可在%s找到。
+
+Sold in a shop in %s.
+在%s的商店有售。
+
+In a treasure chest in %s.
+在%s的寶箱裡。
+
+Hidden in a plant in %s.
+藏在%s的草木裡。
+
+Someone in %s gives it away.
+%s有人會送給你。
+
+Nobody leaves this one lying around. Try cooking, a trade or a prize.
+這個不會隨便放在路邊。試試烹飪、交換或獎品吧。
+
+Nobody leaves this one lying around. Look for a trade or a prize.
+這個不會隨便放在路邊。找找交換或獎品吧。
+
+The room: %s.
+房間：%s。
+
+Nothing to show yet.
+暫時沒有內容。
+
+{X}{Y}: change the tab. {B}: back.
+{X}{Y}：切換分頁。{B}：返回。
+
+{L}{R}: turn the page. {X}{Y}: change the tab. {B}: back.
+{L}{R}：翻頁。{X}{Y}：切換分頁。{B}：返回。
+
+{L}{R}: turn the page. {A}: the exact hint. {B}: back.
+{L}{R}：翻頁。{A}：準確提示。{B}：返回。
+
+Got this one! Here's what it does.
+這個已經到手了！它的效果是這樣。
+
+That's exactly where it is. Let's go get it!
+就在那裡。去拿吧！
+
+Ugh, we need %d coins for that hint.
+唉，這個提示要%d枚金幣。
+
+Still out there somewhere. Want a better hint?
+它還在某個地方。要更好的提示嗎？
+
+Still to find
+尚待尋找
+
+{A} The exact hint: %d coins
+{A} 準確提示：%d枚金幣

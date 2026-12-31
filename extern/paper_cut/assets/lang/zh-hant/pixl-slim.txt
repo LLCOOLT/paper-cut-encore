@@ -1,0 +1,46 @@
+# Pixls v2: Slim, a full partner (pixl_slim_pc.c): his moves, help lines and action commands
+
+Slice
+側切
+
+Slice the front enemy edge-on. Press A as Slim reaches it for a second cut.
+用側邊切向最前面的敵人。Slim碰到敵人時按A，可以再切一次。
+
+Sideways
+側身
+
+Turn yourself and Mario sideways: attacks miss until Slim's next turn.
+讓自己和瑪利歐側過身來：直到Slim的下一回合，攻擊都會落空。
+
+Slip Through
+穿隙而過
+
+Slip through every enemy on the ground, cutting past their defence.
+從地面上所有敵人之間穿過，無視防禦切開它們。
+
+Close Shave
+千鈞一髮
+
+Slim lives for close calls: Mario and Slim dodge attacks for 3 turns.
+Slim最愛驚險時刻：3回合內瑪利歐和Slim會閃避攻擊。
+
+Slim, the sideways Pixl. He turns you paper-thin: slip through narrow gaps, and stand still to let foes and traps pass you by.
+側身Pixl：Slim。他能讓你薄如紙片：穿過狹窄的縫隙，站著不動時敵人和陷阱都會擦身而過。
+
+Turn sideways. Stand still to be untouchable; move to slip through thin gaps.
+側過身來。站著不動就不會被碰到；移動就能穿過細縫。
+
+Press A just as Slim reaches the enemy!
+在Slim碰到敵人的瞬間按A！
+
+Hold the Control Stick left and let go when the light comes on!
+把搖桿推向左邊，燈亮時鬆開！
+
+Press A just as Slim reaches each enemy!
+在Slim碰到每個敵人的瞬間按A！
+
+Press A just as Slim lands in front of Mario!
+在Slim落到瑪利歐面前的瞬間按A！
+
+Only something paper-thin could slip between those beams...
+只有薄如紙片的東西才能從那些光線之間穿過……

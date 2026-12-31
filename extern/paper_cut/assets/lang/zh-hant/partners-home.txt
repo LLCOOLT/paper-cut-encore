@@ -1,0 +1,88 @@
+# partners-home: partners waiting around the world after the story: see tools/port/gen_lang.py
+
+Partners at home
+同伴在家
+
+After the story, the partners who aren't with you wait in places that suit them. Talk to one to swap them in.
+通關後，沒有跟著你的同伴會在適合他們的地方等你。和他們說話即可換人。
+
+After the story, the partners who aren't with you wait in places that suit them, ready to swap in.
+通關後，沒有跟著你的同伴會在適合他們的地方等著換人。
+
+Your partners wait around the world after the story: talk to one to swap them in.
+通關後，同伴們會在世界各地等你：和他們說話即可換人。
+
+Come along!
+跟我走吧！
+
+See you later
+回頭見
+
+Let's go!
+出發！
+
+See you around, Mario!
+回頭見，瑪利歐！
+
+The Professor has me sorting notes all day. Honestly, I'd rather be out exploring with you!
+教授讓我整天整理筆記。說實話，我更想和你一起去探險！
+
+We've found so much since the Door! Our notes could fill a whole new book.
+從那扇門開始，我們找到了好多東西！我們的筆記能寫滿一本新書了。
+
+Every last treasure... We really did it all, Mario. I'm so proud of us!
+每一件寶物都找到了……我們真的全做到了，瑪利歐。我好為我們驕傲！
+
+I'm fixing up the house. It's nice to be home, but I miss the road.
+我在修房子。在家很好，可我想念旅途。
+
+Folks here keep asking about our adventures. I tell them about the dragon every time!
+這裡的人總問我們的冒險。我每次都講那條龍的事！
+
+You found everything out there? Wow. I'm really glad I came along, Mario.
+外面的東西你全找到了？哇。能跟你一起去，我真的很高興，瑪利歐。
+
+Ahoy, lad! I come down to the harbour to watch the ships. The sea still calls to an old sailor.
+嘿，小夥子！我來港口看看船。大海還在召喚我這個老水手。
+
+To the island and back again, eh? We've had a fine voyage, you and I.
+去了島上又回來，嗯？我們倆這趟航行真不錯。
+
+Every treasure found! My dear wife would have loved to hear this tale.
+所有寶物都找到了！我親愛的妻子一定很想聽這個故事。
+
+This town's still the best! The crowd remembers me, you know. The champ and his buddy!
+這座城還是最棒的！觀眾們都記得我哦。冠軍和他的搭檔！
+
+Everybody wants to hear about the big final fight. I tell them I did most of the work!
+大家都想聽那場最終大戰。我跟他們說大部分都是我幹的！
+
+You found EVERYTHING? Even I can't top that. ...OK, maybe I can. Let's go see!
+你全都找到了？連我都比不上。……好吧，也許比得上。去看看吧！
+
+Darling! The woods are so peaceful now. Perfect for rehearsing my next performance.
+親愛的！森林現在好安靜。正適合排練我的下一場演出。
+
+Our adventures would make a marvellous play, dear. I'd star, naturally. You'd be in it too!
+我們的冒險能編成一出精彩的戲，親愛的。主角當然是我。你也會登場哦！
+
+Every last treasure? Bravo, darling! A standing ovation for you!
+每一件寶物都找到了？太棒了，親愛的！為你起立鼓掌！
+
+This town is so quiet. I like it here. Nobody here calls me names.
+這個小鎮好安靜。我喜歡這裡。這裡沒人罵我。
+
+My sisters keep asking where I go. I tell them I'm with my best friend.
+姐姐們總問我去哪兒。我告訴她們我和最好的朋友在一起。
+
+You found everything... I knew you could, Mario. Thank you for taking me along.
+你全都找到了……我就知道你能行，瑪利歐。謝謝你帶上我。
+
+Hello, sweetie. I hear this side of town has a few treasures. Purely professional interest.
+你好呀，小可愛。聽說鎮子這邊有幾樣寶物。純屬職業興趣。
+
+You're keeping busy, I see. A treasure hunter after my own heart.
+看來你挺忙的嘛。真是我欣賞的尋寶人。
+
+Every treasure taken already? Hmph! You leave a girl nothing to steal, Mario.
+寶物都被拿光了？哼！你什麼都不給我留著偷，瑪利歐。

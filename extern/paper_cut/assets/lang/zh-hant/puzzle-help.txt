@@ -1,0 +1,106 @@
+# Puzzle help and Partner spots (idea ballot 2: port/src/aurora/puzzle_help_aurora.c, partner_spots_aurora.c, port/settings/features/puzzle_help.cpp): an English line, then its translation, then a blank line.
+
+Puzzle help
+謎題幫助
+
+After a few tries at a room's puzzle, your partner offers a hint, then a bigger one, and last to solve it for you. The Partner hint key asks at once. Not online.
+在房間謎題上嘗試幾次後，同伴會提供提示，然後是更大的提示，最後提出替你解開。同伴提示鍵可立即詢問。連線時不可用。
+
+Partner spots
+同伴提示點
+
+A faint partner face floats over spots where a partner you have can help: a Koops switch, a Yoshi gap, a Flurrie wall, a Bobbery crack.
+在隊中同伴能幫上忙的地方，會浮現淡淡的同伴頭像：Koops的開關、耀西的缺口、Flurrie的牆、Bobbery的裂縫。
+
+After a few tries at a room's puzzle, your partner offers a hint, then a bigger one, and last to solve it.
+在房間謎題上嘗試幾次後，同伴會提供提示，然後是更大的提示，最後提出替你解開。
+
+A faint partner face floats over spots where a partner you have can help.
+在隊中同伴能幫上忙的地方，會浮現淡淡的同伴頭像。
+
+Stuck on a room's puzzle? Your partner offers hints, and can solve it for you: Settings, Accessibility, Finding your way.
+被房間謎題難住了？同伴會提供提示，也能替你解開：設定、輔助功能、尋路。
+
+Faint partner faces can mark the spots where a partner can help: Settings, Accessibility, Finding your way.
+淡淡的同伴頭像可以標出同伴能幫上忙的地方：設定、輔助功能、尋路。
+
+Needs Koops, Yoshi, Flurrie, Bobbery or Vivian in your party.
+需要隊中有Koops、耀西、Flurrie、Bobbery或Vivian。
+
+Stuck on this one? I think I can help. Want a hint?<o>
+卡在這裡了？我想我能幫上忙。要提示嗎？<o>
+
+Still stuck? I've got a better idea now. Want a bigger hint?<o>
+還是沒頭緒？我現在有更好的主意了。要更大的提示嗎？<o>
+
+This one's a real head-scratcher. Want me to just solve it?<o>
+這個真是難題。要我直接解開嗎？<o>
+
+OK! If you change your mind, just ask me.<k>
+好的！改主意的話，隨時問我。<k>
+
+Leave it to me!<k>
+交給我吧！<k>
+
+There! The floor's safe now. The chest is all yours.<k>
+好了！地板現在安全了。寶箱歸你了。<k>
+
+Those three switches count every hit. Each one wants just the right number, and one hit too many starts it over.<k>
+這三個開關會記下每一次敲擊。每個都要正好的次數，多敲一次就會從頭計數。<k>
+
+The switch on the right wants one hit, the middle one ten and the left one three. Too many on one starts that one over.<k>
+右邊的要敲一次，中間的十次，左邊的三次。某一個敲多了，它就從頭計數。<k>
+
+Each red switch turns one of the panels on the wall. Turn them until they match the pattern.<k>
+每個紅色開關會轉動牆上的一塊面板。把它們轉到和圖案一致為止。<k>
+
+Hits each switch still needs, from the left: %d, %d, %d and %d.<k>
+每個開關還需要敲的次數，從左數起：%d、%d、%d和%d。<k>
+
+The skull rock wants its eyes woken in the right order: the red one a few times, then the blue one. A wrong order starts a fight!<k>
+骷髏巖要按正確的順序喚醒它的眼睛：先紅眼幾次，再藍眼。順序錯了就會開戰！<k>
+
+Spin Jump on the rock with the red eye three times. Then hit the rock with the blue eye four times with your hammer.<k>
+在紅眼的岩石上做三次旋轉跳。然後用鎚子敲藍眼的岩石四次。<k>
+
+When we came in, a path of floor panels lit up. Those are the safe ones: step only where the light was.<k>
+我們進來時，一條地磚路亮了起來。那些就是安全的：只踩亮過的地方。<k>
+
+Watch the floor. I'll light up the safe way for you again!<k>
+看地板。我再幫你照亮一次安全的路！<k>
+
+This floor only lights up under your feet. Some panels shock you and some don't. Go one step at a time and remember the safe ones.<k>
+這塊地板只在你腳下亮。有的地磚會電人，有的不會。一步一步走，記住安全的那些。<k>
+
+Watch the floor. I'll light up every safe panel for a moment!<k>
+看地板。我把所有安全的地磚照亮一會兒！<k>
+
+Stand on the first panel of the path. A little light starts walking the safe way: follow it!<k>
+站到路上的第一塊地磚上。一點小光會沿著安全的路走：跟著它！<k>
+
+Stay right on the moving light, one step at a time. If you lose it, go back to the first panel and start again.<k>
+緊跟著移動的光，一步一步走。跟丟了就回到第一塊地磚重新開始。<k>
+
+This hall keeps going round and round. Did you see that one torch is lit? A different one each time.<k>
+這條走廊一直在兜圈子。看到只有一支火把亮著嗎？每次都不一樣。<k>
+
+The lit torch marks the right door. Take the door by it, seven times in a row. A wrong door sends you back to the start.<k>
+亮著的火把標出正確的門。走它旁邊的門，連續七次。走錯門就會回到起點。<k>
+
+With these two switches, the order counts, and so does the number of hits. If a try goes wrong, leave the room and come back to start over.<k>
+這兩個開關，順序要緊，敲的次數也要緊。如果失敗了，離開房間再回來就能重來。<k>
+
+Hit the left switch three times first. Then hit the right switch twice.<k>
+先敲左邊的開關三次。然後敲右邊的開關兩次。<k>
+
+These four Bones have to be beaten in a certain order. If it goes wrong, leave the room and come back, and they'll all be here again.<k>
+這四個骷髏要按特定順序打倒。失敗了就離開房間再回來，它們都會再出現。<k>
+
+Beat the weakest first: the %s, then the %s, then the %s, and the %s last.<k>
+先打倒最弱的：%s，然後%s，然後%s，最後%s。<k>
+
+Each switch lights up one of the stars or puts it out. Only one pattern of lit stars is right.<k>
+每個開關會點亮或熄滅一顆星星。只有一種亮星的圖案是對的。<k>
+
+Counting from the left, light the first, third, fourth and sixth stars, and leave the rest dark.<k>
+從左數起，點亮第一、第三、第四和第六顆星星，其餘的保持熄滅。<k>

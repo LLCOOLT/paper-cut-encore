@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0's languages in the bundled Noto fonts: Menu language's note and the licence line (port/settings/tr.cpp, launcher_ui.cpp)
+
+Paper Cut's menus and settings. The game's own story and dialogue stay in your disc's language; a fan translation patch can be added on the Play page.
+Paper Cut 的選單和設定。遊戲本身的劇情和對話仍為你的光碟的語言；可以在「開始遊戲」頁面中新增粉絲漢化補丁。
+
+The menus' letters in Russian, Polish, Korean, Chinese and other languages are Noto Sans, by the Noto Project Authors, and Noto Sans CJK, by Adobe (SIL Open Font License 1.1).
+俄語、波蘭語、韓語、中文等語言的選單字型為 Noto Sans（Noto Project Authors）和 Noto Sans CJK（Adobe），採用 SIL Open Font License 1.1。

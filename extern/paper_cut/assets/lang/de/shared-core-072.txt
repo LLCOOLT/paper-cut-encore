@@ -1,8 +1,5 @@
 # shared-core-072: see tools/port/gen_lang.py
 
-DeathLink: another player fell before this file was loaded.
-DeathLink: Ein anderer Spieler ist gefallen, bevor diese Datei geladen war.
-
 Those are two permalinks: paste one of them alone.
 Das sind zwei Permalinks: Füge nur einen davon ein.
 
@@ -12,14 +9,8 @@ Meine zurückholen
 Your settings as they were before the last code.
 Deine Einstellungen, wie sie vor dem letzten Code waren.
 
-Your settings couldn't be saved, so this mode stays off.
-Deine Einstellungen konnten nicht gespeichert werden, darum bleibt dieser Modus aus.
-
 The run is here, but you played on. Choose it again to start it.
 Der Lauf ist da, aber du hast weitergespielt. Wähle ihn noch einmal, um ihn zu starten.
-
-It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
-Der Speicher war voll. Es hilft, andere Programme zu schließen oder Supersampling und Texturen hochskalieren unter Einstellungen > Grafik zu senken.
 
 Dutch
 Niederländisch
@@ -62,9 +53,6 @@ Das Quiz von heute: %d von %d, %d richtig
 
 The same ten questions for everyone today. The first try counts.
 Heute dieselben zehn Fragen für alle. Der erste Versuch zählt.
-
-Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
-Draußen gibt es Morgen, Sonnenuntergang und Sternennacht; Häuser und Kämpfe bekommen dazu ein sanfteres Licht. Echtzeit folgt deiner Uhr; Zyklus lässt einen Tag in der Tageslänge vergehen. Nur das Aussehen: Orte mit eigener Tageszeit behalten sie.
 
 Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
 Die Menüs und Einstellungen von Paper Cut. Die Geschichte und die Dialoge des Spiels bleiben in der Sprache des Spiels.

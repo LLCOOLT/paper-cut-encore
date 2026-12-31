@@ -1,0 +1,146 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Saved looks in the Wardrobe, the Badges page's loadouts, co-op players' own badges and costume notes (port/src/aurora/wardrobe_aurora.c, wardrobe_looks_aurora.c, badge_loadouts_aurora.c, port/src/common/player_menu_pc.c, costume_pc.c, port/settings/features/gameplus2.cpp): an English line, then its translation, then a blank line.
+
+Saved looks
+儲存的造型
+
+Look
+造型
+
+Save this look
+儲存此造型
+
+Save over it
+覆蓋儲存
+
+Keeps every colour, the costume and who you play as under a new name.
+以新名稱儲存所有顏色、服裝以及你扮演的角色。
+
+The chosen look becomes the one worn now. Press {A} twice.
+選中的造型成為當前穿著的造型。按兩次 {A}。
+
+Types the chosen look's name.
+輸入選中造型的名稱。
+
+Deletes the chosen look. Press {A} twice.
+刪除選中的造型。按兩次 {A}。
+
+This file hasn't unlocked this costume yet, so it isn't worn. Left and right: the ones it has.
+此存檔尚未解鎖這套服裝，因此不會穿上。左右：已解鎖的服裝。
+
+No saved looks yet: Save this look keeps the one you wear now.
+還沒有儲存的造型：「儲存此造型」會儲存你現在的造型。
+
+Left and right: wear the next saved look at once.
+左右：立即穿上下一個儲存的造型。
+
+Choose a saved look above first.
+請先在上方選擇一個儲存的造型。
+
+None chosen
+未選擇
+
+(%d of %d unlocked)
+（已解鎖 %d / %d）
+
+Saved. Rename gives it a name of its own.
+已儲存。「重新命名」可為它取一個專屬名稱。
+
+All 8 are kept: save over one or delete one first.
+8 個位置已滿：請先覆蓋或刪除一個。
+
+Press {A} again to save over it.
+再按一次 {A} 覆蓋儲存。
+
+Press {A} again to delete it.
+再按一次 {A} 刪除。
+
+Saved over.
+已覆蓋儲存。
+
+No saved look.
+沒有儲存的造型。
+
+Worn, but Play as stays as it is here (online, a replay or Brothers mode).
+已穿上，但「扮演」保持現狀（連線、重播或兄弟模式中）。
+
+Worn, but its costume isn't unlocked on this file yet.
+已穿上，但此存檔尚未解鎖這套服裝。
+
+New costume in the Wardrobe:
+衣櫥中的新服裝：
+
+Co-op players' own badges
+合作玩家各自的徽章
+
+In co-op on one screen, players 2 to 4 each pick a badge loadout on their card, worn by the partner they play. Not online.
+同螢幕合作時，玩家 2 到 4 各自在自己的卡片上選擇一套徽章配置，由他們操作的同伴裝備。連線時不可用。
+
+Your badges
+你的徽章
+
+Badge set
+徽章組合
+
+Mario's
+瑪利歐的
+
+In battle your partner wears Mario's badges.
+戰鬥中你的同伴裝備瑪利歐的徽章。
+
+Worn in battle: %d BP of the %d Mario leaves free.
+戰鬥中裝備：%d BP（瑪利歐剩餘 %d BP）。
+
+Needs %d BP; Mario leaves %d free. Mario's are worn.
+需要 %d BP；瑪利歐剩餘 %d。改為裝備瑪利歐的徽章。
+
+Not during online play or a replay: the loadouts are this device's.
+連線或重播中不可用：配置屬於此裝置。
+
+Badge loadouts are on.
+徽章配置已開啟。
+
+Wearing %d badges, %d BP.
+裝備了 %d 枚徽章，%d BP。
+
+Needs %d BP: more than Mario has. Nothing changed.
+需要 %d BP：超過瑪利歐擁有的。沒有任何變化。
+
+No game is being played.
+當前沒有在遊玩。
+
+Press {A} again to store the badges worn now in this loadout.
+再按一次 {A}，將當前裝備的徽章存入此配置。
+
+Stored: %d badges.
+已存入：%d 枚徽章。
+
+Turn on Badge loadouts
+開啟徽章配置
+
+Left and right: the file's four loadouts.
+左右：存檔的四套配置。
+
+Wears this loadout in place of the badges worn now, when Mario's BP covers it.
+當瑪利歐的 BP 足夠時，用這套配置替換當前裝備的徽章。
+
+The loadouts are this device's: they wait until the online game or the replay is over.
+配置屬於此裝置：會等到連線遊戲或重播結束後。
+
+Named sets of badges, worn in one press. Kept beside the save, not in it.
+命名的徽章組合，一鍵裝備。儲存在存檔旁邊，而不是存檔裡。
+
+%d. %s: %d badges, %d BP
+%d. %s：%d 枚徽章，%d BP
+
+%s: %d badges, %d BP
+%s：%d 枚徽章，%d BP
+
+%d. (empty)
+%d.（空）
+
+{X} Loadouts
+{X} 配置
+
+Saved sets of badges: wear one in a press, store the badges worn, or rename one.
+儲存的徽章組合：一鍵裝備、存入當前裝備的徽章，或重新命名。

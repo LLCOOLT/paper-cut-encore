@@ -631,14 +631,16 @@ static void listPath(char* out, size_t size) {
     snprintf(out, size, "%s/master_quest_sets.txt", portPracticeUserDir()); /* the user folder (any build) */
 }
 
-/* the file's codes, each decoded; fn(text, user) for each, until it returns 0 */
-void portMasterQuestEachInFile(int (*fn)(char* text, void* user), void* user) {
+/* the file's codes, each decoded (text NULL: not one this version reads; line: as it stands there);
+ * fn(text, line, user) for each, until it returns 0 */
+void portMasterQuestEachInFile(int (*fn)(char* text, const char* line, void* user), void* user) {
     char path[1024];
     FILE* f;
     char* line;
+    int read;
     listPath(path, sizeof(path));
     fileLock();
-    f = portFopen(path, "rb");
+    f = portKeptOpen(path, "rb", &read); /* (there but not to be read now: the list isn't written over) */
     if (f == NULL) {
         fileUnlock();
         return;
@@ -650,8 +652,8 @@ void portMasterQuestEachInFile(int (*fn)(char* text, void* user), void* user) {
         return;
     }
     while (fgets(line, PORT_MQ_TEXT_MAX * 2, f) != NULL) {
-        char* text = line[0] != '#' ? portMasterQuestFromCode(line) : NULL;
-        if (text != NULL && !fn(text, user)) {
+        if (line[0] != '#' && line[strspn(line, " \t\r\n")] != '\0' &&
+            !fn(portMasterQuestFromCode(line), line, user)) {
             break;
         }
     }
@@ -662,13 +664,28 @@ void portMasterQuestEachInFile(int (*fn)(char* text, void* user), void* user) {
 
 static PortMqSet sScratch; /* the page's parses (one thread) */
 
-static int addRead(char* text, void* user) {
+/* the file's lines this version can't use (another version's, one cut short, those past CUSTOM_MAX): not listed, but
+ * written back as they are, or the first change made here took them out of the file */
+static char* sUnread;
+
+static void keepUnread(const char* line) {
+    const size_t had = sUnread != NULL ? strlen(sUnread) : 0, n = strcspn(line, "\r\n");
+    char* grown = (char*)realloc(sUnread, had + n + 2);
+    if (grown != NULL) {
+        memcpy(grown + had, line, n);
+        memcpy(grown + had + n, "\n", 2);
+        sUnread = grown;
+    }
+}
+
+static int addRead(char* text, const char* line, void* user) {
     (void)user;
-    if (sCustomCount < CUSTOM_MAX && portMasterQuestParse(text, &sScratch, NULL, 0)) {
+    if (text != NULL && sCustomCount < CUSTOM_MAX && portMasterQuestParse(text, &sScratch, NULL, 0)) {
         sCustomText[sCustomCount] = text;
         snprintf(sCustomName[sCustomCount], sizeof(sCustomName[0]), "%s", sScratch.name);
         sCustomCount++;
     } else {
+        keepUnread(line);
         free(text);
     }
     return 1;
@@ -701,6 +718,9 @@ static void writeList(void) {
             fputc('\n', f);
             free(code);
         }
+    }
+    if (sUnread != NULL) {
+        fputs(sUnread, f);
     }
     portFileWriteClose(f, path);
     fileUnlock();
@@ -785,8 +805,9 @@ void portMasterQuestReload(void) {
    page's list (sCustomText), which the settings page's thread may be saving or removing from meanwhile */
 static char sSelectedText[PORT_MQ_TEXT_MAX];
 
-static int findSelected(char* text, void* user) {
-    const int found = portMasterQuestHash(text) == *(const unsigned*)user;
+static int findSelected(char* text, const char* line, void* user) {
+    const int found = text != NULL && portMasterQuestHash(text) == *(const unsigned*)user;
+    (void)line;
     if (found) {
         snprintf(sSelectedText, sizeof(sSelectedText), "%s", text);
     }

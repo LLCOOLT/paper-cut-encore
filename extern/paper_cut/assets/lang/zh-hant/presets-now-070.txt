@@ -1,0 +1,25 @@
+# The setup pages' Undo (0.7.0: every pick applies at once; enhancement_presets.cpp, pause_presets_aurora.c, launcher_ui.cpp).
+
+Puts back the settings you had when you opened this page.
+恢復開啟此頁面時的設定。
+
+Nothing to undo yet.
+還沒有可撤銷的更改。
+
+Done: your settings are as they were.
+完成：設定已恢復原樣。
+
+Tick it to turn all of it on.
+勾選即可全部開啟。
+
+Pick it to turn all of it on.
+選擇即可全部開啟。
+
+{A}: undo. {B}: back.
+{A}：撤銷。{B}：返回。
+
+{A}: choose. {B}: back.
+{A}：選擇。{B}：返回。
+
+Each choice applies at once. Undo puts back what you had when you opened this page.
+每項選擇都會立即生效。撤銷會恢復開啟此頁面時的設定。

@@ -141,8 +141,8 @@ struct Job {
 /** The pictures of the player's files by their names: one file, read once and asked for several. */
 class PictureFile {
 public:
-    explicit PictureFile(const std::string& path) {
-        if (!rtex::readFile(path, m_Bytes)) {
+    PictureFile(files::RomFiles& game, const char* path) {
+        if (!paper_cut::ReadUnpacked(game, path, &m_Bytes)) {
             return;
         }
         for (const size_t at : rtex::findBntx(m_Bytes.data(), m_Bytes.size())) {
@@ -176,7 +176,16 @@ private:
 namespace pce {
 namespace paper_cut {
 
-bool MakeLauncherPictures(const std::string& user, const std::string& files) {
+bool ReadUnpacked(files::RomFiles& game, const std::string& path, std::vector<uint8_t>* bytes) {
+    std::vector<uint8_t> packed;
+    if (!game.Read(path, &packed) || !rtex::unzstd(packed.data(), packed.size(), *bytes)) {
+        return false;
+    }
+    rtex::namesSeen(bytes->data(), bytes->size());
+    return true;
+}
+
+bool MakeLauncherPictures(const std::string& user, files::RomFiles& game) {
     static std::mutex s_Mutex;  // (a copy can be read on a thread while the launcher reads another one)
     const std::lock_guard<std::mutex> lock(s_Mutex);
     const stdfs::path folder = stdfs::u8path(user) / "art_cache" / PORT_GAME_ID / "art" / "launcher";
@@ -191,7 +200,7 @@ bool MakeLauncherPictures(const std::string& user, const std::string& files) {
         {"yoshi", "Fullbody_YOSB01"}, {"flurrie", "Fullbody_CLDA"},   {"vivian", "Fullbody_VVA"}, {"mowz", "Fullbody_TYUR"}};
     std::vector<Job> jobs;
     {
-        const PictureFile icons(files + "/ui/icon/icon.bntx.zst");
+        const PictureFile icons(game, "ui/icon/icon.bntx.zst");
         for (const auto& [name, texture] : CAST) {
             Job job = {name, {}};
             if (icons.Read(texture, &job.image)) {
@@ -200,15 +209,15 @@ bool MakeLauncherPictures(const std::string& user, const std::string& files) {
         }
     }
     hd::Image picture;
-    if (PictureFile(files + "/ui/cmn/Cursor_Finger1.bfres.zst").Read("Cursor_Finger1", &picture)) {
+    if (PictureFile(game, "ui/cmn/Cursor_Finger1.bfres.zst").Read("Cursor_Finger1", &picture)) {
         jobs.push_back({"ui/cursor", MakeHand(picture)});
     }
-    if (PictureFile(files + "/ui/cmn/Wdw_Explain.bfres.zst").Read("Wdw_Base", &picture)) {
+    if (PictureFile(game, "ui/cmn/Wdw_Explain.bfres.zst").Read("Wdw_Base", &picture)) {
         jobs.push_back({"ui/panel", MakePanel(picture)});
         jobs.push_back({"ui/strip", MakeWhite(Crop(picture, picture.w / 2 - 64, picture.h / 2 - 20, 128, 40))});
     }
     // The last one is written last, so that a set which was broken off is made again.
-    if (PictureFile(files + "/ui/cmn/Btn_Select_Talk.bfres.zst").Read("Btn_Select_L_Default.0", &picture)) {
+    if (PictureFile(game, "ui/cmn/Btn_Select_Talk.bfres.zst").Read("Btn_Select_L_Default.0", &picture)) {
         jobs.push_back({"ui/label", MakeLabel(picture)});
     }
     stdfs::create_directories(folder / "ui", error);

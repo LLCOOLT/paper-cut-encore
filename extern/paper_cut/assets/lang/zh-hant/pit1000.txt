@@ -1,0 +1,143 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# pit1000: see tools/port/gen_lang.py
+
+Pit of 1000
+Pit of 1000
+
+Pit of 1000 seed
+Pit of 1000 種子
+
+0: new floors, enemies and rewards each run. Any other number: the same every time, to share.
+0：每次挑戰的樓層、敵人和獎勵都不同。其他任意數字：每次都相同，方便分享。
+
+Reached the bottom
+到達底層
+
+Given up
+已放棄
+
+Floor %d: %s
+第 %d 層：%s
+
+Runs: %d, best floor: %d (%s)
+挑戰次數：%d，最佳層數：%d（%s）
+
+An endless Pit down to floor 1000. The first 99 floors are the Pit of 100 Trials' own; past them every floor is a fight from anywhere in the game, stronger the deeper you go. A rest every 10 floors, a boss every 50, a new rule every 100. The run is kept every 10 floors: leave and continue it later. Mario goes as your file has him, and your file is never touched.
+直到第1000層的無盡 Pit。前99層是100層地下城原有的樓層；之後每層都是來自遊戲各處的戰鬥，越深越強。每10層一次休息，每50層一個頭目，每100層一條新規則。每10層儲存一次進度：可以離開，稍後繼續。瑪利歐沿用存檔中的狀態，存檔本身不會被改動。
+
+Leave the Pit of 1000
+離開 Pit of 1000
+
+Continue from floor %d
+從第 %d 層繼續
+
+Starting a new run gives up the one kept.
+開始新挑戰會放棄已儲存的挑戰。
+
+The rules
+規則
+
+Mario goes back to the room he started from, as he was. The run is kept from its last rest or boss: continue it later.
+瑪利歐會以原來的狀態回到出發時的房間。挑戰從最近一次休息或頭目處儲存：稍後可繼續。
+
+Down the Pit to floor 1000: a rest every 10 floors, a boss every 50, a new rule every 100. Mario goes as your file has him; your file is never touched.
+深入 Pit 直到第1000層：每10層一次休息，每50層一個頭目，每100層一條新規則。瑪利歐沿用存檔中的狀態；存檔本身不會被改動。
+
+The run kept, from its last rest or boss.
+已儲存的挑戰，從最近一次休息或頭目處開始。
+
+What each hundredth floor adds, in the order they join.
+每隔百層加入的規則，按加入順序排列。
+
+The run is left once the menu is closed.
+關閉選單後離開挑戰。
+
+Pit of 1000: floor %d   %s
+Pit of 1000：第 %d 層   %s
+
+%s, %d rules, enemies x%.1f
+%s，%d 條規則，敵人 x%.1f
+
+The bottom of the Pit of 1000, in %s
+Pit of 1000 到底，用時 %s
+
+Pit of 1000: lost on floor %d after %s
+Pit of 1000：在第 %d 層失敗，用時 %s
+
+Pit of 1000: left on floor %d after %s
+Pit of 1000：在第 %d 層離開，用時 %s
+
+Kept: continue from floor %d
+已儲存：從第 %d 層繼續
+
+A new rule joins the Pit:
+Pit 加入了新規則：
+
+Rules in play: %d of %d
+生效規則：%d / %d
+
+Charged enemies
+蓄力的敵人
+
+Every enemy starts each battle charged: its first attack hits 2 harder.
+每個敵人在每場戰鬥開始時都處於蓄力狀態：第一次攻擊傷害 +2。
+
+No battle items
+禁用戰鬥道具
+
+The Items command can't be chosen in a battle.
+戰鬥中無法選擇「道具」指令。
+
+Poisoned field
+中毒戰場
+
+Mario and his partner start each battle poisoned: 1 damage a turn for 3 turns.
+瑪利歐和同伴在每場戰鬥開始時都處於中毒狀態：每回合受到1點傷害，持續3回合。
+
+Double damage
+雙倍傷害
+
+The enemies' attacks do twice the damage.
+敵人的攻擊造成兩倍傷害。
+
+Hardened enemies
+強化的敵人
+
+Every enemy starts each battle with 1 more defense.
+每個敵人在每場戰鬥開始時防禦力+1。
+
+Superguard or nothing
+只認 Superguard
+
+A Guard does nothing: only a Superguard stops a hit.
+格擋無效：只有 Superguard 能擋住攻擊。
+
+Tight attack commands
+嚴格的動作指令
+
+Attack commands' timing as with two Unsimplifiers.
+攻擊的動作指令時機如同裝備了兩個 Unsimplifier。
+
+Double enemy HP
+敵人 HP 翻倍
+
+Every enemy has twice its HP.
+每個敵人的 HP 變為兩倍。
+
+No guarding
+無法防禦
+
+Neither a Guard nor a Superguard stops a hit.
+格擋和 Superguard 都擋不住攻擊。
+
+Fast enemies
+快速的敵人
+
+Every enemy acts twice in its first turn.
+每個敵人在第一回合行動兩次。
+
+The game starts again from where you are, recording, and a Pit of 1000 run starts in the field from floor 1, on the same floors for everyone (controller or keyboard picks: the pointer isn't recorded). It is never kept to continue: the deepest floor ranks first, then the fastest. Then check and upload it below.
+遊戲會從當前位置重新開始並錄製，Pit of 1000 挑戰從第1層的場景開始，所有人的樓層相同（使用控制器或鍵盤選擇：指標不會被錄製）。這次挑戰不會儲存以供繼續：先按最深層數排名，再按最快用時。然後在下方檢查並上傳。
+
+This run: floor %d (%s)
+本次遊玩：第 %d 層（%s）

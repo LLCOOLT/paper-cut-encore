@@ -1,0 +1,73 @@
+# Mod sets in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Mod sets
+模組組合
+
+Keep the mods you have on as a named set, and share it as a list: Settings, Games and mods, Mods, Mod sets.
+把已開啟的模組儲存為命名組合，並以列表分享：設定，遊戲與模組，模組，模組組合。
+
+Mods: the mods you use kept as named sets, switched in one press.
+模組：把常用模組存為命名組合，一鍵切換。
+
+none in use
+未使用
+
+in use: %s
+使用中：%s
+
+in use
+使用中
+
+Keep the mods on now under a name, then switch to it in one press: Use turns its mods on and the others off. A save remembers the set it was made with.
+把當前開啟的模組以一個名稱儲存，之後一鍵切換：「使用」會開啟該組合的模組並關閉其他模組。存檔會記住它所用的組合。
+
+No sets yet: turn on the mods you want together, name them below and press Keep as a set.
+還沒有組合：開啟想一起用的模組，在下方命名，然後按「儲存為組合」。
+
+Set name
+組合名稱
+
+Keep as a set
+儲存為組合
+
+Use
+使用
+
+Copy the list
+複製列表
+
+Delete set
+刪除組合
+
+Delete it for good
+永久刪除
+
+Paste a list
+貼上列表
+
+Kept the mods on now as "%s".
+已把當前開啟的模組儲存為「%s」。
+
+Not while playing online: every player needs the same mods.
+連線遊玩時不可用：所有玩家需要使用相同的模組。
+
+Using "%s": %d mods turned on or off.
+正在使用「%s」：已開啟或關閉 %d 個模組。
+
+A mod with code starts or stops at the next start.
+帶代碼的模組將在下次啟動時啟動或停止。
+
+Not installed: %s
+未安裝：%s
+
+The set's list is on the clipboard: mod names only, never the mods.
+組合列表已複製到剪貼簿：僅含模組名稱，不含模組本身。
+
+Added the set "%s".
+已新增組合「%s」。
+
+The clipboard has no mod set's list (it starts "Paper Cut mod set:").
+剪貼簿中沒有模組組合列表（以「Paper Cut mod set:」開頭）。
+
+This file was played with the mod set "%s": Mods, Mod sets, Use.
+此存檔使用的模組組合是「%s」：模組，模組組合，使用。

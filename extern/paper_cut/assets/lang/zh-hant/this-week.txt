@@ -1,0 +1,98 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# "This week" (port/settings/features/this_week.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+This week
+本週
+
+What changes with the date, in one place: this week's raid boss, today's daily seed, today's battle puzzle and today's roguelike run. The same for everyone (the date in UTC), and all of it but the boards works offline.
+隨日期變化的內容集中在一處：本週的突襲頭目、今天的每日種子、今天的戰鬥謎題和今天的 Roguelike 挑戰。所有人都一樣（以 UTC 日期為準），除排行榜外都可離線使用。
+
+Start them while a file is in play.
+請在遊玩存檔時開始。
+
+Your best: %s
+你的最佳：%s
+
+Play the raid
+挑戰突襲
+
+Play today's puzzle
+挑戰今天的謎題
+
+Today's roguelike run
+今天的 Roguelike 挑戰
+
+Code %s: Normal, %d floors
+代碼 %s：普通，%d 層
+
+Play today's run
+挑戰今天的關卡
+
+Fetch the boards again
+重新獲取排行榜
+
+Not beaten yet
+尚未擊敗
+
+%d turns (%s)
+%d 回合（%s）
+
+Not finished yet
+尚未完成
+
+Solved in 1 turn
+1 回合解開
+
+Solved in %d turns
+%d 回合解開
+
+Not played yet
+尚未遊玩
+
+Won in %s
+用時 %s 獲勝
+
+Floor %d of %d
+第 %d 層，共 %d 層
+
+The boards: offline, no relay to fetch them from.
+排行榜：離線，沒有可獲取的中繼伺服器。
+
+The board couldn't be fetched (offline?).
+無法獲取排行榜（是否離線？）。
+
+Nobody on the board yet.
+排行榜上還沒有人。
+
+The puzzle begins once this page is closed.
+關閉此頁後謎題開始。
+
+The run starts once this page is closed.
+關閉此頁後挑戰開始。
+
+Raid boss: %s
+突襲頭目：%s
+
+Daily seed: %s
+每日種子：%s
+
+Today's puzzle: %s
+今天的謎題：%s
+
+Today's roguelike run: %s
+今天的 Roguelike 挑戰：%s
+
+{A} fetches the boards again.
+{A} 重新獲取排行榜。
+
+Today's seed and its rules are set for a new file (your own settings are kept to put back on the Daily seed page).
+今天的種子及其規則會用於新存檔（你自己的設定會保留，可在每日種子頁面恢復）。
+
+Everything and the boards
+全部內容和排行榜
+
+Each one's details, your best, and the boards' first places (fetched as it opens; offline, the rest still shows).
+每項的詳情、你的最佳成績以及排行榜第一名（開啟時獲取；離線時其餘內容照常顯示）。
+
+Not solved yet today
+今天尚未解開

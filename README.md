@@ -20,7 +20,7 @@ It is the companion to [Paper Cut](https://github.com/LLCOOLT/paper-cut), which 
 |---|---|
 | Nintendo Switch | 1.0.0 and 1.0.1 |
 
-The game's files have to be extracted into a folder (its RomFS). Paper Cut Encore asks for no console keys, and opens and decrypts no game packages. The one key in the source is the one this game uses for its own save files, so that saves can move between a Switch and Paper Cut Encore ([more](docs/SAVE_FILES.md#the-key-of-the-save-files)).
+The game's files (its RomFS) have to be extracted into a folder, or lie in one plain RomFS image (`romfs.bin`) or in a `.nup` file made from your own copy. The game and its update can also be two separate folders. Paper Cut Encore asks for no console keys, and opens and decrypts no game packages. The one key in the source is the one this game uses for its own save files, so that saves can move between a Switch and Paper Cut Encore ([more](docs/SAVE_FILES.md#the-key-of-the-save-files)).
 
 ## Getting started
 
@@ -67,7 +67,7 @@ See [docs/BUILDING.md](docs/BUILDING.md).
 
 ## Documentation
 
-[Saves](docs/SAVE_FILES.md), [playing together](docs/PLAYERS.md), [online play](docs/ONLINE.md), [the built-in randomizer](docs/RANDOMIZER.md), [platforms](docs/PLATFORMS.md), [Steam Deck and controllers](docs/STEAM_DECK.md), [updates](docs/UPDATES.md), [modding](docs/MODDING.md), [Lua modding](docs/LUA_MODDING.md), [language packs](docs/LANGUAGE_PACKS.md), [testing](docs/TESTING.md), [features and modes](docs/FEATURES.md) and [the project's layout](docs/BUILDING.md#project-layout).
+[Saves](docs/SAVE_FILES.md), [playing together](docs/PLAYERS.md), [online play](docs/ONLINE.md), [the built-in randomizer](docs/RANDOMIZER.md), [languages and translations](docs/TRANSLATIONS.md), [platforms](docs/PLATFORMS.md), [Steam Deck and controllers](docs/STEAM_DECK.md), [updates](docs/UPDATES.md), [modding](docs/MODDING.md), [Lua modding](docs/LUA_MODDING.md), [language packs](docs/LANGUAGE_PACKS.md), [testing](docs/TESTING.md), [features and modes](docs/FEATURES.md) and [the project's layout](docs/BUILDING.md#project-layout).
 
 ## Reporting problems
 

@@ -12,6 +12,7 @@
 #include <filesystem>
 #include <fstream>
 #include <map>
+#include <memory>
 #include <mutex>
 #include <string>
 #include <vector>
@@ -20,11 +21,14 @@
 #include "launcher.h"
 #include "launcher_game.h"
 #include "enhancement_presets.h"
+#include "file_util.h"
 #include "port/aurora_pc.h"
+#include "port/launcher_chosen_disc.h"
 #include "port/link_wait.h"
 #include "port/offscreen.h"
 #include "port/pm64.h"
 #include "port/remake_tree.h"
+#include "port/settings.h"
 #include "port/spm.h"
 #include "port/sticker_star.h"
 #include "port/tr.h"
@@ -115,7 +119,7 @@ void Start(const char* id, const std::string& path, bool isAdded) {
 }
 
 #if PORT_OWN_PICKER
-const SDL_DialogFileFilter GAME_FILES[] = {{"A game: disc image or ROM", "z64;v64;n64;rvz;wia;3ds;cci;cia;ncch;iso;gcm"}, {"All files", "*"}};
+const SDL_DialogFileFilter GAME_FILES[] = {{"A game: disc image or ROM", "bin;romfs;nup;z64;v64;n64;rvz;wia;3ds;cci;cia;ncch;iso;gcm"}, {"All files", "*"}};
 const SDL_DialogFileFilter GAMECUBE_FILES[] = {{"A disc image", "iso;gcm"}, {"All files", "*"}};
 
 // What a dialog has answered, on whatever thread the system answers. TakePicked takes it at the next frame.
@@ -232,6 +236,100 @@ const char* GetLinkOf(const std::string& path) {
                : nullptr;
 }
 
+// --- The game's update, whose files are read over the game's ---
+
+/** The copies on the launcher's list, as they stand in its file. */
+std::vector<std::string> GetCopies() {
+    std::vector<std::string> copies;
+    std::ifstream file(std::filesystem::u8path(portSettingsUserPath()) / "library.txt");
+    for (std::string line; std::getline(file, line);) {
+        while (!line.empty() && (line.back() == '\r' || line.back() == ' ')) {
+            line.pop_back();
+        }
+        if (!line.empty()) {
+            copies.push_back(portfile::resolvePath(line));
+        }
+    }
+    return copies;
+}
+
+bool FindCopy(const std::string& path, files::RomSource* game, files::RomVersion* version) {
+    std::string ignored;
+    const std::shared_ptr<files::RomFiles> opened =
+        paper_cut::GetLauncherHost()->findGame(path, game, &ignored) ? files::RomFiles::Open(*game) : nullptr;
+    *version = opened != nullptr ? files::GetRomVersion(*opened) : files::ROM_OTHER_GAME;
+    return opened != nullptr;
+}
+
+/** A copy of the game is added: with the update that was added before it or lies in its folder. Otherwise it is said how it can have one. */
+void TakeUpdateFor(const char* path) {
+    const paper_cut::LauncherHost& host = *paper_cut::GetLauncherHost();
+    files::RomSource game;
+    files::RomVersion version;
+    if (!FindCopy(path, &game, &version)) {
+        return;
+    }
+    const std::vector<std::string> copies = GetCopies();
+    if (std::find(copies.begin(), copies.end(), path) == copies.end() && !host.getUpdateOf(game.game).empty()) {
+        // Taken off the list and added again, a copy begins anew.
+        host.setUpdateOf(game.game, "");
+        FindCopy(path, &game, &version);
+    }
+    const std::string kept = host.getUpdateOf("");
+    std::string update;
+    if (version == files::ROM_100 && !kept.empty() && host.findUpdate(kept, &update)) {
+        host.setUpdateOf(game.game, update);
+        FindCopy(path, &game, &version);
+    }
+    if (version == files::ROM_101 && !kept.empty()) {
+        host.setUpdateOf("", "");
+    }
+    if (!game.update.empty()) {
+        s_Said = portTr("The game and its update are read together, as version 1.0.1.");
+    } else if (version == files::ROM_100) {
+        const std::string beside = host.findUpdateBeside(game.game);
+        s_Said = beside.empty() ? portTr("This is version 1.0.0, and it plays as it is. If you have extracted the update as well, add its folder the same way.")
+                                : portTrf("This is version 1.0.0, and it plays as it is. The update lies beside it. To play version 1.0.1, add that folder as well: %s", beside.c_str());
+    }
+    paper_cut::NoteVersions();
+}
+
+/** The update alone is added: to the chosen copy, else to the first that has none, else it is kept until there is one. */
+void AddUpdate(const char* path) {
+    const paper_cut::LauncherHost& host = *paper_cut::GetLauncherHost();
+    std::string update;
+    if (!host.findUpdate(path, &update)) {
+        return;
+    }
+    std::vector<std::string> copies = GetCopies();
+    char chosen[4096];
+    if (portLauncherChosenDisc(chosen, sizeof(chosen)) != 0) {
+        copies.insert(copies.begin(), chosen);
+    }
+    bool hasNewer = false;
+    for (const std::string& copy : copies) {
+        files::RomSource game;
+        files::RomVersion version;
+        if (!FindCopy(copy, &game, &version)) {
+            continue;
+        }
+        if (version == files::ROM_100) {
+            host.setUpdateOf(game.game, update);
+            paper_cut::NoteVersions();
+            s_Said = portTr("The update is added to your game, which is version 1.0.1 now.");
+            return;
+        }
+        hasNewer = true;
+    }
+    if (hasNewer) {
+        s_Said = portTr("Your game has this update already.");
+        return;
+    }
+    host.setUpdateOf("", update);
+    s_SaidState = 0;
+    s_Said = portTr("That is only the update. It is remembered: now add the folder of the game itself.");
+}
+
 // The games that only this one uses, in the order of the launcher's cards.
 const struct {
     const char* id;
@@ -334,13 +432,20 @@ const char* portRemakeLinkStatus(void) { return ""; }
 
 int portYourGamesIdentify(const char* path, PortGameFound* found) {
     *found = {};
-    std::string files, ignored;
+    files::RomSource game;
+    std::string ignored;
     const paper_cut::LauncherHost* const host = paper_cut::GetLauncherHost();
-    if (host != nullptr && host->findGame(path, &files, &ignored)) {
+    if (host != nullptr && host->findGame(path, &game, &ignored)) {
         found->kind = PORT_GAME_TTYD;
         found->ttyd = portVersionSelf();
         return found->kind;
     }
+    if (host != nullptr && host->findUpdate(path, &ignored)) {
+        found->kind = PORT_GAME_REMAKE;  // (files of this game that are no copy to play: here that is its update)
+        return found->kind;
+    }
+    // (dropped on the window, it is no mod: it is said what is needed in its place)
+    found->damaged = files::IsGamePackage(path) || files::IsRomContainer(path) ? 1 : 0;
     const char* const id = GetLinkOf(path);
     if (id != nullptr) {
         // (Sticker Star has no kind of its own there; the launcher only asks whether it is a game to link)
@@ -350,6 +455,17 @@ int portYourGamesIdentify(const char* path, PortGameFound* found) {
     return found->kind;
 }
 
+const char* portYourGamesAdvice(const char* path, int own) {
+    PortGameFound found;
+    if (portYourGamesIdentify(path, &found) == own) {
+        return nullptr;
+    }
+    // (the sentences for the kinds of files that this program knows, as in settings/features/your_games.cpp)
+    return found.kind == PORT_GAME_SPM    ? "That's Super Paper Mario, which has its own link: pick it there."
+           : found.kind == PORT_GAME_PM64 ? "That's Paper Mario 64, which has its own link: pick it there."
+                                          : nullptr;
+}
+
 int portYourGamesAddFound(const char* path, const PortGameFound* found) {
     s_Said.clear();
     s_SaidState = 1;
@@ -357,12 +473,16 @@ int portYourGamesAddFound(const char* path, const PortGameFound* found) {
         s_SaidState = 2;
         s_Said = portTr("Linking the game");
         Start(GetLinkOf(path), path, true);
+    } else if (found->kind == PORT_GAME_TTYD) {
+        TakeUpdateFor(path);
+    } else if (found->kind == PORT_GAME_REMAKE) {
+        AddUpdate(path);
     } else if (found->kind == PORT_GAME_NONE) {
-        std::string files;
+        files::RomSource game;
         const paper_cut::LauncherHost* const host = paper_cut::GetLauncherHost();
         s_SaidState = 0;
         if (host != nullptr) {
-            host->findGame(path, &files, &s_Said);
+            host->findGame(path, &game, &s_Said);
             s_Said = portTr(s_Said.c_str());
         }
     }
@@ -421,7 +541,7 @@ const char* portAuroraPickError(void) { return s_FileError; }
 #else
 int portAuroraPickDisc(char* out, size_t size) {
     const paper_cut::LauncherHost* const host = paper_cut::GetLauncherHost();
-    const std::string path = host != nullptr ? host->askForFile("*.z64;*.v64;*.n64;*.rvz;*.wia;*.3ds;*.cci;*.cia;*.ncch;*.iso;*.gcm") : "";
+    const std::string path = host != nullptr ? host->askForFile("*.bin;*.romfs;*.nup;*.z64;*.v64;*.n64;*.rvz;*.wia;*.3ds;*.cci;*.cia;*.ncch;*.iso;*.gcm") : "";
     snprintf(out, size, "%s", path.c_str());
     return path.empty() ? 0 : 1;
 }

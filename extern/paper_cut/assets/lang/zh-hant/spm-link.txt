@@ -1,0 +1,134 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Link your Super Paper Mario (port/settings/features/spm_link.cpp, port/src/common/spm_pc.c, wii_disc_pc.c, music.cpp; a Lab, spm_link)
+# Super Paper Mario's Pixls (spm_pixls_pc.c; Lab spm_pixls)
+# Super Paper Mario's Pixls in battle (spm_pixl_party_pc.c; Lab spm_pixl_partners)
+# Super Paper Mario's Pixls as your partners (spm_pixl_party_pc.c; Lab spm_pixl_party)
+
+Link Super Paper Mario
+連接Super Paper Mario
+
+Super Paper Mario
+Super Paper Mario
+
+Link your Super Paper Mario
+連接你的Super Paper Mario
+
+Your own Super Paper Mario (a folder Dolphin extracted, or an RVZ or WIA file) for its music; once on: Games and mods > Super Paper Mario, and Audio > Soundtrack.
+你自己的Super Paper Mario（Dolphin提取的資料夾，或RVZ、WIA檔案），用於它的音樂；開啟後：遊戲與模組 > Super Paper Mario，以及聲音 > 配樂。
+
+Super Paper Mario's
+Super Paper Mario的
+
+RVZ or WIA disc image
+RVZ或WIA光碟映像檔
+
+Linked: Super Paper Mario (%s, %s).
+已連接：Super Paper Mario（%s，%s）。
+
+release unknown
+版本未知
+
+Dolphin folder
+Dolphin資料夾
+
+%d music tracks, %d models
+%d首音樂，%d個模型
+
+Choose a folder...
+選擇資料夾...
+
+Choose an RVZ or WIA file...
+選擇RVZ或WIA檔案...
+
+Unlinked.
+已取消連接。
+
+Your own Super Paper Mario: a folder you extracted from your own disc with Dolphin, or an RVZ or WIA file of it. It's read on this device only; nothing from it is copied, uploaded or shared. A plain .iso or .wbfs file can't be used: its game data is encrypted.
+你自己的Super Paper Mario：用Dolphin從你自己的光碟提取的資料夾，或它的RVZ、WIA檔案。只在本裝置上讀取；不會複製、上傳或分享其中任何內容。普通的.iso或.wbfs檔案不能使用：其遊戲資料經過加密。
+
+Your Super Paper Mario
+你的Super Paper Mario
+
+Super Paper Mario music
+Super Paper Mario音樂
+
+Korea
+韓國
+
+Linked.
+已連接。
+
+Linked
+已連接
+
+That's a plain disc image, whose game data is encrypted: Paper Cut doesn't read those. Use a folder extracted from your own disc, or an RVZ or WIA file of it.
+這是普通光碟映像檔，遊戲資料經過加密：Paper Cut不讀取這類檔案。請使用從你自己光碟提取的資料夾，或它的RVZ、WIA檔案。
+
+That isn't a Wii game's files.
+這不是Wii遊戲的檔案。
+
+That image is compressed in a way Paper Cut doesn't read: convert it to RVZ with Zstandard.
+該映像檔的壓縮方式Paper Cut無法讀取：請用Zstandard轉換為RVZ。
+
+That image couldn't be read: it may be damaged.
+無法讀取該映像檔：可能已損壞。
+
+That couldn't be read.
+無法讀取。
+
+That isn't Super Paper Mario.
+這不是Super Paper Mario。
+
+Your own Super Paper Mario, read on this device only.
+你自己的Super Paper Mario，只在本裝置上讀取。
+
+Pick the folder Dolphin extracted from your disc.
+請選擇Dolphin從你的光碟提取的資料夾。
+
+Pick an RVZ or WIA file of your disc.
+請選擇你光碟的RVZ或WIA檔案。
+
+Your Super Paper Mario, found on this device. Choose it to link it.
+在本裝置上找到了你的Super Paper Mario。選擇它即可連接。
+
+Its music plays in the field and in battle (also Audio > Soundtrack).
+它的音樂在場上和戰鬥中播放（也在聲音 > 配樂中）。
+
+Super Paper Mario linked.
+已連接Super Paper Mario。
+
+Super Paper Mario's Pixls
+Super Paper Mario的Pixl
+
+A Pixl of your own linked Super Paper Mario floats beside Mario, and Tippi joins in on Tattles; once on: Games and mods > Super Paper Mario.
+你連接的Super Paper Mario中的一個Pixl飄在瑪利歐身邊，Tippi也會參與 Tattle ；開啟後：遊戲與模組 > Super Paper Mario。
+
+Following Pixl
+跟隨的Pixl
+
+This Pixl floats beside Mario in the field. Left and right choose.
+這個Pixl在場上飄在瑪利歐身邊。左右鍵選擇。
+
+Super Paper Mario's Pixls in battle
+戰鬥中的Super Paper Mario Pixl
+
+A Pixl of your own linked Super Paper Mario fights in a partner's place, with that partner's moves; once on: Games and mods > Super Paper Mario.
+你連接的Super Paper Mario中的一個Pixl代替同伴戰鬥，使用該同伴的招式；開啟後：遊戲與模組 > Super Paper Mario。
+
+Pixl in battle
+戰鬥中的Pixl
+
+This Pixl fights in the place of the partner shown, with that partner's moves. Left and right choose.
+這個Pixl代替所示同伴戰鬥，使用該同伴的招式。左右鍵選擇。
+
+Super Paper Mario's Pixls as your partners
+Super Paper Mario的Pixl作為同伴
+
+Each partner's place is taken by a Pixl of your own linked Super Paper Mario, in the field and in battle, with the partner's own abilities and moves; once on: Games and mods > Super Paper Mario.
+每位同伴的位置由你連接的Super Paper Mario中的一個Pixl取代，在場上和戰鬥中都是，使用同伴自己的能力和招式；開啟後：遊戲與模組 > Super Paper Mario。
+
+Pixls in the partners' places
+Pixl取代同伴
+
+This Pixl takes this partner's place in the field and in battle, with the partner's own abilities and moves. Left and right choose.
+這個Pixl在場上和戰鬥中取代該同伴，使用同伴自己的能力和招式。左右鍵選擇。

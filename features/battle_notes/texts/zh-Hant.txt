@@ -1,0 +1,4 @@
+BATTLE_NOTES_GRADE = 評價：{0}
+BATTLE_NOTES_GRADE_COIN = 評價：{0}   金幣 +{1}
+BATTLE_NOTES_GRADE_COINS = 評價：{0}   金幣 +{1}
+BATTLE_NOTES_LINE_SUPERGUARDS = 造成 {0}   受到 {1}   最佳一擊 {2}   回合 {3}   超級格擋 {4}

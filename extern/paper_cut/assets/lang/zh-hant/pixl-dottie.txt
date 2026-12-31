@@ -1,0 +1,38 @@
+# Pixls v2: Dottie, a full partner (pixl_dottie_pc.c): her moves, help lines and action commands
+# ("Shrink" and "Tiny Mario" are translated already: dungeon-master.txt, toggles.txt)
+
+Dot Pelt
+點點啄
+
+Dottie pecks an enemy. Press A as each peck lands for more.
+Dottie啄向一個敵人。每次啄中時按A，就能繼續啄。
+
+Shrink an enemy to weaken its attacks. Press A as the sparkles close.
+把一個敵人變小，削弱它的攻擊。閃光合攏時按A。
+
+Shrink Mario: enemies can hardly see him, but his attacks are weaker.
+把瑪利歐變小：敵人幾乎看不見他，但他的攻擊會變弱。
+
+Minimize
+全體縮小
+
+Shrink every enemy. Mash A to make it stick.
+把所有敵人變小。連按A讓效果生效。
+
+Dottie, the tiny Pixl. She shrinks you: walk into tiny doors and pipes, go unseen by foes, and run on water while you keep moving.
+小小的Pixl：Dottie。她能把你變小：走進小小的門和水管，不被敵人發現，只要不停下就能在水面上奔跑。
+
+Shrink, and press again to grow back. Tiny, foes can't see you and you can run on water.
+變小，再按一次變回原樣。變小時敵人看不見你，還能在水面上奔跑。
+
+Press A just as each peck lands to keep pecking!
+每次啄中時準確按A，就能繼續啄！
+
+Press A just as the sparkles close in!
+在閃光合攏的瞬間按A！
+
+Press A as fast as you can to fill the gauge!
+儘快連按A來填滿計量條！
+
+That's way too small to fit through...
+太小了，根本過不去……

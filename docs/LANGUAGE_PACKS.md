@@ -3,7 +3,7 @@
 A **language pack** translates Paper Cut Encore's own menus (the settings, the launcher) into a language of your own, or fixes the texts of a
 language it already has. It is a folder of plain text files in the mods folder: no rebuild, no tools.
 
-The game's own text (dialogue, items, the original menus) is not part of it: to change that, see [Mods](MODDING.md) (`texts/`).
+The game's own text (dialogue, items, the original menus) is not part of it: see [Translations](TRANSLATIONS.md).
 
 ## Where it goes
 
@@ -20,7 +20,7 @@ line under each. Pressed again after an update it adds the new ones at the end. 
 ## pack.txt
 
 `name` is what the list of languages shows. A `code` that the program has already (`de`, `fr`, `es`, `it`, `ja`,
-`ko`, `nl`, `pl`, `zh-hans` and so on) changes that language's texts. `fallback=es` takes what the pack lacks from another
+`ko`, `nl`, `pl`, `zh-hans`, `zh-hant` and so on) changes that language's texts. `fallback=es` takes what the pack lacks from another
 language than English, and `font=myfont.ttf` brings letters that the menus' font hasn't got.
 
 ## The texts

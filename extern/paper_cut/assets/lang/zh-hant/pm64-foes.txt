@@ -1,0 +1,29 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper Mario 64 enemies in the story (docs/ROM_EXTRAS.md)
+
+Paper Mario 64 enemies in the story
+劇情中的 Paper Mario64敵人
+
+Mixed
+混合
+
+All
+全部
+
+With your Paper Mario ROM linked: the story's fights can have Paper Mario's own enemies that fit the area (Goombas and Koopas in Petal Meadows, Dry Bones in the Palace...), wandering in the field as their sprites and fighting with Paper Mario's HP and attack scaled to the chapter. Mixed: some fights, the same ones every time; All: every fight they fit. Bosses and story-scripted fights stay as they are. From the next room.
+關聯 Paper Mario ROM 後：劇情中的戰鬥可能出現符合該區域的 Paper Mario 敵人（朵拉朵拉平原的 Goomba 和 Koopa Troopa、宮殿中的 Dry Bones……），在場景中以其精靈圖遊蕩，戰鬥時使用按章節調整的 Paper Mario HP 和攻擊力。混合：部分戰鬥，每次相同；全部：所有適合的戰鬥。頭目和劇情安排的戰鬥保持不變。從下一個房間開始生效。
+
+Paper Mario 64 bosses
+Paper Mario64頭目
+
+With your Paper Mario ROM linked: the boss rush ends with Paper Mario's bosses, as strong as the game's post-game, and they can be fought any time in Boss refights: Jr. Troopa, the Koopa Bros., Tutankoopa, Tubba Blubba, General Guy, Lava Piranha, Huff N. Puff, the Crystal King, Kammy Koopa and Bowser, drawn from your ROM. They also wait in Rogueport as the story reaches them. Not online.
+關聯 Paper Mario ROM 後：頭目連戰以 Paper Mario 的頭目收尾，強度與該遊戲通關後相同，並且隨時可以在頭目再戰中挑戰：Jr. Troopa、Koopa Bros.、Tutankoopa、Tubba Blubba、General Guy、Lava Piranha、Huff N. Puff、Crystal King、Kammy Koopa 和庫巴，均取自你的 ROM。劇情進行到時，它們也會在惡棍鎮等候。連線時不可用。
+
+Ordinary attacks can't get through that barrier. A Star Power special will break it!
+普通攻擊無法穿透那道屏障。用 Star Power 的 Special Moves 就能打破它！
+
+Bosses play their own music
+頭目播放自己的音樂
+
+With your Paper Mario ROM linked: each Paper Mario boss fights to its own battle theme from your ROM (the Koopa Bros.', Jr. Troopa's, Tubba Blubba's, Bowser's final battle and the rest), whatever the Soundtrack setting. Off: the game's boss music. Only you hear it.
+關聯 Paper Mario ROM 後：每個 Paper Mario 頭目戰都使用你的 ROM 中它自己的戰鬥曲（Koopa Bros.、Jr. Troopa、Tubba Blubba、庫巴最終戰等等），不受「原聲」設定影響。關：使用遊戲的頭目音樂。只有你能聽到。

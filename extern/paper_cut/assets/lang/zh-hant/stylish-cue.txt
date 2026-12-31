@@ -1,0 +1,13 @@
+# Stylish cue (port/src/common/stylish_cue_pc.c, port/settings/features/battle_notes.cpp): an English line, then its translation, then a blank line.
+
+Stylish cue
+華麗動作提示
+
+In any battle, a star grows over Mario or the partner and blinks while a press of {A} would make the move Stylish, for more Star Power from the crowd.
+任何戰鬥中，瑪利歐或夥伴頭上會出現一顆漸漸變大的星星，在按{A}能做出華麗動作的時機閃爍，從觀眾那裡獲得更多星之力。
+
+A star over Mario or the partner blinks while a Stylish press would count.
+在能按出華麗動作的時機，瑪利歐或夥伴頭上的星星會閃爍。
+
+A star can show when a press would make a move Stylish: Settings, Accessibility, Action commands.
+可以用星星顯示何時按鍵能做出華麗動作：設定、輔助功能、動作指令。

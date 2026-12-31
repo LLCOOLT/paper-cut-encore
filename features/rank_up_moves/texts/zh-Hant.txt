@@ -1,0 +1,5 @@
+RANK_UP_MOVES_LEGEND_RANK = 傳說階級
+RANK_UP_MOVES_LEGEND_RANK_ABOUT = 德亞兒用6個太陽之力再次強化究極階級的同伴：\nHP提升，並學會一個新招式。每次到達\n第100層，屍骨巴巴的寶藏都有6個。
+RANK_UP_MOVES_NEXT = 下一階級：{0}
+RANK_UP_MOVES_COST = {0} FP
+RANK_UP_MOVES_NONE = 沒有更多招式可學

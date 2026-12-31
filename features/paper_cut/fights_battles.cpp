@@ -676,6 +676,8 @@ const char* portPuzzleStartRefusal(void) {
 // ---------------------------------------------------------------------------------------------------------------------
 
 // Paper Cut's own, so that a battle's code means the same in both games.
+int portMadeItemsKnown(void) { return pce::features::IsInGame() ? 1 : 0; }
+
 const PortMadeArea* portMadeCatalog(int area) {
     static PortMadeArea s_Areas[PORT_MADE_AREAS];
     static std::vector<PortMadeStage> s_Stages[PORT_MADE_AREAS];

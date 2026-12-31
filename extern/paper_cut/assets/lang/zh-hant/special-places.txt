@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Special places (port/src/common/special_places_pc.c, the Journal's map with fast travel: port/src/aurora/warp_map_aurora.c)
+
+Special places
+特殊地點
+
+Bowser's Castle
+庫巴城堡
+
+Bowser's stage 1
+庫巴關卡1
+
+Bowser's stage 2
+庫巴關卡2
+
+Bowser's stage 3
+庫巴關卡3
+
+Back to where you came from
+回到原來的地方
+
+{A}: go there. {B}: back.
+{A}：前往。{B}：返回。
+
+Off in Console-accurate mode.
+主機還原模式中關閉。
+
+Not seen in the story yet.
+劇情中還沒見過。
+
+{X}: leave, back to where Mario came from.
+{X}：離開，回到瑪利歐原來的地方。
+
+Bowser's Castle: the far door leads back.
+庫巴城堡：遠處的門通往回去的路。

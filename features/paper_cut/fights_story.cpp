@@ -94,7 +94,7 @@ int IsMet(const PortBingoGoal* goal, void*) {
 pce::features::EachFrame s_Frame([] {
     static unsigned s_Tick = 0;
     // A mode's Mario isn't the file's, and what he has counts for no card.
-    if (portBingoSeed()[0] == '\0' || !IsFileInPlay() || pce::features::IsModeOn()) {
+    if (portBingoSeed()[0] == '\0' || !IsFileInPlay() || pce::features::IsModeOn() || !pce::bingo::IsCardOfFile()) {
         return;
     }
     if (++s_Tick % 15 == 0) {  // four times a second is plenty
@@ -105,7 +105,7 @@ pce::features::EachFrame s_Frame([] {
 }  // namespace
 
 void pce::bingo::Check() {
-    if (IsFileInPlay()) {
+    if (IsFileInPlay() && IsCardOfFile()) {
         portBingoCheck(IsMet, nullptr);
     }
 }

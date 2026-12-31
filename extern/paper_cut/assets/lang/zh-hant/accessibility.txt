@@ -1,0 +1,59 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Colour-blind filters and captions for sounds (port/settings/features/accessibility.cpp) (Deutsch)
+
+Colour-blind filter
+色盲濾鏡
+
+Shifts the colours your eyes mix up into ones you can tell apart, over the whole picture.
+在整個畫面上，把你的眼睛容易混淆的顏色轉換為可以區分的顏色。
+
+Protanopia (red-blind)
+紅色盲
+
+Deuteranopia (green-blind)
+綠色盲
+
+Tritanopia (blue-blind)
+藍色盲
+
+Filter strength
+濾鏡強度
+
+Captions for sounds
+聲音字幕
+
+Short captions low on the screen for the sounds that tell you something: an enemy noticing you, a hidden block, a Star Piece, a guard, a door or switch out of sight.
+在螢幕下方為傳達資訊的聲音顯示簡短字幕：敵人發現你、隱藏方塊、Star Pieces、格擋、視野外的門或開關。
+
+! Someone noticed you
+！有人發現了你
+
+? Someone is puzzled
+？有人感到疑惑
+
+A hidden block appears
+隱藏方塊出現
+
+A Star Piece pops out
+Star Pieces 冒出
+
+Guarded
+格擋
+
+Superguard!
+Superguard！
+
+A door opens
+門開啟了
+
+A door closes
+門關上了
+
+A switch clicks
+開關咔嗒一聲
+
+A lock opens
+鎖開啟了
+
+How far the filter moves the colours.
+濾鏡改變顏色的程度。

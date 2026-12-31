@@ -1,0 +1,110 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper Mario 64 extras: the boss rush's Start at, the Paper Mario 64 boss list and board, partners by beating their boss, bosses scaled to your level, the ROM unlinked (modes.cpp, pm64_media.cpp, pm64_link.cpp, pm64_board_aurora.c, pause_online_aurora.c, pm64_badges_aurora.c)
+
+Start at
+起點
+
+The start (Lord Crump)
+從頭開始（Lord Crump）
+
+Paper Mario 64 bosses only
+僅 Paper Mario64的頭目
+
+Where the rush begins: from the start, at any boss, or with Paper Mario 64's bosses only (from Jr. Troopa). A best time counts only from the start.
+連戰從哪裡開始：從頭、從任意頭目，或僅 Paper Mario64的頭目（從 Jr. Troopa 開始）。只有從頭開始才記錄最佳時間。
+
+Where the rush begins: from the start, at any boss, or with Paper Mario 64's bosses only (from Jr. Troopa). Left and right choose.
+連戰從哪裡開始：從頭、從任意頭目，或僅 Paper Mario64的頭目（從 Jr. Troopa 開始）。左右鍵選擇。
+
+Paper Mario 64's bosses can be fought any time; losing to one just brings you back.
+Paper Mario64的頭目隨時可以挑戰；輸了只會把你送回來。
+
+Paper Mario 64 boss list
+Paper Mario64頭目列表
+
+Each of Paper Mario's bosses on its own (scaled to your level, or as strong as the post-game: the setting below), then back where you were. Losing just brings you back. A star: beaten on this file. Also on the board at the Star Haven corner of Rogueport's plaza.
+單獨挑戰 Paper Mario 的每個頭目（按你的等級調整，或與通關後同樣強：見下方設定），之後回到原處。輸了只會把你送回來。星標：已在此存檔中擊敗。也可以在惡棍鎮廣場星之港灣角落的公告板上挑戰。
+
+%s and %s
+%s 和 %s
+
+brings %s
+帶來 %s
+
+%d of %d beaten
+已擊敗 %d / %d
+
+Beaten
+已擊敗
+
+beaten
+已擊敗
+
+Bosses: Scale to your level
+頭目：按你的等級調整
+
+Paper Mario 64 bosses fought from the boss list, the board or Boss refights match Mario's level, never stronger than in Paper Mario. Off: as strong as the post-game. The boss rush keeps its own rules.
+從頭目列表、公告板或頭目再戰中挑戰的 Paper Mario64頭目會配合瑪利歐的等級，不會比 Paper Mario 中更強。關：與通關後同樣強。頭目連戰保持自己的規則。
+
+Paper Mario 64 isn't linked: its partners and items show as TTYD's until you link it again.
+未關聯 Paper Mario64：在重新關聯之前，它的同伴和道具會顯示為 TTYD 的樣子。
+
+PAPER MARIO 64'S BOSSES\nEach one on its own, then back here. Who will you fight?<o>
+Paper Mario64的頭目\n單獨挑戰每一個，之後回到這裡。你要和誰戰鬥？<o>
+
+More...
+更多……
+
+Back...
+返回……
+
+Never mind
+算了
+
+How will you fight?<o>
+要怎麼戰鬥？<o>
+
+Mid-game loadout
+中期配裝
+
+Late game loadout
+後期配裝
+
+Not now.
+現在不了。
+
+Link your Paper Mario ROM first.
+請先關聯你的 Paper Mario ROM。
+
+No such boss.
+沒有這個頭目。
+
+A Paper Mario badge. Link your Paper Mario ROM again to see it as it is.
+Paper Mario 的徽章。重新關聯你的 Paper Mario ROM 即可看到它原本的樣子。
+
+Win partners from their bosses
+從頭目手中贏得同伴
+
+Each Paper Mario partner waits with its chapter's boss, which comes to Rogueport as the story reaches it (mostly once its TTYD partner has joined): beat the boss there or from the Paper Mario 64 boss list, and the partner joins you. A partner who already joined stays.
+每位 Paper Mario 的同伴都和其章節的頭目在一起，劇情進行到那裡時頭目會來到惡棍鎮（多數在對應的 TTYD 同伴加入之後）：在那裡或從 Paper Mario64頭目列表中擊敗頭目，同伴就會加入你。已經加入的同伴會留下。
+
+Koopa Bros. (rematch)
+Koopa Bros.（再戰）
+
+Last fight
+最後一戰
+
+First fight
+第一戰
+
+Jr. Troopa: his last fight (three forms) or his first, the prologue's (plain Jr. Troopa, a few HP).
+Jr. Troopa：他的最後一戰（三種形態），或序幕中的第一戰（普通的 Jr. Troopa，HP 很少）。
+
+Which of his fights?<o>
+要挑戰他的哪一戰？<o>
+
+His last fight
+他的最後一戰
+
+His first fight
+他的第一戰

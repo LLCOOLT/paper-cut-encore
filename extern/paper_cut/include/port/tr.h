@@ -1,7 +1,7 @@
 #pragma once
 /* The port's own menus in the player's language (core/settings/tr.cpp):
  * English, Deutsch, Français, Español, Italiano, Japanese, Português (Brasil), Russian, Polish, Dutch,
- * Simplified Chinese or Korean (the menus only: the game's story stays the disc's), from Language >
+ * Simplified or Traditional Chinese or Korean (the menus only: the game's story stays the disc's), from Language >
  * Menu language (Auto: the JP release's Japanese, the EU release's text
  * language, otherwise the computer's). The translations are kept by their
  * English text (port/assets/lang/<code>.txt, tools/port/gen_lang.py), so a
@@ -31,7 +31,7 @@ extern "C" {
 extern const char* (*gPortTextWords)(const char* english);
 
 /* the menu language: 0 English, 1 Deutsch, 2 Français, 3 Español, 4 Italiano, 5 Japanese,
- * 6 Português (Brasil), 7 Russian, 8 Polish, 9 Dutch, 10 Simplified Chinese, 11 Korean, 12 and on the language
+ * 6 Português (Brasil), 7 Russian, 8 Polish, 9 Dutch, 10 Simplified Chinese, 11 Korean, 12 Traditional Chinese, 13 and on the language
  * packs' own languages (Russian, Polish, Chinese and Korean drawn in the bundled Noto fonts, in the game's
  * windows too: core/include/port/font_ext.h) */
 int portTrLanguage(void);
@@ -114,6 +114,7 @@ static inline void portDateShownYmd(int year, int month, int day, char* out, siz
             return;
         case 5:
         case 10: /* (Chinese) */
+        case 12:
             snprintf(out, size, "%04d/%02d/%02d", year, month, day);
             return;
         case 7: /* Russian, Polish */

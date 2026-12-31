@@ -16,4 +16,4 @@ LAUNCHER_PREPARING = Getting the game ready:
 LAUNCHER_STOP = Stop getting the game ready?\nIt starts from the beginning the next time.
 LAUNCHER_NOT_WRITTEN = The settings can't be written.
 LAUNCHER_LATER = These are the options of the menu in the game. You can change them there at any time.
-LAUNCHER_ABOUT = Paper Cut Encore is a native port of Paper Mario: The Thousand-Year Door (Nintendo Switch 1.0.1), built from your own copy of the game.
+LAUNCHER_ABOUT = Paper Cut Encore is a reverse-engineered reimplementation that plays your own copy of Paper Mario: The Thousand-Year Door (Nintendo Switch).

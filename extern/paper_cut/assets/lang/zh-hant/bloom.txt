@@ -1,0 +1,14 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# bloom: see tools/port/gen_lang.py
+
+Bloom
+泛光
+
+A glow around the bright parts of the scene: lamps, sparkles, the sky. Soft barely shows; Dreamy blooms like an old storybook film. The HUD and text stay sharp.
+場景明亮部分周圍的光暈：燈光、閃光、天空。「柔和」幾乎看不出；「夢幻」如同老式繪本電影般朦朧。HUD和文字保持清晰。
+
+Strong
+強烈
+
+Dreamy
+夢幻

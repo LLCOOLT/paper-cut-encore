@@ -12,6 +12,8 @@
 #include <string.h>
 
 static u16 sLastButtons;
+static unsigned char* sChapters; /* each file loaded: the chapter played again it went on in, 0 none */
+static size_t sChapterCount, sChapterCap, sChapterAt;
 static int sPadIn[PORT_REPLAY_PADS]; /* the last read's controllers connected, as the replay has them */
 
 int portReplayPadConnected(int port) {

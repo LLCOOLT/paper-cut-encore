@@ -1,0 +1,17 @@
+# Paper Cut: Dojo: what to practise against: an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+A Glitz Pit fighter
+鬥技場的對手
+
+A boss's attack
+頭目的攻擊
+
+A Glitz Pit fighter as a dummy, or one attack of a boss you've faced, again and again in its own fight.
+讓鬥技場的對手當陪練，或者反覆練習你已遇到過的某個頭目的一招，就在它自己的戰鬥中。
+
+A boss you've faced: its own fight on its own stage. It never falls.
+你遇到過的頭目：在它自己的舞台上進行它自己的戰鬥。它永遠不會倒下。
+
+One of its attacks you've seen (its Guard notes): the boss makes only that one. An attack of a later form waits until that form is out.
+你見過的它的某一招（見防禦筆記）：頭目只會使用這一招。之後形態的招式要等到那個形態出現才會使用。

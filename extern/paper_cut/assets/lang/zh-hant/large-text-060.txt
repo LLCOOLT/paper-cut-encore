@@ -1,0 +1,14 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0's large text (port/settings/features/large_text.cpp; port/src/common/large_text_pc.c, src/driver/msgdrv.c, src/window/win_root.c) (Deutsch)
+
+Large text
+大號文字
+
+Makes text bigger on Paper Cut's pages, in the Start menu and in the game's message windows. The game's own lists and signs keep their size.
+放大 Paper Cut 頁面、開始選單和遊戲資訊視窗中的文字。遊戲自身的列表和告示牌保持原有大小。
+
+175%
+175%
+
+200%
+200%

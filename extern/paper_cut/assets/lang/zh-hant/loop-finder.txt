@@ -1,0 +1,76 @@
+# Loop finder in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Loop finder
+循環點尋找
+
+Find a clean loop point for your own music files: Settings, Audio, Loop finder.
+為你自己的音樂檔案找到乾淨的循環點：設定，聲音，循環點尋找。
+
+Music folder: a clean loop point found for your own music, heard and nudged.
+音樂資料夾：為你自己的音樂找到乾淨的循環點，可試聽和微調。
+
+Picks a clean loop point for one of your music files by itself: listen to the seam, nudge it, keep it. Your file isn't changed.
+自動為你的音樂檔案挑選乾淨的循環點：試聽銜接處，微調，然後儲存。你的檔案不會被修改。
+
+Look for files again
+重新尋找檔案
+
+No music files in the music folder yet.
+音樂資料夾中還沒有音樂檔案。
+
+File
+檔案
+
+Pick a file
+選擇檔案
+
+loop kept
+循環已儲存
+
+Listening for the loop...
+正在尋找循環點...
+
+Find a loop
+尋找循環
+
+Use its own tags
+使用檔案自帶標記
+
+The kept loop is gone: the file loops at its own tags, or as a whole.
+已儲存的循環已刪除：檔案將按自帶標記循環，或整首循環。
+
+Loop: %s to %s (of %s), %d%% alike
+循環：%s 至 %s（共 %s），相似度 %d%%
+
+Its own tags: %s to %s
+自帶標記：%s 至 %s
+
+Start
+開始
+
+End
+結束
+
+Listen to the seam
+試聽銜接處
+
+Keep this loop
+儲存此循環
+
+Kept: the file loops there from the next time it plays.
+已儲存：下次播放時，檔案將在該處循環。
+
+The file couldn't be read.
+無法讀取該檔案。
+
+The file is too short to find a loop in (it needs a part that plays twice).
+檔案太短，無法找到循環（需要有一段內容出現兩次）。
+
+No part of the file plays twice: it loops as a whole.
+檔案中沒有重複出現的部分：將整首循環。
+
+No loop could be placed inside the file.
+無法在檔案中確定循環點。
+
+The sound device couldn't be opened to play it.
+無法開啟聲音裝置來播放。

@@ -1,0 +1,13 @@
+# The rename pass (settings regroup): labels that changed while the old line stays in use elsewhere (port/settings/settings_layout.cpp).
+
+Fuse badges
+合成徽章
+
+Allow Showdown
+允許決戰
+
+Named states
+命名存檔
+
+Design a badge of your own and share it as a code.
+設計你自己的徽章，並以代碼分享。

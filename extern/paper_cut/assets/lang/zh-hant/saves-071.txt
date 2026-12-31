@@ -1,0 +1,4 @@
+# Continue or a crash-safe snapshot of a play that isn't the card's File 4 (port/src/common/warp_pc.c)
+
+File 4 holds another save, so autosave is off here. A Save Block saves this game over it.
+存檔4中是另一份存檔，因此這裡不會自動存檔。使用存檔方塊會用當前遊戲覆蓋它。

@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Crash reports sent with a click (port/settings/features/crash_report.cpp): see tools/port/gen_lang.py
+
+A report of where it crashed was saved. Send it to Paper Cut on GitHub, save it as a zip, or copy it for whoever is helping you.
+已儲存一份崩潰位置的報告。可傳送到Paper Cut的GitHub、儲存為zip，或複製給正在幫助你的人。
+
+Report on GitHub
+在GitHub上報告
+
+Save as a zip...
+儲存為zip...
+
+Opened in your browser: read it, add what you were doing, and submit it there if you like.
+已在瀏覽器中開啟：閱讀內容，補充你當時在做什麼，願意的話在那裡提交。
+
+A new issue on Paper Cut's GitHub, filled in. Nothing is sent until you submit it there.
+在Paper Cut的GitHub上新建一個已填好的問題。在那裡提交前不會傳送任何內容。
+
+It holds the version, the system, the graphics card and where it crashed; your name is taken out of folder paths.
+其中包含版本、系統、顯示卡和崩潰位置；資料夾路徑中的你的名字會被去除。
+
+Saved: 
+已儲存：
+
+The zip couldn't be saved there.
+無法在那裡儲存zip。
+
+Crash reports
+崩潰報告
+
+Crash notice at start
+啟動時提示崩潰
+
+After a crash, the next start offers to send its report. Off: no notice; the report is still kept here under Crash reports.
+崩潰後，下次啟動時會提示傳送報告。關：不提示；報告仍儲存在此處的「崩潰報告」中。

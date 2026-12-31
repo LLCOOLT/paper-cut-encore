@@ -1,0 +1,38 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# places-060 (GitHub #48, #74, #76, #77, #80, #81): see tools/port/gen_lang.py
+
+Bowser's places in Special places
+特別地點中的庫巴地點
+
+With fast travel on, the Journal's map's Special places also lists Bowser's Castle and his three stages, each once the story has shown it: played as Bowser, and the story stays as it was.
+開啟快速旅行後，旅行記錄地圖的「特別地點」還會列出庫巴城堡和他的三個關卡，各自在劇情展示過之後出現：以庫巴身份遊玩，劇情保持不變。
+
+Bowser's Castle and his three stages on the Journal's map's Special places list; on or off: Helpers > Travel and maps.
+在旅行記錄地圖的「特別地點」中加入庫巴城堡和他的三個關卡；開關：輔助 > 旅行與地圖。
+
+The cannon to the Moon after the ending
+通關後的月球大炮
+
+Once the game is beaten, Fahr Outpost's mayor offers the cannon again: Mario flies to the Moon and lands by its first crater. The story stays as it was.
+通關遊戲後，邊境之村的村長會再次提供大炮：瑪利歐飛往月亮，降落在第一個隕石坑旁。劇情保持不變。
+
+After the ending, Fahr Outpost's cannon flies Mario to the Moon again; on or off: Extras > After the story.
+通關後，邊境之村的大炮可以再次把瑪利歐送上月亮；開關：額外內容 > 通關後。
+
+Shall we fire you\nto the Moon again?
+要再把你發射到月亮上去嗎？
+
+Fire away!
+發射吧！
+
+Rest in Mario's top bunk
+在瑪利歐的上鋪休息
+
+On a visit to Mario's house from Special places, {A} at the bunk bed lets Mario rest on the top bunk, as at an inn: HP, FP and the partners restored, free.
+從「特別地點」拜訪瑪利歐的家時，在雙層床前按 {A} 可以讓瑪利歐在上鋪休息，就像在旅館一樣：恢復 HP、FP 和同伴，免費。
+
+On a Special places visit, Mario can rest on his house's top bunk as at an inn; on or off: Helpers > Travel and maps.
+從「特別地點」拜訪時，瑪利歐可以像在旅館一樣在家裡的上鋪休息；開關：輔助 > 旅行與地圖。
+
+Take a rest on the top bunk?
+要在上鋪休息一下嗎？

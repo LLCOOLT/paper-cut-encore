@@ -1,0 +1,76 @@
+# Adventure setup (port/src/aurora/adventure_setup_aurora.c, port/settings/features/cosmetics.cpp): an English line, then its translation, then a blank line.
+
+New adventure - File %d
+新的冒險 - 存檔%d
+
+Style
+風格
+
+Hero
+主角
+
+With comforts
+帶便利功能
+
+Custom...
+自訂...
+
+Brothers
+兄弟
+
+Randomizer...
+隨機器...
+
+Archipelago...
+Archipelago...
+
+Copy from
+複製自
+
+Mirror
+鏡像
+
+Challenge rules...
+挑戰規則...
+
+Challenge rules
+挑戰規則
+
+Begin
+開始
+
+This file: %s
+此存檔：%s
+
+Every rule on its own, in Settings. {B} there comes back here.
+在設定中逐條調整規則。在設定裡按{B}回到這裡。
+
+Opens its page in Settings. {B} there comes back here.
+開啟設定中對應的頁面。在設定裡按{B}回到這裡。
+
+The day's seed and its two rules, the same for everyone. {A}: set it for this new file.
+今日種子和它的兩條規則，所有人都一樣。{A}：為這個新存檔設定。
+
+Today's seed is set. {A}: put your own randomizer and challenge settings back.
+今日種子已設定。{A}：恢復你自己的隨機器和挑戰設定。
+
+Not on this version.
+此版本沒有。
+
+Start this file. Every choice here can be changed later in Settings.
+開始此存檔。這裡的每項選擇以後都能在設定中更改。
+
+Brothers mode can't be turned off now.
+現在無法關閉兄弟模式。
+
+The randomizer starts with the game's next start. Press {A} again to restart now, then begin the file.
+隨機器從下次啟動遊戲時生效。再按一次{A}立即重啟，然後開始存檔。
+
+The randomizer starts with the game's next start. Close and reopen the app, then begin the file.
+隨機器從下次啟動遊戲時生效。請關閉並重新開啟應用程式，然後開始存檔。
+
+Starts with the game's next start.
+從下次啟動遊戲時生效。
+
+Mario's, the partners' and the status bar's colours, shown on them as you pick. {A}: open the Wardrobe.
+瑪利歐、夥伴和狀態列的顏色，挑選時直接顯示在他們身上。{A}：開啟衣櫥。

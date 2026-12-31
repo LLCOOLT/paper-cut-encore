@@ -1,0 +1,14 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The PM64 partners drawn as TTYD paper models or as their sprites (0.5.1: pm64_link.cpp, pm64_models_pc.c)
+
+Partners' look
+同伴外觀
+
+Thousand-Year Door paper (default)
+Thousand-Year Door 紙片（預設）
+
+Paper Mario 64 sprites
+Paper Mario64精靈圖
+
+How the Paper Mario 64 partners are drawn: as paper models in the Thousand-Year Door's style that move as their sprites do, or as their own Paper Mario sprites.
+Paper Mario64同伴的繪製方式：Thousand-Year Door 風格的紙片模型、按其精靈圖的方式動起來，或者使用它們原本的 Paper Mario 精靈圖。

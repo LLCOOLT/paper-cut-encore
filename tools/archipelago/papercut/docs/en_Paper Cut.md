@@ -15,6 +15,7 @@ the same slot can be played with either. The story plays as the game has it: not
 
 Achievements that need a second player, or many hours of play, are checks only when the options say so. A check that
 the game you play it with doesn't have counts as done as soon as the slot is played.
+The few a file can miss for good (*Early Bird* and the challenge seals) aren't checks.
 
 ## What are the items?
 

@@ -63,7 +63,7 @@ bool s_IsHostOwn = false;  // the host has said so, by telling his
 
 bool IsOn() {
     const bool isPicked = GetRoom().isHost() ? IsEachInOwnGame() : s_IsHostOwn;
-    return GetRoom().isInRoom() && isPicked && !IsWorldShared() && !features::IsModeOn() && !pce_IsGuestFile();
+    return GetRoom().isInRoom() && isPicked && !IsWorldShared() && !IsFileLent() && IsFileOwn() && !pce_IsGuestFile();
 }
 
 void Take(const Room::Message& message) {

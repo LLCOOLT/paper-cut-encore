@@ -1,3 +1,0 @@
-RECOMP_ACHIEVEMENTS_TITLE = RecompLauncher achievements
-RECOMP_ACHIEVEMENTS_ON = Send achievements to RecompLauncher
-RECOMP_ACHIEVEMENTS_ON_ABOUT = Reports earned achievements and leaderboard times to RecompLauncher while running from it.

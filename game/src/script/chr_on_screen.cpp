@@ -25,6 +25,13 @@ static const f32 SCREEN_MARGIN = 1.05f;
  * taken across the view: from its foot on one side to above its head on the other.
  */
 bool IsInScreen(ChrHandle handle, f32 expand_w, f32 expand_h) {
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (handle.get() == nullptr) {
+        as::Context::current()->done();
+        return false;
+    }
+#endif
     gfx::Camera* camera = ::g_Wld->m_GfxObj->getCamera3d();
     const gfx::cam::View* view = camera->m_View;
     math::Vec3 up(view->m_Up._v);

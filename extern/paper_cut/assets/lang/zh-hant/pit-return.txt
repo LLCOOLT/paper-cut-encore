@@ -1,0 +1,23 @@
+# pit-return: Back to your Pit floor (port/src/aurora/pit_return_aurora.c); see tools/port/gen_lang.py
+
+Back to your Pit floor
+回到你的 Pit 樓層
+
+Leave the Pit of 100 Trials by a rest floor's pipe, and your next visit can go straight down to that floor.
+從休息樓層的水管離開100層地下城，下次進入時可以直接下到那一層。
+
+Leave the Pit of 100 Trials by a rest floor's pipe and the next visit can start on that floor.
+從休息樓層的水管離開100層地下城，下次進入時可以從那一層開始。
+
+Leave the Pit of 100 Trials by a rest floor's pipe, and your next visit can start there.
+從休息樓層的水管離開100層地下城，下次進入時可以從那裡開始。
+
+You left the Pit by floor %d's pipe last time. Go straight down to that rest floor?
+上次你從第 %d 層的水管離開了 Pit。直接下到那個休息樓層嗎？
+
+Down to floor %d
+下到第 %d 層
+
+From floor 1
+從第 1 層開始
+

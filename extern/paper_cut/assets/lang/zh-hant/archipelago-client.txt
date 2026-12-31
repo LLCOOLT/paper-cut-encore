@@ -1,0 +1,48 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Archipelago's built-in client (port/archipelago/ap_native.cpp, ttyd_ap.cpp) and its Start menu page (port/settings/features/archipelago_page.cpp)
+
+DeathLink
+DeathLink
+
+As the slot says
+按欄位設定
+
+The Archipelago server's address and port (archipelago.gg:38281).
+Archipelago 伺服器的位址和連接埠（archipelago.gg:38281）。
+
+Your name in the multiworld, as the room's host gave it.
+你在多世界中的名字，即房主給你的名字。
+
+The room's password, when it has one.
+房間的密碼（如有）。
+
+When one player falls, everyone does: as the slot's options say, on or off.
+一名玩家倒下時，所有人都倒下：按欄位選項開啟或關閉。
+
+Items others find for you arrive in the field; what you find goes to them.
+別人為你找到的道具會在場景中送達；你找到的則送給他們。
+
+Disconnected.
+已斷開連線。
+
+Type the server and your slot first.
+請先輸入伺服器和你的欄位。
+
+Received %s from %s.
+收到了 %s（來自 %s）。
+
+Received %s.
+收到了 %s。
+
+No room for %s: it comes once there's room.
+沒有空位放 %s：有空位時會送達。
+
+Found %s for %s.
+找到了 %s（屬於 %s）。
+
+DeathLink: another player fell, and so do you.
+DeathLink：另一名玩家倒下了，你也一樣。
+
+Found %s (Paper Mario 64).
+找到了 %s（紙片瑪利歐64）。
+

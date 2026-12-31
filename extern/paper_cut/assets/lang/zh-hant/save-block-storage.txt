@@ -1,0 +1,23 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# save-block-storage: see tools/port/gen_lang.py
+
+What would you like to do?
+你想做什麼？
+
+Store items
+寄放道具
+
+Take out items
+取出道具
+
+You have no items to store.
+你沒有可寄放的道具。
+
+The storage is full.
+寄放處已滿。
+
+Nothing is stored.
+什麼都沒有寄放。
+
+Your bag is full.
+你的揹包滿了。

@@ -115,6 +115,10 @@ static int sTick; /* frames while up: the shake and the drawing's own time */
 static unsigned short sUsed[64];
 static int sUsedN;
 
+int portQuizShowHolds(void) { /* (port/field_windows.h) */
+    return sOwnLevel;
+}
+
 int portQuizShowActive(void) {
     return S.state != Z_OFF;
 }
@@ -2053,6 +2057,7 @@ void portQuizShowFrame(void) {
     music();
     if (S.state != Z_OFF) {
         portQuizGameQueue();
+        portUiTopNoticesOver();
     }
     netSend();
 }

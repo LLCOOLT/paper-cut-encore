@@ -26,7 +26,10 @@
 #include <bcrypt.h>
 #include <winhttp.h>
 #elif !defined(IS_APP_ONLY)
+#include <errno.h>
+#include <fcntl.h>
 #include <limits.h>
+#include <sys/file.h>
 #include <sys/wait.h>
 #include <unistd.h>
 #ifdef __APPLE__
@@ -367,6 +370,60 @@ bool IsJunction(const std::filesystem::path& folder) {
     return (found.dwFileAttributes & FILE_ATTRIBUTE_REPARSE_POINT) != 0 && IsReparseTagNameSurrogate(found.dwReserved0);
 #else
     (void)folder;
+    return false;
+#endif
+}
+
+FileLock::FileLock(const std::string& path) {
+#if defined(IS_APP_ONLY)
+    (void)path;
+#elif defined(_WIN32)
+    for (int i = 0; i < 100 && !m_IsHeld; i++) {
+        const HANDLE file = CreateFileW(Widen(path).c_str(), GENERIC_WRITE | DELETE, 0, nullptr, OPEN_ALWAYS,
+                                        FILE_ATTRIBUTE_NORMAL | FILE_FLAG_DELETE_ON_CLOSE, nullptr);
+        const DWORD error = GetLastError();
+        if (file != INVALID_HANDLE_VALUE) {
+            m_File = intptr_t(file);
+            m_IsHeld = true;
+        } else if (error != ERROR_SHARING_VIOLATION && (error != ERROR_ACCESS_DENIED || i >= 20)) {
+            return;  // (denied for a moment too, while the file of a lock just let go is on its way out)
+        } else {
+            Sleep(50);
+        }
+    }
+#else
+    for (int i = 0; i < 100 && !m_IsHeld; i++) {
+        const int file = open(path.c_str(), O_RDWR | O_CREAT | O_CLOEXEC, 0644);
+        if (file < 0) {
+            return;
+        }
+        if (flock(file, LOCK_EX | LOCK_NB) == 0 || (errno != EWOULDBLOCK && errno != EINTR)) {  // (or a disk without locks)
+            m_File = file;
+            m_IsHeld = true;
+        } else {
+            close(file);
+            usleep(50000);
+        }
+    }
+#endif
+}
+
+FileLock::~FileLock() {
+    if (m_IsHeld) {
+#if defined(IS_APP_ONLY)
+#elif defined(_WIN32)
+        CloseHandle(HANDLE(m_File));
+#else
+        close(int(m_File));
+#endif
+    }
+}
+
+bool SwapNames(const std::string& a, const std::string& b) {
+#if defined(__APPLE__) && !defined(IS_APP_ONLY) && defined(RENAME_SWAP)
+    return renamex_np(a.c_str(), b.c_str(), RENAME_SWAP) == 0;
+#else
+    (void)a, (void)b;
     return false;
 #endif
 }

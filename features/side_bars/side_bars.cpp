@@ -32,7 +32,6 @@
 
 using namespace pce::hud;
 
-extern "C" int gPortTrackerIsDrawn;     // extern/paper_cut/settings/features/gameplus2.cpp
 extern "C" int portSettingsIsOpen(void);
 
 namespace {
@@ -41,23 +40,6 @@ const pce::paper_cut::Setting s_IsBlurred("side_bars");
 const pce::paper_cut::Setting s_HasInfo("side_bar_info");
 const pce::paper_cut::Setting s_Counters("side_bar_counters");
 const pce::paper_cut::Setting s_TrackerScope("collectible_tracker_scope");
-
-const bool s_IsAdded = [] {
-    static const char* const s_Names[] = {"Off", "This room", "This area", "Whole game"};
-    portSettingsDeclare("side_bar_counters", 3, 0, 3);
-    portSettingsAddChoice("Display", "Side bar counters",
-                          "Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, "
-                          "Tattles and recipes too.",
-                          0, "side_bar_counters", s_Names, 4,
-                          "side bars pillarbox 4:3 star piece shine sprite badge tattle recipe counter collectible hud");
-    portSettingsDeclare("collectible_tracker_scope", 0, 0, 2);
-    portSettingsAddChoice("Enhancements", "Tracker counts",
-                          "What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.", 0,
-                          "collectible_tracker_scope", s_Names + 1, 3,
-                          "star piece shine sprite badge tattle tracker count room area whole game total");
-    gPortTrackerIsDrawn = 1;  // (below: with the status bar's pictures)
-    return true;
-}();
 
 const f32 NARROWEST = 190.0f;  // of the 1080 places that the bars are high
 const f32 MARGIN = 14.0f, PADDING = 16.0f, TOP = 60.0f;

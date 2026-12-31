@@ -1,0 +1,34 @@
+# Carrie (Pixls v2, port/src/common/pixl_carrie_pc.c): her moves, help and tattle
+
+Carrie Rush
+卡莉衝撞
+
+Glide into the front enemy. Spikes don't hurt her.
+滑向最前面的敵人。尖刺傷不了她。
+
+Hover Stomp
+懸浮踩踏
+
+Bounce on one enemy, even a spiky one, again and again.
+在一個敵人身上反覆彈跳,帶刺的也行。
+
+Glide Sweep
+滑翔橫掃
+
+Sweep every enemy on the ground with a spinning glide.
+旋轉滑翔,掃倒地面上的所有敵人。
+
+Same Wavelength
+心意相通
+
+Get in sync: you and Carrie dodge attacks for a while.
+心意相通:你和卡莉一段時間內容易躲開攻擊。
+
+Carrie: a Pixl you ride. Glides over spikes and water.
+卡莉:可以乘坐的皮克西。能滑過尖刺和水面。
+
+Hop on Carrie to hover over spikes and water.
+乘上卡莉,飄過尖刺和水面。
+
+That's Carrie, a Pixl you can ride.\n<wait 150>She hovers over spikes and\nwater like they're nothing!<k><p>In battle she glides right over\nspiky enemies without a scratch.<k>
+那是卡莉,可以乘坐的皮克西。\n<wait 150>尖刺和水面對她來說\n都不算什麼!<k><p>戰鬥中她能毫髮無傷地\n滑過帶刺的敵人。<k>

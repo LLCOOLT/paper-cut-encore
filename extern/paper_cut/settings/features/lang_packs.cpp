@@ -32,7 +32,7 @@ constexpr const char* kBuiltIn[][2] = {{"en", "English"}, {"de", "Deutsch"}, {"f
                                        {"es", "Español"}, {"it", "Italiano"}, {"ja", "日本語"},
                                        {"pt-br", "Português (Brasil)"}, {"ru", "Русский"},
                                        {"pl", "Polski"}, {"nl", "Nederlands"}, {"zh-hans", "简体中文"},
-                                       {"ko", "한국어"}};
+                                       {"ko", "한국어"}, {"zh-hant", "繁體中文"}};
 
 std::string sWritten; // what the template button did
 

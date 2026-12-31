@@ -1,0 +1,131 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Modes in the world: the modes' hosts in the game's rooms (world_entrances_aurora.c, settings_layout.cpp)
+
+Modes in the world
+世界中的模式
+
+The modes have places in the game's rooms too: the Glitz Pit's clerk books its fights, the Pit's attendant its floors, Merlon's school its puzzles; talk to one to start its mode.
+模式在遊戲的房間裡也有自己的地方：鬥技場的接待員安排比賽，地下城的管理員安排樓層，Merlon 的學校提供謎題；與其交談即可開始對應的模式。
+
+THIS WEEK'S BILL\nThree modes are on the bill this week: a run in each pays a bonus. Tickets at the usher by the Pianta Parlor, on the west side.
+本週節目單\n本週節目單上有三個模式：每個模式挑戰一次都有獎勵。門票在西側 Pianta Parlor 旁的引座員處。
+
+My battle school is open as well, Mario. Puzzles of battle, and a dojo for your timing. Care for a lesson?
+我的戰鬥學校也開著呢，瑪利歐。戰鬥謎題，還有練習時機的道場。來上一課嗎？
+
+We're building new sets for the stage! Want to build a room of your own, or play one somebody made?
+我們正在為舞台搭建新佈景！想自己搭一個房間，還是玩別人做的？
+
+We post more than the town's Troubles, you know: your own, and races against ghosts and the clock. Anything catch your eye?
+我們這裡可不只貼鎮上的委託：還有你自己的，以及和幽靈、和時間賽跑的比賽。有感興趣的嗎？
+
+Before you go, Mario: I keep notes on all you've done, and a few records besides. Care to look them over?
+臨走前，瑪利歐：你做過的一切我都記下來了，還有一些紀錄。要看看嗎？
+
+FORTUNES TOLD\nSee your story told another way: new foes, a badge draft, a harder road.
+占卜\n換一種方式體驗你的故事：新的敵人、徽章選秀、更艱難的道路。
+
+Down this pipe, the Pit of 100 Trials. Looking for something deeper? Or a tour of the old floors?
+這根水管下面是100層地下城。想找更深的地方？還是想參觀舊樓層？
+
+STAGE DOOR\nThe Door opened onto every chapter. Play one again, take a bow, or visit your trophies.
+後台門\n那扇門通往每一個章節。再玩一次、謝幕，或去看看你的獎盃。
+
+Welcome to the Glitz Pit! Booking a fight? The career, the endless ring, the bosses, or a friend?
+歡迎來到鬥技場！要報名比賽嗎？生涯、無盡擂台、頭目，還是朋友？
+
+Welcome to the Glitz Pit! Booking a fight? The career, the endless ring, or the bosses?
+歡迎來到鬥技場！要報名比賽嗎？生涯、無盡擂台，還是頭目？
+
+Welcome to the Glitz Pit! Booking a fight? The career, the bosses, or a friend?
+歡迎來到鬥技場！要報名比賽嗎？生涯、頭目，還是朋友？
+
+Welcome to the Glitz Pit! Booking a fight? The career or the bosses?
+歡迎來到鬥技場！要報名比賽嗎？生涯，還是頭目？
+
+RAID BOSS\nThis week's showdown: everyone against one boss. Bring friends, or go it alone.
+突襲頭目\n本週的決戰：所有人對抗一個頭目。帶上朋友，或者獨自挑戰。
+
+Back for more, are you? Bring up to three friends, and I'll quiz you all at once! Fastest right answer wins!
+又來了？帶上最多三位朋友，我一次考你們所有人！最快答對者獲勝！
+
+Right this way!
+這邊請！
+
+More options...
+更多選項...
+
+A new run
+新的挑戰
+
+Continue my career
+繼續我的生涯
+
+A new career
+新的生涯
+
+Chapters 5 to 8...
+第5章到8...
+
+Chapters 1 to 4...
+第1章到4...
+
+How will you fight?
+你要怎麼戰鬥？
+
+How hard a remix?
+要多難的重組？
+
+Which run will it be?
+要挑戰哪一個？
+
+Your career: carry on, or start over?
+你的生涯：繼續，還是重新開始？
+
+Which chapter?
+哪個章節？
+
+Today's puzzle, or pick one from the list?
+今天的謎題，還是從列表中選一個？
+
+Ready?
+準備好了嗎？
+
+Which badge kit?
+哪套徽章？
+
+Rest between fights?
+戰鬥之間要休息嗎？
+
+Any twists?
+要加點變化嗎？
+
+No twists
+不加變化
+
+Join a raid somebody opened, or play here?
+加入別人開的突襲，還是在這裡玩？
+
+Fight now with the last set-up?
+用上次的設定立刻開戰？
+
+Fight now
+立刻開戰
+
+The champions' gauntlet, or a team of your choice?
+冠軍連戰，還是你選的隊伍？
+
+How should the story's fights play?
+劇情中的戰鬥要怎麼玩？
+
+From now on, the story's fights are remixed.
+從現在起，劇情中的戰鬥會被重組。
+
+From now on, the story's fights are Master Quest's.
+從現在起，劇情中的戰鬥採用大師任務的版本。
+
+From now on, the story's fights are as the game made them.
+從現在起，劇情中的戰鬥恢復遊戲原本的樣子。
+
+Right this way! It starts as soon as you step outside.
+這邊請！你一走到外面就開始。

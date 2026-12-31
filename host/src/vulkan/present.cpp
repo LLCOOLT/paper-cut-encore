@@ -405,6 +405,9 @@ void Presenter::Present(Texture* texture, const Region& crop, bool waits) {
         Destroy();
     }
 #endif
+    if (host::IsWindowUnseen()) {
+        return;  // (the game goes on without waiting for a picture that nobody sees: others may play with it)
+    }
     if (m_Window != window) {
         Destroy();
         if (!CreateSurface(window)) {

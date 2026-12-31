@@ -257,6 +257,7 @@ void portRemakeArtRebuildPanel(int inGame);
 /* port/src/common/remake_3d_pc.c: each pick that is on gets its port icon (on: 1 bit per pick, bit i pick i's
  * item, by internal name; 0 all back) */
 void portRemakeIconPicksApply(const char* const* items, int count, unsigned on);
+void portRemakeIconPicksStateLoaded(void); /* a save state put back (savestate_aurora.c): the table as the set is now */
 /* the game icon whose frame a pick's port icon draws with (its item's own icon); -1: not a pick that is on */
 int portRemakeIconPickBin(unsigned iconId);
 /* port/settings/features/remake_icons.cpp: a pick's picture (GX RGBA8 tiles, w x h); NULL: not a pick, or none */
@@ -286,6 +287,9 @@ typedef struct PortRemakeHud {
 } PortRemakeHud;
 int portRemakeHudOn(void);
 int portRemakeHudDisp(PortRemakeHud* hud, float dy);
+/* the middle of the Star Power orb that ap fills now, the row dy above its open place (2D units, before the bar's own
+ * scale: gPortHudStatusScale); 0 when that bar isn't drawn */
+int portRemakeHudApPos(float dy, int ap, float* x, float* y);
 /* The coin counter on its own (GitHub #73: the remake brings down it alone for a coin, never the whole bar), by its
  * layout's clips: PORT_REMAKE_COIN_IN and _OUT how far above its place it is at frame (remake units), _FULL its turn
  * (radians) for a coin past the most the pouch holds. portRemakeHudCoinFrames: a clip's length, 0 not in the layout */
@@ -304,15 +308,15 @@ const char* portRemakeHudWhyOff(void);
 /* The choice (msgdrv.c selectWindow_Disp) in the remake's own layout (its choice window, buttons and
  * finger): a window of the remake's three widths (S/M/L by the widest row) and 2-6 rows, a button per row
  * 100 remake units apart (the chosen one's face lit), the text on the buttons, the finger at the chosen button's left.
- * The caller fills rows, textW (the widest row's letters, 2D units) and cx, cy (the window's middle, 2D units);
+ * The caller fills rows, textW (the widest row's letters, 2D units), cancelW (the cancel row's, 0 none: its key mark
+ * stands past them) and cx, cy (the window's middle, 2D units);
  * portRemakeChoiceLayout fills the rest (0: the game's window: TTYD_REMAKE_GC_CHOICE set, no set made with it, or
  * rows out of 2-6). portRemakeChoiceDisp draws the window and buttons (the text goes on after), portRemakeChoiceFinger
  * the finger pointing at y */
 typedef struct PortRemakeChoice {
     int rows;
-    float textW;
+    float textW, cancelW;
     float cx, cy;
-    float cancelW;       /* the cancel row's letters (0 none, or no key mark): the key stands clear of them */
     /* out */
     int size;            /* 0 S, 1 M, 2 L */
     float rowY[6];       /* each row's middle (2D units) */
@@ -379,6 +383,11 @@ void portRemakeMenuBoxText(float x0, float y0, float x1, float y1, int align, fl
                            const unsigned char* rgba, const char* s);
 /* the field dimmed behind the remake's menu (Fade_Thin_Black), t the share of it (0-1 as the menu comes in) */
 void portRemakeMenuDim(float t);
+/* the same in part of the picture (left, bottom, right, top; 2D units) */
+void portRemakeMenuDimPart(float t, const float* part);
+/* win_root.c: the menu's backdrop put back in a page's opening while it slides over another page (menu slot idx) */
+struct WindowWork;
+void portWinBackdropUnder(struct WindowWork* wp, int idx, float x0, float y0, float x1, float y1);
 /* ---- battle 2D (port/src/aurora/remake_battle2d_aurora.c, Aurora only; callers guard with TTYD_BACKEND_AURORA):
  * the battle command menu and the item get in the remake's layouts, read at run time. Each Disp returns 0 when the
  * game's own drawing should run (no set, or TTYD_REMAKE_GC_CMDMENU / TTYD_REMAKE_GC_GETITEM set). ---- */
@@ -403,7 +412,8 @@ int portRemakeCmdFingerDisp(const void* list, int n);
 /* a list row's bar through m (the game's row matrix, no camera; the row spans y 0..24); kind 0 plain, 1 FP cost,
  * 2 Star Power cost; alpha the row's fade */
 int portRemakeCmdRowDisp(float (*m)[4], int kind, int chosen, int enabled, int alpha);
-/* where a row's parts go in the remake's row: what 0 the icon's middle, 1 the name's left, 2 the row's right end; gcX when the game's */
+/* where a row's parts go in the remake's row: what 0 the icon's middle, 1 the name's left, 2 the right end of
+ * numbers that end at gcX in the game's row (inside the remake's shorter one), 3 the row's end; gcX when the game's */
 float portRemakeCmdRowX(int what, float gcX);
 /* the help window: moves (x, y) (the game's window's top left) to the remake's text place; 1 = the remake's balloon
  * is drawn by portRemakeCmdHelpDisp instead of the game's window */

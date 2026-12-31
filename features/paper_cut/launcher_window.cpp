@@ -234,7 +234,8 @@ void PassOn(const SDL_Event& event) {
 
 struct Preparation {
     const LauncherHost* host;
-    std::string files, reason;
+    files::RomSource game;
+    std::string reason;
     bool isDone = false;
 };
 
@@ -252,7 +253,7 @@ void Prepare(void* user) {
             job.host->cancelPrepare();
         }
     });
-    job.isDone = job.host->prepare(job.files, [](double progress) {
+    job.isDone = job.host->prepare(job.game, [](double progress) {
         portLinkProgress(static_cast<int>(std::clamp(progress, 0.0, 1.0) * 100.0), 100);
     }, &job.reason);
     isOver = true;
@@ -260,8 +261,8 @@ void Prepare(void* user) {
 }
 
 /** The stage with how far it is, over the window that the launcher has just left. */
-bool PrepareGame(const LauncherHost& host, const std::string& files) {
-    Preparation job{&host, files};
+bool PrepareGame(const LauncherHost& host, const files::RomSource& game) {
+    Preparation job{&host, game};
     portAuroraBeginFrame();
     const bool isFinished = portLinkRun("Preparing graphics", Prepare, &job, 1) != 0;
     aurora_end_frame();
@@ -275,7 +276,7 @@ bool PrepareGame(const LauncherHost& host, const std::string& files) {
 
 const LauncherHost* GetLauncherHost() { return s_Host; }
 
-bool RunLauncher(const LauncherHost& host, std::string* files) {
+bool RunLauncher(const LauncherHost& host, files::RomSource* game) {
     s_Host = &host;
     s_IsClosed = false;
     bool isChosen = false;
@@ -296,10 +297,10 @@ bool RunLauncher(const LauncherHost& host, std::string* files) {
                 break;
             }
             std::string reason;
-            if (!host.findGame(folder, files, &reason)) {
+            if (!host.findGame(folder, game, &reason)) {
                 host.tellProblem(portTr(reason.c_str()));
             } else {
-                isChosen = host.isPrepared() || PrepareGame(host, *files);
+                isChosen = host.isPrepared() || PrepareGame(host, *game);
             }
         }
     } else {
@@ -356,6 +357,8 @@ void portAuroraBeginFrame(void) {
     // Work that a page has asked for runs here, between frames, with a stage that shows how far it is.
     portLinkUiFrame();
 }
+
+void portAuroraEndFrame(void) { aurora_end_frame(); }
 
 void aurora_end_frame(void) {
     if (!s_HasFrame) {

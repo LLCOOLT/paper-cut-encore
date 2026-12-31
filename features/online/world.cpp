@@ -13,6 +13,7 @@
 #include <memory>
 
 #include "encore/features.h"
+#include "encore/restart.h"
 #include "file_fields.h"
 #include "framework/mode.h"
 #include "framework/package.h"
@@ -33,6 +34,7 @@
 #include "wld/fld/player/player.h"
 
 bool pce_HasGswEvent(const char* name);  // game/src/pouch/script.cpp
+bool pce_IsBadgePractice();             // features/badge_try
 
 namespace pce {
 namespace online {
@@ -47,6 +49,7 @@ enum Step : u8 { STEP_OFFER = 1, STEP_ASK = 2, STEP_FILE = 3, STEP_CHANGES = 4, 
 const double COMPARE_SECONDS = 0.5, SUM_SECONDS = 15.0, QUIET_SECONDS = 4.0;
 const s32 LAST_GUEST = 20;  // the guests who follow Mario for a while are 8 to 20 (pouch::GetExPartyId)
 const char EVENT_FIELD[] = "sw_event_str";
+const std::string FLOOR_FIELD = std::string("Switch") + FIELD_SEPARATOR + "m_gs_table" + FIELD_SEPARATOR + PIT_FLOOR;
 
 /** A guest's own file, and where he stood. */
 struct Kept {
@@ -72,6 +75,13 @@ uint32_t s_HostId = 0;       // whose story it is
 Fields s_Last;
 double s_CompareAt = 0.0, s_ChangedAt = 0.0, s_SumAt = 0.0;
 int s_DifferCount = 0;
+
+/** The host: what a guest asked for while this game had no file to send (CanTell). */
+struct HeldAsk {
+    Step step;
+    uint32_t id = 0;  // of the player; 0: nothing
+};
+HeldAsk s_HeldAsks[MAX_PLAYERS];
 
 /** What belongs to each player or each program and is not shared. */
 bool IsShared(const std::string& name) {
@@ -147,7 +157,9 @@ void TakeChanges(Reader reader) {
             AddDifference(it->first.substr(1), it->second, &s_Last);
             it = fields.erase(it);
         } else {
-            it = IsShared(it->first) ? std::next(it) : fields.erase(it);
+            // The Pit's floor is the host's to say (paper_cut/online_room.cpp): after another player's step down it would count twice.
+            const bool isOwnFloor = it->first == FLOOR_FIELD && (GetRoom().isHost() || GetHostsFloor() >= 0);
+            it = IsShared(it->first) && !isOwnFloor ? std::next(it) : fields.erase(it);
         }
     }
     // Known now, so that it is not told back. What this game changed itself meanwhile still differs, and is told next.
@@ -195,10 +207,15 @@ void TellSum() {
 }
 
 void TakeSum(uint32_t sum) {
-    if (!s_IsSharing || !s_Later.empty() || IsInOthersBattle() || !tools::IsFieldFree() || GetTime() - s_ChangedAt < QUIET_SECONDS) {
+    if (!s_IsSharing || !s_Later.empty() || IsInOthersBattle() || IsFileLent() || !tools::IsFieldFree() || GetTime() - s_ChangedAt < QUIET_SECONDS) {
         return;
     }
-    s_DifferCount = sum == SumUp(ReadShared()) ? 0 : s_DifferCount + 1;
+    Fields own = ReadShared();
+    const auto floor = own.find(FLOOR_FIELD);
+    if (const s32 hosts = GetHostsFloor(); hosts >= 0 && floor != own.end()) {
+        floor->second.assign(reinterpret_cast<const char*>(&hosts), sizeof(hosts));  // (each may be on his own)
+    }
+    s_DifferCount = sum == SumUp(std::move(own)) ? 0 : s_DifferCount + 1;
     if (s_DifferCount >= 2) {
         s_DifferCount = 0;
         fprintf(stderr, "[online] world: this story isn't the host's any more: it is asked for again\n");
@@ -208,7 +225,7 @@ void TakeSum(uint32_t sum) {
 
 void Compare() {
     const double now = GetTime();
-    if (!s_IsSharing || IsInOthersBattle() || now < s_CompareAt || pouch::g_PouchData == nullptr || !tools::IsInGame()) {
+    if (!s_IsSharing || IsInOthersBattle() || IsFileLent() || now < s_CompareAt || pouch::g_PouchData == nullptr || !tools::IsInGame()) {
         return;
     }
     s_CompareAt = now + COMPARE_SECONDS;
@@ -314,6 +331,7 @@ void Return() {
 void Stop() {
     s_IsSharing = s_IsOffered = s_HasAsked = false;
     std::fill(s_JoinedIds, s_JoinedIds + MAX_PLAYERS, 0);
+    std::fill(s_HeldAsks, s_HeldAsks + MAX_PLAYERS, HeldAsk());
     s_Arrived.clear();
     s_Later.clear();
     s_Last.clear();
@@ -357,6 +375,41 @@ void AskGuest() {
     tools::OpenList(list);
 }
 
+/** Whether this game holds the host's adventure at the moment, on a map: not a mode's or a level's Mario, whose file would go over a guest's copy. */
+bool CanTell() { return !IsFileLent() && !IsInOthersBattle() && tools::IsInGame() && !tools::IsLoadingMap() && !GetMapName().empty(); }
+
+/** The host: a guest gets the whole file, or all that is shared; as soon as it is there. */
+void Answer(Step step, int seat) {
+    const uint32_t id = GetRoom().getPlayer(seat).id;
+    if (!CanTell()) {
+        // (the whole file has everything else in it)
+        s_HeldAsks[seat].step = s_HeldAsks[seat].id == id && s_HeldAsks[seat].step == STEP_ASK ? STEP_ASK : step;
+        s_HeldAsks[seat].id = id;
+        return;
+    }
+    s_HeldAsks[seat] = HeldAsk();
+    if (step == STEP_ASK) {
+        s_JoinedIds[seat] = id;
+        Say(STEP_FILE, PackFile(), seat);
+    } else {
+        Say(STEP_CHANGES, PackFields(ReadShared()), seat);
+    }
+}
+
+void AnswerHeld() {
+    for (int seat = 1; seat < MAX_PLAYERS && s_IsSharing && CanTell(); seat++) {
+        const HeldAsk held = s_HeldAsks[seat];
+        if (held.id == 0) {
+            continue;
+        }
+        if (GetRoom().getPlayer(seat).isHere && GetRoom().getPlayer(seat).id == held.id) {
+            Answer(held.step, seat);
+        } else {
+            s_HeldAsks[seat] = HeldAsk();
+        }
+    }
+}
+
 void Take(const Room::Message& message) {
     Reader reader(message.bytes);
     const u8 step = reader.get<u8>();
@@ -369,15 +422,14 @@ void Take(const Room::Message& message) {
         s_HasOffer = true;
         s_OfferId = GetRoom().getPlayer(0).id;
     } else if (step == STEP_ASK && isHost && s_IsSharing) {
-        s_JoinedIds[message.from] = GetRoom().getPlayer(message.from).id;
-        Say(STEP_FILE, PackFile(), message.from);
+        Answer(STEP_ASK, message.from);
     } else if (step == STEP_FILE && !isHost && message.from == 0 && s_HasAsked && s_Kept == nullptr) {
         // Never unasked, and never over another one: what is kept then would not be this player's file.
         s_HasAsked = false;
         s_Arrived = reader.rest();
     } else if (step == STEP_CHANGES && (!isHost || (s_JoinedIds[message.from] != 0 &&
                                                      s_JoinedIds[message.from] == GetRoom().getPlayer(message.from).id))) {
-        if (s_IsSharing && (IsInOthersBattle() || features::IsModeOn() || !s_Later.empty())) {
+        if (s_IsSharing && (IsInOthersBattle() || IsFileLent() || !s_Later.empty())) {
             s_Later.push_back(reader.rest());
         } else if (s_IsSharing) {
             TakeChanges(reader);
@@ -386,9 +438,9 @@ void Take(const Room::Message& message) {
         }
     } else if (step == STEP_STAY && isHost && s_IsSharing) {
         s_JoinedIds[message.from] = GetRoom().getPlayer(message.from).id;
-        Say(STEP_CHANGES, PackFields(ReadShared()), message.from);
+        Answer(STEP_STAY, message.from);
     } else if (step == STEP_DIFFERS && isHost && s_IsSharing && s_JoinedIds[message.from] != 0) {
-        Say(STEP_CHANGES, PackFields(ReadShared()), message.from);
+        Answer(STEP_DIFFERS, message.from);
     } else if (step == STEP_SUM && !isHost && message.from == 0) {
         TakeSum(reader.get<uint32_t>());
     } else if (step == STEP_STOP && message.from == 0 && !isHost) {
@@ -444,7 +496,7 @@ tools::Task s_Task([] {
         return true;
     }();
     (void)s_IsListening;
-    if (features::IsModeOn()) {
+    if (IsFileLent()) {
         return;  // a mode has the file put aside and plays with one of its own: the adventure goes on after it
     }
     if (s_IsReturning) {
@@ -484,7 +536,8 @@ tools::Task s_Task([] {
     }
     if (GetRoom().isHost()) {
         UpdateHost();
-    } else if (tools::IsFieldFree() && !features::IsModeOn()) {
+        AnswerHeld();
+    } else if (tools::IsFieldFree()) {
         if (!s_Arrived.empty() && pouch::g_PouchData->side == pouch::SIDE_KOOPA) {
             // (his levels are games of their own, into the middle of which there is no way back: once he is through)
         } else if (!s_Arrived.empty()) {
@@ -647,6 +700,8 @@ void RestoreCounts() {
 }
 
 bool IsWorldShared() { return s_IsSharing; }
+bool IsFileLent() { return features::IsModeOn() || pce_KeepsFile() || pce_IsBadgePractice(); }
+bool IsFileOwn() { return IsFileLent() || !tools::IsInGame() || pce_MaySaveFile(); }
 bool CanComeAlong() { return s_HasOffer && GetRoom().isInRoom() && !GetRoom().isHost() && !s_IsSharing && s_Kept == nullptr && s_Arrived.empty(); }
 void ComeAlong() {
     if (CanComeAlong()) {

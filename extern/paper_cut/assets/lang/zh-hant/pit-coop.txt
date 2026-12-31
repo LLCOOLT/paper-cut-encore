@@ -1,0 +1,44 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Pit of 100 Trials in co-op (port/settings/features/play_modes.cpp, port/src/aurora/pit_coop_aurora.c)
+
+Pit of 100 Trials in co-op
+合作挑戰100層地下城
+
+The run ended on floor %d after %s.
+挑戰在第 %d 層結束，用時 %s。
+
+A run down the Pit of 100 Trials from its first floor, with a second player on the partner (Second player is turned on for the run, and put back after). The floor and the time show over the picture. The run ends when you leave the Pit.
+從第一層開始深入100層地下城，第二名玩家操作同伴（挑戰期間會開啟「第二名玩家」，結束後恢復）。層數和時間顯示在畫面上。離開 Pit 時挑戰結束。
+
+Floor %d, %s
+第 %d 層，%s
+
+End the run
+結束挑戰
+
+Mario goes back to the room he started from.
+瑪利歐會回到出發時的房間。
+
+Start a co-op Pit run
+開始合作 Pit 挑戰
+
+Deepest: floor %d. Best to the bottom: %s
+最深：第 %d 層。最快到底：%s
+
+Deepest: floor %d
+最深：第 %d 層
+
+A second controller plays the partner: in battle its turns and guards, in the field its walk and its ability. Online co-op: take the Pit's pipe in Rogueport together instead.
+第二個控制器操作同伴：戰鬥中負責它的回合和防禦，場景中負責它的行走和能力。連線合作：改為一起在惡棍鎮進入 Pit 的水管。
+
+Pit co-op: floor %d   %s
+合作 Pit：第 %d 層   %s
+
+In online co-op, take the Pit's pipe in Rogueport together.
+連線合作時，請一起在惡棍鎮進入 Pit 的水管。
+
+Not during a replay.
+重播中無法使用。
+
+The Pit of 100 Trials opens once this file has found it (or after chapter 2).
+此存檔發現100層地下城後（或第2章之後）開放。

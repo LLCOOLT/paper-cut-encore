@@ -162,7 +162,7 @@ void portCardsRecordRead(void) {
     }
     sRead = 1;
     recPath(p, sizeof(p));
-    if ((f = portFopen(p, "r")) == NULL) {
+    if ((f = portKeptOpen(p, "r", &sRead)) == NULL) {
         return;
     }
     while (fgets(line, sizeof(line), f) != NULL) {

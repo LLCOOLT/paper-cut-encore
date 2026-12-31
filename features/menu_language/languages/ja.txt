@@ -395,11 +395,13 @@ GAME_FILES_LOOKING = ファイルを調べています…
 GAME_FILES_THIS_GAME = このゲーム(展開済み)
 GAME_FILES_THIS_GAME_ABOUT = Nintendo Switch版「１０００年のトビラ」\nバージョン1.0.1。このプログラムが使います。
 GAME_FILES_OLD_VERSION = このゲーム 1.0.0
-GAME_FILES_OLD_VERSION_ABOUT = Nintendo Switch版「１０００年のトビラ」\nバージョン1.0.0。1.0.1が必要です:\nゲームを更新データと一緒に展開してください。
+GAME_FILES_OLD_VERSION_ABOUT = Nintendo Switch版「１０００年のトビラ」\nバージョン1.0.0。1.0.1と同じように\n遊べます。
 GAME_FILES_OTHER_VERSION = このゲーム(不明な版)
-GAME_FILES_OTHER_VERSION_ABOUT = Nintendo Switch版ですがバージョン1.0.1では\nないか、ファイルが足りません。
+GAME_FILES_OTHER_VERSION_ABOUT = Nintendo Switch版ですがバージョン1.0.0でも\n1.0.1でもないか、ファイルが足りません。
+GAME_FILES_UPDATE = このゲームの更新データ
+GAME_FILES_UPDATE_ABOUT = バージョン1.0.1への更新データだけです。\nランチャーで、ゲーム本体のフォルダーに\n加えて追加できます。
 GAME_FILES_CONSOLE_PACKAGE = Switchゲーム(パック)
-GAME_FILES_CONSOLE_PACKAGE_ABOUT = パックされたSwitchゲームは暗号化されていて、\nここでは開きません。自分のコピーから\n展開したフォルダー(RomFS)が必要です。
+GAME_FILES_CONSOLE_PACKAGE_ABOUT = パックされたSwitchゲームは暗号化されていて、\nここでは開きません。自分のコピーのファイルが\n必要です: 展開したフォルダー、そのままの\nRomFSイメージ、または.nupファイル。
 GAME_FILES_PM64_ABOUT = Nintendo 64版「マリオストーリー」%s。\nこのファイルは読み込めます。
 GAME_FILES_CARTRIDGE = 別のN64ゲーム
 GAME_FILES_CARTRIDGE_ABOUT = Nintendo 64のゲームですが、\nマリオストーリーではないので使いません。
@@ -1180,6 +1182,10 @@ YOUR_TROUBLES_PAID = これをどうぞ: %s
 YOUR_TROUBLES_MARK_TURNIN = ! 報告する
 YOUR_TROUBLES_MARK_REQUEST = ? 依頼
 
+GLITZ_CAREER_PAPER_HALL = とうぎ場しんぶん：『でんせつ！　チャンピオン　%sを　たおす！』
+GLITZ_CAREER_HALL = %sに勝った！もう挑戦者はいない。マリオ、殿堂入りだ！
+ONLINE_COPY_OWN = いっしょに遊ぶ前の、自分のファイルです。2回選ぶとこの空きファイルに入ります。
+YOUR_TROUBLES_NONE = プレイヤー同士の依頼です。\nまだ1つもありません。\n書いてみますか？
 # Taken over from Paper Cut by tools/menu_languages.py; written by hand is what stands above.
 ACHIEVEMENTS_TITLE = 実績
 ADVENTURE_BOOK_DEFEATS = 倒した数

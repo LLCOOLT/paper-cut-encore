@@ -1,0 +1,83 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Start menu's Wardrobe (port/src/aurora/wardrobe_aurora.c), in Deutsch an English line, then its translation, then a blank line.
+
+Wardrobe
+衣櫥
+
+Looks
+造型
+
+Cap and shirt
+帽子和上衣
+
+Overalls
+揹帶褲
+
+Partners
+同伴
+
+Status bar
+狀態列
+
+Colour picker...
+調色盤...
+
+Your own
+自訂
+
+Mario as his brother or his rivals, in one press.
+一鍵把瑪利歐打扮成他的弟弟或對手。
+
+Left and right: the game's own, 13 colours, or Custom.
+左右：遊戲原本的、13 種顏色，或自訂。
+
+Change how Mario, his partners and the status bar look.
+更改瑪利歐、他的同伴和狀態列的外觀。
+
+Shell
+龜殼
+
+Hoodie
+連帽衫
+
+Yoshi's colour
+耀西的顏色
+
+Green
+綠色
+
+The colour he hatched in. This changes the game itself.
+他孵化時的顏色。這會改變遊戲本身。
+
+Not during online play or a replay.
+連線或重播中不可用。
+
+Mask
+面具
+
+Bobbery
+Bobbery
+
+Hair
+頭髮
+
+Helmet
+頭盔
+
+Dress
+裙子
+
+Body
+身體
+
+Hat
+帽子
+
+Fuse
+引信
+
+Cape
+披風
+
+The banners and the menus in colours that go together. A part with its own keeps it.
+橫幅和選單使用相配的顏色。有自己顏色的部分保持不變。

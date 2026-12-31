@@ -24,7 +24,18 @@
 namespace pce {
 namespace mods {
 
+/**
+ * A translation of the game into a language of its own, by the mod's "translation.txt": lines "name = Português (Brasil)", "code = pt-br"
+ * (the menus' language with it), "over = es-ES" (the game's language in whose place it is, English without it), "credits = ...".
+ * Such a mod counts only while its language is the chosen one.
+ */
+struct Translation {
+    std::string name, code, over, credits;
+    bool isGuessed = false;  // no translation.txt: a "romfs" that has nearly all the texts of one language, which counts as every mod does
+};
+
 struct Mod {
+    Translation translation;
     std::string name;  // its folder's or file's in the mods folder
     std::filesystem::path folder;  // where its files are: of a .zip, where they were unpacked to
     std::string problem;           // why nothing of it can be read; empty: all is well
@@ -48,8 +59,14 @@ std::filesystem::path GetTexturesFolder();
 Mod ReadMod(const std::string& name);
 /** The mods in their order, as the game uses them now. Any thread may ask first; an older list stays valid. */
 const std::vector<Mod>& GetMods();
+/** The mods that are turned on and are translations, with their folder's or file's name first. Reads the folders. */
+std::vector<std::pair<std::string, Translation>> FindTranslations();
+/** The mod whose translation counts from now on; empty: none. True: it was another. The caller calls Refresh() while the game runs. */
+bool ChooseTranslation(const std::string& mod);
 /** Whether the player has mods on. */
 bool AreModsUsed();
+/** Whether anybody has asked for the list yet. */
+bool IsListRead();
 /** Another number each time the list that the game uses was read. */
 int GetListNumber();
 /** Reads the list again, and gives the game what changes at once; files count when the game reads them next. Main thread. */

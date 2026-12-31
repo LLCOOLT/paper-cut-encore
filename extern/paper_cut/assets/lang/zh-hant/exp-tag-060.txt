@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Experimental tag (port/include/port/labs.h) and its lines, in German: an English line, then its translation, then a blank line.
+
+Experimental
+實驗性
+
+The host is playing an experimental mode. Turn it on in Settings to join.
+房主正在玩實驗性模式。請在設定中開啟後再加入。
+
+Experimental: still being tested.
+實驗性：仍在測試中。

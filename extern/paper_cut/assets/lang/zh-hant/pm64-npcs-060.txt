@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Paper Mario 64 partners about the world (port/src/aurora/pm64_npcs_aurora.c, pm64_link.cpp; the Lab pm64_npcs, GitHub #82): an English line, then its translation, then a blank line.
+
+Partners around the world
+世界各地的同伴
+
+Each Paper Mario partner who has joined but isn't in your party waits somewhere in the world that suits them. Talk to one to bring them along.
+每位已加入但不在隊伍中的 Paper Mario 同伴，都會在世界上適合他們的地方等候。和他們說話即可帶上他們。
+
+Paper Mario 64 partners not in your party wait in places that suit them; once on: Games and mods.
+不在隊伍中的 Paper Mario64同伴會在適合他們的地方等候；開啟後：遊戲與模組。
+
+Hi, Mario! A quiet town, just like Goomba Village. Grandpa would love it here!<k>
+嗨，瑪利歐！這個鎮子好安靜，就像 Goomba Village 一樣。爺爺一定會喜歡這裡！<k>
+
+Hey, Mario! Just stocking up for our next adventure. Can't have too many shells!<k>
+嘿，瑪利歐！我在為下一次冒險採購。龜殼再多也不嫌多！<k>
+
+Mario! A whole town of Bob-ombs! I feel right at home. Don't get me fired up!<k>
+瑪利歐！整個鎮子都是 Bob-omb！我感覺就像回到家一樣。可別讓我激動起來！<k>
+
+Mail call! Oh, Mario! No post office here, so I help out with the letters.<k>
+郵件來啦！哦，瑪利歐！這裡沒有郵局，所以我來幫忙送信。<k>
+
+Mario! This town is so gloomy... Good thing I'm here to light it up!<k>
+瑪利歐！這個鎮子好陰暗……幸好有我來把它照亮！<k>
+
+Oh, Mario, dear! The water by this great tree is so fresh. I could swim all day!<k>
+哎呀，瑪利歐，親愛的！這棵大樹旁的水好清涼。我可以在這裡游上一整天！<k>
+
+Yo, Mario. A town floating up in the clouds? Now this is my kind of place.<k>
+喲，瑪利歐。一座飄在雲上的城鎮？這才是我喜歡的地方。<k>
+
+Mario! This old steeple is almost as gloomy as my mansion. I adore it.<k>
+瑪利歐！這座古老的尖塔幾乎和我的宅邸一樣陰森。我太喜歡了。<k>

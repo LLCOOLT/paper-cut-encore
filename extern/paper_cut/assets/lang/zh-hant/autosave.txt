@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Autosave's mark (port/settings/features/autosave.cpp): an English line, then its translation, then a blank line.
+
+Saved
+已儲存
+
+Autosave failed
+自動存檔失敗

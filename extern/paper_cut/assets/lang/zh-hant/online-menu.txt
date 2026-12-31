@@ -1,0 +1,159 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Start menu's Online tab (port/src/aurora/pause_online_aurora.c, port/include/port/online_menu.h), in Deutsch: an English line, then its translation, then a blank line.
+# The Watch row (its help: the browser build takes no address)
+
+Play online: host a room, or join one with its code.
+連線遊玩：建立房間，或用代碼加入。
+
+Copy room code
+複製房間代碼
+
+Leave the online game
+離開連線遊戲
+
+Online play
+連線遊玩
+
+Host a room
+建立房間
+
+Waits on your port: on the same network, or with the port forwarded or a VPN.
+在你的連接埠上等待：需在同一網路中，或已轉發連接埠或使用 VPN。
+
+Join by code...
+用代碼加入...
+
+Type the room code the host gives you.
+輸入房主給你的房間代碼。
+
+Join by address...
+用位址加入...
+
+Type the host's address (and :port when it isn't 47700).
+輸入房主的位址（連接埠不是 47700 時加上 :連接埠）。
+
+Room list...
+房間列表...
+
+The rooms open to anyone, and how many play online now.
+對所有人開放的房間，以及當前連線人數。
+
+Options
+選項
+
+List my room
+公開我的房間
+
+Rooms you host are in the room list: anyone can join them. Off, only those with the code can.
+你建立的房間會出現在房間列表中：任何人都能加入。關閉時只有知道代碼的人才能加入。
+
+Start from
+起始連接埠
+
+Hosting by address: the port others connect to.
+用位址建立房間：其他人連線的連接埠。
+
+The room's code to the clipboard.
+將房間代碼複製到剪貼簿。
+
+A papercut:// link to the clipboard: it opens Paper Cut on this room.
+將 papercut:// 連結複製到剪貼簿：它會開啟 Paper Cut 並進入此房間。
+
+Leave
+離開
+
+There's no room to copy: this game isn't in one.
+沒有可複製的房間：此遊戲不在房間裡。
+
+A room code has 8 letters and numbers.
+房間代碼由 8 個字母和數字組成。
+
+Type the host's address.
+輸入房主的位址。
+
+A port from 1024 to 65535.
+1024 到 65535 之間的連接埠。
+
+There's no room code on the clipboard.
+剪貼簿上沒有房間代碼。
+
+Shift
+Shift
+
+OK
+確定
+
+Room code
+房間代碼
+
+Room code to watch
+要觀看的房間代碼
+
+Type the port, then OK. {B} rubs out a number; on none, it goes back.
+輸入連接埠，然後按確定。{B} 刪除一個數字；沒有數字時返回。
+
+{A} types the key, {B} rubs out a letter (on none, it goes back), {START} is OK.
+{A} 輸入按鍵，{B} 刪除一個字（沒有字時返回），{START} 為確定。
+
+Asks the relay again for the open rooms.
+再次向中繼伺服器獲取開放的房間。
+
+{A} joins this room.
+{A} 加入此房間。
+
+Open rooms
+開放的房間
+
+Players online: %d
+線上玩家：%d
+
+Looking for rooms...
+正在尋找房間...
+
+The room list isn't on this relay yet.
+此中繼伺服器尚不支援房間列表。
+
+The room list couldn't be reached.
+無法獲取房間列表。
+
+No open rooms right now. Host one with List my room on.
+現在沒有開放的房間。開啟「公開我的房間」來建立一個。
+
+Anyone can join a listed room: {A} joins.
+任何人都能加入公開的房間：{A} 加入。
+
+%s's room
+%s 的房間
+
+%d player
+%d 名玩家
+
+%d players
+%d 名玩家
+
+Hosting: waiting for someone to join.
+已建立房間：等待有人加入。
+
+Joining...
+正在加入...
+
+Playing online with %s.
+正在與 %s 連線遊玩。
+
+Your address
+你的位址
+
+direct
+直連
+
+Watch...
+觀看...
+
+Type a room code or the host's address: your game follows the host's and watches their battles. You don't play, and your file isn't shared.
+輸入房間代碼或房主的位址：你的遊戲會跟隨房主並觀看其戰鬥。你不參與遊玩，你的存檔也不會共享。
+
+Type a room code: your game follows the host's and watches their battles. You don't play, and your file isn't shared.
+輸入房間代碼：你的遊戲會跟隨房主並觀看其戰鬥。你不參與遊玩，你的存檔也不會共享。
+
+Direct
+直連

@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Multiplayer > Split screen (port/settings/features/split_screen.cpp): an English line, then its translation, then a blank line.
+
+Split screen
+分割畫面
+
+Splits the screen in two when co-op players on one screen walk far apart, and joins it again as they meet. Off online.
+同一螢幕上的合作玩家走遠時把螢幕一分為二，相遇時再合併。連線時關閉。

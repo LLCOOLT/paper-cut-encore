@@ -7,6 +7,7 @@
 #include <mutex>
 #include <vector>
 
+#include "pce/gfx.h"
 #include "vk.h"
 
 namespace pce {
@@ -37,6 +38,8 @@ public:
     ~Device();
     /** Opens the loader, the instance and the first graphics card that can do what is needed (a real one first). */
     bool Create(bool validation);
+    /** After Create has failed: the best card there is, and what it lacks. Without a name when Vulkan knows none. */
+    gfx::Card problem;
     void Destroy();
 
     /** `hostVisible`: memory the CPU writes through a pointer and the GPU reads. */

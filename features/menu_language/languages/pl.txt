@@ -398,11 +398,13 @@ GAME_FILES_LOOKING = Sprawdzam pliki...
 GAME_FILES_THIS_GAME = ta gra, wypakowana
 GAME_FILES_THIS_GAME_ABOUT = The Thousand-Year Door na Nintendo Switch,\nwersja 1.0.1. Z niej korzysta program.
 GAME_FILES_OLD_VERSION = ta gra, 1.0.0
-GAME_FILES_OLD_VERSION_ABOUT = The Thousand-Year Door na Nintendo Switch,\nwersja 1.0.0. Potrzebna jest 1.0.1:\nwypakuj grę razem z aktualizacją.
+GAME_FILES_OLD_VERSION_ABOUT = The Thousand-Year Door na Nintendo Switch,\nwersja 1.0.0. Program uruchamia ją tak samo\njak wersję 1.0.1.
 GAME_FILES_OTHER_VERSION = ta gra, nieznana wersja
-GAME_FILES_OTHER_VERSION_ABOUT = The Thousand-Year Door na Nintendo Switch, ale nie\nw wersji 1.0.1 albo brakuje części plików.
+GAME_FILES_OTHER_VERSION_ABOUT = The Thousand-Year Door na Nintendo Switch, ale nie\nw wersji 1.0.0 ani 1.0.1 albo brakuje części\nplików.
+GAME_FILES_UPDATE = aktualizacja tej gry
+GAME_FILES_UPDATE_ABOUT = Aktualizacja do wersji 1.0.1, bez gry.\nW launcherze dodaje się ją do folderu\nsamej gry.
 GAME_FILES_CONSOLE_PACKAGE = gra Switch, spakowana
-GAME_FILES_CONSOLE_PACKAGE_ABOUT = Spakowana gra na Switch jest zaszyfrowana i\nnigdy nie jest tu otwierana. Potrzebny jest\nfolder wypakowany z twojej kopii (jej RomFS).
+GAME_FILES_CONSOLE_PACKAGE_ABOUT = Spakowana gra na Switch jest zaszyfrowana i\nnigdy nie jest tu otwierana. Potrzebne są pliki\nz twojej kopii: w folderze, w zwykłym obrazie\nRomFS albo w pliku .nup.
 GAME_FILES_PM64_ABOUT = Paper Mario na Nintendo 64, %s.\nPlik można odczytać.
 GAME_FILES_CARTRIDGE = inna gra N64
 GAME_FILES_CARTRIDGE_ABOUT = Gra na Nintendo 64, ale nie Paper Mario.\nNic tu z niej nie korzysta.
@@ -1602,6 +1604,10 @@ WARDROBE_PICKER_NAMED = Kolory z Paper Cut
 WARDROBE_PICKER_OWN = Własny kolor z gry
 WARDROBE_PICKER_HELP = {L} {R}: inna część. Lewo, prawo: mieszaj kolor; zakładany jest od razu. {X}: ten z gry. {B}: wstecz.
 
+GLITZ_CAREER_PAPER_HALL = Glitz Pit Gazette: „LEGENDA! Mistrz górą, %s na deskach!”
+GLITZ_CAREER_HALL = %s: pokonani! Nikt już nie rzuci ci wyzwania. Galeria sław czeka, Mario!
+ONLINE_COPY_OWN = Twój własny plik sprzed wspólnej gry. Wybierz go dwa razy, a trafi do tego pustego pliku.
+YOUR_TROUBLES_NONE = Kłopoty od graczy dla graczy.\nNa razie nie ma żadnych.\nNapiszesz jakiś?
 # Taken over from Paper Cut by tools/menu_languages.py; written by hand is what stands above.
 ACHIEVEMENTS_TITLE = Osiągnięcia
 ADVENTURE_BOOK_DEFEATS = Licznik pokonanych

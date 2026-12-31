@@ -1,0 +1,16 @@
+# Settings Plan 2, G4: the launcher's first-run step and General's Set up again (port/settings/features/first_run.cpp), in zh-hant: an English line, then its translation, then a blank line.
+
+Before you play
+開始之前
+
+Make the game easy to read and comfortable. Change these any time in Settings.
+讓遊戲易讀又舒適。之後可隨時在設定中更改。
+
+Set up again
+重新設定
+
+The launcher asks again: the menu language, text size, captions and less flashing, then how you want to play. Your settings stay until you change them.
+啟動器會再次詢問:選單語言、文字大小、字幕和減少閃光,然後是遊戲方式。你的設定會保留,直到你更改。
+
+The launcher asks again the next time it opens.
+下次開啟啟動器時會再次詢問。

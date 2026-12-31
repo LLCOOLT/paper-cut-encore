@@ -67,6 +67,9 @@ void portRandoPoolNewFile(void) {
     for (i = PORT_GSWF_RANDO_RUN_FIRST; i <= PORT_GSWF_RANDO_RUN_LAST; i++) {
         portSaveFlagPut(i, 0);
     }
+    for (i = PORT_GSWF_RANDO_DAZZLE_FIRST; i <= PORT_GSWF_RANDO_DAZZLE_LAST; i++) {
+        portSaveFlagPut(i, 0);
+    }
     if (sRunFinds == 0 && !sRunPm64Gate) {
         return;
     }
@@ -140,6 +143,97 @@ unsigned portRandoPoolKinds(void) {
     kinds |= finds & PORT_FINDS_PIXLS ? 1u << PORT_PCAP_PIXL : 0u;
     kinds |= finds & PORT_FINDS_LUIGI ? 1u << PORT_PCAP_LUIGI : 0u;
     return kinds;
+}
+
+#define DAZZLE_GIVEN_GSW (PORT_GSW_AP_LOCATIONS_FIRST + 26) /* 1726: how many were given (ap_native_game_pc.c's) */
+#define FLAG_DAZZLE(n) (PORT_GSWF_RANDO_DAZZLE_FIRST + (n))
+_Static_assert(FLAG_DAZZLE(14) <= PORT_GSWF_RANDO_DAZZLE_LAST, "rando_pool: Dazzle's flags");
+static const unsigned char kDazzlePrice[15] = {1, 2, 3, 4, 4, 4, 5, 6, 6, 7, 8, 10, 10, 15, 15};
+static int sDazzlePick = -1;
+
+/* the rewards taken, a bit each. The count is the older word: a file from before the flags (or played in 0.7.1 since)
+ * has more counted than marked, and took those in order, so the first ones not marked are taken too */
+static unsigned dazzleTaken(void) {
+    unsigned bits = 0;
+    int n, marked = 0;
+    const int given = portSaveByte(DAZZLE_GIVEN_GSW);
+    for (n = 0; n < 15; n++) {
+        if (portSaveFlag(FLAG_DAZZLE(n))) {
+            bits |= 1u << n;
+            marked++;
+        }
+    }
+    for (n = 0; n < 15 && marked < given; n++) {
+        if (!(bits & (1u << n))) {
+            bits |= 1u << n;
+            marked++;
+        }
+    }
+    return bits;
+}
+
+int portRandoDazzleTaken(int n) {
+    return portSaveOpen() && n >= 0 && n < 15 && (dazzleTaken() >> n & 1u);
+}
+
+int portRandoDazzleRow(int row, int* item, int* price) {
+    int n;
+    unsigned taken;
+    if (!portSaveOpen() || row < 0) {
+        return -1;
+    }
+    taken = dazzleTaken();
+    for (n = 0; n < 15; n++) {
+        const int it = taken >> n & 1u ? 0 : portRandoPoolDazzle(n);
+        if (it > 0 && row-- == 0) {
+            if (item != NULL) {
+                *item = it;
+            }
+            if (price != NULL) {
+                *price = kDazzlePrice[n];
+            }
+            return n;
+        }
+    }
+    return -1;
+}
+
+int portRandoDazzleLeft(void) {
+    int n = 0;
+    while (portRandoDazzleRow(n, NULL, NULL) >= 0) {
+        n++;
+    }
+    return n;
+}
+
+void portRandoDazzlePick(int row) {
+    sDazzlePick = portRandoDazzleRow(row, NULL, NULL);
+}
+
+int portRandoDazzleTake(int item) {
+    int row, it, price, n, want = -1, cost = 0;
+    unsigned taken;
+    for (row = 0; (n = portRandoDazzleRow(row, &it, &price)) >= 0; row++) {
+        if (it == item && (want < 0 || n == sDazzlePick)) {
+            want = n;
+            cost = price;
+        }
+    }
+    sDazzlePick = -1;
+    if (want < 0) {
+        return 0;
+    }
+    taken = dazzleTaken() | 1u << want;
+    for (n = 0, it = 0; n < 15; n++) {
+        if (taken >> n & 1u) {
+            portSaveFlagPut(FLAG_DAZZLE(n), 1);
+            it++;
+        }
+    }
+    portSaveBytePut(DAZZLE_GIVEN_GSW, it);
+    printf("[randopool] Dazzle's reward %d (item 0x%X, %d Star Pieces) taken, %d in all\n", want + 1, (unsigned)item, cost, it);
+    fflush(stdout);
+    return 1;
 }
 
 int portRandoPoolStars(void) {

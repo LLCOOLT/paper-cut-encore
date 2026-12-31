@@ -374,7 +374,7 @@ int GetOwnNumber(const TtydApLocation& location) {
 }
 
 /** What a server's client says lies at a place whose thing is at no word of the game's own. */
-int GetServed(const TtydApLocation& location) { return portApNativeOn() ? portApNativePlaceItem(location.id) : 0; }
+int GetServed(const TtydApLocation& location) { return portApNativePlaceItem(location.id); }
 
 /** The same for Dazzle's rewards when they are finds of a seed made here. */
 int GetDazzle(const TtydApLocation& location) {

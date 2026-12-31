@@ -1,0 +1,277 @@
+# Texts the 0.6.0 translation sweep found untranslated (one file, so it touches no feature's own file).
+
+%d new textures saved in texture_dumps (%d were there already).
+已在 texture_dumps 中儲存 %d 個新材質（另有 %d 個已存在）。
+
+(It also changes the game's code, which Paper Cut doesn't run: anything the patch changes there isn't in Paper Cut.)
+（它還會修改遊戲的代碼，而 Paper Cut 不執行這些代碼：補丁在那裡所做的改動不會出現在 Paper Cut 中。）
+
++5 tickets: Opening night
++5 張門票：首演之夜
+
+A Star Piece
+一個 Star Piece
+
+Add a translation patch...
+新增翻譯補丁...
+
+Add it
+新增
+
+Added: %s, for the %s disc. Choose it as the translation to play in it.
+已新增：%s，用於%s光碟。將它選為翻譯即可用它遊玩。
+
+Bowser meets Rawk Hawk
+庫巴遇見 Rawk Hawk
+
+Bowser's Castle: the first interlude
+庫巴城堡：第一段幕間劇情
+
+Dump this scene's textures
+匯出此場景的材質
+
+Dumps (T while playing) are PNGs of the scene's textures that no pack replaces yet, from your own disc, in texture_dumps. Edit one, put it in a pack in the textures folder, and it shows at once. tools/port/tex_atlas.py stitches pieces into one picture to paint and splits it back.
+匯出（遊戲中按 T）會把場景中尚未被任何材質包替換的材質，從你自己的光碟存成 PNG，放在 texture_dumps 中。編輯其中一張，放進 textures 資料夾裡的某個材質包，它就會立刻顯示。tools/port/tex_atlas.py 可以把碎片拼成一張圖供你繪製，再拆分回去。
+
+Falls
+跌落次數
+
+Grodus's office
+Grodus 的辦公室
+
+Mario is on his way.
+瑪利歐正在路上。
+
+More places in Special places
+「特別地點」中的更多地點
+
+No texture packs yet. A pack is a folder or a .zip in the textures folder; a pack.json in it may give its name, author, description and a thumbnail.
+還沒有材質包。材質包是 textures 資料夾中的一個資料夾或 .zip；其中的 pack.json 可以寫明名稱、作者、說明和縮圖。
+
+On a visit: nothing is saved.
+拜訪中：不會儲存任何內容。
+
+Open the dumps folder
+開啟匯出資料夾
+
+Peach's room
+碧姬的房間
+
+Peach's rooms in Special places
+「特別地點」中的碧姬房間
+
+Peach's rooms in the X-Naut Fortress on the Journal's map's Special places list, played as Peach; on or off: Helpers > Travel and maps.
+在旅行記錄地圖的「特別地點」中加入X軍團的根據地裡碧姬的房間，以碧姬身份遊玩；開關：輔助 > 旅行與地圖。
+
+Peach's rooms: the door to the corridor leads back.
+碧姬的房間：通往走廊的門可以返回。
+
+Riverside Station and the rooms only the story's scenes show on the Journal's map's Special places list; on or off: Helpers > Travel and maps.
+在旅行記錄地圖的「特別地點」中加入河畔車站和只在劇情場景中出現的房間；開關：輔助 > 旅行與地圖。
+
+Saving the scene's textures...
+正在儲存場景的材質...
+
+TEC's room
+TEC 的房間
+
+Texture packs change the GameCube's textures: while the remake's look shows they are off, and they come back with the GameCube look.
+材質包替換的是 GameCube 的材質：顯示重製版外觀時它們關閉，切回 GameCube 外觀時恢復。
+
+Texture packs reloaded.
+已重新載入材質包。
+
+The Excess Express at dusk
+黃昏的豪華高速列車
+
+The Excess Express at night
+夜晚的豪華高速列車
+
+The Excess Express from outside
+從外面看豪華高速列車
+
+The Excess Express: afternoon
+豪華高速列車：下午
+
+The Excess Express: morning
+豪華高速列車：早晨
+
+The Excess Express: night
+豪華高速列車：夜晚
+
+The Pirate's Grotto's wave run
+海盜洞窟的巨浪逃脫
+
+The X-Nauts' flight
+X-Nauts 的飛行
+
+The X-Nauts' lab
+X-Nauts 的實驗室
+
+The X-Nauts' locker room
+X-Nauts 的更衣室
+
+The blimp to Glitzville
+前往烏龍街的飛艇
+
+The cannon to the Moon
+通往月亮的大炮
+
+The digest movie
+劇情回顧影片
+
+The ending: Peach at dawn
+結局：黎明時的碧姬
+
+The ending: the sea
+結局：大海
+
+The opening storybook
+開場繪本
+
+The staff roll
+工作人員名單
+
+The voyage to Keelhaul Key
+前往熱帶小島的航行
+
+The voyage to Rogueport
+前往惡棍鎮的航行
+
+Wardrobe tab
+服裝
+
+With fast travel on, the Journal's map's Special places also lists Peach's rooms in the X-Naut Fortress, each once the story has shown it: played as Peach, between her interludes. The file comes back as it was.
+開啟快速旅行後，旅行記錄地圖的「特別地點」還會列出X軍團的根據地裡碧姬的房間，各自在劇情展示過之後出現：以碧姬身份遊玩，處於她的幕間劇情之間。存檔會恢復原樣。
+
+With fast travel on, the Journal's map's Special places also lists Riverside Station and the rooms only the story's scenes show (the voyages, the blimp, the train from outside, the flights, the ending), each once the story has shown it. A visit changes nothing: the file comes back as it was, and nothing is saved there.
+開啟快速旅行後，旅行記錄地圖的「特別地點」還會列出河畔車站和只在劇情場景中出現的房間（航行、飛艇、從外面看的列車、飛行、結局），各自在劇情展示過之後出現。拜訪不會改變任何東西：存檔會恢復原樣，在那裡也不會儲存。
+
+by
+作者
+
+that isn't a save file of this game.
+那不是這個遊戲的存檔。
+
+
+# Sweep #2: the texture pack list, the remake models/maps help, save-state and mode refusals (no table had them)
+
+Texture pack list
+材質包列表
+
+Texture pack list...
+材質包列表...
+
+Watch the textures folder
+監視 textures 資料夾
+
+Compress for the GPU
+為 GPU 壓縮
+
+The textures folder's packs one by one, on or off, with their names and pictures; zips; compressed for the GPU; reloaded as you edit them; and the scene's textures dumped as PNGs (T) to make one; once on: Games and mods > Mods.
+逐個開關 textures 資料夾中的材質包，帶名稱和圖片；支援 zip；為 GPU 壓縮；編輯時即時重新載入；還可把場景的材質匯出為 PNG（T）來製作材質包；開啟後：遊戲與模組 > 模組。
+
+Mario drawn as the remake's paper model, read from the folder you extracted from your own copy of the remake, his moves matched to the remake's.
+用 重製版的紙片模型繪製瑪利歐，從你自己的重製版中提取的資料夾讀取，動作與重製版一致。
+
+Rooms the remake kept drawn as the remake builds them, read from your own extracted copy; where you walk and what happens stays the GameCube game's.
+重製版保留下來的房間按重製版的方式繪製，從你自己提取的副本讀取；你走的地方和發生的事情仍和 GameCube 版一樣。
+
+Loose textures
+零散材質
+
+No texture packs yet.
+還沒有材質包。
+
+A texture pack is a folder or a .zip in the textures folder, in the save folder; its textures are PNGs named as Dolphin names them.
+材質包是存檔資料夾中 textures 資料夾裡的一個資料夾或 .zip；其中的材質是按 Dolphin 的命名方式命名的 PNG。
+
+Packs wait for the GameCube look
+材質包需 GameCube 外觀
+
+Saves every texture the scene draws that no pack replaces, as a PNG named as a pack names it, in texture_dumps. Edit one, put it in the textures folder, and it shows. Keyboard: T.
+把場景中沒有被任何材質包替換的材質儲存為按材質包命名的 PNG，放在 texture_dumps。編輯後放進 textures 資料夾即可顯示。鍵盤：T。
+
+Reads the textures folder again now.
+立即重新讀取 textures 資料夾。
+
+A file added, changed or removed in the textures folder reloads the packs as you play.
+在 textures 資料夾中新增、修改或刪除檔案時，會在遊玩中重新載入材質包。
+
+Auto: each pack picture is compressed as it loads (BC7 on computers, ASTC on phones) and kept for the next time: less video memory. Off: as the files are.
+自動：材質包的每張圖片在載入時壓縮（電腦上為 BC7，手機上為 ASTC），並保留到下次：佔用更少視訊記憶體。關：保持檔案原樣。
+
+Auto: each pack picture is compressed as it loads (BC7 on computers, ASTC on phones) and kept for the next time: less video memory. Off: as the files are. From the next reload.
+自動：材質包的每張圖片在載入時壓縮（電腦上為 BC7，手機上為 ASTC），並保留到下次：佔用更少視訊記憶體。關：保持檔案原樣。下次重新載入時生效。
+
+Shows the textures folder, in the save folder.
+顯示存檔資料夾中的 textures 資料夾。
+
+Shows texture_dumps, in the save folder.
+顯示存檔資料夾中的 texture_dumps。
+
+Paper Cut's full settings page on Mods: the packs with their pictures.
+Paper Cut 完整設定頁的模組：帶圖片的材質包。
+
+This pack can't be used: the full page says why.
+此材質包無法使用：完整設定頁會說明原因。
+
+The textures folder read again.
+已重新讀取 textures 資料夾。
+
+The folder didn't open: it is textures, in the save folder.
+資料夾沒有開啟：它是存檔資料夾中的 textures。
+
+The folder didn't open: it is texture_dumps, in the save folder.
+資料夾沒有開啟：它是存檔資料夾中的 texture_dumps。
+
+Each pack of the textures folder on or off, with its name, author and picture; dump the scene's textures to make one.
+逐個開關 textures 資料夾中的材質包，帶名稱、作者和圖片；匯出場景的材質即可製作材質包。
+
+The texture pack list is off (Settings, Games and mods, Mods).
+材質包列表已關閉（設定，遊戲與模組，模組）。
+
+Textures are dumped while the game runs.
+材質在遊戲執行時匯出。
+
+The scene's textures are being saved.
+正在儲存場景的材質。
+
+The endless Glitz Pit opens once the story's Glitz Pit is done.
+完成故事中的鬥技場後，無盡鬥技場才會開放。
+
+No run yet.
+還沒有任何一局。
+
+Save states: not while playing online
+即時存檔：連線遊玩時不可用
+
+Save states: not in the host's adventure
+即時存檔：在房主的冒險中不可用
+
+{Y}: try again from the last room or battle
+{Y}：從上一個房間或戰鬥重試
+
+# Sweep #2: a texture pack's note and errors, made as they are shown (texture_packs.cpp packNote)
+
+%d textures
+%d 個材質
+
+%d textures.
+%d 個材質。
+
+%d textures. %s
+%d 個材質。%s
+
+%d textures, by %s.
+%d 個材質，作者：%s。
+
+%d textures, by %s. %s
+%d 個材質，作者：%s。%s
+
+pack.json can't be read: %s
+無法讀取 pack.json：%s
+
+The zip can't be read: %s
+無法讀取 zip：%s
+

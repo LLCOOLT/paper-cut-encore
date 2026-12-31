@@ -1,0 +1,207 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# dungeon master (docs/DUNGEON_MASTER.md): its setting, the enemies' move menu and its words
+# the moves of Paper Mario 64's enemies with no cousin (pm64_bosses_aurora.c dmMoves)
+
+Dungeon master
+地下城主
+
+Another player plays the enemies in the story's battles: on each enemy's turn they pick one of its own moves and its target, and can hold its wind-up before the strike. Mario's side plays as ever. Needs that player's controller; online, the guest is player 2.
+另一名玩家操控劇情戰鬥中的敵人：輪到每個敵人時，由其選擇該敵人自己的招式和目標，還可以在出手前按住蓄勢動作。瑪利歐一方照常遊玩。需要該玩家的控制器；連線時，客人為玩家2。
+
+Enemy's choice
+敵人自選
+
+Call for help
+呼叫援兵
+
+Other move
+其他招式
+
+Charge
+蓄力
+
+Power up
+攻擊力提升
+
+Defense up
+防禦力提升
+
+Vanish
+隱身
+
+Dodgy
+閃避
+
+Speed up
+加速
+
+Regenerate
+再生
+
+Electrify
+帶電
+
+Grow
+變大
+
+Support
+支援
+
+Sleep attack
+睡眠攻擊
+
+Stop attack
+停止攻擊
+
+Dizzy attack
+暈眩攻擊
+
+Poison attack
+中毒攻擊
+
+Confusion attack
+混亂攻擊
+
+Ice attack
+冰凍攻擊
+
+Fire attack
+火焰攻擊
+
+Shock attack
+電擊攻擊
+
+Explosion
+爆炸
+
+Shrinking attack
+縮小攻擊
+
+Softening attack
+軟化攻擊
+
+Weakening attack
+弱化攻擊
+
+Slowing attack
+減速攻擊
+
+Deadly attack
+致命攻擊
+
+FP attack
+FP攻擊
+
+Basic attack
+普通攻擊
+
+Strong attack
+強力攻擊
+
+Sleep
+睡眠
+
+Stopped
+停止
+
+Poison
+中毒
+
+Confusion
+混亂
+
+Shock
+觸電
+
+Burn
+燒傷
+
+Freeze
+凍結
+
+Shrink
+縮小
+
+Soft
+軟化
+
+Weak
+弱化
+
+Slow
+減速
+
+Fright
+恐懼
+
+Gust
+吹飛
+
+Knockout
+一擊擊倒
+
+The enemy picks its move and target as it would.
+敵人照常自行選擇招式和目標。
+
+It calls another enemy into the battle.
+呼叫另一個敵人加入戰鬥。
+
+A move of its own that doesn't attack.
+不進行攻擊的自身招式。
+
+Damage
+傷害
+
+Hits all of them
+攻擊全體
+
+On its own side
+作用於己方
+
+No damage
+無傷害
+
+Its script picks this move this turn.
+本回合由其腳本選擇此招式。
+
+The enemy's own pick:
+敵人自己的選擇：
+
+{A}: this move   {Y}: the enemy's choice
+{A}：此招式   {Y}：敵人自選
+
+Choose a target   {B}: the enemy's choice
+選擇目標   {B}：敵人自選
+
+Choose a target   {B}: back
+選擇目標   {B}：返回
+
+Hold {A}: the wind-up
+按住{A}：蓄勢
+
+Confused: it acts on its own.
+混亂中：自行行動。
+
+Its script decides this turn.
+本回合由其腳本決定。
+
+Dungeon master: no controller for its player, so the enemies play themselves.
+地下城主：該玩家沒有控制器，敵人將自行行動。
+
+Jump attack
+跳躍攻擊
+
+Rush attack
+衝撞攻擊
+
+Shot
+射擊
+
+Attack on everyone
+全體攻擊
+
+Heal
+回復
+
+Gather strength
+積蓄力量

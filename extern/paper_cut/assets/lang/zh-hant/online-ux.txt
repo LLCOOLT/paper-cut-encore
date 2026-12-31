@@ -1,0 +1,50 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Online play's walk-through fixes (the Start menu's Online tab, the start-up's wait, the notices, the settings page's Online play), in Deutsch: an English line, then its translation, then a blank line.
+
+By address
+透過位址
+
+By code
+透過代碼
+
+Not connected
+未連線
+
+Tell the other player this code: they choose Join by code.
+把這個代碼告訴對方：對方選擇「透過代碼加入」。
+
+Give the other player this address: they choose Join by address.
+把這個位址給對方：對方選擇「透過位址加入」。
+
+Copied: send the link, and a click on it opens Paper Cut on this room.
+已複製：傳送連結，對方點擊即可開啟 Paper Cut 並進入這個房間。
+
+Online play is in the Start menu's Online tab (open the Start menu, then the Online tab), or the launcher's Online tab before the game: one hosts a room, the other joins it with its code.
+連線遊戲在開始選單的「連線」頁（開啟開始選單，再選「連線」頁），或在遊戲開始前啟動器的「連線」頁：一方建立房間，另一方用房間代碼加入。
+
+the other player
+對方
+
+Waiting for the other player...
+正在等待對方……
+
+The relay isn't answering right now: try again later, or connect by address.
+中繼伺服器暫時沒有響應：請稍後再試，或透過位址連線。
+
+No one is hosting that room yet: check the code, or ask the host to open it and try again.
+還沒有人建立該房間：請檢查代碼，或請主機開啟房間後再試。
+
+The relay can't do that yet (it needs an update): use the host's address instead.
+中繼伺服器暫不支援此操作（需要更新）：請改用主機的位址。
+
+{A} type   {B} rub out, back when empty   {START} OK   {L}{R} move. Or type it.
+{A} 輸入   {B} 刪除，為空時返回   {START} 確定   {L}{R} 移動。也可以直接打字。
+
+{A} type   {B} rub out, back when empty   {Y} space   {START} OK   {L}{R} move. Or type it.
+{A} 輸入   {B} 刪除，為空時返回   {Y} 空格   {START} 確定   {L}{R} 移動。也可以直接打字。
+
+{A} type   {B} rub out, back when empty   {X} paste   {START} OK   {L}{R} move. Or type it.
+{A} 輸入   {B} 刪除，為空時返回   {X} 貼上   {START} 確定   {L}{R} 移動。也可以直接打字。
+
+Type on the keyboard: Enter is OK, Esc goes back.
+用鍵盤輸入：Enter 確定，Esc 返回。

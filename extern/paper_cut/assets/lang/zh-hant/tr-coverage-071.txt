@@ -1,0 +1,181 @@
+# Paper Cut texts that had no translation here (0.7.1: tools/port/tr_coverage.py now checks every text drawn through the translation path has one in every language): an English line, its translation, a blank line.
+
+\n- and %d more
+\n- 另外還有 %d 個
+
+%d files read
+已讀取 %d 個檔案
+
+%s is installed with its own saves. To move them here, install the release's papercut-<version>-move-from-%s-android.apk over it (it keeps its data), then come back here.
+%s 已安裝，帶有它自己的存檔。要把存檔移到這裡，請在它上面安裝該版本的 papercut-<version>-move-from-%s-android.apk（資料會保留），然後回到這裡。
+
+%s's saves and settings were moved here. You can uninstall it once you've seen them here (that deletes its own copy).
+%s 的存檔和設定已移到這裡。在這裡確認後即可解除安裝它（這會刪除它自己的副本）。
+
+Add music files...
+新增音樂檔案...
+
+Added %d music files (%d couldn't be copied).
+已新增 %d 個音樂檔案（%d 個無法複製）。
+
+Backups of everything
+全部備份
+
+Bring them in
+匯入
+
+Brings the saves and settings of the old Paper Cut (JP) or (EU) app into this one, checked before anything changes. The old app keeps its copy.
+把舊的 Paper Cut (JP) 或 (EU) 應用程式的存檔和設定匯入此應用程式，任何更改之前都會先檢查。舊應用程式保留它自己的副本。
+
+Bros. Attacks, team attacks and the PM64 partners' moves at a quicker pace: less time to see each press coming and tighter windows. Off, they keep a pace made for people.
+兄弟招式、組合攻擊和 PM64 同伴的招式節奏更快：看清每次按鍵的時間更短，判定更嚴。關：保持適合人的節奏。
+
+Cancelled. Nothing was linked.
+已取消。沒有關聯任何內容。
+
+Coming from Paper Cut (JP) or (EU)? Update it to its move version, open it, tap Export and save the file to Files. Then pick that file here.
+來自 Paper Cut (JP) 或 (EU)？請把它更新到遷移版本，開啟後點「匯出」，把檔案存到「檔案」。然後在這裡選擇該檔案。
+
+Copies of all your saves and settings (not the disc), made before the update to one app for every release and before each move from another Paper Cut app.
+所有存檔和設定（不含光碟）的副本，在更新為適用所有版本的單一應用程式之前，以及每次從其他 Paper Cut 應用程式遷移之前製作。
+
+Dojo
+道場
+
+European text fixes
+歐版文字修正
+
+Faster action commands
+更快的動作指令
+
+Foes
+敵人
+
+Have the European release? Add your own European disc here to use its English corrections (European text fixes, under Language).
+有歐版嗎？在這裡新增你自己的歐版光碟，即可使用它的英文修正（在「語言」的「歐版文字修正」中）。
+
+Import from an older Paper Cut...
+從舊版 Paper Cut 匯入...
+
+Import from the launcher, before starting.
+請在啟動前從啟動器匯入。
+
+Keep this app's
+保留此應用程式的
+
+Move from an older Paper Cut
+從舊版 Paper Cut 遷移
+
+Move from the launcher, before starting.
+請在啟動前從啟動器遷移。
+
+No backups yet.
+還沒有備份。
+
+No older Paper Cut app is installed: nothing to move.
+沒有安裝舊版 Paper Cut 應用程式：沒有可遷移的內容。
+
+Nothing was moved: %s. Nothing here was changed.
+沒有遷移任何內容：%s。這裡沒有任何更改。
+
+Paper Cut closes now and brings the saves in as it starts (a backup of what's here comes first). Open it again.
+Paper Cut 現在關閉，並在啟動時匯入存檔（會先備份這裡的內容）。請再次開啟。
+
+Paper Cut closes now and puts the backup back as it starts. Open it again.
+Paper Cut 現在關閉，並在啟動時恢復備份。請再次開啟。
+
+Paper Cut closes now to switch to %s. Open it again to play.
+Paper Cut 現在關閉以切換到 %s。請再次開啟來遊玩。
+
+Paper Cut couldn't start again for this disc. Close it and open it again.
+Paper Cut 無法為此光碟重新啟動。請關閉後再次開啟。
+
+Paper Cut couldn't switch to this disc's release. Close it and open it again.
+Paper Cut 無法切換到此光碟的版本。請關閉後再次開啟。
+
+Reading your own files, on this device only. A large folder takes a while.
+正在讀取你自己的檔案，僅在本裝置上。資料夾較大時需要一些時間。
+
+Replay clock
+重玩計時
+
+Restore a backup from the launcher, before starting.
+請在啟動前從啟動器恢復備份。
+
+Reunions
+重逢
+
+Screen 1
+螢幕 1
+
+Screen 2
+螢幕 2
+
+Screen 3
+螢幕 3
+
+Screen 4
+螢幕 4
+
+Show the clock and split times over a chapter replay. Off: it keeps counting for records.
+在章節重玩時顯示計時和分段時間。關：仍會為記錄繼續計時。
+
+Star Spirits
+星星精靈
+
+Start on screen
+啟動時的螢幕
+
+The move couldn't be started: %s
+無法開始遷移：%s
+
+The move file from Paper Cut (%s) is checked: %d files.
+來自 Paper Cut (%s) 的遷移檔案已檢查：%d 個檔案。
+
+The restore couldn't be started.
+無法開始恢復。
+
+The restore couldn't be started: %s
+無法開始恢復：%s
+
+The screen the game opens on, full screen or windowed, numbered as the system numbers them. From the next start.
+遊戲開啟時所在的螢幕，全螢幕或視窗均可，編號與系統一致。下次啟動時生效。
+
+These are in both apps and differ:
+以下在兩個應用程式中都有，且內容不同：
+
+Things
+物品
+
+Use Paper Cut (%s)'s##move_use
+使用 Paper Cut (%s) 的##move_use
+
+Uses the European release's English corrections, read from your own European disc: Koopie Koo's post-game line, Tattle numbers, Ice Candy and a few text slips.
+使用歐版的英文修正，從你自己的歐版光碟讀取：慢慢琳通關後的台詞、百科知識的數字、冰棒和幾處筆誤。
+
+What's there now is backed up first, so a restore can be undone.
+會先備份當前的內容，因此恢復可以撤銷。
+
+Where it was
+上次的位置
+
+Whichever you don't pick is kept in a backup, so nothing is lost.
+沒選的那一份會保留在備份裡，不會丟失任何內容。
+
+You cancelled the move. Nothing was changed.
+你取消了遷移。沒有任何更改。
+
+Your European disc is in your games: its English corrections are under Language > European text fixes.
+你的歐版光碟已在你的遊戲中：它的英文修正在 語言 > 歐版文字修正。
+
+Luigi's partners
+路易吉的同伴
+
+Luigi's partners from the start
+一開始就有路易吉的同伴
+
+Luigi's partners from his stories (Blooey, Jerry, Torque, Hayzee, Screamy and Patty) join you in the main game. Find each in Rogueport and talk to him. They have their own Party tab and Partner wheel set, and each one does the field job of the partner whose place he takes.
+路易吉故事中的同伴（Blooey、Jerry、Torque、Hayzee、Screamy 和 Patty）會在主線遊戲中加入。在惡棍鎮找到他們並交談。他們有自己的同伴分頁和同伴輪盤，每人都會承擔所替換同伴在場景中的作用。
+
+All of Luigi's partners join with their Thousand-Year Door partners, without talking to them first. One who has joined stays.
+路易吉的所有同伴都會與千年之門的同伴一起加入，不必先和他們交談。已加入的會留下。

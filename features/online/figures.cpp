@@ -28,10 +28,12 @@
 #include "encore/play_as.h"
 #include "online.h"
 #include "port/play_as_text.h"
+#include "port/postgame.h"
 #include "port/net_feel.h"
 #include "port/net_smooth.h"
 #include "port/settings.h"
 #include "pouch/pouch.h"
+#include "pouch/switch.h"
 #include "tool_kit/tools.h"
 #include "wld/chr/chr.h"
 #include "wld/fld/data.h"
@@ -279,6 +281,8 @@ struct Place {
 
 struct Other {
     std::string map;
+    uint32_t id = 0;  // of the player
+    s32 floor = -1;   // GetRoomFloor of his game
     Look looks[BODIES];  // the player and his partner, as the last message says
     std::deque<Place> places;    // the newest last; only those that are one walk
     PortNetSmooth smooth = {};   // how late he is drawn
@@ -300,6 +304,8 @@ Walker s_Walkers[WALKER_COUNT];
 
 Look s_Sent[BODIES];
 std::string s_SentMap;
+s32 s_SentFloor = -1;
+s32 s_PitFloor = -1;  // of the room of the Pit that this game has entered
 double s_SendAt = 0.0, s_SentAt = 0.0;
 
 void ReadLook(Chr* chr, const char* model, Look* look) {
@@ -386,7 +392,8 @@ void Send() {
         map.clear();
     }
     static bool s_IsRestTold = false;
-    if (map == s_SentMap && std::equal(looks, looks + BODIES, s_Sent)) {
+    const s32 floor = GetRoomFloor();
+    if (map == s_SentMap && floor == s_SentFloor && std::equal(looks, looks + BODIES, s_Sent)) {
         // Said once more, or the others would carry him on along his way.
         if (s_IsRestTold && now - s_SentAt < SEND_STILL_SECONDS) {
             return;
@@ -397,12 +404,14 @@ void Send() {
     }
     s_SentAt = now;
     s_SentMap = map;
+    s_SentFloor = floor;
     std::copy(looks, looks + BODIES, s_Sent);
     Writer writer;
     writer.text(map).put<u8>(isInBattle ? 1 : 0).put<u32>(static_cast<u32>(ssNetMs()));
     for (const Look& look : looks) {
         look.write(&writer);
     }
+    writer.put<s16>(static_cast<s16>(floor));
     GetRoom().send(MESSAGE_FIGURE, writer.bytes, EVERYONE, false);
 }
 
@@ -463,6 +472,7 @@ void Take(const Room::Message& message) {
     for (Look& look : looks) {
         look.read(&reader);
     }
+    const s32 floor = reader.left() != 0 ? reader.get<s16>() : -1;  // (0.1.0 doesn't say it)
     if (!reader.isGood || !IsMapName(map)) {
         return;
     }
@@ -474,7 +484,7 @@ void Take(const Room::Message& message) {
             place.at[i][j] = looks[i].values[0][j];
         }
     }
-    bool isWalk = map == other.map && std::equal(looks, looks + BODIES, other.looks, [](const Look& a, const Look& b) { return a.model == b.model; }) &&
+    bool isWalk = map == other.map && floor == other.floor && std::equal(looks, looks + BODIES, other.looks, [](const Look& a, const Look& b) { return a.model == b.model; }) &&
                   !other.places.empty() && static_cast<int32_t>(place.ms - other.places.back().ms) > 0;
     if (isWalk) {
         const Place& last = other.places.back();
@@ -528,6 +538,7 @@ void Take(const Room::Message& message) {
         other.looks[i] = looks[i];
     }
     other.map = map;
+    other.floor = floor;
     other.isInBattle = isInBattle;
     other.at = GetTime();
 }
@@ -550,12 +561,32 @@ features::OnEvent s_MapEnds("map_ends", [](s32 value) {
 });
 game_ui::SceneEnd s_SceneEnd(Drop);
 
+/** Read once as the room stands: the word of the story can be another floor's before this player goes there. */
+void ReadPitFloor() {
+    static bool s_IsRead = false;
+    if (!tools::IsInGame() || tools::IsLoadingMap() || GetMapName().empty()) {
+        s_IsRead = false;
+        s_PitFloor = -1;
+    } else if (!s_IsRead) {
+        s_IsRead = true;
+        s_PitFloor = IsInPit(GetMapName()) ? pouch::g_Switch->getGsw(PIT_FLOOR) : -1;
+    }
+}
+
 void Update() {
     static const bool s_IsListening = [] {
         Listen(MESSAGE_FIGURE, Take);
         return true;
     }();
     (void)s_IsListening;
+    ReadPitFloor();
+    for (int seat = 0; seat < MAX_PLAYERS; seat++) {
+        if (s_Others[seat].id != GetRoom().getPlayer(seat).id) {
+            // Somebody else, or a game that was started again: he is on no map until he says so.
+            s_Others[seat].id = GetRoom().getPlayer(seat).id;
+            s_Others[seat].map.clear();
+        }
+    }
     if (g_Wld == nullptr || !tools::IsInGame()) {
         return;  // (after a game over the map is still there for a while: Drop comes with its end)
     }
@@ -574,7 +605,7 @@ void Update() {
         if (!isHere) {
             other.map.clear();
         }
-        other.isShown = isHere && !isLeaving && other.map == map && !other.places.empty() && now - other.at < SILENCE_SECONDS;
+        other.isShown = isHere && !isLeaving && other.map == map && !IsOnOtherFloor(seat) && !other.places.empty() && now - other.at < SILENCE_SECONDS;
         if (!other.isShown) {
             // Gone with the map: what a figure loaded must not outlive it.
             for (Figure& figure : other.figures) {
@@ -672,6 +703,18 @@ bool GetFigurePlace(int seat, math::Vec3* place, int player) {
 }
 
 std::string GetFigureMap(int seat) { return s_Others[seat].map; }
+
+bool IsInPit(const std::string& map) { return map.compare(0, 4, "jon_") == 0; }
+
+s32 GetRoomFloor() {
+    const s32 TOWER_FIRST = 1000;  // apart from the Pit's
+    return portTowerActive() != 0 ? TOWER_FIRST + portTowerFloor() : s_PitFloor;
+}
+
+bool IsOnOtherFloor(int seat) {
+    const s32 own = GetRoomFloor(), other = s_Others[seat].floor;
+    return own >= 0 && other >= 0 && own != other;
+}
 
 namespace {
 void TellWalk(const Look& look, Walk* walk) {

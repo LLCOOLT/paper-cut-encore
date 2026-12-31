@@ -379,24 +379,35 @@ static int pathCmp(const char* a, const char* b) {
     return lowerc((unsigned char)*a) - lowerc((unsigned char)*b);
 }
 
-static const CtrRom* sSortRom; /* (qsort has no user pointer: sorted under the caller's handle, one thread) */
+/* (its path beside its number: the handle in a variable of the file's was one thread's under another's sort, when two
+   open the game at once: the link's page and a model's worker) */
+typedef struct SortKey {
+    const char* path;
+    int i;
+} SortKey;
 
 static int sortCmp(const void* x, const void* y) {
-    return pathCmp(sSortRom->e[*(const int*)x].path, sSortRom->e[*(const int*)y].path);
+    return pathCmp(((const SortKey*)x)->path, ((const SortKey*)y)->path);
 }
 
 static int finishList(CtrRom* r) {
+    const size_t n = (size_t)(r->count > 0 ? r->count : 1);
+    SortKey* keys = (SortKey*)malloc(n * sizeof(SortKey));
     int i;
-    r->sorted = (int*)malloc((size_t)(r->count > 0 ? r->count : 1) * sizeof(int));
-    if (r->sorted == NULL) {
+    r->sorted = (int*)malloc(n * sizeof(int));
+    if (r->sorted == NULL || keys == NULL) {
+        free(keys);
         return 0;
     }
     for (i = 0; i < r->count; i++) {
-        r->sorted[i] = i;
+        keys[i].path = r->e[i].path;
+        keys[i].i = i;
     }
-    sSortRom = r;
-    qsort(r->sorted, (size_t)r->count, sizeof(int), sortCmp);
-    sSortRom = NULL;
+    qsort(keys, (size_t)r->count, sizeof(SortKey), sortCmp);
+    for (i = 0; i < r->count; i++) {
+        r->sorted[i] = keys[i].i;
+    }
+    free(keys);
     return 1;
 }
 

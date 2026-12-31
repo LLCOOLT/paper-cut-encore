@@ -1,0 +1,47 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# presets: see tools/port/gen_lang.py
+
+Settings presets
+設定預設集
+
+Your setup as a code or a file to share, or someone else's put in place: the settings that change the game (gameplay, challenges, accessibility, cosmetics, mirror mode...), not this device's own (window, graphics, keys, controllers).
+將你的配置作為代碼或檔案分享，或套用他人的配置：僅包括改變遊戲的設定（遊戲玩法、挑戰、輔助功能、外觀、鏡像模式……），不包括本裝置自己的設定（視窗、圖形、按鍵、控制器）。
+
+Copy this setup's code
+複製此配置的代碼
+
+Save as a file...
+另存為檔案……
+
+Open a preset file...
+開啟預設集檔案……
+
+A preset's code
+預設集代碼
+
+Paste
+貼上
+
+Put in place
+套用
+
+Code copied: paste it wherever you share it.
+代碼已複製：貼上到你要分享的地方。
+
+Preset saved.
+預設集已儲存。
+
+The preset couldn't be saved there.
+無法將預設集儲存到該處。
+
+That file couldn't be read.
+無法讀取該檔案。
+
+That isn't a settings preset.
+這不是設定預設集。
+
+Preset put in place: %d settings changed. Some apply from the next start.
+已套用預設集：更改了%d項設定。部分設定在下次啟動時生效。
+
+Paper Cut settings preset
+Paper Cut 設定預設集

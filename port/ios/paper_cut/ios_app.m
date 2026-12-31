@@ -24,6 +24,7 @@
 #include <SDL3/SDL.h>
 #include <aurora/aurora.h>
 #include <stdio.h>
+#include "port/import_place.h"
 #include "port/ios_pc.h"
 #include "port/picker_guard.h"
 
@@ -288,48 +289,31 @@ static NSURL* importIntoDocuments(NSURL* src);
 @end
 
 /* a picked file's copy (the picker's, in tmp/: iOS may purge it once the app isn't running) moved into
- * Documents, where it stays and the Files app shows it; where it is now (src itself when it can't be moved) */
+ * Documents, where it stays and the Files app shows it; where it is now (src itself when it can't be moved).
+ * A file there of the same name is never replaced: port/include/port/import_place.h. */
 static NSURL* importIntoDocuments(NSURL* src) {
     const char* docsPath = portIosDocumentsDir();
-    if (src == nil || docsPath == NULL || src.lastPathComponent == nil) {
+    const char* from = src.fileSystemRepresentation;
+    char to[4096];
+    if (src == nil || docsPath == NULL || from == NULL || src.lastPathComponent == nil) {
         return src;
     }
-    NSURL* docs = [NSURL fileURLWithPath:@(docsPath) isDirectory:YES];
-    NSURL* dst = [docs URLByAppendingPathComponent:src.lastPathComponent];
     NSFileManager* fm = NSFileManager.defaultManager;
-    NSString* stdSrc = src.URLByStandardizingPath.path;
-    NSString* stdDst = dst.URLByStandardizingPath.path;
-    if (dst != nil && dst.path != nil && (stdSrc == nil || stdDst == nil || ![stdSrc isEqualToString:stdDst])) {
-        NSError* error = nil;
-        /* Only an earlier disc image of the same name is replaced: a folder
-         * (Saves: every memory card) or any other file (env.txt) of that name
-         * stays, and the disc gets a free name ("name (2).iso") instead. */
-        static NSString* const kDiscExtensions[] = {@"iso", @"gcm", @"ciso", @"gcz", @"rvz", @"wbfs", @"wia", @"nfs"};
-        BOOL isDir = NO;
-        if ([fm fileExistsAtPath:dst.path isDirectory:&isDir]) {
-            BOOL disc = NO;
-            for (size_t i = 0; !isDir && i < sizeof(kDiscExtensions) / sizeof(kDiscExtensions[0]); i++) {
-                disc = disc || [dst.pathExtension.lowercaseString isEqualToString:kDiscExtensions[i]];
-            }
-            if (disc) {
-                [fm removeItemAtURL:dst error:nil];
-            } else {
-                NSString* stem = src.lastPathComponent.stringByDeletingPathExtension;
-                NSString* ext = src.lastPathComponent.pathExtension;
-                for (int n = 2; n < 1000 && [fm fileExistsAtPath:dst.path]; n++) {
-                    NSString* name = [NSString stringWithFormat:@"%@ (%d)", stem, n];
-                    if (ext.length > 0) {
-                        name = [name stringByAppendingPathExtension:ext];
-                    }
-                    dst = [docs URLByAppendingPathComponent:name];
-                }
-            }
-        }
-        /* (moved, never copied: one copy of a 1.4 GB image, not two) */
-        if (![fm moveItemAtURL:src toURL:dst error:&error]) {
-            NSLog(@"ttyd: cannot move %@ into Documents: %@", src.path, error);
-            dst = src; /* use the copy where it is (tmp/, may be purged later) */
-        }
+    const int place = portImportPlace(from, docsPath, to, sizeof(to));
+    if (place == PORT_IMPORT_NONE) {
+        return src;
+    }
+    NSURL* dst = [NSURL fileURLWithPath:[fm stringWithFileSystemRepresentation:to length:strlen(to)] isDirectory:NO];
+    NSError* error = nil;
+    if (place == PORT_IMPORT_THERE) {
+        NSLog(@"ttyd: the picked file is in Documents already: %s", to);
+        [fm removeItemAtURL:src error:nil]; /* (the picker's copy of it) */
+        return dst;
+    }
+    /* (moved, never copied: one copy of a 1.4 GB image, not two) */
+    if (![fm moveItemAtURL:src toURL:dst error:&error]) {
+        NSLog(@"ttyd: cannot move %@ into Documents: %@", src.path, error);
+        return src; /* use the copy where it is (tmp/, may be purged later) */
     }
     return dst;
 }
@@ -1018,7 +1002,8 @@ long long portIosInstallSecondsLeft(void) {
         if (![expires isKindOfClass:[NSDate class]]) {
             return -1;
         }
-        return (long long)[(NSDate*)expires timeIntervalSinceNow];
+        /* (0: it has run out while the app went on; below 0 says there is none, and nothing was said then) */
+        return (long long)MAX(0.0, [(NSDate*)expires timeIntervalSinceNow]);
     }
 }
 

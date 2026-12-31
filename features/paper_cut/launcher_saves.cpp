@@ -217,6 +217,9 @@ void portResumePath(char* out, size_t size, const char* gameId, int sidecar) {
     snprintf(out, size, "%s", file.u8string().c_str());
 }
 
+// (a snapshot of a crash is this device's own, and asks nothing here)
+int portSnapshotCardChanged(const char*, const char*, int*) { return 0; }
+
 int portResumeCardChanged(const char*, int* slot) {
     bool isChanged = false;
     const int file = FindResume(&isChanged);

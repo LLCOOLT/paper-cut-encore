@@ -1,0 +1,104 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper Cut's own open world in the randomizer (port/settings/features/randomizer.cpp, port/archipelago/open_world.cpp) (Deutsch)
+
+Paper Cut's open world: chapters 1 to 8 in any order
+Paper Cut 的開放世界：按任意順序遊玩第1章到8
+
+Key items and partners move too (Koops, Flurrie, Yoshi, Vivian, Bobbery, the curses, the keys, the tickets, the boots and hammers...), placed so the goal's Crystal Stars can always be reached, and each chapter's story runs on its own: after the prologue, every chapter opens by its items (the pipes, the blimp and train tickets, the Old Letter for Flavio's ship, the Ultra Hammer for chapter 7's pipe), in whatever order they allow. Rogueport's own scenes follow how many chapters are done. No mod needed. It is the file's, not the run's: each new file started while this is on takes the seed (the file keeps it), and other files stay as they are. Badges, items or Star Pieces must be shuffled too.
+重要道具和同伴也會被打亂（Koops、Flurrie、耀西、Vivian、Bobbery、詛咒、鑰匙、票、靴子和鎚子……），但總能拿到目標所需的 Crystal Star，而且每個章節的劇情獨立進行：序幕之後，每個章節由其道具開啟（水管、飛船票和列車票、開往 Flavio 的船所需的老舊的信、第7章水管所需的 Ultra Hammer），順序隨道具而定。惡棍鎮自己的場景會根據已完成的章節數推進。無需模組。設定屬於存檔而不是單次遊玩：開啟時新建的每個存檔都會使用該種子（存檔會保留它），其他存檔保持不變。徽章、道具或 Star Pieces 也必須隨機打亂。
+
+Crystal Stars for the goal
+目標所需的 Crystal Star
+
+The goal: this many Crystal Stars, from any chapters. The logic makes sure that many can be reached; a notice says when they are, and the Thousand-Year Door opens with them (chapter 8, the palace, leads to the end). The others may need items that lie past the goal.
+目標：從任意章節獲得這麼多顆 Crystal Star。邏輯會確保能拿到這麼多顆；拿到時會有提示，Thousand-Year Door 也會隨之開啟（第8章的宮殿通往結局）。其餘的可能需要目標之後才能拿到的道具。
+
+This file's goal: %d Crystal Stars
+此存檔的目標：%d 顆 Crystal Star
+
+This file: Paper Cut's open world, seed %s
+此存檔：Paper Cut 的開放世界，種子 %s
+
+A partner who joins Mario's party.
+加入瑪利歐隊伍的同伴。
+
+10 Coins
+10枚金幣
+
+Ten coins for Mario's wallet.
+十枚金幣。
+
+%s Pack
+%s包
+
+The Courage Shells Plenn T. asked for.
+店長委託的東西。
+
+The Battle Trunks Jolene asked for.
+Jolene 委託的東西。
+
+Paper Mode
+Paper Mode
+
+Tube Mode
+Tube Mode
+
+Plane Mode
+Plane Mode
+
+Boat Mode
+Boat Mode
+
+%s joins the party!
+%s 加入了隊伍！
+
+The randomizer's goal is reached: %d Crystal Stars!
+隨機器的目標已達成：%d 顆 Crystal Star！
+
+Hold on!<p>Once we set sail, there's no coming back until the job's done.<p>Make sure you've got everything you'll need out there first!<k>
+等一下！<p>一旦起航，事情沒辦完之前就回不來了。<p>先確認把要用的東西都帶齊了！<k>
+
+Once we leave, this train doesn't stop until the end of the line.<p>Better get ready first.<p>Something you'll need on the way isn't with you yet!<k>
+這列火車一旦出發，不到終點是不會停的。<p>最好先做好準備。<p>路上要用的東西你還沒帶齊！<k>
+
+Once you're up there, there's no way back down until the job's done.<p>Get everything you'll need first,<p>then come see me!<k>
+一旦上去，事情沒辦完之前就下不來了。<p>先把要用的東西都準備好，<p>再來找我！<k>
+
+The lid won't budge.<p>Maybe it will open once things around here have settled down.<k>
+蓋子紋絲不動。<p>也許等這附近的事情平息之後就能開啟了。<k>
+
+The door is open, and Mario still has the key.<p>The locked door in the main hall needs one first!<k>
+門開了，鑰匙還在瑪利歐手裡。<p>先用它開啟大廳裡鎖著的門吧！<k>
+
+A key had gone into the wrong lock. Here it is again.
+有一把鑰匙用錯了鎖，現在還給你。
+
+The goal: this many Crystal Stars, from any chapters. The logic makes sure that many can be reached; a notice says when they are. The others may need items that lie past the goal.
+目標：從任意章節獲得這麼多顆 Crystal Star。邏輯會確保能拿到這麼多顆；拿到時會有提示。其餘的可能需要目標之後才能拿到的道具。
+
+The open world's seed can't be made: this file is the game's own story.
+無法生成開放世界的種子：此存檔是遊戲原本的劇情。
+
+You have a bad feeling about this...<p>Something you'll need after this fight isn't with you yet!<k>
+你有種不祥的預感……<p>這場戰鬥之後要用的東西，你還沒有拿到！<k>
+
+Go on anyway?
+還是要繼續嗎？
+
+Turn back
+回去
+
+Keep going
+繼續
+
+The key fits, but this door isn't meant to open yet.<p>Win more matches first!<k>
+鑰匙是對的，但這扇門現在還不該開啟。<p>先多贏幾場比賽吧！<k>
+
+Lost? The Journal's map always takes Mario back to Rogueport.
+迷路了嗎？旅行記錄的地圖隨時能帶瑪利歐回到惡棍鎮。
+
+This seed had put an item out of reach. Here it is.
+這個種子把一件道具放在了到不了的地方。現在給你。
+
+Your name's thief waits past this town's east gate.
+偷走你名字的傢伙正在這座小鎮的東門外等著。

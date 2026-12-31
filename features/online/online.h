@@ -143,6 +143,14 @@ bool GetFigurePlace(int seat, math::Vec3* place, int player = 0);  // `player` o
 void GoAfter(int seat);
 /** The map a player is on, "" when it is not known. */
 std::string GetFigureMap(int seat);
+// The floors of the Pit of 100 Trials, and those of the Paper Tower, are a few maps again and again: who is on another floor is elsewhere.
+const char PIT_FLOOR[] = "GSW_JON_FLOOR";  // the game's word for the Pit's, counted from 0
+bool IsInPit(const std::string& map);
+/** Of the room as it was entered; -1: it is none of these, or not known yet. */
+s32 GetRoomFloor();
+bool IsOnOtherFloor(int seat);
+/** The Pit's floor in the host's adventure, by his own word of it, for a guest; -1: he hasn't said (features/paper_cut/online_room.cpp). */
+s32 GetHostsFloor();
 /** The few values by which a walker of a hub is known (features/paper_cut/online_hub.cpp). */
 struct Walk {
     std::string model, motion, anime;
@@ -242,6 +250,10 @@ bool IsEachInOwnGame();
 void SetEachInOwnGame(bool isOwn);
 /** Whether the room's players share one adventure. */
 bool IsWorldShared();
+/** Whether a mode, a level or a badge that is tried out has lent this game another Mario: nothing of him may go into anybody's file. */
+bool IsFileLent();
+/** Whether the story in play is one of the player's files, though a mode may have it put aside: not a game that a mode began from the title. */
+bool IsFileOwn();
 /** A guest who said no, or was busy then, can still say yes. */
 bool CanComeAlong();
 void ComeAlong();

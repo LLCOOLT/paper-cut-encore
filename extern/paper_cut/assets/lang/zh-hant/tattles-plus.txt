@@ -1,0 +1,83 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Tattles of Paper Cut's own (port/src/aurora/tattles_plus_aurora.c, port/settings/features/tattles_plus.cpp, the Lab tattles_plus), in Deutsch: an English line, then its translation, then a blank line. {HP}, {ATK}, {DEF}, {BOSS}, {MOVE1}, {MOVE2} and {FLOOR} stay as they are.
+
+Tattles of Paper Cut's own
+Paper Cut 專屬 Tattle
+
+Goombella's Tattles of the foes and rooms Paper Cut adds, and their Tattle Log page; once on: Games and mods.
+Goombella 對 Paper Cut 新增的敵人和房間的 Tattle，以及它們在 Tattle Log 中的頁面；開啟後：遊戲與模組。
+
+Tattle Log: Paper Cut
+Tattle Log：Paper Cut
+
+Paper Cut's own foes, each its own entry once Goombella has tattled it in battle.
+Paper Cut 專屬的敵人，Goombella 在戰鬥中使用 Tattle 後，各自成為一個條目。
+
+%d of %d tattled
+已收錄 %d / %d
+
+%s (raid)
+%s（突襲）
+
+That's Kammy Koopa, the Magikoopa who's been Bowser's right hand for, like, forever.<p>She's been scheming against you since your first adventure. Guess she wants to settle things herself!<p>Max HP is {HP}, Attack is {ATK}, and Defense is {DEF}.<p>She floats way up high and drops a huge block on whoever she's glaring at. Your hammer can't reach her up there, so jump!<k>
+那是 Kammy Koopa，一直以來都是庫巴的得力助手的 Magikoopa。<p>從你的第一次冒險開始，她就一直在算計你。看來她想親自了結這一切！<p>最大HP是{HP}，攻擊力是{ATK}，防禦力是{DEF}。<p>她飄在高高的空中，會朝她盯上的人砸下一個巨大的方塊。你的鎚子夠不到那麼高，所以用跳躍吧！<k>
+
+That's Jr. Troopa, the way he was the very first time you two fought, way back at the start of your first adventure.<p>Max HP is {HP}, Attack is {ATK}, and Defense is {DEF}.<p>When he's almost out of HP he powers up, and his leap hits harder. He's just a kid, but a really, really stubborn one!<k>
+那是 Jr. Troopa，和你們第一次交手時一模一樣，那還是你第一次冒險剛開始的時候。<p>最大HP是{HP}，攻擊力是{ATK}，防禦力是{DEF}。<p>HP快用完時他會變強，跳躍攻擊也更痛。他只是個小孩子，但真的、真的非常倔強！<k>
+
+That's the big light bulb General Guy brought along. It just hangs there, glowing.<p>Max HP is {HP} and Defense is {DEF}. It never attacks at all.<p>But break it, and the General's lightning has nothing left to run on. Lights out, General!<k>
+那是 General Guy 帶來的大燈泡。它就掛在那裡發著光。<p>最大HP是{HP}，防禦力是{DEF}。它根本不會攻擊。<p>但只要打碎它，將軍的閃電就沒有能量了。熄燈啦，將軍！<k>
+
+It's Bonetail, raid style! The bony old dragon from the very bottom of the Pit is back, and tougher than ever.
+是突襲版的 Bonetail！來自 Pit 最底層的骨頭老龍回來了，而且比以前更強！
+
+It's Hooktail, raid style! She's still got that huge appetite, and now she wants the whole party for lunch.
+是突襲版的 Hooktail！她的胃口還是那麼大，現在想把整支隊伍當午餐吃掉。
+
+It's Magnus von Grapple 2.0, raid style! The X-Nauts must have bolted every spare part they had onto it.
+是突襲版的 Magnus 2.0！X-Nauts 一定把手頭所有的備用零件都裝上去了。
+
+It's Gloomtail, raid style! His breath is as nasty as ever, and he isn't sharing this room with anybody.
+是突襲版的 Gloomtail！他的口氣還是那麼難聞，而且不想和任何人共享這個房間。
+
+It's Macho Grubba, raid style! He found yet another way to pump himself up. So much for fair fights!
+是突襲版的 Macho Grubba！他又找到了讓自己變強的新辦法。說好的公平對決呢！
+
+It's Smorg, raid style! A whole swarm of it, squished together into one big, angry cloud.
+是突襲版的 Smorg！一大群擠成了一團巨大又憤怒的烏雲。
+
+In a raid, {BOSS} has {HP} max HP for this party, and every phase makes its attacks stronger.<p>This week's raid borrows {MOVE1} and {MOVE2}.<p>Phase 2 brings a shell, and duo moves crack it fastest. In phase 3, everybody Superguard the fury together!<k>
+在突襲中，{BOSS}對這支隊伍的最大HP是{HP}，每個階段攻擊都會變強。<p>本週的突襲借用了{MOVE1}和{MOVE2}。<p>第2階段會出現護殼，雙人招式最快能打碎它。第3階段時，大家一起用 Superguard 擋住它的狂怒！<k>
+
+In a raid, {BOSS} has {HP} max HP for two players, and a quarter more for each player past two.<p>Every week the raid borrows two other bosses' attacks. Phase 2 brings a shell, and phase 3 a fury only Superguards from everyone can stop.<k>
+在突襲中，{BOSS}在兩名玩家時最大HP是{HP}，每多一名玩家增加四分之一。<p>每週突襲都會借用另外兩個頭目的攻擊。第2階段會出現護殼，第3階段的狂怒只有所有人都 Superguard 才能擋住。<k>
+
+Floor {FLOOR} of the Pit of 1000! That's, like, ten Pits of 100 Trials stacked on top of each other.<p>There's a rest every 10 floors, a boss every 50, and a new rule every 100. Pace yourself, Mario!<k>
+Pit of 1000 的第{FLOOR}層！這就像把十個100層地下城疊在一起一樣。<p>每10層有一次休息，每50層有一個頭目，每100層有一條新規則。注意節奏哦，瑪利歐！<k>
+
+This floor's part of a roguelike run. Every fight we win, we get to pick one of three rewards.<p>And if we go down, the whole run's over. Your own pouch is safe, though. This run lent you everything!<k>
+這一層是 Roguelike 挑戰的一部分。每贏一場戰鬥，我們就能從三個獎勵中選一個。<p>要是我們倒下了，整個挑戰就結束了。不過你自己的錢包是安全的，這次挑戰的東西全是借給你的！<k>
+
+Hey, I know this place! But it's a roguelike stretch now: no story, no townsfolk, just enemies.<p>Make it across the rooms and there's a boss at the end. Then we get to pick a reward!<k>
+嘿，我認得這個地方！不過現在這裡是 Roguelike 路段：沒有劇情，沒有居民，只有敵人。<p>穿過這些房間，盡頭有一個頭目。然後我們就能選獎勵啦！<k>
+
+The Paper Tower! It's made of rooms from all over, stacked into one big climb.<p>Thirty floors to the top: paper-thin gaps, low walls to roll under, gusts of wind... and a fight every fifth floor.<k>
+紙之塔！它由各地的房間堆疊而成，是一座巨大的高塔。<p>到塔頂共三十層：紙一樣薄的縫隙、要滾過去的矮牆、陣陣狂風……而且每五層就有一場戰鬥。<k>
+
+Whoa, a trophy room right under Rogueport! Everything you've done is on show down here.<p>The Crystal Stars you've found sit on their pedestals, and the bosses you've beaten stand around as cut-outs.<p>Stand on the middle and your achievements show up!<k>
+哇，惡棍鎮的正下方居然有一間獎盃室！你做過的一切都在這裡展示。<p>你找到的 Crystal Star 擺在台座上，你打敗過的頭目化作紙板人像站在周圍。<p>站到中間，你的成就就會顯示出來！<k>
+
+Star Haven! This is where friends and rivals from all kinds of adventures gather.<p>The bosses you've beaten wait here for a rematch, so pick any fight you like.<p>And talk to the partners standing around, too!<k>
+Star Haven！來自各種冒險的夥伴和對手都聚集在這裡。<p>你打敗過的頭目正在這裡等著再戰，想打哪一場都可以。<p>也別忘了和周圍的搭檔聊聊！<k>
+
+So this is your house, Mario? The Mario Bros.' very own home... Aww, it's adorable!<p>And there's a pipe right in the yard that goes straight to Rogueport. Talk about an easy trip home!<k>
+這就是你的家嗎，瑪利歐？瑪利歐兄弟自己的家……哇，好可愛！<p>院子裡還有一根水管直通惡棍鎮。回家可真方便！<k>
+
+Ooh, so this is the inside of your house! It's way cozier than I pictured.<p>So this is where you rest up between adventures? I'm totally putting this in my notes!<k>
+哦，原來這就是你家裡面！比我想象的舒服多了。<p>你就是在這裡休息，準備下一次冒險的嗎？我一定要記到筆記裡！<k>
+
+Ooh, so this is the inside of your house! It's way cozier than I pictured.<p>So this is where you rest up between adventures? I'm totally putting this in my notes!<p>And look at that shelf! Our trophies, all lined up in a row. Stand in front of it to read what each one's for.<k>
+哦，原來這就是你家裡面！比我想象的舒服多了。<p>你就是在這裡休息，準備下一次冒險的嗎？我一定要記到筆記裡！<p>快看那個架子！我們的獎盃排成一排。站到它前面就能看到每個獎盃是為什麼得的。<k>
+
+A screening room! You can watch the scenes from our adventure all over again down here.<p>I wonder if I look good on the big screen...<k>
+放映室！在這下面可以重溫我們冒險中的場景。<p>不知道我上大銀幕好不好看……<k>

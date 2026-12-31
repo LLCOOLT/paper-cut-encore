@@ -21,6 +21,12 @@ using wld::chr::ChrHandle;
 static as::string GetName(ChrHandle handle) {
     Chr* chr = handle.get();
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return as::string("");
+    }
+#endif
     return as::string(chr->m_Name);
 }
 
@@ -264,6 +270,12 @@ static f32 GetScaleX(ChrHandle handle) {
 static f32 GetScaleY(ChrHandle handle) {
     Chr* chr = handle.get();
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return 1.0f;
+    }
+#endif
     return chr->m_Scale.get_y();
 }
 
@@ -366,6 +378,12 @@ static void SetMaterialParam(ChrHandle handle, as::string name, f32 v) {
 /** Whether any of a character's state flags `flg` (STATUS_*) is set. */
 static bool StatusFlgCheck(ChrHandle handle, u32 flg) {
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (handle.get() == nullptr) {
+        return false;
+    }
+#endif
     return (handle->m_StatusFlags & flg) != 0;
 }
 
@@ -384,6 +402,12 @@ static void StatusFlgOff(ChrHandle handle, u32 flg) {
 /** Whether a character has any of the properties `flg` (ATTR_*). */
 static bool AttributeFlgCheck(ChrHandle handle, u32 flg) {
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (handle.get() == nullptr) {
+        return false;
+    }
+#endif
     return (handle->m_AttributeFlags & flg) != 0;
 }
 
@@ -402,6 +426,12 @@ static void AttributeFlgOff(ChrHandle handle, u32 flg) {
 /** Whether any of a character's reaction flags `flg` is set. */
 static bool ReactionFlgCheck(ChrHandle handle, u32 flg) {
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (handle.get() == nullptr) {
+        return false;
+    }
+#endif
     return (handle->m_ReactionFlags & flg) != 0;
 }
 
@@ -468,6 +498,12 @@ static s32 GetPlayerJumpCount(ChrHandle handle) {
 static f32 GetRenderWidth(ChrHandle handle) {
     Chr* chr = handle.get();
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return 0.0f;
+    }
+#endif
     return chr->m_RenderWidth;
 }
 
@@ -475,6 +511,12 @@ static f32 GetRenderWidth(ChrHandle handle) {
 static f32 GetRenderHeight(ChrHandle handle) {
     Chr* chr = handle.get();
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return 0.0f;
+    }
+#endif
     return chr->m_RenderHeight;
 }
 

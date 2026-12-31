@@ -113,7 +113,7 @@ bool unnamed(const std::string& name, int64_t id) {
   return name == "item " + std::to_string(id); // (ap_client.cpp's itemName with no DataPackage name)
 }
 
-bool modeHolds() { return portModeLeaveLabel() != nullptr; }
+bool modeHolds() { return portModeLeaveLabel() != nullptr || portApPouchLent() != 0; }
 
 std::string itemShown(port_ap::Client& client, int64_t id, int rom, int* icon) {
   char own[96];
@@ -307,15 +307,12 @@ void reconnectReset() {
 
 std::string uuid(const std::string& userPath) {
   const std::string path = userPath + "/archipelago_uuid.txt";
-  size_t size = 0;
-  if (void* data = SDL_LoadFile(path.c_str(), &size)) {
-    std::string id(static_cast<const char*>(data), size);
-    SDL_free(data);
-    while (!id.empty() && (id.back() == '\n' || id.back() == '\r' || id.back() == ' ')) id.pop_back();
-    if (id.size() == 32) return id;
-  }
+  bool read = false;
+  std::string id = portfile::readKept(path, read); // (there and can't be read now: one for this start, not written over it)
+  while (!id.empty() && (id.back() == '\n' || id.back() == '\r' || id.back() == ' ')) id.pop_back();
+  if (id.size() == 32) return id;
   std::random_device rd;
-  std::string id;
+  id.clear();
   for (int i = 0; i < 32; i++) id += "0123456789abcdef"[rd() & 15];
   portfile::writeAll(path, id); // (whole or not at all: a cut-short id is made again next time)
   return id;

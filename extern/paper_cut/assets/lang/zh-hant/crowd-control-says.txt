@@ -1,0 +1,20 @@
+# Paper Cut: Chat drives the crowd: what a command did, said after the viewer's name: an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+a gift from the stands
+觀眾席送來的禮物
+
+a rock from the stands
+觀眾席扔來的石頭
+
+a little Star Power
+一點 Star Power
+
+the crowd cheers
+觀眾歡呼
+
+some of the crowd leave
+一部分觀眾離場
+
+more of the crowd come
+更多觀眾入場

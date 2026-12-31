@@ -1,0 +1,19 @@
+# party-tab-070: the Start menu's Party tab (src/window/win_party.c, port/src/aurora/badge_loadouts_aurora.c): see tools/port/gen_lang.py
+
+Next Look
+下一個造型
+
+PM64
+PM64
+
+SPM
+SPM
+
+Needs your own Sticker Star: link it under Your games.
+需要你自己的《貼紙星球》：請在「你的遊戲」中關聯。
+
+Kersti is turned off: Settings, Games and mods, Sticker Star, Kersti.
+Kersti 已關閉：設定，遊戲與模組，貼紙星球，Kersti。
+
+Kersti from your own Sticker Star floats at Mario's shoulder: ask her about the room, the people and the foes. {A} turns her on or off.
+你自己的《貼紙星球》中的 Kersti 飄在瑪利歐肩旁：問她這個房間、這裡的人和敵人。{A} 開啟或關閉她。

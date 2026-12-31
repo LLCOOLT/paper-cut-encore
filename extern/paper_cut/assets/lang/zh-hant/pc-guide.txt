@@ -1,0 +1,64 @@
+# pc-guide: the Paper Cut guide Toad in the Rogueport plaza: see tools/port/gen_lang.py
+
+Paper Cut guide
+Paper Cut 嚮導
+
+A Toad in Rogueport's plaza tells you what's new, what's ready to try and which modes you haven't played. He only talks when spoken to.
+惡棍鎮廣場上的奇諾比奧會告訴你新內容、可以嘗試的功能，以及還沒玩過的模式。只有你和他說話時他才開口。
+
+A Toad in Rogueport's plaza tells you what's new, what's ready to try and which modes you haven't played.
+惡棍鎮廣場上的奇諾比奧會告訴你新內容、可以嘗試的功能，以及還沒玩過的模式。
+
+A guide in Rogueport's plaza tells you what's new in Paper Cut: talk to the Toad there.
+惡棍鎮廣場上的嚮導會告訴你 Paper Cut 的新內容：去和那裡的奇諾比奧說話吧。
+
+Hi again! What can I tell you about?
+又見面了！想聽我說些什麼？
+
+Hi there! I'm Rogueport's guide to everything Paper Cut adds to the adventure. Ask me anything!
+你好！我是惡棍鎮的嚮導，Paper Cut 給冒險加的一切都可以問我！
+
+What's new?
+有什麼新內容？
+
+What's ready for me?
+我能試什麼？
+
+Modes to try
+可嘗試的模式
+
+Show me Things to try
+開啟「可嘗試」
+
+Here's what's new since we last talked.
+這是我們上次聊過之後的新內容。
+
+Nothing new since we last talked. I'll keep my ears open!
+上次聊過之後沒有新內容。我會留意的！
+
+You've tried everything that's ready. Come back as the adventure goes on!
+能試的你都試過了。冒險有進展後再來吧！
+
+%d things are ready for you to try. Here are a few.
+有%d項可以嘗試。告訴你幾個。
+
+Turn on Modes in the world, and each mode's host will wait for you around town.
+開啟「世界中的模式」後，各個模式的接待者會在鎮上等你。
+
+Modes you haven't tried yet, and who to ask:
+你還沒試過的模式，以及該找誰：
+
+%s: ask %s.
+%s：去找%s。
+
+You've tried every mode that has a host so far. Impressive!
+有接待者的模式你都試過了。厲害！
+
+Right this way: every feature you haven't tried, with where to find it.
+這邊請：所有你還沒試過的功能，以及它們在哪裡。
+
+Come back anytime!
+隨時再來！
+
+That's Rogueport's guide. He knows everything this version of the adventure adds.<p>Ask him what's new, or which modes we haven't tried yet!<k>
+那是惡棍鎮的嚮導。這個版本的冒險新增了什麼，他全都知道。<p>問問他有什麼新內容，或者我們還沒試過哪些模式吧！<k>

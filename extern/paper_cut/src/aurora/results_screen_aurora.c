@@ -636,6 +636,10 @@ void portResultsDraw(void) {
 
 /* --- opening, closing ----------------------------------------------------------------------------- */
 
+int portResultsHolds(void) { /* (port/field_windows.h) */
+    return sOwnLevel;
+}
+
 static void openNow(void) {
     sShowing = 1;
     sAge = 0;

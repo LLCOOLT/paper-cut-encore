@@ -1,0 +1,86 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# save-manager: see tools/port/gen_lang.py
+
+Import saves
+匯入存檔
+
+Export saves
+匯出存檔
+
+Back up everything
+備份全部
+
+no save of this game in that file.
+該檔案中沒有本遊戲的存檔。
+
+Imported %d save files (backups of the saves they replaced are kept).
+已匯入%d個存檔（被替換的存檔已備份）。
+
+Dolphin's .gci, GameShark's .gcs, Action Replay's .sav, or a whole memory card (.raw, .mcp): pick the file, or drop it on the window.
+Dolphin的.gci、GameShark的.gcs、Action Replay的.sav，或整張記憶卡（.raw、.mcp）：選擇檔案，或拖到視窗上。
+
+Import a save...
+匯入存檔...
+
+%s, from %s%s
+%s，來自%s%s
+
+ (replaces the save there)
+（替換那裡的存檔）
+
+Replace and restart (backups are kept)
+替換並重新開始（保留備份）
+
+Replace (backups are kept)
+替換（保留備份）
+
+Import and restart
+匯入並重新開始
+
+Import
+匯入
+
+Import into the card of the game that is running from the launcher, before it starts.
+在啟動器啟動遊戲前，匯入到正在執行的遊戲的記憶卡中。
+
+Export .gci
+匯出.gci
+
+Export a memory card image (.raw)...
+匯出記憶卡映像檔（.raw）...
+
+The .gci goes in Dolphin's GCI folder; the .raw is a whole card, for Dolphin's Memory Card mode or Nintendont. Paper Cut's own badges and dishes: make A copy for Dolphin or a GameCube first.
+.gci放入Dolphin的GCI資料夾；.raw是整張記憶卡，用於Dolphin的記憶卡模式或Nintendont。Paper Cut自己的徽章和料理：請先製作給Dolphin或GameCube用的副本。
+
+Exported: 
+已匯出：
+
+Back up all saves now
+立即備份所有存檔
+
+Replace every card's save with these
+用這些替換所有記憶卡的存檔
+
+Backed up to 
+已備份到
+
+Restored the backup of 
+已恢復備份：
+
+Not restored: the saves as they are now couldn't be backed up first. 
+未恢復：無法先備份當前的存檔。
+
+The saves from before it are kept as the backup of 
+之前的存檔已作為備份保留：
+
+%d save files played since the backup kept their newer progress.
+備份後玩過的%d個存檔保留了較新的進度。
+
+Replace every card's save with these (the saves as they are now are backed up first)
+用這些替換所有記憶卡的存檔（會先備份當前的存檔）
+
+the save there couldn't be backed up first, so it was left as it was. 
+無法先備份那裡的存檔，因此保持原樣。
+
+Could not restore it: 
+無法恢復：

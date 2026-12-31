@@ -1,0 +1,96 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+
+# replay: see tools/port/gen_lang.py
+
+Replays
+重播
+
+Record a run's input to a small file, and play it back exactly: from where you are or from the title.
+把一局的輸入錄成小檔案，並精確重播：從當前位置或從標題畫面開始。
+
+Record a run's input to a small file, and play it back exactly.
+把一局的輸入錄成小檔案，並精確重播。
+
+The recording ends with the chapter. The replay is saved.
+錄製隨章節一起結束。重播已儲存。
+
+The replay couldn't be saved.
+重播無法儲存。
+
+Replay saved:
+重播已儲存：
+
+This file isn't a replay, or isn't whole.
+此檔案不是重播，或不完整。
+
+Made with another release's disc (%s): it can't be played here.
+由其他版本的光碟（%s）製作：無法在此播放。
+
+Made with Paper Cut %s (this is %s): it may go out of step. You'll be told if it does.
+由Paper Cut %s製作（當前為%s）：可能會不同步。如果發生會告訴你。
+
+Recording: %s (%u frames).
+錄製中：%s（%u幀）。
+
+Name
+名稱
+
+Stop and save
+停止並儲存
+
+Playing '%s': %u of %u frames.
+正在播放「%s」：第%u幀，共%u幀。
+
+Stop the replay
+停止重播
+
+The game starts again as it was before the replay.
+遊戲會重新開始，回到重播前的狀態。
+
+Record
+錄製
+
+From where you are
+從當前位置
+
+From the title
+從標題畫面
+
+Restart and record
+重新開始並錄製
+
+Not during online co-op.
+連線合作時不可用。
+
+Recording starts the game again (as Restart now), from quick resume's save or the title, so that the replay plays out exactly. Save states, warps, fast-forward and the Tools tab's edits are off while recording.
+錄製會讓遊戲重新開始（同「立即重新開始」），從快速繼續的存檔或標題畫面開始，以便重播精確重現。錄製期間即時存檔、傳送、加速和工具頁的修改均不可用。
+
+Your replays
+你的重播
+
+None yet: they're kept in the replays folder of the user folder.
+還沒有：重播儲存在使用者資料夾的replays資料夾中。
+
+Open a replay file...
+開啟重播檔案...
+
+The game starts again to play it; Esc or {BACK} stops it.
+遊戲會重新開始來播放；按Esc或{BACK}停止。
+
+Recording
+錄製中
+
+Replay finished: Esc or {BACK} to leave
+重播結束：按Esc或{BACK}離開
+
+Replay
+重播
+
+Out of step since frame %ld
+從第%ld幀起不同步
+
+Made with Paper Cut %s
+由Paper Cut %s製作
+
+Paper Cut replay
+Paper Cut重播

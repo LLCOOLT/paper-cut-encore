@@ -21,6 +21,7 @@ What is in the save folder:
     data00_0.bin to data00_3.bin   the four files, in the game's own form
     library/                       every save you made, each with a small picture
     file_backups/                  dated copies of each file, made at each save
+    backups_import/                what an import replaced; "Restore a backup" lists it, too
     backups/                       what "Back up everything" writes
     settings.txt                   the settings
     mods.txt, mod_options.txt      which mods are on, in which order, and their options

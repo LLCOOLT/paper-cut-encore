@@ -201,6 +201,7 @@ static math::Vec3 CalcHomePos(PartyHandle handle) {
 
 /** The same as CalcHomePos. */
 static math::Vec3 GetValidHomePos(PartyHandle handle) {
+    NOBODY(handle, math::Vec3(0.0f, 0.0f, 0.0f))
     as::Context::current()->done();
     return handle.get()->m_ValidHomePos;
 }
@@ -1295,6 +1296,7 @@ static bool IsUsing(Party* party) {
 
 /** Whether the partner uses its ability. */
 static bool IsUsingAbility(PartyHandle handle) {
+    NOBODY(handle, false)
     as::Context::current()->done();
     return IsUsing(handle.operator->());
 }
@@ -1308,6 +1310,7 @@ static bool IsUsingAbility() {
 
 /** Whether the partner uses its ability, or Mario does something the partner takes part in. */
 static bool IsUsingAbilityWithIndependentlyAction(PartyHandle handle) {
+    NOBODY(handle, false)
     as::Context::current()->done();
     wld::fld::player::Player* mario = wld::fld::player::GetMario();
     // The shell actions and the barrel move are tested apart, the action word read for each.

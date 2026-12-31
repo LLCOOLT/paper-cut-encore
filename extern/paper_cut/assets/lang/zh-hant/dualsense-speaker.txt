@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# the DualSense's speaker: see tools/port/gen_lang.py
+
+Sound from the DualSense
+DualSense 發聲
+
+On a DualSense connected with a cable: the action commands' blips, the Superguard's clink and coins also sound from the controller's own speaker.
+使用有線連接的 DualSense 時：動作指令的提示音、Superguard 的叮聲和金幣聲也會從控制器自帶的揚聲器發出。

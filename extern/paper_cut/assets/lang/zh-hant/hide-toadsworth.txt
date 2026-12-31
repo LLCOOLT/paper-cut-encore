@@ -1,0 +1,10 @@
+# Hide Toadsworth after the ending (port/src/aurora/postgame_more_aurora.c, postgame_extra.cpp; GitHub #85): an English line, then its translation, then a blank line.
+
+Hide Toadsworth after the ending
+結局後隱藏 Toadsworth
+
+After the ending, Toadsworth no longer stands in Rogueport's inn. Off, he stays there, as in the GameCube game.
+結局後，Toadsworth 不再待在惡棍鎮的旅館裡。關閉時，他會像 GameCube 版一樣留在那裡。
+
+After the ending, Toadsworth no longer stands in Rogueport's inn.
+結局後，Toadsworth 不再待在惡棍鎮的旅館裡。

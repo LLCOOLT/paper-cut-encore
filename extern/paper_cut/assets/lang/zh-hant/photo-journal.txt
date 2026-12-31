@@ -1,0 +1,98 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# photo-journal: see tools/port/gen_lang.py
+
+No filter
+無濾鏡
+
+Sepia
+懷舊
+
+Black and white
+黑白
+
+Noir
+黑色電影
+
+Vivid
+鮮豔
+
+Warm
+暖色
+
+Cool
+冷色
+
+Faded
+褪色
+
+Cut paper
+剪紙
+
+Folding light
+摺頁光影
+
+No frame
+無邊框
+
+Paper border
+紙邊框
+
+Stamp
+郵票
+
+Film strip
+膠片
+
+Storybook
+故事書
+
+Depth of field off
+關閉景深
+
+Soft depth of field
+柔和景深
+
+Strong depth of field
+強烈景深
+
+Cut-paper outline
+剪紙輪廓
+
+An effect over the whole picture. CRT: an old TV's scan lines. Paper grain: paper fibres over it, a little warmer. Sharpen: crisper edges. Cut-paper outline: an ink line and a pale cut edge round each shape, as pieces of paper laid on each other. Folding light: the picture on a folded sheet, a slow light moving across its panels.
+作用於整個畫面的效果。CRT：老電視的掃描線。紙張材質：覆蓋一層紙張纖維，稍微偏暖。銳化：邊緣更清晰。剪紙輪廓：每個形狀周圍有墨線和淺色切邊，像疊在一起的紙片。摺頁光影：畫面印在摺疊的紙上，一道光緩緩掃過各個折面。
+
+Picture saved to Pictures, Paper Cut
+圖片已儲存到「圖片」中的 Paper Cut 資料夾
+
+Picture saved to Photos
+圖片已儲存到「照片」
+
+Picture saved
+圖片已儲存
+
+Picture: no access to Photos
+圖片：沒有「照片」的存取權限
+
+Picture could not be saved
+圖片無法儲存
+
+Photos
+照片
+
+No pictures yet.
+還沒有圖片。
+
+Photo mode takes them.
+用拍照模式拍攝。
+
+The pictures taken in photo mode, and screenshots.
+在拍照模式中拍攝的圖片和截圖。
+
+Photo mode: {PHOTO}.
+拍照模式：{PHOTO}。
+
+{A}: look closer.
+{A}：仔細檢視。
+
+Left, right: the one before or after
+左、右：上一張或下一張

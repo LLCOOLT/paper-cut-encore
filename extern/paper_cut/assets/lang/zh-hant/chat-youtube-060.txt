@@ -1,0 +1,68 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Crowd Control's chat from YouTube (port/settings/features/crowd_control.cpp, crowd_chat.cpp)
+
+The Streaming tab's chat can come from Kick, Rumble, Pomf.tv, Social Stream Ninja or YouTube too, or several at once; once on: Tools > Streaming.
+「直播」分頁的聊天也可以來自Kick、Rumble、Pomf.tv、Social Stream Ninja或YouTube，或同時來自多個；開啟後：工具 > 直播。
+
+YouTube
+YouTube
+
+YouTube stream
+YouTube直播
+
+YouTube API key
+YouTube API金鑰
+
+Your channel's @handle (its live stream is found once you're live), or the stream's own address (youtube.com/live/..., youtu.be/...).
+你頻道的@handle（開播後會找到直播），或直播本身的位址（youtube.com/live/...、youtu.be/...）。
+
+Your own key for the YouTube Data API v3, free from the Google Cloud console (the steps are in the guide). Kept on this device only, hidden here and never written to the log. The chat is read every 15 seconds: the key's free daily quota lasts about 8 hours of streaming.
+你自己的YouTube Data API v3金鑰，可在Google Cloud主控台免費獲取（步驟見指南）。只儲存在本裝置上，在此隱藏，絕不寫入日誌。每15秒讀取一次聊天：金鑰的免費每日配額約夠直播8小時。
+
+Looking for the YouTube live stream of %s...
+正在尋找%s的YouTube直播...
+
+Reading the YouTube chat of %s.
+正在讀取%s的YouTube聊天。
+
+No live stream on YouTube for %s right now; looking again every %d seconds.
+%s目前在YouTube上沒有直播；每%d秒重新尋找一次。
+
+That YouTube stream hasn't started; looking again every %d seconds.
+該YouTube直播尚未開始；每%d秒重新檢視一次。
+
+Not connected (%s); trying again in %d seconds.
+未連線（%s）；%d秒後重試。
+
+That isn't a YouTube video's address, an @handle or a channel ID.
+這不是YouTube影片位址、@handle或頻道ID。
+
+that isn't a YouTube video's address, an @handle or a channel ID
+這不是YouTube影片位址、@handle或頻道ID
+
+no YouTube API key
+沒有YouTube API金鑰
+
+no YouTube channel by that handle
+沒有該handle的YouTube頻道
+
+that YouTube video isn't live (or its chat is off)
+該YouTube影片未在直播（或其聊天已關閉）
+
+the YouTube live stream ended
+YouTube直播已結束
+
+YouTube didn't take the API key; copy it again from the Google Cloud console
+YouTube不接受該API金鑰；請從Google Cloud主控台重新複製
+
+YouTube found no such video, channel or chat
+YouTube找不到這樣的影片、頻道或聊天
+
+YouTube has no video by that address
+YouTube上沒有該位址的影片
+
+YouTube said no: the key's quota for today may be used up (it comes back at midnight Pacific time), the YouTube Data API v3 may be off for its project, or the chat is off
+YouTube拒絕了：可能是金鑰今天的配額已用完（太平洋時間午夜恢復），其項目未啟用YouTube Data API v3，或聊天已關閉
+
+YouTube's answer wasn't readable
+無法讀取YouTube的回覆

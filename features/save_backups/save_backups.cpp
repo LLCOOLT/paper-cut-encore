@@ -1,8 +1,10 @@
 // Dated copies of each save file, made after each save, in "file_backups" of the save folder: the newest few of each
 // file (pcc/saves.h does the copying and the counting). How many, and the way in: Paper Cut's Saves page
-// (paper_cut/comfort_saves.cpp).
+// (paper_cut/comfort_saves.cpp). What an import replaced ("backups_import", import_saves/import_saves.cpp) is listed among them, and
+// stays however many newer ones there are.
 #include <stdio.h>
 
+#include <algorithm>
 #include <filesystem>
 #include <fstream>
 #include <iterator>
@@ -43,12 +45,48 @@ std::u16string ToText(int number) { return features::ToWide(std::to_string(numbe
 stdfs::path GetFolder() { return shared::GetSaveFolder() / "file_backups"; }
 std::string GetName(int slot) { return shared::GetSaveFile(slot).filename().u8string(); }
 
-std::unique_ptr<pcc::saves::Store> OpenStore(int keep = s_Kept.Get()) {
+stdfs::path GetReplacedFolder() { return shared::GetSaveFolder() / "backups_import"; }
+
+std::unique_ptr<pcc::saves::Store> OpenStore(int keep = s_Kept.Get(), const stdfs::path& backups = GetFolder()) {
     pcc::saves::Store::Options options;
     options.folder = (shared::GetSaveFolder() / "data").u8string();
-    options.backups = GetFolder().u8string();
+    options.backups = backups.u8string();
     options.keep = keep;
     return std::unique_ptr<pcc::saves::Store>(new pcc::saves::Store(options));
+}
+
+std::string ReadBytes(const stdfs::path& file) {
+    std::ifstream stream(file, std::ios::binary);
+    return std::string((std::istreambuf_iterator<char>(stream)), std::istreambuf_iterator<char>());
+}
+
+/** An older save of a file. */
+struct Copy {
+    Backup backup;
+    stdfs::path path;
+    bool isReplaced = false;  // an import came in its place
+};
+
+/** All older saves of a file, the newest first. */
+std::vector<Copy> ListCopies(int slot) {
+    std::vector<Copy> copies;
+    for (const Backup& backup : OpenStore()->ListBackups(GetName(slot))) {
+        copies.push_back({backup, GetFolder() / stdfs::u8path(backup.file)});
+    }
+    for (const Backup& backup : OpenStore(0, GetReplacedFolder())->ListBackups(GetName(slot))) {
+        const Copy replaced = {backup, GetReplacedFolder() / stdfs::u8path(backup.file), true};
+        // The import has put it among the others, too: it is there until newer ones take its place.
+        const auto same = std::find_if(copies.begin(), copies.end(), [&](const Copy& copy) {
+            return !copy.isReplaced && copy.backup.date == backup.date && ReadBytes(copy.path) == ReadBytes(replaced.path);
+        });
+        if (same != copies.end()) {
+            same->isReplaced = true;
+        } else {
+            copies.push_back(replaced);
+        }
+    }
+    std::stable_sort(copies.begin(), copies.end(), [](const Copy& a, const Copy& b) { return a.backup.date > b.backup.date; });
+    return copies;
 }
 
 void BackUp(int slot) {
@@ -61,35 +99,35 @@ void BackUp(int slot) {
     }
 }
 
-bool Restore(int slot, const Backup& backup) {
+bool Restore(int slot, const Copy& copy) {
     std::string why;
     // As it is now, first. With a full list that could take the oldest away, the one chosen: so it is copied before.
     const stdfs::path chosen = shared::GetSaveFolder() / "chosen_backup.bin";
     std::error_code error;
-    stdfs::copy_file(GetFolder() / stdfs::u8path(backup.file), chosen, stdfs::copy_options::overwrite_existing, error);
+    stdfs::copy_file(copy.path, chosen, stdfs::copy_options::overwrite_existing, error);
     const bool isDone = !error && OpenStore()->BackUp(GetName(slot), &why) && backups::ReplaceSave(chosen, slot);
     if (isDone) {
         file_records::ComeIn(slot, chosen, true);
     }
-    fprintf(stderr, "[file backups] file %d from %s: %s\n", slot, backup.file.c_str(), isDone ? "put back" : why.c_str());
+    fprintf(stderr, "[file backups] file %d from %s: %s\n", slot, copy.path.u8string().c_str(), isDone ? "put back" : why.c_str());
     stdfs::remove(chosen, error);
     return isDone;
 }
 
-void PutBack(int slot, const Backup& backup) {
+void PutBack(int slot, const Copy& copy) {
     features::CloseAllPages();
-    const bool isDone = Restore(slot, backup);
+    const bool isDone = Restore(slot, copy);
     if (isDone) {
         shared::GoToTitle();
     }
     shared::OpenText(isDone ? GetText("SAVE_BACKUPS_DONE", {ToText(slot + 1)}) : GetText("SAVE_BACKUPS_FAILED"));
 }
 
-void OpenQuestion(int slot, const Backup& backup) {
+void OpenQuestion(int slot, const Copy& copy) {
     features::Page page;
-    page.text = [slot, backup] { return GetText("SAVE_BACKUPS_ASK", {ToText(slot + 1), features::ToWide(backup.date)}); };
-    page.rows = [slot, backup] {
-        return std::vector<features::Page::Row>{{GetText("SAVE_BACKUPS_YES"), [slot, backup] { PutBack(slot, backup); }}};
+    page.text = [slot, copy] { return GetText("SAVE_BACKUPS_ASK", {ToText(slot + 1), features::ToWide(copy.backup.date)}); };
+    page.rows = [slot, copy] {
+        return std::vector<features::Page::Row>{{GetText("SAVE_BACKUPS_YES"), [slot, copy] { PutBack(slot, copy); }}};
     };
     features::OpenPage(page);
 }
@@ -97,13 +135,14 @@ void OpenQuestion(int slot, const Backup& backup) {
 void OpenFile(int slot) {
     features::Page page;
     page.text = [slot] { return GetText("SAVE_BACKUPS_LIST", {ToText(slot + 1)}); };
-    const std::vector<Backup> list = OpenStore()->ListBackups(GetName(slot));
+    const std::vector<Copy> list = ListCopies(slot);
     page.rows = [slot, list] {
         std::vector<features::Page::Row> rows;
-        for (const Backup& backup : list) {
-            const std::u16string date = features::ToWide(backup.date);
-            rows.push_back({backup.number > 1 ? GetText("SAVE_BACKUPS_ROW_MORE", {date, ToText(backup.number)}) : GetText("SAVE_BACKUPS_ROW", {date}),
-                            [slot, backup] { OpenQuestion(slot, backup); }});
+        for (const Copy& copy : list) {
+            const std::u16string date = features::ToWide(copy.backup.date);
+            const std::u16string row = copy.backup.number > 1 ? GetText("SAVE_BACKUPS_ROW_MORE", {date, ToText(copy.backup.number)}) : GetText("SAVE_BACKUPS_ROW", {date});
+            rows.push_back({copy.isReplaced ? GetText("SAVE_BACKUPS_ROW_MORE", {row, GetText("SAVE_BACKUPS_REPLACED")}) : row,
+                            [slot, copy] { OpenQuestion(slot, copy); }});
         }
         return rows;
     };
@@ -124,7 +163,7 @@ void OpenFiles() {
     std::vector<int> counts;
     int all = 0;
     for (int slot = 0; slot < FILES; slot++) {
-        counts.push_back(static_cast<int>(OpenStore()->ListBackups(GetName(slot)).size()));
+        counts.push_back(static_cast<int>(ListCopies(slot).size()));
         all += counts.back();
     }
     if (all == 0) {
@@ -157,7 +196,7 @@ shared::WhenLoaded s_WhenLoaded(BackUp);
 
 struct Offer {
     int slot = -1;  // the file under the cursor whose saves were counted
-    std::vector<Backup> list;
+    std::vector<Copy> list;
     int asked = -1;  // the save chosen once: the second time puts it back
     bool isOpen = false, isDone = false;
 };
@@ -166,29 +205,24 @@ Offer& GetOffer() {
     return *s_Offer;
 }
 
-std::string ReadBytes(const stdfs::path& file) {
-    std::ifstream stream(file, std::ios::binary);
-    return std::string((std::istreambuf_iterator<char>(stream)), std::istreambuf_iterator<char>());
-}
-
 /** The file's older saves, newest first: not the one that it has now. */
-std::vector<Backup> GetOlder(int slot) {
+std::vector<Copy> GetOlder(int slot) {
     const std::string now = ReadBytes(shared::GetSaveFile(slot));
-    std::vector<Backup> older;
-    for (const Backup& backup : OpenStore()->ListBackups(GetName(slot))) {
-        if (ReadBytes(GetFolder() / stdfs::u8path(backup.file)) != now) {
-            older.push_back(backup);
+    std::vector<Copy> older;
+    for (const Copy& copy : ListCopies(slot)) {
+        if (ReadBytes(copy.path) != now) {
+            older.push_back(copy);
         }
     }
     return older;
 }
 
 /** When it was saved, to the minute, and how far the story was then. */
-std::u16string GetLine(const Backup& backup) {
-    const std::string date = backup.date.substr(0, 16);
+std::u16string GetLine(const Copy& copy) {
+    const std::string date = copy.backup.date.substr(0, 16);
     PortSaveInfo info = {};
     char line[160];
-    if (!ReadSaveInfo(GetFolder() / stdfs::u8path(backup.file), &info)) {
+    if (!ReadSaveInfo(copy.path, &info)) {
         return features::ToWide(date);
     }
     snprintf(line, sizeof(line), portTr("%s  Chapter %d, level %d"), date.c_str(), info.chapter, info.level);
@@ -204,10 +238,10 @@ void OpenOffer() {
     page.rows = [&offer] {
         std::vector<game_ui::ListRow> rows;
         for (size_t i = 0; i < offer.list.size(); i++) {
-            const Backup& backup = offer.list[i];
+            const Copy& copy = offer.list[i];
             const bool isAsked = offer.asked == static_cast<int>(i);
-            rows.push_back({GetLine(backup), isAsked ? GetText("SAVE_BACKUPS_YES") + u"?" : std::u16string(),
-                            isAsked ? GetText("SAVE_BACKUPS_ASK", {ToText(offer.slot + 1), features::ToWide(backup.date)})
+            rows.push_back({GetLine(copy), isAsked ? GetText("SAVE_BACKUPS_YES") + u"?" : copy.isReplaced ? GetText("SAVE_BACKUPS_REPLACED") : std::u16string(),
+                            isAsked ? GetText("SAVE_BACKUPS_ASK", {ToText(offer.slot + 1), features::ToWide(copy.backup.date)})
                                     : GetText("SAVE_BACKUPS_RESTORE_ABOUT"),
                             [&offer, i] {
                                 if (offer.asked != static_cast<int>(i)) {

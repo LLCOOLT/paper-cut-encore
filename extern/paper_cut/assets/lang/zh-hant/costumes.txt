@@ -1,0 +1,89 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Costumes, partner skins and stickers in the Start menu's Wardrobe (port/src/aurora/wardrobe_aurora.c, docs/COSTUMES.md), in Deutsch: an English line, then its translation, then a blank line.
+
+Costume
+服裝
+
+An enemy's outfit, cut from its own paper: one more each time an enemy joins the Tattle Log.
+敵人的裝扮，用它自己的紙剪成：每有一個敵人加入 Tattle Log，就多一套。
+
+Koopa shell
+Koopa Troopa 的龜殼
+
+Paratroopa wings
+Paratroopa 的翅膀
+
+Spiky Goomba helmet
+Spiky Goomba 的頭盔
+
+Paragoomba wings
+Paragoomba 的翅膀
+
+Boo sheet
+Boo 的披布
+
+X-Naut hood
+X-Naut 的頭罩
+
+Bob-omb key
+Bob-omb 的發條
+
+Buzzy Beetle shell
+Buzzy Beetle 的龜殼
+
+Spiny shell
+Spiny 的龜殼
+
+Skin
+皮膚
+
+Yoshi's skin
+耀西的皮膚
+
+Their own
+原本的
+
+Put a character pack in the skins folder to dress them as someone else.
+把角色包放進skins資料夾，就能讓他們裝扮成別人。
+
+Someone else in their place: the character packs in the skins folder.
+由別人代替：skins資料夾中的角色包。
+
+Stickers
+貼紙
+
+Kind
+種類
+
+Partners' faces, items and enemies, unlocked as this file meets them.
+同伴的臉、道具和敵人，本存檔遇到後解鎖。
+
+Sticker
+貼紙
+
+Left and right: the ones of this kind unlocked so far.
+左右：此種類中已解鎖的貼紙。
+
+Stick it here
+貼在這裡
+
+Sticks it where Mario stands, facing the camera. Kept with this save file.
+貼在瑪利歐所站的位置，面向鏡頭。隨本存檔儲存。
+
+Peel the nearest
+撕下最近的
+
+Takes the sticker nearest Mario off.
+撕下離瑪利歐最近的貼紙。
+
+Faces
+臉
+
+None yet
+暫無
+
+%d here
+此處 %d 個
+
+Yoshi
+耀西

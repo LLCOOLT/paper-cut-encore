@@ -9,6 +9,7 @@
 #include "nn/fs/fs_Priority.h"
 #include "nn/fs/fs_SaveData.h"
 #include "pce/files.h"
+#include "pce/rom_files.h"
 
 namespace pce {
 namespace {
@@ -17,7 +18,8 @@ namespace {
 struct Globals {
     std::mutex mutex;
     std::map<std::string, std::shared_ptr<fs::Mount>> mounts;
-    std::string romDirectory;
+    files::RomSource rom;
+    std::shared_ptr<files::RomFiles> romFiles;  // made when somebody asks
     std::string saveDirectory;
     files::RomRedirect redirect;
 };
@@ -31,9 +33,29 @@ Globals& Get() {
 
 namespace files {
 
-void SetRomDirectory(const std::string& path) {
+void SetRomDirectory(const std::string& path, const std::string& update) {
     std::lock_guard<std::mutex> lock(Get().mutex);
-    Get().romDirectory = path;
+    Get().rom = {path, update};
+    Get().romFiles = nullptr;
+}
+
+/** Null: there is no copy of the game. */
+static std::shared_ptr<RomFiles> GetRomFiles() {
+    std::lock_guard<std::mutex> lock(Get().mutex);
+    if (Get().romFiles == nullptr) {
+        Get().romFiles = RomFiles::Open(Get().rom);
+    }
+    return Get().romFiles;
+}
+
+bool HasRomFile(const std::string& romPath) {
+    const std::shared_ptr<RomFiles> files = GetRomFiles();
+    return files != nullptr && files->HasFile(romPath);
+}
+
+bool HasRomFolder(const std::string& romPath) {
+    const std::shared_ptr<RomFiles> files = GetRomFiles();
+    return files != nullptr && files->HasFolder(romPath);
 }
 
 void SetSaveDirectory(const std::string& path) {
@@ -186,12 +208,12 @@ Result QueryMountRomCacheSize(size_t* size) {
 }
 
 Result MountRom(const char* name, void*, size_t) {
-    std::string directory;
+    ::pce::files::RomSource rom;
     {
         std::lock_guard<std::mutex> lock(Get().mutex);
-        directory = Get().romDirectory;
+        rom = Get().rom;
     }
-    return AddMount(name, ::pce::fs::MakeRomMount(directory));
+    return AddMount(name, ::pce::fs::MakeRomMount(rom.game, rom.update));
 }
 
 Result MountSaveData(const char* name, const account::Uid&) {

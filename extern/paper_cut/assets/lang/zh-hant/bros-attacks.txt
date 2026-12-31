@@ -1,0 +1,56 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0 Bros. Attacks in Brothers mode (port/settings/features/brothers.cpp, port/src/common/bros_attacks_pc.c) (Deutsch)
+
+Bros. Attacks
+兄弟招式
+
+Through the story
+隨劇情獲得
+
+All at once
+一次全部獲得
+
+With Brothers mode on, a Bros. entry in battle for combo moves that take both brothers' turns and cost FP: {A} for Mario and {B} for Luigi, or each player their own {A}. Not online.
+開啟兄弟模式後，戰鬥中會出現「兄弟」選項，可使用消耗兩兄弟回合和FP的組合招式：瑪利歐按{A}、路易吉按{B}，或每位玩家各按自己的{A}。連線時不可用。
+
+Bros.
+兄弟
+
+A Bros. Attack needs both brothers\nstill to have their move.
+兄弟招式需要兩兄弟\n都還未行動。
+
+Each player presses {A} as their brother's turn comes!
+輪到各自的兄弟時，每位玩家按{A}！
+
+Press {A} on Mario's turns and {B} on Luigi's!
+瑪利歐的回合按{A}，路易吉的回合按{B}！
+
+Bounce Bros.
+兄弟彈跳
+
+Hammer Relay
+鎚子接力
+
+Spin Toss
+旋轉投擲
+
+Fire Combo
+火焰連擊
+
+Bros. Quake
+兄弟地震
+
+The brothers take turns stomping one\nenemy. Press as each one lands!
+兩兄弟輪流踩踏一個\n敵人。每次落地時按鍵！
+
+One brother's hammer launches the\nother onto an enemy, then smashes it.
+一人用鎚子把另一人\n送到敵人身上，再敲下去。
+
+The brothers spin-jump onto every\nenemy in turn, one after the other.
+兩兄弟依次 Spin Jump 到\n每個敵人身上。
+
+Fan the Fire Flower's flames in turn,\nthen they rain down on every enemy.
+輪流煽動 Fire Flower 的火焰，\n然後火焰落在所有敵人身上。
+
+Both hammers pound the ground in\nturn, then a quake hits every enemy.
+兩把鎚子輪流敲擊地面，\n然後地震攻擊所有敵人。

@@ -1,0 +1,20 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# photo-mode: see tools/port/gen_lang.py
+
+Photo mode
+拍照模式
+
+The game held where it is, the camera all the way round Mario, up and down, in and out, the HUD hidden or not, a filter, a frame and depth of field, and a picture taken. {PHOTO}; then the sticks move the camera, {OK:Return} takes the picture, {CLEAR:1} changes the filter, {LB:2} the depth of field, {RB:3} the frame, {NORTH:H} hides the HUD, {BACK:Escape} goes back. The pictures go to Pictures, Paper Cut; the Journal's Photos show them.
+遊戲定格在當前位置，鏡頭可繞瑪利歐一圈、上下移動、拉近拉遠，可隱藏或顯示 HUD，加上濾鏡、邊框和景深，然後拍下照片。{PHOTO}；之後用搖桿移動鏡頭，{OK:Return} 拍照，{CLEAR:1} 切換濾鏡，{LB:2} 調整景深，{RB:3} 切換邊框，{NORTH:H} 隱藏 HUD，{BACK:Escape} 返回。照片儲存在「圖片」中的 Paper Cut 資料夾；旅行記錄的「照片」可以檢視。
+
+Back to the game
+返回遊戲
+
+(in the field or a battle, not online)
+（在場景或戰鬥中，非連線）
+
+Photo mode   {STICK}: turn   {CSTICK}: in and out   {OK:Return}: picture   {NORTH:H}: hide the HUD   {BACK:Escape}: back
+拍照模式   {STICK}：旋轉   {CSTICK}：拉近拉遠   {OK:Return}：拍照   {NORTH:H}：隱藏 HUD   {BACK:Escape}：返回
+
+Closes the menu and holds the game: the sticks move the camera, {OK:Return} takes a picture, {NORTH:H} hides the HUD, {BACK:Escape} goes back.
+關閉選單並定格遊戲：搖桿移動鏡頭，{OK:Return} 拍照，{NORTH:H} 隱藏 HUD，{BACK:Escape} 返回。

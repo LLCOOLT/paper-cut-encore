@@ -1,0 +1,43 @@
+# field-studies: Professor Frankly field studies and the thesis plaque: see tools/port/gen_lang.py
+
+Field studies
+實地考察
+
+After the story, Professor Frankly sets up fights with the foes your Tattle Log is missing. A full log earns his thesis.
+通關後，Professor Frankly 會安排你和 Tattle Log 裡缺少的敵人戰鬥。記滿後可獲得他的論文。
+
+After the story, Professor Frankly sets up fights with the foes your Tattle Log is missing.
+通關後，Professor Frankly 會安排你和 Tattle Log 裡缺少的敵人戰鬥。
+
+Professor Frankly can set up fights with the foes your Tattle Log is missing: visit his house.
+Professor Frankly 可以安排你和 Tattle Log 裡缺少的敵人戰鬥：去他家拜訪吧。
+
+Remarkable, Mario! Every foe a field study could show you is in your Tattle Log. My thesis is finished, and it's dedicated to you!
+了不起，瑪利歐！實地考察能讓你遇到的敵人都已記入 Tattle Log。我的論文完成了，獻給你！
+
+Take this badge as my thanks: %s.
+請收下這枚徽章作為謝禮：%s。
+
+I'd give you %s, but you can't carry another badge.
+我想把%s送給你，可你已經帶不下更多徽章了。
+
+Mario, my field studies! Your Tattle Log still lacks %d foes I can arrange for you to meet. Shall we study one?
+瑪利歐，我的實地考察！你的 Tattle Log 裡還缺%d個我能安排你遇到的敵人。來考察一個嗎？
+
+The other %d only ever turn up in their own big fights.
+其餘%d個只會在它們自己的大戰中出現。
+
+Study the next one
+考察下一個
+
+Splendid! Off you go, and I'll take the notes. Win, and it's in the log!
+太好了！去吧，我來做筆記。贏了就能記進去！
+
+Whenever you're ready. The log will wait!
+隨時都行。記錄會等你的！
+
+Frankly's Thesis
+Frankly 的論文
+
+Fill the Tattle Log with every foe Professor Frankly's field studies can show you.
+用 Professor Frankly 的實地考察能遇到的所有敵人填滿 Tattle Log。

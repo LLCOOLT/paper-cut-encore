@@ -122,6 +122,10 @@ extern "C" const char* portCloudFolderName(void) {
 
 extern "C" const char* portCloudStatus(void) { return s_Status.UTF8String; }
 
+static bool s_IsRefused = false;
+/** The folder chosen last couldn't be kept: the settings say why, also while syncing is off. */
+extern "C" int portCloudPickRefused(void) { return s_IsRefused ? 1 : 0; }
+
 #if TARGET_OS_IPHONE
 @interface PCESyncPicker : NSObject <UIDocumentPickerDelegate>
 @end
@@ -133,6 +137,10 @@ extern "C" const char* portCloudStatus(void) { return s_Status.UTF8String; }
     NSData* const bookmark = [url bookmarkDataWithOptions:0 includingResourceValuesForKeys:nil relativeToURL:nil error:nil];
     if (isOpen) {
         [url stopAccessingSecurityScopedResource];
+    }
+    s_IsRefused = url != nil && bookmark == nil;
+    if (s_IsRefused) {
+        s_Status = @(portTr("The sync folder can't be reached: choose it again (Settings, Saves)."));
     }
     if (bookmark != nil) {
         [NSUserDefaults.standardUserDefaults setObject:bookmark forKey:BOOKMARK];
@@ -167,6 +175,7 @@ extern "C" int portCloudPickFolder(void) {
 extern "C" void portCloudForget(void) {
     [NSUserDefaults.standardUserDefaults removeObjectForKey:BOOKMARK];
     Forget();
+    s_IsRefused = false;
     s_Status = @"";
 }
 #else

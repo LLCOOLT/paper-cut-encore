@@ -1,0 +1,14 @@
+# A modded disc on the launcher's Play tab (port/settings/launcher_ui.cpp: its code changes don't run), in 简体中文: an English line, then its translation, then a blank line.
+
+This disc is modded. Its text, art, music and maps play, but its code changes don't run.
+這張光碟是改版。文字、美術、音樂和地圖可用，但代碼改動不會執行。
+
+Make it a mod: keeps its files and brings in its data changes (enemy stats, items, shops, scripts) and the code tweaks Paper Cut knows; what can't apply is listed on the mod's card. Play anyway: plays this disc's files, not its code changes.
+做成模組：保留它的檔案，並帶入資料改動（敵人數值、道具、商店、腳本）和 Paper Cut 已知的程式碼調整；無法套用的會列在模組卡片上。仍然遊玩：只使用這張光碟的檔案，不含代碼改動。
+
+Make it a mod
+做成模組
+
+Play anyway
+仍然遊玩
+

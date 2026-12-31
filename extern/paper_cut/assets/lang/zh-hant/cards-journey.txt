@@ -1,0 +1,585 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The card players across the journey (port/src/aurora/cards_journey_aurora.c)
+
+Play cards
+打牌
+
+Just talk
+只聊天
+
+The cards say: beat the Westside champion and %d card players first.
+卡牌顯示：先擊敗西區冠軍和 %d 名牌手。
+
+You won %s's card: %s! It's in your deck builder now.
+你贏得了%s的卡牌：%s！它已加入你的卡組編輯器。
+
+(later in the journey)
+（旅途後期）
+
+%s: beaten %d-%d
+%s：以 %d-%d 擊敗
+
+%s: met, 0-%d
+%s：已遇見，0-%d
+
+%s: not met
+%s：未遇見
+
+Card players
+牌手
+
+Players beaten: %d of %d
+已擊敗牌手：%d / %d
+
+Journey duels: %d won, %d lost
+旅途對決：%d 勝，%d 負
+
+Signature cards: %d of %d
+招牌卡：%d / %d
+
+Tattle Log cards: %d of %d
+Tattle 卡：%d / %d
+
+Champion series
+冠軍系列
+
+%s: %d wins
+%s：%d 勝
+
+The grand master
+大師
+
+waiting for you
+正在等你
+
+Cards to win
+可贏得的卡牌
+
+from %s (%s)
+來自%s（%s）
+
+Every signature card is yours.
+所有招牌卡都歸你了。
+
+%d Tattle Log cards to go: Tattle them in battle.
+還差 %d 張 Tattle 卡：在戰鬥中使用 Tattle 獲取。
+
+Tattle card players across your journey: who you've beaten, who's still out there, and the cards left to win.
+旅途中的 Tattle 牌手：你擊敗了誰、誰還在等你，以及還能贏得的卡牌。
+
+Excess Express
+豪華高速列車
+
+X-Naut Fortress
+X軍團的根據地
+
+Harbour deckhand
+港口水手
+
+Old plaza Toad
+老廣場的 Toad
+
+Underground bandit
+地下 Bandit
+
+Pianta henchman
+Pianta 手下
+
+Don Pianta
+Pianta 老大
+
+Petalburg Koopa
+花花村的 Koopa Troopa
+
+Koops's father
+Koops 的父親
+
+Puni villager
+Punies 村民
+
+Jabbi villager
+Jabbies 村民
+
+Puni elder
+Punies 老婆婆
+
+Hot dog vendor
+熱狗攤販
+
+Iron Cleft
+Iron Cleft
+
+Twilight novelist
+陰暗村的小說家
+
+Mayor of Twilight
+陰暗村村長
+
+Castaway sailor
+漂流水手
+
+Express businessman
+列車上的商人
+
+Train engineer
+列車司機
+
+Goldbob
+Goldbob
+
+Mayor Bob
+Bob-omb 村長
+
+Fahr Bob-omb
+邊境之村的 Bob-omb
+
+Off-duty X-Naut
+休班的 X-Naut
+
+Professor Frankly
+Professor Frankly
+
+Merluvlee, grand master
+大師Merluvlee
+
+On Rogueport's harbour, by the ships.
+在惡棍鎮港口，船隻旁邊。
+
+Cards? Sure, the tide won't turn for an hour.
+打牌？行啊，潮水一小時內不會變。
+
+Sunk! Take my lucky card, matey.
+沉船了！拿走我的幸運牌吧，夥計。
+
+Ha! Back to swabbing the deck for you.
+哈！回去擦甲板吧你。
+
+Bilge Goomba
+船底 Goomba
+
+In Rogueport's plaza, an old Toad.
+在惡棍鎮廣場，一位老 Toad。
+
+In my day we played cards by candlelight. Sit down!
+我年輕時都是點著蠟燭打牌的。坐下！
+
+Well I never! You've earned my old card.
+真沒想到！我的老卡牌歸你了。
+
+Still got it! Come back when you're older.
+寶刀未老！等你長大再來吧。
+
+Old-timer Koopa
+老當益壯 Koopa Troopa
+
+Down in Rogueport's underground town.
+在惡棍鎮的地下城鎮。
+
+Down here we bet on cards. Want to lose some?
+在這兒我們賭牌。想輸點嗎？
+
+Bah! Take the card and scram.
+哼！拿著卡牌快走。
+
+Easy pickings!
+太好贏了！
+
+Sewer Spania
+下水道 Spania
+
+The pricey peddler in Rogueport's plaza.
+惡棍鎮廣場上那個漫天要價的小販。
+
+A duel? My prices are high, my cards higher!
+對決？我的價格高，我的牌更高！
+
+Robbed! Fine, the card's yours. No charge.
+被搶了！行，卡牌歸你。免費。
+
+That'll cost you... your pride!
+這會讓你付出……你的自尊！
+
+Markup Bandit
+加價 Bandit
+
+Westside, outside the Pianta Parlor.
+西區，Pianta Parlor 外面。
+
+The Don lets us play on our break. You in?
+老大允許我們休息時打牌。來嗎？
+
+Don't tell the Don about this.
+別告訴老大這事。
+
+Heh. The house always wins.
+嘿。莊家永遠是贏家。
+
+Parlor Bob-omb
+Pianta Parlor Bob-omb
+
+Westside: the Pianta boss himself.
+西區：Pianta 的老大本人。
+
+You play cards with Don Pianta? Respect. Sit.
+你要和 Pianta 老大打牌？佩服。坐。
+
+Bravo! A card from the Don himself.
+漂亮！老大親手送的卡牌。
+
+Family rules: the Don wins.
+家規：老大必勝。
+
+Parlor Chomp
+Pianta Parlor 的 Chain Chomp
+
+In Petalburg's square.
+在花花村的廣場。
+
+Nothing to do in Petalburg but cards. Play?
+花花村除了打牌沒別的事可做。來一局？
+
+Shell-shocked! Here, take my card.
+被打縮殼了！給，拿走我的卡牌。
+
+Petalburg's champ, that's me!
+花花村的冠軍，就是我！
+
+Petal Shell
+花花村龜殼
+
+Petalburg: Koops's old man, at home.
+花花村：Koops 的老爸，在家裡。
+
+Koops taught me this game. Let's see what you've got!
+Koops 教我玩這個的。讓我看看你的本事！
+
+You're as brave as my boy. Take this.
+你和我兒子一樣勇敢。拿著這個。
+
+Ha! Not bad for an old Koopa.
+哈！對老 Koopa Troopa 來說還不賴吧。
+
+Hooktail Hunter
+Hooktail 獵人
+
+In the Great Tree, among the Punies.
+在大樹裡，Punies 之間。
+
+Punies love Tattle cards! Play with me!
+Punies 最愛 Tattle 卡！和我玩吧！
+
+Wow! You can keep my card!
+哇！我的卡牌給你啦！
+
+Puni power!
+Puni 之力！
+
+Tree Pider
+大樹 Pider
+
+In the Great Tree, with the Jabbis.
+在大樹裡，和 Jabbies 在一起。
+
+Bzz... the hive plays cards. You play?
+嗡嗡……蜂巢也打牌。你玩嗎？
+
+Bzz! The hive's card is yours.
+嗡！蜂巢的卡牌歸你了。
+
+Bzz-ha! The hive wins!
+嗡哈！蜂巢贏了！
+
+Hive Puff
+蜂巢 Dark Puff
+
+In the Great Tree: the oldest Puni.
+在大樹裡：最年長的 Punies。
+
+I have watched a thousand duels. Show me yours.
+我看過上千場對決。讓我看看你的。
+
+Wise as you are brave. Take this card.
+既勇敢又睿智。收下這張卡牌。
+
+Patience, young one.
+耐心點，年輕人。
+
+Elder's Yux
+長老的 Yux
+
+Glitzville, at the hot dog stand.
+烏龍街，熱狗攤旁。
+
+Slow day. Cards while the dogs grill?
+生意冷清。烤熱狗時打牌嗎？
+
+Burnt! Here, a card on the house.
+烤焦了！給，這張卡牌我請客。
+
+Hot dog! I win!
+熱狗來啦！我贏了！
+
+Hot Dog Lakitu
+熱狗 Lakitu
+
+The Glitz Pit's minor-league locker room.
+鬥技場小聯盟的休息室。
+
+We hit hard. Our cards hit harder.
+我們出手很重。我們的牌更重。
+
+Iron bends?! Take our card.
+鋼鐵也會彎？！拿走我們的卡牌。
+
+Clang! Iron wins.
+鐺！鋼鐵勝利。
+
+Iron Brother
+鋼鐵兄弟
+
+The Glitz Pit lobby: the champion.
+鬥技場大廳：冠軍本人。
+
+The Rawk Hawk at cards? You're gonna get RAWKED!
+Rawk Hawk 跟你打牌？你會被霍克到底！
+
+No way! ...Fine. Take it, champ.
+不可能！……好吧。拿去吧，冠軍。
+
+RAWK HAWK! Number one, in the ring and at cards!
+Rawk Hawk！擂台和牌桌都是第一！
+
+Rawk Hawk's Talon
+Rawk Hawk 之爪
+
+Twilight Town, the writer.
+陰暗村，那位作家。
+
+Every good story has a duel. Shall we?
+好故事都有一場對決。來嗎？
+
+A twist ending! The card is yours.
+意外的結局！卡牌歸你了。
+
+Just as I wrote it.
+正如我寫的那樣。
+
+Ghost Story Boo
+怪談 Boo
+
+Twilight Town's mayor.
+陰暗村的村長。
+
+Even in the dark, we play. Join me?
+即使在黑暗中，我們也打牌。一起嗎？
+
+A bright day for Twilight! Take it.
+陰暗村迎來了晴天！拿著吧。
+
+Gloomy, isn't it?
+陰沉沉的，對吧？
+
+Mayor's Dayzee
+村長的 Crazee Dayzee
+
+Keelhaul Key, the friendly Whacka.
+熱帶小島，友善的 Whacka。
+
+Whacka whacka! Cards? Whacka like cards!
+Whacka Whacka！打牌？Whacka 喜歡打牌！
+
+Whacka lost! Whacka gives card!
+Whacka 輸了！Whacka 給卡牌！
+
+Whacka win! Whacka happy!
+Whacka 贏了！Whacka 開心！
+
+Bump Ember
+Whacka Bump Ember
+
+Keelhaul Key, at the crew's camp.
+熱帶小島，船員的營地。
+
+Stranded with a deck. Let's pass the time.
+困在島上還帶著一副牌。來打發時間吧。
+
+Fair winds! Take my card.
+一路順風！拿走我的卡牌。
+
+Ahoy, I win!
+嘿，我贏了！
+
+Castaway Bulky
+漂流的重型 Bob-omb
+
+Keelhaul Key: the pirate captain.
+熱帶小島：海盜船長。
+
+Treasure, my friend, is a winning hand. Duel!
+朋友，財寶就是一手好牌。對決吧！
+
+Magnificent! A treasure for you.
+太精彩了！這份財寶歸你。
+
+Ho ho! The sea is mine, and the cards too!
+吼吼！大海是我的，卡牌也是！
+
+Cortez's Saber
+Cortez 的軍刀
+
+On the Excess Express, later in Poshley Heights.
+在豪華高速列車上，之後在比亮麗山莊。
+
+Long ride. I play cards to unwind.
+旅途漫長。我打牌放鬆一下。
+
+Unwound! Here's my card.
+放鬆完了！給你我的卡牌。
+
+Deal closed.
+成交。
+
+Commuter Pokey
+通勤的 Pokey
+
+Excess Express, up front.
+豪華高速列車，車頭。
+
+The Express runs itself for a bit. A game?
+列車可以自己跑一會兒。來一局？
+
+Off the rails! Take it.
+出軌了！拿去吧。
+
+Right on schedule!
+準點到達！
+
+Express Parabuzzy
+列車 Parabuzzy
+
+Poshley Heights: Goldbob.
+比亮麗山莊：Goldbob。
+
+I play for gold, son! Are you rich enough?
+我只為金子打牌，小子！你夠有錢嗎？
+
+My gold card?! Well, a deal's a deal.
+我的金卡？！好吧，說話算話。
+
+Money talks, my boy!
+有錢能使鬼推磨，小子！
+
+Golden Fuzzy
+黃金 Fuzzy
+
+Fahr Outpost's mayor.
+邊境之村的村長。
+
+Cold out. Warm up with a duel?
+外面很冷。來場對決暖暖身子？
+
+Brr... the card's yours.
+嗚……卡牌歸你了。
+
+That's Fahr Outpost for you!
+這就是邊境之村！
+
+Outpost Puff
+邊境 Dark Puff
+
+Fahr Outpost, by the cannon.
+邊境之村，大炮旁邊。
+
+Cards keep the fuse lit. Play?
+打牌能讓導火線一直燒著。來嗎？
+
+Fizzled! Take it.
+啞火了！拿去吧。
+
+Kaboom! I win!
+轟隆！我贏了！
+
+Frostbite Piranha
+Frostbite Piranha
+
+In the X-Naut Fortress: someone on a break.
+在X軍團的根據地：有人在休息。
+
+Shh! I'm on my break. One quick game?
+噓！我在休息。快速來一局？
+
+Don't tell Grodus! Take this!
+別告訴 Grodus！拿著這個！
+
+Ha! Back to work for both of us.
+哈！我們倆都回去幹活吧。
+
+Off-duty X-Punch
+休班的 X-Punch
+
+After the story: Frankly's house.
+劇情結束後：Professor Frankly 的家。
+
+I've studied every Tattle there is. Now, a duel!
+我研究過所有的 Tattle。現在，對決吧！
+
+Fascinating! Take this rare card.
+太有意思了！收下這張稀有卡牌。
+
+Elementary, my boy!
+這是基本常識，孩子！
+
+Frankly's Gloomtail
+Professor Frankly 的 Gloomtail
+
+After the story: the fortune-teller reads cards.
+劇情結束後：占卜師以卡牌占卜。
+
+The cards foretold you would come. Play me.
+卡牌預言了你會來。和我打一局。
+
+The cards... have chosen you. Grand master.
+卡牌……選擇了你。大師。
+
+It was written.
+命中註定。
+
+Fortune's Bonetail
+命運的 Bonetail
+
+A card player on the road beaten
+擊敗了旅途中的一名牌手
+
+Ten card players beaten
+擊敗了十名牌手
+
+Every card player beaten
+擊敗了所有牌手
+
+The grand master beaten
+擊敗了大師
+
+Every signature card won
+贏得了所有招牌卡
+
+On the Card Circuit
+卡牌巡迴賽
+
+Beat 5 card players on your journey.
+在旅途中擊敗5名牌手。
+
+Card Sharp of the Realm
+王國第一牌手
+
+Beat every card player on your journey.
+在旅途中擊敗所有牌手。
+
+Grand Master
+大師
+
+Beat the grand master of Tattle cards.
+擊敗 Tattle 卡的大師。
+
+Want a card duel?
+來一局卡牌對決嗎？
+

@@ -1,0 +1,11 @@
+# Sticker Star looks (port/src/common/ss_looks_pc.c, port/settings/features/ss_looks.cpp). An English line, then its translation, then a blank line.
+
+Sticker Star looks
+貼紙星球外觀
+
+With your Paper Mario: Sticker Star linked, foes it has a cousin for are drawn with its models and moves. Only how they look; a foe or a move it has no match for stays as the Thousand-Year Door draws it.
+連接你自己的 Paper Mario: Sticker Star 後，那邊有對應的敵人會用它的模型和動作來繪製。只改變外觀；沒有對應的敵人或動作仍按千年之門原樣繪製。
+
+Foes are drawn as their Sticker Star selves: Settings, Games and mods, Sticker Star.
+敵人現在以貼紙星球的樣子出現：設定，遊戲與模組，貼紙星球。
+

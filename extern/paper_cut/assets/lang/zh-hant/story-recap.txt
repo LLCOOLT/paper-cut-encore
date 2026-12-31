@@ -1,0 +1,263 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# story-recap: "Previously on..." (port/include/port/story_recap.h), in Deutsch; see tools/port/gen_lang.py
+
+Previously on...
+前情回顧...
+
+A save loaded after a few days away opens on a short recap of the story; also in the Journal.
+隔了幾天再讀取存檔時，會先顯示一段簡短的劇情回顧；旅行記錄中也能檢視。
+
+Recap after days away
+多日未玩時回顧
+
+How many days a save must sit unplayed before its story recap opens as you load it.
+存檔要多少天未玩，讀取時才會顯示劇情回顧。
+
+%d days
+%d 天
+
+Recap
+回顧
+
+Previously on...: the story so far, what to do next and your party.
+前情回顧：至今的劇情、接下來要做什麼以及你的同伴。
+
+Where you are: %s
+當前位置：%s
+
+You last played %d days ago.
+你上次遊玩是在 %d 天前。
+
+The story so far
+至今的劇情
+
+What's next
+接下來
+
+Your party
+你的同伴
+
+No partners yet.
+還沒有同伴。
+
+{B} Skip
+{B} 跳過
+
+{A} Next
+{A} 下一頁
+
+Mario sailed to %s with a map that leads to treasure.
+瑪利歐帶著一張通往寶藏的地圖，乘船來到了%s。
+
+Explore %s and look for the princess who sent the map.
+探索%s，尋找寄來地圖的公主。
+
+%s joined Mario to help read the map.
+%s加入了瑪利歐，幫忙解讀地圖。
+
+Follow the clues down into %s, beneath the town.
+順著線索深入小鎮下方的%s。
+
+Under the town, the map showed where the first Crystal Star rests.
+在小鎮地下，地圖顯示出第一顆 Crystal Star 的所在。
+
+Make your way through %s and out to %s.
+穿過%s，前往%s。
+
+The first star is in %s, home of the dragon %s.
+第一顆星在%s，那裡住著巨龍%s。
+
+Cross %s and ask around in %s for a way to the castle.
+穿過%s，並在%s打聽前往城堡的路。
+
+%s joined the party to face the dragon.
+%s加入了隊伍，一同對抗巨龍。
+
+Climb through %s and defeat %s.
+攀登%s，打倒%s。
+
+%s was beaten, and the %s is yours.
+%s被打敗了，%s歸你所有。
+
+Return to %s; the map points to %s next.
+回到%s；地圖接下來指向%s。
+
+The second star rests inside a great tree in %s.
+第二顆星沉睡在%s的一棵大樹中。
+
+Find a way into %s, with help from the woods' residents.
+在森林居民的幫助下，找到進入%s的方法。
+
+%s joined the party, and the tree's hidden door is open.
+%s加入了隊伍，大樹的隱藏之門已經開啟。
+
+Free the tree's tiny residents and climb deep into %s.
+解救大樹裡的小小居民，深入%s。
+
+The tiny residents now follow Mario through the tree.
+小小居民們現在跟著瑪利歐穿行於樹中。
+
+Stop %s before the star is carried off.
+在星星被奪走之前阻止%s。
+
+The %s is safe in Mario's hands.
+%s已安全地握在瑪利歐手中。
+
+Head back to %s and see where the map points next.
+回到%s，看看地圖接下來指向哪裡。
+
+The map now points to a city high in the sky.
+地圖現在指向一座高高在天上的城市。
+
+Help someone in %s to earn a %s.
+幫助%s的某人，以獲得%s。
+
+Take the %s and board the blimp from %s.
+帶上%s，從%s搭乘飛艇。
+
+In %s, Mario signed up to fight in the arena.
+在%s，瑪利歐報名參加了競技場的戰鬥。
+
+Win your matches and climb the ranks, and keep an eye out for odd letters.
+贏下比賽，提升排名，同時留意奇怪的信件。
+
+%s hatched from an egg and joined the team.
+%s從蛋裡孵化出來，加入了隊伍。
+
+Rise through the ranks and take on %s for the title.
+在排名中步步高升，挑戰%s爭奪冠軍。
+
+Mario is now the champion of %s.
+瑪利歐現在是%s的冠軍。
+
+Find out what the arena's owner is hiding.
+查明競技場老闆在隱瞞什麼。
+
+The arena's owner has shown his true face.
+競技場老闆露出了真面目。
+
+Defeat %s and claim the %s.
+打倒%s，奪得%s。
+
+The %s is found, and %s is free of the scheme.
+%s已找到，%s擺脫了陰謀。
+
+The fourth star lies near %s, where a curse hangs over the town.
+第四顆星就在%s附近，那裡的小鎮被詛咒籠罩。
+
+Follow %s to %s and see what lurks there.
+跟著%s前往%s，看看那裡潛藏著什麼。
+
+%s took Mario's name and his looks.
+%s奪走了瑪利歐的名字和樣貌。
+
+Win Mario's name back from %s.
+從%s手中奪回瑪利歐的名字。
+
+%s joined the party to help win Mario's name back.
+%s加入了隊伍，幫忙奪回瑪利歐的名字。
+
+Learn the thief's real name and beat %s.
+查出小偷的真名，打敗%s。
+
+Mario is himself again, and the %s is found.
+瑪利歐恢復了原樣，%s也找到了。
+
+In %s, find a sailor willing to sail to %s.
+在%s找一位願意航行到%s的水手。
+
+The ship ran aground on %s, and the crew scattered.
+船在%s擱淺了，船員們四散各處。
+
+Round up the crew and search the island for its hidden cave.
+召集船員，在島上搜尋隱藏的洞窟。
+
+%s joined the party, ready to sail again.
+%s加入了隊伍，準備再次出航。
+
+Search %s for the next star.
+在%s搜尋下一顆星。
+
+%s is no longer a foe, and the ship is ready.
+%s不再是敵人，船也準備好了。
+
+Drive off the attack on the island's shore.
+擊退對島嶼海岸的進攻。
+
+The %s is safe, and everyone sailed back to %s.
+%s安然無恙，大家乘船回到了%s。
+
+Help the people of %s to earn a %s.
+幫助%s的人們，以獲得%s。
+
+Take the %s and board the train in %s.
+帶上%s，在%s搭乘列車。
+
+Mario is riding the %s to %s.
+瑪利歐正乘坐%s前往%s。
+
+Help the passengers with their troubles along the way.
+沿途幫助乘客們解決煩惱。
+
+Odd things keep happening on the %s.
+%s上怪事接連發生。
+
+Catch whoever is behind the trouble on board.
+抓住車上製造麻煩的幕後黑手。
+
+The train stopped at %s, and the way ahead is blocked.
+列車停在了%s，前方的路被堵住了。
+
+Climb through %s and lower the bridge for the train.
+攀登%s，為列車放下橋樑。
+
+The train is moving again, but something lies in wait.
+列車再次開動，但有什麼東西在前方埋伏。
+
+Protect the train from %s.
+保護列車免受%s的襲擊。
+
+The train arrived in %s.
+列車抵達了%s。
+
+Find the real star hidden in %s.
+找到藏在%s的真正的星星。
+
+The %s is found, and the map points farther still.
+%s已找到，地圖指向更遠的地方。
+
+The next star is somewhere above %s.
+下一顆星在%s上空的某處。
+
+Find a way to reach the sky from %s.
+從%s找到前往天空的方法。
+
+Mario reached %s, where a hidden base waits.
+瑪利歐抵達了%s，那裡有一座秘密基地。
+
+Get inside %s and find the last star.
+潛入%s，找到最後一顆星。
+
+The %s is in hand, and all seven stars are found.
+%s已到手，七顆星全部找齊。
+
+Return to %s and open the great door.
+回到%s，開啟那扇巨大的門。
+
+The great door is open, and %s lies beyond it.
+巨大的門已經開啟，門後就是%s。
+
+Go deeper into %s and stop the plot inside.
+深入%s，阻止裡面的陰謀。
+
+At the heart of the palace, %s is waiting.
+在宮殿的最深處，%s正等待著。
+
+Defeat %s and stop the shadow behind him.
+打倒%s，阻止他背後的影子。
+
+The shadow was beaten, and peace returned.
+影子被打敗，和平回來了。
+
+The story is done: explore, finish side quests, or take on new challenges.
+故事已經結束：去探索、完成支線任務，或挑戰新的難題吧。

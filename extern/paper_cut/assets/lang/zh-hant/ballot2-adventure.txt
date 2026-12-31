@@ -1,0 +1,109 @@
+# Ballot 2: Several Troubles, Troubles on the map, the Clue notebook, Modes as talk choices (port/include/port/troubles_more.h, clue_notebook.h, world_entrances.h). An English line, then its translation, then a blank line.
+
+Several Troubles
+同時接多個委託
+
+The Trouble Center lets you hold up to three Troubles at once. Off: one at a time, as the game; Troubles you already hold stay until they're done.
+Trouble Center 可以讓你同時接最多三個委託。關閉：和原版一樣一次一個；已接的委託會保留到完成為止。
+
+Troubles on the map
+地圖上的委託
+
+Each Trouble you hold puts a note on the Journal's map where the one who asked is. The board shows in green the Troubles you can get to now.
+每個已接的委託都會在旅行記錄的地圖上委託人所在處貼一張便條。告示板會用綠色顯示你現在就能到達的委託。
+
+Clue notebook
+線索筆記
+
+The Journal's Notes keep each puzzle clue once you've read it: Merlon's omen, the train's statements, the Fortress's code and the Riddle Tower's plates.
+旅行記錄的筆記會儲存你讀過的每條謎題線索：Merlon 的預兆、列車上的證詞、要塞的密碼和謎之塔的石板。
+
+Hold up to three of the Trouble Center's Troubles at once; the clerk asks which one you mean.
+同時接最多三個 Trouble Center 的委託；店員會問你指的是哪一個。
+
+A note on the Journal's map at each Trouble you hold, and the board shows in green the ones you can get to.
+每個已接的委託在旅行記錄地圖上都有便條，告示板用綠色顯示你能到達的委託。
+
+The Journal's Notes keep the puzzle clues you've read: omens, statements, codes and riddles.
+旅行記錄的筆記儲存你讀過的線索：預兆、證詞、密碼和謎語。
+
+The Trouble Center lets you hold up to three Troubles at once: take more from its board.
+Trouble Center 可以同時接最多三個委託：去告示板再接幾個吧。
+
+Each Trouble you hold has a note on the Journal's map, where the one who asked is.
+每個已接的委託在旅行記錄的地圖上委託人所在處都有一張便條。
+
+Clues you've read, like codes and riddles, are kept in the Journal's Notes.
+讀過的線索，比如密碼和謎語，會儲存在旅行記錄的筆記裡。
+
+Needs a Trouble taken.
+需要已接的委託。
+
+Needs a clue read.
+需要讀過的線索。
+
+Which one of your Troubles?
+是哪一個委託？
+
+Taken: %d of %d
+已接：%d / %d
+
+Green: you can go there
+綠色：可以前往
+
+Troubles taken
+已接的委託
+
+Where:
+地點：
+
+Where the one who asked is.
+委託人所在的地方。
+
+Rogueport's east side
+惡棍鎮東區
+
+Rogueport's plaza
+惡棍鎮廣場
+
+Rogueport's harbor
+惡棍鎮港口
+
+Rogueport's west side
+惡棍鎮西區
+
+Clues
+線索
+
+A clue you've read, kept in its own words.
+你讀過的線索，保留原話。
+
+Merlon's omen
+Merlon 的預兆
+
+The Riddle Tower
+謎之塔
+
+The Troubles you took, Merluvlee's predictions, the clues you've read and the open Troubles.
+已接的委託、Merluvlee 的預言、讀過的線索和未完成的委託。
+
+Looking for something to do? Folks at my stall talk about every show in town.
+在找事做嗎？我攤子前的人什麼演出都聊。
+
+This week's bill has three modes: a run in each pays a bonus. Tickets at the usher by the Pianta Parlor.
+本週節目單上有三個模式：每個模式挑戰一次都有獎勵。門票在 Pianta Parlor 旁的引座員處。
+
+The Door opened onto every chapter, Mario. Play one again, take a bow, or visit your trophies?
+那扇門通往每一個章節，Mario。再玩一次、謝幕，還是去看看你的獎盃？
+
+Did you hear? This week's showdown is everyone against one boss! Bring friends, or go it alone.
+聽說了嗎？本週的決戰是所有人對抗一個頭目！帶上朋友，或者獨自挑戰。
+
+the stall seller in the plaza
+廣場上的攤販
+
+the stage manager by the Thousand-Year Door
+千年之門旁的舞台監督
+
+a Toad fan outside the Glitz Pit
+鬥技場外的 Toad 粉絲

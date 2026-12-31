@@ -45,7 +45,9 @@
 #include <rl_achievements.h>
 
 /* the game's id in hello (its RecompLauncher catalog id; the list's "game") */
-#define RECOMP_GAME "paper-cut"
+#ifndef PORT_RECOMP_GAME
+#define PORT_RECOMP_GAME "paper-cut"
+#endif
 
 static int* sOn;
 static int sStarted;    /* rl_ach_init ran (and rl_ach_shutdown not since) */
@@ -80,7 +82,7 @@ static void start(void) {
     char version[64];
     snprintf(version, sizeof(version), "%s", portBuildVersion());
     version[strcspn(version, "+")] = '\0'; /* (a dev build's commit isn't a version) */
-    rl_ach_set_info(RECOMP_GAME, version);
+    rl_ach_set_info(PORT_RECOMP_GAME, version);
     rl_ach_init("", NULL, NULL); /* (no console memory: Paper Cut tells each achievement itself, by event) */
     sStarted = 1;
     sConnected = 0;

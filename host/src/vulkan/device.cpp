@@ -17,6 +17,7 @@
 
 #include <algorithm>
 #include <string>
+#include <utility>
 
 #if !defined(_WIN32) && defined(PCE_USE_SDL3)
 #include <SDL3/SDL_vulkan.h>
@@ -158,10 +159,25 @@ bool Device::Create(bool validation) {
     std::vector<VkPhysicalDevice> cards(count);
     vkEnumeratePhysicalDevices(instance, &count, cards.data());
     int best = -1;
+    const auto describe = [this](const VkPhysicalDeviceProperties& card) {
+        problem.name = card.deviceName;
+        problem.vendor = card.vendorID;
+        problem.device = card.deviceID;
+        problem.version = card.apiVersion;
+        problem.isStandIn = card.deviceType == VK_PHYSICAL_DEVICE_TYPE_CPU;
+    };
+    // PCE_VULKAN_NEEDED=1.9: a test of what is said when no card is good enough.
+    const char* const needed = getenv("PCE_VULKAN_NEEDED");
+    const uint32_t neededVersion = needed != nullptr && strncmp(needed, "1.", 2) == 0 ? VK_MAKE_API_VERSION(0, 1, atoi(needed + 2), 0) : VK_API_VERSION_1_3;
     for (VkPhysicalDevice card : cards) {
         VkPhysicalDeviceProperties2 p = {VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PROPERTIES_2};
         vkGetPhysicalDeviceProperties2(card, &p);
-        if (p.properties.apiVersion < VK_API_VERSION_1_3) {
+        // For the message, should none be good enough: a real card before a program in its place, then the newest Vulkan.
+        const bool isStandIn = p.properties.deviceType == VK_PHYSICAL_DEVICE_TYPE_CPU;
+        if (problem.name.empty() || (problem.isStandIn && !isStandIn) || (problem.isStandIn == isStandIn && p.properties.apiVersion > problem.version)) {
+            describe(p.properties);
+        }
+        if (p.properties.apiVersion < neededVersion) {
             continue;
         }
         int score = p.properties.deviceType == VK_PHYSICAL_DEVICE_TYPE_DISCRETE_GPU     ? 3
@@ -189,6 +205,8 @@ bool Device::Create(bool validation) {
         }
     }
     if (queueFamily == ~0u) {
+        describe(properties);
+        problem.missing = "graphics and compute in one queue";
         return false;
     }
 
@@ -246,6 +264,12 @@ bool Device::Create(bool validation) {
     vkGetPhysicalDeviceFeatures2(physical, &all);
     if (!v13.dynamicRendering || !v13.synchronization2 || !v12.timelineSemaphore || !v12.hostQueryReset) {
         Log("The graphics card lacks a feature of Vulkan 1.3 that is needed");
+        describe(properties);
+        const std::pair<const char*, VkBool32> parts[] = {{"dynamicRendering", v13.dynamicRendering}, {"synchronization2", v13.synchronization2},
+                                                          {"timelineSemaphore", v12.timelineSemaphore}, {"hostQueryReset", v12.hostQueryReset}};
+        for (const auto& part : parts) {
+            problem.missing += part.second ? "" : (problem.missing.empty() ? "" : ", ") + std::string(part.first);
+        }
         return false;
     }
     hasNullDescriptor = hasRobustness2 && robustness.nullDescriptor;
@@ -285,6 +309,8 @@ bool Device::Create(bool validation) {
     result = vkCreateDevice(physical, &deviceInfo, nullptr, &device);
     if (result != VK_SUCCESS || !LoadDeviceFunctions(device)) {
         Log("No Vulkan device: %d", static_cast<int>(result));
+        describe(properties);
+        problem.missing = "vkCreateDevice (" + std::to_string(static_cast<int>(result)) + ")";
         return false;
     }
     vkGetDeviceQueue(device, queueFamily, 0, &queue);

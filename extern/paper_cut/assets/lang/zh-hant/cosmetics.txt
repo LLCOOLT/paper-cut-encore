@@ -1,0 +1,161 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Cosmetics (port/settings/features/cosmetics.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Cosmetics
+外觀
+
+Red
+紅色
+
+Luigi green
+路易吉綠
+
+Wario yellow
+Wario 黃
+
+Waluigi purple
+Waluigi 紫
+
+White
+白色
+
+Blue
+藍色
+
+Navy
+藏青色
+
+Sky blue
+天藍色
+
+Pink
+粉色
+
+Orange
+橙色
+
+Black
+黑色
+
+Gold
+金色
+
+Brown
+棕色
+
+Custom (the colour picker)
+自訂（調色盤）
+
+Mario's cap and shirt
+瑪利歐的帽子和襯衫
+
+Mario's overalls
+瑪利歐的揹帶褲
+
+HP banner
+HP橫幅
+
+Mario's and the partner's.
+瑪利歐和同伴的。
+
+FP banner
+FP橫幅
+
+Star Power banner
+Star Power 橫幅
+
+Looks and colour picker
+外觀和調色盤
+
+Mario as his brother or his rivals in one press, every colour at random or back to the game's own, and each part's Custom colour. Only how things look. Online, the other players see the colours you picked on the characters you play.
+一鍵把瑪利歐變成他的兄弟或對手，所有顏色隨機或恢復遊戲原本的顏色，以及各部位的自訂顏色。只改變外觀。連線時，其他玩家會在你操作的角色上看到你選的顏色。
+
+Fire Mario
+火焰瑪利歐
+
+Ice Mario
+冰雪瑪利歐
+
+Random
+隨機
+
+Reset all
+全部重置
+
+Goombella's hair
+Goombella 的頭髮
+
+Koops's shell
+Koops 的龜殼
+
+Koops's hoodie
+Koops 的連帽衫
+
+Flurrie's hair
+Flurrie 的頭髮
+
+Bobbery's body
+Bobbery 的身體
+
+Ms. Mowz's mask
+Ms. Mowz 的面具
+
+Vivian's body
+Vivian 的身體
+
+Goombella's helmet
+Goombella 的頭盔
+
+Flurrie's dress
+Flurrie 的裙子
+
+Bobbery's fuse
+Bobbery 的導火線
+
+Vivian's hat
+Vivian 的帽子
+
+Vivian's hair
+Vivian 的頭髮
+
+Ms. Mowz's cape
+Ms. Mowz 的披風
+
+Its own colour, or the mask's.
+自己的顏色，或面具的顏色。
+
+Theme
+主題
+
+The status bar's banners and the menus' pages in colours that go together. A part with a colour of its own keeps it.
+狀態列的橫幅和選單頁面採用相互協調的顏色。有自己顏色的部位保持不變。
+
+Night
+夜晚
+
+Forest
+森林
+
+Ocean
+海洋
+
+Candy
+糖果
+
+High contrast
+高對比度
+
+Menus
+選單
+
+The Start menu's pages, all in one colour.
+開始選單的頁面，統一為一種顏色。
+
+Luigi
+路易吉
+
+Wario
+Wario
+
+Waluigi
+Waluigi

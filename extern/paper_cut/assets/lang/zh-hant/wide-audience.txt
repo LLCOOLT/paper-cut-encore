@@ -1,0 +1,20 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# wide-audience: see tools/port/gen_lang.py
+
+Wide audience
+寬螢幕觀眾
+
+On a battle picture wider than 16:9 (Bars where a scene ends off), the audience's rows go on beside the theatre, with more of the same fans. Only how it looks: Star Power and the crowd's count are unchanged.
+戰鬥畫面比 16:9 更寬時（場景盡頭的遮擋條：關），觀眾席會延伸到劇場兩旁，出現更多同樣的觀眾。只影響外觀：Star Power 和觀眾人數不變。
+
+On a battle picture wider than 16:9, the audience's rows go on beside the theatre with more of the same fans.
+戰鬥畫面比 16:9 更寬時，觀眾席會用同樣的觀眾延伸到劇場兩旁。
+
+On a battle picture wider than 16:9, the audience goes on beside the theatre: Settings, Graphics, Paper and 3D.
+戰鬥畫面比 16:9 更寬時，觀眾會延伸到劇場兩旁：設定、圖形、紙片與 3D。
+
+Needs a battle wider than 16:9: Display, Bars where a scene ends off.
+需要比 16:9 更寬的戰鬥畫面：畫面、場景盡頭的遮擋條關。
+
+On a battle picture wider than 16:9, the audience's rows go on beside the theatre, with more of the same fans. Only how it looks: Star Power and the crowd's count are unchanged.
+戰鬥畫面比 16:9 更寬時，觀眾席會延伸到劇場兩旁，出現更多同樣的觀眾。只影響外觀：Star Power 和觀眾人數不變。

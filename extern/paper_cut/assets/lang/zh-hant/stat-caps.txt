@@ -1,0 +1,17 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0 Higher stat caps (port/settings/features/gameplus.cpp, port/src/common/gameplus_pc.c)
+
+Stat caps
+能力上限
+
+How high level-ups can raise Mario's HP, FP and BP; with Level sync on, enemies grow to match. Changes saves; a copy for Dolphin or a GameCube keeps the original caps.
+升級能把瑪利歐的HP、FP和BP提升到多高；開啟等級同步時，敵人會隨之成長。會改變存檔；給Dolphin或GameCube用的副本保持原版上限。
+
+Original: 200 HP, 200 FP, 99 BP
+原版：200 HP，200 FP，99 BP
+
+Doubled: 400 HP, 400 FP, 198 BP
+加倍：400 HP，400 FP，198 BP
+
+Up to 999
+最高999

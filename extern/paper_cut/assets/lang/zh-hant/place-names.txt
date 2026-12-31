@@ -1,0 +1,19 @@
+# Place names (port/settings/features/place_names.cpp, port/src/aurora/place_names_aurora.c, port/src/common/place_names_pc.c; GitHub #84): an English line, then its translation, then a blank line.
+
+Place name on every area entry
+每次進入區域都顯示地名
+
+Remake place names
+重製版地名
+
+The Rogueport Sewers are called Rogueport Underground, as in the remake. With your own remake linked, every place it renamed goes by its name.
+下水道（Rogueport Sewers）和重製版一樣稱為惡棍鎮地下。連結你自己的重製版後，它改過名字的地方都使用它的名稱。
+
+Rogueport Underground
+惡棍鎮地下
+
+Place names
+地名
+
+The area's name on every area entry, and the remake's names for places.
+每次進入區域時顯示地名，以及重製版的地名。

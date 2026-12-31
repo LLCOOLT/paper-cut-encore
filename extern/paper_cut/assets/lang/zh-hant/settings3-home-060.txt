@@ -1,0 +1,14 @@
+# The Settings home in the Start menu (port/src/aurora/pause_settings_aurora.c): an English line, then its translation, then a blank line.
+
+The game
+遊戲
+
+This device
+本裝置
+
+Remake characters
+重製版角色
+
+Party games, battles, runs, the story's extras and the daily ones: every mode, each on its own page. Opens the Modes tab.
+派對遊戲、戰鬥、闖關、故事附加內容和每日內容：每個模式都有自己的頁面。開啟「模式」分頁。
+

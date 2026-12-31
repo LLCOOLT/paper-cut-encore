@@ -1,0 +1,20 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Skip any scene and Fly through text (port/settings/features/scene_skip.cpp): see tools/port/gen_lang.py
+
+Skip any scene
+跳過任意劇情
+
+During a scene, hold {START} until the ring fills to jump to its end; whatever it gives or changes still happens, and it stops at choices and battles. Not online.
+劇情中按住{START}直到圓環填滿即可跳到結尾；獲得或改變的內容照常發生，遇到選項和戰鬥時停下。連線時無效。
+
+Fly through text
+快速翻閱文字
+
+Hold {B} in a conversation to race through its pages, up to the next choice; a tap of {B} works as usual.
+對話中按住{B}快速翻頁，直到下一個選項；輕按{B}照常使用。
+
+Hold {START} to skip, {B} to stop
+按住{START}跳過，{B}停止
+
+Skipping... {B} to stop
+跳過中... {B}停止

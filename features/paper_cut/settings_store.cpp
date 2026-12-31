@@ -29,6 +29,7 @@
 #include "port/settings_fields.h"
 #include "port/soft_crash.h"
 #include "port/tr.h"
+#include <SDL3/SDL_stdinc.h>
 #include "settings_links.h"
 #include "settings_rows.h"
 
@@ -407,6 +408,17 @@ int portSettingsSaveIfChanged(void) {
     }
     portSettingsSave();
     return MakeText() == s_Written ? 1 : 0;
+}
+
+int portSettingsSaved(void) { return s_IsLoaded && portSettingsSavesHeld() == 0 && MakeText() == s_Written ? 1 : 0; }
+
+char* portSettingsText(int* held) {
+    *held = portSettingsSavesHeld() != 0 ? 1 : 0;
+    if (!s_IsLoaded) {
+        return nullptr;
+    }
+    const std::string text = *held != 0 ? s_Written : MakeText();  // (held: the values are another player's for now)
+    return text.empty() ? nullptr : SDL_strdup(text.c_str());
 }
 
 void portSettingsSaveSoon(void) { s_FramesToLook = 0; }

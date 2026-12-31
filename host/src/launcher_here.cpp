@@ -26,6 +26,10 @@ void KeepLaunch(const Launch& launch) { s_Launch = launch; }
 
 }  // namespace host
 
+static bool IsSameGame(const host::Launch& launch) {
+    return launch.game == host::s_Launch.game && launch.update == host::s_Launch.update;
+}
+
 bool HasLauncherHere() {
 #if defined(__ANDROID__) || (defined(__APPLE__) && defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE)
     return !host::s_Launch.data.empty();
@@ -43,7 +47,7 @@ LauncherAnswer ShowLauncherHere() {
     gfx::LeaveWindow();
     const bool isBack = host::LendWindow([&] {
         isChosen = host::RunLauncher(&launch, true);
-        if (isChosen && launch.game != host::s_Launch.game) {
+        if (isChosen && !IsSameGame(launch)) {
             host::TellProblem(portTr("You chose another copy of the game. Close the app and open it again to play that one. Until then the one from before goes on."));
         }
     });
@@ -52,7 +56,7 @@ LauncherAnswer ShowLauncherHere() {
     if (!isChosen || !isBack) {
         return LAUNCHER_LEFT;
     }
-    return launch.game == host::s_Launch.game ? LAUNCHER_SAME_GAME : LAUNCHER_OTHER_GAME;
+    return IsSameGame(launch) ? LAUNCHER_SAME_GAME : LAUNCHER_OTHER_GAME;
 }
 
 }  // namespace pce

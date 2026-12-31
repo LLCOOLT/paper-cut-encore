@@ -139,6 +139,13 @@ static int goalOffered(int goal) {
     return 0;
 }
 
+/* Whether the game has an item is told by its text (portPracticeItemListed), which is loaded as the game starts: in the
+ * launcher every badge and item looked like none of the game's, a battle with one was left out of the list, and the
+ * list's next write left it out of the file. Not asked there: portMadeStart checks again before a battle is played */
+static int itemOk(int id) {
+    return !portMadeItemsKnown() || portPracticeItemListed(id);
+}
+
 const char* portMadeCheck(const PortMadeBattle* b) {
     int i, j, items = 0, attacks;
     if (b->area < 0 || b->area >= portMadeAreaCount() || portMadeCatalog(b->area)->stageCount == 0) {
@@ -178,13 +185,13 @@ const char* portMadeCheck(const PortMadeBattle* b) {
     }
     for (i = 0; i < PORT_MADE_BADGES; i++) {
         if (b->badges[i] != 0 &&
-            (b->badges[i] < GC_BADGE_MIN || b->badges[i] >= GC_BADGE_MAX || !portPracticeItemListed(b->badges[i]))) {
+            (b->badges[i] < GC_BADGE_MIN || b->badges[i] >= GC_BADGE_MAX || !itemOk(b->badges[i]))) {
             return "A badge isn't one of the game's.";
         }
     }
     for (i = 0; i < PORT_MADE_ITEMS; i++) {
         if (b->items[i] != 0 &&
-            (b->items[i] < GC_ITEM_THUNDER_BOLT || b->items[i] >= GC_ITEM_MAX || !portPracticeItemListed(b->items[i]))) {
+            (b->items[i] < GC_ITEM_THUNDER_BOLT || b->items[i] >= GC_ITEM_MAX || !itemOk(b->items[i]))) {
             return "An item isn't one of the game's.";
         }
         items += b->items[i] != 0;

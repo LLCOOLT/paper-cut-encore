@@ -44,7 +44,7 @@ PARTS = [
     ('Font Fredoka', 'SIL Open Font License 1.1', FONTS + 'OFL.txt', []),
     ('Font Atkinson Hyperlegible', 'SIL Open Font License 1.1', FONTS + 'OFL-AtkinsonHyperlegible.txt', []),
     ('Fonts Noto Sans', 'SIL Open Font License 1.1', FONTS + 'OFL-NotoSans.txt', []),
-    ('Fonts Noto Sans SC and KR', 'SIL Open Font License 1.1', FONTS + 'OFL-NotoSansCJK.txt', []),
+    ('Fonts Noto Sans SC, TC and KR', 'SIL Open Font License 1.1', FONTS + 'OFL-NotoSansCJK.txt', []),
     ('MoltenVK (Mac, iPhone and iPad)', 'Apache License 2.0', 'docs/licences/MoltenVK.txt', []),
     ('libadrenotools (Android)', 'BSD, 2 clauses', 'docs/licences/libadrenotools.txt', ['_deps/adrenotools-src']),
     ('The GameCube decompilation of the game', 'MIT', 'docs/licences/ttyd.txt', []),

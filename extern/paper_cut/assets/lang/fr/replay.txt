@@ -9,6 +9,9 @@ Enregistrez les commandes d'une partie dans un petit fichier, et rejouez-la à l
 Record a run's input to a small file, and play it back exactly.
 Enregistrez les commandes d'une partie dans un petit fichier, et rejouez-la à l'identique.
 
+The recording ends with the chapter. The replay is saved.
+L'enregistrement se termine avec le chapitre. Le replay est enregistré.
+
 The replay couldn't be saved.
 Le replay n'a pas pu être enregistré.
 

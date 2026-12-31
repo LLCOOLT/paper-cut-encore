@@ -64,14 +64,14 @@ too; `SHA256SUMS.txt` names them.
 
 | What the launcher does | What the program does |
 |---|---|
-| asks for the player's folder | takes the RomFS, or a folder up to two above it. `FindGame` in `host/src/launch.cpp` looks for the game's folders and tells the version by the size of one text file. 1.0.0 and 1.0.1 pass |
+| asks for the player's folder | takes the RomFS, or a folder up to two above it, or a plain RomFS image, or a `.nup` file. `FindGame` in `host/src/launch.cpp` looks for the game's folders and tells the version by the size of one text file (`sdk/src/fs/rom_files.cpp`). 1.0.0 and 1.0.1 pass. `--update=FOLDER` lays the update's own files over them |
 | runs `--prepare --game=FOLDER` | prints `progress NUMBER TEXT` lines. Where the folder can't be used, `wrong-input game REASON`. `progress 1 Already built` when there is nothing to do |
 | looks for `{data}/shaders/prepared.txt` | writes it last, when all shaders are translated |
 | runs `--game=FOLDER` | starts the game. Should the shaders be missing, it translates them first |
 | sets `RECOMPLAUNCHER_DATA` | keeps `save` (with `settings.txt`), `shaders` and `logs` there. Without it they are in `data` beside the program |
 | sets `RECOMPLAUNCHER_MODE=bigpicture` | starts in full screen |
 | sets `RECOMPLAUNCHER=1` | shows no message boxes, and looks for no updates itself (`pce::IsStartedByLauncher`) |
-| sets `RL_SESSION` | tells it the achievements (`features/recomp_achievements`) |
+| sets `RL_SESSION` | tells it the achievements (`extern/paper_cut/src/common/recomp_ach_pc.c`) |
 
 Exit codes: 1 the folder can't be used, 2 the data folder can't be written, 4 the shaders could not be translated, 71 no Vulkan.
 

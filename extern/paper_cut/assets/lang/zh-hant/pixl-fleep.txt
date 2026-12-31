@@ -1,0 +1,31 @@
+# Pixls v2: Fleep, his own partner (port/src/common/pixl_fleep_pc.c): the Party tab help, the partner button's line, his four moves and their help
+
+A Pixl who flips the very paper of the world. Whatever hides behind a sheet turns right over.
+能把世界的紙張本身翻過來的精靈。藏在紙後面的東西都會現形。
+
+Make a frame and flip what's inside: paper covers, hidden panels, and foes, who end up dizzy.
+做出一個框，把框裡的東西翻過來：紙蓋、隱藏的板子，還有會被轉暈的敵人。
+
+Flip
+翻面
+
+Flip one foe in a frame. Flips shelled foes and drops flying ones.
+用框把一個敵人翻過來。帶殼的敵人會翻倒，飛行的敵人會掉下來。
+
+Dizzy Flip
+暈眩翻轉
+
+Spin a foe in the frame until it's too dizzy to act.
+在框中旋轉敵人，直到它暈得無法行動。
+
+Flipside
+翻轉舞台
+
+Flip the whole stage over. Hits every foe and shows hidden ones.
+把整個舞台翻過來。攻擊所有敵人，並讓隱藏的敵人現形。
+
+Turnabout
+顛倒乾坤
+
+Turn a foe's boosts inside out: its strength becomes weakness.
+把敵人的強化翻轉過來：它的強大變成弱點。

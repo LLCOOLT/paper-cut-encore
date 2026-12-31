@@ -41,6 +41,9 @@ int GetDefault(const char* key, int value) {
     if (strcmp(key, "remake_vivian_lines") == 0) {
         return 1;  // (this game's own lines, where Paper Cut's own are the GameCube game's)
     }
+    if (strcmp(key, "side_bar_counters") == 0) {
+        return 0;  // (whole game in Paper Cut: here the picture is as it always was until the player asks for more)
+    }
     return strcmp(key, "bigger_bag") == 0 ? BAG_OF_15 : value;
 }
 

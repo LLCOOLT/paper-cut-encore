@@ -119,9 +119,11 @@ enum Phase {
 const double ANSWER_SECONDS = 2.0;     // the leader waits for a yes or a no
 const double ARRIVAL_SECONDS = 15.0;   // and for the one who said yes
 const double GO_SECONDS = 25.0;
+const double FALL_SECONDS = 5.0;       // for enemies to fall that the leader's battle has no more; most take about two
 const double ACT_SECONDS = 8.0;        // the leader waits for the others before an act
 const double BACK_SECONDS = 45.0;      // and for one whose line is gone at the moment: he comes back to his place
 const double LEADER_SECONDS = 60.0;
+const double RELEASE_SECONDS = 2.0;    // the buttons of a player of whom nothing is heard are let go: Bobbery's Bomb Squad throws when A is
 const double RESULT_SECONDS = 20.0;    // of an action command: the longest take about ten
 const double GUARD_SECONDS = 1.0;
 const double MENU_SECONDS = 0.05;      // between two words of where the menu is
@@ -173,6 +175,9 @@ struct Battle {
     u32 reached[MAX_PLAYERS] = {};
     bool isWaiting = false;    // before an act
     double waitsSince = 0.0;
+    bool isStateTaken = false; // a follower: the leader's word of this act is in, and the act begins once `falling` are gone
+    double stateTakenAt = 0.0;
+    u64 falling = 0;           // a bit for each unit here that the leader's battle has no more
     u32 seed = 0;
     bool isOverTold = false, isOver = false;
     u8 result = 0;             // OVER_*
@@ -203,6 +208,8 @@ struct Battle {
     bool isMissed = false;          // it was over before he was in it, or is another one here: out again
     u32 lateAsked = 0;              // the leader: who has been called since the battle began
     double lateAt = 0.0;            // and when he looks again who is there
+    uint32_t ids[MAX_PLAYERS] = {};   // who sat in each place when the battle began: a game that was started again is another
+    double heardAt[MAX_PLAYERS] = {}; // when each was last here with his line up and the game before him
     double lostAt[MAX_PLAYERS] = {};  // when each one's line was last seen to be gone, while an act waited for him
     // Duo moves: what each seat said of a beat of this act, when the wait for it began, and what it came to.
     struct Half {
@@ -252,13 +259,17 @@ void Reset(int leader, u32 id) {
     s_Battle.host = GetRoom().getPlayer(0).id;
     s_Battle.isLeader = leader == s_Battle.seat;
     s_Battle.since = GetTime();
+    for (int seat = 0; seat < MAX_PLAYERS; seat++) {
+        s_Battle.ids[seat] = GetRoom().getPlayer(seat).id;
+        s_Battle.heardAt[seat] = s_Battle.since;
+    }
 }
 
 /** The rooms of a mode that are walked across together (SetRoomWalk). */
 bool s_IsRoomWalk = false;
 bool IsWalk() { return s_IsRoomWalk && features::IsModeOn(); }
 
-bool IsWanted() { return IsTogether() && (IsWalk() || (IsWorldShared() && !features::IsModeOn())); }
+bool IsWanted() { return IsTogether() && (IsWalk() || (IsWorldShared() && !IsFileLent())); }
 
 void Say(Step step, const Bytes& bytes, int to = EVERYONE) {
     Writer writer;
@@ -451,10 +462,15 @@ bool TakeState(const Bytes& bytes) {
     if (!reader.isGood || !IsPartnerSeat(partner) || !IsPartnerSeat(third) || !isfinite(audience) || audience < 0.0f || audience > 200.0f || turn != g_BattleWork->m_Turn || g_BattleWork->getUnit(acting) == nullptr) {
         return false;
     }
+    static_assert(UNIT_MAX <= 64, "a bit of `falling` for each unit");
+    s_Battle.falling = 0;
     for (s32 i = 0; i < UNIT_MAX; i++) {
         BTLUNIT* unit = g_BattleWork->m_Units[i];
-        if (unit != nullptr && !isKnown[i] && unit->m_Belong == unit::BTL_BELONG_MONSTER && unit->m_Hp > 0) {
-            Defeat(unit);
+        if (unit != nullptr && !isKnown[i] && unit->m_Belong == unit::BTL_BELONG_MONSTER) {
+            s_Battle.falling |= 1ull << i;
+            if (unit->m_Hp > 0) {
+                Defeat(unit);
+            }
         }
     }
     s_Battle.partner = partner;
@@ -463,6 +479,23 @@ bool TakeState(const Bytes& bytes) {
     g_BattleWork->m_Audience->m_TargetNum = audience;
     g_BattleWork->m_AttackUnitId = acting;
     return true;
+}
+
+/**
+ * Whether an enemy that the leader's battle has no more is still falling here. An attack chosen meanwhile would find it in front of the
+ * one that is meant, and it is gone before the attack comes to it.
+ */
+bool IsAnyFalling() {
+    if (GetTime() - s_Battle.stateTakenAt > FALL_SECONDS) {
+        return false;
+    }
+    for (s32 i = 0; i < UNIT_MAX; i++) {
+        BTLUNIT* const unit = (s_Battle.falling >> i & 1) != 0 ? g_BattleWork->m_Units[i] : nullptr;
+        if (unit != nullptr && !unit->checkStatus(STATUS_DEAD)) {
+            return true;
+        }
+    }
+    return false;
 }
 
 /** The leader's battle has ended while this one has not. */
@@ -564,6 +597,7 @@ struct Invite {
     u32 setFlags = 0;
     s32 rule[3] = {};          // of a match in the arena
     s32 audience[15] = {};     // the mode and how many of each kind
+    int walk = -1;             // 1: in a mode's rooms, with the mode's Mario; 0: in the adventure; -1: not said (0.1.0)
 
     Bytes pack() const {
         Writer writer;
@@ -571,7 +605,7 @@ struct Invite {
         for (const std::string& item : items) {
             writer.text(item);
         }
-        writer.block(values).put<u8>(isStory).put<u8>(isLate).put(seed).put(setFlags).put(rule).put(audience);
+        writer.block(values).put<u8>(isStory).put<u8>(isLate).put(seed).put(setFlags).put(rule).put(audience).put<u8>(walk == 1);
         return writer.bytes;
     }
     bool unpack(const Bytes& bytes) {
@@ -598,6 +632,7 @@ struct Invite {
             value = reader.get<s32>();
             reader.isGood = reader.isGood && value >= 0 && value <= 200;
         }
+        walk = reader.left() != 0 ? reader.get<u8>() != 0 : -1;
         for (const std::string& item : items) {
             reader.isGood =
                 reader.isGood && (item == pouch::ITEM_NULL || wld::fld::data::GetItemData(item.c_str()) != nullptr);
@@ -662,6 +697,9 @@ bool CanFollow(bool isStory) {
 /** Follows the leader into the battle; false: not possible here. */
 bool Follow(int leader, u32 id, Invite invite) {
     using namespace wld::fld::npc;
+    if (invite.walk >= 0 && (invite.walk == 1) != IsWalk()) {
+        return false;  // a map of the same name, but one of us has a mode's Mario there: he would go over the other's own
+    }
     Npc* npc = invite.map != GetMapName() ? nullptr : invite.isStory ? PrepareStoryFight(&invite) : FindNpc(invite.npc);
     if (npc != nullptr && !invite.isStory && (npc->m_BattleSetData.m_Group == nullptr || invite.group != npc->m_BattleSetData.m_Group->m_Id)) {
         // The same enemy with other company: where it has several sets (the Pit's floors), each game has drawn its own. And one that
@@ -1124,11 +1162,29 @@ bool TakeCommand(CommandWork* command, BTLUNIT* unit, const Bytes& bytes) {
         GetMenuCursor(command, kind, unit)->m_Index = found;
         command->selectWeaponDecide(kind, found);
         WeaponTargetWork& targets = g_WeaponTargetWork;
+        bool isFound = false;
         for (s32 i = 0; i < targets.m_TargetCount; i++) {
             const WeaponTarget& target = targets.m_Targets[targets.m_Order[i]];
             if (target.m_UnitId == targetUnit && target.m_PartsId == targetParts) {
                 targets.m_Current = i;
+                isFound = true;
             }
+        }
+        if (!isFound && targetUnit >= 0 && targets.m_Weapon != nullptr && (targets.m_Weapon->m_TargetFlags & data::WEAPON_TARGET_FLAG_SINGLE) != 0) {
+            // He could reach it, so it is that one here as well, and never whoever happens to be first.
+            BTLUNIT* const other = targetUnit < UNIT_MAX ? g_BattleWork->getUnit(targetUnit) : nullptr;
+            if (other == nullptr || other->m_Parts == nullptr || other->getParts(targetParts) == nullptr) {
+                return false;
+            }
+            fprintf(stderr, "[online] battle: unit %d is out of reach here (act %u): taken all the same\n", static_cast<int>(targetUnit), s_Battle.act);
+            if (targets.m_TargetCount <= 0) {
+                targets.m_TargetCount = 1;
+                targets.m_Order[0] = 0;
+            }
+            targets.m_Current = 0;
+            WeaponTarget& first = targets.m_Targets[targets.m_Order[0]];
+            first.m_UnitId = targetUnit;
+            first.m_PartsId = targetParts;
         }
     }
     command->m_State = COMMAND_STATE_DECIDED;
@@ -1225,6 +1281,27 @@ void PutLevelUp(BtlPad* pad) {
 // Every frame
 // ---------------------------------------------------------------------------------------------------------------------
 
+/** He is in the battle no longer. Whoever was his unit's player before (the leader) has it again, with the menu as it stands. */
+void Forget(int seat) {
+    const u32 bit = 1u << seat;
+    s_Battle.followers &= ~bit;
+    s_Battle.asked &= ~bit;
+    s_Battle.accepted &= ~bit;
+    s_Battle.joining &= ~bit;
+    s_Battle.entering &= ~bit;
+    s_Battle.lateAsked &= ~bit;
+    if (s_Battle.partner == seat || s_Battle.third == seat) {
+        s_Battle.isCopying = false;
+    }
+    s_Battle.partner = s_Battle.partner == seat ? -1 : s_Battle.partner;
+    s_Battle.third = s_Battle.third == seat ? -1 : s_Battle.third;
+}
+
+/** Whether nothing has been heard of a player for so long: his line is gone, or his phone shows something else. */
+bool IsSilent(int seat, double seconds) {
+    return seat >= 0 && seat < MAX_PLAYERS && seat != GetOwnSeat() && GetTime() - s_Battle.heardAt[seat] > seconds;
+}
+
 /** Leaves out the followers who are not in the room any more, and ends it when the leader isn't. */
 void CheckRoster() {
     if (!IsRoomSame()) {
@@ -1234,15 +1311,19 @@ void CheckRoster() {
         return;
     }
     for (int seat = 0; seat < MAX_PLAYERS; seat++) {
-        if (GetRoom().isInRoom() && (seat == GetOwnSeat() || GetRoom().getPlayer(seat).isHere)) {
+        const Player& player = GetRoom().getPlayer(seat);
+        if (player.isConnected && !player.isAway) {
+            s_Battle.heardAt[seat] = GetTime();
+        }
+        // (a game that was closed and started again has its place in the room, but knows nothing of the battle: CallLate calls it in)
+        const bool isSame = player.id == s_Battle.ids[seat];
+        if (GetRoom().isInRoom() && (seat == GetOwnSeat() || (player.isHere && isSame))) {
             continue;
         }
-        const u32 bit = 1u << seat;
-        s_Battle.followers &= ~bit;
-        s_Battle.asked &= ~bit;
-        s_Battle.accepted &= ~bit;
-        s_Battle.partner = s_Battle.partner == seat ? -1 : s_Battle.partner;
-        s_Battle.third = s_Battle.third == seat ? -1 : s_Battle.third;
+        s_Battle.ids[seat] = player.id;
+        s_Battle.ready &= ~(IsLeader() ? 1u << seat : 0u);
+        s_Battle.reached[seat] = 0;
+        Forget(seat);
         if (seat == s_Battle.leader && s_Battle.phase != PHASE_ALONE && s_Battle.phase != PHASE_AFTER) {
             GoAlone("the leader is gone");
         }
@@ -1258,6 +1339,16 @@ void UpdateLeader() {
     }
     if (!IsShared() || g_BattleWork == nullptr || !tools::IsInBattle()) {
         return;
+    }
+    if (!s_Battle.hasSides && g_BattleWork->m_SeqStage == BATTLE_STAGE_TURN && g_BattleWork->m_SeqMove == BTLSEQ_MOVE_ACT &&
+        g_BattleWork->m_SeqAct == BTLSEQ_ACT_COMMAND_INPUT) {
+        // Everybody waits for a choice: not for ever for one who can't make it.
+        const int seat = GetSeatOf(GetActing());
+        if (seat != GetOwnSeat() && IsSilent(seat, GetRoom().getPlayer(seat).isAway ? ACT_SECONDS : BACK_SECONDS)) {
+            fprintf(stderr, "[online] battle: player %d doesn't choose in act %u\n", seat + 1, s_Battle.act);
+            Say(STEP_LEAVE, Bytes(), seat);
+            Forget(seat);
+        }
     }
     if (!s_Battle.isOverTold && g_BattleWork->m_SeqStage == BATTLE_STAGE_END &&
         g_BattleWork->m_SeqEnd > BTLSEQ_END_JUDGE_RESULT) {
@@ -1514,7 +1605,7 @@ void CallLate() {
             continue;
         }
         Invite invite;
-        if (!invite.unpack(s_OwnInvite) || GetFigureMap(seat) != invite.map) {
+        if (!invite.unpack(s_OwnInvite) || GetFigureMap(seat) != invite.map || IsOnOtherFloor(seat)) {
             continue;
         }
         const BTLUNIT* const partner = g_BattleWork->getParty();
@@ -1532,6 +1623,7 @@ void CallLate() {
 /** The act that is about to begin. */
 void BeginAct() {
     s_Battle.isWaiting = false;
+    s_Battle.isStateTaken = false;
     s_Battle.isAttacking = false;
     s_Battle.frame = 0.0f;
     s_Battle.held = PadFrame();
@@ -1728,6 +1820,7 @@ void pce_SharedBattleBegins(FieldBattleInfo* info) {
     }
     invite.values = PackParty(false);
     invite.isStory = !s_IsFieldBattle;
+    invite.walk = IsWalk() ? 1 : 0;
     invite.seed = math::g_RandomDevice();
     invite.setFlags = info->m_SetData->m_Flags;
     invite.rule[0] = info->m_SetData->m_RuleType;
@@ -1740,7 +1833,7 @@ void pce_SharedBattleBegins(FieldBattleInfo* info) {
     Reset(GetOwnSeat(), ++s_LastId);
     s_OwnInvite = invite.pack();
     for (int seat = 0; seat < MAX_PLAYERS; seat++) {
-        if (seat != GetOwnSeat() && GetRoom().getPlayer(seat).isHere && !map.empty() && GetFigureMap(seat) == map) {
+        if (seat != GetOwnSeat() && GetRoom().getPlayer(seat).isHere && !map.empty() && GetFigureMap(seat) == map && !IsOnOtherFloor(seat)) {
             s_Battle.asked |= 1u << seat;
             Say(STEP_INVITE, invite.pack(), seat);
         }
@@ -1830,6 +1923,13 @@ bool pce_SharedActWaits(unit::BTLUNIT* unit) {
         BeginAct();
         return false;
     }
+    if (s_Battle.isStateTaken) {
+        if (IsAnyFalling()) {
+            return true;
+        }
+        BeginAct();
+        return false;
+    }
     const auto word = s_Battle.acts.find(s_Battle.act);
     if (word == s_Battle.acts.end()) {
         if (s_Battle.isOver) {
@@ -1857,6 +1957,11 @@ bool pce_SharedActWaits(unit::BTLUNIT* unit) {
     if (isLate && s_Battle.isModes && s_ModeBattle.take != nullptr && !s_Battle.lateValues.empty()) {
         Reader values(s_Battle.lateValues);
         s_ModeBattle.take(values);
+    }
+    s_Battle.stateTakenAt = GetTime();
+    if (IsAnyFalling()) {
+        s_Battle.isStateTaken = true;  // (what the others do meanwhile is kept by its act)
+        return true;
     }
     BeginAct();
     // It may be another unit's act now: the game looks up whose it is after this.
@@ -1970,6 +2075,9 @@ void pce_SharedPad(BtlPad* pad) {
             s_Battle.held = PadFrame();
         }
         if (isOthers) {
+            if (IsSilent(GetSeatOf(unit), RELEASE_SECONDS)) {
+                s_Battle.held = PadFrame();
+            }
             PutPad(pad);
         } else if (IsOwn(unit)) {
             TellPad(*pad);

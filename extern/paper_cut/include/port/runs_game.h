@@ -25,6 +25,7 @@ typedef struct PortRunPlace {
     int inBattle;
     int inPit;    /* on one of the Pit of 100 Trials' floors */
     int pitFloor; /* the floor less one (0..99), as the game counts it */
+    int pitBeaten; /* the last floor's boss is gone: beaten now, or by this file before */
     int frames;   /* how many 60ths of a second (50ths at 50 Hz) the game goes on by in a frame: a run's time is in them */
 } PortRunPlace;
 void portRunPlace(PortRunPlace* out);

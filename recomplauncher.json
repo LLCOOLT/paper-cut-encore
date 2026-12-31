@@ -6,9 +6,17 @@
   "inputs": [
     {
       "id": "game",
-      "label": "Your Paper Mario: The Thousand-Year Door for Nintendo Switch, version 1.0.0 or 1.0.1: the folder you extracted from your own copy (its RomFS, or a folder above it).",
-      "help": "The game, with its 1.0.1 update or without. Only an extracted folder: no console keys are asked for, and no game package (.nsp, .xci, .nca) is opened or decrypted.",
-      "formats": [{"type": "folder"}]
+      "label": "Your Paper Mario: The Thousand-Year Door for Nintendo Switch, version 1.0.0 or 1.0.1: the folder you extracted from your own copy (its RomFS, or a folder above it), its RomFS as one plain image (romfs.bin), or a .nup file of it.",
+      "help": "The game, with its 1.0.1 update or without. No console keys are asked for, and no game package (.nsp, .xci, .nca) is opened or decrypted.",
+      "formats": [{"type": "folder"}, {"type": "file", "extensions": ["bin", "romfs", "nup"]}]
+    },
+    {
+      "id": "update",
+      "label": "The game's update to version 1.0.1, if you extracted it into a folder of its own.",
+      "help": "Optional. Its files are read over the game's. Not needed when the game's folder has the update in it already, or to play version 1.0.0.",
+      "role": "other",
+      "optional": true,
+      "formats": [{"type": "folder"}, {"type": "file", "extensions": ["bin", "romfs", "nup"]}]
     },
     {
       "id": "pm64",
@@ -37,11 +45,11 @@
   ],
   "start": {
     "program": ["Paper Cut Encore.exe", "Paper Cut Encore.app", "paper-cut-encore"],
-    "args": ["--game={input:game}", "--link-pm64={input:pm64}", "--link-spm={input:spm}", "--link-ss={input:ss}"]
+    "args": ["--game={input:game}", "--update={input:update}", "--link-pm64={input:pm64}", "--link-spm={input:spm}", "--link-ss={input:ss}"]
   },
   "prepare": {
     "program": ["Paper Cut Encore.exe", "Paper Cut Encore.app", "paper-cut-encore"],
-    "args": ["--prepare", "--game={input:game}"],
+    "args": ["--prepare", "--game={input:game}", "--update={input:update}"],
     "label": "The game's shaders, translated for your graphics card",
     "done": ["{data}/shaders/prepared.txt"]
   },
@@ -226,17 +234,18 @@
         { "label": "Polski", "set": {"menu_language": "9", "menu_language_pack": "0"} },
         { "label": "Nederlands", "set": {"menu_language": "10", "menu_language_pack": "0"} },
         { "label": "简体中文", "set": {"menu_language": "11", "menu_language_pack": "0"} },
-        { "label": "한국어", "set": {"menu_language": "12", "menu_language_pack": "0"} }
+        { "label": "한국어", "set": {"menu_language": "12", "menu_language_pack": "0"} },
+        { "label": "繁體中文", "set": {"menu_language": "13", "menu_language_pack": "0"} }
       ],
       "defaults": { "menu_language": "0", "menu_language_pack": "0" }
     }
   ],
   "groups": [{"id": "Display"}, {"id": "Graphics"}, {"id": "Audio"}, {"id": "Controls"}, {"id": "Gameplay"}, {"id": "Language"}],
   "exit_codes": {
-    "1": "Paper Cut Encore couldn't use that folder: it isn't Paper Mario: The Thousand-Year Door for Nintendo Switch in version 1.0.0 or 1.0.1, some files are missing, or it was moved. Choose your folder again.",
+    "1": "Paper Cut Encore couldn't use that copy: it isn't Paper Mario: The Thousand-Year Door for Nintendo Switch in version 1.0.0 or 1.0.1, some files are missing, or it was moved. Choose your copy again.",
     "2": "Paper Cut Encore couldn't write to its own data folder. Check that it has 1 GB of room and isn't read-only.",
     "4": "Paper Cut Encore couldn't translate the game's shaders. Repair or reinstall it, then try again.",
-    "71": "Paper Cut Encore needs a graphics card with Vulkan. Update your graphics driver and try again."
+    "71": "Paper Cut Encore needs a graphics card with Vulkan 1.3. Update your graphics driver and try again. If that doesn't help, the card is too old."
   },
   "folders": { "saves": [{"path": "{data}/save"}], "mods": [{"path": "{data}/mods"}], "logs": [{"path": "{data}/logs"}], "data": [{"path": "{data}"}] },
   "actions": [

@@ -8,10 +8,24 @@ It also needs a graphics chip with Vulkan 1.3 (on Apple's devices, Metal). Many 
 
 You need the files of your own Paper Mario: The Thousand-Year Door for Nintendo Switch, version 1.0.0 or 1.0.1.
 
-- Dump the game from your own Switch and extract it into a folder: its RomFS, with the folders `map`, `character`, `sound` and `ui` in it.
-- Paper Cut Encore reads only such a folder. It asks for no console keys, and opens and decrypts no game packages (`.nsp`, `.xci`, `.nca`).
-  The one key in the source is the one this game uses for its own save files, so that saves can move between a Switch and Paper Cut Encore
-  ([more](SAVE_FILES.md#the-key-of-the-save-files)).
+Dump the game from your own Switch. Paper Cut Encore can read it in any of these forms, where it lies, without copying it:
+
+- **A folder** with the game's extracted files: its RomFS, with the folders `map`, `character`, `sound` and `ui` in it. With the update extracted into
+  it as well, that is version 1.0.1; without, it is 1.0.0. Both play.
+- **Two folders**, one with the game (1.0.0) and one with the files of its update. Add the game's folder in the launcher, then the update's
+  folder the same way. The update's files then count over the game's. If you add the update first, the launcher remembers it and asks for the
+  game. When both lie in one folder, adding that folder is enough. To play without the update again, take the game off the list and add only
+  its own folder.
+- **One RomFS image**: a single plain file, often called `romfs.bin`. Add it with **A file...** on the Play tab, or add the folder it lies in.
+  In place of either of the two folders above, an image works too.
+- **A `.nup` file** made from your own copy. It is an open format without encryption and needs no keys. Add it like an image. One file may hold
+  the game together with its update; two files, one for each, work like the two folders.
+
+Paper Cut Encore asks for no console keys, and opens and decrypts no game packages (`.nsp`, `.xci`, `.nca` and the like). If your dump is one of
+those, extract its RomFS first.
+
+The one key in the source is the one this game uses for its own save files, so that saves can move between a Switch and Paper Cut Encore
+([more](SAVE_FILES.md#the-key-of-the-save-files)).
 
 ## 2. Pick your download
 
@@ -38,12 +52,12 @@ The program isn't signed by Microsoft or Apple, so the system warns you the firs
 - **macOS:** "Paper Cut Encore.app can't be opened". Open **System Settings > Privacy & Security**, scroll down and click
   **Open Anyway**. (Before macOS 15: right-click the app > Open.)
 
-Then the launcher opens. Add your game's folder on the **Play** tab, pick it and press **Play**. The first time, the game's shaders are made
+Then the launcher opens. Add your game's folder (or its RomFS image or `.nup` file) on the **Play** tab, pick it and press **Play**. The first time, the game's shaders are made
 for your graphics card, on your own device. It takes a few minutes, and longer on a phone: leave the program open. It happens
 again only when a new version makes them differently.
 
 **Android** asks for access to all files when your game's folder is outside the app. It is needed to read the game from there, and
-can be taken back in the system's settings; then copy the folder into the app's own storage.
+can be taken back in the system's settings; then copy the folder into the app's own storage. For a RomFS image or a `.nup` file, add the folder it lies in.
 
 ## Steam Deck
 
@@ -68,7 +82,8 @@ What it takes: a computer once, an Apple ID, and the IPA.
    7 days. Before it runs out, Paper Cut Encore reminds you (Settings > General > Install expiry). Refreshing, or installing
    a newer IPA over it, keeps your saves; only deleting the app loses them.
 3. Copy your game's folder into the app's folder: the **Files** app > On My iPhone > **PC Encore**, or from a
-   computer through Finder's device window (Files tab).
+   computer through Finder's device window (Files tab). A RomFS image goes there too, with `romfs` in its
+   name or ending in `.bin`, and so does a `.nup` file; the launcher finds it by itself.
 4. For updates, add Paper Cut Encore's source in AltStore or SideStore (Sources, +):
    `https://github.com/LLCOOLT/paper-cut-encore/releases/latest/download/altstore-source.json`
 
@@ -81,7 +96,9 @@ release page (or let AltStore or SideStore do it). Saves, settings and mods stay
 
 ## If it won't start
 
-- "It needs a graphics card with Vulkan": update the driver of your graphics card. It has to have Vulkan 1.3. Many older phones and graphics cards never get it.
+- "Paper Cut Encore needs a graphics card with Vulkan 1.3": the message names the card it found, its Vulkan version and what is missing. It also says
+  whether a newer driver helps or the card is too old, as far as that is known. Get drivers from the maker of the card. On phones only a
+  system update brings a newer driver, and many older ones never get it.
 - After a crash, the next start offers the crash report. It is `last_crash.txt` in your save folder ([SAVE_FILES.md](SAVE_FILES.md) says
   where that is). On Linux, `start_linux.txt` in the data folder says how far the start got.
 - **Settings > General > Updates and help > Report a problem** gathers all of it for you.

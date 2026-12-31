@@ -1,0 +1,85 @@
+# Layout B's rollout (port/src/aurora/pause_settings_aurora.c, port/settings/features/remake_rules_merge.cpp): an English line, then its translation, then a blank line.
+
+Runs and dailies
+闖關與每日
+
+Extra scenes
+額外場景
+
+Extras
+額外內容
+
+Brothers and teams
+兄弟與隊伍
+
+Online rooms
+線上房間
+
+Walking
+行走
+
+Battery and speed
+電池與速度
+
+Action commands
+動作指令
+
+Mashing and speed
+連打與速度
+
+Background and crashes
+後台與崩潰
+
+Scenes and looks
+場景與外觀
+
+Japanese release
+日版
+
+Its rows on a page of their own: {A} opens it, {B} comes back.
+它的各行在單獨的一頁：{A} 開啟，{B} 返回。
+
+The remake's gameplay changes: On plays it as the remake does, Custom picks them by category. How it looks is Graphics' Remake look.
+重製版的玩法改動：開啟即按重製版來玩，自訂則按類別挑選。外觀請見圖形中的重製版外觀。
+
+The remake's moves and rules on the field: enemies must see you, pipes with A, steadier rides, ceilings that stop Spring Jumps.
+重製版在地圖上的動作與規則：敵人看見才會察覺，按 A 進水管，乘坐更平穩，天花板會擋住 Spring Jump。
+
+The remake's battle rules: guard stances, the FP cost shown first, hazards and sleep as it has them. Running away gets harder each time.
+重製版的戰鬥規則：防禦架勢、先顯示 FP 消耗，機關與睡眠也照重製版。每次逃跑後，下一次會更難。
+
+Enemies and bosses as the remake changed them, Doopliss and the Glitz Pit's among them.
+重製版改動過的敵人與首領，包括多普利斯與格鬥場的對手。
+
+The remake's new pipes, shortcuts, blocks, ambushes and merchants, its Great Tree and Palace of Shadow music, and jumps over railings and off stairs.
+重製版新增的水管、捷徑、磚塊、伏擊與商人，它的 Great Tree 與黑暗宮殿音樂，以及跳過欄杆、跳下樓梯。
+
+Items, badges, shops and coin rewards as the remake has them.
+道具、徽章、商店與金幣獎勵照重製版。
+
+The remake's small comforts: level-ups heal everyone, Left and Right page lists, and more.
+重製版的小便利：升級時全員恢復、左右翻列表等。
+
+Mail that doesn't stop you, marks over things to talk to or check, and the remake's place names.
+不會讓你停下的郵件，可交談或調查之物上方的標記，以及重製版地名。
+
+Saving and collectibles
+存檔與收集
+
+Partners and bosses
+夥伴與首領
+
+Field and enemies
+地圖與敵人
+
+Badges and more
+徽章及其他
+
+Camera and console
+鏡頭與主機
+
+On screen and help
+畫面與幫助
+
+Play together
+一起玩

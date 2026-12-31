@@ -1,0 +1,47 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Online play together (port/src/aurora/pause_online_aurora.c, port/src/common/statesync_modes_pc.inc, statesync_ghost_pc.c), in Deutsch: an English line, then its translation, then a blank line.
+
+See-through players
+半透明玩家
+
+The other players are drawn see-through, so they never hide you or the way ahead.
+其他玩家顯示為半透明，不會擋住你或前方的路。
+
+Pit of 100 Trials together
+一起挑戰100層地下城
+
+Everyone goes down the Pit of 100 Trials from its first floor: when one of you takes a floor's pipe, the others follow. It begins once the menu is closed.
+所有人從第一層開始一起深入100層地下城：其中一人進入該層的水管時，其他人會跟上。關閉選單後開始。
+
+Paper Tower together
+一起挑戰紙片之塔
+
+Everyone climbs the same Paper Tower (the host's seed or day): when one of you reaches the next floor, the others follow. It begins once the menu is closed.
+所有人攀登同一座紙片之塔（主機的種子或當日塔）：其中一人到達下一層時，其他人會跟上。關閉選單後開始。
+
+It begins once the menu is closed.
+關閉選單後開始。
+
+The host starts it: everyone's game goes there together.
+由主機開始：所有人的遊戲會一起前往。
+
+The host started the Pit of 100 Trials for everyone.
+主機為所有人開始了100層地下城。
+
+The host started the Paper Tower for everyone.
+主機為所有人開始了紙片之塔。
+
+Each in their own game
+各玩各的
+
+Everyone plays their own adventure instead of yours together, the progress shared both ways. Off: your adventure together again.
+每個人玩自己的冒險，而不是一起玩你的，進度雙向共享。關：再次一起玩你的冒險。
+
+Not while a party game is on: once it's over.
+派對遊戲進行中不可以：結束之後再說。
+
+Each in their own game: everyone plays their own adventure now.
+各玩各的：現在每個人都在玩自己的冒險。
+
+Together again: the room plays your adventure.
+再次一起：房間玩你的冒險。

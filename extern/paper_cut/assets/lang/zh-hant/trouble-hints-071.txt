@@ -1,0 +1,193 @@
+# Hints for the Troubles held (troubles_more_pc.c, qol.cpp). An English line, then its translation, then a blank line.
+
+The Journal sells a hint for 10 coins: where a Star Piece or Shine Sprite is still hidden, in this area first. Another 10 coins buy the next step of a Trouble you hold.
+日誌以 10 金幣出售提示：哪裡還藏著 Star Piece 或 Shine Sprite，先從本區域開始。再花 10 金幣可知道已接委託的下一步。
+
+What to do next for this Trouble. Once you're further, there may be another.
+這個委託接下來該做什麼。推進之後可能會有新的提示。
+
+The hint you bought for this Trouble. It's in your Notes too.
+為這個委託買的提示。在筆記裡也能看到。
+
+Hint: %s
+提示：%s
+
+There's nothing new to tell about this Trouble.
+這個委託沒有新的提示。
+
+First talk to %s (%s).
+先和%s談談（%s）。
+
+That's done. Go back to %s (%s).
+完成了。回去找%s（%s）。
+
+The House Key lies up high, near the badge shop. The way up is through the inn.
+House Key 在徽章店附近的高處。從旅館可以上去。
+
+Goomfrey stands near Professor Frankly's house. Give him the package.
+Goomfrey 站在 Frankly 教授家附近。把包裹交給他。
+
+See what the shop on Rogueport's plaza asks for a Fire Flower, a Sleepy Sheep and a Tasty Tonic, then tell Arfur.
+去 Rogueport 廣場的商店看看 Fire Flower、Sleepy Sheep 和 Tasty Tonic 的價格，再告訴 Arfur。
+
+He's hiding in the alleys on Rogueport's east side.
+他躲在 Rogueport 東側的小巷裡。
+
+He ran off to the harbor.
+他逃到港口去了。
+
+He's behind the houses on the plaza now.
+他現在在廣場的房子後面。
+
+He stands on Rogueport's plaza. Keep hitting him with your hammer without a rest, or he forgets again.
+他站在 Rogueport 的廣場上。用鎚子不停地敲他，一停他又會忘。
+
+Bring him anything that can be eaten.
+給他帶點能吃的東西，什麼都行。
+
+Koopook hides in Hooktail Castle, high up by a green block that moves.
+Koopook 躲在 Hooktail Castle 的高處，在會動的綠色方塊旁邊。
+
+Visit Mayor Kroop in Petalburg and hear him out. That's all he wants.
+去 Petalburg 拜訪 Kroop 村長，聽他把話說完就行。
+
+The shop in Petalburg sells Courage Shells. He wants five in all.
+Petalburg 的商店賣 Courage Shell。他一共要五個。
+
+She lives in the Great Tree. The shop on Rogueport's west side sells Life Shrooms.
+她住在 Great Tree。Rogueport 西側的商店賣 Life Shroom。
+
+Lahla works at the Pianta Parlor on Rogueport's west side. Go and talk to her.
+Lahla 在 Rogueport 西側的 Pianta Parlor 工作。去和她談談。
+
+He's in the Pit of 100 Trials. Its pipe is near the Thousand-Year Door, under Rogueport.
+他在 Pit of 100 Trials 裡。入口的水管在 Rogueport 地下的 Thousand-Year Door 附近。
+
+Take him along to a way out of the Pit.
+帶他到 Pit 的出口。
+
+Pick up all the trunks in the Glitz Pit's storeroom, then tell Jolene.
+把 Glitz Pit 倉庫裡的 Battle Trunks 全部撿起來，再告訴 Jolene。
+
+Goomfrey stands near Professor Frankly's house. The trunks are for him.
+Goomfrey 站在 Frankly 教授家附近。Battle Trunks 是給他的。
+
+Toce T. lives in Petalburg's east half, in the house farthest to the right.
+Toce T. 住在 Petalburg 東半邊最右邊的房子裡。
+
+In the first room of the sewers, slip sideways through the bars on the right. The pipe behind them leads to the back, to Merlee's house.
+在下水道的第一個房間，側身穿過右邊的鐵欄。後面的水管通往深處，Merlee 的家就在那裡。
+
+The Pianta Parlor has Cake Mix among its prizes. Merlee needs one.
+Pianta Parlor 的獎品裡有 Cake Mix。Merlee 需要一個。
+
+Hot Dogs are sold at Hoggle's stand in Glitzville. Bring two.
+Hot Dog 在 Glitzville 的 Hoggle 攤位有賣。帶兩個去。
+
+He wants one more Hot Dog, from Hoggle's stand in Glitzville.
+他還想要一個 Hot Dog，在 Glitzville 的 Hoggle 攤位。
+
+Zess T. bakes a Mousse Cake from Cake Mix, a prize at the Pianta Parlor.
+Zess T. 用 Cake Mix 做 Mousse Cake。Cake Mix 是 Pianta Parlor 的獎品。
+
+She waits on the roof of Zess T.'s house, beside the badge shop.
+她在徽章店旁邊、Zess T. 家的屋頂上等著。
+
+It's in Hooktail's own room, behind something you can't see. Make some wind.
+在 Hooktail 自己的房間裡，藏在看不見的東西後面。弄點風出來。
+
+Show her the badge, on the roof of Zess T.'s house.
+在 Zess T. 家的屋頂上把徽章給她看。
+
+It goes to the Puni Elder in the Great Tree.
+要交給 Great Tree 的 Puni Elder。
+
+It goes to Petalburg's mayor, in the pink house.
+要交給 Petalburg 的村長，在粉色的房子裡。
+
+It goes back to Twilight Town's mayor.
+要還給 Twilight Town 的村長。
+
+There's a low gap in a wall on the ground floor of Creepy Steeple. Follow the wall.
+Creepy Steeple 一樓的牆上有個低矮的缺口。沿著牆走。
+
+The ring lies on the ground at the far right of Rogueport's east side.
+戒指掉在 Rogueport 東側最右邊的地上。
+
+The ring is up on the big crates in the middle of Rogueport's east side.
+戒指在 Rogueport 東側中間的大箱子上面。
+
+Podley runs the bar on Rogueport's plaza. Ask him about Eve.
+Podley 在 Rogueport 廣場開酒吧。向他打聽 Eve。
+
+A Goomba waits in the storeroom of Pirate's Grotto: the upper door on the left, in the room with the sluice gate.
+一隻 Goomba 在 Pirate's Grotto 的倉庫裡等著：有水閘的房間，左上方的門。
+
+You know a chatty Goomba girl already. Walk up with Goombella.
+你已經認識一位健談的 Goomba 女孩了。帶著 Goombella 過去。
+
+Ask Jolene for the magazine, in her office at the Glitz Pit.
+去 Glitz Pit 的辦公室向 Jolene 要那本雜誌。
+
+Bring the magazine to Toodles in Poshley Heights.
+把雜誌帶給 Poshley Heights 的 Toodles。
+
+Four digits: count the chairs in Koops's house, Flurrie's house, Don Pianta's office and Toodles's house, in that order. The ones in Toodles's garden count too.
+四位數字：依次數 Koops 家、Flurrie 家、Don Pianta 辦公室和 Toodles 家的椅子。Toodles 花園裡的椅子也算。
+
+Ask the Bob-ombs in Fahr Outpost where General White went.
+問問 Fahr Outpost 的 Bob-omb，General White 去哪兒了。
+
+Ask at Podley's place on the plaza in Rogueport.
+去 Rogueport 廣場的 Podley 酒吧打聽。
+
+Ask at the juice bar in Glitzville.
+去 Glitzville 的果汁吧打聽。
+
+Ask Goldbob in Poshley Heights.
+去 Poshley Heights 問 Goldbob。
+
+General White sleeps in Fahr Outpost. Keep trying to wake him.
+General White 在 Fahr Outpost 睡覺。一直試著叫醒他。
+
+General White is awake now, in Fahr Outpost. Give him the package.
+General White 醒了，在 Fahr Outpost。把包裹交給他。
+
+He needs a Honey Candy. Zess T. makes it from Cake Mix, a prize at the Pianta Parlor, and Honey Syrup from the plaza's shop.
+他需要 Honey Candy。Zess T. 用 Pianta Parlor 的獎品 Cake Mix 和廣場商店的 Honey Syrup 來做。
+
+The L Emblem is far back and high up in Poshley Sanctum. Wear it when you see her.
+L Emblem 在 Poshley Sanctum 深處的高處。戴著它去見她。
+
+Beat the three enemies in the part of the woods where he waits.
+打倒他等候的那片樹林裡的三個敵人。
+
+Zess T. bakes a Shroom Cake from Cake Mix and a mushroom.
+Zess T. 用 Cake Mix 和蘑菇做 Shroom Cake。
+
+Keel Mangos grow on a tree by the pond on Keelhaul Key.
+Keel Mango 長在 Keelhaul Key 池塘邊的樹上。
+
+The shop on Keelhaul Key sells Fright Masks.
+Keelhaul Key 的商店賣 Fright Mask。
+
+Give the present to Bub's mother in Poshley Heights.
+把禮物交給 Poshley Heights 的 Bub 的媽媽。
+
+The whole wall has to come down. It's in the Pit of 100 Trials, by the Thousand-Year Door.
+必須把整面牆拆掉。它在 Thousand-Year Door 旁的 Pit of 100 Trials 裡。
+
+Golden Leaf: the golden tree at Creepy Steeple, through the hole in the fence.
+Golden Leaf：Creepy Steeple 的金色樹，從柵欄的洞鑽過去。
+
+Mystic Egg: ask Petuni in the Great Tree.
+Mystic Egg：找 Great Tree 的 Petuni 要。
+
+Keel Mango: the tree by the pond on Keelhaul Key.
+Keel Mango：Keelhaul Key 池塘邊的樹。
+
+She needs her cookbook for two ingredients: that's her own Trouble.
+要用兩種材料，她需要 Cookbook：那是她自己的委託。
+
+Or give this Trouble up, take it again and choose another gift with Bub.
+或者放棄這個委託再重新接，和 Bub 選另一件禮物。

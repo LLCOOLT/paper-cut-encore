@@ -1,0 +1,7 @@
+# Remake look (port/settings/features/remake_look.cpp: one switch for the whole remake look), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+The remake's models, rooms, 2D art, effects and lighting, all together, from your own linked remake; On, lighter is quicker on slower devices.
+重製版的模型、房間、2D 美術、特效和光照全部一起使用，來自你自己關聯的重製版；「開，較輕」在較慢的裝置上更快。
+
+On, lighter
+開，較輕

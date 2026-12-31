@@ -1,0 +1,77 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The built-in randomizer in the Start menu (Deutsch)
+
+Badges move among the places the game hands them out.
+徽章在遊戲發放徽章的地點之間打亂。
+
+Items nothing needs move among their places.
+劇情不需要的道具在其地點之間打亂。
+
+Star Pieces move among their places.
+Star Pieces 在其地點之間打亂。
+
+Shine Sprites move among their places.
+Shine Sprites 在其地點之間打亂。
+
+Paper Cut's open world
+Paper Cut 的開放世界
+
+Chapters 1 to 8 in any order: key items and partners move too, placed so the goal's Crystal Stars can be reached. Each new file started while it is on takes the seed.
+第1章至8任意順序：重要道具和同伴也會打亂，放置方式保證能拿到目標所需的 Crystal Stars。開啟時新建的每個存檔都使用該種子。
+
+Key items (needs the TTYD AP mod)
+重要道具（需要 TTYD AP 模組）
+
+Key items, partners, hammer and boots move too, by the TTYD apworld's logic: the TTYD AP mod must be installed as a code mod, or the game can't be finished.
+重要道具、同伴、鎚子和靴子也會按 TTYD apworld 的邏輯打亂：必須將 TTYD AP 模組安裝為程式碼模組，否則遊戲無法通關。
+
+Spoiler log
+劇透日誌
+
+At the start: where every item went, in the randomizer folder in the user folder.
+啟動時：每件道具的去向，儲存在使用者資料夾的 randomizer 資料夾中。
+
+The randomizer: the US version only
+隨機器：僅限美版
+
+It only knows the US version's items, so it is off here.
+它只認識美版的道具，因此在此關閉。
+
+An Archipelago seed is chosen; {A} uses the built-in one.
+已選擇 Archipelago 種子；{A}使用內建種子。
+
+This run
+本次遊玩
+
+What this run's game was given.
+本次遊玩的遊戲獲得的內容。
+
+Not randomized
+未隨機化
+
+Randomize from the next start
+從下次啟動開始隨機化
+
+Every file played while it is on gets this seed's items: start a new file for it, and turn it off again for your other files.
+開啟時遊玩的每個存檔都會獲得此種子的道具：為它新建一個存檔，玩其他存檔時再關閉。
+
+{A}: type a seed (any text). Empty: a random one at start.
+{A}：輸入種子（任意文字）。留空：啟動時隨機生成。
+
+(random)
+（隨機）
+
+{A}: a new random seed.
+{A}：生成新的隨機種子。
+
+{A}: the seed made now, without playing it: what it would do.
+{A}：現在生成種子但不遊玩：檢視它的效果。
+
+The built-in randomizer's seed is used from the next start.
+下次啟動開始使用內建隨機器的種子。
+
+A new seed: from the next start.
+新種子：下次啟動開始生效。
+
+An Archipelago seed is chosen on the Archipelago page; it is used instead of this one.
+已在 Archipelago 頁面選擇 Archipelago 種子；將使用它代替此種子。

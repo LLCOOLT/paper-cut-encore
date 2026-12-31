@@ -1,0 +1,46 @@
+# The game's tabs' own keys (src/window/win_mario.c, win_party.c, win_item.c, port/src/aurora/badge_loadouts_aurora.c): an English line, then its translation, then a blank line.
+
+Wardrobe...
+衣櫥...
+
+Looks...
+造型...
+
+Partner sets...
+同伴組...
+
+Partner sets
+同伴組
+
+Item wheel...
+道具輪盤...
+
+Who you play as. {A} opens the list; Brothers mode is on it too.
+你扮演的角色。{A} 開啟列表；兄弟模式也在其中。
+
+Colours and looks for the hero, the partners and the status bar.
+主角、同伴和狀態列的顏色與造型。
+
+The partners of your other games: Paper Mario 64 partners and Pixls. {A} opens their switches.
+來自你其他遊戲的同伴：Paper Mario64同伴和 Pixl。{A} 開啟它們的開關。
+
+Colours and looks for this partner, in the Wardrobe.
+在衣櫥中選擇這位同伴的顏色與造型。
+
+The item wheel: items picked in play without this menu. {A} opens its switch and its options.
+道具輪盤：遊玩中無需開啟此選單即可選擇道具。{A} 開啟它的開關和選項。
+
+{A} plays as this hero from now on.
+{A} 從現在起扮演這位角色。
+
+Luigi joins as a second hero, for player 2 or following along. {A} changes it. Play as waits while it is on.
+路易吉作為第二位主角加入，由玩家 2 操作或跟隨同行。{A} 切換。開啟期間「扮演」不生效。
+
+Goombario, Kooper and the others, each in a partner's place: {Y} on this page puts one on. {A} turns them on or off.
+栗寶、酷霸等同伴，各自站在一位同伴的位置：在本頁按 {Y} 換上一位。{A} 開啟或關閉。
+
+Super Paper Mario's Pixls, each in a partner's place: {Y} on this page puts one on. {A} turns them on or off.
+《超級紙片瑪利歐》的 Pixl，各自站在一位同伴的位置：在本頁按 {Y} 換上一位。{A} 開啟或關閉。
+
+Needs your own Paper Mario 64: link it under Your games.
+需要你自己的 Paper Mario 64：請在「你的遊戲」中關聯。

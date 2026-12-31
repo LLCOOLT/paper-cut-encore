@@ -1,0 +1,28 @@
+# legend-difficulty: the Legend difficulty (port/include/port/legend_mode.h); see tools/port/gen_lang.py
+
+Legend
+傳奇
+
+Enemies have triple HP, hit three times as hard and use their Master Quest moves; only a Superguard fully blocks, 3 items a battle, no running from bosses, no retry. A file played on it from the start earns its mark.
+敵人HP三倍、攻擊力三倍，並使用大師任務中的招式；只有 Superguard 能完全擋住，每場戰鬥最多 3 個道具，無法從頭目戰逃跑，無法重試。從一開始就這樣遊玩的存檔會獲得標記。
+
+Legend (enemy HP 300 %, attacks 300 %)
+傳奇（敵人 HP 300%，攻擊 300%）
+
+How much HP enemies have and how hard they hit. Custom uses the two sliders below. Legend adds Master Quest moves, weaker Guards, 3 items a battle, no running from bosses and no retry. HP changes from the next battle.
+敵人的 HP 和攻擊力。自訂使用下方兩個滑條。傳奇另加大師任務招式、較弱的防禦、每場戰鬥 3 個道具、無法從頭目戰逃跑、無法重試。HP 變化從下一場戰鬥起生效。
+
+Living Legend
+活著的傳奇
+
+Finish the story on the Legend difficulty, from a new file to the end.
+以傳奇難度從新存檔一直玩到結局，通關故事。
+
+Legend: 3 items a battle,\nand they're used up.
+傳奇：每場戰鬥 3 個道具，\n已經用完了。
+
+Legend is off: this file's Legend mark is gone.
+傳奇已關閉：此存檔的傳奇標記已消失。
+
+Legend cleared
+傳奇通關

@@ -1,0 +1,17 @@
+# Paper Cut: Online: passing the room on, and why it didn't work: an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+Couldn't rejoin the room as a guest (%s).
+無法以訪客身份重新加入房間（%s）。
+
+Couldn't host the room again (%s).
+無法再次主持房間（%s）。
+
+Couldn't host the room (%s).
+無法主持房間（%s）。
+
+Couldn't rejoin the room (%s).
+無法重新加入房間（%s）。
+
+The room didn't move: couldn't rejoin.
+房間沒有遷移：無法重新加入。

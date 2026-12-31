@@ -138,8 +138,7 @@ static int sLook = -1;        /* the saved look chosen (port/wardrobe_looks.h), 
 static int sConfirm = -1;     /* a row whose A asked "again?" (Save over it, Delete): its second A does it */
 
 static const char* const kHairNote =
-    "Ponytail: her hair tied up as after her shower in the X-Naut Fortress, wherever she appears. Not on the "
-    "remake look's models.";
+    "Ponytail: her hair tied up as after her shower in the X-Naut Fortress, wherever she appears.";
 
 /* Yoshi's seven, by the colour number the game gives him (pouchGetPartyColor) */
 static const char* const kYoshiColours[7] = {"Green", "Red", "Blue", "Orange", "Pink", "Black", "White"};

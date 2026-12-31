@@ -1,0 +1,37 @@
+# Pixls v2: Tiptron, her own partner (port/src/common/pixl_tiptron_pc.c and her data header in pixl_tippi_pc.c): the Party tab help, the partner button's line, her four moves and their help
+
+Tiptron, Francis's robot Tippi. She scans everything around Mario at once.
+引路皮克斯的機器人複製品。一次掃描瑪利歐周圍的一切。
+
+Tiptron scans: a pulse that marks hidden blocks and reads out who Mario faces.
+掃描：脈衝標記隱藏磚塊，並讀出瑪利歐面前的對象。
+
+Scan
+掃描
+
+Scan an enemy for its data. A clean lock jams its attack.
+掃描敵人的資料。鎖定得準還能削弱其攻擊力。
+
+Static Flutter
+靜電振翅
+
+A charged wing hits one enemy and may stop it.
+帶電的翅膀攻擊一名敵人，可能使其停止行動。
+
+Data Sweep
+資料掃蕩
+
+Scan every enemy and jam their attacks.
+掃描所有敵人並削弱其攻擊力。
+
+Recharge
+充電
+
+Tiptron refills Mario's FP.
+為瑪利歐恢復FP。
+
+SCAN COMPLETE: %s. HP %d. ATK %s. DEF %d.
+掃描完成：%s。HP %d。攻擊 %s。防禦 %d。
+
+SCAN COMPLETE.
+掃描完成。

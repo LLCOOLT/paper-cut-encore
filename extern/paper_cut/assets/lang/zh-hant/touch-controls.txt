@@ -1,0 +1,80 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The on-screen touch controls (port/touch/touch_overlay.cpp) and photo mode by touch, in Deutsch: an English line, then its translation, then a blank line.
+
+Photo mode   {STICK} or a drag: turn   {CSTICK}: in and out   {A}: picture   {Y}: hide the HUD   {B}: back
+拍照模式   {STICK} 或拖動：旋轉   {CSTICK}：拉近拉遠   {A}：拍照   {Y}：隱藏 HUD   {B}：返回
+
+On-screen D-pad
+螢幕十字鍵
+
+The cross above the stick, for menus and the shortcuts on the D-pad. While a menu is up, it shows only then.
+搖桿上方的十字鍵，用於選單和十字鍵上的快捷操作。「選單開啟時」：僅在那時顯示。
+
+While a menu is up
+選單開啟時
+
+GameCube colours
+GameCube 配色
+
+The on-screen controls in the GameCube controller's colours: a green A, a red B, a purple Z, a yellow C-stick. Off: all white.
+螢幕按鍵使用 GameCube 控制器的配色：綠色 A、紅色 B、紫色 Z、黃色 C 搖桿。關：全部為白色。
+
+Photo mode button
+拍照模式按鈕
+
+A camera at the top of the screen in the field: photo mode on and off.
+在場景中螢幕頂部顯示一個相機：開關拍照模式。
+
+On-screen controls' size
+螢幕按鍵大小
+
+Sized for the screen you play on: at 100% the A button is about 10 mm across on a phone and 12 mm on a tablet. Larger goes only as far as the screen has room.
+根據你的螢幕調整大小：100% 時，A 鍵在手機上直徑約 10 毫米，在平板上約 12 毫米。放大不會超出螢幕空間。
+
+Tap here, or hold the menu button, to move and resize the on-screen controls
+輕點這裡，或長按選單按鈕，移動螢幕按鍵並調整大小
+
+Move the on-screen controls
+移動螢幕按鍵
+
+Over the paused game: drag them where you like (each cluster moves together), tap one for its size, opacity or to hide it, or pick a preset; then Done. Held upright and sideways each keep their own. Holding the on-screen menu button opens this too.
+在暫停的遊戲畫面上：把按鍵拖到你喜歡的位置（每組一起移動），輕點一個可調整大小、不透明度或隱藏，或選擇預設集；然後點「完成」。豎握和橫握各自儲存佈局。長按螢幕上的選單按鈕也能開啟此功能。
+
+Closes the menu: over the paused game, drag the on-screen controls where you like and size them.
+關閉選單：在暫停的遊戲畫面上，把螢幕按鍵拖到你喜歡的位置並調整大小。
+
+Opacity
+不透明度
+
+Move alone
+單獨移動
+
+Handheld
+掌機
+
+Phone upright
+手機豎握
+
+Left-handed
+左手
+
+A, X and Y
+A、X 和 Y
+
+Partner swap
+切換同伴
+
+Edit layout
+編輯佈局
+
+Layout button
+佈局按鈕
+
+A button beside START that moves and resizes the on-screen controls, over the paused game; tap it again (it says Done meanwhile) to keep the new layout.
+START 旁邊的一個按鈕，可在暫停的遊戲畫面上移動螢幕按鍵並調整大小；再次輕點（此時顯示「完成」）即儲存新佈局。
+
+Drag to move, pinch to resize
+拖動以移動，雙指縮放以調整大小
+
+Show
+顯示

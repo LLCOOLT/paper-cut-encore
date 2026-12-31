@@ -1750,6 +1750,10 @@ void portUiKitOverHud(void) {
     sOverHudSet = 1;
 }
 
+/* (a window that wants the notices over it: the windows are drawn before the kit here, so they always are) */
+void portUiTopNoticesOver(void) {
+}
+
 void portUiKitDraw(void) {
     sCoverBuildCount = 0;
     drawList(&sGone, 1);

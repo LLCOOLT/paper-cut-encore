@@ -1,0 +1,152 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Your own Troubles, 0.6.0: writing at the board, ratings, the Start menu's rows (player_trouble_pc.c, trouble_editor.cpp)
+
+Player Troubles are posted here too: requests made by players. None are up yet. Would you like to write one?
+這裡也會發布玩家委託：由玩家製作的委託。現在還沒有。要寫一個嗎？
+
+More Player Troubles
+更多玩家委託
+
+Write a request
+撰寫委託
+
+%s (liked)
+%s（已點贊）
+
+Write a request for the board. Who is asking?
+為佈告板撰寫一個委託。委託人是誰？
+
+What's the job?
+委託內容是什麼？
+
+Which enemy?
+哪個敵人？
+
+Where should Mario go?
+瑪利歐要去哪裡？
+
+Which item was lost?
+丟失了什麼道具？
+
+Which item should Mario bring?
+瑪利歐要帶來什麼道具？
+
+How many times?
+幾次？
+
+Where was it lost?
+在哪裡丟失的？
+
+What's the reward?
+報酬是什麼？
+
+How many coins?
+多少金幣？
+
+Which item?
+哪個道具？
+
+Which badge?
+哪枚徽章？
+
+How does the request begin?
+委託以什麼開頭？
+
+And why?
+為什麼呢？
+
+And when the job is done?
+委託完成時呢？
+
+Post this request on the board?
+要把這個委託發布到佈告板上嗎？
+
+Post it
+發布
+
+You put the pen down. Nothing was posted.
+你放下了筆。什麼也沒有發布。
+
+Something about the request didn't work out. Nothing was posted.
+委託出了點問題。什麼也沒有發布。
+
+That request is on the board already.
+這個委託已經在佈告板上了。
+
+The board is full. Take a request down first: Start menu, Settings, Modes, Your Troubles.
+佈告板已滿。請先撤下一個委託：開始選單，設定，模式，你的委託。
+
+Your request is on the board! Share its code from the Start menu: Settings, Modes, Your Troubles.
+你的委託已經發布到佈告板上了！可從開始選單分享它的代碼：設定，模式，你的委託。
+
+The board couldn't be written. Nothing was posted.
+無法寫入佈告板。什麼也沒有發布。
+
+Done.
+完成。
+
+Was my request a fun one?
+我的委託好玩嗎？
+
+Loved it!
+非常喜歡！
+
+It was fine.
+還不錯。
+
+Not really.
+不太好玩。
+
+Rather not say.
+不想說。
+
+I'll tell the Trouble Center!
+我會告訴 Trouble Center 的！
+
+Fair enough!
+好吧！
+
+Write one at the Trouble Center's board in Rogueport (Write a request), or add a friend's from its code.
+在惡棍鎮 Trouble Center 的佈告板上撰寫（撰寫委託），或透過代碼新增朋友的委託。
+
+Trouble
+委託
+
+Left and right choose one of your Troubles.
+左右選擇你的一個委託。
+
+Copy its code
+複製代碼
+
+To share: a friend adds it from the code, here or on the settings page.
+分享方法：朋友可以在這裡或設定頁面透過代碼新增。
+
+Show its code
+顯示代碼
+
+The code to read out or copy by hand.
+用於讀出來或手抄的代碼。
+
+Add from a code
+透過代碼新增
+
+Type or paste a PCTROUBLE1: code: its request goes on your board.
+輸入或貼上 PCTROUBLE1: 代碼：其委託會出現在你的佈告板上。
+
+Take it down
+撤下
+
+It leaves your board (its code still works for anyone who has it).
+它會從你的佈告板上移除（持有代碼的人仍然可以使用）。
+
+That request is on your board already.
+這個委託已經在你的佈告板上了。
+
+The code is copied.
+代碼已複製。
+
+Trouble code
+委託代碼
+
+Taken down from your board.
+已從你的佈告板撤下。

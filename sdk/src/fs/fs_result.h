@@ -17,6 +17,7 @@ enum Error {
     Error_NotEnoughSpace = 30,
     Error_MountNameAlreadyExists = 60,
     Error_OutOfRange = 3005,
+    Error_DataCorrupted = 4000,
     Error_Unexpected = 5000,
     Error_InvalidArgument = 6001,
     Error_InvalidPath = 6002,

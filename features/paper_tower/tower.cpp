@@ -374,7 +374,7 @@ void WinBattle() {
     climb.coins += 10 * floor.act;
     portTowerReadSeeds();
     for (unsigned bit : {1u << (floor.act - 1), isCueMet ? 1u << (floor.act + 7) : 0u}) {
-        if (bit != 0 && (gPortTowerGiven & bit) == 0) {
+        if (bit != 0 && portTowerSeedsKnown() && (gPortTowerGiven & bit) == 0) {
             gPortTowerGiven |= bit;
             climb.given |= bit;
             climb.stars++;
@@ -547,7 +547,7 @@ void KeepRecords() {
     portTowerReadSeeds();
     PortTowerSeedBest* best = portTowerSeedBest(climb.seed, 1);
     if (climb.isCleared) {
-        if ((gPortTowerGiven & (1u << 16)) == 0) {
+        if (portTowerSeedsKnown() && (gPortTowerGiven & (1u << 16)) == 0) {
             gPortTowerGiven |= 1u << 16;  // the first whole climb, once
             s_Climb.given |= 1u << 16;
             s_Climb.shines++;

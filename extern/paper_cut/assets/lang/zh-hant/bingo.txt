@@ -1,0 +1,134 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Bingo (port/settings/features/bingo.cpp, port/src/aurora/bingo_aurora.c)
+
+Bingo
+賓果
+
+A 5x5 card of goals from a seed: items, partners, Crystal Stars, levels, logs and more, each marked by itself as this file reaches it. Five in a row, a column or a diagonal is a bingo. Share the seed and race a friend, or play lockout in a room: a square is the first claimer's.
+由種子生成的5x5目標卡片：道具、同伴、Crystal Star、等級、記錄等等，本存檔達成時會自動標記。橫、豎或斜連成五個即為賓果。分享種子與朋友競速，或在房間裡玩搶佔模式：格子歸最先達成者所有。
+
+New card
+新卡片
+
+No card
+無卡片
+
+No card in play. An empty seed makes a random one.
+當前沒有卡片。種子留空則隨機生成。
+
+Card %s: %d squares, %d lines, %s
+卡片 %s：%d 格，%d 條線，%s
+
+(first bingo at %s)
+（首次賓果於 %s）
+
+The tracker over the picture
+在畫面上顯示追蹤器
+
+Lockout room
+搶佔房間
+
+Everyone types the same code (any 4 to 8 letters or digits). The first one in brings the card; the others get it when they join.
+所有人輸入同一個代碼（4到8個字母或數字）。第一個進入的人帶來卡片；其他人加入時獲得卡片。
+
+Room %s
+房間 %s
+
+%s: %d squares%s
+%s：%d 格%s
+
+ (you)
+ （你）
+
+In online co-op the host's game claims the squares for you both.
+在連線合作中，由房主的遊戲為你們兩人達成格子。
+
+The room's card is in play.
+房間的卡片正在使用中。
+
+A room's code is 4 to 8 letters or digits.
+房間代碼為4到8個字母或數字。
+
+This build has no relay.
+此版本沒有中繼伺服器。
+
+The room's answer wasn't understood.
+無法理解房間的回應。
+
+Bingo %d
+賓果 %d
+
+No card in play: make one on the Modes page.
+當前沒有卡片：請在「模式」頁面生成一張。
+
+Bingo card
+賓果卡片
+
+Show the bingo card
+顯示賓果卡片
+
+Each square: * done, x taken by another player, - not yet.
+每個格子：* 已完成，x 被其他玩家佔領，- 尚未完成。
+
+Get %s
+獲得%s
+
+%s joins the party
+%s 加入隊伍
+
+%d coins at once
+一次持有 %d 金幣
+
+Level %d
+等級 %d
+
+%d Star Pieces at once
+一次持有 %d 個 Star Pieces
+
+%d Shine Sprites at once
+一次持有 %d 個 Shine Sprites
+
+%d badges found
+找到 %d 個徽章
+
+%d Tattle Log entries
+%d 條 Tattle
+
+%d recipes cooked
+做出 %d 道料理
+
+%d troubles solved
+解決 %d 個煩惱委託
+
+%d max HP
+最大HP %d
+
+%d max BP
+最大BP %d
+
+Pit of 100 Trials: floor %d
+100層地下城：第 %d 層
+
+A partner at Ultra Rank
+一名同伴達到究極階級
+
+A partner at Super Rank
+一名同伴達到超級階級
+
+The Ultra Boots
+Ultra Boots
+
+The Super Boots
+Super Boots
+
+The Ultra Hammer
+Ultra Hammer
+
+The Super Hammer
+Super Hammer
+
+%d Crystal Stars
+%d 個 Crystal Star
+
+%d badges worn at once
+同時裝備 %d 個徽章

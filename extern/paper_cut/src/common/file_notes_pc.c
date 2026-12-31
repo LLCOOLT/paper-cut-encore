@@ -7,6 +7,8 @@
 #include "port/gameplus.h"
 #include "port/practice.h"
 #include "port/qol.h"
+#include "port/record_file.h"
+#include "port/replay.h"
 #include "port/troubles_more.h"
 
 #include <stdio.h>
@@ -15,22 +17,27 @@
 
 PortFileNotes gPortFileNotes = {-1};
 #define sFile gPortFileNotes
+#define fileWrite portFileNotesWrite
+#define fileLoad portFileNotesLoad
 
 static void filePath(char* out, size_t size, int slot) {
     const char* v = portFileNotesRelease();
     snprintf(out, size, "%s/gameplus_%s_file%d.txt", portPracticeUserDir(), v, slot + 1);
 }
 
+static int sNewIn = -1; /* the slot a new game was begun in, while what it has there hasn't been looked at */
+
 void portFileNotesWrite(void) {
     char path[512];
     FILE* f;
     int i, j, heard;
-    if (sFile.slot < 0) {
-        return;
+    if (sFile.slot < 0 || portReplayApart()) {
+        return; /* (a replay watched, a ghost raced: that game's file isn't the player's in the slot) */
     }
     filePath(path, sizeof(path), sFile.slot);
     f = portFileWriteOpen(path, "w");
     if (f == NULL) {
+        portRecordOwed(fileWrite);
         return;
     }
     fprintf(f, "heard=");
@@ -89,20 +96,27 @@ void portFileNotesWrite(void) {
         }
         fprintf(f, "\n");
     }
-    portFileWriteClose(f, path);
+    if (!portFileWriteClose(f, path)) {
+        portRecordOwed(fileWrite);
+    }
 }
 
-#define fileWrite portFileNotesWrite
-#define fileLoad portFileNotesLoad
+static void fileEmpty(void);
 
 /* reads what slot's file keeps (nothing when there is no file yet) */
 static void fileRead(int slot) {
     char path[512], line[PORT_TATTLE_MAX * 9 + 64];
+    int read;
     FILE* f;
     memset(&sFile, 0, sizeof(sFile));
     sFile.slot = slot;
     filePath(path, sizeof(path), slot);
-    f = portFopen(path, "r");
+    f = portKeptOpen(path, "r", &read);
+    if (!read) {
+        sFile.slot = -1; /* (there, but it can't be read now: asked for again, never written over) */
+    } else if (f == NULL) {
+        sNewIn = -1;
+    }
     if (f == NULL) {
         return;
     }
@@ -198,6 +212,9 @@ static void fileRead(int slot) {
         }
     }
     fclose(f);
+    if (sNewIn == slot) {
+        fileEmpty();
+    }
 }
 
 /* the file in the slot being played, read once per slot; FALSE when no game runs */
@@ -208,6 +225,9 @@ int portFileNotesLoad(void) {
     }
     if (sFile.slot != slot) {
         fileRead(slot);
+        if (sFile.slot < 0) {
+            return 0;
+        }
     }
     if (!sFile.hadKnown) {
         portFileNotesHad(); /* (a file from before 0.7.1, or a new one, played for the first time) */
@@ -215,22 +235,23 @@ int portFileNotesLoad(void) {
     return 1;
 }
 
+/* Emptied at the first look that can read it, once the new game is loaded: until then the slot may have the last file's
+ * own yet, on its way into Save files with that file (a record of it held by another program) */
 void portFileNotesNewGame(int slot) {
-    char path[512];
-    FILE* f;
-    filePath(path, sizeof(path), slot);
-    f = portFopen(path, "r");
-    if (f == NULL) {
-        sFile.slot = -1;
-        return; /* nothing kept for this slot */
-    }
-    fclose(f);
-    fileRead(slot);
+    sFile.slot = -1;
+    sNewIn = slot;
+}
+
+static void fileEmpty(void) {
+    sNewIn = -1;
     memset(sFile.heard, 0, sizeof(sFile.heard)); /* the loadouts stay: they are the player's */
     memset(sFile.seen, 0, sizeof(sFile.seen));
     memset(sFile.inn, 0, sizeof(sFile.inn));
     memset(sFile.art, 0, sizeof(sFile.art));
     memset(sFile.troubleHint, 0, sizeof(sFile.troubleHint));
+    memset(sFile.fortunes, 0, sizeof(sFile.fortunes));
+    sFile.stock = 0;
+    sFile.tattles = 0;
     sFile.hadKnown = 1; /* (a new game had nothing open before) */
     sFile.hadPieces = sFile.hadSprites = 0;
     sFile.hadChapters = 0;
@@ -350,35 +371,50 @@ static void everPath(char* out, size_t size) {
     snprintf(out, size, "%s/gameplus_%s_seen.txt", portPracticeUserDir(), v);
 }
 
-int portSceneSeenEver(int id, int mark) {
+/* what the list has, with what was seen before it could be read (another program held it) */
+static void everRead(void) {
+    char path[512];
+    unsigned a = 0, b = 0;
+    FILE* f;
+    if (sEverRead) {
+        return;
+    }
+    everPath(path, sizeof(path));
+    f = portKeptOpen(path, "r", &sEverRead);
+    if (f != NULL) {
+        if (fscanf(f, "seen=%x,%x", &a, &b) >= 1) {
+            sEver[0] |= a;
+            sEver[1] |= b;
+        }
+        fclose(f);
+    }
+}
+
+/* (not over one that couldn't be read yet, and again when a full disk took none: a scene is seen once) */
+static void everWrite(void) {
     char path[512];
     FILE* f;
+    everRead();
+    everPath(path, sizeof(path));
+    f = sEverRead ? portFileWriteOpen(path, "w") : NULL;
+    if (f != NULL) {
+        fprintf(f, "seen=%08x,%08x\n", (unsigned)sEver[0], (unsigned)sEver[1]);
+    }
+    if (f == NULL || !portFileWriteClose(f, path)) {
+        portRecordOwedDevice(everWrite);
+    }
+}
+
+int portSceneSeenEver(int id, int mark) {
     int was;
     if (id < 0 || id >= 64) {
         return 0;
     }
-    if (!sEverRead) {
-        unsigned a = 0, b = 0;
-        sEverRead = 1;
-        everPath(path, sizeof(path));
-        f = portFopen(path, "r");
-        if (f != NULL) {
-            if (fscanf(f, "seen=%x,%x", &a, &b) >= 1) {
-                sEver[0] = a;
-                sEver[1] = b;
-            }
-            fclose(f);
-        }
-    }
+    everRead();
     was = (sEver[id / 32] >> (id % 32)) & 1;
-    if (mark && !was) {
+    if (mark && !was && !portReplayApart()) {
         sEver[id / 32] |= 1u << (id % 32);
-        everPath(path, sizeof(path));
-        f = portFileWriteOpen(path, "w");
-        if (f != NULL) {
-            fprintf(f, "seen=%08x,%08x\n", (unsigned)sEver[0], (unsigned)sEver[1]);
-            portFileWriteClose(f, path);
-        }
+        everWrite();
     }
     return was;
 }

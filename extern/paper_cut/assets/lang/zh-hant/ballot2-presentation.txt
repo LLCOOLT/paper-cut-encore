@@ -1,0 +1,163 @@
+# ballot2-presentation: the art gallery, Nostalgic Tunes, PM64 sprites, Places' music, Paper grain, side bars; see tools/port/gen_lang.py
+
+The Moon
+月球
+
+Palace of Shadow
+黑暗宮殿
+
+Paper Mario 64's soundtrack
+Paper Mario 64 原聲
+
+Super Paper Mario's soundtrack
+Super Paper Mario 原聲
+
+Its own: %s
+原曲：%s
+
+The soundtrack's own
+原聲自帶的曲目
+
+Pasted for %s: %d places
+已貼上到%s：%d 個地點
+
+Copied: paste it on another device's Places' music.
+已複製：在另一台裝置的「地點音樂」中貼上。
+
+Nothing to copy: no place has a pick of its own yet.
+沒有可複製的內容：還沒有地點單獨選過曲目。
+
+The clipboard holds no Places' music code.
+剪貼簿中沒有「地點音樂」代碼。
+
+Choose Paper Mario 64's, Super Paper Mario's or the remake's soundtrack above first: its places are listed here.
+請先在上方選擇 Paper Mario 64、Super Paper Mario 或重製版的原聲：這裡會列出其地點。
+
+None of its tracks can be read now: link it first (Games and mods).
+現在無法讀取任何曲目：請先關聯（遊戲與模組）。
+
+Copy as a code##places
+複製為代碼##places
+
+Paste a code##places
+貼上代碼##places
+
+All back to its own##places
+全部恢復原曲##places
+
+Choose another game's soundtrack first
+請先選擇另一款遊戲的原聲
+
+Link the game first
+請先關聯遊戲
+
+Places' music lists the places of Paper Mario 64's, Super Paper Mario's or the remake's soundtrack, whichever is chosen above.
+「地點音樂」列出上方所選原聲的地點：Paper Mario 64、Super Paper Mario 或重製版。
+
+Left and right: the track it plays here.
+左右：此處播放的曲目。
+
+Copy as a code
+複製為代碼
+
+The places' picks as a code, on the clipboard: paste it on another device.
+將各地點的選擇作為代碼複製到剪貼簿：在另一台裝置上貼上。
+
+A code from the clipboard: its picks in place of these.
+剪貼簿中的代碼：用其選擇替換當前選擇。
+
+All back to its own
+全部恢復原曲
+
+Every place plays the soundtrack's own track again.
+每個地點重新播放原聲自帶的曲目。
+
+Choose Paper Mario 64's, Super Paper Mario's or the remake's soundtrack first.
+請先選擇 Paper Mario 64、Super Paper Mario 或重製版的原聲。
+
+Pasted: the places play its picks.
+已貼上：各地點將播放其選擇。
+
+Places' music
+地點音樂
+
+Nostalgic Tunes
+懷舊旋律
+
+With another game's soundtrack chosen, Dazzle in Rogueport's underground gives you the Nostalgic Tunes badge. Worn, the game's own music plays again; taken off, your soundtrack is back.
+選擇了其他遊戲的原聲後，惡棍鎮地下的 Dazzle 會給你「懷舊旋律」徽章。裝備時播放本作原本的音樂；卸下後恢復你選擇的原聲。
+
+With Paper Mario 64's, Super Paper Mario's or the remake's soundtrack chosen: each place and the track it plays, any one changed to another of its tracks or the game's own, and shared as a code.
+選擇了 Paper Mario 64、Super Paper Mario 或重製版的原聲時：每個地點播放的曲目都可換成其他曲目或本作原曲，並可作為代碼分享。
+
+Art gallery
+美術館
+
+Prologue - %d
+序幕 - %d
+
+Specials - %d
+特別 - %d
+
+Chapter %d - %d
+第%d章 - %d
+
+Star Pieces found: %d of %d
+已找到的 Star Pieces：%d / %d
+
+Art: %d of %d
+美術：%d / %d
+
+{Y} Art
+{Y} 美術
+
+Unfolding...
+展開中...
+
+Side bar info
+側邊資訊
+
+Where the picture has bars beside it, they show the party's HP and FP, the area's map and the Trouble taken instead of black. Never under the touch controls.
+畫面兩側有黑邊時，在黑邊上顯示隊伍的 HP 和 FP、區域地圖和已接的委託。不會出現在觸控按鍵下方。
+
+Grain
+顆粒
+
+How strong Paper grain is: low, a whisper of fibres; high, a thick page with coarser fibres and a warmer tint. 100% is as it always was.
+紙張顆粒的強度：低時只有淡淡的纖維；高時紙張更厚、纖維更粗、色調更暖。100% 與原來一樣。
+
+Sharp pixels
+清晰像素
+
+Smooth
+平滑
+
+Sprites
+精靈圖
+
+How the Paper Mario 64 partners (with the TTYD look off), enemies and bosses are drawn: Sharp pixels, as the N64 game's art; or Smooth, each pixel step rounded off.
+Paper Mario 64 的夥伴（關閉 TTYD 風格時）、敵人和首領的繪製方式：清晰像素保持 N64 原作畫風；平滑則把像素台階磨圓。
+
+Wear it to hear the game's own music again, in place of the soundtrack you chose.
+裝備後，用本作原本的音樂代替你選擇的原聲。
+
+The trophy room's wall has a page of the remake's art, opened by the Star Pieces you find: Settings, Games and mods, Your games.
+獎盃室的牆上有一頁重製版美術，隨找到的 Star Pieces 開放：設定、遊戲與模組、你的遊戲。
+
+Pick the music each place plays from another soundtrack you linked: Settings, Audio, Soundtrack.
+從關聯的其他原聲中為每個地點選擇音樂：設定、聲音、配樂。
+
+Needs another soundtrack linked: Settings, Audio, Soundtrack.
+需要關聯其他原聲：設定、聲音、配樂。
+
+Dazzle has a badge that brings the game's own music back while worn: Settings, Audio, Soundtrack.
+Dazzle 有一枚徽章，裝備後恢復本作原本的音樂：設定、聲音、配樂。
+
+Needs another soundtrack chosen: Settings, Audio, Soundtrack.
+需要選擇其他原聲：設定、聲音、配樂。
+
+The bars beside the picture can show the party's HP, the map and the Trouble taken: Settings, Display, Screen.
+畫面兩側的黑邊可以顯示隊伍 HP、地圖和已接的委託：設定、畫面、螢幕。
+
+That Places' music code had nothing usable: your picks are unchanged.
+該「地點音樂」代碼中沒有可用內容：你的選擇保持不變。

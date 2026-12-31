@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Online, each their own game: a file of another kind refused (port/src/common/statesync_pc.c fileKindRefused), in Deutsch: an English line, then its translation, then a blank line.
+
+Your file is a randomizer, Archipelago or hardcore file and the other player's isn't: play your own files with matching seeds, or play together in co-op.
+你的存檔是隨機器、Archipelago 或硬核存檔，而對方的不是：請用種子一致的各自存檔遊玩，或一起合作遊玩。
+
+The other player's file is a randomizer, Archipelago or hardcore file and yours isn't: play your own files with matching seeds, or play together in co-op.
+對方的存檔是隨機器、Archipelago 或硬核存檔，而你的不是：請用種子一致的各自存檔遊玩，或一起合作遊玩。
+
+Your files are different randomizer, Archipelago or hardcore files: play your own files with matching seeds, or play together in co-op.
+你們的存檔是不同的隨機器、Archipelago 或硬核存檔：請用種子一致的各自存檔遊玩，或一起合作遊玩。

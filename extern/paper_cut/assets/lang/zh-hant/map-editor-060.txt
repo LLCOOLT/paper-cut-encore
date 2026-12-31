@@ -1,0 +1,68 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# map-editor-060 (0.6.0's map editor pass): see tools/port/gen_lang.py
+
+(close again to leave without saving)
+（再次關閉則不儲存並離開）
+
+Pick a thing to move first
+請先選一個要移動的東西
+
+Click: place or pick. Space: place. N: next kind. [ / ]: pick. Drag: move it. M: move it here. Right-drag, or J / L, U / O: look. WASD, Q / E and the wheel: fly. R: turn. F: on the floor. G: grid. Delete: take away. Ctrl+Z / Ctrl+Y: undo / redo. Tab: test play. H: the panel. F1: help. Page Up / Page Down: the help's pages. Esc: save and close.
+點擊：放置或選取。空格：放置。N：下一種。[ / ]：選取。拖動：移動。M：移到這裡。右鍵拖動或 J / L, U / O：環視。WASD、Q / E 和滾輪：飛行。R：旋轉。F：貼地。G：網格。Delete：移除。Ctrl+Z / Ctrl+Y：撤銷 / 重做。Tab：試玩。H：面板。F1：幫助。Page Up / Page Down：幫助翻頁。Esc：儲存並關閉。
+
+Click: place or pick. Drag: move it. Right-drag: look. WASD: fly. N: next kind. Tab: test play. Esc: save and close. F1: every control.
+點擊：放置或選取。拖動：移動。右鍵拖動：環視。WASD：飛行。N：下一種。Tab：試玩。Esc：儲存並關閉。F1：全部操作。
+
+{ok}: place. {north}: next kind. {LB} / {RB}: pick. {LB}+{RB}: move it here. {VIEW}: test play. {MENU}: the panel. {back}: save and close.
+{ok}：放置。{north}：下一種。{LB} / {RB}：選取。{LB}+{RB}：移到這裡。Back：試玩。Start：面板。{back}：儲存並關閉。
+
+Tap: place or pick. Drag a thing: move it. Drag the room: look. Two fingers: fly. Help: every control.
+輕觸：放置或選取。拖動物體：移動。拖動房間：環視。雙指：飛行。幫助：全部操作。
+
+{ok}: place. {north}: next kind. {LB} / {RB}: pick. D-pad: nudge. R3: turn. L3: on the floor. {LB}+{RB}: move it here. {third}: take away. {LB}+{east} / {LB}+{north}: undo / redo. {VIEW}: test play. {MENU}: the panel. {back}: save and close.
+{ok}：放置。{north}：下一種。{LB} / {RB}：選取。十字鍵：微調。R3：旋轉。L3：貼地。{LB}+{RB}：移到這裡。{third}：移除。{LB}+{east} / {LB}+{north}：撤銷 / 重做。Back：試玩。Start：面板。{back}：儲存並關閉。
+
+Tap: place or pick. Drag a thing: move it. Drag the room: look. Two fingers: fly (pinch: forward and back). The panel's buttons do the rest.
+輕觸：放置或選取。拖動物體：移動。拖動房間：環視。雙指：飛行（捏合：前進和後退）。其餘操作用面板上的按鈕。
+
+Mouse and keyboard
+滑鼠和鍵盤
+
+At the middle
+在中央
+
+Move it to the middle
+移到中央
+
+Test from the middle
+從中央試玩
+
+Discard: are you sure?
+確定要放棄嗎？
+
+Hide the controls
+隱藏操作說明
+
+Show the controls
+顯示操作說明
+
+Hide the panel
+隱藏面板
+
+Nothing yet: click or tap the room to place what Place shows.
+還沒有東西：點擊或輕觸房間，放置「放置」中顯示的東西。
+
+Picked: %s
+已選取：%s
+
+Place: %s
+放置：%s
+
+Back: edit again. Back held: start again.
+Back：再次編輯。按住 Back：重新開始。
+
+Tap here to edit again.
+輕觸這裡再次編輯。
+
+Tab: edit again. T: start again.
+Tab：再次編輯。T：重新開始。

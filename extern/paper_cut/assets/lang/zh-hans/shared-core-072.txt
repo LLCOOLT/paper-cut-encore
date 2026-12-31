@@ -1,25 +1,13 @@
 # shared-core-072: see tools/port/gen_lang.py
 
-DeathLink: another player fell before this file was loaded.
-DeathLink：在载入此存档之前，另一名玩家倒下了。
-
 Those are two permalinks: paste one of them alone.
 这是两个永久链接：请只粘贴其中一个。
 
 Put mine back
 恢复我的设置
 
-Your settings as they were before the last code.
-使用上一个代码之前你的设置。
-
 Your settings couldn't be saved, so this mode stays off.
 无法保存你的设置，因此此模式保持关闭。
-
-The run is here, but you played on. Choose it again to start it.
-游玩已准备好，但你继续玩了下去。请再选择一次来开始。
-
-It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
-内存不足。关闭其他程序会有帮助，也可以在 设置 > 图形 中降低超级采样和纹理放大。
 
 Dutch
 荷兰语
@@ -62,9 +50,6 @@ Today's quiz: %d of %d, %d right
 
 The same ten questions for everyone today. The first try counts.
 今天所有人都是同样的十道题。以第一次尝试为准。
-
-Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
-户外场所会有清晨、日落和星空之夜；房屋和战斗也会有与之相配的柔和光线。实时跟随你的时钟；循环按“一天时长”走完一天。仅影响外观：自带时间的场所保持不变。
 
 Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
 Paper Cut 的菜单和设置。游戏本身的剧情和对话仍为游戏的语言。

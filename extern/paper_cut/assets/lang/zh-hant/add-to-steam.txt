@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# add to Steam: see tools/port/gen_lang.py
+
+Add to Steam
+新增到 Steam
+
+Puts Paper Cut in the Steam library as a non-Steam game, with its own artwork and a controller set-up (the Steam Deck's right pad as a mouse). Steam must be closed; a copy of its list is kept.
+將 Paper Cut 作為非 Steam 遊戲新增到 Steam 庫，附帶專屬圖片和控制器配置（Steam Deck 的右觸控板作為滑鼠）。必須先關閉 Steam；會保留其列表的副本。
+
+Add Paper Cut to Steam
+將 Paper Cut 新增到 Steam
+
+Steam is running: close it first (on a Steam Deck, in Desktop Mode: Steam, then Exit), then press again.
+Steam 正在執行：請先關閉（在 Steam Deck 的桌面模式中：Steam，然後退出），再按一次。
+
+Paper Cut couldn't tell where it is installed.
+Paper Cut 無法確定自己的安裝位置。
+
+Steam isn't installed here (or has never been signed in to).
+此處未安裝 Steam（或從未登入過）。
+
+Added. Start Steam: Paper Cut is in the library, with its artwork.
+已新增。啟動 Steam：Paper Cut 已在庫中，並附帶圖片。
+
+No Steam account has used this computer yet: sign in to Steam once, close it, then press again.
+此電腦尚未有 Steam 帳號使用過：請先登入一次 Steam，關閉後再按一次。
+
+Steam's list of non-Steam games couldn't be read; it was left as it is.
+無法讀取 Steam 的非 Steam 遊戲列表；已保持原樣。
+
+No copy of Steam's list could be kept, so it wasn't changed.
+無法保留 Steam 列表的副本，因此未作更改。
+
+Added, but the artwork couldn't be written.
+已新增，但無法寫入圖片。

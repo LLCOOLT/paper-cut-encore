@@ -1,0 +1,208 @@
+# Ballot 2's adventure extras, wave 2 (port/include/port/b2_adventure.h): Wanted posters, Treasure maps, Prince Mush. An English line, then its translation, then a blank line.
+
+Wanted posters
+通緝海報
+
+After each chapter, a Toad by Rogueport's wanted posters puts up a tough enemy to hunt in a finished chapter's room. Beat it for a bounty.
+每完成一章，惡棍鎮通緝海報旁的Toad就會貼出一個強敵，它在已完成章節的房間裡遊蕩。打倒它即可領取賞金。
+
+Treasure maps
+藏寶圖
+
+Each week the Rogueport shop's keeper shows a map with an X. Dig there with the hammer or a Spin Jump for a prize.
+每週惡棍鎮商店的店主會展示一張畫著X的地圖。在那裡用鎚子或Spin Jump挖掘即可獲得獎品。
+
+Prince Mush
+蘑菇王子
+
+After the credits, Prince Mush waits in the Glitz Pit's lobby with a bout of his own, its own condition and a prize.
+通關後，蘑菇王子會在鬥技場大廳等你，帶著他自己的比賽、條件和獎品。
+
+A Toad by Rogueport's wanted posters puts up a new one after each chapter: a tough enemy roaming a room of a finished chapter, with a bounty of coins and a rare item.
+惡棍鎮通緝海報旁的Toad每完成一章就會貼出新海報：一個在已完成章節房間裡遊蕩的強敵，賞金是金幣和一件稀有道具。
+
+Each week the Rogueport shop's keeper shows a torn map with an X on a spot in a finished chapter's room. Dig there with the hammer or a Spin Jump for a prize.
+每週惡棍鎮商店的店主會展示一張撕破的地圖，X標在已完成章節某個房間的一處。在那裡用鎚子或Spin Jump挖掘即可獲得獎品。
+
+After Jolene's trouble, her brother Prince Mush challenges Mario to an Exhibition Match in the Glitz Pit. Superguard to break his stance.
+完成 Jolene 的委託後，她的弟弟蘑菇王子會在鬥技場向瑪利歐發起表演賽挑戰。用 Superguard 打破他的架勢。
+
+A Toad by Rogueport's wanted posters has a bounty for you: talk to him to read the newest one.
+惡棍鎮通緝海報旁的Toad為你準備了賞金：和他說話，閱讀最新的海報。
+
+This week's treasure map is at the Rogueport shop: talk to the keeper, then dig at the X.
+本週的藏寶圖在惡棍鎮商店：和店主說話，然後去X處挖掘。
+
+Prince Mush waits in the Glitz Pit's backstage hall for an Exhibition Match: talk to him.
+蘑菇王子在鬥技場的後台走廊等你打表演賽：去和他說話吧。
+
+Most Wanted
+頭號通緝
+
+Collect every bounty on Rogueport's wanted posters.
+領取惡棍鎮通緝海報上的所有賞金。
+
+X Marks the Spot
+X標記之處
+
+Dig up the treasure of five weekly treasure maps.
+挖出五張每週藏寶圖的寶藏。
+
+Royal Bout
+王者之戰
+
+Beat Prince Mush in an Exhibition Match.
+在表演賽中打敗蘑菇王子。
+
+Grand Goomba
+巨型栗寶寶
+
+Storm Puff
+風暴雲
+
+Ghost Piranha
+幽靈食人花
+
+Hyper Brute
+超級蠻漢
+
+Rot Piranha
+腐爛食人花
+
+Scarlet Parabuzzy
+猩紅飛翼鋼盔龜
+
+Bloom Fuzzy
+花朵毛毛球
+
+Night Swoopula
+夜之蝙蝠
+
+That's the %s from Rogueport's wanted posters! A much tougher %s than any we've met.<p>Max HP is %d, and its hits are %d stronger.<p>Beat it, and the bounty's ours!
+這就是惡棍鎮通緝海報上的%s！比我們見過的任何%s都要強得多。<p>最大HP是%d，攻擊比平時強%d。<p>打倒它，賞金就是我們的了！
+
+WANTED: the %s is in this area!
+通緝：%s就在這一帶！
+
+You got the %s! Here's the bounty: %d coins and one %s.
+你抓住了%s！這是賞金：%d枚金幣和%s×1。
+
+You can't carry one %s, so here's %d coins more instead.
+你拿不下%s×1了，所以改給你多%d枚金幣。
+
+That's every poster on the wall! Rogueport's a little safer, thanks to you.
+這是牆上最後一張海報了！多虧了你，惡棍鎮安全了一點。
+
+Bounties collected: %d of %d.
+已領取賞金：%d/%d
+
+And there's a new poster up already. Talk to me again to read it!
+已經貼出新海報了。再和我說話就能讀到！
+
+The %s is still out there, somewhere in %s. The bounty: %d coins and one %s.
+%s還在%s的某處遊蕩。賞金：%d枚金幣和%s×1。
+
+Every poster's down, thanks to you! Rogueport's never been so quiet.
+海報全都揭下來了，多虧了你！惡棍鎮從沒這麼安靜過。
+
+These are Rogueport's wanted posters. No bounty worth the paper yet. Come back once you've seen more of the world!
+這是惡棍鎮的通緝海報。現在還沒有值得這張紙的賞金。等你見識更多世界後再來吧！
+
+No new posters for now. Check back after your next chapter!
+目前沒有新海報。下一章結束後再來看看吧！
+
+A new wanted poster! WANTED: the %s. Last seen in %s.<p>It's much tougher than the usual kind. Beat it, and the bounty's yours: %d coins and one %s.
+新的通緝海報！通緝：%s。最後一次出現在%s。<p>它比普通的同類強得多。打倒它，賞金就歸你：%d枚金幣和%s×1。
+
+You beat the wanted %s! Collect the bounty by the posters in Rogueport.
+你打倒了被通緝的%s！去惡棍鎮的海報旁領取賞金吧。
+
+WANTED<k>
+通緝<k>
+
+This week's treasure map is still by the counter. The X is in %s.
+本週的藏寶圖還掛在櫃台旁。X在%s。
+
+See the torn map pinned by the counter? That's this week's treasure map. The X marks a spot in %s.
+看到櫃台旁釘著的那張破地圖了嗎？那是本週的藏寶圖。X標出了%s的一處地點。
+
+Come in by the %s way, and it's about %s of the way across.
+從%s邊的出入口進來，大約走過%s的路程就是了。
+
+Swing your hammer there, or land a Spin Jump on it, and what's buried is yours. I've marked it on your Journal's map too.
+在那裡揮鎚子，或者用Spin Jump落在上面，埋著的東西就是你的。我也在旅行記錄的地圖上標出來了。
+
+west
+西
+
+east
+東
+
+north
+北
+
+south
+南
+
+a third
+三分之一
+
+half
+一半
+
+two thirds
+三分之二
+
+Treasure! You dug up %d coins and one %s.
+寶藏！你挖出了%d枚金幣和%s×1。
+
+The treasure map's X is close by!
+藏寶圖上的X就在附近！
+
+A map<k>
+地圖<k>
+
+You won, but you jumped! Prince Mush wants a rematch, by his rules.
+你贏了，但你跳了！蘑菇王子要按他的規則再戰一場。
+
+Prince Mush's prize: a badge for beside your Champ's Belt!
+蘑菇王子的獎品：一枚可以放在冠軍腰帶旁的徽章！
+
+Prince Mush's prize: your badges are full, so 100 coins instead.
+蘑菇王子的獎品：你的徽章已滿，所以改給100枚金幣。
+
+Prince Mush beaten again! %d coins for the rematch.
+又一次打敗了蘑菇王子！再戰獎勵%d枚金幣。
+
+My card has a condition, as every good bout should: %s
+好的比賽都該有條件，我的對戰卡也不例外：%s
+
+no jumping!
+禁止跳躍！
+
+Greetings! I am Prince Mush. I came to the Glitz Pit to fight its champion, and they tell me that's you.
+你好！我是蘑菇王子。我來鬥技場挑戰這裡的冠軍，聽說就是你。
+
+Win and keep to it, and a prize from my own collection is yours. Will you take my challenge?
+遵守條件並獲勝，我收藏中的獎品就歸你。你願意接受我的挑戰嗎？
+
+Back for another bout? I've been training, and the crowd wants a rematch.
+又來比賽了？我一直在訓練，觀眾也想看再戰。
+
+Will you take my challenge?
+你願意接受我的挑戰嗎？
+
+Splendid! To the ring, then. Don't keep the crowd waiting!
+太好了！那就上擂台吧。別讓觀眾久等！
+
+A prince can wait. Not for long, mind you.
+王子是能等的。不過可不會等太久。
+
+That's Prince Mush, the Glitz Pit's very first champion. He fights clean, and he fights well.<p>Max HP is 96, Attack is 6, and Defense is 6.<p>He changes his stance every turn: while he's hopping, only jumps reach him, and while he's side-stepping, only the hammer does.<p>Superguard his hits to knock him off balance! Once he's worn down, that's the only way through his guard.<p>Oh, and never offer him cake. Long story.<k>
+那是蘑菇王子，鬥技場的第一代冠軍。他打得光明正大，也打得很好。<p>最大HP是96，攻擊力6，防禦力6。<p>他每回合都會換架勢：跳來跳去時只有跳躍打得到他，左右閃步時只有鎚子打得到。<p>對他的攻擊使出 Superguard，就能讓他失去平衡！等他累了之後，這是突破他防守的唯一辦法。<p>哦，還有，千萬別請他吃蛋糕。說來話長。<k>
+
+Prince Mush<k>
+蘑菇王子<k>
+
+Yes|No
+是|否

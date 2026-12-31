@@ -1,0 +1,437 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# glitz-career-v2: the Glitz Pit career's second version; see tools/port/gen_lang.py
+
+Land 3 Stylish moves.
+成功使出3次華麗動作。
+
+Pull off a Superguard.
+成功使出一次 Superguard。
+
+Take no damage.
+不受任何傷害。
+
+Win within 3 turns.
+在3回合內獲勝。
+
+Use no items.
+不使用道具。
+
+Use no FP.
+不使用FP。
+
+Land a hit of 5 or more.
+打出5點或以上的傷害。
+
+Draw a crowd of 80 or more.
+吸引80名或以上的觀眾。
+
+Glitz Pit career: %d coins sent home
+鬥技場生涯：已寄回家%d金幣
+
+Glitz Pit Gazette: "%s KO'd! Who IS this new guy?"
+鬥技場快報：「%s被擊倒！這個新人到底是誰？」
+
+Glitz Pit Gazette: "Crowd goes wild as %s hit the mat!"
+鬥技場快報：「%s倒地，觀眾沸騰！」
+
+Glitz Pit Gazette: "Rookie sensation topples %s!"
+鬥技場快報：「新人旋風擊敗%s！」
+
+Glitz Pit Gazette: "Rising star stumbles against %s!"
+鬥技場快報：「新星在%s面前栽了跟頭！」
+
+Glitz Pit Gazette: "%s hand out a lesson!"
+鬥技場快報：「%s給新人上了一課！」
+
+Glitz Pit Gazette: "A LEGEND! The champ floors Grubba himself!"
+鬥技場快報：「傳奇誕生！冠軍親手擊倒 Grubba！」
+
+Glitz Pit Gazette: "NEW CHAMPION CROWNED!"
+鬥技場快報：「新冠軍誕生！」
+
+Glitz Pit Gazette: "Champ keeps the belt against %s!"
+鬥技場快報：「冠軍擊退%s，衛冕成功！」
+
+Glitz Pit Gazette: "Ranking shake-up! %s leapfrogged!"
+鬥技場快報：「排名大洗牌！%s被越級超過！」
+
+Glitz Pit Gazette: "Grudge match settled! %s humbled!"
+鬥技場快報：「恩怨對決落幕！%s甘拜下風！」
+
+Oh, and a letter came for you. It says...
+哦對了，有你的一封信。上面寫著……
+
+"...Fine. You beat us fair and square. Don't let it go to your head. --%s"
+「……好吧。你光明正大贏了我們。別得意忘形。——%s」
+
+"Ha! Told you so. Back of the line, rookie! --%s"
+「哈！早就說了吧。回去排隊吧，新人！——%s」
+
+"You skipped right past us?! This isn't over, you hear me?! --%s"
+「你竟然直接跳過了我們？！這事沒完，聽見沒有？！——%s」
+
+"Hey, rookie. We've seen your kind come and go. Stay out of our way. --%s"
+「喂，新人。你這種人我們見多了。別擋我們的路。——%s」
+
+"So you made it this far. Meet us in the ring, if you've got the guts. --%s"
+「你居然走到這一步了。有膽量的話，擂台上見。——%s」
+
+"Heard some no-name's climbing the ranks. The Hawk's gonna RAWK you when you get up here! --%s"
+「聽說有個無名小卒在往上爬。等你上來，霍克大人會把你打得落花流水！——%s」
+
+"Big match coming, chump. Hope you like the taste of canvas! --%s"
+「大賽將至，菜鳥。希望你喜歡擂台地板的味道！——%s」
+
+Here's how your career went, Mario.
+這是你的生涯回顧，瑪利歐。
+
+Final standing: Hall of Fame. Every challenger beaten!
+最終名次：名人堂。擊敗了所有挑戰者！
+
+Final standing: champion, %d of %d title defences won.
+最終名次：冠軍，衛冕成功%d次，共%d次。
+
+Final standing: number %d.
+最終名次：第%d名。
+
+Wins: %d. Losses: %d. Best streak: %d.
+勝：%d。負：%d。最佳連勝：%d。
+
+Fans at the end: %d. Sponsors: %d of 8.
+最終粉絲數：%d。贊助商：%d／8。
+
+Crowd requests met: %d. Sponsor deals kept: %d.
+滿足觀眾要求：%d次。履行贊助約定：%d次。
+
+Time in the ring: %s.
+擂台時間：%s。
+
+I'll send your savings home: %d coins, and any prizes you won.
+我會把你的積蓄寄回家：%d金幣，還有你贏得的獎品。
+
+Grubba books your matches. Between matches you get one free turn with me: training, a sponsor deal or a free rest.
+比賽由 Grubba 安排。比賽之間你可以來我這裡獲得一次自由回合：訓練、簽贊助約定或免費休息。
+
+You beat Grubba himself! Nobody's left to challenge you. Hall of Fame, Mario!
+你擊敗了 Grubba 本人！已經沒人能挑戰你了。名人堂，瑪利歐！
+
+That's %d of %d title defences. The belt stays here!
+已衛冕%d次，共%d次。腰帶留在這裡！
+
+Grubba paid your purse: %d coins. %d of them go to your savings.
+Grubba 付了你的獎金：%d金幣。其中%d金幣存入你的積蓄。
+
+You gave the crowd what they asked for, so the fans came out in droves!
+你滿足了觀眾的要求，粉絲蜂擁而至！
+
+The crowd didn't get what they asked for, though.
+不過觀眾沒有得到他們想要的。
+
+That's %d wins in a row! The fans love a streak.
+已經%d連勝了！粉絲最愛連勝。
+
+Your sponsor deal paid off: %d coins!
+你的贊助約定兌現了：%d金幣！
+
+The sponsor deal wasn't met, so no bonus this time.
+沒有達成贊助約定，所以這次沒有獎勵。
+
+You've got a free turn before your next match. Come see me!
+下一場比賽前你有一次自由回合。來找我吧！
+
+Before your first match: how do you like to fight?
+第一場比賽之前：你喜歡怎麼戰鬥？
+
+Balanced: a bit of everything. HP 20, FP 15, BP 12.
+均衡型：樣樣都會一點。HP 20，FP 15，BP 12。
+
+Slugger: tough and hard-hitting. HP 25, FP 10, BP 9.
+強攻型：耐打又能打。HP 25，FP 10，BP 9。
+
+Strategist: more FP and badges. HP 15, FP 20, BP 15.
+策略型：更多FP和徽章。HP 15，FP 20，BP 15。
+
+Balanced
+均衡型
+
+Slugger
+強攻型
+
+Strategist
+策略型
+
+Great choice! Now go see Grubba. He's got matches lined up for you.<k>
+選得好！現在去找 Grubba 吧。他已經為你安排好比賽了。<k>
+
+The final title defence, and the challenger is... me! Macho Grubba himself. No holding back!
+最後一次衛冕，挑戰者是……我！Macho Grubba 本人。絕不手下留情！
+
+The title match! You against %s, the belt on the line.
+冠軍賽！你對陣%s，腰帶歸屬在此一戰。
+
+%d) Step up: %s. Beat them and you jump to number %d!
+%d) 挑戰：%s。擊敗他們就能跳到第%d名！
+
+%d) A grudge match: your rivals, %s. Win and you take number %d.
+%d) 恩怨對決：你的對手%s。獲勝即可奪得第%d名。
+
+%d) Next in line: %s, for number %d.
+%d) 下一位：%s，爭奪第%d名。
+
+The purse: %d coins.
+獎金：%d金幣。
+
+My special condition: %s
+我的特別條件：%s
+
+The fans want this: %s
+粉絲想看的是：%s
+
+Champ! The challengers keep lining up.
+冠軍！挑戰者源源不斷。
+
+Word is there's one more after these... and he's a big one. Heh heh.
+聽說這些之後還有一個……而且是個大塊頭。嘿嘿。
+
+Here's the match I've got for you, kid.
+這是我為你安排的比賽，小子。
+
+Kid, you've got options! Pick your fight.
+小子，你有得選！挑一場吧。
+
+So, which one'll it be?<o>
+那麼，選哪一個？<o>
+
+A free turn! How will you spend it?<o>
+自由回合！你想怎麼用？<o>
+
+Sponsor deal
+贊助約定
+
+Free rest
+免費休息
+
+Career record
+生涯記錄
+
+Leave or retire
+離開或退役
+
+Rest (%d coins)
+休息（%d金幣）
+
+Take a break
+休息一下
+
+Retire for good
+永久退役
+
+Taking a break? Your career stays right here, and I'll send your savings home: %d coins.
+要休息一下嗎？你的生涯會留在這裡，我會把你的積蓄寄回家：%d金幣。
+
+Or are you hanging up your gloves for good?<o>
+還是說你要永遠掛起拳套？<o>
+
+You've trained that as far as it goes! Try something else.<k>
+這項已經練到頭了！試試別的吧。<k>
+
+Grubba's gym did the trick! Max HP up by 5.<k>
+Grubba 的健身房有效果！最大HP提升5。<k>
+
+All that stretching paid off! Max FP up by 5.<k>
+拉伸沒白做！最大FP提升5。<k>
+
+You studied the badge charts all night! BP up by 3.<k>
+你通宵研究了徽章圖表！BP提升3。<k>
+
+Two sponsors want a word. Sign one, and they'll pay if you do as they ask next match.
+有兩家贊助商想和你談談。簽下一家，下一場照他們的要求做，他們就會付錢。
+
+%d) %s Pay: %d coins.
+%d) %s 報酬：%d金幣。
+
+Deal %d
+約定%d
+
+No deal
+不簽約
+
+Signed! Remember the deal next match: %s<k>
+簽好了！下一場記得約定：%s<k>
+
+Here's your career record, Mario!
+這是你的生涯記錄，瑪利歐！
+
+Standing: Hall of Fame.
+名次：名人堂。
+
+Standing: champion, %d of %d title defences.
+名次：冠軍，衛冕%d次，共%d次。
+
+Standing: unranked rookie, minor league.
+名次：未排名新人，小聯盟。
+
+Standing: number %d, major league.
+名次：第%d名，大聯盟。
+
+Standing: number %d, minor league.
+名次：第%d名，小聯盟。
+
+Record: %d wins, %d losses. Streak: %d.
+戰績：%d勝，%d負。連勝：%d。
+
+Fans: %d. Sponsors: %d of 8, the next at %d fans.
+粉絲：%d。贊助商：%d／8，下一家需%d名粉絲。
+
+Fans: %d. Every sponsor in Glitzville wants you!
+粉絲：%d。烏龍街的每家贊助商都想要你！
+
+%s style. Level %d, HP %d, FP %d, BP %d.
+%s風格。等級%d，HP %d，FP %d，BP %d。
+
+Savings for home: %d coins. Sent home so far: %d.
+寄回家的積蓄：%d金幣。已寄回：%d。
+
+Sponsor deal for the next match: %s
+下一場的贊助約定：%s
+
+Rivals: %s, beaten!
+對手：%s，已擊敗！
+
+Rivals: %s. They've got it in for you.
+對手：%s。他們盯上你了。
+
+It was a pleasure, Mario. The Glitz Pit won't forget you.<k>
+很榮幸認識你，瑪利歐。鬥技場不會忘記你的。<k>
+
+That career is over: start a new one.
+這段生涯已結束：開始新的生涯吧。
+
+HP +5
+HP +5
+
+FP +5
+FP +5
+
+Grubba's gym is open. What do you want to work on?<o>
+Grubba 的健身房開門了。你想練什麼？<o>
+
+Retire for good? The career ends here, and you can't continue it.<o>
+永久退役？生涯將在此結束，且無法繼續。<o>
+
+Retired
+已退役
+
+A fighter's career in the Glitz Pit, about an hour: pick your matches from Grubba's offers, climb from 20th place to the belt, then defend it against remixed challengers. Between matches, one free turn: train, sign a sponsor deal or rest. The career has its own Mario; savings and prizes are sent home to your file when you leave.
+鬥技場的鬥士生涯，約一小時：從 Grubba 提供的比賽中挑選，從第20名一路爬到冠軍腰帶，然後對陣改編過的挑戰者衛冕。比賽之間有一次自由回合：訓練、簽贊助約定或休息。生涯有自己的瑪利歐；離開時積蓄和獎品會寄回你的存檔。
+
+Best streak: %d   Savings to send home: %d coins   Sent home: %d coins
+最佳連勝：%d   待寄回積蓄：%d金幣   已寄回：%d金幣
+
+Record: best place %d, %d title defences, %d fans, %d careers finished
+記錄：最佳名次%d，衛冕%d次，粉絲%d，完成生涯%d次
+
+About an hour from 20th place to the Hall of Fame, at the difficulty set on the Modes page. A career kept is given up.
+從第20名到名人堂約一小時，難度按模式頁面的設定。保留中的生涯將被放棄。
+
+%d wins in a row
+%d連勝
+
+Free turn: talk to Jolene
+自由回合：與 Jolene 交談
+
+Glitz Pit career: the best place held is %d, with %d title defences and %d fans.
+鬥技場生涯：最佳名次為%d，衛冕%d次，粉絲%d。
+
+Big League
+大聯盟
+
+Reach the major league in a Glitz Pit career.
+在鬥技場生涯中進入大聯盟。
+
+Champ of the Glitz Pit
+鬥技場冠軍
+
+Win the champion's belt in a Glitz Pit career.
+在鬥技場生涯中贏得冠軍腰帶。
+
+Hall of Famer
+名人堂成員
+
+Beat Macho Grubba's title challenge in a Glitz Pit career.
+在鬥技場生涯中擊敗 Macho Grubba 的挑戰。
+
+Sponsored
+贊助滿滿
+
+Sign all 8 sponsors in one Glitz Pit career.
+在一次鬥技場生涯中籤下全部8家贊助商。
+
+Fast Track
+快速通道
+
+Win the belt in under an hour of a Glitz Pit career.
+在鬥技場生涯中一小時內贏得腰帶。
+
+Talk to Grubba
+與 Grubba 交談
+
+His match offers, as walking up to him and pressing A.
+他提供的比賽，如同走到他面前按A。
+
+Talk to Jolene
+與 Jolene 交談
+
+Your free turn, the shop, a rest, the career record, leave or retire, as walking up to her and pressing A.
+你的自由回合、商店、休息、生涯記錄、離開或退役，如同走到她面前按A。
+
+The talk starts once the menu is closed.
+關閉選單後開始對話。
+
+Best place
+最佳名次
+
+Losses
+負
+
+Best streak
+最佳連勝
+
+Crowd requests met
+滿足觀眾要求
+
+Sponsor deals kept
+履行贊助約定
+
++%d coins sent home
++%d金幣已寄回家
+
+Wardrobe: the Glitz Pit theme
+衣櫥：鬥技場主題
+
+3 Stylish
+3次華麗動作
+
+3 turns
+3回合
+
+No FP
+不用FP
+
+Big hit
+重擊
+
+Big crowd
+大量觀眾
+
+%s: %d coins
+%s：%d金幣
+
+You won the fight, but you broke Grubba's condition, so it counts as a loss.
+你贏了比賽，但違反了 Grubba 的條件，所以算作失敗。
+
+You had no fans to lose yet. Win in style and they'll come.
+你還沒有粉絲可以失去。漂亮地贏下來，粉絲自然會來。
+
+For bonus fans, the crowd wants this: %s
+想要額外粉絲的話，觀眾想看的是：%s

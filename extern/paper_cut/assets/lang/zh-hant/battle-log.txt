@@ -1,0 +1,163 @@
+# Battle log (port/src/common/battle_log_pc.c, port/settings/features/battle_log.cpp): an English line, then its translation, then a blank line.
+
+Battle log
+戰鬥記錄
+
+Tactics gets Battle log, and U on the keyboard opens it too: the battle's turns as a list, who did what, the damage, guards and statuses. Read text aloud reads it.
+戰術中多出「戰鬥記錄」，鍵盤的U鍵也能開啟：以列表顯示戰鬥的每個回合，誰做了什麼、傷害、防禦和狀態。朗讀文字會讀出來。
+
+Read the battle log
+檢視戰鬥記錄
+
+The last battle's turns, to read at your own pace: newest at the bottom. The game waits while it is open (online it goes on).
+上一場戰鬥的回合，按自己的節奏閱讀：最新的在最下面。開啟時遊戲會暫停（連線時繼續）。
+
+Open the battle log
+開啟戰鬥記錄
+
+The last battle's turns.
+上一場戰鬥的回合。
+
+No battle yet.
+還沒有戰鬥。
+
+Tactics gets Battle log: the battle's turns as a list, the damage and statuses.
+戰術中多出「戰鬥記錄」：回合列表、傷害和狀態。
+
+Read what happened in a battle, turn by turn: Tactics, Battle log (or U on the keyboard).
+逐回合檢視戰鬥中發生了什麼：戰術、戰鬥記錄（或鍵盤U鍵）。
+
+Battle log: not in a replay.
+戰鬥記錄：重播中不可用。
+
+Nothing yet: a battle's turns show here.
+還沒有內容：戰鬥的回合會顯示在這裡。
+
+The game waits while this is open. {BACK}: back to the game.
+開啟時遊戲會暫停。{BACK}：返回遊戲。
+
+Online, the game goes on under it. Esc: back to the game.
+連線時遊戲在下面繼續。Esc：返回遊戲。
+
+The battle so far, turn by turn:\nwho did what, the damage, the statuses.
+到目前為止的戰鬥，逐回合：\n誰做了什麼、傷害、狀態。
+
+%s defends.
+%s進行防禦。
+
+%s appeals to the crowd.
+%s向觀眾致意。
+
+%s tries to run away.
+%s試圖逃跑。
+
+%s changes partners.
+%s更換夥伴。
+
+%s goes after a fan in the stands.
+%s衝向觀眾席的觀眾。
+
+%s waits.
+%s等待。
+
+%s attacks.
+%s發動攻擊。
+
+The stage attacks.
+舞台發動攻擊。
+
+The crowd throws something.
+觀眾扔來了東西。
+
+A Boo flies out of the crowd.
+一隻害羞幽靈從觀眾席飛來。
+
+%s Superguards it!
+%s超級防禦！
+
+%s recovers %d HP.
+%s恢復了%d點HP。
+
+%s takes no damage.
+%s沒有受到傷害。
+
+%s takes %d damage in %d hits.
+%s受到%d點傷害（%d次）。
+
+%s takes %d damage.
+%s受到%d點傷害。
+
+ Guarded %d of them.
+（防禦%d次）
+
+ Guarded.
+（防禦）
+
+ %d FP lost.
+（FP-%d）
+
+ Defeated!
+（被打倒！）
+
+%s resists %s.
+%s抵抗了%s。
+
+%s gets %s for %d turns.
+%s陷入%s（%d回合）。
+
+%s recovers %d HP and %d FP.
+%s恢復了%d點HP和%d點FP。
+
+%s recovers %d FP.
+%s恢復了%d點FP。
+
+The battle is won.
+戰鬥勝利。
+
+Mario's side ran away.
+瑪利歐一方逃跑了。
+
+The battle is lost.
+戰鬥失敗。
+
+First Strike
+先發制人
+
+Turn %d
+第%d回合
+
+Allergic
+過敏
+
+Electric
+帶電
+
+Huge
+巨大
+
+Tiny
+縮小
+
+Attack up
+攻擊力上升
+
+Attack down
+攻擊力下降
+
+Defense down
+防禦力下降
+
+Flipped
+翻倒
+
+Payback
+反擊
+
+HP regen
+HP恢復
+
+FP regen
+FP恢復
+
+a knockout
+一擊必殺

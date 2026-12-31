@@ -1,0 +1,38 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Find games on your network (port/src/common/lan_find_pc.c, port/settings/features/lan_find.cpp, the Online page), in Deutsch: an English line, then its translation, then a blank line.
+
+Show my room on this network
+在此網路上顯示我的房間
+
+Lists the rooms you host on other Paper Cut games on your home network, to join without a code. Only your network hears it, never the internet.
+將你建立的房間列在你家庭網路中其他 Paper Cut 遊戲上，無需代碼即可加入。只有你的網路能收到，絕不會發到網際網路。
+
+Rooms you host are listed on other Paper Cut games on the same network, to join without a code. Only your local network hears it, never the internet.
+你建立的房間會列在同一網路中其他 Paper Cut 遊戲上，無需代碼即可加入。只有你的本地網路能收到，絕不會發到網際網路。
+
+On this network
+在此網路上
+
+No rooms found yet
+尚未找到房間
+
+Rooms hosted on this network appear here by themselves, when their host has Show my room on this network on.
+當房主開啟了「在此網路上顯示我的房間」時，此網路上建立的房間會自動出現在這裡。
+
+Room on this network %d
+此網路上的房間%d
+
+Another version of Paper Cut or of the game: it can't be joined from here.
+不同版本的 Paper Cut 或遊戲：無法從這裡加入。
+
+A room on this network, by address: {A} joins it.
+此網路上的房間，透過位址連線：按{A}加入。
+
+A room on this network, through the online service: {A} joins it without its code.
+此網路上的房間，透過連線服務連線：按{A}無需代碼即可加入。
+
+Rooms you host now show on this network.
+你建立的房間現在會顯示在此網路上。
+
+That room isn't on this network any more.
+該房間已不在此網路上。

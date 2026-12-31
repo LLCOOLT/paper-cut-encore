@@ -1,0 +1,181 @@
+# The battle maker (port/include/port/battle_maker.h, port/settings/features/battle_maker.cpp, port/src/aurora/battle_maker_aurora.c) (zh-hant): an English line, then its translation, then a blank line.
+
+Battle maker
+戰鬥編輯器
+
+Make a battle of your own from a place's stage and enemies, Mario's set-up and a goal; share it as a code once you have won it.
+用某地的舞台和敵人、瑪利歐的配置和目標做一場自己的戰鬥；贏過一次就能用代碼分享。
+
+Battles of your own from a place's stage and enemies, Mario's set-up and a goal, shared as codes.
+用某地的舞台和敵人、瑪利歐的配置和目標做的自己的戰鬥，用代碼分享。
+
+Make a battle of your own and share it as a code: Settings, Modes, Battles, Battle maker.
+做一場自己的戰鬥並用代碼分享：設定，模式，戰鬥，戰鬥編輯器。
+
+Make a battle of your own: a place's stage, up to five of its enemies (the game's or your versions from the Enemy maker), Mario's level, partner, badges and items, and a goal. It plays as battle puzzles do: nothing won is kept. Win it once and its code can be shared.
+做一場自己的戰鬥：某地的舞台、那裡最多五個敵人（遊戲裡的，或敵人編輯器裡你的版本）、瑪利歐的等級、夥伴、徽章和道具，以及一個目標。玩法和戰鬥謎題一樣：贏到的東西都不保留。贏過一次就能分享它的代碼。
+
+New battle
+新戰鬥
+
+Stage %d
+舞台 %d
+
+Mario's level
+瑪利歐的等級
+
+Mario alone
+只有瑪利歐
+
+Prologue (level 1)
+序幕（等級 1）
+
+Chapter 1 (level 5)
+第 1 章（等級 5）
+
+Chapters 2 and 3 (level 10)
+第 2、3 章（等級 10）
+
+Chapters 4 and 5 (level 15)
+第 4、5 章（等級 15）
+
+Chapters 6 and 7 (level 22)
+第 6、7 章（等級 22）
+
+Chapter 8 (level 30)
+第 8 章（等級 30）
+
+Win
+獲勝
+
+Hold out for the turns
+撐過回合
+
+Win, the partner never down
+獲勝，夥伴不倒下
+
+Win by statuses only
+只用狀態獲勝
+
+Win with items only
+只用道具獲勝
+
+Win with no action commands
+不用動作指令獲勝
+
+No damage taken
+不受傷害
+
+No Jump
+禁用跳躍
+
+No Hammer
+禁用鎚子
+
+No Star Power
+禁用星之力
+
+Add an enemy
+新增敵人
+
+(your version)
+（你的版本）
+
+%s: %s. %s in %d turns.
+%s：%s。%s，%d 回合內。
+
+Save and play
+儲存並開始
+
+Win it once to share it.
+贏過一次才能分享。
+
+Won: its code can be shared now.
+贏了：現在可以分享它的代碼。
+
+The battle begins once the menu is closed.
+關閉選單後戰鬥開始。
+
+Sixty-four is the most: remove one first.
+最多六十四個：請先刪除一個。
+
+That place has no battles to make one of.
+那個地點沒有能用來做戰鬥的戰鬥。
+
+That stage isn't one of the place's.
+那個舞台不屬於那個地點。
+
+A battle needs one to five enemies.
+一場戰鬥需要一到五個敵人。
+
+An enemy isn't one met in that place.
+有敵人不在那個地點出現。
+
+An enemy's version is of another enemy.
+某個敵人的版本屬於另一個敵人。
+
+Paper Mario 64 enemies can't be in a made battle yet.
+紙片瑪利歐 64 的敵人暫時不能放進自制戰鬥。
+
+Two of the same enemy have to be the same version.
+相同的敵人必須是同一個版本。
+
+Mario's level isn't one of the six.
+瑪利歐的等級不在六檔之中。
+
+That partner isn't one of the seven.
+那個夥伴不在七位之中。
+
+A badge isn't one of the game's.
+有徽章不是遊戲裡的。
+
+An item isn't one of the game's.
+有道具不是遊戲裡的。
+
+That goal isn't one a made battle has.
+自制戰鬥沒有那個目標。
+
+The turns have to be 1 to 30.
+回合數必須是 1 到 30。
+
+A rule isn't one a made battle has.
+自制戰鬥沒有那條規則。
+
+Keeping the partner up needs a partner.
+保護夥伴需要有夥伴。
+
+An items-only battle needs items, and items allowed.
+只用道具的戰鬥需要道具，並且允許使用道具。
+
+Mario would have no way to attack.
+瑪利歐將無法攻擊。
+
+That isn't a battle code.
+那不是戰鬥代碼。
+
+An enemy's version in it can't be read.
+裡面某個敵人的版本無法讀取。
+
+Not online: a made battle is yours alone.
+不能連線：自制戰鬥只屬於你。
+
+That battle can't be played.
+那場戰鬥無法進行。
+
+A puzzle is being played.
+正在進行謎題。
+
+Battle won!
+戰鬥勝利！
+
+Not won this time
+這次沒有贏
+
+Turn limit
+回合限制
+
+My battle
+我的戰鬥
+
+The moon
+月球

@@ -1,0 +1,172 @@
+# Paper Mario 64's badges and food in Paper Cut's own words, for when the linked game has no text in the game's language or none is linked (port/src/common/pm64_badges_pc.c, pm64_food_pc.c). A food's <M>, <F>, <N> or <PL...> is its gender for the game's articles, as on the disc
+
+Dizzy Stomp
+Dizzy Stomp
+
+Power Quake
+Power Quake
+
+Damage Dodge
+Damage Dodge
+
+Peekaboo
+Peekaboo
+
+Pay-Off
+Pay-Off
+
+Speedy Spin
+Speedy Spin
+
+Spin Attack
+Spin Attack
+
+Dizzy Attack
+Dizzy Attack
+
+Attack FX A
+Attack FX A
+
+Attack FX B
+Attack FX B
+
+Attack FX C
+Attack FX C
+
+Attack FX D
+Attack FX D
+
+Attack FX E
+Attack FX E
+
+Fried Shroom
+煎蘑菇
+
+Nutty Cake
+堅果蛋糕
+
+Big Cookie
+大麴奇
+
+Boiled Egg
+煮雞蛋
+
+Super Soda
+超級蘇打
+
+Yoshi Cookie
+耀西曲奇
+
+Deluxe Feast
+豪華大餐
+
+Frozen Fries
+冰凍薯條
+
+Potato Salad
+馬鈴薯沙拉
+
+Hot Shroom
+辣蘑菇
+
+Bland Meal
+平淡套餐
+
+Yummy Meal
+美味套餐
+
+Sweet Shroom
+甜蘑菇
+
+Egg Missile
+雞蛋導彈
+
+Special Shake
+特製奶昔
+
+Healthy Juice
+健康果汁
+
+Lime Candy
+青檸糖
+
+Lemon Candy
+檸檬糖
+
+Apple Pie
+蘋果派
+
+Kooky Cookie
+古怪曲奇
+
+Strange Cake
+奇怪蛋糕
+
+Iced Potato
+冰馬鈴薯
+
+Goomnut
+栗寶寶果
+
+Melon
+甜瓜
+
+Lime
+青檸
+
+Lemon
+檸檬
+
+Apple
+蘋果
+
+Strange Leaf
+奇怪葉子
+
+Stinky Herb
+臭臭草
+
+Wear this to use Dizzy Stomp, a jump that can leave an enemy dizzy. It costs 2 FP.
+裝備後可使用Dizzy Stomp，可能讓敵人頭暈的跳躍。消耗2 FP。
+
+A jump that can leave an enemy dizzy.
+可能讓敵人頭暈的跳躍。
+
+Wear this to use Mega Jump, a mighty stomp. It costs 6 FP.
+裝備後可使用Mega Jump，一記強力踩踏。消耗6 FP。
+
+Wear this to use Mega Smash, a mighty hammer blow. It costs 6 FP.
+裝備後可使用Mega Smash，一記強力鎚擊。消耗6 FP。
+
+Wear this to use Power Quake and shake every enemy on the ground or ceiling. It costs 4 FP.
+裝備後可使用Power Quake，震動地面和天花板上的所有敵人。消耗4 FP。
+
+Wear this to use Mega Quake and rock every enemy on the ground or ceiling. It costs 7 FP.
+裝備後可使用Mega Quake，猛烈震動地面和天花板上的所有敵人。消耗7 FP。
+
+Lets you use three items in one turn. It costs 6 FP.
+一回合可以使用三個道具。消耗6 FP。
+
+A well-timed guard takes 1 more off the damage.
+準時防禦可多減1點傷害。
+
+Shows every enemy's HP in battle.
+戰鬥中顯示所有敵人的HP。
+
+Pays you coins after a battle for the damage you took.
+戰鬥後按受到的傷害給你金幣。
+
+Mario's Spin Dash goes farther.
+瑪利歐的旋轉衝刺衝得更遠。
+
+Mario's Spin Dash defeats weaker enemies on the spot.
+瑪利歐的旋轉衝刺可直接打倒較弱的敵人。
+
+Mario's Spin Dash makes an enemy dizzy before the battle.
+瑪利歐的旋轉衝刺會讓敵人在戰鬥前就頭暈。
+
+Cures your ailments and restores %d FP.
+治療異常狀態並恢復 %d FP。
+
+Restores %d FP. Electrifies you, hides you or puts you to sleep.
+恢復 %d FP。讓你帶電、隱藏起來或者睡著。

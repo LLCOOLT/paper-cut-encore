@@ -1,0 +1,83 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Safe graphics, the graphics API and the flight record (port/settings/features/safe_graphics.cpp)
+
+Safe graphics
+安全圖形
+
+The least the graphics card is asked for, for a device whose screen slows right down or that restarts while playing: no anti-aliasing, supersampling, upscaling or effects, the picture at 480 lines, smaller graphics buffers. Most of it at once, the rest from the next start.
+對顯示卡要求最低，適用於畫面嚴重變慢或遊戲中會重啟的裝置：無抗鋸齒、超取樣、放大或特效，畫面480線，圖形緩衝更小。大部分立即生效，其餘從下次啟動起。
+
+Graphics API
+圖形API
+
+How the game talks to the graphics chip. If the picture flashes, the game slows right down or the device restarts, try OpenGL ES. If that can't start, Vulkan is used.
+遊戲與圖形晶片的通訊方式。如果畫面閃爍、遊戲嚴重變慢或裝置重啟，請試試OpenGL ES。如果它無法啟動，則使用Vulkan。
+
+No picture with OpenGL ES? From a computer, put a text file named env.txt with the line TTYD_GPU=vulkan in this device's folder %s. Paper Cut then starts with Vulkan.
+使用OpenGL ES時沒有畫面？請用電腦把一個名為 env.txt、內容為 TTYD_GPU=vulkan 一行的文字檔案放到此裝置的資料夾 %s 中。之後Paper Cut會以Vulkan啟動。
+
+If OpenGL ES starts with no picture, the only way back is to clear Paper Cut's data in Android's settings. That deletes your saves too, so copy them out first.
+如果OpenGL ES啟動後沒有畫面，唯一的恢復方法是在Android設定中清除Paper Cut的資料。這也會刪除你的存檔，請先把它們複製到別處。
+
+Auto (Vulkan)
+自動（Vulkan）
+
+Vulkan
+Vulkan
+
+OpenGL ES
+OpenGL ES
+
+Copy the last graphics record
+複製最近的圖形記錄
+
+flight_record_last.txt in the save folder: what the graphics were doing as the last run ended, kept even when the device restarted. Paste it to whoever is helping you.
+存檔資料夾中的flight_record_last.txt：上次執行結束時圖形在做什麼，即使裝置重啟也會保留。把它貼上給幫助你的人。
+
+Paper Cut stopped while drawing
+Paper Cut在繪製時停止
+
+Last time the game stopped while it was on screen, with no crash report: the device or its graphics driver ended it. If the picture slowed right down first, or the device restarted, try Safe graphics.
+上次遊戲在顯示時停止，且沒有崩潰報告：是裝置或其圖形驅動結束了它。如果之前畫面嚴重變慢，或裝置重啟，請試試安全圖形。
+
+Turn on Safe graphics
+開啟安全圖形
+
+Safe graphics is on: most of it now, the rest from the next start.
+安全圖形已開啟：大部分立即生效，其餘從下次啟動起。
+
+Use Vulkan
+使用Vulkan
+
+Use OpenGL ES
+使用OpenGL ES
+
+Close Paper Cut and open it again to switch.
+關閉Paper Cut並重新開啟以切換。
+
+Copy the record
+複製記錄
+
+The record of what the graphics were doing, to paste to whoever is helping you (also in Settings > General > Crash reports):
+圖形執行記錄，可貼上給幫助你的人（也在設定 > 常規 > 崩潰報告中）：
+
+How the game talks to the graphics card. Try Direct3D 11 if the screen goes white, the game stops or lags badly with an older or Intel graphics driver. Safe graphics on Auto uses Direct3D 11.
+遊戲與顯示卡的通訊方式。如果使用較舊或Intel的圖形驅動時畫面變白、遊戲停止或嚴重卡頓，請試試Direct3D 11。自動模式下的安全圖形使用Direct3D 11。
+
+Auto (Direct3D 12)
+自動（Direct3D 12）
+
+Direct3D 12
+Direct3D 12
+
+Direct3D 11
+Direct3D 11
+
+Every graphics API is tried again from the next start.
+每種圖形 API 都會從下次啟動起重新嘗試。
+
+Passed over: %s. It closed the game while it started, so another one is used (for 30 days, or until a new version).
+已跳過：%s。它在啟動時關閉了遊戲，因此改用另一個（30 天內，或直到新版本）。
+
+Try it again
+再試一次

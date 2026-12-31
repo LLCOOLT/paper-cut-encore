@@ -1,0 +1,10 @@
+# A mod's files read only at the game's start (port/settings/features/mods_manager.cpp: its card and its Start menu row): an English line, then its translation, then a blank line.
+
+Some of its files (a model of Mario's or a partner's, or the game's main text) are read when the game starts: they change after a restart.
+它的部分檔案（瑪利歐或夥伴的模型，或遊戲的主要文字）在遊戲啟動時讀取：重新啟動後才會更改。
+
+A mod: {A} turns it on or off. Some of its files (a model of Mario's or a partner's, or the game's main text) change after a restart.
+模組：{A} 開啟或關閉。它的部分檔案（瑪利歐或夥伴的模型，或遊戲的主要文字）重新啟動後才會更改。
+
+Some of its files (a model of Mario's or a partner's, or the game's main text) change after a restart.
+它的部分檔案（瑪利歐或夥伴的模型，或遊戲的主要文字）重新啟動後才會更改。

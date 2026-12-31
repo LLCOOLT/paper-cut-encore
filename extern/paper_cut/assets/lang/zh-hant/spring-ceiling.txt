@@ -1,0 +1,7 @@
+# spring-ceiling: see tools/port/gen_lang.py
+
+Spring Jump ceilings
+Spring Jump 撞頂
+
+Indoors, a Spring Jump bonks the ceiling and Mario floats back down where a roof is in reach, instead of flying off the top of the screen.
+在室內，天花板夠得著的地方，Spring Jump會撞到天花板，瑪利歐隨後慢慢落下，而不是飛出畫面上方。

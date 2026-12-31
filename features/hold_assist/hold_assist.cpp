@@ -154,6 +154,7 @@ const s32 REST = STICK_MAX / 4;
 
 s32 s_SpinWait;
 s32 s_SpinFrames;
+int s_SpinHint;  // which of the two hints of "stick_spin" (port/discover.h) the move under way has: 0 the hammer's, 1 the others'
 
 void TurnStick(s32 frame, PlayerState& pad) {
     const f32 angle = SPIN_STEP * static_cast<f32>(frame % 8);
@@ -161,10 +162,16 @@ void TurnStick(s32 frame, PlayerState& pad) {
     pad.leftY = static_cast<s32>(sinf(angle) * STICK_MAX);
 }
 
-/** Mario is thin and can roll up, which three turns of the stick have him do. */
+/** One of the game's lessons, which listens to its own move alone. */
+bool IsLesson() {
+    const Player* const mario = pce::features::GetPlayer();
+    return mario != nullptr && (mario->m_LectureMode || ((mario->m_Key.keys.mask | mario->m_Key.modeMask) & wld::fld::player::KEY_JUMP) != 0);
+}
+
+/** Mario is thin and can roll up, which three turns of the stick have him do. Not while a text or a scene has him: the stick is theirs. */
 bool IsThinWithTube() {
-    const wld::fld::player::Player* const mario = pce::features::GetPlayer();
-    return mario != nullptr && mario->m_Pera != nullptr && mario->m_Pera->m_Type == wld::chr::PERA_SLIT && !mario->m_MinigameSlitMode &&
+    Player* const mario = pce::features::GetPlayer();
+    return mario != nullptr && (mario->m_LectureMode || mario->isFree()) && mario->m_Pera != nullptr && mario->m_Pera->m_Type == wld::chr::PERA_SLIT && !mario->m_MinigameSlitMode &&
            pce_HasMove("ITEM_KEY_ROLL");
 }
 
@@ -176,10 +183,15 @@ pce::keys::Filter s_SpinFilter([] { return s_SpinSetting.IsOn(); }, [](PlayerSta
                        : IsThinWithTube()                                   ? Button_ZR : 0;
     const bool isAtRest = abs(pad.leftX) < REST && abs(pad.leftY) < REST;
     if (button == 0 || (pad.buttons & button) == 0 || !isAtRest) {
+        // (a whole turn, or the move has begun: he knows it now, and is told no more)
+        if (s_SpinFrames >= 8 || (s_SpinFrames > 0 && button == 0)) {
+            portDiscoverHintDone("stick_spin", s_SpinHint);
+        }
         s_SpinWait = 0;
         s_SpinFrames = 0;
         return;
     }
+    s_SpinHint = button == Button_B ? 0 : 1;
     if (++s_SpinWait > SPIN_WAIT && s_SpinFrames < SPIN_MAX) {
         if (s_SpinFrames == 0) {
             portDiscoverUsed("stick_spin");
@@ -307,7 +319,7 @@ pce::keys::Filter s_MashFilter([] { return s_MashSetting.IsOn(); }, [](PlayerSta
 });
 
 pce::hud::Painter s_SpinNotice([](pce::hud::Canvas& canvas) {
-    if (s_SpinWait > 20 && s_SpinWait <= SPIN_WAIT) {
+    if (s_SpinWait > 20 && s_SpinWait <= SPIN_WAIT && (IsLesson() || portDiscoverHintIsDone("stick_spin", s_SpinHint) == 0)) {
         canvas.notice(pce::hud::GetText("HOLD_ASSIST_SPIN_NOTICE"));
     }
 });

@@ -16,6 +16,7 @@
 #include "port/replay.h"
 #include "port/runs_game.h"
 #include "port/settings.h"
+#include "port/statesync.h"
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -107,7 +108,10 @@ static void save(void) {
 }
 
 static void load(int date, int logic) {
+    static int sHeldDate, sHeldLogic; /* (the day whose file couldn't be read: what is played meanwhile is added to it) */
     char p[1024];
+    unsigned frames, done;
+    int read;
     FILE* f;
     if (sDate == date && sLogic == logic) {
         return;
@@ -117,12 +121,21 @@ static void load(int date, int logic) {
     }
     sDate = date;
     sLogic = logic;
-    sFrames = sDone = 0;
+    if (sHeldDate != date || sHeldLogic != logic) {
+        sFrames = sDone = 0;
+    }
+    sHeldDate = 0;
     path(p, sizeof(p), date, logic);
-    f = portFopen(p, "r");
+    f = portKeptOpen(p, "r", &read);
+    if (!read) {
+        sDate = 0; /* (there, but it can't be read now: asked for again) */
+        sHeldDate = date;
+        sHeldLogic = logic;
+    }
     if (f != NULL) {
-        if (fscanf(f, "frames %u done %u", &sFrames, &sDone) != 2) {
-            sFrames = sDone = 0;
+        if (fscanf(f, "frames %u done %u", &frames, &done) == 2) {
+            sFrames += frames;
+            sDone = done != 0 ? done : sDone != 0 ? sFrames : 0;
         }
         fclose(f);
     }
@@ -183,7 +196,10 @@ void portDailyFrame(void) {
         return;
     }
     date = portDailyFileDate();
-    if (date == 0 || portReplayPlaying()) {
+    if (date == 0 || portReplayApart()) {
+        if (sUnsaved && portStateSyncCopyHeld()) {
+            save(); /* (from the day's file into a friend's adventure) */
+        }
         return; /* (a playback: not this player's own day) */
     }
     load(date, portDailyFileLogic());

@@ -1,0 +1,188 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Remix (port/settings/features/remix2.cpp, port/src/aurora/remix2_aurora.c, port/src/common/remix2_pc.c), in Deutsch: an English line, then its translation, then a blank line.
+
+As the game
+與原作相同
+
+Your Master Quest set
+你的大師任務組合
+
+Remixed (hard)
+混編（困難）
+
+Remix: fights
+混編：戰鬥
+
+Remix: area traits
+混編：區域特性
+
+Remix: bosses
+混編：頭目
+
+Remix: tell me what changed
+混編：告訴我改了什麼
+
+Remix code
+混編代碼
+
+What's remixed
+混編內容
+
+Seed check:
+種子校驗：
+
+The story with its fights remixed. Remix: new groups of each area's own enemies, and the bosses with new phases. Master Quest: bigger groups, enemies with traits, harder bosses, and a badge to pick at each chapter. From the next room.
+戰鬥經過混編的劇情。混編：每個區域自身敵人的新組合，以及有新階段的頭目。大師任務：更大的敵群、帶特性的敵人、更難的頭目，每個章節可選一枚徽章。從下一個房間起生效。
+
+Which fights the field's enemies lead to: the game's, new groups of the area's own enemies, Master Quest's bigger ones, or a set of your own (Master Quest set). Always in the room's own place.
+場上敵人引發哪種戰鬥：遊戲原有的、區域自身敵人的新組合、大師任務的更大敵群，或你自己的組合（大師任務組合）。始終在房間原本的位置。
+
+Each area's enemies get a trait of their own: a status on their attacks, a boost to start with or a little more HP. Their Tattles say which.
+每個區域的敵人獲得自己的特性：攻擊附帶狀態、開場增益或多一點HP。它們的 Tattle 會說明。
+
+The story's bosses with two new phases as you hurt them, each told before it comes: moves sooner, statuses, helpers from their own area. Hard: more HP, and they hit harder.
+劇情頭目在受傷後會進入兩個新階段，每個階段到來前都會提示：更早出招、狀態異常、來自本區域的幫手。困難：HP更多，攻擊更痛。
+
+A card on coming into each area, and a line in each changed enemy's Tattle.
+進入每個區域時顯示一張卡片，每個被改變的敵人的 Tattle 中加一行說明。
+
+Your remix as a code: share it, or press A to type a friend's. The same code plays the same remix.
+把你的混編變成代碼：分享它，或按A輸入朋友的代碼。相同代碼玩到相同的混編。
+
+The parts, a seed check to compare with friends, and what changes in each area.
+各部分、用於和朋友對比的種子校驗，以及每個區域的變化。
+
+The same code plays the same remix: friends who see the same four items have the same one.
+相同代碼玩到相同的混編：看到同樣四個道具的朋友玩的是同一個。
+
+Code taken: the remix plays from the next room.
+已接受代碼：混編從下一個房間起生效。
+
+That isn't a remix code.
+這不是混編代碼。
+
+Master Quest and Remix as one mode with presets: new enemy groups in each area, traits, bosses with new phases, and a card that says what changed; Adventure > Twists.
+大師任務和混編合為一個帶預設集的模式：每個區域的新敵群、特性、有新階段的頭目，以及說明變化的卡片；冒險 > 變化。
+
+The story's fights are as the game has them.
+劇情戰鬥與原作相同。
+
+Bigger groups of the area's own foes.
+由本區域敵人組成的更大敵群。
+
+Its enemies have traits of their own: Tattle them to see.
+這裡的敵人有自己的特性：用 Tattle 檢視。
+
+Patrols of mixed foes, with a lookout overhead.
+混合敵人的巡邏隊，頭上還有哨兵。
+
+Scouts led by the bigger foes, and rock walls that keep together.
+大個敵人帶領的偵察隊，以及成群結隊的岩石牆。
+
+Bone squads on watch, covered from the air.
+骨頭小隊在站崗，空中還有掩護。
+
+Puffs drifting over the plants in the mist.
+霧中，烏雲飄浮在植物上方。
+
+Invaders bring a helper along, and spiders drop in pairs.
+入侵者帶著幫手，蜘蛛成對落下。
+
+The teams fight as they were booked.
+各隊按預定的賽程對戰。
+
+A flower's song leads the Hyper foes.
+花朵的歌聲帶領著超絕敵人。
+
+Ghosts haunt with beetles, and bats hang in the rafters.
+幽靈與甲蟲一同作祟，蝙蝠倒掛在房樑上。
+
+Swarms in the trees, and flames burning beside the plants.
+樹上成群的敵人，植物旁燃燒著火焰。
+
+Cannon nests with big bombs, and fliers overhead.
+帶著大炸彈的炮台陣地，頭上還有飛行敵人。
+
+Poison cacti with spiked fliers, and storm clouds in threes.
+毒仙人掌配尖刺飛行敵人，雷雲三個一組。
+
+Ice and frost keep together in the cold.
+冰與霜在寒冷中聚在一起。
+
+Moon rocks keep their Yux close.
+月球岩石緊跟著它們的 Yux。
+
+Squads with a scientist behind them.
+身後有科學家的小隊。
+
+Bones with phantom flames, and wizards with chomps.
+骨頭配幽靈火焰，巫師配 Chain Chomp。
+
+Remix: it has %d more HP.
+混編：HP增加%d。
+
+Remix: it has more HP.
+混編：HP增加。
+
+Remix: its attacks do %d more damage.
+混編：攻擊傷害增加%d。
+
+Remix: its attacks can put you to sleep.
+混編：攻擊會讓你睡著。
+
+Remix: its attacks can stop you in place.
+混編：攻擊會讓你停止行動。
+
+Remix: its attacks can make you dizzy.
+混編：攻擊會讓你頭暈。
+
+Remix: its attacks can poison you.
+混編：攻擊會讓你中毒。
+
+Remix: its attacks can confuse you.
+混編：攻擊會讓你混亂。
+
+Remix: its attacks can burn you.
+混編：攻擊會讓你燒傷。
+
+Remix: its attacks can freeze you.
+混編：攻擊會讓你凍結。
+
+Remix: its attacks can shrink you.
+混編：攻擊會讓你縮小。
+
+Remix: its attacks can lower your Attack.
+混編：攻擊會降低你的攻擊力。
+
+Remix: its attacks can lower your Defense.
+混編：攻擊會降低你的防禦力。
+
+Remix: its attacks can slow you down.
+混編：攻擊會讓你變慢。
+
+Remix: it starts the fight with its Defense up.
+混編：開戰時防禦力提升。
+
+Remix: it starts the fight with its Attack up.
+混編：開戰時攻擊力提升。
+
+Remix: it starts the fight charged up.
+混編：開戰時處於蓄力狀態。
+
+Remix: it starts the fight invisible.
+混編：開戰時處於隱身狀態。
+
+Remix: it starts the fight dodgy, so it may dodge your attacks.
+混編：開戰時處於閃避狀態，可能躲開你的攻擊。
+
+Remix: it starts the fight fast, with two moves a turn.
+混編：開戰時處於加速狀態，每回合行動兩次。
+
+Remix: it starts the fight with a boost.
+混編：開戰時帶有增益。
+
+Remix: its attacks pierce Defense.
+混編：攻擊無視防禦。
+
+Remix: its attacks carry an element.
+混編：攻擊帶有屬性。

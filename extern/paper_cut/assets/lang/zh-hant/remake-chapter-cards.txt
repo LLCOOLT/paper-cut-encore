@@ -1,0 +1,16 @@
+# Chapter cards in the remake's style (port/include/port/remake_chapter_card.h, port/settings/features/remake_chapter_cards.cpp) (zh-hant): an English line, then its translation, then a blank line.
+
+Chapter cards
+章節卡片
+
+With the remake's menus on, a chapter's title card hangs down from the top on its cord as the remake's do, moving as your copy of the remake says.
+開啟重製版選單時，章節標題卡會像重製版那樣掛在繩子上從上方垂下，動作按你自己的重製版副本來。
+
+With the remake's menus on, a chapter's title card hangs down from the top as the remake's do.
+開啟重製版選單時，章節標題卡會像重製版那樣從上方垂下。
+
+With the remake's menus on, chapter cards hang down as the remake's do: Settings, Graphics, Remake look and HD.
+開啟重製版選單時，章節卡片會像重製版那樣垂下：設定，圖形，重製版外觀與高畫質。
+
+Needs the remake linked and Remake menus on.
+需要連接重製版並開啟重製版選單。

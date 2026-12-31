@@ -258,8 +258,8 @@ Um arquivo...
 Missing folder
 Pasta ausente
 
-None yet. Add the folder that you extracted from your own copy of the game.
-Nenhum ainda. Adicione a pasta que você extraiu da sua própria cópia do jogo.
+None yet. Add the folder that you extracted from your own copy of the game, its RomFS image (romfs.bin) or its .nup file.
+Nenhum ainda. Adicione a pasta que você extraiu da sua própria cópia do jogo, a imagem RomFS dela (romfs.bin) ou o arquivo .nup dela.
 
 Add the folder of your copy of the game to play.
 Adicione a pasta da sua cópia do jogo para jogar.
@@ -411,12 +411,6 @@ O arquivo não pode ser lido ou é grande demais.
 The game's files can't be read any more:
 Os arquivos do jogo não podem mais ser lidos:
 
-The graphics card stopped twice in a few minutes.
-A placa de vídeo parou duas vezes em poucos minutos.
-
-The graphics card stopped, so Paper Cut has to close. Open it again to go on.
-A placa de vídeo parou, então o Paper Cut precisa fechar. Abra de novo para continuar.
-
 The key fits, but this door isn't meant to open yet. Win more matches first!
 A chave serve, mas esta porta ainda não deve abrir. Vença mais lutas primeiro!
 
@@ -440,9 +434,6 @@ Esta imagem não pode ser lida.
 
 Using the host's settings
 Usando as configurações do anfitrião
-
-Where you were is kept.
-O lugar onde você estava fica guardado.
 
 You have a bad feeling about this... Something you'll need after this fight isn't with you yet!
 Você tem um mau pressentimento... Ainda falta algo de que vai precisar depois desta luta!
@@ -509,9 +500,6 @@ O mundo próprio do Paper Cut
 
 Slots of the game "Paper Cut" play here: achievements and Paper Cut's own places. The game's own places need the open world, which this game hasn't got.
 Aqui jogam os slots do jogo "Paper Cut": conquistas e os lugares do Paper Cut. Os lugares do próprio jogo precisam do mundo aberto, que este jogo não tem.
-
-%s: no room for %d. Remove some of yours, and they join at the next start.
-%s: sem espaço para %d. Remova alguns seus, e eles entram no próximo início.
 
 What's new in Paper Cut Encore %s
 Novidades do Paper Cut Encore %s
@@ -963,8 +951,8 @@ Procurando os arquivos do seu jogo.
 Reading your own files, on this device only.
 Lendo seus arquivos, só neste dispositivo.
 
-Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.
-Paper Cut Encore roda Paper Mario: The Thousand-Year Door como programa nativo, sem emulador. Você precisa da sua cópia do jogo de Nintendo Switch, versão 1.0.0 ou 1.0.1: a pasta que você extraiu dele.
+Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it, its RomFS image or its .nup file.
+Paper Cut Encore roda Paper Mario: The Thousand-Year Door como programa nativo, sem emulador. Você precisa da sua cópia do jogo de Nintendo Switch, versão 1.0.0 ou 1.0.1: a pasta que você extraiu dele, a imagem RomFS ou o arquivo .nup.
 
 Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.
 As opções, modos e extras do Paper Cut no próprio remake. Se não mudar nada, o jogo é como sempre foi.
@@ -2025,21 +2013,6 @@ Do jogo (900 linhas)
 6K (3240 lines)
 6K (3240 linhas)
 
-Side bar counters
-Contadores laterais
-
-Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, Tattles and recipes too.
-Onde a imagem tem barras ao lado, contam as Star Pieces e Shine Sprites achados. Jogo todo conta também insígnias, Tattles e receitas.
-
-Tracker counts
-O que conta
-
-What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.
-O que o rastreador de Star Pieces e Shine Sprites conta. Jogo todo conta também insígnias e Tattles.
-
-Whole game
-Jogo todo
-
 Pictures a second
 Imagens por segundo
 
@@ -2079,17 +2052,14 @@ Muito tarde
 Mario can't go there now.
 Mario não pode ir lá agora.
 
-Not yet: a match is booked. Go with the guard.
-Ainda não: há uma luta marcada. Vá com o guarda.
-
 The game's (16:9)
 Do jogo (16:9)
 
 Paper Cut Encore could not start
 O Paper Cut Encore não pôde iniciar
 
-That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your own copy into a folder first, and choose that folder.
-Isso é um pacote do jogo. O Paper Cut Encore não abre pacotes: primeiro extraia os arquivos do jogo (o RomFS) da sua própria cópia para uma pasta e escolha essa pasta.
+That is a game package, and those are encrypted. Paper Cut Encore opens none and asks for no keys. It needs the game's files from your own copy: extracted into a folder, as one plain RomFS image (romfs.bin) or in a .nup file.
+Isso é um pacote do jogo, e eles são criptografados. O Paper Cut Encore não abre nenhum e não pede chaves. Ele precisa dos arquivos do jogo da sua própria cópia: extraídos em uma pasta, como uma única imagem RomFS simples (romfs.bin) ou em um arquivo .nup.
 
 The game isn't in that folder. Choose the folder you extracted from your own copy of the game: sound, ui, character and map are right inside it.
 O jogo não está nessa pasta. Escolha a pasta que você extraiu da sua própria cópia do jogo: sound, ui, character e map ficam logo dentro dela.
@@ -2099,3 +2069,102 @@ Esta versão do jogo não é compatível. O Paper Cut Encore precisa da versão 
 
 This device's graphics chip can't draw all of the game: characters and objects will be missing.
 O chip gráfico deste aparelho não consegue desenhar o jogo todo: vão faltar personagens e objetos.
+
+Erase
+Apagar
+
+Some of what you changed counts from the next start: close the app and open it again.
+Algumas mudanças valem a partir do próximo início: feche o aplicativo e abra de novo.
+
+You chose another copy of the game. Close the app and open it again to play that one. Until then the one from before goes on.
+Você escolheu outra cópia do jogo. Feche o aplicativo e abra de novo para jogar com ela. Até lá, a anterior continua.
+
+Press <icon PAD_Z_ON 0.6 1 2 6>\nwhen the gauge is high!
+Aperte <icon PAD_Z_ON 0.6 1 2 6>\nquando a barra estiver alta!
+
+The game's RomFS image (romfs.bin) or .nup file, a Paper Mario 64 ROM, or a file of another of your games
+A imagem RomFS do jogo (romfs.bin) ou o arquivo .nup dele, uma ROM de Paper Mario 64 ou um arquivo de outro dos seus jogos
+
+That file isn't the game. Choose the folder you extracted from your own copy of the game, its plain RomFS image (romfs.bin) or its .nup file.
+Esse arquivo não é o jogo. Escolha a pasta que você extraiu da sua própria cópia do jogo, a imagem RomFS simples dela (romfs.bin) ou o arquivo .nup dela.
+
+That file is damaged, or wasn't copied to its end. Make it again from your own copy of the game.
+Esse arquivo está danificado ou não foi copiado até o fim. Faça-o de novo a partir da sua própria cópia do jogo.
+
+That file can't be read. Close other programs that use it, or copy it here again.
+Esse arquivo não pode ser lido. Feche outros programas que o usam ou copie-o para cá de novo.
+
+Android doesn't let Paper Cut Encore read that file where it is. Choose the folder that it lies in instead, and allow the access to files.
+O Android não deixa o Paper Cut Encore ler esse arquivo onde ele está. Em vez disso, escolha a pasta em que ele está e permita o acesso aos arquivos.
+
+Put that file into this app's own folder first (Files, On My iPhone, PC Encore). It is found there by itself.
+Primeiro coloque esse arquivo na pasta deste aplicativo (Arquivos, No Meu iPhone, PC Encore). Lá ele é encontrado sozinho.
+
+That is only the update. The folder of the game itself is needed as well.
+Isso é só a atualização. A pasta do próprio jogo também é necessária.
+
+Some of the game's files are missing in that folder. Extract the whole game again, together with its update.
+Faltam arquivos do jogo nessa pasta. Extraia o jogo inteiro de novo, junto com a atualização.
+
+The folder with your game isn't there any more. Choose it again.
+A pasta do seu jogo não está mais lá. Escolha-a de novo.
+
+The game and its update are read together, as version 1.0.1.
+O jogo e a atualização são lidos juntos, como versão 1.0.1.
+
+This is version 1.0.0, and it plays as it is. If you have extracted the update as well, add its folder the same way.
+Esta é a versão 1.0.0, e ela funciona como está. Se você também extraiu a atualização, adicione a pasta dela do mesmo jeito.
+
+This is version 1.0.0, and it plays as it is. The update lies beside it. To play version 1.0.1, add that folder as well: %s
+Esta é a versão 1.0.0, e ela funciona como está. A atualização está ao lado. Para jogar a versão 1.0.1, adicione também essa pasta: %s
+
+The update is added to your game, which is version 1.0.1 now.
+A atualização foi adicionada ao seu jogo, que agora é a versão 1.0.1.
+
+Your game has this update already.
+Seu jogo já tem essa atualização.
+
+That is only the update. It is remembered: now add the folder of the game itself.
+Isso é só a atualização. Ela fica guardada: agora adicione a pasta do próprio jogo.
+
+Paper Cut Encore needs a graphics card with Vulkan 1.3.
+O Paper Cut Encore precisa de uma placa de vídeo com Vulkan 1.3.
+
+No graphics card with Vulkan was found.
+Nenhuma placa de vídeo com Vulkan foi encontrada.
+
+Found: %s, without Vulkan.
+Encontrada: %s, sem Vulkan.
+
+Found: %s, with Vulkan %s.
+Encontrada: %s, com Vulkan %s.
+
+Its driver lacks: %s.
+Falta ao driver dela: %s.
+
+On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it.
+Em um celular ou tablet, só uma atualização do sistema pode trazer um driver mais novo, e muitos antigos nunca a recebem.
+
+This card is too old: no driver for it has Vulkan 1.3. The game needs a newer card or another computer.
+Esta placa é antiga demais: nenhum driver dela tem Vulkan 1.3. O jogo precisa de uma placa mais nova ou de outro computador.
+
+The card is new enough, but its driver is too old or isn't installed. Get the newest driver from the maker of the card, then try again.
+A placa é nova o bastante, mas o driver é antigo demais ou não está instalado. Baixe o driver mais recente do fabricante da placa e tente de novo.
+
+Update the driver of your graphics card and try again. If this message comes back, the card is too old.
+Atualize o driver da sua placa de vídeo e tente de novo. Se esta mensagem voltar, a placa é antiga demais.
+
+Paper Cut Encore's settings: the gear in the Start menu, or {SETTINGS}.
+As configurações do Paper Cut Encore: a engrenagem no menu Start, ou {SETTINGS}.
+
+Paper Cut Encore's settings: the gear in the Start menu, or the three-bar button.
+As configurações do Paper Cut Encore: a engrenagem no menu Start, ou o botão de três barras.
+
+Menus in Traditional Chinese, and fan translations of the game under Text language.
+Menus em chinês tradicional, e traduções de fãs do jogo em Idioma do texto.
+
+The game and its update can stay in two folders, and a RomFS image or a .nup works too.
+O jogo e a atualização podem ficar em duas pastas, e uma imagem RomFS ou um .nup também serve.
+
+The game no longer closes in rooms where no partner is with Mario.
+O jogo não fecha mais em salas onde Mario está sem parceiro.

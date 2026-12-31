@@ -65,9 +65,11 @@ void ChangePortable() {
         // What is there from an earlier time stays, under what comes now, in a backup of its own.
         stdfs::create_directories(data / "save", error);
         const std::string here = stdfs::absolute(shared::GetSaveFolder(), error).u8string();
-        const stdfs::path games = shared::GetSaveFolder().parent_path() / "games.txt";
-        if (stdfs::exists(games, error)) {
-            stdfs::copy_file(games, data / "games.txt", stdfs::copy_options::overwrite_existing, error);
+        for (const char* name : {"games.txt", "updates.txt"}) {  // (which copy of the game: host/src/known_games.h)
+            const stdfs::path games = shared::GetSaveFolder().parent_path() / name;
+            if (stdfs::exists(games, error)) {
+                stdfs::copy_file(games, data / name, stdfs::copy_options::overwrite_existing, error);
+            }
         }
         isDone = shared::WriteLines(data / "save" / "move_from.txt", {here}) && shared::WriteLines(marker, {"Paper Cut Encore keeps everything in the folder data beside this file."});
     }

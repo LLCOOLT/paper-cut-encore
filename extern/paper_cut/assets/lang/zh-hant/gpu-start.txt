@@ -1,0 +1,5 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# A graphics API that ended the game while it started, passed over (port/src/aurora/gpu_start_aurora.c): see tools/port/gen_lang.py
+
+Last time, Paper Cut closed while starting its graphics with %s: the graphics driver stopped it. This time it uses %s instead, and will from now on.\n\nTo try %s again, update your graphics driver (from the maker of your graphics card or PC), then change Settings > Graphics > Graphics API.
+上次 Paper Cut 在用%s啟動圖形時關閉了：顯示卡驅動中止了它。這次改用%s，之後也會一直使用。\n\n要再次嘗試%s，請更新你的顯示卡驅動（從顯示卡或電腦的製造商處獲取），然後更改「設定 > 圖形 > 圖形API」。

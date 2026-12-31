@@ -248,8 +248,9 @@ const char* portDailyRulesOther(int date);
  * (daily.cpp; not headless) */
 const char* portDailyRuleMoved(int date);
 const char* portDailyMovedText(void);
-/* ... in a friend's room, of its host's rules that are easier than the day's: those in place in the player's own file
- * (shared: every one of the host's, on which a battle shared there is fought), and what he is told before he fights on them */
+/* in a friend's room: the first of its host's rules that is easier than that day's, NULL none: of those in place in the
+ * player's own file (shared 0), or of all that a battle shared there is fought on (1); and what he is told of it before he
+ * fights (daily.cpp; not headless) */
 const char* portDailyRuleRoom(int date, int shared);
 const char* portDailyRoomText(void);
 const char* portDailyOtherText(void);
@@ -297,6 +298,9 @@ int portBingoDone(int i);
  * the room's answer (bingo.cpp). */
 int portBingoOwner(int i);
 void portBingoSetOwner(int i, int owner);
+/* The card just made is one for everyone in the host's adventure (bingo.cpp portBingoTeam): in a guest's game the
+ * host's world marks it, not their own file; any other card is the player's own, and that world marks nothing on it. */
+void portBingoSetTeam(void);
 /* In a lockout room: only squares this player owns count for its lines. */
 void portBingoSetLockout(int on);
 /* The lockout room joined (bingo.cpp): its code, "" none; and out of it, the card kept. */

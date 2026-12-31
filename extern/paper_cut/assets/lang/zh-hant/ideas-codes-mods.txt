@@ -1,0 +1,154 @@
+# Setup codes as pictures, Try a mod, the makers' shelf and mod notes (code_cards.cpp, mods_try.cpp, mods_shelf.cpp, mod_notes.cpp), in zh-hant: an English line, then its translation, then a blank line.
+
+Show as a picture
+顯示為圖片
+
+Code as a picture
+代碼圖片
+
+Scan it with a phone's camera to get the code, or save the picture to share it.
+用手機相機掃描即可獲得代碼，也可以儲存圖片來分享。
+
+Too long for a picture: share the code as text.
+太長，無法做成圖片：請以文字分享代碼。
+
+Save the picture...
+儲存圖片...
+
+Picture saved.
+圖片已儲存。
+
+The picture couldn't be saved there.
+無法把圖片儲存到那裡。
+
+PNG picture
+PNG 圖片
+
+Scan it with a phone's camera to get the code.
+用手機相機掃描即可獲得代碼。
+
+{A}: save the picture. {X}: copy the code. {B}: back.
+{A}：儲存圖片。{X}：複製代碼。{B}：返回。
+
+{X}: copy the code. {B}: back.
+{X}：複製代碼。{B}：返回。
+
+Show the code as a picture
+將代碼顯示為圖片
+
+Your settings' code on a card with a QR code: scan it with a phone, or save the picture.
+你的設定代碼印在帶二維碼的卡片上：用手機掃描，或儲存圖片。
+
+Permalink as a picture
+永久連結圖片
+
+The permalink on a card with a QR code: scan it with a phone, or save the picture.
+永久連結印在帶二維碼的卡片上：用手機掃描，或儲存圖片。
+
+Try a mod...
+試用模組...
+
+Trying
+試用中
+
+Trying it: it goes when Paper Cut closes (to mods_old, nothing deleted). Keep it to install it for good.
+試用中：Paper Cut 關閉後它會移走（移到 mods_old，不會刪除）。選擇保留即可正式安裝。
+
+Trying it: it goes when Paper Cut closes. Keep it to install it for good.
+試用中：Paper Cut 關閉後它會移走。選擇保留即可正式安裝。
+
+Kept: it's installed for good.
+已保留：已正式安裝。
+
+It's installed already.
+它已經安裝了。
+
+A folder of several mods: try them one at a time.
+一個資料夾裡有多個模組：請一個一個試用。
+
+One texture isn't a mod: add it to a texture pack.
+單張貼圖不是模組：請把它加入貼圖包。
+
+A cheat code list becomes settings: install it instead.
+金手指列表會變成設定：請改為安裝。
+
+A character pack is read as the game starts: install it instead.
+角色包在遊戲啟動時讀取：請改為安裝。
+
+That isn't a mod Paper Cut knows.
+這不是 Paper Cut 認識的模組。
+
+Made by %s
+作者：%s
+
+Their page
+作者主頁
+
+More by them
+更多作品
+
+Texture pack
+貼圖包
+
+Lua mod
+Lua 模組
+
+Their page opens in your web browser. More by them searches Browse for their name. Paper Cut never downloads anything from here.
+作者主頁會在你的網頁瀏覽器中開啟。「更多作品」會在瀏覽中搜尋作者的名字。Paper Cut 絕不會從這裡下載任何東西。
+
+Mod notes
+模組記錄
+
+Each save keeps which mods were on. A file's card in the file select warns when one of its mods is missing or changed.
+每個存檔都會記下當時開啟了哪些模組。檔案選擇中，若某個檔案用過的模組缺失或有變化，它的卡片會提醒。
+
+File %d: played with no mods.
+檔案 %d：未使用模組。
+
+File %d: played with %s.
+檔案 %d：使用了 %s。
+
+Missing or off now: %s
+現在缺失或已關閉：%s
+
+Another version now: %s
+現在是其他版本：%s
+
+No file on the card has notes yet: they are made as you save.
+記憶卡上的檔案還沒有記錄：儲存時就會生成。
+
+Mods missing
+缺少模組
+
+Mods changed
+模組有變
+
+Played with mods missing or off now: %s
+使用過的模組現在缺失或已關閉：%s
+
+Played with other versions of mods: %s
+使用過的模組現在是其他版本：%s
+
+Codes as pictures
+代碼圖片化
+
+A setup code, permalink or level code shown as a card with a QR code, to scan or save as a picture.
+把設定代碼、永久連結或關卡代碼顯示在帶二維碼的卡片上，可掃描或儲存為圖片。
+
+Try a mod
+試用模組
+
+Mods > Try a mod: a mod installed for this session only; it goes at the next start unless you keep it.
+模組 > 試用模組：只在本次執行中安裝的模組；除非保留，下次啟動時會移走。
+
+Makers' shelf
+作者書架
+
+Mods: who made your mods and packs, with their pictures and the ways to find more by them.
+模組：誰做了你的模組和資源包，附帶圖片，以及找到他們更多作品的方式。
+
+Each save keeps which mods were on, and its card warns when one is missing.
+每個存檔都會記下開啟了哪些模組，缺少時它的卡片會提醒。
+
+%s is a game, not a mod. Link it in Games and mods > Your games.
+%s 是遊戲，不是模組。請在「遊戲與模組 > 你的遊戲」中關聯。

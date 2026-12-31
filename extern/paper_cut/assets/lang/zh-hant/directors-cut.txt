@@ -1,0 +1,152 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Director's Cut: see tools/port/gen_lang.py
+
+Director's Cut
+導演剪輯版
+
+Content the game's code still has but never uses, put back: cut badges sold for coins in Rogueport's plaza, enemies and battles nothing starts, the Red Buzzy family, a level-up confirmation and three lost sewer rooms. Each has a page in the Director's Cut journal below. Its enemies and battles from the next room.
+遊戲代碼中仍存在但從未使用的內容，重新放回：在Rogueport廣場用金幣出售的被刪徽章、從未出現的敵人和戰鬥、Red Buzzy 家族、升級確認，以及三個失落的下水道房間。每項在下方的導演剪輯版日誌中都有一頁。其中的敵人和戰鬥從下一個房間開始。
+
+Director's Cut journal
+導演剪輯版日誌
+
+Mega Jump
+Mega Jump
+
+Mega Smash
+Mega Smash
+
+Mega Quake
+Mega Quake
+
+Super Charge
+Super Charge
+
+Super Charge P
+Super Charge P
+
+Triple Dip
+Triple Dip
+
+Lucky Start P
+Lucky Start P
+
+Wear this to use Mega Jump, a mighty stomp. It costs 6 FP. A move cut from the original game.
+裝備後可使用Mega Jump，一記強力踩踏。消耗6 FP。原版遊戲中被刪除的招式。
+
+Wear this to use Mega Smash, a heavy hammer blow. A move cut from the original game.
+裝備後可使用Mega Smash，一記沉重的鎚擊。原版遊戲中被刪除的招式。
+
+Wear this to use Mega Quake, which shakes every enemy on the ground. It costs 7 FP. A move cut from the original game.
+裝備後可使用Mega Quake，震動地面上的所有敵人。消耗7 FP。原版遊戲中被刪除的招式。
+
+Wear this to use Super Charge, which builds up more attack power than Charge. A move cut from the original game.
+裝備後可使用 Super Charge，比蓄力積攢更多攻擊力。原版遊戲中被刪除的招式。
+
+Wear this to let your partner use Super Charge, which builds up more attack power than Charge. A move cut from the original game.
+裝備後同伴可使用 Super Charge，比蓄力積攢更多攻擊力。原版遊戲中被刪除的招式。
+
+Wear this to use three items in one turn. It costs 8 FP. Cut from the original game, where only two Double Dips gave it.
+裝備後可在一回合內使用三個道具。消耗8 FP。原版遊戲中被刪除，那時只能靠兩個 Double Dip 實現。
+
+Wear this to give your partner a lucky bonus at the start of each battle. Cut from the original game.
+裝備後同伴在每場戰鬥開始時獲得幸運加成。原版遊戲中被刪除。
+
+A mighty stomp. 6 FP.
+強力踩踏。6 FP。
+
+A heavy hammer blow.
+沉重的鎚擊。
+
+Shakes every enemy on the ground. 7 FP.
+震動地面上的所有敵人。7 FP。
+
+Charge up more than with Charge.
+比蓄力積攢更多。
+
+Your partner charges up more.
+同伴積攢更多力量。
+
+Use three items in one turn. 8 FP.
+一回合使用三個道具。8 FP。
+
+A lucky bonus for your partner at the start.
+開始時給同伴幸運加成。
+
+Builds up more attack power than Charge.
+比蓄力積攢更多攻擊力。
+
+Boggly Woods' other enemies
+神秘森林的另一組敵人
+
+Boggly Woods has a second set of enemy groups in its data, Clefts with Pale Piranhas among others, chosen by a flag nothing in the game ever sets. With Director's Cut its field enemies draw from that set.
+神秘森林的資料中有第二組敵人組合，其中包括 Cleft 和 Pale Piranha 等，由一個遊戲中從未設定的標誌選擇。開啟導演剪輯版後，野外敵人會從這組中抽取。
+
+Auto Command
+Auto Command
+
+Wear this and every Action Command, Mario's and your partner's, does itself, perfectly. Cut from the original game.
+裝備後，瑪利歐和同伴的所有動作指令都會自動完美完成。原版遊戲中被刪除。
+
+Every Action Command does itself.
+所有動作指令自動完成。
+
+Hooktail Castle's third Dull Bones
+轟巴巴城堡的第三隻 Dull Bones
+
+The room with the floating blocks names its two Dull Bones "2" and "3", and the castle's data still has the battle a first one would fight: two Dull Bones. With Director's Cut he walks the room again.
+有浮空方塊的房間把其中兩隻 Dull Bones 命名為「2」和「3」，而城堡的資料仍保留著第一隻會進行的戰鬥：兩隻 Dull Bones。開啟導演剪輯版後，它會再次在房間裡走動。
+
+The Creepy Steeple's lost Swoopers and Boos
+驚魂寺院失落的 Swooper 和 Boo
+
+The Steeple's data has battles for two Swoopers on the stairs and two Boos in the room with the big chest, but nothing ever placed them there. With Director's Cut they haunt those rooms.
+Steeple 的資料中有樓梯上兩隻 Swooper 和大寶箱房間中兩隻 Boo 的戰鬥，但從未被放置在那裡。開啟導演剪輯版後，它們會在那些房間出沒。
+
+Four Fuzzies on Keelhaul Key
+熱帶小島上的四隻 Fuzzy
+
+The jungle's Green Fuzzies come in ones, twos and threes, and the island's data has a group of four after them that no fight ever picks. With Director's Cut a Fuzzy may bring three friends.
+叢林中的綠色 Fuzzy 會以一隻、兩隻或三隻出現，而島嶼的資料中還有一組從未被選中的四隻組合。開啟導演剪輯版後，Fuzzy 可能會帶上三個朋友。
+
+"Is this OK?" at a level up
+升級時的「這樣可以嗎？」
+
+After a level up's choice of HP, FP or BP, the game has a box asking "Is this OK?", its text on every disc, but it never opens. With Director's Cut it does, so a slip of the stick can be taken back.
+升級選擇HP、FP或BP之後，遊戲中有一個詢問「這樣可以嗎？」的對話框，每張光碟裡都有其文字，但從未開啟過。開啟導演剪輯版後它會出現，搖桿誤操作也能撤回。
+
+The Red Buzzy family
+Red Buzzy 家族
+
+The Glitz Pit's Tiny Spinies are Red Spike Tops, and the game has three more red Buzzies that never fight: the Red Buzzy, the Red Parabuzzy and the Red Spiky Parabuzzy, their battle code left behind in a test module. With Director's Cut the Tiny Spinies' match is the whole family, and Goombella has a Tattle for each (they stay out of the Tattle Log, which never had pages for them).
+鬥技場的刺刺搭檔是 Red Spike Top，而遊戲中還有三種從未參戰的 Red Buzzy：Red Buzzy、Red Parabuzzy 和 Red Spiky Parabuzzy，它們的戰鬥代碼遺留在一個測試模組中。開啟導演剪輯版後，刺刺搭檔的比賽會出現整個家族，Goombella 對每一種都有 Tattle（它們不會進入 Tattle Log，那裡從來沒有它們的頁面）。
+
+Three lost pipe rooms in the sewers
+下水道中三個失落的水管房間
+
+In the room before the Pit of 100 Trials is a pipe Mario only ever comes out of ("You can't enter from here!"). It was the way into three small pipe rooms, each still on the disc with its map and script but left out of the game. With Director's Cut it takes Mario down into them, two chests and all, and back out.
+100層地下城前的房間裡有一根瑪利歐只會從中出來的水管（「無法從這裡進入！」）。它原本通往三個小水管房間，每個房間的地圖和腳本仍在光碟上，但未被收入遊戲。開啟導演剪輯版後，它會帶瑪利歐下去，連同兩個寶箱，然後再出來。
+
+That's a Red Buzzy.\nIt's a Buzzy Beetle with a\nshell that's way tougher.
+這是 Red Buzzy。\n是龜殼硬得多的\nBuzzy Beetle。
+
+Max HP is 5, Attack is 3, and\nDefense is 4.
+最大HP為5，攻擊力為3，\n防禦力為4。
+
+Fire and explosions don't hurt\nit at all, but if we flip it\nover, its Defense drops to 0.
+火焰和爆炸對它完全無效，\n但如果把它翻過來，\n防禦力就會降到0。
+
+Funny... I've never read about\nthese anywhere. Where have\nthey been hiding?
+奇怪……我從沒在任何地方\n讀到過這些。它們一直\n藏在哪裡呢？
+
+That's a Red Parabuzzy.\nIt's a Red Buzzy with wings.
+這是 Red Parabuzzy。\n是長了翅膀的 Red Buzzy。
+
+Fire and explosions don't hurt\nit. Knock it out of the air,\nand it's a Red Buzzy again.
+火焰和爆炸對它無效。\n把它從空中打下來，\n它就變回 Red Buzzy。
+
+That's a Red Spiky Parabuzzy.\nIt's a Red Spike Top with\nwings. Ugh!
+這是 Red Spiky Parabuzzy。\n是長了翅膀的\nRed Spike Top。呃！
+
+Don't jump on that spike!\nKnock it down first, then\nflip it over.
+別跳到那根尖刺上！\n先把它打下來，\n再把它翻過來。

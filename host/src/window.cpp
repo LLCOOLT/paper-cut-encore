@@ -645,6 +645,8 @@ int GetReturnCount() { return 0; }
 void SetBackgroundDrainCallback(void (*)()) {}
 
 void SetBackgroundSave(void (*)(), bool (*)()) {}
+void SetKeepsRunning(bool) {}
+bool IsWindowUnseen() { return false; }
 
 void SetDropCallback(void (*fn)(const char* path)) { gfx::s_Drop.store(fn); }
 
@@ -698,6 +700,8 @@ SDL_Window* s_Window = nullptr;
 std::atomic<bool> s_InFront{true};
 std::atomic<bool> s_Backgrounded{false};
 std::atomic<int> s_Returns{0};
+std::atomic<bool> s_KeepsRunning{false};  // SetKeepsRunning
+std::atomic<bool> s_IsUnseen{false};      // IsWindowUnseen
 std::atomic<void (*)()> s_BackgroundDrain{nullptr};
 std::atomic<void (*)(const char* path)> s_Drop{nullptr};  // files dropped on the window
 std::atomic<void (*)()> s_BackgroundSave{nullptr};
@@ -1176,11 +1180,18 @@ void RunWindowHostLoop(const std::string& title, int width, int height, bool isF
     gfx::s_Backgrounded.store(pce_ios_is_backgrounded());
 #endif
     auto lifecycleWatch = [](void*, SDL_Event* ev) -> bool {
+#if defined(__APPLE__) && defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE
+        // An iPhone says "will" for a mere Control Centre or a call's banner as well: "did" follows only when the app is really left.
+        const bool isLeft = ev->type == SDL_EVENT_DID_ENTER_BACKGROUND ||
+                            (ev->type == SDL_EVENT_WILL_ENTER_BACKGROUND && !gfx::s_KeepsRunning.load());
+#else
+        const bool isLeft = ev->type == SDL_EVENT_WILL_ENTER_BACKGROUND || ev->type == SDL_EVENT_DID_ENTER_BACKGROUND;
+#endif
         // First of all: the game's thread stops with s_Backgrounded, and the system may end the program without another word.
-        if (ev->type == SDL_EVENT_WILL_ENTER_BACKGROUND && !gfx::s_Backgrounded.load() && !gfx::s_IsLent.load()) {
+        if (isLeft && !gfx::s_Backgrounded.load() && !gfx::s_IsLent.load()) {
             gfx::SaveForBackground();
         }
-        if (ev->type == SDL_EVENT_WILL_ENTER_BACKGROUND || ev->type == SDL_EVENT_DID_ENTER_BACKGROUND) {
+        if (isLeft) {
             gfx::s_Backgrounded.store(true);
             gfx::s_InFront.store(false);
             if (auto drain = gfx::s_BackgroundDrain.load()) {
@@ -1206,6 +1217,10 @@ void RunWindowHostLoop(const std::string& title, int width, int height, bool isF
     while (!gameDone.load()) {
         gfx::DrainMainTasks();
         gfx::FollowTyping(gfx::s_Window);
+#if defined(__APPLE__) && !(defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE)
+        gfx::s_IsUnseen.store(gfx::s_Window != nullptr &&
+                              (SDL_GetWindowFlags(gfx::s_Window) & (SDL_WINDOW_MINIMIZED | SDL_WINDOW_HIDDEN | SDL_WINDOW_OCCLUDED)) != 0);
+#endif
         if (gfx::s_PlaceChangedAt != 0 && SDL_GetTicks() - gfx::s_PlaceChangedAt > 600) {
             gfx::SavePlace(gfx::s_Window);  // it stands still
         }
@@ -1276,9 +1291,12 @@ void RunWindowHostLoop(const std::string& title, int width, int height, bool isF
                     gfx::UpdatePixelSize(gfx::s_Window);
                     break;
                 case SDL_EVENT_WILL_ENTER_BACKGROUND:
-                    gfx::s_Backgrounded.store(true);
-                    gfx::s_InFront.store(false);
-                    audio::SetPaused(true);
+                case SDL_EVENT_DID_ENTER_BACKGROUND:
+                    // (lifecycleWatch has held the game, unless it goes on behind what lies over it)
+                    if (gfx::s_Backgrounded.load()) {
+                        gfx::s_InFront.store(false);
+                        audio::SetPaused(true);
+                    }
                     ResetTouchState();
                     break;
                 case SDL_EVENT_DID_ENTER_FOREGROUND:
@@ -1388,6 +1406,8 @@ bool LendWindow(const std::function<void()>& use) {
 
 bool IsAppBackgrounded() { return gfx::s_Backgrounded.load(); }
 int GetReturnCount() { return gfx::s_Returns.load(); }
+void SetKeepsRunning(bool keepsRunning) { gfx::s_KeepsRunning.store(keepsRunning); }
+bool IsWindowUnseen() { return gfx::s_IsUnseen.load(); }
 
 void SetBackgroundDrainCallback(void (*fn)()) { gfx::s_BackgroundDrain.store(fn); }
 
@@ -1430,6 +1450,8 @@ bool IsAppBackgrounded() { return false; }
 int GetReturnCount() { return 0; }
 void SetBackgroundDrainCallback(void (*)()) {}
 void SetBackgroundSave(void (*)(), bool (*)()) {}
+void SetKeepsRunning(bool) {}
+bool IsWindowUnseen() { return false; }
 void SetDropCallback(void (*)(const char* path)) {}
 }  // namespace host
 }  // namespace pce

@@ -1,0 +1,13 @@
+# Wheel on L (port/settings/features/partner_wheel.cpp): an English line, then its translation, then a blank line.
+
+Wheel on L
+輪盤用L
+
+The Partner wheel ({SWAP}) opens on the controller's L, as in the remake, and Paper notes take the left stick press. A button you chose on the Bindings page stays yours. Off puts the wheel back on the left stick press.
+夥伴輪盤（{SWAP}）像重製版一樣用控制器的L鍵開啟，紙條改用按下左搖桿。你在按鍵設定頁選的按鍵保持不變。 關閉後，輪盤恢復為按下左搖桿。
+
+Wheels
+輪盤
+
+Your controller's L stays yours: Wheel on L is off. Controls > Wheels.
+控制器的L鍵保持不變：「輪盤用L」已關閉。操作 > 輪盤。

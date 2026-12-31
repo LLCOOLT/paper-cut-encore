@@ -1,0 +1,2 @@
+TATTLE_ALERT_TITLE = 圖鑑提醒
+TATTLE_ALERT_TEXT = 注意！這裡可能有再也遇不到的敵人。\n之後也可能在教授的垃圾桶裡找到它的資料。

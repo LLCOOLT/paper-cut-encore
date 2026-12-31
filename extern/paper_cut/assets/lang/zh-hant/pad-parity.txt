@@ -1,0 +1,29 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Controller and touch parity (port/settings/features/qol.cpp, pad_keyboard.cpp, pm64_media.cpp, port/settings/settings_ui.cpp, port/src/aurora/pm64_journal_aurora.c), in Deutsch: an English line, then its translation, then a blank line.
+
+Where to next?
+接下來去哪裡？
+
+Turn Partner hint on first.
+請先開啟「同伴提示」。
+
+Ask your partner
+問問同伴
+
+The partner says where the story goes next, as {HINT} does.
+同伴會告訴你劇情接下來往哪裡走，和 {HINT} 一樣。
+
+%s saves to slot 1, %s loads it.
+%s 存到欄位1，%s 讀取。
+
+%s type   %s delete   %s space   %s Shift   %s done
+%s 輸入   %s 刪除   %s 空格   %s Shift   %s 完成
+
+A Paper Mario boss
+Paper Mario 系列的頭目
+
+Not tattled yet. Have Goombella tattle this Paper Mario boss in its fight.
+尚未使用 Tattle。請在戰鬥中讓 Goombella 對這個 Paper Mario 頭目使用 Tattle。
+
+Bosses: %d of %d tattled
+頭目：已記錄 %d / %d

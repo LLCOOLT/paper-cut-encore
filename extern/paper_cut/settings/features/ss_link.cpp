@@ -73,6 +73,13 @@ void linkDone(void* user, int) {
   sLastCode = r;
   sLastPath = path;
   sOutcome = j->why;
+  if (r == PORT_SS_NOT_3DS) { // (what it is instead, when it's known: an archive, another game's file)
+    if (const char* advice = portYourGamesAdvice(path.c_str(), PORT_GAME_NONE)) {
+      sOutcome = advice;
+      std::printf("[ss] said: %s\n", advice);
+      std::fflush(stdout);
+    }
+  }
   if (r == PORT_SS_LINKED) {
     sNoticeFrames = 165;
     std::printf("[ss] linked from the menu: %s\n", path.c_str());

@@ -1,0 +1,73 @@
+# PM64 reunions (port/src/common/inn_chats_pc.c, port/settings/features/pm64_reunions.cpp) (zh-hant): an English line, then its translation, then a blank line. {1}..{7} are the TTYD partners' names from the disc (2 Koops, 3 Bobbery, 6 Vivian, 1 Goombella), {A} {B} {C} {H} the Paper Mario 64 partners' from the player's ROM (Goombario, Kooper, Bombette, Bow): keep them. Never "he" or "she" for Mario (Play as).
+
+PM64 reunions
+PM64 重逢
+
+With your Paper Mario 64 partners along, each of them and the partner whose place they take have a chat at the next inn Mario sleeps at, once a file, and now and then again.
+帶著 Paper Mario 64 的同伴時，他們每一位都會在瑪利歐下次投宿的旅店裡，和自己所代替的同伴聊上一聊，每個存檔一次，之後偶爾再聊一次。
+
+With your Paper Mario 64 partners along, each of them and the partner whose place they take chat at the next inn.
+帶著 Paper Mario 64 的同伴時，他們每一位都會在下一家旅店裡和自己所代替的同伴聊天。
+
+Your Paper Mario 64 partners and their TTYD partners can meet at an inn: Settings, Games and mods, Paper Mario 64.
+Paper Mario 64 的同伴和他們的 TTYD 同伴可以在旅店相遇：設定，遊戲與模組，Paper Mario 64。
+
+{1}! Mario says you know every enemy by heart. So do I!
+{1}！瑪利歐說你把每個敵人都記得一清二楚。我也是！
+
+So you're {A}, the Tattler before me. I've read all about you.
+原來你就是{A}，在我之前研究敵人的那位。關於你的事我全讀過了。
+
+Ha! Then let's settle it. Tomorrow, whoever Tattles more enemies wins.
+哈！那就來比一比。明天誰了解的敵人更多，誰就贏。
+
+You're on. The loser carries the notebooks.
+一言為定。輸的人負責搬筆記本。
+
+Deal. ...Is Mario snoring?
+成交。……瑪利歐是在打呼嗎？
+
+So you're {2}. Mario said there was another Koopa with a shell toss.
+原來你就是{2}。瑪利歐說還有一隻會扔龜殼的慢慢龜。
+
+Th-that's me. And you're {B}, the one who went all the way to Bowser's castle?
+就、就是我。那你就是{B}，一路走到庫巴城的那位？
+
+Sure was. My knees shook the whole way, if you want the truth.
+沒錯。說實話，我一路上膝蓋都在發抖。
+
+Yours too? I thought I was the only one.
+你也是？我還以為只有我這樣。
+
+Every Koopa's knees shake. The brave ones keep walking. Sleep well, partner.
+每隻慢慢龜的膝蓋都會抖。勇敢的傢伙照樣往前走。睡個好覺，夥伴。
+
+Mr. {3}? Is it true you sailed across the whole sea?
+{3}先生？聽說您橫渡過整片大海，是真的嗎？
+
+Aye, lass, more than once. And who might you be?
+沒錯，小姑娘，還不止一次。那你又是誰呀？
+
+{C}! I once blew a hole in a fortress wall to help Mario.
+我是{C}！我曾經為了幫瑪利歐，在要塞的牆上炸出一個洞。
+
+Bwahaha! A Bob-omb after my own fuse. You remind me of someone dear.
+哇哈哈！真是對我脾氣的炸彈兵。你讓我想起一位很重要的人。
+
+Then tell me about her tomorrow. I'll listen to every word.
+那明天給我講講她吧。我會認真聽每一句。
+
+So. You're the shadow who follows Mario around now. {6}, is it?
+哼。你就是現在到處跟著瑪利歐的那個影子吧。是叫{6}嗎？
+
+Um, yes. And you're {H}, the Boo from the big mansion...
+嗯，是的。你是{H}，那座大宅子裡的害羞幽靈……
+
+Lady {H}, if you please. Still, ghosts and shadows should stick together.
+請叫我{H}小姐。不過，幽靈和影子是該互相照應。
+
+Hee hee. Do you hide Mario too, when things get scary?
+嘻嘻。害怕的時候，你也會把瑪利歐藏起來嗎？
+
+Constantly. Our hero would be lost without us. Good night, dear.
+經常如此。沒有我們，我們的英雄早就迷路了。晚安，親愛的。

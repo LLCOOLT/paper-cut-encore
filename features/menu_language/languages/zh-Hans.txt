@@ -403,11 +403,13 @@ GAME_FILES_LOOKING = 正在查看文件……
 GAME_FILES_THIS_GAME = 本作（已解包）
 GAME_FILES_THIS_GAME_ABOUT = Nintendo Switch 版千年之门，\n版本 1.0.1。程序使用的就是它。
 GAME_FILES_OLD_VERSION = 本作，1.0.0
-GAME_FILES_OLD_VERSION_ABOUT = Nintendo Switch 版千年之门，\n版本 1.0.0。需要 1.0.1：\n请连同更新一起解包游戏。
+GAME_FILES_OLD_VERSION_ABOUT = Nintendo Switch 版千年之门，\n版本 1.0.0。和版本 1.0.1 一样可以游玩。
 GAME_FILES_OTHER_VERSION = 本作，未知版本
-GAME_FILES_OTHER_VERSION_ABOUT = Nintendo Switch 版千年之门，但不是\n版本 1.0.1，或缺少部分文件。
+GAME_FILES_OTHER_VERSION_ABOUT = Nintendo Switch 版千年之门，但不是\n版本 1.0.0 或 1.0.1，或缺少部分文件。
+GAME_FILES_UPDATE = 本作的更新
+GAME_FILES_UPDATE_ABOUT = 升级到版本 1.0.1 的更新，不含游戏。\n可以在启动器中添加到游戏本体的\n文件夹上。
 GAME_FILES_CONSOLE_PACKAGE = Switch 游戏（打包）
-GAME_FILES_CONSOLE_PACKAGE_ABOUT = 打包的 Switch 游戏经过加密，\n这里不会打开。需要从你自己的副本\n解包出的文件夹（RomFS）。
+GAME_FILES_CONSOLE_PACKAGE_ABOUT = 打包的 Switch 游戏经过加密，这里不会打开。\n需要你自己的副本中的文件：解包出的文件夹、\n未加密的 RomFS 镜像，或 .nup 文件。
 GAME_FILES_PM64_ABOUT = Nintendo 64 版 Paper Mario，%s。\n此文件可以读取。
 GAME_FILES_CARTRIDGE = 其他 N64 游戏
 GAME_FILES_CARTRIDGE_ABOUT = Nintendo 64 游戏，但不是 Paper Mario。\n这里用不到。
@@ -1335,6 +1337,10 @@ SWITCH_SAVES_OLDER_DONE = 另一文件夹的全部内容已带入。\n原来的�
 SWITCH_SAVES_OLDER_UNCHANGED = 无法带入另一个文件夹。\n这里没有任何改动。
 SWITCH_SAVES_OLDER_GOES_ON = 还没能全部带入。\n下次启动游戏时继续。
 
+GLITZ_CAREER_PAPER_HALL = 斗技场快报：「传奇诞生！冠军击倒%s！」
+GLITZ_CAREER_HALL = 你打败了%s！再也没有人能挑战你了。马力欧，进入名人堂！
+ONLINE_COPY_OWN = 一起游玩之前你自己的存档。连选两次，这个空存档就拥有它。
+YOUR_TROUBLES_NONE = 玩家给玩家的委托。\n现在还没有。\n要写一个吗？
 # Taken over from Paper Cut by tools/menu_languages.py; written by hand is what stands above.
 ACHIEVEMENTS_TITLE = 成就
 ADVENTURE_BOOK_DEFEATS = 击败数

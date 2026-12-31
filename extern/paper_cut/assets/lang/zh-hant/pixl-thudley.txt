@@ -1,0 +1,32 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Pixls v2: Thudley's own moves and help (port/src/common/pixl_thudley_pc.c)
+
+Thud
+重壓
+
+Drop on an enemy. Pierces its defense.
+砸向一個敵人。無視其防禦。
+
+Body Press
+泰山壓頂
+
+Climb high and press one enemy flat.
+爬到高處，把一個敵人壓扁。
+
+Quake Thud
+震地重壓
+
+Shake the whole stage: hits every enemy on the ground or ceiling.
+震動整個舞台：擊中地面和天花板上的所有敵人。
+
+Stake Drive
+打樁
+
+Pound an enemy into the floor three times; it may get stuck.
+把敵人往地裡砸三次；它可能會被卡住。
+
+Thudley pounds the ground: posts go in, foes go flat. A champion of girth.
+Thudley會砸向地面：木樁打入，敵人壓扁。體重冠軍。
+
+Thud the ground in front of Mario: pound posts in, strike foes first.
+在瑪利歐面前重重一砸：打入木樁，搶先攻擊敵人。

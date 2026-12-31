@@ -100,23 +100,24 @@ void TellProgress(double progress, const char* text) {
 }
 
 struct Archive {
-    stdfs::path path;
+    std::string path;  // among the game's files
     std::string name;  // without ".zst", as the shader tool prints it
     uint64_t size = 0;
 };
 
 /** The files that hold shaders: the shader archives and the effects. */
-std::vector<Archive> FindArchives(const stdfs::path& game) {
+std::vector<Archive> FindArchives(files::RomFiles& game) {
     std::vector<Archive> archives;
     const std::pair<const char*, const char*> places[] = {{"shaders", ".bfsha.zst"}, {"effect/particle", ".ptcl.zst"}};
     for (const auto& place : places) {
         const std::string ending = place.second;
-        std::error_code error;
-        for (stdfs::directory_iterator at(game / place.first, error), end; !error && at != end; at.increment(error)) {
-            const std::string name = at->path().filename().u8string();
-            if (name.size() > ending.size() && name.compare(name.size() - ending.size(), ending.size(), ending) == 0) {
+        std::vector<files::RomEntry> entries;
+        game.List(place.first, &entries);
+        for (const files::RomEntry& entry : entries) {
+            const std::string& name = entry.name;
+            if (!entry.isFolder && name.size() > ending.size() && name.compare(name.size() - ending.size(), ending.size(), ending) == 0) {
                 Archive archive;
-                archive.path = at->path();
+                archive.path = std::string(place.first) + "/" + name;
                 archive.name = name.substr(0, name.size() - 4);
                 archives.push_back(archive);
             }
@@ -348,7 +349,7 @@ bool IsPrepared(const std::string& data) {
            memcmp(stamp.data(), STAMP, stamp.size()) == 0;
 }
 
-int Prepare(const std::string& game, const std::string& data, std::string* reason) {
+int Prepare(const files::RomSource& source, const std::string& data, std::string* reason) {
     s_Cancelled = false;
     if (IsPrepared(data)) {
         TellProgress(1.0, "Already built");
@@ -367,13 +368,19 @@ int Prepare(const std::string& game, const std::string& data, std::string* reaso
         return EXIT_CODE_DATA;
     }
 
-    const std::string cut = FindCutFile(stdfs::u8path(game), [](double part) { TellProgress(0.04 * part, "Looking whether the game's files are whole"); }, s_Cancelled);
+    const std::shared_ptr<files::RomFiles> game = files::RomFiles::Open(source);
+    if (game == nullptr) {
+        stdfs::remove_all(work, error);
+        *reason = "The folder with your game isn't there any more. Choose it again.";
+        return EXIT_CODE_GAME;
+    }
+    const std::string cut = FindCutFile(*game, [](double part) { TellProgress(0.04 * part, "Looking whether the game's files are whole"); }, s_Cancelled);
     if (!cut.empty()) {
         stdfs::remove_all(work, error);
         *reason = "One of the game's files is damaged: " + cut + ". Extract the game again.";
         return EXIT_CODE_GAME;
     }
-    std::vector<Archive> archives = FindArchives(stdfs::u8path(game));
+    std::vector<Archive> archives = FindArchives(*game);
     std::map<std::string, uint64_t> sizes;
     uint64_t total = 0;
     for (size_t i = 0; i < archives.size(); i++) {
@@ -383,8 +390,9 @@ int Prepare(const std::string& game, const std::string& data, std::string* reaso
             return EXIT_CODE_SHADERS;
         }
         TellProgress(0.04 + 0.01 * i / archives.size(), "Reading the game's shaders");
-        gfx::Bytes packed, unpacked;
-        const bool isRead = Read(archives[i].path, &packed);
+        std::vector<uint8_t> packed;
+        gfx::Bytes unpacked;
+        const bool isRead = game->Read(archives[i].path, &packed);
         const unsigned long long size = isRead ? ZSTD_getFrameContentSize(packed.data(), packed.size()) : 0;
         // The function answers with the two highest numbers when it can't tell.
         if (size == 0 || size > (1ull << 30)) {
@@ -446,8 +454,11 @@ int Prepare(const std::string& game, const std::string& data, std::string* reaso
     // They can be made again, and so much would leave no room in the phone's backup for the saves. The same for a copy of the game
     // inside the app.
     portIosExcludeFromBackup(done.c_str());
-    if (stdfs::weakly_canonical(stdfs::u8path(game), error).string().compare(0, stdfs::weakly_canonical(stdfs::u8path(data), error).string().size(), stdfs::weakly_canonical(stdfs::u8path(data), error).string()) == 0) {
-        portIosExcludeFromBackup(game.c_str());
+    const std::string own = stdfs::weakly_canonical(stdfs::u8path(data), error).string();
+    for (const std::string& place : {source.game, source.update}) {
+        if (!place.empty() && stdfs::weakly_canonical(stdfs::u8path(place), error).string().compare(0, own.size(), own) == 0) {
+            portIosExcludeFromBackup(place.c_str());
+        }
     }
 #endif
     if (!IsPrepared(data)) {

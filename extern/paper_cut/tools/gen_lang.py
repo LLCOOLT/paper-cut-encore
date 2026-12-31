@@ -41,7 +41,7 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 SRC = os.path.join(ROOT, "port", "assets", "lang")
 MORE = None
-LANGS = ["de", "fr", "es", "it", "ja", "pt-br", "ru", "pl", "nl", "zh-hans", "ko"]  # (pt-br: kTr_pt_br, a C name)
+LANGS = ["de", "fr", "es", "it", "ja", "pt-br", "ru", "pl", "nl", "zh-hans", "ko", "zh-hant"]  # (pt-br: kTr_pt_br, a C name)
 # Languages whose letters the disc's font hasn't (or has only some of): Paper Cut's own text in the game's
 # windows is drawn whole in the bundled Noto fonts there (port/settings/font_ext.cpp), never part in the
 # disc's letters and part in Noto's, so their table has no game-encoding column (NULL). Dutch writes with the

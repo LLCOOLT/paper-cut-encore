@@ -1,0 +1,8 @@
+# Paper Cut: Start menu: Quit tab: an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+Leave the game?
+離開遊戲？
+
+Back to the launcher, or quit Paper Cut. It asks first, and says if there is progress since your last save.
+返回啟動器，或退出 Paper Cut。會先詢問，並告知自上次存檔以來是否有進度。

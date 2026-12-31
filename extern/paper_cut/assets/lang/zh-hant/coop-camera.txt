@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Multiplayer > Camera (port/settings/features/coop_camera.cpp): an English line, then its translation, then a blank line.
+
+Fit everyone
+顯示所有人
+
+Follow Mario
+跟隨瑪利歐
+
+With players 2 to 4 in the field. Fit everyone: the camera pulls back to keep all players in view (online, it follows your own character). Follow Mario: it stays on Mario, as in a one-player game.
+野外有玩家2到4時。顯示所有人：鏡頭拉遠以讓所有玩家都在畫面內（連線時跟隨你自己的角色）。跟隨瑪利歐：鏡頭始終對準瑪利歐，如同單人遊戲。

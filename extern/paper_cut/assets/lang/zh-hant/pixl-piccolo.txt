@@ -1,0 +1,34 @@
+# Pixls v2: Piccolo, her own partner (port/src/common/pixl_piccolo_pc.c): the Party tab help, the partner button's line, her four moves and their help
+
+Piccolo, the musical Pixl. Her songs lull foes and lift curses.
+音樂皮克斯。她的歌能催眠敵人、解除詛咒。
+
+Piccolo plays: Mario's steps ring, foes nearby fall asleep and curses lift. Again to stop.
+演奏中瑪利歐的腳步會發出樂聲，附近的敵人會睡著，詛咒也會解除。再按一次停止。
+
+Fortissimo
+極強音
+
+A swelling note that goes straight through defense.
+漸強的音符，能直接穿透防禦。
+
+Lullaby
+搖籃曲
+
+A soft song that may put every enemy to sleep.
+溫柔的歌，可能讓所有敵人入睡。
+
+Hush
+安靜
+
+Silence the enemies' songs: their power-ups fade.
+讓敵人的歌聲沉寂：其強化效果消失。
+
+Fight Song
+戰鬥之歌
+
+Lifts every curse from Mario and Piccolo and powers up Mario's attack.
+解除瑪利歐與自己身上的所有詛咒，並提升瑪利歐的攻擊力。
+
+A song can't move that.\n%s or %s could,\nfrom the Start menu's Pixl rows.<k>
+歌聲移不動那個。\n%s或%s可以：\n在開始選單的皮克斯欄選擇。<k>

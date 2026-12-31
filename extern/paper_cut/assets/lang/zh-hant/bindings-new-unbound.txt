@@ -1,0 +1,5 @@
+# Paper Cut: Controls: new actions left unbound: an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+New actions left unbound, their keys being yours already: %s. Controls > Bindings.
+新操作暫未綁定，因為它們的按鍵已被你佔用：%s。操作 > 按鍵綁定。

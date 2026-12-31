@@ -1,0 +1,55 @@
+# Settings merge 3 (port/settings/features/pm64_media.cpp, pm64_link.cpp: Paper Mario 64's bosses, enemies, partners and sounds each one choice), in 简体中文: an English line, then its translation, then a blank line.
+
+Paper Mario 64 enemies
+紙片瑪利歐64的敵人
+
+PM64 sounds
+PM64 音效
+
+Boss rush and refights only
+僅限頭目連戰與重戰
+
+In Star Haven
+在星之港
+
+In Rogueport
+在羅格港
+
+In their chapters
+在各自的章節
+
+Rogueport and their chapters
+羅格港與各自的章節
+
+In the modes
+在各模式中
+
+In the modes and Bowser's places
+在各模式與庫巴的地方
+
+In the modes and every area they fit
+在各模式與所有合適的區域
+
+Its characters
+其角色
+
+Won from their bosses
+從頭目處贏得
+
+Join with their partner
+隨搭檔一同加入
+
+All from the start
+一開始就全部加入
+
+With your Paper Mario ROM linked: Jr. Troopa, the Koopa Bros., Tutankoopa, Tubba Blubba, General Guy, Lava Piranha, Huff N. Puff, the Crystal King, Kammy Koopa and Bowser, drawn from your ROM, end the boss rush and can be fought any time in Boss refights, each to its own battle theme and matched to Mario's level. Where else they wait as the story reaches them: Star Haven, as memories; Rogueport; the chapter they belong to (a Shine Sprite when beaten there); or both. Not online.
+連結你的紙片瑪利歐 ROM 後：從 ROM 繪製的小酷霸、酷霸兄弟、酷霸等頭目會出現在頭目連戰的最後，也能隨時在頭目重戰中挑戰，各自配有戰鬥曲，並配合瑪利歐的等級。故事進行到時，它們還會在這些地方等你：星之港（作為回憶）、羅格港、所屬的章節（在那裡擊敗可得閃耀精靈），或兩處都有。不可連線。
+
+With your Paper Mario ROM linked: Paper Mario's own enemies in every battle mode (the Pit, Master Quest, the boss rush, the Glitz Pit, the Paper Tower, the raid, the dojo, versus, the card duel and the dungeon master's), their HP and attack growing with the mode. In the story too: in Bowser's places, or in every area they fit, wandering the field and fighting as strong as the chapter. Bosses and scripted fights stay as they are. Not online.
+連結你的紙片瑪利歐 ROM 後：紙片瑪利歐自己的敵人會進入每個戰鬥模式（深坑、大師任務、頭目連戰、閃耀競技場、紙之塔、團隊戰、道場、對戰、卡牌對決和地城主人），體力和攻擊隨模式成長。故事中也會出現：在庫巴的地方，或所有合適的區域，在場上游蕩，強度與章節相當。頭目與劇情戰鬥不變。不可連線。
+
+With your Paper Mario ROM linked, its sounds read from your ROM. Its characters: the Paper Mario partners and enemies, the Star Spirits and the Star Haven corner. Everywhere: Mario's jump and hammer, coins, hearts, items and the menus' cursor too. PM64 jump and PM64 hammer, in its panel, pick each on its own. Only you hear it.
+連結你的紙片瑪利歐 ROM 後，從 ROM 讀取其音效。其角色：紙片瑪利歐的搭檔與敵人、星之精靈和星之港角落。所有地方：還有瑪利歐的跳躍與鎚子、金幣、心、道具和選單游標。其面板中的 PM64 跳躍和 PM64 鎚子可分別單獨選擇。只有你能聽到。
+
+With your Paper Mario ROM linked: Goombario, Kooper, Bombette, Parakarry, Watt, Sushie, Lakilester and Bow, each in a TTYD partner's place with that partner's field ability and their own moves in battle, chosen on the Partner wheel. Won from their bosses: each waits with its chapter's boss (Watt as soon as General Guy is beaten). Join with their partner: when Goombella, Koops, Bobbery, Yoshi, Flurrie or Vivian does (Watt after chapter 4). Those not in your party wait around the world: talk to one to bring them along. Online, only when everyone has the ROM linked.
+連結你的紙片瑪利歐 ROM 後：紙片瑪利歐的 8 位搭檔各自代替一位 TTYD 搭檔，使用該搭檔的場上能力和自己的戰鬥招式，在搭檔輪盤上選擇。從頭目處贏得：各自和所在章節的頭目一起等你（擊敗 General Guy 後，他的搭檔立刻加入）。隨搭檔一同加入：當被代替的 TTYD 搭檔加入時（有一位在第 4 章之後加入）。不在隊伍裡的搭檔會在世界各處等你：和其中一位說話就能帶上。連線時，只有大家都連結了 ROM 才行。

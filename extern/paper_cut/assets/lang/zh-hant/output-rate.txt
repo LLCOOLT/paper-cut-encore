@@ -1,0 +1,14 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# output-rate: see tools/port/gen_lang.py
+
+Output rate
+輸出取樣率
+
+48 kHz: Paper Cut converts the sound with a high-quality filter, best for most devices. 32 kHz: the GameCube's own rate, converted by the system.
+48 kHz：Paper Cut 用高品質濾波器轉換聲音，適合大多數裝置。32 kHz：GameCube 原本的取樣率，由系統轉換。
+
+32 kHz (the GameCube's)
+32 kHz（GameCube 原生）
+
+48 kHz
+48 kHz

@@ -1,0 +1,23 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The partner wheel (port/settings/features/partner_wheel.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Partner wheel
+同伴輪盤
+
+Partner wheel (hold)
+同伴輪盤（按住）
+
+Hold Partner quick-swap ({SWAP}, or the on-screen swap button) for a ring of your partners; point at one with a stick, the movement keys, the mouse or your finger, and let go. A quick tap still swaps to the next one (with Partner quick-swap on).
+按住「同伴快速切換」（{SWAP}，或螢幕上的切換按鈕）顯示同伴輪盤；用搖桿、移動鍵、滑鼠或手指指向一位同伴，然後鬆開。快速輕按仍會切換到下一位（需開啟「同伴快速切換」）。
+
+Point at a partner, then let go
+指向一位同伴，然後鬆開
+
+{X} Thousand-Year Door
+{X} 千年之門
+
+{X} Paper Mario 64
+{X} 紙片瑪利歐 64
+
+{X} Super Paper Mario
+{X} 超級紙片瑪利歐

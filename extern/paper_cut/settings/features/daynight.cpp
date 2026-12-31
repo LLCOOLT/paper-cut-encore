@@ -47,14 +47,9 @@ const bool sAdded = [] {
   sShow = portSettingsDeclare("daynight_clock", 1, 0, 1);
   sForm = portSettingsDeclare("daynight_clock_form", 0, 0, 1);
   portSettingsAddChoice("Graphics", "Day and night",
-                        // (the GameCube game's battles keep their own light)
-                        launcherGame().isRemake
-                            ? "Outdoor places get morning, sunset and starry night; houses and battles get a softer light to "
-                              "match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places "
-                              "with their own time of day keep it."
-                            : "Outdoor places get morning, sunset and starry night. Real time follows your clock; "
-                              "Cycle runs a day in the Day length. Only the look: indoors, battles and the story's own "
-                              "lighting stay as they are.",
+                        "Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. "
+                        "Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with "
+                        "their own time of day keep it.",
                         0, "daynight", kModes, 3,
                         "day night cycle time of day sunset dusk dawn evening stars clock lighting");
   portSettingsAddChoice("Graphics", "Day length",
@@ -78,7 +73,6 @@ const bool sAdded = [] {
   portSettingsAddChoice("Graphics", "Clock",
                         "How the time reads: 7:30 PM or 19:30.", 0, "daynight_clock_form", kForms, 2,
                         "day night clock 12 24 hour am pm time format military");
-  portSettingsSetShown("daynight", shownMode);
   portSettingsSetShown("daynight_length", shownLength);
   portSettingsSetShown("daynight_set_hour", shownLength);
   portSettingsSetShown("daynight_freeze", shownLength);

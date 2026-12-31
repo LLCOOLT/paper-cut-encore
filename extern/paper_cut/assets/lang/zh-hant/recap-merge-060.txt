@@ -1,0 +1,22 @@
+# Settings merge 8 (port/settings/features/story_recap.cpp: Story recap one choice): an English line, then its translation, then a blank line.
+
+Story recap
+故事回顧
+
+A short recap of the story so far opens as you load a save that sat unplayed this long.
+載入擱置這麼久沒玩的存檔時，會開啟一段簡短的故事回顧。
+
+After 1 day
+1 天後
+
+After 3 days
+3 天後
+
+After 7 days
+7 天後
+
+After 14 days
+14 天後
+
+After 30 days
+30 天後

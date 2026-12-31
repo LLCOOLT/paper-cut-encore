@@ -40,6 +40,29 @@ need(code == 4 and 'wrong-input' not in text, 'version 1.0.0 accepted: %s %r' % 
 refused('another version', fake('other', 128000), "isn't supported")
 refused('the update alone', fake('update', 128496, ()), 'only the update')
 refused('half a copy', fake('half', 128496, ('sound', 'ui', 'character', 'map')), 'missing')
+# The game and its update in two folders, and a RomFS image: found, then the same failure, as they have no shaders.
+sys.path.insert(0, R + '/tests/sdk_files')
+import make_romfs
+code, text = start('--prepare', '--game=' + OUT + '/old', '--update=' + OUT + '/update')
+need(code == 4 and 'wrong-input' not in text, 'the update in a folder of its own: %s %r' % (code, text))
+code, text = start('--prepare', '--game=' + OUT + '/old', '--update=' + OUT + '/empty')
+need(code == 1 and 'wrong-input game The update' in text, 'no update in its folder: %s %r' % (code, text))
+code, text = start('--prepare', '--game=' + OUT + '/old', '--update=')
+need(code == 4 and 'wrong-input' not in text, 'no folder for the update: %s %r' % (code, text))
+os.makedirs(OUT + '/image'); make_romfs.make(OUT + '/old/romfs', OUT + '/image/romfs.bin')
+code, text = start('--prepare', '--game=' + OUT + '/image/romfs.bin')
+need(code == 4 and 'wrong-input' not in text, 'a RomFS image: %s %r' % (code, text))
+with open(OUT + '/image/romfs.bin', 'r+b') as f: f.truncate(os.path.getsize(OUT + '/image/romfs.bin') - 1)
+refused('an image that is cut off', OUT + '/image/romfs.bin', 'damaged')
+import make_nup
+make_nup.make(OUT + '/both.nup', [('base', 0, OUT + '/old/romfs'), ('update', 65536, OUT + '/update')])
+make_nup.make(OUT + '/update.nup', [('update', 65536, OUT + '/update')])
+for what, arguments in (('a .nup file with its update', ['--game=' + OUT + '/both.nup']), ('an update in a .nup file', ['--game=' + OUT + '/old', '--update=' + OUT + '/update.nup'])):
+    code, text = start('--prepare', *arguments)
+    need(code == 4 and 'wrong-input' not in text, '%s: %s %r' % (what, code, text))
+refused('a .nup file with the update alone', OUT + '/update.nup', 'only the update')
+with open(OUT + '/both.nup', 'r+b') as f: f.truncate(os.path.getsize(OUT + '/both.nup') - 1)
+refused('a .nup file that is cut off', OUT + '/both.nup', 'damaged')
 # Letters that no old code page has together, a folder above the right one, and no shaders in it: found, then a failure of its own.
 fake('Spiel é 紙/romfs', 128496)
 code, text = start('--prepare', '--game=' + OUT + '/Spiel é 紙', data='Daten é 紙')

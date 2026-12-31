@@ -8,7 +8,9 @@
 #include <thread>
 
 #include "crash.h"
+#include "graphics_problem.h"
 #include "input.h"
+#include "known_games.h"
 #include "launch.h"
 #include "launcher.h"
 #include "launcher_here.h"
@@ -71,9 +73,7 @@ static bool ShouldSkipLauncher(const pce::host::Launch& launch) {
         }
     }
     if (!skip) return false;
-    std::ifstream games(launch.data + "/games.txt");
-    std::string first;
-    return static_cast<bool>(std::getline(games, first)) && !first.empty() && pce::host::IsPrepared(launch.data);
+    return !pce::host::GetLastGame(launch.data).empty() && pce::host::IsPrepared(launch.data);
 }
 
 static void RelaunchToLauncher(const char* argv0) {
@@ -140,7 +140,7 @@ static void SaveScreenshots(std::string folder) {
 /** Translates the shaders if that has not been done. Returns 0 or what the program ends with; the reason has been told. */
 static int PrepareShaders(const pce::host::Launch& launch) {
     std::string reason;
-    const int code = pce::host::Prepare(launch.game, launch.data, &reason);
+    const int code = pce::host::Prepare({launch.game, launch.update}, launch.data, &reason);
     if (code == pce::host::EXIT_CODE_GAME && launch.isPreparing) {
         printf("wrong-input game %s\n", reason.c_str());
         fflush(stdout);
@@ -184,7 +184,19 @@ int main(int argc, char** argv) {
         fprintf(stderr, "The launcher starts\n");
     }
 #endif
-    const bool isSkipping = launch.isChoosing && !forceLauncher && ShouldSkipLauncher(launch);
+    bool isSkipping = launch.isChoosing && !forceLauncher && ShouldSkipLauncher(launch);
+    if (isSkipping) {
+        // The copy played last. If it is gone by now, the launcher comes and says so.
+        pce::files::RomSource last;
+        std::string reason;
+        isSkipping = pce::host::FindGame(pce::host::GetLastGame(launch.data), launch.data, &last, &reason);
+        if (isSkipping) {
+            launch.game = last.game;
+            launch.update = last.update;
+        } else {
+            fprintf(stderr, "The launcher isn't skipped: %s\n", reason.c_str());
+        }
+    }
     if (launch.isChoosing && !isSkipping && !pce::host::RunLauncher(&launch)) {
         fprintf(stderr, "The launcher was left without a game\n");
         return 0;
@@ -192,14 +204,6 @@ int main(int argc, char** argv) {
 #if defined(__APPLE__) && defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE
     pce_ios_flush_runloop();
 #endif
-    if (isSkipping) {
-        std::ifstream games(launch.data + "/games.txt");
-        std::string first;
-        if (std::getline(games, first)) {
-            if (!first.empty() && first.back() == '\r') first.pop_back();
-            launch.game = first;
-        }
-    }
     if (!launch.data.empty() && !pce::host::IsPrepared(launch.data) && launch.shaders == launch.data + "/shaders") {
         fprintf(stderr, "The first start: the game's shaders are translated for your graphics card. It takes a few minutes.\n");
         if (const int code = PrepareShaders(launch)) {
@@ -220,13 +224,13 @@ int main(int argc, char** argv) {
     static bool s_IsTest = false;
     s_IsTest = pce::host::IsKeptHere() || getenv("PCE_HEADLESS") != nullptr || getenv("PCE_FAST") != nullptr;
     pce::host::KeepLaunch(launch);
-    pce::files::SetRomDirectory(launch.game);
+    pce::files::SetRomDirectory(launch.game, launch.update);
     pce::files::SetSaveDirectory(launch.save);
     pce_TellStartStage(SETTINGS, s_IsTest);
     pce_TakeOlderFolder();
     pce_ChooseLanguage(launch.game);
     pce_StartBegins();
-    pce_LinuxStartSay("game: " + launch.game);
+    pce_LinuxStartSay("game: " + launch.game + (launch.update.empty() ? "" : ", update: " + launch.update));
     for (const auto& link : launch.links) {
         pce_LinkGame(link.first, link.second);
     }
@@ -240,6 +244,7 @@ int main(int argc, char** argv) {
     const bool isHeadless = getenv("PCE_HEADLESS") != nullptr;
     const bool isFast = isHeadless || getenv("PCE_FAST") != nullptr;
     options.draws = !isHeadless;
+    options.onNoCard = pce::host::StopWithoutGraphics;
     options.pacesFrames = !isFast || getenv("TTYD_PRESENT_TIMES") != nullptr;  // (a test that measures the pacing)
     if (isFast) {
         pce::UseStepClock();
@@ -250,9 +255,7 @@ int main(int argc, char** argv) {
         return pce::host::EXIT_CODE_SHADERS;
     }
     if (!isHeadless && !pce::host::HasVulkan()) {
-        pce_LinuxStartSay("stopped: no Vulkan");
-        pce::host::TellProblem("Paper Cut Encore needs a graphics card with Vulkan. Update your graphics driver and try again.");
-        return pce::host::EXIT_CODE_GRAPHICS;
+        pce::host::StopWithoutGraphics({});
     }
     pce_TellStartStage(WINDOW, s_IsTest);
     if (launch.isFullScreen) {

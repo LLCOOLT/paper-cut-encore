@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Online play and replays kept in step: what is the session's, what is refused there (an English line, then its translation, then a blank line).
+
+Not during online play or a replay
+連線遊玩或重播中不可用
+
+This one is this device's own (its files, controllers or screen): it waits until the online game or the replay is over.
+這項屬於此裝置自身（檔案、控制器或螢幕）：等連線遊戲或重播結束後再生效。

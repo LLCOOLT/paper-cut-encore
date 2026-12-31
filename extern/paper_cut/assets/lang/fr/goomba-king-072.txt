@@ -1,0 +1,10 @@
+# The Goomba King, a Paper Mario 64 boss (0.7.2)
+
+Crowned No More
+Découronné
+
+Beat the Goomba King.
+Battre le Roi Goomba.
+
+That's the Goomba King, with his two sidekicks, Red and Blue Goomba.<p>I'm a Goomba too, and I never voted for him!<k>
+C'est le Roi Goomba, avec ses deux acolytes, Goomba Rouge et Goomba Bleu.<p>Je suis une Goomba aussi, et je n'ai jamais voté pour lui !<k>

@@ -1,0 +1,64 @@
+# The second screen's dashboard (port/src/aurora/companion_dash_aurora.c, port/settings/features/companion.cpp's Second screen), in 简体中文: an English line, then its translation, then a blank line.
+
+Dashboard
+儀表板
+
+On a second screen: a dual-screen handheld's own, or one plugged in (off until you choose here). Dashboard: the map, your party, items and badges and, in a battle, the enemies, all at a touch; its Menu button shows the Start menu. Menu: the Start menu there, live while you play; with buttons, the on-screen buttons under it.
+在第二塊螢幕上:雙螢幕掌機自帶的,或外接的(在此選擇前為關閉)。儀表板:地圖、隊伍、道具和徽章,戰鬥中還有敵人,一點即達;其選單按鈕顯示暫停選單。選單:在那裡顯示暫停選單,遊玩時即時更新;帶按鈕時,其下方有螢幕按鈕。
+
+Next level:
+距下一級:
+
+This place has no map.
+這裡沒有地圖。
+
+With Mario now.
+正和瑪利歐在一起。
+
+{A} Switch partner
+{A} 更換夥伴
+
+No items.
+沒有道具。
+
+Use on:
+用於:
+
+{A} Use
+{A} 使用
+
+{A} Take off
+{A} 卸下
+
+{Z} This area
+{Z} 此區域
+
+World
+世界
+
+{Z} World
+{Z} 世界
+
+Tattle log
+敵人圖鑑
+
+{X} Menu
+{X} 選單
+
+Acting now
+正在行動
+
+{B} Dashboard
+{B} 儀表板
+
+Switch to them on the Partner wheel.
+請在同伴輪盤上切換。
+
+{DPAD} Tattle log
+{DPAD} 敵人圖鑑
+
+{DPAD} Settings
+{DPAD} 設定
+
+{A} Wear
+{A} 裝備

@@ -1,0 +1,175 @@
+# Setups (0.7.0): the setup page's bases, rules, packs, quick picks and lines (port/settings/features/enhancement_presets.cpp, launcher_ui.cpp, port/src/aurora/pause_presets_aurora.c). review: pending
+
+Classic+
+經典+
+
+The original game, as on the GameCube. Every extra off.
+GameCube 上的原版遊戲。所有額外內容關閉。
+
+The original, faster: quick-swap, quicker text, menus and moves, skippable scenes.
+原版，更快：快速切換、更快的文字、選單和動作、可跳過的過場。
+
+The game's own balance.
+遊戲本身的平衡。
+
+Every rule the remake changed, and its additions when it is linked.
+復刻版改動的所有規則，關聯後還有它新增的內容。
+
+Easier fights and every helper, over the remake's rules.
+在復刻版規則之上，更簡單的戰鬥和所有輔助。
+
+Harder fights, no helpers, and the battle runs.
+更難的戰鬥、沒有輔助，還有連續戰鬥模式。
+
+Its partners, foes, bosses, badges, Star Spirits and music.
+它的夥伴、敵人、頭目、徽章、星之精靈和音樂。
+
+The Pixls, its bosses, foes and music.
+Pixl 們、它的頭目、敵人和音樂。
+
+Kersti, its bosses and its Things.
+Kersti、它的頭目和它的物品。
+
+Party and online
+派對與連線
+
+Players 2 to 4, here or online, and the party games.
+第 2 到 4 位玩家，同螢幕或連線，還有派對遊戲。
+
+Luigi beside Mario, with the Bros. Attacks.
+路易吉在瑪利歐身邊，還有兄弟攻擊。
+
+Side jobs, mysteries, new badges, dress-up, trackers, helpers and the modes after the story.
+副業、謎題、新徽章、換裝、追蹤器、輔助和通關後的模式。
+
+Archipelago and Remix, with helpers for a shuffled world.
+Archipelago 和重混，附帶適合打亂世界的輔助。
+
+Bigger text, captions, wider timing, less flashing, and every helper. Battles run a little slower (80%).
+更大的文字、字幕、更寬鬆的時機、更少閃爍，以及所有輔助。戰鬥會稍慢（80%）。
+
+A timer with load removal, and the races. Best on Classic.
+去除讀取時間的計時器，以及競速。最適合經典。
+
+Link it on the launcher first.
+請先在啟動器裡關聯。
+
+Everything
+全部
+
+%d packs
+%d 個包
+
+The Start menu adds the Modes and Multiplayer tabs. Only what you ticked is added to the world.
+開始選單會加上「模式」和「多人」標籤。只有你勾選的內容會加入世界。
+
+The Start menu adds the Modes tab. Only what you ticked is added to the world.
+開始選單會加上「模式」標籤。只有你勾選的內容會加入世界。
+
+The Start menu adds the Multiplayer tab. Only what you ticked is added.
+開始選單會加上「多人」標籤。只加入你勾選的內容。
+
+The Start menu keeps the original five tabs. Only what you ticked is added.
+開始選單保留原來的五個標籤。只加入你勾選的內容。
+
+Nothing is added: the Start menu has the original five tabs, and Rogueport is as it was.
+什麼都不加：開始選單只有原來的五個標籤，惡棍鎮也和原來一樣。
+
+A base, rules and packs: one choice for every setting that changes play and every extra.
+基礎、規則和內容包：一次選好所有改變玩法的設定和額外內容。
+
+Quick picks
+快速選擇
+
+1. Base
+1. 基礎
+
+2. Rules
+2. 規則
+
+3. Packs
+3. 內容包
+
+pick one
+選一個
+
+tick any
+隨意勾選
+
+Tick all (Paper Cut)
+全部勾選（Paper Cut）
+
+Use this setup
+使用此配置
+
+A base, rules and packs: one choice sets every setting that changes play and every extra. {A}: change the setup.
+基礎、規則和內容包：一次選擇就設定所有改變玩法的設定和額外內容。{A}：更改配置。
+
+Fills in all three steps. Change any after.
+一次填好三個步驟。之後都能再改。
+
+Every pack of things to play that you can tick now. Accessible and the Speedrun timer are yours to tick.
+現在能勾選的所有玩法內容包。無障礙和速通計時器由你自己勾選。
+
+This setup is in place already.
+此配置已經在使用中。
+
+Done: this setup is in place.
+完成：已使用此配置。
+
+{A}: put it in place. {B}: back, nothing changed.
+{A}：套用。{B}：返回，不做更改。
+
+{A}: choose. {B}: back, nothing changed.
+{A}：選擇。{B}：返回，不做更改。
+
+Use this setup: %s
+使用：%s
+
+Now: Custom
+當前：自訂
+
+one press fills in all three
+一鍵填好三步
+
+Every pack of things to play. Accessible and the Speedrun timer are yours to tick.
+所有玩法內容包。無障礙和速通計時器由你自己勾選。
+
+Your setup
+你的配置
+
+Base
+基礎
+
+Packs
+內容包
+
+None: the game as it was.
+無：遊戲保持原樣。
+
+Your settings now are Custom (%d differ from this).
+你現在的設定是自訂（與此有 %d 項不同）。
+
+Set up your adventure
+設定你的冒險
+
+Pick a base, rules and any packs. You can change all of this later in Settings.
+選擇基礎、規則和任意內容包。之後都能在設定裡更改。
+
+Skip: play Classic+
+跳過：玩經典+
+
+Setup:
+配置：
+
+Dress-up
+換裝
+
+The Start menu's Play as and Wardrobe keys on the Mario tab, and Looks on the Party tab. Off: the game's own pages; both stay in Settings.
+開始選單中瑪利歐頁的「扮演」和「衣櫥」鍵，以及隊伍頁的「外觀」鍵。關閉：遊戲原本的頁面；兩者仍在設定中。
+
+Journal's own books
+日誌的額外書冊
+
+Progress, Notes and Photos in the Journal, after the game's five books. Off: the game's own.
+在日誌中遊戲的五本書之後加入進度、筆記和照片。關閉：只有遊戲原有的。

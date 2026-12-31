@@ -18,6 +18,7 @@
 #include <vector>
 
 #include "adventure_book/book.h"
+#include "encore/lent_places.h"
 #include "file_fields.h"
 #include "framework/kit.h"
 #include "framework/mode.h"
@@ -107,8 +108,16 @@ long long GetNumber(const Fields& fields, const std::string& name) {
 
 std::string GetArea() { return GetMapName().substr(0, 3); }
 
+std::string GetJoinedField(s32 partner) { return PARTY + std::to_string(partner) + FIELD_SEPARATOR + "is_joined"; }
+
 Fields ReadCommon() {
     Fields fields = ReadFields();
+    for (s32 id = 1; id < pouch::PARTY_COUNT; id++) {
+        const auto joined = fields.find(GetJoinedField(id));
+        if (joined != fields.end() && !pce_HasPartnerHimself(id)) {
+            joined->second.assign(joined->second.size(), '\0');  // (a friend of another game in his place doesn't bring him to the others)
+        }
+    }
     for (auto it = fields.begin(); it != fields.end();) {
         it = IsCommon(it->first) ? std::next(it) : fields.erase(it);
     }
@@ -133,6 +142,12 @@ void Write(Fields fields) {
         fields.erase(event);
         if (pce_HasGswEvent(name.c_str())) {
             pouch::GswEvent().set_v(as::string(name.c_str()));
+        }
+    }
+    for (s32 id = 1; id < pouch::PARTY_COUNT; id++) {
+        const auto joined = fields.find(GetJoinedField(id));
+        if (joined != fields.end() && ToNumber(joined->second) != 0) {
+            pce_PartnerJoins(id);  // the place is his own from here on, whoever had it
         }
     }
     WriteFields(fields);
@@ -254,7 +269,7 @@ std::string GetKind() {
 }
 
 bool IsOn() {
-    return GetRoom().isInRoom() && !IsWorldShared() && !pce_IsGuestFile() && (GetRoom().isHost() ? IsEachInOwnGame() : s_HasOffer);
+    return GetRoom().isInRoom() && !IsWorldShared() && !pce_IsGuestFile() && IsFileOwn() && (GetRoom().isHost() ? IsEachInOwnGame() : s_HasOffer);
 }
 
 void Forget() {
@@ -484,7 +499,7 @@ tools::Task s_Task([] {
         }
         return;
     }
-    if (GetTime() < s_NextAt || features::IsModeOn() || !tools::IsFieldFree() || pouch::g_PouchData == nullptr) {
+    if (GetTime() < s_NextAt || IsFileLent() || !tools::IsFieldFree() || pouch::g_PouchData == nullptr) {
         return;
     }
     s_NextAt = GetTime() + EVERY_SECONDS;

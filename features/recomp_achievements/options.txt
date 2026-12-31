@@ -1,3 +1,0 @@
-group = general
-title = RECOMP_ACHIEVEMENTS_TITLE
-on = switch, on, RECOMP_ACHIEVEMENTS_ON

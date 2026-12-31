@@ -1,0 +1,71 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# trophy-gallery-060: the trophy room's gallery (Lab trophy_gallery, port/src/aurora/trophy_room_aurora.c); see tools/port/gen_lang.py
+
+Trophy room gallery
+獎盃室展覽
+
+In the trophy room, talk to a cut-out to see it up close with its Tattle and its poses, and read every plaque on the pedestal's wall; once on: Modes > Story.
+在獎盃室中，與紙板人像交談即可近距離觀看，附帶 Tattle 和姿勢，還能閱讀台座牆上的每塊銘牌；開啟後：模式 > 劇情。
+
+A Crystal Star
+一顆 Crystal Star
+
+{L} Previous
+{L} 上一個
+
+{X} Pose
+{X} 姿勢
+
+{R} Next
+{R} 下一個
+
+Pose %d of %d - Exhibit %d of %d
+姿勢 %d / %d - 展品 %d / %d
+
+Exhibit %d of %d
+展品 %d / %d
+
+Exhibits: %d of %d
+展品：%d / %d
+
+{Y} Exhibits
+{Y} 展品
+
+{Y} Plaques
+{Y} 銘牌
+
+A secret plaque.
+一塊秘密銘牌。
+
+Earned %s
+獲得於 %s
+
+Not earned yet
+尚未獲得
+
+{A} Look closer
+{A} 近距離觀看
+
+Not found yet.
+尚未找到。
+
+Not beaten yet.
+尚未擊敗。
+
+Crystal Stars %d of 7 - Bosses %d of %d - Plaques %d of %d
+Crystal Star %d / 7 - 頭目 %d / %d - 銘牌 %d / %d
+
+Plaques and exhibits
+銘牌和展品
+
+The plaque wall opens once the menu is closed.
+關閉選單後開啟銘牌牆。
+
+Mario is not in the trophy room.
+瑪利歐不在獎盃室中。
+
+The whole company
+全體成員
+
+Goals %d of %d
+目標 %d / %d

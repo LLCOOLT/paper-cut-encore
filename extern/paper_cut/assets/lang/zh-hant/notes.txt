@@ -1,0 +1,335 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper notes (core/settings/features/notes.cpp, port/src/aurora/pause_notes_aurora.c), in Deutsch: an English line, then its translation, then a blank line.
+# The phrases keep their one %s (the word); written so the word stands alone (after a colon), as the words come with their article.
+# The second batch (the bosses and the partners named by the game's own text, so not here)
+# 0.5.1: a note of one's own taken back
+
+Paper notes
+紙片留言
+
+Notes other players left on the ground, from set phrases, and yours for them: stand by one and press L to read and rate it, hold L elsewhere for a quick wheel of notes to leave, or use the Start menu's Multiplayer tab. Off, none are fetched or shown.
+其他玩家用固定短語留在地上的留言，以及你留給他們的：站在一條留言旁按 L 閱讀並評價，在別處按住 L 開啟快速留言輪盤，或使用 Start 選單的「多人遊戲」頁。關閉時不獲取也不顯示。
+
+Read paper notes with A
+用 A 閱讀紙片留言
+
+Face a note and press A to read it, as when talking to someone, the game's "!" over it. Off, A jumps by a note, and L or a tap on the note reads it.
+面向一條留言按 A 閱讀，就像與人交談，留言上方會出現遊戲的「！」。關閉時，留言旁按 A 是跳躍，按 L 或點按留言即可閱讀。
+
+Paper notes...
+紙片留言...
+
+Leave a note where Mario stands for other players, and rate the ones they left in this room.
+在瑪利歐站的地方給其他玩家留言，並評價他們在這個房間留下的留言。
+
+Fetching this area's notes...
+正在獲取此區域的留言...
+
+Paper notes aren't on this relay yet.
+此中繼伺服器尚不支援紙片留言。
+
+The notes couldn't be fetched.
+無法獲取留言。
+
+No notes in this room yet: leave the first.
+這個房間還沒有留言：來留下第一條吧。
+
+%d note in this room
+這個房間有 %d 條留言
+
+%d notes in this room
+這個房間有 %d 條留言
+
+Phrase
+短語
+
+Word
+詞語
+
+Leave this note here
+在這裡留下這條留言
+
+yours
+你的
+
+rated up
+好評
+
+rated down
+差評
+
+Notes can only be left in the field.
+只能在場景中留言。
+
+Leaving your note...
+正在留下你的留言...
+
+Right rates this note up, left rates it down.
+右為好評，左為差評。
+
+Rating it...
+評價中...
+
+Left and right pick the note's phrase.
+左右選擇留言的短語。
+
+Left and right pick the word in it.
+左右選擇其中的詞語。
+
+Leaves the note where Mario stands, for others to rate.
+在瑪利歐站的地方留下留言，供他人評價。
+
+Asks the relay again for this area's notes.
+再次向中繼伺服器獲取此區域的留言。
+
+Right: rate up, left: rate down. The best notes stay.
+右：好評，左：差評。最好的留言會保留下來。
+
+Your note is left here.
+你的留言已留在這裡。
+
+Rated: thank you.
+已評價：謝謝。
+
+Notes can't be left here.
+這裡不能留言。
+
+There's no relay to keep notes on.
+沒有可儲存留言的中繼伺服器。
+
+You have as many notes in this room as can be.
+你在這個房間的留言已達上限。
+
+No more ratings today: try tomorrow.
+今天不能再評價了：明天再試。
+
+No more notes in this area today: try tomorrow.
+今天在此區域不能再留言了：明天再試。
+
+That one is yours.
+那是你自己的。
+
+You rated that one already.
+你已經評價過這條了。
+
+That note isn't there any more.
+那條留言已不存在。
+
+The relay refused it.
+中繼伺服器拒絕了它。
+
+%s ahead
+前方有%s
+
+Try %s
+試試%s
+
+Look out for %s
+小心%s
+
+%s here!
+這裡有%s！
+
+Don't forget %s
+別忘了%s
+
+No %s here
+這裡沒有%s
+
+If only I had %s...
+要是有%s就好了……
+
+Use %s here
+在這裡用%s
+
+%s hidden here?
+這裡藏著%s？
+
+Praise %s!
+讚美%s！
+
+Be wary of %s
+提防%s
+
+Time for %s
+該用%s了
+
+an enemy
+敵人
+
+a strong enemy
+強敵
+
+a boss
+頭目
+
+treasure
+寶物
+
+a hidden block
+隱藏磚塊
+
+a Star Piece
+Star Pieces
+
+a Shine Sprite
+Shine Sprites
+
+a badge
+徽章
+
+an item
+道具
+
+coins
+金幣
+
+a secret
+秘密
+
+a shortcut
+捷徑
+
+a dead end
+死路
+
+a pipe
+水管
+
+a door
+門
+
+a switch
+開關
+
+a Save Block
+存檔方塊
+
+a Heart Block
+Heart Block
+
+the hammer
+鎚子
+
+a Spin Jump
+Spin Jump
+
+Paper mode
+Paper Mode
+
+Plane mode
+Plane Mode
+
+Tube mode
+Tube Mode
+
+Boat mode
+Boat Mode
+
+a trap
+陷阱
+
+the way up
+上去的路
+
+the way down
+下去的路
+
+a fight
+戰鬥
+
+patience
+耐心
+
+courage
+勇氣
+
+a rest
+休息
+
+a good view
+好風景
+
+Rate up
+好評
+
+Rate down
+差評
+
+Thank you!
+謝謝！
+
+I did it!
+我做到了！
+
+Don't give up!
+別放棄！
+
+Check behind %s
+檢視%s的後面
+
+Remember %s
+記住%s
+
+Hooray for %s
+為%s歡呼
+
+the Shadow Sirens
+Shadow Sirens
+
+a Superguard
+Superguard
+
+an action command
+動作指令
+
+the Super Hammer
+Super Hammer
+
+the Ultra Hammer
+Ultra Hammer
+
+the Super Boots
+Super Boots
+
+the Ultra Boots
+Ultra Boots
+
+the music
+音樂
+
+this room
+這個房間
+
+{NOTE}: Read
+{NOTE}：閱讀
+
+Tap: Read
+輕觸：閱讀
+
+Paper notes (tap: read; hold: wheel)
+紙片留言（輕觸：閱讀；按住：輪盤）
+
+Take back
+撤回
+
+Taking it back...
+正在撤回...
+
+Your note is taken back.
+你的留言已撤回。
+
+It can only be taken back from where it was left.
+只能在留言的地方撤回。
+
+This relay can't take notes back yet.
+此中繼伺服器尚不支援撤回留言。
+
+Only the device that left it can take it back.
+只有留下它的裝置才能撤回。
+
+Choose it again to take your note back.
+再次選擇即可撤回你的留言。
+
+Yours: choose it to take it back.
+你的：選擇它即可撤回。

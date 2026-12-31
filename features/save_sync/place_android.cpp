@@ -16,7 +16,7 @@ namespace {
 const char FILE_NAME[] = "sync_folder.txt";
 
 std::string s_Folder, s_Status;
-bool s_IsRead = false, s_IsAsking = false;
+bool s_IsRead = false, s_IsAsking = false, s_IsRefused = false;
 
 /** A method of the activity: its number, or its text for "Path". */
 int Call(const char* name, std::string* text = nullptr) {
@@ -70,9 +70,11 @@ void Look() {
         std::error_code error;
         if (path.empty() || !std::filesystem::is_directory(path, error)) {
             s_Status = portTr("The sync folder can't be reached: choose it again (Settings, Saves).");
+            s_IsRefused = true;
             return;
         }
         s_Folder = path;
+        s_IsRefused = false;
         pce::features::WriteLines(FILE_NAME, {path});
         s_Status = portTr("The sync folder is set: saves go there as you play.");
     }
@@ -103,6 +105,12 @@ extern "C" const char* portCloudStatus(void) {
     return s_Status.c_str();
 }
 
+/** The folder chosen last couldn't be used: the settings say why, also while syncing is off. */
+extern "C" int portCloudPickRefused(void) {
+    Look();
+    return s_IsRefused ? 1 : 0;
+}
+
 extern "C" int portCloudPickFolder(void) {
     s_IsAsking = Call("pcePickFolderBegin") != 0;
     return s_IsAsking ? 1 : 0;
@@ -111,6 +119,7 @@ extern "C" int portCloudPickFolder(void) {
 extern "C" void portCloudForget(void) {
     s_Folder.clear();
     s_Status.clear();
+    s_IsRefused = false;
     pce::features::WriteLines(FILE_NAME, {});
 }
 #endif

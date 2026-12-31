@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Archipelago's notices: a place whose item the server gave already, a DeathLink too late (port/archipelago/)
+
+You already have %s.
+你已經有 %s 了。
+
+DeathLink: another player fell before this file was loaded.
+DeathLink：讀取此存檔前，另一名玩家倒下了。

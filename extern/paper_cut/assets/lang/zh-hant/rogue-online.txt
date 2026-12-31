@@ -1,0 +1,101 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# rogue-online: see tools/port/gen_lang.py
+
+The run is won!
+本局勝利！
+
+The run is lost.
+本局失敗。
+
+The host left the run.
+房主離開了本局。
+
+The host started a roguelike run: everyone comes along.
+房主開始了一局 Roguelike：所有人一起參加。
+
+Another player won the race: the run is over.
+另一位玩家贏得了競速：本局結束。
+
+The host starts the run: everyone comes along.
+房主開始本局：所有人一起參加。
+
+Not during a party game.
+派對遊戲中不可用。
+
+Every player needs a game with the roguelike online.
+每位玩家的遊戲都需要支援 Roguelike 連線。
+
+That isn't one of the roguelike's online runs.
+這不是 Roguelike 的連線局。
+
+The host started a roguelike race: the first to win ends it.
+房主開始了一場 Roguelike 競速：最先獲勝者結束本局。
+
+The host started a roguelike versus run: the same floors, each your own.
+房主開始了一局 Roguelike 對戰：相同的樓層，各玩各的。
+
+Roguelike daily run
+Roguelike 每日挑戰
+
+The game starts again from where you are, recording, and today's roguelike run starts in the field (controller or keyboard picks: the pointer isn't recorded). The deepest floor ranks first, then the fastest. Then check and upload it below.
+遊戲會從當前位置重新開始並錄製，今天的 Roguelike 在場上開始（用控制器或鍵盤選擇：指標不會被錄製）。最深樓層優先排名，其次是最快時間。之後在下方檢查並上傳。
+
+Roguelike: seeds and online
+Roguelike：種子與連線
+
+This run's code: %s
+本局代碼：%s
+
+Use this code
+使用此代碼
+
+Paste a code
+貼上代碼
+
+That isn't a run's code.
+這不是一局的代碼。
+
+Code taken: the run's seed, difficulty and floors are set.
+已接受代碼：本局的種子、難度和樓層已設定。
+
+Today's run
+今日挑戰
+
+The same run for everyone today (code %s): Normal, 10 floors. Its board: Modes > Leaderboards, Roguelike daily run.
+今天所有人都玩同一局（代碼%s）：普通，10層。排行榜：模式 > 排行榜，Roguelike 每日挑戰。
+
+Start today's run
+開始今日挑戰
+
+Playing together, Start a run is everyone's: the host's run, the others along. Versus: everyone plays their own run of the same seed, side by side. Race: the same, and the first to win ends everyone's run.
+一起玩時，開始一局由所有人共享：房主的一局，其他人同行。對戰：每人用相同種子各玩一局，同時進行。競速：相同，且最先獲勝者結束所有人的一局。
+
+Versus run
+對戰局
+
+Race
+競速
+
+This run's code
+本局代碼
+
+Share it: the same seed, difficulty and floors.
+分享它：相同的種子、難度和樓層。
+
+Type a run's code: its seed, difficulty and floors are set.
+輸入一局的代碼：設定其種子、難度和樓層。
+
+A run's code from the clipboard.
+來自剪貼簿的一局代碼。
+
+The same run for everyone today: Normal, 10 floors.
+今天所有人都玩同一局：普通，10層。
+
+Everyone plays their own run of the same seed, side by side.
+每人用相同種子各玩一局，同時進行。
+
+The same, and the first to win ends everyone's run.
+相同，且最先獲勝者結束所有人的一局。
+
+Following the host's run: floor %d of %d
+跟隨房主的一局：第%d層，共%d層

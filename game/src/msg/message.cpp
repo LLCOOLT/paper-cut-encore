@@ -3,6 +3,7 @@
 
 #if ENCORE
 #include "encore/large_window.h"
+#include "encore/printed_labels.h"
 #include "encore/feature_events.h"
 #include "encore/texts.h"
 #include "encore/told_scenes.h"
@@ -66,6 +67,9 @@
 #include "wld/fld/item/data.h"
 #include "wld/manager.h"
 #include "wld/res/res.h"
+#if ENCORE
+#include "encore/letter_kinds.h"  // (behind the others, which know the C library's)
+#endif
 
 #if ENCORE
 /** The text with this label is the linked disc's (features/paper_cut/disc_text.cpp). */
@@ -276,7 +280,11 @@ void Message::Star::stateOutWait() {
     m_State = std::bind(&Star::stateNone, this);
 }
 
+#if ENCORE
+TextWriter::~TextWriter() { pce_WriterEnds(this); }
+#else
 TextWriter::~TextWriter() {}
+#endif
 
 /** Sets value `no`, which a tag of the message puts into its text, to `text`. */
 void Message::setValue(s32 no, const char* text) {
@@ -1406,6 +1414,9 @@ f32 PrintLabel(TextWriter* writer, const char* label) {
     s32 length = size / 2;
     nn::font::TextWriterBase<u16> copy = writer->copyBase();
     f32 width = copy.PrintImpl(text, length, 0, nullptr, nullptr);
+#if ENCORE
+    pce_LabelPrinted(writer, label, writer->GetCursorX(), writer->GetCursorY());  // (to be printed again in another language)
+#endif
     *reinterpret_cast<f32*>(raw + 0x1c) = copy.GetCursorX();  // SetCursor
     *reinterpret_cast<f32*>(raw + 0x20) = copy.GetCursorY();
     return width;

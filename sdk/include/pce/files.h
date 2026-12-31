@@ -8,8 +8,15 @@
 namespace pce {
 namespace files {
 
-/** The folder behind the ROM mount (the player's extracted game files). It is never written to. */
-void SetRomDirectory(const std::string& path);
+/**
+ * What is behind the ROM mount: the folder with the player's extracted game files, a RomFS image or a .nup file of them, and with
+ * `update` the same for the game's update, whose files count over the game's (rom_files.h). They are never written to.
+ */
+void SetRomDirectory(const std::string& path, const std::string& update = "");
+
+/** Whether the player's copy of the game has this file or folder ("msg/KRko"), wherever it lies. Mods don't count. */
+bool HasRomFile(const std::string& romPath);
+bool HasRomFolder(const std::string& romPath);
 
 /** The folder the save data is kept in; it is created when missing. Committed saves are in its "data" folder. */
 void SetSaveDirectory(const std::string& path);

@@ -1,0 +1,53 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Updates on phones (port/settings/features/update_check.cpp): see tools/port/gen_lang.py
+
+Can't save the download: get it from the release page.
+無法儲存下載：請從發布頁面獲取。
+
+Downloaded and checked. Android asks before it installs; the game closes while it updates.
+已下載並校驗。Android 會在安裝前詢問；更新時遊戲會關閉。
+
+Android is asking: tap Install there. The game closes while it updates.
+Android 正在詢問：請在那裡點「安裝」。更新時遊戲會關閉。
+
+Allow Paper Cut in the screen that opened (Install unknown apps), then come back and press Install.
+在開啟的畫面（安裝未知應用程式）中允許 Paper Cut，然後回來按「安裝」。
+
+Android's installer couldn't be opened: get it from the release page.
+無法開啟 Android 的安裝程式：請從發布頁面獲取。
+
+Android can't install it over this copy: they're signed with different keys. See the release page.
+Android 無法覆蓋安裝此副本：二者使用不同的金鑰簽名。請檢視發布頁面。
+
+Android couldn't install it:
+Android 無法安裝：
+
+Install
+安裝
+
+Ready to install
+可以安裝
+
+{A}: Android asks before it installs. The game closes while it updates.
+{A}：Android 會在安裝前詢問。更新時遊戲會關閉。
+
+Only Paper Cut's own app for this version, from its releases, checked against the release's checksum; then Android asks before it installs.
+僅限此版本的 Paper Cut 官方應用程式，來自其發布頁面，並與發布的校驗和比對；之後 Android 會在安裝前詢問。
+
+A new version found at start downloads in the background and is checked; then Android asks before installing it. Never while playing online.
+啟動時發現的新版本會在後台下載並校驗；之後 Android 會在安裝前詢問。連線時不會進行。
+
+AltStore and SideStore update Paper Cut from its source: add it once.
+AltStore 和 SideStore 可從 Paper Cut 的源更新它：只需新增一次。
+
+Add to AltStore
+新增到 AltStore
+
+Add to SideStore
+新增到 SideStore
+
+{A}: add Paper Cut's source, so AltStore offers each new version.
+{A}：新增 Paper Cut 的源，AltStore 就會提供每個新版本。
+
+{A}: add Paper Cut's source, so SideStore offers each new version.
+{A}：新增 Paper Cut 的源，SideStore 就會提供每個新版本。

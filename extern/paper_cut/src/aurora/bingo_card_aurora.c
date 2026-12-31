@@ -11,13 +11,18 @@
 #include "port/file_write.h"
 #include "port/gc_numbers.h"
 #include "port/party.h"
+#include "port/mode_lending.h"
+#include "port/playmodes.h"
 #include "port/settings.h"
+#include "port/statesync.h"
 #include "port/tr.h"
 
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
+
+int portTitleTempFile(void); /* title_menu_aurora.c: the title's file for the modes, never saved */
 
 const PortBingoGoal kGoals[] = {
     /* 1: the prologue and chapter 1 */
@@ -122,6 +127,8 @@ static unsigned char sOwner[PORT_BINGO_CELLS];
 static long long sStartedAt;          /* time(): the card's start */
 static unsigned long long sFirstLine; /* ms after the start, 0 not yet */
 static int sChanges, sRead, sLockout;
+static int sTeam; /* one card for everyone in the host's adventure (portBingoSetTeam) */
+static int sMine; /* a card made, or put away, while the file couldn't be read: that one counts, not the file's */
 
 static void path(char* out, size_t size) {
     snprintf(out, size, "%s/bingo.txt", portSettingsUserPath());
@@ -137,6 +144,9 @@ static void save(void) {
     }
     fprintf(f, "seed %s\nstart %lld\nfirst %llu\ndone %x\n", sSeed[0] != '\0' ? sSeed : "-", sStartedAt, sFirstLine,
             sDone);
+    if (sTeam) {
+        fprintf(f, "team 1\n"); /* (1.0; an older game reads up to the marks) */
+    }
     portFileWriteClose(f, p);
 }
 
@@ -195,9 +205,19 @@ static void readSaved(void) {
         return;
     }
     sRead = 1;
-    memset(sCell, 0xFF, sizeof(sCell));
+    if (!sMine) {
+        memset(sCell, 0xFF, sizeof(sCell));
+    }
     path(p, sizeof(p));
-    f = portFopen(p, "r");
+    f = portKeptOpen(p, "r", &sRead);
+    if (sMine && sRead) { /* (to be read again, or gone: nothing of the card in play was written until now) */
+        if (f != NULL) {
+            fclose(f);
+        }
+        sMine = 0;
+        save();
+        return;
+    }
     if (f == NULL) {
         return;
     }
@@ -207,6 +227,7 @@ static void readSaved(void) {
         sStartedAt = start;
         sFirstLine = first;
         sDone = done & ((1u << PORT_BINGO_CELLS) - 1);
+        sTeam = fscanf(f, " team %d", &sTeam) == 1 && sTeam != 0;
         printf("[bingo] card %s from bingo.txt\n", sSeed); /* (the field tracker is drawn by ImGui) */
         fflush(stdout);
     }
@@ -251,10 +272,18 @@ void portBingoNew(const char* seed) {
     memset(sOwner, 0, sizeof(sOwner));
     sStartedAt = (long long)time(NULL);
     sFirstLine = 0;
+    sTeam = 0;
+    sMine = !sRead;
     sChanges++;
     save();
     printf("[bingo] card %s\n", sSeed);
     fflush(stdout);
+}
+
+void portBingoSetTeam(void) {
+    readSaved();
+    sTeam = 1;
+    save();
 }
 
 void portBingoClear(void) {
@@ -262,6 +291,7 @@ void portBingoClear(void) {
     sSeed[0] = '\0';
     memset(sCell, 0xFF, sizeof(sCell));
     sDone = 0;
+    sTeam = 0;
     memset(sOwner, 0, sizeof(sOwner));
     sChanges++;
     save();
@@ -354,6 +384,9 @@ void portBingoSetLockout(int on) {
         sLockout = on != 0;
         if (!sLockout) {
             memset(sOwner, 0, sizeof(sOwner));
+        } else if (sTeam) {
+            sTeam = 0; /* (that card taken into a room: each player's own from here) */
+            save();
         }
         sChanges++;
     }

@@ -1,0 +1,232 @@
+# Partner field trials (port/include/port/field_trials.h): the setting, the Start menu's rows, the box over the game, the coach's talk. An English line, then its translation, then a blank line.
+
+Partner field trials
+同伴野外試煉
+
+A Toad coach in the first room under Rogueport times each partner's field skill in the game's own rooms. Medals pay coins and badges.
+惡棍鎮地下第一個房間裡的奇諾比奧教練，會在遊戲自己的房間裡為每位同伴的野外技能計時。獎牌可換金幣和徽章。
+
+Field trials
+野外試煉
+
+Trial
+試煉
+
+Back to the trial's start at once, every target fresh.
+立刻回到試煉起點，所有目標重新就位。
+
+The game goes back to just as it was before the trial, then pays the medals you earned.
+遊戲恢復到試煉前的樣子，然後發放你贏得的獎牌獎勵。
+
+Left and right choose the trial: one partner's field skill, in the game's own rooms.
+左右選擇試煉：在遊戲自己的房間裡考驗一位同伴的野外技能。
+
+Each medal pays once on each save file: bronze and silver coins, gold a badge.
+每枚獎牌在每個存檔只發放一次：銅牌和銀牌給金幣，金牌給徽章。
+
+Targets: %d of %d
+目標：%d / %d
+
+%d left in this room
+本房間還剩 %d 個
+
+The rest are in another room.
+其餘的在另一個房間。
+
+Try again or leave: Start menu, Modes, Field trials.
+重來或離開：開始選單，模式，野外試煉。
+
+Timed trials of each partner's field skill in the game's own rooms. Start one with the Toad coach in the first room under Rogueport, or from the Start menu: Modes, Field trials.
+在遊戲自己的房間裡為每位同伴的野外技能計時的試煉。找惡棍鎮地下第一個房間裡的奇諾比奧教練開始，或在開始選單：模式，野外試煉。
+
+Koops: Grotto switches
+Koops：洞窟開關
+
+In Pirate's Grotto, hit both blue switches across the water with Koops's shell.
+在海盜洞窟，用 Koops 的龜殼打中水對面的兩個藍色開關。
+
+Flurrie: Station posters
+Flurrie：車站海報
+
+In Riverside Station, blow all fifteen posters off the walls with Flurrie's gust.
+在河畔車站，用 Flurrie 的狂風把牆上的十五張海報全部吹掉。
+
+Bobbery: Sewer blasts
+Bobbery：下水道爆破
+
+Under Rogueport, blast the two cracked walls in the coach's room and the pillar in the underground town.
+在惡棍鎮地下，炸開教練房間裡的兩面裂牆和地下城鎮的柱子。
+
+Vivian: Shadow switch
+Vivian：影子開關
+
+In the Palace of Shadow's riddle room, hide in Vivian's shadow to find the hidden switch, then press it.
+在暗影宮殿的謎題房間，躲進 Vivian 的影子找到隱藏的開關，然後按下它。
+
+Ms. Mowz: Meadow finds
+Ms. Mowz：草原尋寶
+
+In Petal Meadows, find the five things hidden in the bushes and trees with Ms. Mowz, and pick each one up.
+在朵拉朵拉平原，和 Ms. Mowz 一起找出藏在灌木和樹裡的五樣東西，並全部撿起來。
+
+Opens after chapter 5.
+第5章後開放。
+
+Opens after chapter 6.
+第6章後開放。
+
+Opens in chapter 8.
+第8章開放。
+
+Opens after chapter 1.
+第1章後開放。
+
+Needs Koops in the party.
+需要 Koops 在隊伍中。
+
+Needs Bobbery in the party.
+需要 Bobbery 在隊伍中。
+
+Needs Flurrie in the party.
+需要 Flurrie 在隊伍中。
+
+Needs Vivian in the party.
+需要 Vivian 在隊伍中。
+
+Needs Ms. Mowz in the party.
+需要 Ms. Mowz 在隊伍中。
+
+No such trial.
+沒有這個試煉。
+
+Load a file first.
+請先讀取存檔。
+
+Bronze medal
+銅牌
+
+Silver medal
+銀牌
+
+Gold medal
+金牌
+
+Not here: field trials need save states (not online or in a replay).
+這裡不行：野外試煉需要即時存檔（連線或重播中不可用）。
+
+Start a field trial in the field, with a file loaded.
+請在讀取存檔後於場景中開始野外試煉。
+
+Wait a moment: the trial is still setting up.
+請稍等：試煉還在準備中。
+
+No field trial to start again.
+沒有可以重來的野外試煉。
+
+The trial's start wasn't kept.
+沒有儲存試煉的起點。
+
+No field trial runs.
+沒有正在進行的野外試煉。
+
+%s (paid as you leave)
+%s（離開時發放）
+
+%d coins (paid as you leave)
+%d 金幣（離開時發放）
+
+Next trial
+下一個試煉
+
+No room for %s: win gold again once you can carry it.
+放不下 %s：等能攜帶時再拿一次金牌吧。
+
+Field trial gold: %s!
+野外試煉金牌：%s！
+
+Field trial medal: %d coins!
+野外試煉獎牌：%d 金幣！
+
+%s: %s, %u.%02u s.
+%s：%s，%u.%02u 秒。
+
+No trial run yet. Gold times are tight, but every medal pays!
+還沒進行過試煉。金牌時間很緊，但每枚獎牌都有獎勵！
+
+I'm the field trials coach! Each trial times one partner's field skill. Bronze, silver and gold each pay once on your file. Which one?
+我是野外試煉的教練！每個試煉為一位同伴的野外技能計時。銅、銀、金在你的存檔上各發放一次。選哪個？
+
+My medals
+我的獎牌
+
+Come back anytime. Keep those skills sharp!
+隨時再來。保持狀態！
+
+Off you go! The clock starts on your first step.
+出發吧！計時從你邁出第一步開始。
+
+Goombella: Meadow Tattles
+Goombella：草原識敵
+
+In Petal Meadows, Tattle a Goomba, a Spiky Goomba, a Paragoomba, a Koopa Troopa and a Bald Cleft in battle.
+在朵拉朵拉平原的戰鬥中，識別 Goomba、Spiky Goomba、Paragoomba、Koopa Troopa 和 Bald Cleft。
+
+Goombella: Sewer Tattles
+Goombella：下水道識敵
+
+Under Rogueport, Tattle a Spinia by the Thousand-Year Door's stairs and a Spania deeper in the sewers.
+在惡棍鎮地下的戰鬥中，識別 Thousand-Year Door 樓梯旁的 Spinia 和下水道深處的 Spania。
+
+Yoshi: Meadow road
+Yoshi：草原之路
+
+Ride Yoshi down Petal Meadows' road: across each of the next four fields to the fortress.
+騎著 Yoshi 沿朵拉朵拉平原的道路前進：穿過接下來的四片原野直到要塞。
+
+Yoshi: Moon lap
+Yoshi：月球一圈
+
+Ride Yoshi round the moon: across each of its other five craters and back to the start.
+騎著 Yoshi 繞月球一圈：穿過其他五個隕石坑，再回到起點。
+
+Bobbery: Moon rocks
+Bobbery：月球岩石
+
+On the moon, blast all ten rocks round its craters with Bobbery.
+在月球上，用 Bobbery 炸掉隕石坑周圍的全部十塊岩石。
+
+Flurrie: Sewer clouds
+Flurrie：下水道之雲
+
+Under Rogueport, blow the cloud off the wall by the Thousand-Year Door's stairs and the one off the window past the door.
+在惡棍鎮地下，吹掉 Thousand-Year Door 樓梯旁牆上的雲，以及門後窗上的雲。
+
+Ms. Mowz: Jungle finds
+Ms. Mowz：叢林尋寶
+
+On Keelhaul Key, find the five things hidden in the jungle's bushes and trees with Ms. Mowz, and pick each one up.
+在熱帶小島，和 Ms. Mowz 一起找出藏在叢林灌木和樹裡的五樣東西，並全部撿起來。
+
+Opens after chapter 2.
+第2章後開放。
+
+Opens after chapter 3.
+第3章後開放。
+
+Opens after chapter 7.
+第7章後開放。
+
+Needs Goombella in the party.
+需要 Goombella 在隊伍中。
+
+Needs Yoshi in the party.
+需要 Yoshi 在隊伍中。
+
+I'm the field trials coach! I time partners' field skills on courses all over the world. None is open for you yet: the first opens after chapter 1.
+我是野外試煉的教練！我在世界各地為同伴的野外技能計時。你現在還沒有開放的試煉：第一個在第1章後開放。
+
+Needs chapter 1 finished.
+需要完成第1章。
+
+That one doesn't count: do it inside the trial's area.
+這個不算：請在試煉的區域內完成。

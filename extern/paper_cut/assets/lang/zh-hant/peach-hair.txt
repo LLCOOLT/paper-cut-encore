@@ -1,0 +1,10 @@
+# Peach's hairstyle, the Wardrobe's Hairstyle row (port/src/aurora/wardrobe_aurora.c, port/src/common/peach_hair_pc.c): an English line, then its translation, then a blank line.
+
+Hairstyle
+髮型
+
+Ponytail
+馬尾
+
+Ponytail: her hair tied up as after her shower in the X-Naut Fortress, wherever she appears.
+馬尾：像在X軍團的根據地洗完澡後那樣把頭髮紮起來，無論她出現在哪裡。

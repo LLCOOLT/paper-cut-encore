@@ -1,0 +1,20 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# speech: see tools/port/gen_lang.py
+
+Read text aloud
+朗讀文字
+
+The system's voice reads the message windows as each page shows, and with "and menus" the Start menu's help, the Settings tab, the battle menus and the game's lists as you move through them. In the game's language when the system has a voice for it.
+系統語音在每頁顯示時朗讀資訊視窗，選擇「和選單」時還會在你瀏覽時朗讀開始選單的說明、設定頁、戰鬥選單和遊戲中的列表。系統有對應語音時使用遊戲的語言。
+
+Message windows
+資訊視窗
+
+Messages and menus
+資訊和選單
+
+Reading speed
+朗讀速度
+
+How fast the voice reads.
+語音朗讀的速度。

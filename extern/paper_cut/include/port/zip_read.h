@@ -42,6 +42,7 @@ private:
     uint32_t compressed;
     uint32_t size;
     uint32_t localHeader;
+    uint32_t crc;
   };
   std::string mPath;
   uint64_t mSize = 0; // the zip's file size

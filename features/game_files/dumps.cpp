@@ -5,7 +5,10 @@
 
 #include <algorithm>
 #include <fstream>
+#include <memory>
 #include <vector>
+
+#include "pce/rom_files.h"
 
 namespace pce {
 namespace game_files {
@@ -76,6 +79,20 @@ bool ReadCartridge(Bytes head, uint64_t size, Dump* dump) {
     return true;
 }
 
+/** The game's own files, a folder or an image, by the same signs as when it is started. */
+bool IdentifyFiles(const stdfs::path& place, Dump* dump) {
+    const std::shared_ptr<files::RomFiles> opened = files::RomFiles::Open({place.u8string(), ""});
+    switch (opened != nullptr ? files::GetRomVersion(*opened) : files::ROM_OTHER_GAME) {
+    case files::ROM_OTHER_GAME: return false;
+    case files::ROM_UPDATE_ONLY: dump->kind = KIND_UPDATE; break;
+    case files::ROM_INCOMPLETE:
+    case files::ROM_UNKNOWN_VERSION: dump->kind = KIND_OTHER_VERSION; break;
+    case files::ROM_100: dump->kind = KIND_OLD_VERSION; break;
+    case files::ROM_101: dump->kind = KIND_THIS_GAME; break;
+    }
+    return true;
+}
+
 Dump IdentifyFile(const stdfs::path& file) {
     Dump dump;
     std::error_code error;
@@ -85,10 +102,11 @@ Dump IdentifyFile(const stdfs::path& file) {
         dump.kind = KIND_DAMAGED;
         return dump;
     }
-    // An .nsp begins with "PFS0"; an .xci has "HEAD" behind a signature. An .nca is encrypted from its first byte, and only
-    // its name tells it.
-    if (Has(head, 0, "PFS0", 4) || Has(head, 0x100, "HEAD", 4) || file.extension() == ".nca") {
+    if (files::IsGamePackage(file.u8string())) {
         dump.kind = KIND_CONSOLE_PACKAGE;
+        return dump;
+    }
+    if (files::IsRomContainer(file.u8string()) && IdentifyFiles(file, &dump)) {
         return dump;
     }
     if (ReadCartridge(head, size, &dump)) {
@@ -111,18 +129,12 @@ bool IsFolder(const stdfs::path& path) {
     return stdfs::is_directory(path, error);
 }
 
-/** The same signs as host/src/launch.cpp goes by. */
 Dump IdentifyFolder(const stdfs::path& folder) {
     Dump dump;
     for (const stdfs::path& place : {folder, folder / "romfs"}) {
-        if (!IsFolder(place / "sound") || !IsFolder(place / "ui") || !IsFolder(place / "character") || !IsFolder(place / "map")) {
-            continue;
+        if ((IsFolder(place / "msg") || IsFolder(place / "sound")) && IdentifyFiles(place, &dump)) {
+            break;
         }
-        std::error_code error;
-        const uint64_t size = stdfs::file_size(place / "msg/US_English_Final/muj.msbt", error);
-        const bool isWhole = IsFolder(place / "shaders") && IsFolder(place / "effect");
-        dump.kind = error || !isWhole ? KIND_OTHER_VERSION : size == 128496 ? KIND_THIS_GAME : size == 128480 ? KIND_OLD_VERSION : KIND_OTHER_VERSION;
-        break;
     }
     return dump;
 }

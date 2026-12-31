@@ -1,0 +1,26 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# find-files: see tools/port/gen_lang.py (the mods and spoiler logs folders, the About page's Discord)
+
+Open the spoiler logs folder
+開啟劇透日誌資料夾
+
+Shows the randomizer folder in the user folder, where each start's spoiler log is written: the system's folder for app data, or User beside the program with portable.txt.
+顯示使用者資料夾中的隨機器資料夾，每次開局的劇透日誌都寫在這裡：即系統的應用程式資料資料夾，或在有 portable.txt 時為程式旁邊的 User。
+
+The folder didn't open: it is the randomizer folder in the user folder.
+資料夾未能開啟：它是使用者資料夾中的隨機器資料夾。
+
+The mods folder: %s
+模組資料夾：%s
+
+Spoiler logs: %s
+劇透日誌：%s
+
+The user folder is the system's folder for app data, or the User folder beside the program when portable.txt is there (Saves > Portable mode).
+使用者資料夾是系統的應用程式資料資料夾，或在有 portable.txt 時為程式旁邊的 User 資料夾（存檔 > 便攜模式）。
+
+The Paper Cut Discord
+Paper Cut 的 Discord
+
+Help, players for online games and ideas: discord.gg/qkSQuRPzcQ. Bugs still go to GitHub issues.
+求助、尋找連線玩家和提出想法：discord.gg/qkSQuRPzcQ。錯誤報告仍請提交到 GitHub issues。

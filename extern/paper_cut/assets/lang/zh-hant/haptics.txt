@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Controller haptics (port/settings/features/haptics.cpp): an English line, then its translation, then a blank line.
+
+Controller haptics
+控制器觸覺回饋
+
+The controller pulses when an action command's or guard's timing window opens, so you can feel when to press; on a DualSense the triggers also push back. Follows Rumble and Rumble strength.
+當動作指令或格擋的時機視窗開啟時，控制器會脈衝震動，讓你感覺到何時該按；在 DualSense 上扳機也會產生阻力。跟隨「震動」和「震動強度」設定。

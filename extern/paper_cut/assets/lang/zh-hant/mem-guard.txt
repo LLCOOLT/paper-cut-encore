@@ -1,0 +1,32 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The memory guard on phones (port/settings/features/mem_guard.cpp)
+
+The system closed Paper Cut
+系統關閉了 Paper Cut
+
+Last time, your device ended the game while you played, most likely to free memory (%d MB in use, %d MB left).
+上次遊玩時，你的裝置結束了遊戲，很可能是為了釋放記憶體（已用 %d MB，剩餘 %d MB）。
+
+Last time, your device ended the game while you played, most likely to free memory.
+上次遊玩時，你的裝置結束了遊戲，很可能是為了釋放記憶體。
+
+If it happens again, lower Texture upscaling or Supersampling in Settings > Graphics.
+如果再次發生，請在「設定 > 圖形」中降低材質放大或超取樣。
+
+Texture upscaling %s on this device (%s chosen)
+材質放大在此裝置上為 %s（已選 %s）
+
+Supersampling %s on this device (%s chosen)
+超取樣在此裝置上為 %s（已選 %s）
+
+Texture pack memory %s on this device (%s chosen)
+材質包記憶體在此裝置上為 %s（已選 %s）
+
+Higher choices need more memory than this device has.
+更高的選項需要比此裝置更多的記憶體。
+
+not on this device
+此裝置不支援
+
+Memory running low: lighter graphics for this session
+記憶體不足：本次使用較輕的圖形

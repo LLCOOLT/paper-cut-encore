@@ -1,0 +1,50 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The recovery screen after a crash (port/settings/features/crash_report.cpp): see tools/port/gen_lang.py
+
+Paper Cut closed unexpectedly
+Paper Cut意外關閉了
+
+Continue where you were: %s, %s.
+從上次的位置繼續：%s，%s。
+
+Continue where you were: %s.
+從上次的位置繼續：%s。
+
+Continue where you were, from quick resume's save.
+從快速繼續的存檔繼續上次的位置。
+
+There is no quick resume save to continue from.
+沒有可繼續的快速繼續存檔。
+
+less than a minute before it closed
+關閉前不到一分鐘
+
+1 minute before it closed
+關閉前1分鐘
+
+%d minutes before it closed
+關閉前 %d 分鐘
+
+1 hour before it closed
+關閉前1小時
+
+%d hours before it closed
+關閉前 %d 小時
+
+%d days before it closed
+關閉前 %d 天
+
+Dismiss
+關閉
+
+The crash report, exactly as Copy gives it: the version, the graphics card, where the game was and where it crashed. Your name is taken out of folder paths.
+崩潰報告，與「複製」得到的完全相同：版本、顯示卡、遊戲所在位置和崩潰位置。資料夾路徑中的你的名字會被去除。
+
+Copy the report
+複製報告
+
+Open its folder
+開啟所在資料夾
+
+Report it on GitHub:
+在GitHub上報告：

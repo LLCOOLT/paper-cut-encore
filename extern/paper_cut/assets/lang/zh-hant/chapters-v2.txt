@@ -1,0 +1,146 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Chapter select 2.0 (port/src/aurora/chapters_aurora.c, the Lab chapters2): the stamp card, the kits, the splits and the results, in Deutsch: an English line, then its translation, then a blank line.
+
+A stamp card and best times for each chapter, the Stage kit for fair runs, splits, and its Star Pieces and Shine Sprites to find again.
+每個章節的印章卡和最佳時間、用於公平挑戰的舞台套裝、分段計時，以及可再次尋找的 Star Pieces 和 Shine Sprites。
+
+Chapter 8: The Thousand-Year Door
+第8章：Thousand-Year Door
+
+No Game Over
+無遊戲結束
+
+Stage kit
+舞台套裝
+
+This file's Mario
+本存檔的瑪利歐
+
+Par %d:%02d:00
+標準 %d:%02d:00
+
+Played %d
+已遊玩 %d
+
+Kit
+套裝
+
+Raise the curtain
+拉開帷幕
+
+Raise the curtain from the game's own Start menu.
+從遊戲本身的開始選單拉開帷幕。
+
+Stamps %u/%d
+印章 %u/%d
+
+The chapter's playbill: its stamp card, records and kit, and the curtain.
+本章節的節目單：印章卡、記錄和套裝，以及帷幕。
+
+The Stage kit: the level, boots, hammer, items and badges of a first playthrough at this chapter's start, the same for everyone. Records on it compare; nothing won on it stays.
+舞台套裝：首次遊玩到此章節開頭時的等級、靴子、鎚子、道具和徽章，所有人都相同。用它取得的記錄可以相互比較；用它贏得的東西不會保留。
+
+This file's Mario: his level, badges and items. Levels, items and coins won stay.
+本存檔的瑪利歐：他的等級、徽章和道具。贏得的等級、道具和金幣會保留。
+
+The chapter's story again from its title card. Star Pieces and Shine Sprites found ink the card. {L} {R}: another chapter. {B}: back.
+從標題卡開始重溫本章節的劇情。找到的 Star Pieces 和 Shine Sprites 會在卡片上蓋章。{L} {R}：其他章節。{B}：返回。
+
+Stamp: Curtain call
+印章：謝幕
+
+Stamp: Star Pieces
+印章：Star Pieces
+
+Stamp: Shine Sprites
+印章：Shine Sprites
+
+Stamp: No Game Over
+印章：無遊戲結束
+
+Stamp: Stage kit
+印章：舞台套裝
+
+Stamp: Encore
+印章：安可
+
+Play it again
+再玩一次
+
+Next chapter
+下一章節
+
+Koops joins
+Koops 加入
+
+Hooktail beaten
+擊敗 Hooktail
+
+Flurrie joins
+Flurrie 加入
+
+The blue cell
+藍色牢房
+
+Super Boots
+Super Boots
+
+Magnus beaten
+擊敗 Magnus
+
+The first match
+第一場比賽
+
+Super Hammer
+Super Hammer
+
+Grubba beaten
+擊敗 Grubba
+
+The Shop Key
+商店鑰匙
+
+Vivian joins
+Vivian 加入
+
+The Ruby Star
+Ruby Star
+
+Bobbery joins
+Bobbery 加入
+
+Pirate's Grotto
+海盜洞窟
+
+Crump beaten
+擊敗 Lord Crump
+
+The first day
+第一天
+
+Riverside Station
+河畔車站
+
+The second day
+第二天
+
+The Garnet Star
+Garnet Star
+
+To the moon
+前往月亮
+
+The X-Naut Fortress
+X軍團的根據地
+
+The pedestal
+基座
+
+The new path
+新的道路
+
+The Queen's chamber
+女王的房間
+
+Grodus
+Grodus

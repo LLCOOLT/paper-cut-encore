@@ -1,0 +1,2 @@
+QUIZ_PARTY_TITLE = 問答派對
+QUIZ_PARTY_ABOUT = 關於道具、徽章和敵人的問題，\n可供一到四人遊玩。

@@ -1,0 +1,62 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The warp map (port/src/aurora/warp_map_aurora.c, port/settings/features/practice_more.cpp)
+
+%d rooms
+%d 個房間
+
+Mario is here.
+瑪利歐在這裡。
+
+Ways in
+入口
+
+Way in
+入口
+
+Pipe
+水管
+
+North
+北
+
+North-east
+東北
+
+East
+東
+
+South-east
+東南
+
+South
+南
+
+South-west
+西南
+
+West
+西
+
+North-west
+西北
+
+{A}: this area's rooms. {X}: the room list. {B}: back.
+{A}：此區域的房間。{X}：房間列表。{B}：返回。
+
+{A}: this room's ways in. {B}: the world map.
+{A}：此房間的入口。{B}：世界地圖。
+
+{A}: warp there. {B}: back.
+{A}：傳送到那裡。{B}：返回。
+
+Warp from the game's own Start menu, not the second screen's.
+請從遊戲自己的開始選單傳送，而不是第二螢幕幕的。
+
+Every room on the Journal's map of the world: pick an area, then a room, then a way in. It opens in the Start menu, in the game's own windows.
+旅行記錄世界地圖上的每個房間：先選區域，再選房間，然後選入口。它在開始選單中、遊戲自己的視窗裡開啟。
+
+Open the warp map
+開啟傳送地圖
+
+List
+列表

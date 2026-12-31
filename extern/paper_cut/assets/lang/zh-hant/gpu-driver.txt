@@ -1,0 +1,168 @@
+# A GPU driver of your own (port/settings/features/gpu_driver.cpp, port/android/native/gpu_driver_android.c)
+
+Custom GPU driver
+自訂GPU驅動
+
+Load a GPU driver package you downloaded yourself (such as Turnip) instead of your device's own, on Adreno GPUs, as emulators do. At your own risk; once on: Graphics > Loading and drivers.
+載入你自己下載的GPU驅動包（如Turnip）代替裝置自帶的驅動，僅限Adreno GPU，做法與模擬器相同。風險自負；開啟後：圖形 > 載入與驅動。
+
+GPU driver
+GPU驅動
+
+That file can't be read.
+無法讀取該檔案。
+
+That isn't a driver package: pick the .zip as you downloaded it (with meta.json and the driver's .so in it).
+這不是驅動包：請選擇下載時原樣的.zip（其中有meta.json和驅動的.so）。
+
+There isn't room on this device to add it.
+此裝置空間不足，無法新增。
+
+That isn't a driver package: it has no meta.json. Pick a driver package made for emulators (a .zip with meta.json and the driver's .so).
+這不是驅動包：其中沒有meta.json。請選擇為模擬器製作的驅動包（帶meta.json和驅動.so的.zip）。
+
+%s: the driver library its meta.json names isn't in the package.
+%s：包中沒有其meta.json所指的驅動庫。
+
+%s couldn't be added: there isn't room on this device, or the package is damaged.
+無法新增%s：此裝置空間不足，或驅動包已損壞。
+
+%s is added and picked: it is used from the next start.
+已新增並選擇%s：下次啟動起使用。
+
+GPU driver package (.zip)
+GPU驅動包（.zip）
+
+Adding the driver...
+正在新增驅動...
+
+In use now: %s
+當前使用：%s
+
+the system driver
+系統驅動
+
+Custom drivers work on Adreno GPUs only, and this device's GPU isn't one.
+自訂驅動僅適用於Adreno GPU，而此裝置的GPU不是。
+
+Custom drivers work on Adreno GPUs only, and this device's GPU (%s) isn't one.
+自訂驅動僅適用於Adreno GPU，而此裝置的GPU（%s）不是。
+
+Used with Vulkan only: set Graphics API to Auto or Vulkan for it.
+僅在Vulkan下使用：請將圖形API設為自動或Vulkan。
+
+Safe graphics is on, so your device's own driver is used.
+安全圖形已開啟，因此使用裝置自帶的驅動。
+
+System driver (default)
+系統驅動（預設）
+
+Your device's own driver is used from the next start.
+下次啟動起使用裝置自帶的驅動。
+
+stopped the game, not used until you pick it again
+曾讓遊戲停止，在你再次選擇前不會使用
+
+%s is picked: it is used from the next start.
+已選擇%s：下次啟動起使用。
+
+Import...
+匯入...
+
+%s is removed: your device's own driver is used from the next start.
+已移除%s：下次啟動起使用裝置自帶的驅動。
+
+The package has no meta.json.
+驅動包中沒有meta.json。
+
+The package's meta.json can't be read.
+無法讀取驅動包的meta.json。
+
+The package's meta.json has no name: it isn't a driver package.
+驅動包的meta.json沒有名稱：這不是驅動包。
+
+The package's meta.json names no driver library (libraryName).
+驅動包的meta.json沒有指明驅動庫（libraryName）。
+
+The package's driver library must be a plain .so file name.
+驅動包的驅動庫必須是簡單的.so檔名。
+
+Last time, Paper Cut stopped while the GPU driver "%s" was starting. This time it uses your device's own driver, and will from now on.\n\nTo try that driver again, pick it in Settings > Graphics > GPU driver.
+上次GPU驅動「%s」啟動時Paper Cut停止了。這次改用裝置自帶的驅動，今後也是如此。\n\n若要再次嘗試該驅動，請在 設定 > 圖形 > GPU驅動 中選擇它。
+
+The GPU driver "%s" couldn't be loaded, so Paper Cut uses your device's own driver. Pick another one, or the system driver, in Settings > Graphics > GPU driver.
+無法載入GPU驅動「%s」，因此Paper Cut使用裝置自帶的驅動。請在 設定 > 圖形 > GPU驅動 中選擇其他驅動或系統驅動。
+
+The GPU driver "%s" couldn't start the graphics, so Paper Cut is using OpenGL ES for now and your device's own driver from the next start. To try it again, pick it in Settings > Graphics > GPU driver.
+GPU驅動「%s」無法啟動圖形，因此Paper Cut暫時使用OpenGL ES，下次啟動起使用裝置自帶的驅動。若要再次嘗試，請在 設定 > 圖形 > GPU驅動 中選擇它。
+
+A GPU driver of your own is loaded with libadrenotools and liblinkernsbypass, Copyright (c) 2021, Billy Laws (BSD 2-Clause).
+自訂GPU驅動透過libadrenotools和liblinkernsbypass載入，Copyright (c) 2021, Billy Laws（BSD 2-Clause）。
+
+Their licence
+其授權條款
+
+# Get drivers... (the release lists of public driver projects on GitHub)
+
+GitHub is limiting how often this network can ask for the list just now. Try again in an hour.
+GitHub 目前限制了此網路請求列表的次數。請一小時後再試。
+
+GitHub can't be reached: is this device online? Try again when it is.
+無法連線 GitHub：此裝置聯網了嗎？聯網後再試。
+
+GitHub didn't send the list just now. Try again later.
+GitHub 暫時沒有傳送列表。請稍後再試。
+
+%s couldn't be downloaded: GitHub is limiting downloads from this network just now. Try again in an hour.
+無法下載%s：GitHub 目前限制了此網路的下載。請一小時後再試。
+
+%s couldn't be downloaded: GitHub can't be reached. Is this device online?
+無法下載%s：無法連線 GitHub。此裝置聯網了嗎？
+
+%s couldn't be downloaded: it is bigger than a driver package can be (50 MB).
+無法下載%s：它比驅動包所能有的大小還大（50 MB）。
+
+%s couldn't be downloaded: the download broke off. Try again.
+無法下載%s：下載中斷了。請再試一次。
+
+No drivers were found on GitHub just now. Try again later.
+暫時沒有在 GitHub 上找到驅動。請稍後再試。
+
+%s couldn't be downloaded: it isn't a driver file Paper Cut lists.
+無法下載%s：它不是 Paper Cut 列出的驅動檔案。
+
+%s isn't a driver package: it has no meta.json and driver .so in it.
+%s不是驅動包：其中沒有meta.json和驅動的.so。
+
+Downloading %s...
+正在下載%s...
+
+Community Turnip drivers from public projects on GitHub, made for emulators. They may not suit every phone or tablet: if one stops the game, the next start goes back to your device's own driver. Pick one to download it and add it.
+來自 GitHub 公開項目的社群 Turnip 驅動，為模擬器製作。它們不一定適合每部手機或平板：如果某個驅動讓遊戲停止，下次啟動會換回裝置自帶的驅動。選擇一個即可下載並新增。
+
+Getting the list of drivers from GitHub...
+正在從 GitHub 獲取驅動列表...
+
+from %s on GitHub, %s
+來自 GitHub 上的%s，%s
+
+Newer
+較新
+
+Older
+較舊
+
+Page %d of %d
+第%d頁，共%d頁
+
+Downloading %s... %d%%
+正在下載%s... %d%%
+
+Get drivers...
+獲取驅動...
+
+A GPU driver package (a .zip with meta.json, such as Turnip) instead of your device's own, for Adreno GPUs, as emulators load one: Import... one you downloaded, or Get drivers... from community projects on GitHub. At your own risk: if it stops the game, the next start goes back to your device's driver and tells you. From the next start.
+用GPU驅動包（帶meta.json的.zip，如Turnip）代替裝置自帶的驅動，適用於Adreno GPU，載入方式與模擬器相同：匯入你下載的驅動包，或從 GitHub 上的社群項目獲取。風險自負：如果它讓遊戲停止，下次啟動會換回裝置的驅動並告訴你。下次啟動起生效。
+
+Paper Cut couldn't write to its own storage, so the GPU driver "%s" wasn't loaded this time (it is only loaded when a failed start can be noticed). Your device's own driver is used. Free some space and start again.
+Paper Cut 無法寫入自己的儲存空間，因此這次沒有載入 GPU 驅動「%s」（只有在能察覺啟動失敗時才會載入）。正在使用裝置自帶的驅動。請騰出一些空間後重新啟動。

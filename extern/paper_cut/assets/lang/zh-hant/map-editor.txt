@@ -1,0 +1,143 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# map-editor: see tools/port/gen_lang.py
+
+Map editor
+地圖編輯器
+
+Place pipes, blocks, switches, signs, items, NPCs and loading zones in the room Mario is in, from the game's own models; move them, test them, and save them as a mod in your mods folder (maps/<room>.json), which the mod manager then lists. Mouse: click to place or pick, drag to move, right-drag to look; WASD and Q / E fly; Tab test play; Esc closes and saves.
+在瑪利歐所在的房間裡放置水管、磚塊、開關、告示牌、道具、NPC 和傳送區，使用遊戲自己的模型；可以移動、測試，並作為模組儲存到你的模組資料夾（maps/<room>.json），模組管理器會列出它。滑鼠：點擊放置或選取，拖動移動，右鍵拖動環視；WASD 和 Q / E 飛行；Tab 試玩；Esc 關閉並儲存。
+
+Open the map editor
+開啟地圖編輯器
+
+Close the map editor
+關閉地圖編輯器
+
+(in the field, not online or in a replay)
+（在場景中，非連線或重播時）
+
+Mod to save to
+儲存到的模組
+
+Closes the menu: place pipes, blocks, NPCs and doors in this room, and save them as a mod.
+關閉選單：在這個房間裡放置水管、磚塊、NPC 和門，並作為模組儲存。
+
+Map edits
+地圖編輯
+
+Room
+房間
+
+Mod
+模組
+
+Place
+放置
+
+Model
+模型
+
+Click the room to place it there.
+點擊房間，放在那裡。
+
+At Mario's feet
+在瑪利歐腳下
+
+Add the change
+新增更改
+
+Undo
+撤銷
+
+Test play
+試玩
+
+Discard this room's changes
+放棄這個房間的更改
+
+In this room
+這個房間裡
+
+Take it away
+移除
+
+On the floor
+貼地
+
+Facing
+朝向
+
+Throws Mario to (or none):
+把瑪利歐送到（或無）：
+
+Leads to:
+通往：
+
+Entrance
+入口
+
+Price
+價格
+
+Power
+力量
+
+Item
+道具
+
+Words
+文字
+
+The game's tags work: <p> a new box, <k> wait for A.
+可以使用遊戲的標籤：<p> 新對話框，<k> 等待按 A。
+
+Shop's items
+商店的道具
+
+Shows (an id)
+顯示（ID）
+
+This room's entrance
+這個房間的入口
+
+The room's own (by name)
+房間自帶的（按名稱）
+
+Id (for a switch)
+ID（用於開關）
+
+Hidden until shown
+顯示前隱藏
+
+From the story's step
+從劇情的階段
+
+Couldn't write the mod's folder
+無法寫入模組的資料夾
+
+Couldn't write the room's file
+無法寫入房間的檔案
+
+Saved to the mods folder
+已儲存到模組資料夾
+
+Nothing to save
+沒有要儲存的內容
+
+Changes to this room discarded
+已放棄這個房間的更改
+
+Test play: Tab or Back to edit again
+試玩：按 Tab 或 Back 再次編輯
+
+Editing
+編輯中
+
+No such item (a number, or a name such as ITEM_MUSHROOM)
+沒有這個道具（填數字，或 ITEM_MUSHROOM 這樣的名稱）
+
+That kind changes the room's own: Add the change in the panel
+這種會更改房間自帶的東西：請在面板中點「新增更改」
+
+The room's file has things the editor can't read: fix them by hand first
+房間的檔案裡有編輯器讀不懂的內容：請先手動修正

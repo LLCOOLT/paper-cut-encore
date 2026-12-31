@@ -1,0 +1,77 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Restorations and game text packs (port/settings/features/restorations.cpp, message_dump.cpp)
+
+Restorations
+還原內容
+
+The Japanese release is already this way: these are for the US and European ones.
+日版本來就是這樣：這些是給美版和歐版的。
+
+Chalk outline: in use, from your Japanese disc.
+粉筆輪廓：使用中，來自你的日版光碟。
+
+Chalk outline: in use, redrawn from this disc (Mario's outline, traced from his own picture). With the Japanese disc (G8MJ01) in the launcher's library, the Japanese release's own is used from the next start.
+粉筆輪廓：使用中，根據本光碟重繪（瑪利歐的輪廓，從他自己的圖片描出）。如果啟動器的遊戲庫中有日版光碟（G8MJ01），從下次啟動起使用日版原有的。
+
+Chalk outline: in use, redrawn from this disc: the Japanese disc in the library couldn't be read, or isn't the retail release.
+粉筆輪廓：使用中，根據本光碟重繪：遊戲庫中的日版光碟無法讀取，或不是零售版。
+
+Chalk outline: couldn't be redrawn from this disc (see the log); it needs the Japanese disc (G8MJ01) in the launcher's library.
+粉筆輪廓：無法根據本光碟重繪（見日誌）；需要啟動器遊戲庫中有日版光碟（G8MJ01）。
+
+Chalk outline: from the next start.
+粉筆輪廓：從下次啟動起。
+
+Rogueport's chalk outline
+惡棍鎮的粉筆輪廓
+
+The chalk outline and the marks on a Rogueport house's floor, under the flies, as in the Japanese release. With your own Japanese disc in the launcher's library, the Japanese release's own, read from it once; without it, redrawn from this disc: Mario's outline, traced from his own picture.
+惡棍鎮一棟房子地板上蒼蠅下方的粉筆輪廓和痕跡，與日版相同。啟動器遊戲庫中有你自己的日版光碟時，使用日版原有的（讀取一次）；沒有時，根據本光碟重繪：瑪利歐的輪廓，從他自己的圖片描出。
+
+The Parlor Boo's bunny ears
+Pianta Parlor Boo 的兔耳
+
+The Pianta Parlor's Boo, and her turn in the credits, in her Japanese bunny ears instead of cat ears. From your disc's own Japanese model.
+Pianta Parlor 的 Boo 及她在工作人員名單中的出場，戴日版的兔耳而不是貓耳。來自你光碟中的日版模型。
+
+Japanese screen flashes
+日版畫面閃光
+
+The strobing flashes the US release cut down: the Great Tree's time bomb, the darkness falling, the Shadow Queen. Warning: rapid flashing light.
+美版削減的頻閃閃光：大樹的定時炸彈、黑暗降臨、Shadow Queen。警告：快速閃爍的光。
+
+1000 X-Nauts in the prologue
+序幕中的1000名 X-Naut
+
+The prologue's crowd of X-Nauts at its Japanese size: 1000, not 400, and more smoke. From the next room.
+序幕中 X-Naut 人群恢復日版規模：1000人而不是400人，煙霧也更多。從下一個房間起生效。
+
+Game text packs
+遊戲文字包
+
+A text pack changes the game's own messages (dialogue, names, items, menus) in any language: a mod with a messages folder. This writes every message of your disc into the mods folder as a pack's starting point; see docs/DELOCALIZATION.md.
+文字包可將遊戲自身的資訊（對話、名稱、道具、選單）改成任何語言：一個帶messages資料夾的模組。此功能把你光碟中的所有資訊寫入mods資料夾，作為文字包的起點；參見docs/DELOCALIZATION.md。
+
+Start the game to write the template: it reads the messages from your disc.
+請啟動遊戲來寫出範本：它會從你的光碟讀取資訊。
+
+Write the game's messages as a text pack template
+把遊戲訊息寫成文字包範本
+
+Every message of your disc, into the mods folder (text-pack-template), off until you turn it on.
+你光碟中的所有資訊，寫入mods資料夾（text-pack-template），在你開啟之前保持關閉。
+
+Writing the template...
+正在寫出範本...
+
+No message files could be read from the disc.
+無法從光碟讀取任何資訊檔案。
+
+Written: mods/%s, %d messages in %d files. It is off in the mod manager until you turn it on.
+已寫出：mods/%s，%d條資訊，%d個檔案。在模組管理器中保持關閉，直到你開啟它。
+
+Some files could not be written.
+部分檔案無法寫入。
+
+The template is written to the mods folder (text-pack-template) as the game goes on; it is off in the mod manager until you turn it on.
+範本會在遊戲進行中寫入mods資料夾（text-pack-template）；在模組管理器中保持關閉，直到你開啟它。

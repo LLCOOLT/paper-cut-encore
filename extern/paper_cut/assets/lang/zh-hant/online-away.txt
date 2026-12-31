@@ -1,0 +1,41 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Stepping away and coming back online: a phone's app in the background, the wait for the host, a room resumed after the game closed (port/src/common/statesync_coop_pc.inc, online_end_pc.c, pause_online_aurora.c), in Deutsch: an English line, then its translation, then a blank line.
+
+%s stepped away.
+%s 暫時離開了。
+
+%s is back.
+%s 回來了。
+
+%s stepped away: waiting for them...
+%s 暫時離開了：正在等待……
+
+Connection lost: reconnecting...
+連線中斷：正在重新連線...
+
+Waiting for %s to come back...
+正在等待 %s 回來...
+
+Still waiting %d:%02d. You can leave at any time.
+已等待 %d:%02d。你可以隨時離開。
+
+Open your room again
+重新開啟你的房間
+
+The game closed while you hosted: the same code, and your friends come back to their seats.
+你建立房間時遊戲關閉了：使用相同的代碼，朋友們會回到各自的座位。
+
+Rejoin the room
+重新加入房間
+
+The game closed while you were in this room: back in it, in your seat.
+你在這個房間時遊戲關閉了：回到房間，回到你的座位。
+
+Forget that room
+忘記那個房間
+
+It isn't offered again.
+不再提示。
+
+That room can't be joined again now.
+現在無法重新加入那個房間。

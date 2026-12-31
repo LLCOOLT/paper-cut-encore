@@ -1,0 +1,215 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# dojo: see tools/port/gen_lang.py
+
+Action-command dojo
+動作指令道場
+
+Timing assist by command type
+按指令類型輔助時機
+
+Action command timing in every battle
+每場戰鬥中的動作指令時機
+
+After each action command, guard and Stylish move, in every battle, a note shows how many frames early or late you were.
+每場戰鬥中，每次動作指令、格擋和華麗動作之後，都會顯示你提早或延遲了多少幀。
+
+By command type
+按指令類型
+
+Jump
+跳躍
+
+Hammer
+鎚子
+
+Special moves
+Special Moves
+
+Guard
+格擋
+
+Superguard
+Superguard
+
+Stylish
+華麗動作
+
+Every turn
+每回合
+
+On Defend
+選擇防禦時
+
+Never
+從不
+
+A little wider
+稍寬
+
+Wider
+較寬
+
+Much wider
+很寬
+
+%.1f early
+提早%.1f
+
+%.1f late
+延遲%.1f
+
+on time
+準時
+
+Command
+指令
+
+Tries
+嘗試次數
+
+In time
+準時
+
+Average press (frames)
+平均按鍵（幀）
+
+Suggested assist
+建議的輔助
+
+(more tries)
+（需要更多嘗試）
+
+Practise any of Mario's or the partners' action commands against a dummy on the Glitz Pit's ring, with each press told in frames: early, Perfect, or late. The guard and Superguard windows show as a bar, and so do the Stylish moves' windows.
+在鬥技場的擂台上對著假人練習瑪利歐或同伴的任意動作指令，每次按鍵都以幀數告知：提早、完美或延遲。格擋和 Superguard 的判定視窗以長條顯示，華麗動作的判定視窗也一樣。
+
+Mario's HP, FP and Star Power fill up every turn, and the dummy never falls. Run Away to leave: Mario is then as he was before, items and all.
+瑪利歐的HP、FP和 Star Power 每回合都會補滿，假人永遠不會倒下。選擇逃跑即可離開：瑪利歐會恢復到進入之前的狀態，道具也一樣。
+
+Dummy
+假人
+
+First partner out
+首發同伴
+
+Every move
+所有招式
+
+(every partner at Ultra Rank, Ultra Boots and Hammer, every Jump and Hammer badge, all Star Powers, lent for the dojo)
+（所有同伴為究極階級，Ultra Boots 和 Ultra Hammer，所有跳躍和鎚子徽章，所有 Star Power，僅在道場中借用）
+
+Dummy attacks
+假人攻擊
+
+Enter the dojo
+進入道場
+
+Leave the dojo
+離開道場
+
+In a fight, Run Away to leave (the dummy always lets you).
+戰鬥中選擇逃跑即可離開（假人總會放你走）。
+
+The dojo is offline only: not during online play or a replay.
+道場僅限離線：連線遊玩或重播時不可用。
+
+Enter it while a file is in play.
+請在遊玩存檔時進入。
+
+Since you entered the dojo
+自進入道場以來
+
+All your results
+你的全部成績
+
+Kept on this device, not in the save file. The average press is how many frames early or late your presses were, a press in time counting as 0.
+儲存在本裝置上，不在存檔中。平均按鍵表示你的按鍵提早或延遲了多少幀，準時的按鍵計為0。
+
+Reset the results
+重置成績
+
+None yet.
+暫無。
+
+With Action commands: attacks or guards set to By command type, only the kinds of command you choose here have wider windows, as much as you choose. Wider is as Simplifier badges make it: one badge a step for attacks.
+當「動作指令：攻擊」或「格擋」設為「按指令類型」時，只有你在此選擇的指令類型會獲得更寬的判定視窗，寬度由你決定。「較寬」與 Simplifier 的效果相同：攻擊每級相當於一枚徽章。
+
+Online, the host's timing assist plays for everyone.
+連線時，所有人都使用房主的時機輔助。
+
+(the dojo suggests: %s)
+（道場建議：%s）
+
+Use the dojo's suggestions
+採用道場的建議
+
+%d changed; attacks and guards are now By command type.
+已更改%d項；攻擊和格擋現在為「按指令類型」。
+
+These apply once Action commands: attacks or guards is By command type.
+這些設定在「動作指令：攻擊」或「格擋」設為「按指令類型」後生效。
+
+Perfect!
+完美！
+
+1 frame early
+提早1幀
+
+%d frames early
+提早%d幀
+
+1 frame late
+延遲1幀
+
+%d frames late
+延遲%d幀
+
+Held too long (%d frames late)
+按住太久（延遲%d幀）
+
+No press
+未按鍵
+
+Too many presses
+按鍵次數過多
+
+This attack can't be Superguarded
+這次攻擊無法 Superguard
+
+Success
+成功
+
+Missed
+失敗
+
+%.1f frames early on average
+平均提早%.1f幀
+
+%.1f frames late on average
+平均延遲%.1f幀
+
+on time on average
+平均準時
+
+frame %d of %d
+第%d幀，共%d幀
+
+Timed press
+時機按鍵
+
+Dojo: the dummy attacks every turn. Run Away to leave.
+道場：假人每回合都會攻擊。選擇逃跑即可離開。
+
+Dojo: choose Defend and the dummy attacks. Run Away to leave.
+道場：選擇防禦後假人才會攻擊。選擇逃跑即可離開。
+
+Dojo: the dummy never attacks. Run Away to leave.
+道場：假人從不攻擊。選擇逃跑即可離開。
+
+Practise
+練習
+
+No boss's attack seen yet: the attacks of a boss you've faced, in its Guard notes, can be practised here.
+還沒見過任何頭目的招式：交手過的頭目的招式會記在其防禦筆記裡，可在此練習。
+
+Its own fight on its own stage: it never falls and makes only that attack. An attack of a later form waits until that form is out.
+在專屬舞台上的專屬戰鬥：頭目不會倒下，只會使出這一招。後續形態的招式要等該形態出現後才會出現。

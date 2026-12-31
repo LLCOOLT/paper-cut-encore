@@ -27,6 +27,9 @@
 #include "menu_buttons/menu_buttons.h"
 #include "menu_mouse/menu_mouse.h"
 #endif
+#if ENCORE
+#include "encore/letter_kinds.h"  // (behind the others, which know the C library's)
+#endif
 
 namespace ui {
 namespace hud {

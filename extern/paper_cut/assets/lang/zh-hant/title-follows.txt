@@ -1,0 +1,10 @@
+# title-follows: the title screen that follows your file (port/include/port/title_cast.h); see tools/port/gen_lang.py
+
+Title follows your file
+標題跟隨存檔
+
+The title screen's sky and cast follow your last saved file: the Shadow Sirens before chapter 1, partners as they join, the Crystal Stars after the ending.
+標題畫面的天空和角色跟隨你最後儲存的存檔：第1章前是 Shadow Sirens，夥伴隨加入而出現，結局後是 Crystal Stars。
+
+The title screen follows your last saved file: its chapter's sky and its partners on stage.
+標題畫面跟隨你最後儲存的存檔：該章的天空和舞台上的夥伴。

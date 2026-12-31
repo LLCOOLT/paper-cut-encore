@@ -1,0 +1,41 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The spectator camera (port/src/common/spectate_pc.c, port/settings/features/spectate.cpp, the second screen): an English line, then its translation, then a blank line.
+
+Free camera: the stick moves it, the C-stick turns it.
+自由鏡頭：搖桿移動，C搖桿旋轉。
+
+Watching %s.
+正在觀看%s。
+
+{STICK} moves the camera, {CSTICK} turns and zooms it (or drag, and the mouse wheel). {L} {R} or a tap on a name: whom you watch.
+{STICK}移動鏡頭，{CSTICK}旋轉和縮放（或拖動和滑鼠滾輪）。{L} {R}或點擊名字：選擇觀看對象。
+
+{L} {R} or a tap on a name: whom you watch.
+{L} {R}或點擊名字：選擇觀看對象。
+
+Tap a player to follow them, or the free camera.
+點擊玩家以跟隨，或選擇自由鏡頭。
+
+{STICK} moves the camera, {CSTICK} turns and zooms it. {L} {R}: whom you watch.
+{STICK}移動鏡頭，{CSTICK}旋轉和縮放。{L} {R}：選擇觀看對象。
+
+{STICK} moves the camera, {Z} {B} turn it, {X} {Y} zoom in and out. {L} {R}: whom you watch.
+{STICK}移動鏡頭，{Z} {B}旋轉，{X} {Y}放大縮小。{L} {R}：選擇觀看對象。
+
+Drag to move the camera, the mouse wheel zooms. Click a name: whom you watch.
+拖動移動鏡頭，滑鼠滾輪縮放。點擊名字：選擇觀看對象。
+
+Drag a finger to move the camera. Tap a name: whom you watch.
+用手指拖動移動鏡頭。點擊名字：選擇觀看對象。
+
+{L} {R}: whom you watch.
+{L} {R}：選擇觀看對象。
+
+Click a name: whom you watch.
+點擊名字：選擇觀看對象。
+
+Tap a name: whom you watch.
+點擊名字：選擇觀看對象。
+
+{STICK} moves the camera, {Z} {B} turn it, {X} {Y} zoom. {L} {R}: whom you watch.
+{STICK}移動鏡頭，{Z} {B}旋轉，{X} {Y}縮放。{L} {R}：選擇觀看對象。

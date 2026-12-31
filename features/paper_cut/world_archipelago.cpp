@@ -10,6 +10,7 @@
 #include "framework/kit.h"
 #include "framework/package.h"
 #include "hud/hud.h"
+#include "port/mode_lending.h"
 #include "port/ap_native.h"
 #include "port/open_world.h"
 #include "port/save_access.h"
@@ -33,6 +34,9 @@ const int BOOTS = 0x6, HAMMER = 0x9, FIRST_STAR = 0x72, LAST_STAR = 0x78;
 const int COINS = 10;
 
 bool s_IsOn = false;
+int s_Offline = PORT_AP_OFFLINE_NO;  // a slot's file that is played without a connection
+bool IsFollowing() { return s_IsOn || s_Offline != PORT_AP_OFFLINE_NO; }
+bool IsPlacing() { return s_IsOn || s_Offline == PORT_AP_OFFLINE_SEED; }
 PortApPlaces s_Places = {};
 int (*s_OpenArm)(char*, int, int*) = nullptr;
 const char* (*s_RemoteText)(long long, int) = nullptr;
@@ -108,6 +112,10 @@ extern "C" {
 
 void portApNativeSet(int on) { s_IsOn = on != 0; }
 int portApNativeOn(void) { return s_IsOn ? 1 : 0; }
+// A place's flag is its own in this game and lies in the save, so what is found without a connection goes out at the next one by
+// itself. What a slot's seed file has at its places is asked for all the same.
+void portApNativeOffline(int how) { s_Offline = how; }
+int portApPouchLent(void) { return portGameLends(PORT_LEND_POUCH) ? 1 : 0; }
 int portApSessionOn(void) { return portApNativeOn(); }  // (this game has no session of another kind)
 int portApProgressiveItem(int item) { return s_IsOn && GetPouch() != nullptr ? GetNext(GetPouch(), item) : item; }
 
@@ -271,13 +279,13 @@ int portApNativeStartFile(int hp, int fp, int bp, int level, int coins) {
 void portApNativeSetPickup(int (*pickup)(int, long long, int)) { s_Pickup = pickup; }
 void portApNativeWatch(const unsigned long long*, const long long*, int, long long (*)(int)) {}
 void portApNativeSetPlaces(const PortApPlaces* places) { s_Places = places != nullptr ? *places : PortApPlaces(); }
-long long portApNativePlaceOf(int kind, int key) { return s_IsOn && s_Places.placeOf != nullptr ? s_Places.placeOf(kind, key) : -1; }
-int portApNativePlaceItem(long long place) { return s_IsOn && place >= 0 && s_Places.item != nullptr ? s_Places.item(place) : 0; }
-int portApNativePlaceGive(long long place) { return s_IsOn && place >= 0 && s_Places.give != nullptr ? s_Places.give(place) : 0; }
-int portApNativePlaceFlag(long long place) { return s_IsOn && place >= 0 && s_Places.flag != nullptr ? s_Places.flag(place) : -1; }
-int portApNativePlaceDone(long long place) { return s_IsOn && place >= 0 && s_Places.done != nullptr ? s_Places.done(place) : 0; }
+long long portApNativePlaceOf(int kind, int key) { return IsPlacing() && s_Places.placeOf != nullptr ? s_Places.placeOf(kind, key) : -1; }
+int portApNativePlaceItem(long long place) { return IsPlacing() && place >= 0 && s_Places.item != nullptr ? s_Places.item(place) : 0; }
+int portApNativePlaceGive(long long place) { return IsPlacing() && place >= 0 && s_Places.give != nullptr ? s_Places.give(place) : 0; }
+int portApNativePlaceFlag(long long place) { return IsFollowing() && place >= 0 && s_Places.flag != nullptr ? s_Places.flag(place) : -1; }
+int portApNativePlaceDone(long long place) { return IsFollowing() && place >= 0 && s_Places.done != nullptr ? s_Places.done(place) : 0; }
 int portApPartnerOfRom(int rom) { return FindPartner(rom); }
-int portApNativePlaceFound(long long place) { return s_IsOn && place >= 0 && s_Places.found != nullptr ? s_Places.found(place) : 0; }
+int portApNativePlaceFound(long long place) { return IsFollowing() && place >= 0 && s_Places.found != nullptr ? s_Places.found(place) : 0; }
 void portApNativeSetRemoteText(const char* (*text)(long long, int)) { s_RemoteText = text; }
 void portApShelfAdd(const char*, const void*, int, int) {}
 

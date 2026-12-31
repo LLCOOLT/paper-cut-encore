@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Ray-traced lighting (port/settings/features/rt_lighting.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Soft shadows and bounce light
+柔和陰影與反射光
+
+Worked out from the picture on screen: soft shade where things meet and fold, contact shadows from the room's main light, and on High light bouncing off nearby colours. The HUD stays as it is. Costs graphics card time, most at high resolutions. Desktop Windows and Linux only.
+根據螢幕畫面計算：物體相接和摺疊處的柔和陰影、房間主光源的接觸陰影，以及「高」檔時鄰近顏色的反射光。HUD保持不變。消耗顯示卡效能，高解析度時最多。僅限桌面Windows和Linux。

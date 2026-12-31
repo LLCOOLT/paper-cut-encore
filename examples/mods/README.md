@@ -16,3 +16,4 @@ the mods folder") or press "Add a folder..." there. `docs/MODDING.md` explains t
 | `party-tag` | a party mode for an online room |
 | `hello-library` | the same in C, with what it takes to build it |
 | `hello-language` | the beginning of a language pack for the menus |
+| `hello-translation` | the beginning of a translation of the game, with its own place in the list "Text language" |

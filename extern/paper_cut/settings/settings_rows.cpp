@@ -1023,6 +1023,9 @@ const bool sLabsAdded = [] {
     if (l->optIn && !modeSwitch && !portLabStashed(l->id)) { // (a stashed one has no switch: labs.h)
       portSettingsDeclare(l->key, l->on, 0, 1);
       portSettingsAddToggle(PORT_EXPERIMENTAL_TAB, l->name, l->note, l->flags, l->key, l->keywords);
+      if (std::strcmp(l->id, "second_screen_controls") == 0) {
+        portSettingsSetShown(l->key, portCompanionDualScreen); // (as Second screen, the row it serves: companion.cpp)
+      }
     }
   }
   return true;

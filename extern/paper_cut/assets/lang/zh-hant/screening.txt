@@ -1,0 +1,340 @@
+# The screening room (port/include/port/screening.h): its projectionist, the trophy room's usher, the scenes, the page and the goals.
+
+Welcome to the screening room! Any scene you've seen, played again on our paper stage, and your own story put back after. Which chapter's card?
+歡迎來到放映室！你看過的任何場景，都能在我們的紙舞台上重看一遍，看完後你的故事會恢復原樣。要看哪一章？
+
+Which chapter's card?
+要看哪一章？
+
+Nothing's on the programme yet. Come back once you've seen more of the story!
+節目單上還什麼都沒有。等你看過更多劇情再來吧！
+
+Which scene? You've watched %d of %d on this card.
+要看哪個場景？這一章你已重看了 %d/%d 個。
+
+Later chapters...
+後面的章節……
+
+Earlier chapters...
+前面的章節……
+
+Lights down! Enjoy the show.
+熄燈！請欣賞演出。
+
+The screening room's through here! Any scene you've already seen, played again on a paper stage. Shall I show you in?
+放映室就在這邊！你看過的任何場景，都能在紙舞台上重看。要我帶你進去嗎？
+
+Go in
+進去
+
+Hold {Z}: leave the scene
+按住{Z}：離開場景
+
+The screening room
+放映室
+
+Frankly reads the map
+Professor Frankly 解讀地圖
+
+Peach in the X-Naut Fortress
+碧姬公主在X軍團的根據地
+
+At Frankly's, after Chapter 1
+第1章之後，在 Professor Frankly 家
+
+At Frankly's, after Chapter 2
+第2章之後，在 Professor Frankly 家
+
+At Frankly's, after Chapter 3
+第3章之後，在 Professor Frankly 家
+
+At Frankly's, after Chapter 4
+第4章之後，在 Professor Frankly 家
+
+At Frankly's, after Chapter 5
+第5章之後，在 Professor Frankly 家
+
+At Frankly's, after Chapter 6
+第6章之後，在 Professor Frankly 家
+
+Peach overhears Lord Crump
+碧姬公主偷聽 Lord Crump
+
+Bowser in Petal Meadows
+庫巴在朵拉朵拉平原
+
+Bowser in Petalburg
+庫巴在花花村
+
+Peach and the secret weapon
+碧姬公主與秘密武器
+
+The Shadow Sirens find Doopliss
+Shadow Sirens 找到 Doopliss
+
+Peach and the X-Nauts' report
+碧姬公主與 X-Naut 的報告
+
+Bowser at the blimp station
+庫巴在飛艇站
+
+Bowser at Rogueport's harbour
+庫巴在惡棍鎮港口
+
+Peach and TEC's request
+碧姬公主與 TEC 的請求
+
+Peach and Sir Grodus
+碧姬公主與 Grodus
+
+Frankly waits in the sewers
+Professor Frankly 在地下等候
+
+The screening room is off (Settings, Modes).
+放映室已關閉（設定，模式）。
+
+Only in the field, with a file loaded.
+只能在場景中、已讀取存檔時使用。
+
+A scene is showing.
+正在放映一個場景。
+
+Not during a Special places visit.
+參觀特殊地點時不可用。
+
+This scene can't be shown on this disc.
+此光碟無法放映這個場景。
+
+No such scene.
+沒有這個場景。
+
+No scene is showing.
+現在沒有放映場景。
+
+That scene didn't start from here. Back to your seat.
+這個場景沒能從這裡開始。回到你的座位。
+
+Not during a screening.
+放映時不可用。
+
+Mario is in the screening room.
+瑪利歐在放映室裡。
+
+Screening room
+放映室
+
+Watch any scene you've seen again, then back to your own story.
+重看任何看過的場景，然後回到你自己的故事。
+
+A room off the trophy room under Rogueport: any scene you've already seen, played again on a paper stage, with a card for each chapter. Your own story is put back afterwards. Talk to the projectionist there; a Toad in the trophy room shows you in, and so does the Journal's map (Special places). Hold {Z} to leave a scene early.
+惡棍鎮地下獎盃室旁的一個房間：你看過的任何場景，都能在紙舞台上重看，每一章一張卡片。看完後你的故事會恢復原樣。和那裡的放映員說話；獎盃室裡的奇諾比奧會帶你進去，旅行記錄的地圖（特殊地點）也可以。按住{Z}可以提前離開場景。
+
+Scenes watched here: %d of %d.
+在這裡重看的場景：%d/%d。
+
+Visit the screening room
+前往放映室
+
+Watch any scene you've already seen again, from a room off the trophy room; your story is put back afterwards. Once on: Modes > Story.
+在獎盃室旁的房間重看任何看過的場景；看完後你的故事會恢復原樣。開啟後：模式 > 劇情。
+
+The screening room plays any scene you've seen again: a Toad in the trophy room shows you in. Settings, Modes, Story.
+放映室能重放你看過的任何場景：獎盃室裡的奇諾比奧會帶你進去。設定，模式，劇情。
+
+Needs the Thousand-Year Door opened.
+需要開啟 Thousand-Year Door。
+
+A scene watched again
+重看一個場景
+
+A chapter's whole card
+一整章
+
+The whole programme
+整個節目單
+
+Show Screening room
+顯示放映室
+
+The ship comes in
+船隻靠港
+
+Goombella in a corner
+陷入困境的 Goombella
+
+Lord Crump's X-Naut army
+Lord Crump 的 X-Naut 大軍
+
+The X-Nauts charge
+X-Naut 發起衝鋒
+
+The stairs to the pedestal
+通往台座的階梯
+
+The map on the pedestal
+台座上的地圖
+
+Hooktail's shadow
+Hooktail 的影子
+
+Hooktail wakes up
+Hooktail 醒來
+
+Peach finds an open door
+碧姬公主發現一扇開著的門
+
+Peach meets TEC
+碧姬公主遇見 TEC
+
+Bowser comes home
+庫巴回家
+
+Kammy brings news
+Kammy Koopa 帶來訊息
+
+Peach's mail, Chapter 1
+碧姬公主的郵件，第1章
+
+Peach's mail, Chapter 2
+碧姬公主的郵件，第2章
+
+Peach's mail, Chapter 3
+碧姬公主的郵件，第3章
+
+Peach's mail, Chapter 4
+碧姬公主的郵件，第4章
+
+Peach's mail, Chapter 5
+碧姬公主的郵件，第5章
+
+Peach's mail, Chapter 6
+碧姬公主的郵件，第6章
+
+A Puni in the sewers
+地下水道裡的普尼
+
+A Puni asks for help
+普尼請求幫助
+
+The secret passage
+秘密通道
+
+Punio joins
+Punio 加入
+
+X-Nauts at the Great Tree
+大樹的 X-Naut
+
+Lord Crump spots Mario
+Lord Crump 發現瑪利歐
+
+Peach's second open door
+碧姬公主的第二扇開著的門
+
+Peach dances with TEC
+碧姬公主與 TEC 共舞
+
+The Punies say thanks
+普尼們道謝
+
+TEC's secret request
+TEC 的秘密請求
+
+Peach meets Sir Grodus
+碧姬公主見到 Grodus
+
+Peach back with TEC
+碧姬公主回到 TEC 身邊
+
+Bowser at the Great Tree
+庫巴在大樹
+
+Bowser and the Puni Elder
+庫巴與普尼長老
+
+Doopliss on the steeple
+尖塔上的 Doopliss
+
+The fake Mario
+冒牌瑪利歐
+
+TEC's quiz
+TEC 的問答
+
+Bowser flies over
+庫巴飛過
+
+Leaving Twilight Town
+離開陰暗村
+
+Cortez's warning
+Cortez 的警告
+
+Pirates vs. the X-Nauts
+海盜對戰 X-Naut
+
+Peach reports to TEC
+碧姬公主向 TEC 報告
+
+Bowser reaches Twilight Town
+庫巴抵達陰暗村
+
+Bowser vs. the X-Nauts
+庫巴對戰 X-Naut
+
+The end of day one
+第一天結束
+
+Smorgs at the station
+車站裡的 Smorg
+
+The end of day two
+第二天結束
+
+TEC is deleted
+TEC 被刪除
+
+Bowser in Rogueport
+庫巴在惡棍鎮
+
+Bowser in Poshley Heights
+庫巴在比亮麗山莊
+
+Bowser's fake Crystal Star
+庫巴的假 Crystal Star
+
+Peach's last mail
+碧姬公主的最後一封郵件
+
+The teleporter to the Moon
+通往月球的傳送裝置
+
+The last pedestal
+最後的台座
+
+The Shadow Queen's chamber
+Shadow Queen 的房間
+
+Bowser drops in
+庫巴闖入
+
+The Shadow Queen rises
+Shadow Queen 復活
+
+After the Shadow Queen
+Shadow Queen 之後
+
+The epilogue
+尾聲
+
+The credits
+工作人員名單
+
+More scenes...
+更多場景...
+
+Shh! The picture's about to start.
+噓！電影馬上要開始了。
+
+Tap here: leave the scene
+點擊這裡：離開場景

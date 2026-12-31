@@ -1,0 +1,55 @@
+# The Star Spirits' powers as Specials (port/src/common/pm64_spirits_pc.c, pm64_media.cpp, discover_pc.c), in Traditional Chinese: an English line, then its translation, then a blank line. The moves' and Star Spirits' names stay in English (GLOSSARY.md).
+
+Star Spirit power: Refresh
+Refresh
+
+Star Spirit power: Lullaby
+Lullaby
+
+Star Spirit power: Star Storm
+Star Storm
+
+Star Spirit power: Chill Out
+Chill Out
+
+Star Spirit power: Smooch
+Smooch
+
+Star Spirit power: Time Out
+Time Out
+
+Star Spirit power: Up & Away
+Up & Away
+
+Eldstar: 5 HP and 5 FP for\nboth, and bad statuses end.
+Eldstar：瑪利歐和同伴恢復5 HP、5 FP，\n不良狀態也會解除。
+
+Mamar's lullaby may put all\nenemies to sleep for 3 turns.
+Mamar的搖籃曲可能讓\n所有敵人睡著3回合。
+
+Skolar's stars: 6 damage to\nevery enemy, past Defense.
+Skolar的流星對所有敵人造成6點傷害。\n無視防禦。
+
+Muskular's cold wind: every\nenemy's Attack -2, 3 turns.
+Muskular的冷風：所有敵人的\n攻擊力-2，持續3回合。
+
+Misstar's kiss: 20 HP for\nMario or his partner.
+Misstar的親吻：瑪利歐或同伴\n恢復20 HP。
+
+Klevar may stop every enemy\nfor 2 turns.
+Klevar可能讓所有敵人\n停止2回合。
+
+Kalmar may send each enemy\naway at once. Bosses resist it.
+Kalmar可能一下子把敵人送走。\n頭目不易生效。
+
+Star Spirit moves
+Star Spirit招式
+
+With your Paper Mario ROM linked: each Crystal Star also brings a Star Spirit's power as a Special move, paid with Star Power: Refresh, Lullaby, Star Storm, Chill Out, Smooch, Time Out and Up & Away. Not online or in versus fights.
+關聯 Paper Mario ROM 後：每顆 Crystal Star 還會帶來一位 Star Spirit 的力量，作為消耗星星能量的 Special Move：Refresh、Lullaby、Star Storm、Chill Out、Smooch、Time Out 和 Up & Away。不能線上上或對戰中使用。
+
+The Star Spirits lend Mario their powers: new Specials in battle, one with each Crystal Star. Settings, Games and mods.
+Star Spirits 把力量借給瑪利歐：每顆 Crystal Star 帶來一個新的戰鬥 Special Move。設定，遊戲與模組。
+
+Needs your own Paper Mario 64 linked and a Crystal Star.
+需要關聯你自己的 Paper Mario 64 並擁有一顆 Crystal Star。

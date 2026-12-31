@@ -1,0 +1,10 @@
+# Remake rooms' Auto stepping down to off (port/settings/features/remake_look.cpp, port/src/common/discover_pc.c), in 简体中文: an English line, then its translation, then a blank line.
+
+Auto (off)
+自動（關閉）
+
+Remake rooms turned off, to keep this device smooth: Settings, Graphics.
+為讓本裝置執行流暢，重製版房間已關閉：設定，圖形。
+
+Remake look turned off: this device's graphics driver crashed on it. Change it to try again: Settings, Graphics.
+重製版外觀已關閉：本裝置的圖形驅動因它崩潰。更改該選項即可重試：設定，圖形。

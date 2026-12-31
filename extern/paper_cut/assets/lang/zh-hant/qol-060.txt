@@ -1,0 +1,183 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0 quality of life: find in the menus, the item wheel, map pins and quests, shared storage,
+# backups from the file select, a second language under the text
+
+Item wheel
+道具輪盤
+
+Item wheel (hold)
+道具輪盤（按住）
+
+Hold Z in the field (or R until Mario can turn to paper, or the Item wheel key in Bindings) for a ring of your items: point at one and let go, or click or tap it.
+在場景中按住Z（瑪利歐學會紙片模式之前按R，或按鍵綁定中的道具輪盤鍵）顯示道具環：指向一個後鬆開，或點擊、輕觸它。
+
+Item wheel: not in battle.
+道具輪盤：戰鬥中不可用。
+
+Item wheel: only in the field.
+道具輪盤：僅限場景中。
+
+Item wheel: only Mario uses items in the field.
+道具輪盤：場景中只有瑪利歐能使用道具。
+
+Item wheel: not right now.
+道具輪盤：現在不可用。
+
+Item wheel: no item in the bag can be used here.
+道具輪盤：揹包中沒有可在此使用的道具。
+
+on %s
+對%s
+
+on Mario
+對瑪利歐
+
+Point at an item, then let go
+指向道具，然後鬆開
+
+Find a badge
+尋找徽章
+
+Find an item
+尋找道具
+
+%d found
+找到%d個
+
+Find
+尋找
+
+Worn
+已裝備
+
+Not worn
+未裝備
+
+Fits your BP
+BP足夠
+
+Heals HP
+回復HP
+
+Heals FP
+回復FP
+
+Usable here
+此處可用
+
+Nothing matches.
+沒有符合的項目。
+
+Worn, 
+已裝備，
+
+{A} types letters. Left and right: a first letter.
+{A} 輸入文字。左右：選擇首字母。
+
+Left and right: which ones to show.
+左右：選擇顯示哪些。
+
+{A} wears the badge or takes it off. {B}: back to the list, on it.
+{A} 裝備或卸下徽章。{B}：返回列表中的該項。
+
+{A} goes to this item in the list.
+{A} 跳到列表中的該道具。
+
+{Y} Find
+{Y} 尋找
+
+Pin taken away.
+已移除標記。
+
+Up to %d pins: take one away first.
+最多%d個標記：請先移除一個。
+
+Pin %d: %s
+標記%d：%s
+
+{Y} Pin
+{Y} 標記
+
+Every Trouble is solved.
+所有委託都已完成。
+
+None open now: more are posted as the story goes on.
+目前沒有可接的委託：隨劇情推進會有更多。
+
+Where next: right here, in %s.
+下一個目的地：就在%s。
+
+Map pins
+地圖示記
+
+None yet: {Y} on the Journal's map puts one where the glove points.
+還沒有：在旅行記錄的地圖上按{Y}，在手套所指處放置標記。
+
+Quests
+任務
+
+Where the story goes next, the Troubles not solved yet and your map pins.
+劇情的下一個目的地、尚未完成的委託和你的地圖示記。
+
+Shared storage
+共享寄放
+
+Gives every save file one item storage: what one file stores, another can take out. Changes saves; not online or in replays. Each device has its own: with the same saves on two of them, an item can be there twice.
+讓所有存檔共用一個道具寄放處：一個存檔存入的，另一個可以取出。會改動存檔；連線和重播中不可用。每台裝置各有一個寄放處：同一存檔在兩台裝置上使用時，道具可能會變成兩個。
+
+%s  Chapter %d, level %d
+%s  第%d章，等級%d
+
+No other saves of this file in the backups yet: one is kept each time the game saves.
+備份中還沒有此存檔的其他版本：每次遊戲存檔時都會保留一份。
+
+{Y} Backups
+{Y} 備份
+
+File %d: backups
+存檔%d：備份
+
+Press {A} again to put this save back (the card as it is now is backed up first).
+再按{A}恢復此存檔（會先備份記憶卡的當前狀態）。
+
+That backup can't be read.
+無法讀取該備份。
+
+The card as it is now couldn't be backed up first, so nothing changed.
+無法先備份記憶卡的當前狀態，因此沒有任何更改。
+
+File %d is back as it was saved on %s.
+存檔%d已恢復為%s時儲存的狀態。
+
+Second language under the text
+文字下方顯示第二語言
+
+Shows each message in a second language under its window, read from your own disc of that release. From the next start.
+在每條訊息的視窗下方以第二語言顯示，從你自己的對應版本光碟中讀取。下次啟動時生效。
+
+Japanese
+日語
+
+German
+德語
+
+French
+法語
+
+Spanish
+西班牙語
+
+Italian
+義大利語
+
+Second language: it is this release's own language already.
+第二語言：已經是此版本自身的語言。
+
+Second language: no disc with that language in the launcher's library, so there is none.
+第二語言：啟動器的遊戲庫中沒有該語言的光碟，因此不顯示。
+
+Volume %d%%
+音量%d%%
+
+Muted
+靜音

@@ -1,0 +1,5 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The second screen's Start menu (port/include/port/companion_menu.h, port/settings/features/companion.cpp)
+
+On a device with a second screen of its own (a dual-screen handheld): the Start menu there, live while you play.
+在帶有獨立副螢幕的裝置上（雙螢幕掌機）：那裡顯示開始選單，遊戲中即時可用。

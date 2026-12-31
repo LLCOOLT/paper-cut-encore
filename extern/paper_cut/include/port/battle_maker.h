@@ -70,6 +70,8 @@ int portMadeGoals(int* out, int max);
 
 /* What keeps it from being played (English, plain: for the player), NULL none */
 const char* portMadeCheck(const PortMadeBattle* b);
+/* 1: the game can say by now which badges and items it has (portPracticeItemListed); 0 before it has started */
+int portMadeItemsKnown(void);
 /* As a code into out (size with its NUL): its length, 0 if it didn't fit */
 int portMadeEncode(const PortMadeBattle* b, char* out, int size);
 /* the same to share, with its check (port/code_seal.h: one cut short is refused); the list's own file has it without */

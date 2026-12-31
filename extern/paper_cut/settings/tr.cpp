@@ -100,32 +100,36 @@ const Lang kLangs[] = {
     // settings page (portTrMergeFonts) and in the game's windows (core/include/port/font_ext.h)
     {"ru", kTr_ru, kTrCount_ru},  {"pl", kTr_pl, kTrCount_pl}, {"nl", kTr_nl, kTrCount_nl},
     {"zh-hans", kTr_zh_hans, kTrCount_zh_hans}, {"ko", kTr_ko, kTrCount_ko},
+    {"zh-hant", kTr_zh_hant, kTrCount_zh_hant}, // (new ones at the end only: a saved choice is a number)
 };
-constexpr int kLangCount = 12;
+constexpr int kLangCount = 13;
 constexpr int kJapanese = 5;
 constexpr int kPortugueseBr = 6;
 constexpr int kChineseHans = 10;
+constexpr int kChineseHant = 12;
 // the built-in languages' letters past Latin-1 (gen_lang.py), for the settings page's fonts; Japanese's are
 // kTrJaGlyphs
 const ImWchar* const kLangGlyphs[kLangCount] = {nullptr,          kTrGlyphs_de, kTrGlyphs_fr,      kTrGlyphs_es,
                                                 kTrGlyphs_it,     nullptr,      kTrGlyphs_pt_br,   kTrGlyphs_ru,
-                                                kTrGlyphs_pl,     kTrGlyphs_nl, kTrGlyphs_zh_hans, kTrGlyphs_ko};
+                                                kTrGlyphs_pl,     kTrGlyphs_nl, kTrGlyphs_zh_hans, kTrGlyphs_ko,
+                                                kTrGlyphs_zh_hant};
 // Paper Cut's own text in these is drawn whole in the bundled fonts in the game's windows (gen_lang.py's
 // EXT_LANGS): never part in the disc's letters and part in Noto's
 bool extScript(int lang) {
   return lang >= 0 && lang < kLangCount &&
          (std::strcmp(kLangs[lang].code, "ru") == 0 || std::strcmp(kLangs[lang].code, "pl") == 0 ||
-          std::strcmp(kLangs[lang].code, "zh-hans") == 0 || std::strcmp(kLangs[lang].code, "ko") == 0);
+          std::strcmp(kLangs[lang].code, "zh-hans") == 0 || std::strcmp(kLangs[lang].code, "ko") == 0 ||
+          std::strcmp(kLangs[lang].code, "zh-hant") == 0);
 }
 // the built-in languages before Português do Brasil (0.6.0): a pack language chosen then was saved as the
-// number pt-BR has now (remap moves it on, by its code; and on past the five languages that came after it)
+// number pt-BR has now (remap moves it on, by its code; and on past the six languages that came after it)
 constexpr int kLangCountBeforePtBr = 6;
 constexpr int kMaxPackLangs = 32; // languages packs can add
 
 // the choice's names: Auto, then each language in its own words, its own script (then the packs')
 constexpr const char* kChoices[] = {"Auto",     "English",  "Deutsch", "Français", "Español",
                                     "Italiano", "日本語",   "Português (Brasil)",  "Русский", "Polski",
-                                    "Nederlands", "简体中文", "한국어"};
+                                    "Nederlands", "简体中文", "한국어", "繁體中文"};
 static_assert(sizeof(kChoices) / sizeof(kChoices[0]) == 1 + kLangCount, "a name for every language");
 
 int* sChoice;
@@ -785,7 +789,7 @@ void readPack(Packs& ps, const std::string& folder, const std::string& dir) {
           }
         }
         if (lang->fallback < 0) {
-          pack.problems += "pack.txt: fallback=" + fallback + ": not one of en de fr es it ja pt-br ru pl nl zh-hans ko\n";
+          pack.problems += "pack.txt: fallback=" + fallback + ": not one of en de fr es it ja pt-br ru pl nl zh-hans ko zh-hant\n";
         }
       }
       if (!font.empty() && lang->font.empty()) {
@@ -897,13 +901,14 @@ int sLocale = -1; // Auto's language from the computer's (-1: not looked yet)
 void remap(const Packs* ps, const std::string& wanted, bool fromSettings = false) {
   int* c = choice();
   if (fromSettings && *sPackKey != 0 && *c >= 1 + kLangCountBeforePtBr && *c < 1 + kLangCount) {
-    // (a pack's language, saved before pt-BR or the 0.6.0 languages took its number: settings.txt's
+    // (a pack's language, saved before pt-BR, the 0.6.0 languages or zh-hant took its number: settings.txt's
     // menu_language_pack is set only for a pack's, and names it by its code, below)
     *c = 1 + kLangCount;
   }
-  if (fromSettings && *sPackKey != 0 && *c >= 1 + kLangCount) {
+  if (wanted.empty() && *sPackKey != 0 && *c >= 1 + kLangCount) {
     // (a pack for a language that is built in now, 0.5.1's Russian pack say: the built-in language, by its
-    // code; menu_language_pack stays, so 0.5.1 again still finds its pack)
+    // code; menu_language_pack stays, so 0.5.1 again still finds its pack. Also when settings.txt was read before
+    // the packs: they are matched once without it then)
     for (int i = 0; i < kLangCount; i++) {
       if (codeKey(kLangs[i].code) == *sPackKey) {
         *c = 1 + i;
@@ -1019,10 +1024,14 @@ int detect(const Packs* p) {
     int count = 0;
     if (SDL_Locale** locales = SDL_GetPreferredLocales(&count)) {
       for (int i = 0; i < count && locales[i] != nullptr && found == 0; i++) {
-        const char* language = locales[i]->language;
-        if (language == nullptr) {
+        if (locales[i]->language == nullptr) {
           continue;
         }
+        // (a Mac and an iPhone give the script with it, "zh-Hant")
+        std::string languageLow = locales[i]->language;
+        std::transform(languageLow.begin(), languageLow.end(), languageLow.begin(),
+                       [](char ch) { return ch >= 'A' && ch <= 'Z' ? char(ch - 'A' + 'a') : ch; });
+        const char* language = languageLow.c_str();
         if (std::strcmp(language, "en") == 0) {
           break; // English before any other: English
         }
@@ -1043,19 +1052,11 @@ int detect(const Packs* p) {
           found = kPortugueseBr; // (Portugal's Portuguese too, without a pack of its own: the nearest there is)
         }
         if (found == 0 && std::strcmp(language, "zh") == 0) {
-          // Chinese by its script: Taiwan's, Hong Kong's and Macau's Traditional (a pack's "zh-hant", until
-          // Paper Cut has its own; else English), the rest Simplified
+          // Chinese by its script: Taiwan's, Hong Kong's and Macau's Traditional, the rest Simplified
           const char* country = locales[i]->country != nullptr ? locales[i]->country : "";
           const bool traditional = std::strcmp(country, "TW") == 0 || std::strcmp(country, "HK") == 0 ||
-                                   std::strcmp(country, "MO") == 0;
-          for (int k = 1; k < languageCount(p) && traditional && found == 0; k++) {
-            if (std::strcmp(languageCode(p, k), "zh-hant") == 0) {
-              found = k;
-            }
-          }
-          if (!traditional) {
-            found = kChineseHans;
-          }
+                                   std::strcmp(country, "MO") == 0 || std::strcmp(country, "Hant") == 0;
+          found = traditional ? kChineseHant : kChineseHans;
         }
       }
       SDL_free(locales);
@@ -1183,7 +1184,7 @@ struct Register {
                                 "(Translation).",
                           0, "menu_language", kChoices, 1 + kLangCount,
                           "language translate english deutsch french spanish italian japanese portuguese russian "
-                          "polish dutch chinese korean");
+                          "polish dutch chinese korean traditional simplified taiwan");
     // $TTYD_PLAY_AS_PRONOUN_TEST=1: Play as's pronouns checked once the game draws (play_as_text_pc.c)
     portSettingsAddOverlay(
         [](int) {
@@ -1265,22 +1266,27 @@ extern const unsigned char portFontNotoKr[];
 extern const unsigned int portFontNotoKr_size;
 extern const unsigned char portFontNotoSc[];
 extern const unsigned int portFontNotoSc_size;
+extern const unsigned char portFontNotoTc[];
+extern const unsigned int portFontNotoTc_size;
 const char* portTrUserDir(void); // (below)
 }
 
 namespace {
 // the bundled Noto fonts (port/assets/fonts/*-pc.*, docs/THIRD_PARTY.md) merged into the font just added for
-// these characters: Noto Sans (Latin past Fredoka's, Cyrillic, Greek), then Noto Sans CJK SC (Chinese) and KR
-// (Korean); each gives only the ones before it lack (Dear ImGui keeps a merged font's first glyph)
-void mergeBundled(float px, const ImWchar* ranges) {
+// these characters: Noto Sans (Latin past Fredoka's, Cyrillic, Greek), then Noto Sans CJK SC and TC
+// (Chinese) and KR (Korean); each gives only the ones before it lack (Dear ImGui keeps a merged font's first
+// glyph). traditional: TC before SC, which writes the letters they share in the mainland's shapes
+void mergeBundled(float px, const ImWchar* ranges, bool traditional = false) {
   if (ranges == nullptr || ranges[0] == 0) {
     return;
   }
-  const struct {
+  struct Face {
     const unsigned char* data;
     unsigned int size;
-  } kFonts[] = {{portFontNoto, portFontNoto_size}, {portFontNotoSc, portFontNotoSc_size},
-                {portFontNotoKr, portFontNotoKr_size}};
+  };
+  const Face sc = {portFontNotoSc, portFontNotoSc_size}, tc = {portFontNotoTc, portFontNotoTc_size};
+  const Face kFonts[] = {{portFontNoto, portFontNoto_size}, traditional ? tc : sc, traditional ? sc : tc,
+                         {portFontNotoKr, portFontNotoKr_size}};
   for (const auto& f : kFonts) {
     ImFontConfig cfg;
     cfg.MergeMode = true;
@@ -1339,7 +1345,12 @@ int fontsLanguage(const Packs* p) {
   if (user == nullptr || user[0] == '\0') {
     return 0;
   }
-  if (portSettingsPeek(user, "menu_language_pack", 0) != 0) {
+  if (const int key = portSettingsPeek(user, "menu_language_pack", 0); key != 0) {
+    for (int i = 0; i < kLangCount; i++) {
+      if (codeKey(kLangs[i].code) == key) {
+        return i; // (a pack's language that is built in now, as remap has it)
+      }
+    }
     return -1;
   }
   const int c = portSettingsPeek(user, "menu_language", 0);
@@ -1373,11 +1384,11 @@ void portTrMergeFonts(const unsigned char* data, unsigned int size, float px) {
     // rest Noto's, two sizes in one line (r64_fonts2). Every other language keeps the system's Japanese first
     // (Japanese text never part in Noto SC)
     const bool cjkFirst =
-        base == kChineseHans || (base > 0 && base < kLangCount && std::strcmp(kLangs[base].code, "ko") == 0);
+        base == kChineseHans || base == kChineseHant || (base > 0 && base < kLangCount && std::strcmp(kLangs[base].code, "ko") == 0);
     if (!cjkFirst) {
       portTrMergeJapanese(px);
     }
-    mergeBundled(px, rangesOf(chars));
+    mergeBundled(px, rangesOf(chars), base == kChineseHant);
     if (cjkFirst) {
       portTrMergeJapanese(px);
     }
@@ -1410,7 +1421,7 @@ void portTrMergeFonts(const unsigned char* data, unsigned int size, float px) {
       ImGui::GetIO().Fonts->AddFontFromMemoryTTF(l->fontData, static_cast<int>(l->fontSize), px, &own,
                                                  l->ranges.data());
     }
-    mergeBundled(px, l->ranges.data());
+    mergeBundled(px, l->ranges.data(), l->code == "zh-hant");
     portTrMergeJapaneseRanges(px, l->ranges.data());
   }
 }
@@ -2590,8 +2601,12 @@ extern "C" const char* portTrWriteTemplate(int* added) {
     all.insert(sSeen.begin(), sSeen.end());
   }
   const std::string path = dir + "/strings.txt";
-  bool exists = false;
-  const std::string have = readText(path, &exists);
+  bool read = false;
+  const std::string have = portfile::readKept(path, read);
+  if (!read) {
+    return nullptr; // (there, and another program has it open: never a new one over the translator's own)
+  }
+  const bool exists = SDL_GetPathInfo(path.c_str(), nullptr);
   std::string out;
   if (exists) {
     // already there: only the texts it lacks, at its end
@@ -2635,7 +2650,7 @@ extern "C" const char* portTrWriteTemplate(int* added) {
                          "# name: the language in its own words, as the Menu language list shows it\n"
                          "name=My language\n"
                          "# code: the language's code (pt, uk, el...); a built-in one (en, de, fr, es, it, ja,\n"
-                         "# pt-br, ru, pl, nl, zh-hans, ko)\n"
+                         "# pt-br, ru, pl, nl, zh-hans, ko, zh-hant)\n"
                          "# changes that language's texts instead\n"
                          "code=xx\n"
                          "for=menus\n"

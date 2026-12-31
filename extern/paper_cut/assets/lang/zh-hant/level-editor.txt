@@ -1,0 +1,470 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The level editor and Your levels (port/settings/features/map_editor.cpp, levels.cpp, level_code.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Save Block
+存檔方塊
+
+Heart Block
+愛心方塊
+
+Spring
+彈簧
+
+? Block
+問號方塊
+
+Badge block
+徽章方塊
+
+Brick block
+磚塊
+
+Hidden block
+隱藏方塊
+
+Blue switch
+藍色開關
+
+Sign
+告示牌
+
+Door (a loading zone)
+門（切換區域）
+
+Hide collision
+隱藏碰撞
+
+Hide a part
+隱藏部件
+
+Take away an object
+移除物體
+
+Take away a character
+移除角色
+
+Take away an item
+移除道具
+
+Change an exit
+更改出口
+
+Coin
+金幣
+
+Level start
+關卡起點
+
+Goal spot
+終點
+
+Show collision
+顯示碰撞
+
+Show a part
+顯示部件
+
+Move an object
+移動物體
+
+The room's own
+房間原有
+
+Night mist
+夜霧
+
+White haze
+白霧
+
+Dusk
+黃昏
+
+Alarm
+警報
+
+Deep red
+深紅
+
+None (free play)
+無（自由遊玩）
+
+Reach the goal
+抵達終點
+
+Collect coins
+收集金幣
+
+Collect items
+收集道具
+
+Beat every enemy
+擊敗所有敵人
+
+Last out the timer
+堅持到計時結束
+
+A level has 8 rooms at most: this room can't be one of them
+一個關卡最多8個房間：這個房間無法加入
+
+Couldn't write the level's file
+無法寫入關卡檔案
+
+The level is saved
+關卡已儲存
+
+Test play from here: T or Back held to start again, Tab or Back to edit
+從這裡試玩：按住 T 或 Back 重新開始，按 Tab 或 Back 返回編輯
+
+A room of a level takes 96 things at most
+關卡的一個房間最多容納96個物件
+
+Pick a thing to copy first
+請先選擇要複製的物件
+
+Pasted
+已貼上
+
+Facing %.0f
+朝向%.0f
+
+Grid on (%.0f)
+網格開（%.0f）
+
+Grid off
+網格關
+
+Grid %.0f
+網格%.0f
+
+Or by name
+或按名稱
+
+The room's own battles; the enemy looks like its first.
+房間原有的戰鬥；敵人外觀為其中第一個。
+
+Pick in the room
+在房間中選取
+
+Click or tap the room's floor or wall to pick it
+點擊或輕觸房間的地面或牆壁來選取
+
+The level
+關卡
+
+Seconds to last
+需堅持的秒數
+
+Time limit, seconds (0 none)
+時間限制，秒（0為無）
+
+Played at the story's step %d (the file's step when the level was made).
+在劇情第%d步遊玩（製作關卡時存檔所處的步驟）。
+
+Play from the start
+從頭開始遊玩
+
+The level can't be a code yet: see what it lacks above
+關卡還無法生成代碼：請檢視上方缺少的內容
+
+Too big for a code: share its file, levels/%s.pclevel in your user folder
+太大無法生成代碼：請分享它的檔案，即使用者資料夾中的 levels/%s.pclevel
+
+Level editor
+關卡編輯器
+
+(this area has none)
+（此區域沒有）
+
+Redo
+重做
+
+Grid on
+網格開
+
+Grid size
+網格大小
+
+Test from here
+從這裡試玩
+
+Start again
+重新開始
+
+Help
+幫助
+
+How to make a level
+如何製作關卡
+
+The panel: Start to go back to the room
+面板：按 Start 返回房間
+
+Turn it
+旋轉
+
+Fly forward
+向前飛
+
+Fly back
+向後飛
+
+Fly left
+向左飛
+
+Fly right
+向右飛
+
+Rise
+上升
+
+Sink
+下降
+
+Turn left
+向左轉
+
+Turn right
+向右轉
+
+Look up
+向上看
+
+Look down
+向下看
+
+Object
+物體
+
+Free play
+自由遊玩
+
+Collect %d coins
+收集%d枚金幣
+
+Collect %d items
+收集%d個道具
+
+Last %d seconds
+堅持%d秒
+
+in %d seconds
+%d秒內
+
+That file couldn't be read, or it is too big to be a level.
+無法讀取該檔案，或檔案太大不能作為關卡。
+
+The level couldn't be written to its file.
+無法將關卡寫入檔案。
+
+Added to your levels: %s
+已新增到你的關卡：%s
+
+My level
+我的關卡
+
+Build rooms and challenges of your own from the game's rooms, objects, enemies and items, play them for the best time, and share them as codes. A level never touches your save: everything is put back when it ends.
+用遊戲中的房間、物體、敵人和道具製作你自己的房間和挑戰，挑戰最佳時間，並以代碼分享。關卡絕不會影響你的存檔：結束時一切都會復原。
+
+New level here
+在此新建關卡
+
+Leave the level
+離開關卡
+
+No levels yet: make one, or add one from a code below.
+還沒有關卡：製作一個，或從下方的代碼新增。
+
+best %s
+最佳%s
+
+Remove: are you sure?
+移除：確定嗎？
+
+A level's code, or its .pclevel file
+關卡代碼，或其 .pclevel 檔案
+
+Add the level
+新增關卡
+
+A file can also be dropped on the window.
+也可以將檔案拖放到視窗上。
+
+%s left
+剩餘%s
+
+Cleared!
+通關！
+
+Time's up!
+時間到！
+
+You left the level's rooms.
+你離開了關卡的房間。
+
+The level is over.
+關卡結束。
+
+Time: %s
+時間：%s
+
+Best: %s
+最佳：%s
+
+A new best!
+新紀錄！
+
+Play again
+再玩一次
+
+Your levels
+你的關卡
+
+1. Stand where the level should start and choose New level here: the level editor opens, its start at Mario's feet.
+1. 站在關卡起點的位置，選擇「在此新建關卡」：關卡編輯器開啟，起點就在瑪利歐腳下。
+
+2. Choose what to place (Y on a controller) and click or tap the room (A: the picture's middle). The ghost shows where it goes; it lands on the floor. R turns it, G the grid.
+2. 選擇要放置的東西（控制器上按 Y），然後點擊或輕觸房間（A：畫面中央）。虛影顯示放置位置；它會落在地面上。R 旋轉，G 切換網格。
+
+3. Coins, items, blocks, springs, pipes, doors, signs, characters and enemies are the game's own. An enemy fights one of the room's own battles: choose it in the panel.
+3. 金幣、道具、方塊、彈簧、水管、門、告示牌、角色和敵人都來自遊戲本身。敵人會進行房間原有的某場戰鬥：在面板中選擇。
+
+4. This room's music and light are in the panel; Hide a part, Show collision and Move an object change the room's own.
+4. 本房間的音樂和光照在面板中；「隱藏部件」「顯示碰撞」和「移動物體」會更改房間原有的內容。
+
+5. Set the goal: reach the goal spot, collect coins or items, beat every enemy, or last out a timer.
+5. 設定目標：抵達終點、收集金幣或道具、擊敗所有敵人，或堅持到計時結束。
+
+6. Test from here (T, or Back held) puts Mario at the point and starts again at once; Tab or Back goes back to editing. A pipe or door to another room adds that room (8 at most).
+6. 「從這裡試玩」（T 或按住 Back）會把瑪利歐放到該位置並立即重新開始；按 Tab 或 Back 返回編輯。通往其他房間的水管或門會加入該房間（最多8個）。
+
+7. Undo and redo with Ctrl+Z and Ctrl+Y (LB with B and Y), copy and paste with Ctrl+C and Ctrl+V (LB with X and A). Start on a controller opens the panel.
+7. 用 Ctrl+Z 和 Ctrl+Y 撤銷和重做（LB 加 B 和 Y），用 Ctrl+C 和 Ctrl+V 複製和貼上（LB 加 X 和 A）。在控制器上按 Start 開啟面板。
+
+8. Save, then Play from the start for the best time, and Share to copy its code. A big level is shared as its file.
+8. 儲存後，選擇「從頭開始遊玩」挑戰最佳時間，選擇「分享」複製其代碼。大關卡以檔案形式分享。
+
+The level has a thing this version of Paper Cut doesn't know.
+關卡含有此版本 Paper Cut 不認識的東西。
+
+The level has a character Paper Cut doesn't let levels place.
+關卡含有 Paper Cut 不允許在關卡中放置的角色。
+
+The level's code is damaged.
+關卡代碼已損壞。
+
+The level's name is too long or has characters that can't be shown.
+關卡名稱太長，或含有無法顯示的字元。
+
+The level's goal or timer is out of range.
+關卡的目標或計時超出範圍。
+
+A level has 1 to 8 rooms.
+關卡需要1至8個房間。
+
+The level names a room the game doesn't have.
+關卡指定了遊戲中不存在的房間。
+
+A room of the level has too many things (96 at most).
+關卡的某個房間物件過多（最多96個）。
+
+The level has something the game doesn't have (an item, a number out of range).
+關卡含有遊戲中不存在的東西（道具或超出範圍的數值）。
+
+A pipe or door of the level leads to a room the game doesn't have.
+關卡的某個水管或門通往遊戲中不存在的房間。
+
+The level has music the game doesn't have.
+關卡含有遊戲中不存在的音樂。
+
+A sign's or a character's words have characters or tags a level can't have.
+告示牌或角色的台詞含有關卡不允許的字元或標籤。
+
+The level has more than one start.
+關卡有多個起點。
+
+The level has more than one goal spot.
+關卡有多個終點。
+
+The level has no start: place one.
+關卡沒有起點：請放置一個。
+
+Choose how many to collect.
+請選擇要收集的數量。
+
+Set a timer to last out.
+請設定需堅持的計時。
+
+The level's goal is a spot to reach: place the goal.
+關卡的目標是抵達某個地點：請放置終點。
+
+The level's goal is to beat every enemy: place one.
+關卡的目標是擊敗所有敵人：請放置一個敵人。
+
+The level is too big.
+關卡太大。
+
+The level's code is damaged (it may be cut short).
+關卡代碼已損壞（可能被截斷）。
+
+That level's file isn't one.
+該檔案不是關卡檔案。
+
+That level's file couldn't be read.
+無法讀取該關卡檔案。
+
+The level is from a newer Paper Cut: update to play it.
+該關卡來自更新版本的 Paper Cut：請更新後遊玩。
+
+That isn't a level code.
+這不是關卡代碼。
+
+A Toad
+Toad
+
+A blue Toad
+藍色 Toad
+
+A green Toad
+綠色 Toad
+
+A Toadette
+Toadette
+
+A pink Toadette
+粉色 Toadette
+
+A young Toad
+年輕的 Toad
+
+An old Toad
+年老的 Toad
+
+A Koopa
+Koopa Troopa
+
+A Koopa girl
+Koopa Troopa 女孩
+
+A Goomba
+Goomba
+
+A Bob-omb
+Bob-omb
+
+A Puni
+Punies
+
+A flower
+花
+
+A villager
+村民
+
+A pig
+豬
+
+A shopkeeper
+店主
+
+Time limit
+時間限制

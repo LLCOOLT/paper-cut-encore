@@ -43,9 +43,10 @@ typedef struct Find {
     int found;
 } Find;
 
-static int findCustom(char* text, void* user) {
+static int findCustom(char* text, const char* line, void* user) {
     Find* f = (Find*)user;
-    if (portMasterQuestHash(text) == f->hash) {
+    (void)line;
+    if (text != NULL && portMasterQuestHash(text) == f->hash) {
         f->found = portMasterQuestParse(text, &sCustom, NULL, 0);
         free(text);
         return 0;

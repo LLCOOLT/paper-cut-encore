@@ -1,0 +1,368 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Trouble editor and Player Troubles (port/settings/features/trouble_editor.cpp, port/src/common/player_trouble_pc.c), in Deutsch: an English line, then its translation, then a blank line.
+
+Player Troubles
+玩家委託
+
+Posts your own Troubles, and the ones shared with you, on Rogueport's Trouble Center board. Not online.
+在惡棍鎮 Trouble Center 的佈告板上發布你自己的委託，以及別人分享給你的委託。連線時不可用。
+
+Your Troubles
+你的委託
+
+Your own Trouble Center requests, made from set lists: who asks, what for, the reward and their words. They're posted on the board in Rogueport as Player Troubles, and shared as codes.
+你自己的 Trouble Center 委託，從預設集列表中組合：誰來委託、委託什麼、報酬以及委託人的話。它們會作為玩家委託發布在惡棍鎮的佈告板上，並以代碼分享。
+
+Turn on Player Troubles above to see them on the board.
+開啟上方的「玩家委託」即可在佈告板上看到它們。
+
+New Trouble
+新委託
+
+Requester
+委託人
+
+Goal
+目標
+
+How many
+數量
+
+Hidden item
+隱藏的道具
+
+Hidden in
+藏在
+
+Hidden at the place's own spot.
+藏在該地點自己的位置。
+
+Hidden where Mario stood: %d, %d, %d.
+藏在瑪利歐站過的地方：%d, %d, %d。
+
+This place has no spot of its own: stand there in a game and hide it where Mario stands.
+此地點沒有自己的位置：在遊戲中站在那裡，把它藏在瑪利歐站的地方。
+
+Hide it where Mario stands now
+藏在瑪利歐現在站的地方
+
+Stand in one of the places, in a game, to hide it there.
+在遊戲中站在某個地點，即可把它藏在那裡。
+
+Use the place's own spot
+使用該地點自己的位置
+
+Greeting
+問候
+
+Reason
+原因
+
+Thanks
+感謝
+
+Choose where it's hidden first.
+請先選擇藏在哪裡。
+
+Save to your Troubles
+儲存到你的委託
+
+Your Troubles couldn't be written to their file.
+無法將你的委託寫入檔案。
+
+That isn't a Trouble code.
+這不是委託代碼。
+
+Your Troubles are full: remove one first.
+你的委託已滿：請先刪除一個。
+
+Added to your Troubles.
+已新增到你的委託。
+
+Bring an item
+帶來道具
+
+Defeat enemies
+打倒敵人
+
+Reach a place
+前往某地
+
+Find a hidden item
+找到隱藏的道具
+
+A badge
+一枚徽章
+
+Mushroom
+蘑菇
+
+Super Shroom
+超級蘑菇
+
+Honey Syrup
+蜂蜜
+
+Maple Syrup
+楓糖漿
+
+Fire Flower
+Fire Flower
+
+Ice Storm
+Ice Storm
+
+Thunder Rage
+Thunder Rage
+
+POW Block
+POW Block
+
+Goomba
+Goomba
+
+Paragoomba
+Paragoomba
+
+Spiky Goomba
+Spiky Goomba
+
+Koopa Troopa
+Koopa Troopa
+
+Paratroopa
+Paratroopa
+
+Fuzzy
+Fuzzy
+
+Bandit
+Bandit
+
+Pale Piranha
+Pale Piranha
+
+Cleft
+Cleft
+
+Boo
+Boo
+
+Close Call
+Close Call
+
+Pretty Lucky
+Pretty Lucky
+
+Happy Heart
+Happy Heart
+
+Happy Flower
+Happy Flower
+
+Multibounce
+Multibounce
+
+Power Bounce
+Power Bounce
+
+Quake Hammer
+Quake Hammer
+
+A Toad in Rogueport
+惡棍鎮的 Toad
+
+A Toadette in Rogueport
+惡棍鎮的 Toadette
+
+A Toad in Petalburg
+花花村的 Toad
+
+A Toadette in Petalburg
+花花村的 Toadette
+
+A Toad in Glitzville
+烏龍街的 Toad
+
+A Toad in Twilight Town
+陰暗村的 Toad
+
+A Boo in Creepy Steeple
+驚魂寺院的 Boo
+
+A Pianta in the Pianta Parlor
+Pianta Parlor 的 Pianta
+
+Petal Meadows
+朵拉朵拉平原
+
+Petalburg
+花花村
+
+Hooktail Castle
+轟巴巴城堡
+
+Boggly Woods
+神秘森林
+
+The Great Tree
+大樹
+
+Twilight Town
+陰暗村
+
+Creepy Steeple
+驚魂寺院
+
+Keelhaul Key
+熱帶小島
+
+Poshley Heights
+比亮麗山莊
+
+Fahr Outpost
+邊境之村
+
+Rogueport Sewers
+惡棍鎮地下
+
+Hello there!
+你好呀！
+
+Oh, a hero! Just who I needed!
+哦，是英雄！正是我需要的人！
+
+Excuse me, do you have a moment?
+打擾一下，你有空嗎？
+
+Psst! Over here!
+噓！這邊這邊！
+
+Hi! I'm so glad you came!
+嗨！你能來我真高興！
+
+Ahem. I have a favor to ask.
+咳咳。我有件事想拜託你。
+
+Oh, thank goodness! Help!
+哦，謝天謝地！救命！
+
+Good day to you!
+你好！
+
+I'd do it myself, but I'm busy.
+我本想自己去做，可我太忙了。
+
+It's for a friend.
+是為了一個朋友。
+
+It's a long story.
+說來話長。
+
+I'd owe you one!
+我會欠你一個人情！
+
+Please don't tell anyone.
+請不要告訴任何人。
+
+I just can't do it alone.
+我一個人實在做不到。
+
+It's very important to me.
+這對我非常重要。
+
+I've been waiting all day.
+我已經等了一整天了。
+
+Thank you so much!
+太感謝你了！
+
+You're a real hero!
+你真是個英雄！
+
+I knew I could count on you!
+我就知道可以指望你！
+
+Wow, that was fast!
+哇，好快！
+
+You're the best!
+你最棒了！
+
+Thanks a bunch!
+多謝啦！
+
+I won't forget this!
+我不會忘記的！
+
+My hero!
+我的英雄！
+
+Bring %s
+帶來%s
+
+Defeat %s x%d
+打倒%s x%d
+
+Go to %s
+前往%s
+
+Find %s
+找到%s
+
+Please bring me %s.
+請給我帶來%s。
+
+Please defeat %s for me, %d times.
+請幫我打倒%s，%d 次。
+
+Please go to %s for me.
+請幫我去一趟%s。
+
+I lost %s in %s. Please find it!
+我把%s弄丟在%s了。請幫我找回來！
+
+Your Player Trouble: %s. What would you like to do?
+你的玩家委託：%s。你想怎麼做？
+
+The Trouble Center's requests
+Trouble Center 的委託
+
+Give up the Player Trouble
+放棄玩家委託
+
+Player Troubles are posted here too: requests made by players. Which ones would you like to read?
+這裡也會發布玩家委託：由玩家製作的委託。你想看哪些？
+
+%s (done)
+%s（已完成）
+
+From: %s
+委託人：%s
+
+Reward: %s
+報酬：%s
+
+Take this Player Trouble?
+要接下這個玩家委託嗎？
+
+Take it
+接下
+
+You took the Player Trouble! Go see: %s.
+你接下了玩家委託！去找：%s。
+
+You gave up the Player Trouble.
+你放棄了玩家委託。
+
+So far: %d of %d.
+目前進度：%d / %d。
+
+Here's your reward!
+這是你的報酬！
+
+You were rewarded for this one before, so I have nothing more to give.
+這個委託你之前已經領過報酬了，所以我沒有更多東西可以給你了。
+
+Hello! Have a look at the Trouble Center's board. Maybe a Player Trouble is waiting there.
+你好！看看 Trouble Center 的佈告板吧。說不定有玩家委託在等著你。

@@ -12,8 +12,9 @@ extern "C" {
 extern int* gPortMasterQuestSet;
 /* __atomic: counts the changes of the custom list's file */
 extern int gPortMasterQuestVersion;
-/* the custom list's file: fn(text, user) for each set in it until it returns 0; the text is fn's to free */
-void portMasterQuestEachInFile(int (*fn)(char* text, void* user), void* user);
+/* the custom list's file: fn(text, line, user) for each line of it until it returns 0 (text NULL: not a set this version
+ * reads; line: as it stands there); the text is fn's to free */
+void portMasterQuestEachInFile(int (*fn)(char* text, const char* line, void* user), void* user);
 
 #ifdef __cplusplus
 }

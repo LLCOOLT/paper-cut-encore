@@ -1,0 +1,10 @@
+# Stylish moves in the Paper Mario 64 partners' attacks (pm64_link.cpp, pm64_partner_pc.c, discover_pc.c)
+
+Each of their attacks has a Stylish moment, as with TTYD's partners: press {A} as they bounce back, land or settle after the hits, and the crowd gives more Star Power.
+他們的每次攻擊都有一個華麗時刻，和 TTYD 的同伴一樣：在攻擊後彈回、落地或停住時按 {A}，觀眾會給出更多 Star Power。
+
+Paper Mario 64 partners have Stylish moves too: press {A} as they land or bounce back after an attack. Settings, Games and mods.
+Paper Mario 64 的同伴也有華麗動作：在攻擊後落地或彈回時按 {A}。設定，遊戲與模組。
+
+Needs a Paper Mario 64 partner in your party.
+需要隊伍中有 Paper Mario 64 的同伴。

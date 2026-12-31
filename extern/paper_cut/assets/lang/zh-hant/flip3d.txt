@@ -1,0 +1,32 @@
+# Flip to 3D, Tippi's (pixl_flip3d_pc.c's notice and button, settings_layout.cpp's row, your_games.cpp's note, discover_pc.c's Things to try), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+No flipping in multiplayer or a replay.
+多人遊戲或重播中無法翻轉。
+
+Tippi has to be out to flip.
+需要 Tippi 出來才能翻轉。
+
+No flipping during a scene or a menu.
+過場或選單中無法翻轉。
+
+Flip: 3D
+翻轉：3D
+
+Flip: 2D
+翻轉：2D
+
+Flip to 3D
+翻轉到 3D
+
+With Tippi out, hold the partner button to see the room from its side, as in Super Paper Mario.
+Tippi 出場時，按住夥伴鍵即可從側面看房間，就像 Super Paper Mario。
+
+With Tippi out, hold {X} to see the room from its side, as in Super Paper Mario.
+Tippi 出場時，按住 {X}即可從側面看房間，就像 Super Paper Mario。
+
+With Tippi out, hold {X} to flip the view to 3D, as in Super Paper Mario.
+Tippi 出場時，按住 {X}即可把視角翻轉到 3D，就像 Super Paper Mario。
+
+Needs Tippi out with Mario: the Pixls on, Tippi in Goombella's place.
+需要 Tippi 和 Mario 同行：開啟 Pixl，Tippi 替代 Goombella。
+

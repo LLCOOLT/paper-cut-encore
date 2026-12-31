@@ -1,0 +1,16 @@
+# Pixls won from their bosses (spm_bosses.cpp's Pixls join, your_games.cpp's line, discover_pc.c's Things to try): an English line, then its translation, then a blank line.
+
+Pixls join
+Pixl 加入方式
+
+Won from their bosses: each Pixl waits with a boss here and joins once you beat it and its partner is with you. Join with their partner: when its partner does. A Pixl that has joined stays.
+從頭目處贏得：每個 Pixl 都和這裡的一個頭目一起等待，打敗該頭目且它的同伴在你身邊時加入。與同伴一起：在它的同伴加入時。已加入的 Pixl 會留下。
+
+A Pixl joins once its partner has and you beat its boss in Star Haven.
+它的同伴已加入、並且你在星之港灣打敗它的頭目後，Pixl 才會加入。
+
+Pixls of your Super Paper Mario join you as you beat their bosses in Star Haven: Settings, Games and mods, Your games.
+在星之港灣打敗頭目後，你的 Super Paper Mario 中的 Pixl 就會加入你：設定，遊戲與模組，你的遊戲。
+
+Super Paper Mario's bosses wait in Star Haven, reached from Rogueport's plaza, and free its Pixls: Settings, Games and mods, Your games.
+Super Paper Mario 的頭目們在從惡棍鎮廣場可達的星之港灣等你，打敗它們即可解放 Pixl：設定，遊戲與模組，你的遊戲。

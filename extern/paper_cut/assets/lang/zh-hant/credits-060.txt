@@ -1,0 +1,10 @@
+# 0.6.0's About tab credits: the Archipelago apworld and SDL_GameControllerDB.
+
+The Archipelago randomizer's data comes from the TTYD apworld, ArchipelagoTTYD, by jamesbrq (MIT).
+Archipelago 隨機化器的資料來自 jamesbrq 的 TTYD apworld（ArchipelagoTTYD，MIT）。
+
+Controller mappings are from SDL_GameControllerDB, by its contributors (zlib).
+控制器對映來自 SDL_GameControllerDB，由其貢獻者製作（zlib）。
+
+The Paper Mario 64 partners' animations and some of their faces in the TTYD look are community-made art, used with the artists' permission.
+Paper Mario 64 同伴的動畫以及部分 TTYD 風格的面孔是社群製作的美術作品，已獲美術作者許可使用。

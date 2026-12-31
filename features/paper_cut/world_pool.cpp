@@ -335,3 +335,10 @@ const char* portRandoPoolLogName(int item) {
 const char* portRandoPoolMsg(const char*) { return nullptr; }
 
 }  // extern "C"
+
+extern "C" int portRandoPoolDazzle(int number) {
+    if (number < 0 || number >= 15 || (portRandoPoolWorldFinds() & PORT_FINDS_PIT) == 0) {
+        return 0;
+    }
+    return portOpenOn() ? portOpenDazzleItem(number) : portRandoPoolRunDazzleItem(number);
+}

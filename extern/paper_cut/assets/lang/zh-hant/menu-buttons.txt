@@ -1,0 +1,41 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Confirm and back in Paper Cut's menus, rebinding with a controller alone (port/settings/features/menu_buttons.cpp, bindings.cpp) (Deutsch)
+
+Swap confirm and back
+交換確認和返回
+
+Paper Cut's menus: {OK} confirms, {BACK} goes back. The game's own menus keep the game's buttons.
+Paper Cut 的選單：{OK} 確認，{BACK} 返回。遊戲自身的選單保持遊戲的按鍵。
+
+Press the new button. Hold {MENU} for a second to leave it as it is.
+按下新按鍵。按住 {MENU} 一秒則保持不變。
+
+Press the new key. Escape: leave it as it is. Escape held for a second: Escape is the new key.
+按下新按鍵。Escape：保持不變。按住 Escape 一秒：Escape 成為新按鍵。
+
+On: confirm and back change places in Paper Cut's menus.
+開：在 Paper Cut 的選單中交換確認和返回。
+
+Press a button. Hold {MENU} for a second to leave it as it is.
+按下一個按鍵。按住 {MENU} 一秒則保持不變。
+
+{NORTH}: keyboard or controller.
+{NORTH}：鍵盤或控制器。
+
+Hold: leave it as it is
+按住：保持不變
+
+Menu confirm
+選單確認
+
+Menu back
+選單返回
+
+As the controller has it
+按控制器的設定
+
+No controller button opens this page in play now: hold {MENU} and {VIEW} together for 3 seconds to open it.
+遊戲中現在沒有控制器按鍵可開啟此頁：同時按住 {MENU} 和 {VIEW} 3 秒即可開啟。
+
+No controller button opens this page in play now: hold {MENU} for 3 seconds to open it.
+遊戲中現在沒有控制器按鍵可開啟此頁：按住 {MENU} 3 秒即可開啟。

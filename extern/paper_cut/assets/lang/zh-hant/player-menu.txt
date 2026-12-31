@@ -1,0 +1,165 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Players 2-4's own Start menu (port/src/common/player_menu_pc.c) and the guest's co-op save copy (port/src/common/coop_copy_pc.c, the launcher's Play tab), in Deutsch: an English line, then its translation, then a blank line.
+# the players 2-4 cards (2026-11-07)
+
+Your character
+你的角色
+
+Another free partner, as {L} or {R} does.
+換一個空閒的同伴，和 {L} 或 {R} 一樣。
+
+In Brothers mode you play Luigi.
+在兄弟模式中你操作路易吉。
+
+Ask another player for their seat, or answer their question.
+請求其他玩家讓出位置，或回應他們的請求。
+
+Emotes...
+表情……
+
+A bubble over your character: surprised, puzzled, and more.
+角色頭上的氣泡：驚訝、疑惑等等。
+
+Your controls...
+你的操作……
+
+Your controller's buttons. To change them: Settings, Controls, Bindings.
+你的控制器按鍵。要更改：設定，操作，按鍵綁定。
+
+Your screen...
+你的畫面……
+
+Options for your own picture: nobody else's changes.
+只影響你自己畫面的選項：不會改變別人的。
+
+Back to playing.
+繼續遊戲。
+
+Your seat.
+你的位置。
+
+{A} asks for this seat: its player says yes or no.
+{A} 請求這個位置：該位置的玩家會同意或拒絕。
+
+{A} swaps your seat with this one, at the next calm moment.
+{A} 在下一個平靜時刻與這個位置交換。
+
+Asked: the swap comes at the next calm moment.
+已請求：將在下一個平靜時刻交換。
+
+Press {A} again to leave.
+再按一次 {A} 離開。
+
+Surprised
+驚訝
+
+Puzzled
+疑惑
+
+Thinking
+思考
+
+Grumpy
+不高興
+
+Happy
+開心
+
+{A} shows it over your character.
+{A} 在你的角色頭上顯示。
+
+Emotes
+表情
+
+Your controls
+你的操作
+
+Your screen
+你的畫面
+
+Keep your co-op save with %s?
+要保留與 %s 的合作存檔嗎？
+
+Your adventure together, as the host's game last kept it: put it into one of your files to play on alone.
+你們一起的冒險，以主機遊戲最後儲存的狀態：放進你的一個存檔裡，就能獨自繼續玩。
+
+Choose a file
+選擇存檔
+
+Don't ask again
+不再詢問
+
+File %d: empty
+存檔 %d：空
+
+File %d: in use
+存檔 %d：使用中
+
+Kept in File %d.
+已儲存到存檔 %d。
+
+Couldn't write the memory card.
+無法寫入記憶卡。
+
+No free file: delete one first, or put it in from the launcher's Play tab.
+沒有空存檔：請先刪除一個，或在啟動器的「遊戲」頁中放入。
+
+That file is in use: choose an empty one.
+該存檔正在使用：請選擇一個空存檔。
+
+Replace File %d: press again
+替換存檔 %d：再按一次
+
+Could not keep it in Save files.
+無法儲存到存檔中。
+
+Could not write the memory card.
+無法寫入記憶卡。
+
+%s (borrowed)
+%s（借用）
+
+Swap with %s
+與 %s 交換
+
+Swap with %s?
+要與 %s 交換嗎？
+
+Talk
+對話
+
+Ability
+能力
+
+Emote
+表情
+
+Ping
+標記
+
+Walk around
+四處走走
+
+Joined!
+已加入！
+
+for your menu
+使用你的選單
+
+1P has the menu
+1P 正在使用選單
+
+Paused by %s
+%s 暫停了遊戲
+
+Another controller: press {PADSTART} on it to join.
+另一個控制器：在上面按 {PADSTART} 即可加入。
+
+{PADSTART} to join
+按 {PADSTART} 加入
+
+Multiplayer...
+多人遊戲……
+
+Player 1's Start menu has the Multiplayer page.
+玩家1的開始選單中有「多人遊戲」頁。

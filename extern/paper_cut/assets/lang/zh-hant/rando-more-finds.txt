@@ -1,0 +1,97 @@
+# rando-more-finds: the randomizer's More finds and More partners (rando_more_finds.cpp, port/src/common/rando_pool_pc.c); see tools/port/gen_lang.py
+
+More finds
+更多可尋之物
+
+More partners
+更多夥伴
+
+Shop finds
+商店裡的發現
+
+Pit and Dazzle
+地下城與 Dazzle
+
+PM64 badges
+PM64徽章
+
+A Crystal Star can be anywhere, and a chapter's end gives something else. Only in Paper Cut's open world.
+Crystal Star 可能在任何地方，章節結尾會給別的東西。僅限 Paper Cut 的開放世界。
+
+The badges Paper Cut adds can be found anywhere.
+Paper Cut 新增的徽章可在任何地方找到。
+
+The badges you made in the badge maker can be found anywhere.
+你自己製作的徽章可在任何地方找到。
+
+Paper Mario 64's badges can be found anywhere.
+Paper Mario 64 的徽章可在任何地方找到。
+
+A shop's shelf can hold any find, sold once. What you need to finish costs nothing there.
+商店貨架上可能有任何東西，只賣一次。通關所需的東西在那裡免費。
+
+The Pit of 100 Trials' and Dazzle's rewards take part, never with anything you need to finish.
+100層地下城和 Dazzle 的獎勵也會參與，絕不會是通關所需的東西。
+
+Each Paper Mario 64 partner waits somewhere, and joins once found.
+每個 Paper Mario 64 夥伴都在某處等待，找到後即加入。
+
+Each Pixl waits somewhere, and joins once found.
+每個 Pixl 都在某處等待，找到後即加入。
+
+Each of Luigi's partners waits somewhere, and joins Luigi once found.
+路易吉的每個同伴都在某處等待，找到後即加入路易吉。
+
+Kersti waits somewhere, and joins once found.
+Kersti 在某處等待，找到後即加入。
+
+More things the randomizer hides, and more places for them.
+隨機模式隱藏更多東西，也有更多地點。
+
+Partners to find around the world.
+可在世界各處找到的夥伴。
+
+Link your Paper Mario 64 first: Settings, Games and mods.
+請先連結你的 Paper Mario 64：設定、遊戲與模組。
+
+Link your Super Paper Mario first: Settings, Games and mods.
+請先連結你的 Super Paper Mario：設定、遊戲與模組。
+
+Link your Paper Mario: Sticker Star first: Settings, Games and mods.
+請先連結你的 Paper Mario: Sticker Star：設定、遊戲與模組。
+
+Turn on Paper Cut's open world first.
+請先開啟 Paper Cut 的開放世界。
+
+Not on this device
+本裝置上沒有
+
+This seed holds things from %s, not on this device. They show as Mysteries and are kept; the seed can be finished without them.
+此種子含有來自 %s 的東西，本裝置上沒有。它們顯示為神秘道具並會保留；沒有它們也能通關。
+
+%s was found! They join once %s is linked.
+找到了 %s！連結 %s 後即加入。
+
+%s was found! They join once they're turned on in the settings.
+找到了 %s！在設定中開啟後即加入。
+
+%s was found! They wait until %s is back.
+找到了 %s！等 %s 回來後加入。
+
+A partner from %s, who joins once it is linked.
+來自 %s 的夥伴，連結後即加入。
+
+Paper Mario 64 partner
+Paper Mario 64 夥伴
+
+You got %s!
+獲得了 %s！
+
+Common blocks
+普通方塊
+
+Blocks and other places with coins or common items take part too. Turning it on or off moves this seed's items.
+裝有金幣或普通道具的方塊和其他地點也會參與。開啟或關閉會改變這個種子的道具位置。
+
+The open world always has these.
+開放世界中始終包含這些。

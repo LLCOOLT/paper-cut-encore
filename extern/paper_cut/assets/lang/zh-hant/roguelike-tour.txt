@@ -1,0 +1,125 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# roguelike tour: see tools/port/gen_lang.py
+
+A fight
+戰鬥
+
+A tough fight
+艱難戰鬥
+
+A shop
+商店
+
+A Toad inn
+Toad 旅館
+
+Something odd
+怪事
+
+A treasure chest
+寶箱
+
+On location
+外景
+
+A Crystal Star boss
+Crystal Star 頭目
+
+Stronger foes from deeper in the Pit: twice the coins, and a better pick after.
+來自 Pit 更深處的強敵：雙倍金幣，之後的選擇更好。
+
+A merchant's stand: wares for coins.
+商人的攤位：用金幣買東西。
+
+Stay the night (HP and FP back) or train (a pick of partners and upgrades).
+住一晚（回復HP和FP）或訓練（選擇同伴和升級）。
+
+Who knows? A fountain, a game of chance, a stranger with an offer...
+誰知道呢？泉水、運氣遊戲、有提議的陌生人...
+
+A treasure chest: choose one of three badges, rarer than the depth's.
+寶箱：三枚徽章選一枚，比當前深度的更稀有。
+
+On location: a few rooms of one of the chapters, its foes, and its boss.
+外景：某個章節的幾個房間、那裡的敵人和頭目。
+
+The act's last stage: one of the Crystal Star bosses.
+本幕最後一站：一個 Crystal Star 頭目。
+
+A fight with the Pit's foes of this depth, then a pick of one of three.
+與本深度的 Pit 敵人戰鬥，然後三選一。
+
+The tour: act %d
+巡演：第%d幕
+
+{A} Curtain up!
+{A} 開幕！
+
+{A} Go on
+{A} 繼續
+
+{A} Go this way
+{A} 走這條路
+
+Floor %d: a treasure chest, choose one
+第%d層：寶箱，選一個
+
+Floor %d: training, choose one
+第%d層：訓練，選一個
+
+Rare: %s
+稀有：%s
+
+{B} Skip: +%d coins
+{B} 跳過：+%d金幣
+
+Floor %d: a Toad inn
+第%d層：Toad 旅館
+
+Stay the night: HP, FP and every partner's HP half back. Or train: choose one of three partners and upgrades.
+住一晚：HP、FP和所有同伴的HP恢復一半。或訓練：從三個同伴和升級中選一個。
+
+Stay the night: HP, FP and every partner's HP full again. Or train: choose one of three partners and upgrades.
+住一晚：HP、FP和所有同伴的HP回滿。或訓練：從三個同伴和升級中選一個。
+
+Stay the night
+住一晚
+
+A good night's sleep: HP and FP half back.
+睡了個好覺：HP和FP恢復一半。
+
+A good night's sleep: HP and FP are full again.
+睡了個好覺：HP和FP已回滿。
+
+Encore %d
+返場%d
+
+Roguelike encore
+Roguelike 返場
+
+Harder runs above the difficulty, one rule more each: 1 more tough fights, 2 tougher foes, 3 the inns heal half, 4 dearer shops, 5 stronger bosses, 6 fewer coins, 7 picks of two, 8 no partner promised, 9 foes hit harder, 10 no inn before the last boss. Win a run at the highest open (not on Easy) to open the next. 0: none.
+難度之上更難的局，每級多一條規則：1 更多艱難戰鬥，2 更強的敵人，3 旅館只恢復一半，4 商店更貴，5 更強的頭目，6 金幣更少，7 二選一，8 不保證有同伴，9 敵人攻擊更痛，10 最後頭目前沒有旅館。在已開放的最進階獲勝（簡單除外）以開放下一級。0：無。
+
+The host chooses the way.
+由房主選擇路線。
+
+Run again
+再來一局
+
+Tough fights won
+贏下的艱難戰鬥
+
+Coins earned
+獲得的金幣
+
+Picks taken
+做出的選擇
+
+Picks skipped
+跳過的選擇
+
+Encore %d is open
+返場%d已開放
+
+Runs pay the Playbill's tickets (the Box Office): spend them here on unlocks for the runs to come. Medals are each run's score.
+每局會支付節目單的票（售票處）：在這裡用它們解鎖以後各局的內容。獎章是每局的分數。

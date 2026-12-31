@@ -1,0 +1,279 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Tattle cards (port/settings/features/cards.cpp, port/src/aurora/cards_aurora.c)
+# Tattle cards 2.0 on the battle stage (port/src/aurora/cards_stage_aurora.c)
+
+Tattle cards
+Tattle 卡
+
+Every enemy in the Tattle Log is a card with its own HP, Attack and Defense, and a cost of 1 to 5 stars. A deck is up to 8 cards and 20 stars. A duel is best of five: both play a card at once, unseen, and the two trade hits (Attack less Defense, 1 at least; the cheaper card strikes first) until one falls. The card players sit at Rogueport's Westside; a second controller or, online, the other player can duel too: then both draft five cards in turn from the same twelve.
+Tattle Log 中的每個敵人都是一張卡牌，擁有自己的HP、攻擊力和防禦力，費用為1到5顆星。卡組最多8張卡、20顆星。對決為五局三勝：雙方同時暗中出一張牌，互相攻擊（攻擊力減防禦力，至少1點；費用較低的卡先攻擊），直到一方倒下。牌手們在惡棍鎮西區；第二個控制器或連線時的另一位玩家也可以對決：此時雙方從同樣的十二張卡中輪流挑選五張。
+
+Build a deck and duel while a file is in play.
+在遊玩存檔時組建卡組並對決。
+
+Your deck: %d of %d cards, %d of %d stars
+你的卡組：%d / %d 張卡，%d / %d 顆星
+
+Not a full deck of this file's cards: the duels use the strongest that fit.
+本存檔的卡牌不足以組成完整卡組：對決會使用符合條件的最強卡牌。
+
+The strongest deck
+最強卡組
+
+Empty the deck
+清空卡組
+
+Deck
+卡組
+
+ATK
+攻擊
+
+DEF
+防禦
+
+Stars
+星
+
+Duels
+對決
+
+%d wins
+%d 勝
+
+The card players sit at Rogueport's Westside.
+牌手們在惡棍鎮西區。
+
+The duel begins once this page is closed.
+關閉此頁面後對決開始。
+
+The duel begins once the menu is closed.
+關閉選單後對決開始。
+
+Duel the second controller
+與第二個控制器對決
+
+Duel the other player
+與另一位玩家對決
+
+Online, start duels from the Start menu (Settings, Modes), so every game starts them together. The host duels the card players, with the host's deck.
+連線時，請從開始選單（設定，模式）發起對決，這樣所有遊戲會同時開始。由房主使用房主的卡組與牌手對決。
+
+Your Tattle card deck
+你的 Tattle 卡組
+
+The cards the duels against the card players use (built on the full settings page's Modes tab).
+與牌手對決時使用的卡牌（在完整設定頁面的「模式」分頁中組建）。
+
+A Tattle card duel: it begins once the menu is closed. The card players sit at Rogueport's Westside.
+Tattle 卡對決：關閉選單後開始。牌手們在惡棍鎮西區。
+
+Both draft five cards in turn from the same twelve, then duel: it begins once the menu is closed.
+雙方從同樣的十二張卡中輪流挑選五張，然後對決：關閉選單後開始。
+
+Tattle at least five enemies for a deck first.
+請先對至少五個敵人使用 Tattle 來組建卡組。
+
+No cards yet: tattle some enemies.
+還沒有卡牌：請對敵人使用 Tattle。
+
+%d cards
+%d 張卡
+
+Duel: %s
+對決：%s
+
+Westside rookie
+西區新手
+
+Westside regular
+西區常客
+
+Westside champion
+西區冠軍
+
+You
+你
+
+Player %d
+玩家 %d
+
+Tattle cards: %s
+Tattle 卡：%s
+
+HP %d  ATK %d  DEF %d  %s
+HP %d  攻擊 %d  防禦 %d  %s
+
+The draft: %s takes a card (%d of %d each)
+選卡：%s 選一張卡（每人 %d / %d）
+
+The draft: you take a card (%d of %d each)
+選卡：你選一張卡（每人 %d / %d）
+
+Round %d: play a card
+第 %d 局：出一張牌
+
+%s: %d cards left
+%s：剩餘 %d 張卡
+
+Ready!
+準備好了！
+
+Choosing...
+選擇中...
+
+Both fall: no one takes the round.
+雙方都倒下：本局無人獲勝。
+
+%s takes the round!
+%s 贏得本局！
+
+You take the round!
+你贏得本局！
+
+The duel is a draw.
+對決平局。
+
+Player %d wins the duel!
+玩家 %d 贏得對決！
+
+You win the duel!
+你贏得了對決！
+
+You lose the duel.
+你輸掉了對決。
+
+A prize of %d coins.
+獎勵 %d 金幣。
+
+{A}: leave the table.
+{A}：離開牌桌。
+
+Up and down (left and right): a card. {A}: take it or play it. {Z} on the first controller: leave.
+上下（左右）：選卡。{A}：選取或打出。第一個控制器的{Z}：離開。
+
+Talking to them starts a duel too
+與他們交談也會開始對決
+
+(the rookie is a mouse, the regular a Goomba, the champion a Bandit; {Z} leaves a duel)
+（新手是一隻老鼠，常客是 Goomba，冠軍是 Bandit ；{Z}離開對決）
+
+%s wins the duel!
+%s 贏得對決！
+
+Knocked out  ATK %d  DEF %d  %s
+被擊倒  攻擊 %d  防禦 %d  %s
+
+SP %d/%d
+SP %d/%d
+
+Deck %d
+卡組 %d
+
+Turn %d: your turn
+第 %d 回合：你的回合
+
+Turn %d: %s
+第 %d 回合：%s
+
+Curtain!
+謝幕！
+
+Turns: %d   Units fallen: %d - %d   Best hit: %d
+回合：%d   倒下的單位：%d - %d   最高一擊：%d
+
+{A}: leave the stage.
+{A}：離開舞台。
+
+{Y} Curtain!
+{Y} 謝幕！
+
+Pick a row on the stage for the card: {A} play it, {B} back.
+為卡牌選擇舞台上的一行：{A}打出，{B}返回。
+
+No ability: plain numbers.
+無能力：僅數值。
+
+End your turn: your units on stage attack across their rows.
+結束回合：你在舞台上的單位沿各自的行攻擊。
+
+%s is thinking...
+%s 正在思考...
+
+You are thinking...
+你正在思考...
+
+Miss!
+未命中！
+
+Spiky: whoever hits it takes 1.
+尖刺：攻擊它的一方受到1點傷害。
+
+Shock: whoever hits it takes 1.
+電擊：攻擊它的一方受到1點傷害。
+
+Flying: its hit flies over a unit on the ground to the duelist.
+飛行：它的攻擊越過地面單位直擊對手。
+
+Fiery: what it hits burns, 1 a turn for 2 turns.
+火焰：被它擊中的目標燃燒，每回合1點，持續2回合。
+
+Icy: what it hits freezes and misses its next attack.
+冰凍：被它擊中的目標結冰，下次攻擊落空。
+
+Sleepy: what it hits falls asleep and misses its next attack.
+催眠：被它擊中的目標睡著，下次攻擊落空。
+
+Poison: what it hits loses 1 HP every turn.
+毒：被它擊中的目標每回合失去1點HP。
+
+Charge: +1 Attack each turn, +2 at most.
+蓄力：每回合攻擊力+1，最多+2。
+
+Fade: the first hit on it misses.
+隱形：對它的第一次攻擊落空。
+
+Pierce: its hits ignore Defense.
+貫穿：它的攻擊無視防禦。
+
+Blast: when it falls, 2 damage to what stands across.
+爆炸：它倒下時，對對面的目標造成2點傷害。
+
+HP left
+剩餘HP
+
+Units fallen
+倒下的單位
+
+End turn
+結束回合
+
+Your turn!
+你的回合！
+
+Their turn
+對方回合
+
+Hand %d
+手牌 %d
+
+Last turn!
+最後一回合！
+
+Across: %s
+對面：%s
+
+Not enough SP.
+SP不足。
+
+No empty row for it.
+沒有空行可放。
+
+{A} Play this card   {X} Look at the stage
+{A} 打出這張牌   {X} 檢視舞台
+
+Left and right: another unit. {B} back.
+左右：其他單位。{B}返回。
+
+Just on stage: it attacks from the next turn.
+剛上場：下回合開始攻擊。

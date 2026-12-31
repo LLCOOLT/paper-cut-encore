@@ -1,0 +1,14 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# online-compat-050: see tools/port/gen_lang.py
+
+Your friend has a newer Paper Cut: update yours from Settings, then Updates (or the store), and join again.
+你的朋友使用較新的 Paper Cut：請在「設定」的「更新」（或商店）中更新，然後重新加入。
+
+Your friend has an older Paper Cut: they need to update from Settings, then Updates (or the store), and join again.
+你的朋友使用較舊的 Paper Cut：對方需要在「設定」的「更新」（或商店）中更新，然後重新加入。
+
+One of you plays the test build (headless): it plays only with other test builds.
+你們中有一人在玩測試版（headless）：它只能與其他測試版一起玩。
+
+Your friend's: Paper Cut %s. Yours: Paper Cut %s.
+朋友的：Paper Cut %s。你的：Paper Cut %s。

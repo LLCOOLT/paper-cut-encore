@@ -1,0 +1,240 @@
+# Idea ballot 2: accessibility and mods (access_more.cpp, auto_pages_pc.c, hazard_view_aurora.c, battle_status_aurora.c, ios_expiry_aurora.c, sound packs, creations.cpp, mods_manager.cpp). An English line, then its translation, then a blank line.
+# review: pending
+
+Music dips
+音樂讓位
+
+While Read text aloud speaks or a partner voice plays, the music dips and comes back after.
+朗讀文字說話或夥伴發出聲音時，音樂會變小，之後再恢復。
+
+Hazard outlines
+危險輪廓
+
+What hurts in the field is shaded or ringed in a bright pink: spikes and electric floors, water that hurts, fire bars and Bullet Bills.
+場地上會造成傷害的東西塗上或圈上亮粉色：尖刺和帶電地面、會傷人的水、火焰棒和 Bullet Bill。
+
+Auto-turn pages
+自動翻頁
+
+Message pages turn themselves after time to read them, longer for longer pages. A choice still waits for you. Not online.
+訊息的頁面在留夠閱讀時間後自動翻過，頁面越長等得越久。選項仍會等你。連線時不可用。
+
+Install expiry
+安裝到期
+
+From three days before a sideloaded install runs out, a daily reminder to refresh it in AltStore or SideStore. Your saves stay.
+側載安裝到期前三天起，每天提醒一次在 AltStore 或 SideStore 中重新整理。存檔會保留。
+
+Battle status
+戰鬥狀況
+
+The music dips under Read text aloud and the partner voices.
+朗讀文字和夥伴的聲音出現時，音樂會變小。
+
+Message pages turn themselves after time to read them.
+訊息的頁面在留夠閱讀時間後自動翻過。
+
+What hurts in the field, outlined in a bright colour.
+場地上會造成傷害的東西，用亮色描邊。
+
+A reminder before a sideloaded iPhone or iPad install runs out.
+在 iPhone 或 iPad 上的側載安裝到期前提醒。
+
+One key reads the battle aloud: HP, FP, Star Power and each enemy.
+一個按鍵朗讀戰鬥：HP、FP、Star Power 和每個敵人。
+
+Message pages can turn themselves after time to read them: Settings, Accessibility, Hearing and reading.
+訊息的頁面可以自動翻頁：設定、輔助功能、聽覺和閱讀。
+
+Spikes, water that hurts, fire bars and Bullet Bills can be marked in a bright colour: Settings, Accessibility, Finding your way.
+尖刺、會傷人的水、火焰棒和 Bullet Bill 可以用亮色標出：設定、輔助功能、尋路。
+
+In a battle, B (or a tap on Mario's HP) reads everyone's HP and status aloud: Settings, Controls, Bindings.
+戰鬥中，B（或點按 Mario 的HP）會朗讀所有人的HP和狀態：設定、操作、按鍵綁定。
+
+Make a mod of your own in a press: Settings, Games and mods, Mods, New mod.
+一鍵做出你自己的模組：設定、遊戲與模組、模組、新模組。
+
+Share your levels, Troubles, battles and enemies as one mod: Settings, Games and mods, Mods.
+把你的關卡、委託、戰鬥和敵人作為一個模組分享：設定、遊戲與模組、模組。
+
+Needs something made in a maker.
+需要在製作器裡做過東西。
+
+Mario: %d of %d HP, %d of %d FP%s.
+Mario：HP %d / %d，FP %d / %d%s。
+
+%s: %d of %d HP%s.
+%s：HP %d / %d%s。
+
+%s is down.
+%s 已倒下。
+
+Star Power: %d of %d.
+Star Power：%d / %d。
+
+No enemies left.
+沒有敵人了。
+
+One enemy:
+一個敵人：
+
+%d enemies:
+%d 個敵人：
+
+%s, %d of %d HP%s.
+%s，HP %d / %d%s。
+
+%s, HP not known%s.
+%s，HP未知%s。
+
+asleep
+睡眠
+
+immobilized
+定身
+
+dizzy
+眩暈
+
+poisoned
+中毒
+
+confused
+混亂
+
+electrified
+帶電
+
+dodgy
+閃避
+
+burned
+燒傷
+
+frozen
+冰凍
+
+huge
+巨大化
+
+tiny
+縮小
+
+attack up
+攻擊上升
+
+attack down
+攻擊下降
+
+defense up
+防禦上升
+
+defense down
+防禦下降
+
+charged
+蓄力
+
+flipped
+翻倒
+
+invisible
+隱形
+
+fast
+加速
+
+slow
+減速
+
+payback
+反擊
+
+hold fast
+堅定
+
+This install has run out: refresh it in AltStore or SideStore. Your saves stay; don't delete the app.
+此安裝已到期：請在 AltStore 或 SideStore 中重新整理。存檔會保留；不要刪除應用程式。
+
+This install runs out today: refresh it in AltStore or SideStore. Your saves stay; don't delete the app.
+此安裝今天到期：請在 AltStore 或 SideStore 中重新整理。存檔會保留；不要刪除應用程式。
+
+This install runs out in %d day: refresh it in AltStore or SideStore. Your saves stay; don't delete the app.
+此安裝將在 %d 天後到期：請在 AltStore 或 SideStore 中重新整理。存檔會保留；不要刪除應用程式。
+
+This install runs out in %d days: refresh it in AltStore or SideStore. Your saves stay; don't delete the app.
+此安裝將在 %d 天後到期：請在 AltStore 或 SideStore 中重新整理。存檔會保留；不要刪除應用程式。
+
+A setting of the mod above: {A} turns it on or off.
+上方模組的設定：{A} 開啟或關閉。
+
+A setting of the mod above: left and right change it, {A} steps through it.
+上方模組的設定：左右改變，{A} 依次切換。
+
+The mod reads this one at the next start.
+模組會在下次啟動時讀取這一項。
+
+New mod
+新模組
+
+Makes a starter mod in the mods folder, on at once: a text line, a Lua script, a texture and a setting of its own, with a README saying what each file does.
+在 mods 資料夾裡建立一個入門模組，並立即開啟：一行文字、一個 Lua 腳本、一張材質和一項它自己的設定，附帶說明每個檔案作用的 README。
+
+Bundle your creations
+打包你的作品
+
+Your levels, Troubles, battles and enemies in one mod folder to share, named My creations, your newest photo as its picture. The full page (Mod manager) can name it.
+把你的關卡、委託、戰鬥和敵人放進一個可分享的模組資料夾，名為 My creations，以你最新的照片作為圖片。完整頁面（模組管理器）可以為它命名。
+
+Made mods/%s: its README.txt says what each file does.
+已建立 mods/%s：它的 README.txt 說明了每個檔案的作用。
+
+Your %d levels, %d Troubles, %d battles and %d enemies, in one mod to share.
+你的 %d 個關卡、%d 個委託、%d 場戰鬥和 %d 個敵人，打包成一個可分享的模組。
+
+My creations
+我的作品
+
+By
+作者
+
+(optional)
+（可選）
+
+Your newest photo as its picture
+用你最新的照片作為圖片
+
+Bundle
+打包
+
+Bundled into mods/%s: zip that folder to share it.
+已打包到 mods/%s：把這個資料夾壓縮成 zip 即可分享。
+
+Nothing to bundle yet: make a level, a Trouble, a battle or an enemy first.
+還沒有可打包的東西：先做一個關卡、委託、戰鬥或敵人。
+
+A mod of that name is there already: choose another name.
+已經有同名的模組了：請換個名字。
+
+Couldn't write the mod's folder.
+無法寫入模組的資料夾。
+
+Couldn't write the new mod's folder.
+無法寫入新模組的資料夾。
+
+A starter mod is in the mods folder and on: its README.txt says what each file does.
+入門模組已在 mods 資料夾中並已開啟：它的 README.txt 說明了每個檔案的作用。
+
+Bundled into the mods folder as my-creations: zip that folder to share it.
+已作為 my-creations 打包到 mods 資料夾：把這個資料夾壓縮成 zip 即可分享。
+
+From %s: %d levels, %d Troubles, %d battles and %d enemies joined your own, in their makers.
+來自 %s：%d 個關卡、%d 個委託、%d 場戰鬥和 %d 個敵人已加入你的作品，在各自的製作器中。
+
+Sounds
+聲音
+
+Creations
+作品
+

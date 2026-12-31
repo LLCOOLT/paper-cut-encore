@@ -1,0 +1,52 @@
+# challenge-seals: Challenge seals (port/include/port/seals.h); see tools/port/gen_lang.py
+
+Challenge seals
+挑戰印章
+
+A chapter, a boss or the story finished with a challenge rule on from the start stamps a seal on the file and a plaque.
+從一開始就開著挑戰規則完成一章、一個首領或整個故事，會在存檔上蓋一個印章，並獲得一塊銘牌。
+
+Challenge seal
+挑戰印章
+
+%s beaten under the rules
+按規則擊敗了%s
+
+The prologue sealed
+序幕已蓋章
+
+Chapter %d sealed
+第%d章已蓋章
+
+The whole story sealed
+整個故事已蓋章
+
+Seals: %d
+印章：%d
+
+Sealed
+蓋章
+
+Finish a chapter with a challenge rule on from its start.
+從一章開始就開著挑戰規則完成該章。
+
+Signed and Sealed
+簽字蓋章
+
+Finish the prologue and every chapter with a challenge rule on from each one's start.
+序幕和每一章都從各自開始時開著挑戰規則完成。
+
+Seal of Approval
+認證印章
+
+Beat a boss with a challenge rule on since its chapter began.
+從章節開始時就開著挑戰規則擊敗首領。
+
+Sealed Adventure
+蓋章的冒險
+
+Finish the story with a challenge rule on from the new game to the end.
+從新遊戲到結局一直開著挑戰規則完成故事。
+
+Finish a chapter with a challenge rule on from its start for a seal on the file: Settings, Adventure, Challenges, Rule sets.
+從一章開始就開著挑戰規則完成該章，存檔上就會蓋章：設定，冒險，挑戰，規則組。

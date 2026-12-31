@@ -34,6 +34,8 @@
 #include "tool_kit/tools.h"
 #include "ui/hud/win_root.h"
 
+bool pce_IsGuestFile();  // online/world.cpp
+
 namespace {
 
 namespace stdfs = std::filesystem;
@@ -427,3 +429,6 @@ int portSaveFilesPutImage(const unsigned char*, int slot, char* why, int cap) {
 }
 
 }  // extern "C"
+
+// A guest's game holds the host's world, or did just now: nothing of it is a file of the player's own.
+extern "C" int portStateSyncCopyHeld(void) { return pce_IsGuestFile() ? 1 : 0; }

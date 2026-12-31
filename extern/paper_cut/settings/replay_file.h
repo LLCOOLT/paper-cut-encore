@@ -17,7 +17,10 @@
 //   files and the classic randomizer's start take them, whatever this
 //   player's randomizer.json has), then the file's format and game logic
 //   ("VERS", u32 8, u32 format, u32 logic: port/include/port/replay_compat.h;
-//   files before 0.6.0 have none, and are known by their version string).
+//   files before 0.6.0 have none, and are known by their version string), then,
+//   when a file loaded in it was saved in a chapter played again, "CHAP" and
+//   bytes, one for each file loaded (portReplayChapters; 1.0 on, older builds
+//   leave what follows VERS).
 // Last, optional: "HOST", bytes, what a game of another kind keeps of its start.
 #pragma once
 
@@ -130,6 +133,7 @@ struct Replay {
   // format from its version string and its logic 0 (portReplayCompat places it by the version string)
   int format = PORT_REPLAY_FORMAT;
   int logic = PORT_GAME_LOGIC;
+  std::string chapters; // the chapter played again each file loaded in it went on in (portReplayChapters), "" none
   // what a game of another kind keeps of its start beside the save (Paper Cut Encore's random numbers, clock and answers
   // that depend on the device); the GameCube game's replays have none
   std::string host;
@@ -142,6 +146,7 @@ constexpr char kMasterQuestTag[4] = {'M', 'Q', 'S', 'T'};
 constexpr char kRandoTag[4] = {'R', 'A', 'N', 'D'};
 constexpr char kVersTag[4] = {'V', 'E', 'R', 'S'};
 constexpr char kHostTag[4] = {'H', 'O', 'S', 'T'};
+constexpr char kChapterTag[4] = {'C', 'H', 'A', 'P'};
 
 // the ghost track's length at p (ghost_aurora.c's layout), or left when it can't be told
 inline size_t ghostLength(const unsigned char* p, size_t left) {
@@ -229,6 +234,11 @@ inline std::string encode(const Replay& r) {
   if (!r.host.empty()) {
     w.b.append(kHostTag, 4);
     w.bytes(r.host);
+  }
+  // (after HOST: a game that has one and knows no chapters reads it right after VERS)
+  if (!r.chapters.empty()) {
+    w.b.append(kChapterTag, 4);
+    w.bytes(r.chapters);
   }
   return w.b;
 }
@@ -363,6 +373,10 @@ inline bool decode(const std::string& data, Replay& r, bool headerOnly = false) 
       r.host = std::move(bytes);
       rd = hr;
     }
+  }
+  if (rd.ok && rd.left >= 8 && std::memcmp(rd.p, kChapterTag, 4) == 0) {
+    Reader cr{rd.p + 4, rd.left - 4};
+    r.chapters = cr.bytes();
   }
   return rd.ok;
 }

@@ -1,0 +1,10 @@
+# The linked games' songs as your own music files (port/settings/features/music.cpp, port/src/common/discover_pc.c) in Traditional Chinese: an English line, then its translation, then a blank line.
+
+With Paper Mario 64 or Super Paper Mario linked, their songs too, boss battles included: PM64_JR_TROOPA_BATTLE.wav, SPM_FRACKTAIL_BATTLE.wav (tracks.txt lists every name).
+連接了 Paper Mario 64 或 Super Paper Mario 後，它們的曲子也可以替換，包括頭目戰：PM64_JR_TROOPA_BATTLE.wav，SPM_FRACKTAIL_BATTLE.wav（所有名字都在 tracks.txt 裡）。
+
+Your own music files can replace Paper Mario 64's and Super Paper Mario's songs too, boss battles included: Settings, Audio, Soundtrack, Music folder.
+你自己的音樂檔案也能替換 Paper Mario 64 和 Super Paper Mario 的曲子，包括頭目戰：設定，聲音，配樂，音樂資料夾。
+
+Needs your own Paper Mario 64 or Super Paper Mario linked: Settings, Games and mods, Your games.
+需要連接你自己的 Paper Mario 64 或 Super Paper Mario：設定，遊戲與模組，你的遊戲。

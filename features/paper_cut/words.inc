@@ -251,3 +251,10 @@
  "The relay sent something that isn't Paper Cut Encore's."},
 {"Another version of Paper Cut or of the game: it can't be joined from here.",
  "Another version of Paper Cut Encore or of the game: it can't be joined from here."},
+// (one of L, ZL, R and ZR is enough here, and the gauge shows ZL)
+{"Press <icon BUTTON_L 0.6 1 2 6> and <icon BUTTON_R 0.6 1 2 6> together\nwhen the gauge is high!",
+ "Press <icon PAD_Z_ON 0.6 1 2 6>\nwhen the gauge is high!"},
+{"Paper Cut's settings: the Start menu's last tab, or {SETTINGS}.",
+ "Paper Cut Encore's settings: the gear in the Start menu, or {SETTINGS}."},
+{"Paper Cut's settings: the Start menu's last tab, or the three-bar button.",
+ "Paper Cut Encore's settings: the gear in the Start menu, or the three-bar button."},

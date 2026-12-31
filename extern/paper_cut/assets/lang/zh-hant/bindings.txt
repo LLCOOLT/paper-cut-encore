@@ -1,0 +1,188 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Bindings: every key and controller button on one page (Deutsch)
+
+Bindings
+按鍵綁定
+
+Every key and button: the game's and Paper Cut's own.
+所有按鍵和按鈕：遊戲本身的和Paper Cut自己的。
+
+Settings (open, close)
+設定（開啟、關閉）
+
+Fast-forward
+加速
+
+Fast-forward on and off
+加速開關
+
+Rewind (held)
+倒帶（按住）
+
+Screenshot
+截圖
+
+Save state
+即時存檔
+
+Load state
+即時讀檔
+
+Frame advance (on, off)
+逐幀前進（開、關）
+
+Frame advance: one frame
+逐幀前進：一幀
+
+Window or full screen
+視窗或全螢幕
+
+Volume down
+音量減
+
+Volume up
+音量加
+
+Stick up
+搖桿上
+
+Stick down
+搖桿下
+
+Stick left
+搖桿左
+
+Stick right
+搖桿右
+
+C-stick up
+C搖桿上
+
+C-stick down
+C搖桿下
+
+C-stick left
+C搖桿左
+
+C-stick right
+C搖桿右
+
+Left stick left
+左搖桿左
+
+Left stick right
+左搖桿右
+
+Left stick up
+左搖桿上
+
+Left stick down
+左搖桿下
+
+Right stick left
+右搖桿左
+
+Right stick right
+右搖桿右
+
+Right stick up
+右搖桿上
+
+Right stick down
+右搖桿下
+
+Press a button (or two)...
+請按一個按鈕（或兩個）...
+
+(none)
+（無）
+
+Choose, then press the key or button. Right-click, {CLEAR} or Delete: none.
+選擇後按下按鍵或按鈕。右鍵、{CLEAR}或Delete：設為無。
+
+%s is already %s.
+%s 已經是 %s。
+
+Kept for both, the game's button wins and the action does nothing.
+兩者都保留時，遊戲的按鈕優先，該動作將不起作用。
+
+Swap
+交換
+
+%s gets %s.
+%s 改為 %s。
+
+Keep both
+兩者都保留
+
+Sticks and triggers
+搖桿和扳機
+
+Swap the sticks
+交換搖桿
+
+Invert the stick's X
+反轉搖桿X軸
+
+Invert the stick's Y
+反轉搖桿Y軸
+
+Invert the C-stick's X
+反轉C搖桿X軸
+
+Invert the C-stick's Y
+反轉C搖桿Y軸
+
+Analog, clicking at a point (as the GameCube's)
+模擬，到某點時觸發（與GameCube相同）
+
+Analog only
+僅模擬
+
+Digital (past the point: all the way)
+數字（越過該點：直接按到底）
+
+Triggers
+扳機
+
+The game's buttons
+遊戲的按鈕
+
+Second key
+第二按鍵
+
+Action
+動作
+
+The keyboard plays as player 1.
+鍵盤作為玩家1操作。
+
+Paper Cut's actions
+Paper Cut的動作
+
+Choose a cell, then press the key or button (Escape, or {MENU} held for a second: leave it). An action's controller binding can be two buttons: hold the first, press the second. Any controller does the actions; a key or button that is also one of the game's does only the game's. Changed bindings are in a warmer ink.
+選擇一個格子，然後按下按鍵或按鈕（Escape，或按住{MENU}一秒：保持不變）。動作的控制器綁定可以是兩個按鈕：按住第一個，再按第二個。任何控制器都能執行這些動作；同時也是遊戲按鍵的按鍵或按鈕只執行遊戲的功能。已更改的綁定以較暖的顏色顯示。
+
+No controller
+無控制器
+
+Change them under Controls > Bindings.
+可在「操作 > 按鍵綁定」中更改。
+
+{A}: every key and button back as they first were.
+{A}：所有按鍵和按鈕恢復為最初的設定。
+
+Press a key. Esc: leave it as it is. Esc held for a second: Esc is the new key.
+請按一個鍵。Esc：保持不變。按住Esc一秒：將Esc設為新按鍵。
+
+Press a button.
+請按一個按鈕。
+
+Also %s.
+另有 %s。
+
+{A}: change. {Y}: none. {X}: reset the row.
+{A}：更改。{Y}：設為無。{X}：重置此行。
+
+Bindings...
+按鍵綁定...

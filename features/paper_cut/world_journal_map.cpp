@@ -13,6 +13,7 @@
 #include "framework/package.h"
 #include "hud/hud.h"
 #include "pause_tabs/sheet_keys.h"
+#include "port/mode_lending.h"
 #include "port/ap_native.h"
 #include "port/discover.h"
 #include "port/fast_travel.h"
@@ -245,6 +246,8 @@ const char* portSpecialRequest(int i) {
 }
 
 int portSpecialVisiting(void) { return features::IsModeOn() ? special_places::GetVisited() : -1; }
+
+int portSpecialLending(void) { return portSpecialVisiting() >= 0 ? PORT_LEND_MAP : 0; }
 
 const char* portSpecialLeave(void) {
     if (portSpecialVisiting() < 0) {

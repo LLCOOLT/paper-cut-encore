@@ -1,0 +1,19 @@
+# restart-why: see tools/port/gen_lang.py (port/settings/features/restart.cpp's portRestartWhy)
+
+Some of it is asked of the graphics card only as the game opens it.
+其中一部分只在遊戲開啟顯示卡時才會向顯示卡請求。
+
+The graphics API is chosen as the game opens the graphics card.
+圖形 API 在遊戲開啟顯示卡時選定。
+
+This is read from your discs as the game opens its disc.
+這會在遊戲開啟光碟時從你的光碟讀取。
+
+The game reads its text in one language as it starts.
+遊戲在啟動時以一種語言讀取文字。
+
+The game sets its TV mode (50 or 60 Hz) as it starts.
+遊戲在啟動時設定電視模式（50 或 60 Hz）。
+
+The seed's items are placed into the game as it starts.
+種子的物品在遊戲啟動時放入遊戲。

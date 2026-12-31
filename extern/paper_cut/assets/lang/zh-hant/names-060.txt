@@ -1,0 +1,49 @@
+# Plan 1: settings' one name each and the pages' new groups (port/settings/settings_layout.cpp), in zh-hant: an English line, then its translation, then a blank line.
+
+Setup codes
+設定代碼
+
+Rule sets
+規則組
+
+Use a character pack
+使用角色包
+
+Daily shop specials: today's
+每日商店特價：今天
+
+Paper Mario 64 bosses: in the story
+Paper Mario64頭目：故事中
+
+Paper Mario 64 bosses: in their chapters
+Paper Mario64頭目：各自章節
+
+Paper Mario 64 bosses: in Star Haven
+Paper Mario64頭目：星之港
+
+Paper Mario 64 bosses: list
+Paper Mario64頭目：列表
+
+Paper Mario 64 bosses: level
+Paper Mario64頭目：等級
+
+Paper Mario 64 bosses: music
+Paper Mario64頭目：音樂
+
+Your Paper Mario 64
+你的Paper Mario 64
+
+Bosses
+頭目
+
+In the field
+野外
+
+Badges and recipes
+徽章與食譜
+
+Remake look (your remake files)
+重製版外觀（你的重製版檔案）
+
+Loading and text
+載入與文字

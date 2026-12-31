@@ -1,0 +1,164 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Race rooms (port/settings/features/race_room.cpp, port/src/common/race_room_pc.c)
+
+Race room
+競速房間
+
+Finished
+已完成
+
+Not in a file
+未讀取存檔
+
+Epilogue
+尾聲
+
+No split yet
+還沒有分段
+
+%s at %s
+%s 於 %s
+
+Race friends with each of you in your own game: the room only shows everyone's chapter and last split, nothing else of anyone's game. The host starts the race; a split is each new chapter, the end, or your practice timer's splits.
+和朋友各自在自己的遊戲中比賽：房間只顯示每個人的章節和最後一次分段，不顯示對方遊戲的其他任何內容。由房主開始比賽；分段為每個新章節、通關，或你的練習計時器的分段。
+
+Host a race room
+建立競速房間
+
+Join a race room
+加入競速房間
+
+Not during online play: leave its room first.
+連線遊玩中不可用：請先離開其房間。
+
+Your name in the room: %s (Online, Your name).
+你在房間中的名字：%s（連線，你的名字）。
+
+Race room %s
+競速房間 %s
+
+Copy code
+複製代碼
+
+Start the race again
+重新開始比賽
+
+Start the race
+開始比賽
+
+Leave the race room
+離開競速房間
+
+Start the race starts every runner's clock at once; again, every clock goes back to 0.
+「開始比賽」會同時啟動所有參賽者的計時；再按一次，所有計時歸零。
+
+Your race clock: %s
+你的比賽計時：%s
+
+Waiting for the host to start the race.
+等待房主開始比賽。
+
+%s (you)
+%s（你）
+
+%s (left)
+%s（已離開）
+
+Race %s
+比賽 %s
+
+Race room: waiting for the start
+競速房間：等待開始
+
+Race room: connecting...
+競速房間：正在連線……
+
+A room of your own on the relay, its code to share. Each runner plays their own game; the room shows everyone's chapter and last split.
+在中繼伺服器上建立你自己的房間，並分享其代碼。每位參賽者玩自己的遊戲；房間顯示每個人的章節和最後一次分段。
+
+Type the room's code (K7P2-QX9M).
+輸入房間代碼（K7P2-QX9M）。
+
+{A} copies it, to share.
+{A} 複製代碼以分享。
+
+Every runner's race clock starts at once; again, every clock goes back to 0.
+所有參賽者的比賽計時同時開始；再按一次，所有計時歸零。
+
+See the race board
+檢視比賽榜
+
+Each runner's chapter and last split.
+每位參賽者的章節和最後一次分段。
+
+You go on playing alone.
+你繼續獨自遊玩。
+
+Race room made: share its code.
+競速房間已建立：分享其代碼。
+
+Race room code
+競速房間代碼
+
+The room's code is copied.
+房間代碼已複製。
+
+The race starts!
+比賽開始！
+
+You left the race room.
+你已離開競速房間。
+
+In the race room.
+已在競速房間中。
+
+The room's host turned this game away: check the code (and that both have this Paper Cut).
+房主拒絕了此遊戲：請檢查代碼（以及雙方是否為同一版本的 Paper Cut）。
+
+There's no relay in this build.
+此版本沒有中繼伺服器。
+
+Connecting to the relay...
+正在連線中繼伺服器……
+
+The race room is full (four runners).
+競速房間已滿（四名參賽者）。
+
+That room already has a host.
+該房間已有房主。
+
+No one is hosting that room yet: waiting for its host...
+該房間還沒有人建立：等待房主……
+
+The connection to the relay was lost: trying again...
+與中繼伺服器的連線中斷：正在重試……
+
+The room's host left: waiting for them to come back...
+房主已離開：等待其返回……
+
+In the race room: share its code.
+已在競速房間中：分享其代碼。
+
+In the room: waiting for its host...
+已在房間中：等待房主……
+
+No answer from the room's host yet: check the code, or wait for them.
+房主尚未回應：請檢查代碼，或等待對方。
+
+Left the race room: online play started.
+已離開競速房間：連線遊玩已開始。
+
+Race rooms need the online relay, which this build has none of.
+競速房間需要連線中繼伺服器，而此版本沒有。
+
+A race room's code is 8 letters and digits (K7P2-QX9M).
+競速房間代碼為8位字母和數字（K7P2-QX9M）。
+
+Only the room's host starts the race.
+只有房主能開始比賽。
+
+This device's randomness couldn't be read for the room's code: try again.
+無法讀取本裝置的隨機數來生成房間代碼：請重試。
+
+Leave the race room first: you can't be in a race room and a hub at once.
+請先離開競速房間：不能同時在競速房間和聚集地裡。

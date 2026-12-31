@@ -147,7 +147,7 @@ bool Zip::readDirectory(std::string& error) {
     }
     const uint8_t* h = &cd[at];
     const uint16_t flags = le16(h + 8);
-    Entry entry{le16(h + 10), le32(h + 20), le32(h + 24), le32(h + 42)};
+    Entry entry{le16(h + 10), le32(h + 20), le32(h + 24), le32(h + 42), le32(h + 16)};
     const uint16_t nameLen = le16(h + 28);
     const size_t next = at + 46 + nameLen + le16(h + 30) + le16(h + 32);
     if (next > cd.size()) {
@@ -218,9 +218,14 @@ bool Zip::readEntry(const Entry& entry, std::vector<uint8_t>& out) const {
   if (!ok) {
     return false;
   }
+  // (a file with flipped bytes is no file: a stored one had nothing else to tell by. A list that says 0 has no
+  // checksum to go by)
+  const auto whole = [&entry](const std::vector<uint8_t>& bytes) {
+    return entry.crc == 0 || uint32_t(crc32(0, bytes.data(), uInt(bytes.size()))) == entry.crc;
+  };
   if (entry.method == 0) {
     out = std::move(data);
-    return true;
+    return whole(out);
   }
   out.resize(entry.size);
   z_stream z{};
@@ -233,7 +238,7 @@ bool Zip::readEntry(const Entry& entry, std::vector<uint8_t>& out) const {
   z.avail_out = uInt(out.size());
   const int result = inflate(&z, Z_FINISH);
   inflateEnd(&z);
-  return result == Z_STREAM_END && z.total_out == entry.size;
+  return result == Z_STREAM_END && z.total_out == entry.size && whole(out);
 }
 
 } // namespace portzip

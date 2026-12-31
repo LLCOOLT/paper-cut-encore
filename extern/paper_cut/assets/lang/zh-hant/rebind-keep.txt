@@ -1,0 +1,17 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Bindings: Escape leaves a key's question (held: Escape the key); the Start menu's Bindings page's menu buttons and Back (Deutsch)
+
+Press the new key. Escape, {BACK} or {MENU} held: leave it as it is. Escape held for a second: Escape is the new key.
+按下新按鍵。按住 Escape、{BACK}或{MENU}：保持不變。按住 Escape 一秒：將 Escape 設為新按鍵。
+
+Press a key. Esc or {B}: leave it as it is. Esc held for a second: Esc is the new key.
+按下一個按鍵。Esc 或{B}：保持不變。按住 Esc 一秒：將 Esc 設為新按鍵。
+
+Left, right: the button that confirms in Paper Cut's menus.
+左、右：Paper Cut 選單中用於確認的按鈕。
+
+Left, right: the button that goes back in Paper Cut's menus.
+左、右：Paper Cut 選單中用於返回的按鈕。
+
+{A}: back to the settings list.
+{A}：返回設定列表。

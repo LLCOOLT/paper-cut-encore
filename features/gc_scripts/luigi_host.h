@@ -93,6 +93,16 @@ USER_FUNC(evt_msg_print);
 
 extern EvtWord portSlFriendAudienceAttack[], portSlFriendFaceTo[], portSlFriendGoHome[];
 
+/* The timed press of a move that lands on a foe (command 1), as the game's own are judged: from half the window before the hit to half after
+ * it, the A shown pressed meanwhile. Judged at the hit itself, who pressed on seeing it was always too late. Uses LW(0). */
+#define LUIGI_AC_TIMED_WINDOW                                \
+    CALL(btlevtcmd_ac_timing_flag_onoff, 1, 1)               \
+    CALL(btlevtcmd_ac_timing_get_success_frame, LW(0))       \
+    DIVIDE(LW(0), 2)                                         \
+    WAIT_FRAMES(LW(0))                                       \
+    CALL(btlevtcmd_ac_timing_flag_onoff, 0, 1)               \
+    CALL(btlevtcmd_ResultAC)
+
 /* A partner's moves in the menu's order. */
 typedef struct LuigiMoves {
     BattleWeapon* const* weapons;

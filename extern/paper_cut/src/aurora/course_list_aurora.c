@@ -98,14 +98,15 @@ void portCourseGhostPath(int c, int last, char* out, size_t size) {
     snprintf(out, size, "%s/course_%s_%s.ghost", portSettingsUserPath(), gPortCourses[c].key, last ? "last" : "best");
 }
 
+/* (again: it couldn't be read before, and what was run meanwhile stands beside it: the better time of each course) */
 static void readRecords(void) {
     char p[1024], line[512];
     FILE* f;
+    int again;
     sRead = 1;
-    memset(gPortCourseBests, 0, sizeof(gPortCourseBests));
-    memset(gPortCourseLasts, 0, sizeof(gPortCourseLasts));
     filePath(p, sizeof(p));
-    f = portFopen(p, "r");
+    again = portKeptHeld(p);
+    f = portKeptOpen(p, "r", &sRead);
     if (f == NULL) {
         return;
     }
@@ -117,11 +118,12 @@ static void readRecords(void) {
             continue;
         }
         if (strcmp(key, "_beaten") == 0) {
-            gPortCourseBeaten = atoi(line + used);
+            gPortCourseBeaten += atoi(line + used);
             continue;
         }
         for (c = 0; c < COURSES; c++) {
             const size_t n = strlen(gPortCourses[c].key);
+            PortCourseRecord got;
             PortCourseRecord* rec = NULL;
             if (strcmp(key, gPortCourses[c].key) == 0) {
                 rec = &gPortCourseBests[c];
@@ -132,19 +134,25 @@ static void readRecords(void) {
                 unsigned v;
                 int more = 0;
                 at = line + used;
-                memset(rec, 0, sizeof(*rec));
-                if (sscanf(at, "%u%n", &rec->best, &more) == 1) {
+                memset(&got, 0, sizeof(got));
+                if (sscanf(at, "%u%n", &got.best, &more) == 1) {
                     at += more;
-                    while (rec->count < PORT_COURSE_ROOMS && sscanf(at, "%u%n", &v, &more) == 1) {
-                        rec->at[rec->count++] = v;
+                    while (got.count < PORT_COURSE_ROOMS && sscanf(at, "%u%n", &v, &more) == 1) {
+                        got.at[got.count++] = v;
                         at += more;
                     }
+                }
+                if (rec->best == 0 || (rec == &gPortCourseBests[c] && got.best != 0 && got.best < rec->best)) {
+                    *rec = got;
                 }
                 break;
             }
         }
     }
     fclose(f);
+    if (again) {
+        portCourseWriteRecords();
+    }
 }
 
 void portCourseWriteRecords(void) {

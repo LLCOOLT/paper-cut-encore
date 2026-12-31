@@ -1,0 +1,34 @@
+# The battle entry's fail-safe and the partner relay (port/src/common/statesync_battle_pc.c), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Partner relay: the partner's turns go round the players, one turn each.
+夥伴接力：夥伴的回合在玩家之間輪流，每人一回合。
+
+Partner relay: the partner's turns go round the players, one turn each. Between yours, cheer and throw from the crowd.
+夥伴接力：夥伴的回合在玩家之間輪流，每人一回合。輪不到你時，在觀眾席歡呼和投擲吧。
+
+Your turn with the partner.
+輪到你操作夥伴了。
+
+%s has the partner this turn. Yours is next.
+本回合由 %s 操作夥伴。下一回合輪到你。
+
+You watch this battle from the field: this game can't build the same enemies.
+你在場景中觀看這場戰鬥：本遊戲無法生成相同的敵人。
+
+You watch this battle from the field: the follower here isn't the same as player 1's.
+你在場景中觀看這場戰鬥：這裡的隨從與玩家 1 的不同。
+
+You watch this battle from the field: Paper Mario 64 isn't linked on this device.
+你在場景中觀看這場戰鬥：此裝置未關聯 Paper Mario 64。
+
+You watch this battle from the field: Super Paper Mario isn't linked on this device.
+你在場景中觀看這場戰鬥：此裝置未關聯 Super Paper Mario。
+
+You watch this battle from the field: this device is low on memory.
+你在場景中觀看這場戰鬥：此裝置記憶體不足。
+
+You watch this battle from the field: this game took too long to load it.
+你在場景中觀看這場戰鬥：本遊戲載入它的時間太長。
+
+%s watches this battle from the field.
+%s 在場景中觀看這場戰鬥。

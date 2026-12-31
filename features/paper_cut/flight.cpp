@@ -120,6 +120,9 @@ public:
     /** The launcher is over the game, which stands still then. */
     void ShowLauncher(bool isUp) { m_IsLauncherUp = isUp; }
 
+    /** The game stands still on purpose and is well: said again and again, so that a freeze in the middle of it is still seen. */
+    void NoteWait() { m_Waits++; }
+
     static Recorder& Get() {
         static Recorder* const s_Recorder = new Recorder;  // (lives until the very end)
         return *s_Recorder;
@@ -149,16 +152,19 @@ private:
 
     /** Of a thread of its own, so that it goes on when the game doesn't. */
     void Watch() {
-        unsigned seen = 0;
+        unsigned seen = 0;  // the frames and the waits together
         int still = 0;
+        bool isFrozen = false;
         for (int second = 1;; second++) {
             std::this_thread::sleep_for(std::chrono::seconds(1));
-            const unsigned frames = m_Frames;
+            const unsigned frames = m_Frames + m_Waits;
             still = frames != seen || m_IsAway || m_IsLauncherUp ? 0 : still + 1;
-            if (still == 0 && !m_Freeze.empty()) {
+            if (still == 0 && isFrozen) {
                 AddEvent("the pictures go on");
+                isFrozen = false;
             }
             if (still == SECONDS_FROZEN) {
+                isFrozen = true;
                 const std::string threads = pce_TellThreads();
                 std::lock_guard<std::mutex> lock(m_Mutex);
                 m_Freeze = GetTime() + " no picture for " + std::to_string(SECONDS_FROZEN) + " seconds. Where each part stands:\n" + threads;
@@ -196,7 +202,7 @@ private:
     std::mutex m_Mutex;
     std::deque<std::string> m_Events, m_Seconds;
     std::string m_State = "on screen", m_Freeze;
-    std::atomic<unsigned> m_Frames{0};
+    std::atomic<unsigned> m_Frames{0}, m_Waits{0};
     std::atomic<bool> m_IsAway{false}, m_IsLauncherUp{false};
     bool m_IsStarted = false, m_IsEnded = false;
     Clock::time_point m_Before, m_Second;
@@ -217,6 +223,7 @@ pce::features::EachFrame s_Frame([] {
 }  // namespace
 
 void pce_NoteLauncher(bool isUp) { Recorder::Get().ShowLauncher(isUp); }
+void pce_NoteWait() { Recorder::Get().NoteWait(); }
 
 extern "C" {
 

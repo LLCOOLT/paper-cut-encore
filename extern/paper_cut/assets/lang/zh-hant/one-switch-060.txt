@@ -1,0 +1,17 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0: One-switch play and its scan speed (port/settings/features/one_switch.cpp, port/src/common/one_switch_pc.c) (Deutsch)
+
+One-switch play
+單鍵操作
+
+Play menus and battle commands with one button: the highlight moves by itself, a press picks and a hold goes back. The button: any face button, Space, Enter, a click or a tap. Action commands are done for you; walking around still uses A.
+用一個按鍵操作選單和戰鬥指令：高亮會自動移動，按下選擇，按住返回。按鍵：任意正面按鍵、空格、Enter、點擊或輕觸。動作指令自動完成；四處走動仍使用 A。
+
+Scan speed
+掃描速度
+
+How long the focus stays on each choice in One-switch play before moving on.
+單鍵操作中，焦點在每個選項上停留多久後移動。
+
+%d ms
+%d ms

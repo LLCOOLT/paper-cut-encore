@@ -361,8 +361,10 @@ static USER_FUNC(fleepTurnabout) {
 /* the rating, when the command went well (LW(6) the prize level) */
 #define FLEEP_RATING                                                                                        \
     CALL(btlevtcmd_GetResultPrizeLv, LW(3), 0, LW(6))                                                       \
-    CALL(btlevtcmd_GetHitPos, LW(3), LW(4), LW(0), LW(1), LW(2))                                            \
-    CALL(btlevtcmd_ACSuccessEffect, LW(6), LW(0), LW(1), LW(2))                                             \
+    IF_INT_NOT_EQUAL(LW(3), -1) /* (no foe left to show it at) */                                           \
+        CALL(btlevtcmd_GetHitPos, LW(3), LW(4), LW(0), LW(1), LW(2))                                        \
+        CALL(btlevtcmd_ACSuccessEffect, LW(6), LW(0), LW(1), LW(2))                                         \
+    END_IF                                                                                                  \
     CALL(btlevtcmd_AudienceDeclareACResult, LW(12), LW(6))
 
 /* the hit with weapon LW(12) on LW(3)/LW(4); a dodge plays the foe's avoid (LW(5) the pre-check, 1 a hit) */

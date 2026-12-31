@@ -1,0 +1,220 @@
+# Settings audit, 2026-12: new and moved rows
+
+Story extras
+劇情額外內容
+
+Debug
+除錯
+
+Picture
+畫面
+
+Battle info
+戰鬥資訊
+
+Field trials coach
+野外試煉教練
+
+Versus sets
+對戰局數
+
+Second window
+第二視窗
+
+Variable refresh rate
+可變更新率
+
+Anti-aliasing
+抗鋸齒
+
+Timing notes in every battle
+每場戰鬥的時機提示
+
+Save folder
+存檔資料夾
+
+Battle badges
+戰鬥徽章
+
+Mario and Luigi
+瑪利歐和路易吉
+
+Goombella and Koops
+Goombella和Koops
+
+Flurrie and Bobbery
+Flurrie和Bobbery
+
+Mowz and Vivian
+Ms. Mowz和Vivian
+
+Tactics gets Battle log, and {BATTLELOG} opens it too: the battle's turns as a list, who did what, the damage, guards and statuses. Read text aloud reads it.
+戰術中多出「戰鬥記錄」，按{BATTLELOG}也能開啟：以列表顯示戰鬥的每個回合，誰做了什麼、傷害、防禦和狀態。朗讀文字會讀出來。
+
+Keeps the last 30 seconds of play: {CLIP} or the Start menu's Clip that key saves them as a video in the Videos folder.
+保留最近 30 秒的遊戲過程：按 {CLIP} 或開始選單的「即時剪輯」鍵，即可將其儲存為影片到影片資料夾。
+
+Every change the remake made that Paper Cut has, on or off together: the remake's field moves, battle rules, maps, items and comforts. Custom on Remake rules picks them by category.
+Paper Cut具備的所有重製版改動，一起開或關：重製版的場上動作、戰鬥規則、地圖、道具和便利功能。在重製版規則中選自訂可按類別挑選。
+
+A Toad coach in the first room under Rogueport times each partner's field skill in the game's own rooms. Medals pay coins and badges. The trials themselves: Modes > Runs > Field trials.
+惡棍鎮地下第一個房間裡的奇諾比奧教練，會在遊戲自己的房間裡為每位同伴的野外技能計時。獎牌可換金幣和徽章。試煉本身：模式 > 挑戰次數 > 野外試煉。
+
+How high level-ups can raise Mario's HP, FP and BP; with Enemies match your level on, enemies grow to match. Changes saves; a copy for Dolphin or a GameCube keeps the original caps.
+升級能把瑪利歐的HP、FP和BP提升到多高；開啟敵人等級匹配時，敵人會隨之成長。會改變存檔；給Dolphin或GameCube用的副本保持原版上限。
+
+Long repeated scenes go fast or straight to their end: Crystal Star fanfares, cooking, Glitz Pit matches, tickets, inn rests, upgrades, ship and train trips and more. Seen only: once you've seen them on this file. Always: the first time too. You still get everything they give.
+冗長的重複場景會加速或直接跳到結尾：Crystal Star 的慶祝、料理、鬥技場比賽、車票、旅館休息、升級、乘船和乘車等。僅看過的：在本存檔看過之後。總是：第一次也跳過。你仍會得到它們給的一切。
+
+Place pipes, blocks, switches, signs, items, NPCs and loading zones in the room Mario is in, from the game's own models; move them, test them, and save them as a mod in your mods folder (maps/<room>.json), which the mod manager then lists. Mouse: click to place or pick, drag to move, right-drag to look; WASD and Q / E fly; Tab test play; Esc closes and saves. Controller: the sticks fly and look, {PADA} places, {VIEW} tests, {PADB} closes. Touch: tap to place or pick, drag to move.
+在瑪利歐所在的房間裡放置水管、磚塊、開關、告示牌、道具、NPC 和傳送區，使用遊戲自己的模型；可以移動、測試，並作為模組儲存到你的模組資料夾（maps/<room>.json），模組管理器會列出它。滑鼠：點擊放置或選取，拖動移動，右鍵拖動環視；WASD 和 Q / E 飛行；Tab 試玩；Esc 關閉並儲存。控制器：搖桿飛行和環視，{PADA}放置，{VIEW}試玩，{PADB}關閉。觸控螢幕：輕點放置或選取，拖動移動。
+
+The last 200 pages of the message windows, to read again at your own pace: newest at the bottom. {LOG} opens it too. The game waits while it is open (online it goes on).
+訊息視窗的最近 200 頁，可按自己的節奏重讀：最新的在底部。{LOG} 也可開啟。開啟時遊戲暫停（連線時繼續）。
+
+Turned off, the menus leave its language; General > Language > Menu language chooses it.
+關閉後，選單不再使用其語言；在「常規 > 語言 > 選單語言」中選擇。
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. The remake's: the music you extracted from your own copy of the remake, from the folder you pick (Link the remake), everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it. Color Splash's, The Origami King's or Sticker Star's: Other soundtracks, below.
+你的音樂：音樂資料夾中的檔案會替換同名的曲目。打亂：每個房間的音樂換成遊戲中的另一首，場景音樂換場景音樂，戰鬥音樂換戰鬥音樂；過場、短曲和號角保持不變。選你的音樂時，資料夾中的檔案也會加入。Paper Mario64的：關聯 Paper Mario ROM 後（遊戲與模組），每個地點和戰鬥都會播放一首合適的 Paper Mario 曲目，可以是所有區域，也可以是約一半區域。重製版的：你從自己的重製版中提取的音樂，來自你選擇的資料夾（關聯 重製版），可以是所有區域，也可以是約一半區域。Super Paper Mario的：關聯你自己的光碟後（遊戲與模組 > Super Paper Mario）。只有你能聽到。Color Splash、The Origami King 或 Sticker Star 的：下方的其他原聲。
+
+Notes other players left on the ground, from set phrases, and yours for them: stand by one and press {NOTE} to read and rate it, hold {NOTE} elsewhere for a quick wheel of notes to leave, or use the Start menu's Multiplayer tab. Off, none are fetched or shown.
+其他玩家用固定短語留在地上的留言，以及你留給他們的：站在一條留言旁按 {NOTE} 閱讀並評價，在別處按住 {NOTE} 開啟快速留言輪盤，或使用 Start 選單的「多人遊戲」頁。關閉時不獲取也不顯示。
+
+Mark a spot or an enemy with a paper arrow every player sees (online too): hold {PING} and aim with the {CSTICK}, click the picture, or tap it.
+用所有玩家都能看到的紙箭頭標記一個地點或敵人（連線也可以）：按住 {PING} 並用 {CSTICK} 瞄準，或點擊畫面，或輕觸畫面。
+
+Friends play one save a chapter each, handing it on with Saves > Move to another device > Send saves to another device. The save keeps who played which chapter, their time and best fight: the Journal's Notes, Relay record. Your name is your online name.
+朋友們輪流玩同一個存檔，每人一章，用存檔 > 轉移到其他裝置 > 將存檔傳送到其他裝置傳給下一個人。存檔記錄誰玩了哪一章、用時和最佳戰鬥：旅行記錄，筆記，接力記錄。你的名字就是連線名字。
+
+{FRAMEHOLD} holds the game (and lets it go on), {FRAMESTEP} moves one frame.
+{FRAMEHOLD} 暫停遊戲（再按繼續），{FRAMESTEP} 前進一幀。
+
+The Partner hint key or button ({HINT}; Controls > Controllers > Bindings) has the partner say where the story goes next.
+按同伴提示鍵（{HINT}；操作 > 控制器 > 按鍵綁定），同伴會告訴你接下來劇情去哪裡。
+
+The remake's characters and enemies, from your own linked remake; items and effects stay the GameCube's unless Custom picks them. Auto picks On or On, lighter for this device; Custom picks them one by one.
+重製版的角色和敵人，來自你關聯的重製版；道具和特效保持 GameCube 原樣，除非用自訂選擇。自動會按本裝置選開或開，較輕；自訂逐項挑選。
+
+The remake's gameplay changes: On plays it as the remake does, Custom picks them by category. How it looks: Graphics > Remake look and HD.
+重製版的玩法改動：開啟即按重製版來玩，自訂則按類別挑選。外觀：圖形 > 重製版外觀與高畫質。
+
+For every scene; Skip scenes below does the long repeated ones (fanfares, cooking, trips). Hold Start: during a scene, hold {START} until the ring fills to jump to its end. Automatic: skips every scene that can be skipped, as soon as it starts. Whatever a scene gives or changes still happens; it stops at choices and battles, and {B} stops it. Not online.
+適用於所有劇情；下方的跳過劇情處理冗長的重複場景（慶祝、料理、旅程）。按住 Start：劇情中按住{START}直到圓環填滿，即可跳到結尾。自動：每段可跳過的劇情一開始就自動跳過。劇情給予或改變的內容照常發生；遇到選項和戰鬥會停下，按{B}可停止。不可線上使用。
+
+Doors, pipes and room changes turn the old room away like a page, with the game's own page animations, instead of fading to black. Accessibility > Calmer camera makes them fades.
+門、水管和房間切換時，舊房間像書頁一樣翻走，使用遊戲自己的翻頁動畫，而不是淡出到黑畫面。輔助功能 > 平穩鏡頭會改為淡入淡出。
+
+Action command cue
+動作指令提示
+
+Versus as best-of sets or a night of bouts for 2 to 4 players, with Grubba's cards, the crowd meter and a record; once on: Glitz Pit Showdown, in Versus battle.
+以多局制系列賽或 2 到 4 名玩家連夜比賽進行的對戰，附帶 Grubba 的卡牌、觀眾計量表和戰績；開啟後：對戰 > 鬥技場決戰。
+
+Saved to Pictures/Paper Cut (a portable copy: Photos beside the saves). {SCREENSHOT} takes one from anywhere.
+已儲存到 Pictures/Paper Cut（便攜版：存檔旁邊的 Photos）。隨時按{SCREENSHOT}截圖。
+
+Saved to Pictures/Paper Cut. {SCREENSHOT} takes one from anywhere.
+已儲存到 Pictures/Paper Cut。隨時按{SCREENSHOT}截圖。
+
+Smooths jagged edges (4x MSAA); costs a little graphics card time.
+平滑鋸齒邊緣 (4x MSAA)；稍微佔用顯示卡時間。
+
+Paper Cut's menus and settings. The game's own story and dialogue stay in your disc's language; a fan translation patch can be added on the launcher's Play page or below (Translation).
+Paper Cut 的選單和設定。遊戲本身的劇情和對話仍為你的光碟的語言；可以在啟動器的「開始遊戲」頁面或下方的翻譯中新增粉絲漢化補丁。
+
+Before a boss or in the Pianta Parlor, the Start menu's Settings starts with the few settings that fit: Settings, General, Tips.
+在 Boss 之前或在 Pianta Parlor，開始選單的設定會從幾項合適的設定開始：設定、常規、提示。
+
+Change how the game looks or sounds, play a few seconds, then Keep or Undo: Settings, General, Try changes.
+更改畫面或聲音，玩幾秒，再選保留或撤銷：設定 > 常規 > 試用更改。
+
+Enemies can choose better: the weaker of you two first, a heal when low. Settings, Adventure, Difficulty and battle rules.
+敵人可以更聰明地選擇：先攻擊你們中較弱的一方，HP低時回復。設定、冒險、難度與戰鬥規則。
+
+Find a clean loop point for your own music files: Settings, Audio, Soundtrack, Music folder.
+為你自己的音樂檔案找到乾淨的循環點：設定，聲音，配樂，音樂資料夾。
+
+Foes you beat stay away for your next three visits to their room: Settings, Helpers, Travel and maps.
+被打敗的敵人在你接下來三次進入它們的房間時不會出現：設定、輔助、旅行與地圖。
+
+Hold {BOOST} to sprint: Mario runs faster. Settings, Helpers, Speed.
+按住 {BOOST} 衝刺：瑪利歐跑得更快。設定，輔助，速度。
+
+In a battle, B (or a tap on Mario's HP) reads everyone's HP and status aloud: Settings, Controls, Controllers, Bindings.
+戰鬥中，B（或點按 Mario 的HP）會朗讀所有人的HP和狀態：設定、操作、控制器、按鍵綁定。
+
+Near a foe you've Tattled, a card shows the group its fight brings: Settings, Accessibility, Battle info.
+靠近已 Tattle 的敵人時，卡片會列出這場戰鬥的敵人：設定、輔助功能、戰鬥資訊。
+
+On a battle picture wider than 16:9, the audience goes on beside the theatre: Settings, Display, Picture.
+戰鬥畫面比 16:9 更寬時，觀眾會延伸到劇場兩旁：設定、畫面、畫面。
+
+On the partner wheel, point at a partner and press {X}: out they come, using their ability. Settings, Controls, Mouse and more.
+在同伴輪盤上指向一位同伴並按{X}：他會出場並使用能力。設定、操作、滑鼠及其他。
+
+People watching your online battles cheer from the crowd and toss a Mushroom now and then: Settings, Multiplayer, Brothers and teams.
+觀看你連線戰鬥的人在觀眾席歡呼，偶爾扔蘑菇：設定，多人遊戲，兄弟與隊伍。
+
+Picking a target, see a move's chance to make it sleep, dizzy and the like: Settings, Accessibility, Battle info.
+選擇目標時可看到招式造成睡眠、暈眩等的機率：設定，輔助功能，戰鬥資訊。
+
+Read what happened in a battle, turn by turn: Tactics, Battle log (or {BATTLELOG}).
+逐回合檢視戰鬥中發生了什麼：戰術、戰鬥記錄（或{BATTLELOG}）。
+
+Relay playthrough: friends play one save a chapter each, and the Journal keeps who played which. Settings, Multiplayer, Notes and echoes.
+接力通關：朋友們輪流玩同一個存檔，每人一章，旅行記錄會記下誰玩了哪章。設定，多人遊戲，留言與迴響。
+
+Rowf can give you the badges your own Paper Mario 64 save owned: Settings, Games and mods, Paper Mario 64.
+Rowf可以把你的紙片瑪利歐64存檔擁有過的徽章送給你：設定、遊戲與模組、Paper Mario 64。
+
+See every enemy's HP before it's Tattled: Settings, Accessibility, Battle info.
+調查之前就能看到每個敵人的 HP：設定，輔助功能，戰鬥資訊。
+
+See the damage a move would do as you pick its target: Settings, Accessibility, Battle info.
+選擇目標時檢視招式傷害：設定、輔助功能、戰鬥資訊。
+
+Some rooms hide things only Flip to 3D shows: flip with Tippi and look down the room. Settings, Games and mods, Super Paper Mario.
+有些房間藏著只有翻轉到 3D 才看得見的東西：用Tippi翻轉，看看房間深處。設定，遊戲與模組，Super Paper Mario。
+
+Spikes, water that hurts, fire bars and Bullet Bills can be marked in a bright colour: Settings, Accessibility, Seeing.
+尖刺、會傷人的水、火焰棒和 Bullet Bill 可以用亮色標出：設定、輔助功能、視覺。
+
+Start a battle over from its first turn, from Tactics: Settings, Helpers, Battle.
+在戰術中讓戰鬥從第一回合重來：設定、輔助、戰鬥。
+
+Super Paper Mario's bosses wait in Star Haven, reached from Rogueport's plaza, and free its Pixls: Settings, Games and mods, Super Paper Mario.
+Super Paper Mario 的頭目們在從惡棍鎮廣場可達的星之港灣等你，打敗它們即可解放 Pixl：設定，遊戲與模組，Super Paper Mario。
+
+Super Paper Mario's enemies join the modes' fights, Tippi's Tattles with them: Settings, Games and mods, Super Paper Mario.
+Super Paper Mario 的敵人帶著 Tippi 的解說加入各模式的戰鬥：設定，遊戲與模組，Super Paper Mario。
+
+Tactics has Badges: see what you're wearing, or change badges for a turn. Settings, Accessibility, Battle info.
+戰術中有「徽章」：檢視裝備的徽章，或用掉一回合更換。設定，輔助功能，戰鬥資訊。
+
+The Master's dojo from Paper Mario 64 is open in Star Haven, reached from Rogueport's plaza: Settings, Games and mods, PM64: foes and more.
+Paper Mario 64 的師父道場已在星之港灣開張，從惡棍鎮廣場可達：設定，遊戲與模組，PM64：敵人及更多。
+
+The Pianta Parlor's games, Peach's dance and Bowser's stages can play slower: Settings, Accessibility, Ways to play.
+Pianta Parlor 的遊戲、碧姬的舞蹈和庫巴的關卡可以變慢：設定，輔助功能，遊玩方式。
+
+The bars beside the picture can show the party's HP, the map and the Trouble taken: Settings, Display, Picture.
+畫面兩側的黑邊可以顯示隊伍 HP、地圖和已接的委託：設定、畫面、畫面。
+
+The trophy room's wall has a page of the remake's art, opened by the Star Pieces you find: Settings, Games and mods, Remake.
+獎盃室的牆上有一頁重製版美術，隨找到的 Star Pieces 開放：設定、遊戲與模組、重製版。
+
+Twice the time on the story's countdowns: Settings, Accessibility, Ways to play.
+劇情倒計時的時間加倍：設定，輔助功能，遊玩方式。
+
+With Power Rush, Last Stand or the like on, a bar under the HP marks Danger and Peril: Settings, Accessibility, Battle info.
+裝備危險徽章時，HP下方的條會標出危險和大危險：設定，輔助功能，戰鬥資訊。
+
+Your Super Paper Mario is linked: its music and Pixls are in Settings, Games and mods, Super Paper Mario.
+你的 Super Paper Mario 已連接：其音樂和 Pixl 位於設定，遊戲與模組，Super Paper Mario。
+
+{PHOTO}: Photo mode, the game held still, the camera all the way round, a picture taken. Settings, Tools, Streaming.
+{PHOTO}：拍照模式，遊戲靜止，鏡頭可環繞一週，拍下一張照片。設定，工具，直播。
+
+How high level-ups can raise Mario's HP, FP and BP; with Enemies match your level on, enemies grow to match.
+升級能把瑪利歐的HP、FP和BP提升到多高；開啟敵人等級匹配時，敵人會隨之成長。

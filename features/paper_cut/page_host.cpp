@@ -399,6 +399,8 @@ void portWarpRequestContinue(const char*, int) {}
 int portWarpAsking(int*) { return 0; }
 void portWarpAnswer(int) {}
 void portResumeFlush(void) { pce::quick_resume::KeepNow(); }
+// Missing: from any thread, with no memory left, this game's save can't be made. The last kept place stays.
+void portResumeLastWords(void) {}
 
 // The remake is always wide.
 int portWidescreenWide(void) { return 1; }

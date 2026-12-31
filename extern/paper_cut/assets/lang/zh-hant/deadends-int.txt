@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# deadends-int: see tools/port/gen_lang.py
+
+It can't start now.
+現在無法開始。
+
+The fight couldn't be set up here: the dojo ended.
+無法在此設定戰鬥：道場已結束。
+
+The fight couldn't be set up here: versus ended.
+無法在此設定戰鬥：對戰已結束。
+
+The fight couldn't be set up here: the mode stopped.
+無法在此設定戰鬥：模式已停止。
+
+Worn once the menu is closed.
+關閉選單後裝備。
+
+Text language: no European disc in the launcher's library, so the text is English.
+文字語言：啟動器的遊戲庫中沒有歐版光碟，因此文字為英語。
+
+Text language: the European disc's text couldn't be read, so the text is English.
+文字語言：無法讀取歐版光碟的文字，因此文字為英語。
+
+Not during a replay: what changes play stays as the run began.
+重播中不可用：改變玩法的設定保持開始時的狀態。
+
+Not in a room.
+不在房間中。
+
+Online room
+連線房間
+
+Leave the room you play in online, from anywhere (the Start menu's Multiplayer page has it too).
+隨時離開你正在連線遊玩的房間（開始選單的「多人遊戲」頁面也有）。

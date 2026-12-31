@@ -1,0 +1,14 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Brothers mode (port/settings/features/brothers.cpp, port/src/common/brothers_pc.c, docs/BROTHERS.md)
+
+Brothers mode
+兄弟模式
+
+Luigi joins Mario as a second hero with his own turn, HP and FP in battle, played by player 2 ({START} on another controller) or following Mario when alone. Turns Play as off. Saves are not changed.
+路易吉作為第二位主角加入瑪利歐，在戰鬥中有自己的回合、HP和FP，由玩家2操作（在另一個控制器上按{START}），獨自遊玩時跟隨瑪利歐。會關閉「扮演」。不會改動存檔。
+
+Player 2 joined: their stick walks Luigi.
+玩家2已加入：用搖桿操作路易吉行走。
+
+Player 2 left: Luigi follows Mario.
+玩家2已離開：路易吉跟隨瑪利歐。

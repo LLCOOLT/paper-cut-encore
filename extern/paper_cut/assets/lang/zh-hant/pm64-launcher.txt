@@ -1,0 +1,32 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The launcher's Paper Mario 64 entry (port/settings/launcher_ui.cpp, port/settings/features/pm64_link.cpp) (Deutsch)
+
+Linked (%s)
+已關聯（%s）
+
+Link %s
+關聯 %s
+
+Link Paper Mario 64...
+關聯 Paper Mario64……
+
+Paper Mario linked: its partners can join you.
+已關聯 Paper Mario：它的同伴可以加入你。
+
+Turn on Paper Mario 64 partners in Settings to meet them.
+請在設定中開啟 Paper Mario64同伴來與他們相遇。
+
+That ROM isn't one Paper Cut knows. Only an unmodified Paper Mario ROM links (US, Japan, Europe or iQue): not a hack, a patched or translated ROM, or another game.
+Paper Cut 不認識這個 ROM。只有未經修改的 Paper Mario ROM 才能關聯（美版、日版、歐版或 iQue 版）：不能是改版、打過補丁或漢化的 ROM，也不能是別的遊戲。
+
+Link...
+關聯……
+
+What it adds
+增加的內容
+
+Hide
+隱藏
+
+Found %s
+找到：%s

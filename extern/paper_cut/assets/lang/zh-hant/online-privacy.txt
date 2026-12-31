@@ -1,0 +1,7 @@
+# Multiplayer > About online: what the relay keeps (port/settings/features/online_privacy.cpp, docs/ONLINE_RELAY.md's Privacy), in 简体中文: an English line, then its translation, then a blank line.
+
+About online
+關於連線
+
+Online play goes through Paper Cut's relay or a faster route, both on Cloudflare. A room's play is sealed. Neither can read it, unless you list the room: then the relay knows its code. Your internet address is kept only as a salted hash, for limits. Your name shows with listed rooms, board times, bingo and hubs; board times can't be removed. Paper notes have no time limit (you can take yours back), echoes show for 14 days, and letters go once collected or after 7 days. In a room, other players see your internet address only if you both allow Direct connection. Play by address always shows it. Nothing is sold or shared.
+連線遊戲經過 Paper Cut 的中繼伺服器或更快的線路，兩者都在 Cloudflare 上。房間內的遊戲是密封的。兩者都無法讀取，除非你公開房間：那時中繼伺服器就知道房間代碼。你的網路位址只以加鹽雜湊儲存，用於次數限制。你的名字會顯示在公開的房間、排行榜成績、賓果和聚集地大廳中；排行榜成績無法刪除。紙片留言沒有時間限制（你可以收回自己的），紙片迴響顯示 14 天，信件在領取後或 7 天後刪除。在房間中，只有雙方都允許直接連線時，其他玩家才能看到你的網際網路位址。透過位址連線則始終會顯示它。不出售也不分享任何資訊。

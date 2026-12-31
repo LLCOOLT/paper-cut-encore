@@ -29,7 +29,6 @@
 #include "encore/pages.h"
 #include "encore/pilot_battle.h"
 #include "runs/runs.h"
-#include "recomp_achievements/recomp_achievements.h"
 
 
 namespace {
@@ -184,7 +183,6 @@ void pce_OnFrame() {
     Timed("pce_RunsFrame", pce_RunsFrame);
     Timed("pce_ToolsFrame", pce_ToolsFrame);
     Timed("pce_PagesFrame", pce_PagesFrame);
-    Timed("pce_RecompAchievementsFrame", pce_RecompAchievementsFrame);
     Timed("pce_ModeKitFrame", pce_ModeKitFrame);
     Timed("pce_AdventureFrame", pce_AdventureFrame);
     Timed("pce_HudFrame", pce_HudFrame);

@@ -185,6 +185,7 @@ void portRunPlace(PortRunPlace* out) {
     out->inBattle = hud::IsInBattle();
     out->inPit = GetRoom().compare(0, 4, "jon_") == 0;
     out->pitFloor = pouch::g_Switch->getGsw(FLOOR);
+    out->pitBeaten = pouch::g_Switch->getGswf(BONETAIL) ? 1 : 0;
 }
 
 int portRunMarioFree(void) { return features::IsFieldFree() ? 1 : 0; }

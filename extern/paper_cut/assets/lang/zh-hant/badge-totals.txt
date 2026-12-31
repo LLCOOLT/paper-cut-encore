@@ -1,0 +1,34 @@
+# Badge totals on the Badges page (port/include/port/badge_numbers.h, #31): the setting, its Things to try line and the totals' words. An English line, then its translation, then a blank line.
+
+Badge totals
+徽章合計
+
+The Badges page's help sums what the worn badges add.
+徽章頁的說明會合計已裝備徽章的效果。
+
+The Badges page's help sums what the worn badges add: Attack +2, Max HP +10, and what they add in Danger or Peril.
+徽章頁的說明會合計已裝備徽章的效果：攻擊 +2、最大HP +10，以及危機或危險時的效果。
+
+The worn badges' totals: on the Start menu's Badges page, in its help on All Badges and Equipped Badges.
+已裝備徽章的合計：在開始選單的徽章頁，兩個標籤的說明中。
+
+Mario:
+瑪利歐：
+
+Partner:
+同伴：
+
+Mario in Danger (%d HP or less):
+瑪利歐危機時（HP %d 以下）：
+
+Mario in Peril (%d HP):
+瑪利歐危險時（HP %d）：
+
+Partner in Danger:
+同伴危機時：
+
+Partner in Peril:
+同伴危險時：
+
+The badges worn add no numbers.
+已裝備的徽章不改變數值。

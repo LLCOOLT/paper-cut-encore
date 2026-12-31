@@ -1,0 +1,41 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# discord: see tools/port/gen_lang.py
+
+Discord status
+Discord 狀態
+
+While Discord runs on this computer, your profile shows that you're playing Paper Cut: the area you're in, and whether you're in battle, exploring or playing co-op.
+當 Discord 在這台電腦上執行時，你的個人資料會顯示你正在玩 Paper Cut：你所在的區域，以及你正在戰鬥、探索還是合作遊玩。
+
+In battle
+戰鬥中
+
+Exploring
+探索中
+
+Playing co-op
+合作遊玩中
+
+Playing online
+連線遊玩中
+
+On the title screen
+在標題畫面
+
+Watching the ending
+正在觀看結局
+
+In the menus
+在選單中
+
+Prologue
+序幕
+
+Chapter %d
+第%d章
+
+Post-game
+通關後
+
+Lv %d
+Lv %d

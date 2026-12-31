@@ -1,0 +1,60 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Wardrobe's outline colours (port/settings/features/cosmetics.cpp, port/src/aurora/wardrobe_aurora.c), in Deutsch:
+# an English line, then its translation, then a blank line.
+
+Outline
+輪廓線
+
+Mario's outline
+瑪利歐的輪廓線
+
+Luigi's outline
+路易吉的輪廓線
+
+Peach's outline
+碧姬的輪廓線
+
+Bowser's outline
+庫巴的輪廓線
+
+Goombella's outline
+Goombella 的輪廓線
+
+Koops's outline
+Koops 的輪廓線
+
+Flurrie's outline
+Flurrie 的輪廓線
+
+Vivian's outline
+Vivian 的輪廓線
+
+Bobbery's outline
+Bobbery 的輪廓線
+
+Ms. Mowz's outline
+Ms. Mowz 的輪廓線
+
+Yoshi's outline
+耀西的輪廓線
+
+The ink line round every part of him.
+圍繞他身體每個部分的墨線。
+
+The ink line round every part of her.
+圍繞她身體每個部分的墨線。
+
+Jewelry
+首飾
+
+Flurrie's jewelry
+Flurrie 的首飾
+
+Auto
+自動
+
+The ink line round every part of him. Auto: a darker shade of each part's colour.
+圍繞他身體每個部分的墨線。自動：每個部分顏色的更深色調。
+
+The ink line round every part of her. Auto: a darker shade of each part's colour.
+圍繞她身體每個部分的墨線。自動：每個部分顏色的更深色調。

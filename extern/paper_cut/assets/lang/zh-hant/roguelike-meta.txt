@@ -1,0 +1,284 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# roguelike-meta: see tools/port/gen_lang.py
+
+A coin purse
+錢袋
+
+Each run starts with 20 coins for the shops.
+每局開始時有20金幣可在商店用。
+
+A badge to start
+初始徽章
+
+Each run starts with a 1 BP badge, worn.
+每局開始時裝備一枚1 BP的徽章。
+
+A second badge to start
+第二枚初始徽章
+
+Each run starts with another 1 BP badge, worn.
+每局開始時再裝備一枚1 BP的徽章。
+
+A partner to start
+初始同伴
+
+Each run starts with a partner beside Mario.
+每局開始時瑪利歐身邊有一位同伴。
+
+A revive
+復活
+
+Once a run, a battle lost is fought again with HP and FP full instead of ending the run.
+每局一次，輸掉的戰鬥會以滿HP和FP重新開打，而不是結束本局。
+
+A second revive
+第二次復活
+
+A second revive in each run.
+每局第二次復活機會。
+
+A fourth choice
+第四個選項
+
+Every pick offers four rewards instead of three.
+每次選擇提供四個獎勵而不是三個。
+
+New events
+新事件
+
+Event floors can also be a dojo (a partner's next rank for coins) or a bargain bin (an item swapped for a better one).
+事件樓層也可能是道場（花金幣讓同伴升到下一階）或特價箱（把道具換成更好的）。
+
+No such unlock.
+沒有這個解鎖項。
+
+Already unlocked.
+已經解鎖。
+
+Unlock the one before it first.
+請先解鎖前一項。
+
+Not enough medals: runs earn them.
+獎章不足：玩 Roguelike 可以獲得。
+
+A partner from Paper Mario, in %s's place, with Paper Mario's moves.
+一位來自《Paper Mario》的同伴，代替%s，使用《Paper Mario》的招式。
+
+Floor %d: a shop
+第%d層：商店
+
+A fountain
+泉水
+
+Its water is said to heal: HP and FP back to full, and every partner's HP.
+據說泉水能治癒：HP和FP回滿，所有同伴的HP也回滿。
+
+Drink
+喝
+
+Move on
+繼續前進
+
+A game of chance
+運氣遊戲
+
+A Toad with a pair of dice: bet %d coins, and a lucky roll (one in two) pays twice that back.
+一個拿著一對骰子的 Toad：押%d金幣，擲出好運（二分之一）可拿回雙倍。
+
+Bet %d coins
+押%d金幣
+
+A travelling merchant
+旅行商人
+
+A travelling merchant has something rare: %s, for %d coins.
+旅行商人有稀有貨：%s，%d金幣。
+
+Buy (%d coins)
+購買（%d金幣）
+
+Trouble!
+有煩惱！
+
+A Toad has Trouble: they need a %s. Give it, and they'll give you %s.
+一個 Toad 有煩惱：需要一個%s。給他，他會給你%s。
+
+Give it
+給他
+
+A Toad has Trouble: they need %d coins. Give them, and they'll give you %s.
+一個 Toad 有煩惱：需要%d金幣。給他，他會給你%s。
+
+Give %d coins
+給%d金幣
+
+A cursed chest
+詛咒寶箱
+
+A chest wrapped in chains. Inside: %s. Its curse takes 5 of Mario's max HP.
+一個纏著鎖鏈的寶箱。裡面：%s。它的詛咒會奪走瑪利歐5點最大HP。
+
+A chest wrapped in chains. Inside: %s. Its curse takes every coin.
+一個纏著鎖鏈的寶箱。裡面：%s。它的詛咒會奪走所有金幣。
+
+A chest wrapped in chains. Inside: %s. Its curse takes 5 of Mario's max FP.
+一個纏著鎖鏈的寶箱。裡面：%s。它的詛咒會奪走瑪利歐5點最大FP。
+
+Open it
+開啟
+
+Leave it
+不管它
+
+A new friend
+新朋友
+
+%s would like to come along.
+%s想和你一起走。
+
+Welcome
+歡迎
+
+A training ground
+訓練場
+
+%s wants to train here: the next rank, for free.
+%s想在這裡訓練：免費升到下一階。
+
+Train
+訓練
+
+A dojo
+道場
+
+A dojo: %s can train to the next rank, for %d coins.
+道場：%s可以訓練升到下一階，%d金幣。
+
+A dojo: Mario can train for 5 more max HP, for %d coins.
+道場：瑪利歐可以訓練增加5點最大HP，%d金幣。
+
+Train (%d coins)
+訓練（%d金幣）
+
+A bargain bin
+特價箱
+
+A bargain bin: swap your %s for a %s?
+特價箱：把你的%s換成%s？
+
+An empty bargain bin, but for %d coins at its bottom.
+空的特價箱，只有箱底的%d金幣。
+
+Take them
+拿走
+
+HP and FP are full again.
+HP和FP已回滿。
+
+A lucky roll: %d coins!
+好運：%d金幣！
+
+An unlucky roll: the coins are gone.
+運氣不好：金幣沒了。
+
+Thank you! %s is yours.
+謝謝！%s歸你了。
+
+%s is yours, and the curse has struck.
+%s歸你了，但詛咒也生效了。
+
+A good training: the next rank!
+訓練得不錯：升到下一階！
+
+%s joins you!
+%s加入了！
+
+Swapped: %s is yours.
+已交換：%s歸你了。
+
+%d coins found.
+找到%d金幣。
+
+Sold! %s is yours.
+成交！%s歸你了。
+
+Coins: %d
+金幣：%d
+
+Sold
+已售出
+
+Back to the run's floors.
+回到本局的樓層。
+
+Shop floor
+商店樓層
+
+Event floor
+事件樓層
+
+Roguelike unlocks
+Roguelike 解鎖
+
+Some floors
+部分樓層
+
+Every floor
+所有樓層
+
+Each run earns medals: one a floor, three a boss and more for a win (half on Easy, half as many again on Hard). Spend them here on unlocks for the runs to come.
+每局都能賺獎章：每層一枚，每個頭目三枚，獲勝更多（簡單減半，困難再多一半）。在這裡用它們解鎖以後各局的內容。
+
+Medals: %d (%d earned in all)
+獎章：%d（累計獲得%d）
+
+Unlock
+解鎖
+
+Cost
+花費
+
+%d medals
+%d獎章
+
+Unlocked
+已解鎖
+
+Buy
+購買
+
+Unlocked: the next run has it.
+已解鎖：下一局生效。
+
+Medals: %d
+獎章：%d
+
+Coins: %d   Revives: %d
+金幣：%d   復活：%d
+
+Paper Mario 64 floor
+Paper Mario 64樓層
+
+Revived! The floor again (%d revives left)
+復活了！重打本層（剩餘%d次復活）
+
++%d medals (%d to spend on unlocks)
++%d獎章（%d可用於解鎖）
+
+Roguelike unlocks in runs
+Roguelike 局中啟用解鎖
+
+On: a run starts with the unlocks you bought. Off: without them, as everyone's run of the same seed.
+開：每局帶著你購買的解鎖開始。關：不帶解鎖，與相同種子的其他人一致。
+
+Roguelike Paper Mario 64 floors
+Roguelike Paper Mario 64樓層
+
+With your Paper Mario 64 ROM linked: floors with its enemies and music, some of them or all.
+連接你的《Paper Mario 64》ROM後：出現帶有它的敵人和音樂的樓層，部分或全部。
+
+Revives: %d
+復活：%d
+
+A partner in %s's place, with their own moves.
+一位代替%s的同伴，使用自己的招式。

@@ -1,0 +1,178 @@
+# Exact numbers in descriptions (port/include/port/badge_numbers.h, #32): the setting, its Things to try line and the numbers' words. An English line, then its translation, then a blank line.
+
+Exact numbers
+精確數值
+
+Item and badge descriptions gain their numbers: damage, targets, turns and whether it stacks.
+道具和徽章的說明會顯示數值：傷害、目標、回合，以及能否疊加。
+
+Item and badge descriptions gain their numbers: damage, targets, turns, Attack +1 and whether it stacks. In menus, shops and battle, with Balanced badges and the remake's rules as they are set.
+道具和徽章的說明會顯示數值：傷害、目標、回合、攻擊 +1，以及能否疊加。在選單、商店和戰鬥中顯示，並按平衡徽章與重製版規則的設定計算。
+
+Item and badge descriptions show their numbers: in the Start menu's Items and Badges pages, shops and battle.
+道具和徽章的說明會顯示數值：在開始選單的道具和徽章頁、商店和戰鬥中。
+
+Attack %+d
+攻擊 %+d
+
+Attack %+d on a good command, none on a miss
+命令成功時攻擊 %+d，失敗則為 0
+
+Jumps %+d, no hammer
+跳躍 %+d，不能用鎚子
+
+Hammer %+d, no jumps
+鎚子 %+d，不能跳躍
+
+Defense %+d
+防禦力 %+d
+
+Defense %+d on a guard
+防禦時防禦力 %+d
+
+Max HP %+d
+最大HP %+d
+
+Max FP %+d
+最大FP %+d
+
+FP costs %+d (at least 1)
+FP 消耗 %+d（至少 1）
+
+Damage taken x%d
+受到傷害 x%d
+
+Damage taken /%d
+受到傷害 1/%d
+
+Dodge %d%%
+閃避 %d%%
+
+Up to %d HP a turn, 33%% each
+每回合最多 %d HP（各 33%%）
+
+Up to %d FP a turn, 33%% each
+每回合最多 %d FP（各 33%%）
+
+Up to %d FP when hit, 30%% each
+受傷時最多 %d FP（各 30%%）
+
+Up to %d HP back per attack
+每次攻擊最多吸收 %d HP
+
+Up to %d FP back per attack
+每次攻擊最多吸收 %d FP
+
+Fire damage taken %+d
+受到火焰傷害 %+d
+
+Attack %+d on fiery foes
+對火焰敵人攻擊 %+d
+
+Items used give back %d%% of their price
+使用的道具返還價格的 %d%%
+
+Battle coins x%d
+戰鬥金幣 x%d
+
+In Danger (%d HP or less):
+危機時（HP %d 以下）：
+
+In Peril (%d HP):
+危險時（HP %d）：
+
+In Danger:
+危機時：
+
+In Peril:
+危險時：
+
+%s (%d turns, %d%%)
+%s（%d 回合，%d%%）
+
+%s (%d turns)
+%s（%d 回合）
+
+%s (%d%%)
+%s（%d%%）
+
+Immobile
+停止
+
+Poison %d a turn
+中毒（每回合 %d）
+
+Confused
+混亂
+
+Electric
+帶電
+
+Huge
+巨大
+
+Tiny
+縮小
+
+Allergic
+過敏
+
+Invisible
+隱身
+
+Payback
+反擊
+
+Hold Fast
+尖刺
+
+HP +%d a turn
+每回合 HP +%d
+
+FP +%d a turn
+每回合 FP +%d
+
+KO %d%%
+一擊 %d%%
+
+Uses %d FP
+消耗 %d FP
+
+all enemies
+全體敵人
+
+one enemy
+單個敵人
+
+fire
+火焰
+
+ice
+冰
+
+explosive
+爆炸
+
+electric
+電
+
+pierces defense
+無視防禦
+
+Charge %+d, at most %+d
+蓄力 %+d，最多 %+d
+
+Charge %+d
+蓄力 %+d
+
+one counts
+只算一個
+
+stacks
+可疊加
+
+HP +%d
+HP +%d
+
+FP +%d
+FP +%d

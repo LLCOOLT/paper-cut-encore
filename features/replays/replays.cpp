@@ -65,6 +65,8 @@
 #include "wld/fld/manager.h"
 #include "wld/fld/player/player.h"
 
+void pce_NoteWait();  // features/paper_cut/flight.cpp
+
 extern "C" {
 const char* portBuildVersion(void);
 int portSettingsIsOpen(void);
@@ -630,6 +632,7 @@ void HoldStill() {
     audio::SetPaused(true);
     tools::Notify(GetText("REPLAYS_PAUSED"));
     while (!gfx::IsWindowClosing()) {
+        pce_NoteWait();
         const u32 buttons = input::ReadHands().player.buttons;
         if (plus.update((buttons & input::Button_Plus) != 0) || (buttons & input::Button_B) != 0) {
             break;

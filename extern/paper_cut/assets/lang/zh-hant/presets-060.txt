@@ -1,0 +1,22 @@
+# 0.6.0's presets: Brothers, Super Paper Mario, and Story with Enhanced's helpers (port/settings/features/enhancement_presets.cpp)
+
+Mario and Luigi together
+瑪利歐和路易吉一起
+
+Brothers mode: Luigi beside Mario as player 2, with the Bros. Attacks and duo moves.
+兄弟模式：路易吉作為第二玩家在瑪利歐身邊，並有兄弟招式和雙人招式。
+
+The Pixls by your side
+Pixl 在你身邊
+
+Your linked Super Paper Mario's Pixls as your partners, in the field and in battle, and its music.
+你關聯的 Super Paper Mario 的 Pixl 作為同伴，在場景和戰鬥中同行，還有它的音樂。
+
+Easy battles and every helper: the remake's rules, fast travel, a bigger bag, revives and retries.
+簡單戰鬥和全部輔助：重製版規則、快速移動、更大的揹包、復活和重試。
+
+Link your Super Paper Mario first: Settings, Games and mods, Your games.
+請先關聯你的 Super Paper Mario：設定，遊戲與模組，你的遊戲。
+
+Every preset, %d in all.
+全部預設集，共 %d 個。

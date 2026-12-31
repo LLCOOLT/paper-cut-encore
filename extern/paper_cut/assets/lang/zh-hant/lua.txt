@@ -1,0 +1,44 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Lua mods (port/mods/lua_host.cpp, port/settings/features/lua_console.cpp, mods_manager.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Lua mods
+Lua 模組
+
+Mods with a lua folder run Lua scripts (docs/LUA_MODDING.md): each in a sandbox of its own, with no file or network access. With Lua dev mode on, a folder mod starts again by itself when its Lua files change. Online, they run only when both players have the same Lua mods.
+帶有 lua 資料夾的模組會執行 Lua 腳本（docs/LUA_MODDING.md）：每個都在自己的沙盒中執行，無法存取檔案或網路。開啟 Lua 開發模式時，資料夾模組的 Lua 檔案一更改就會自動重新開始。連線時，只有雙方的 Lua 模組相同才會執行。
+
+Lua console
+Lua 主控台
+
+Open the Lua console
+開啟 Lua 主控台
+
+Close the Lua console
+關閉 Lua 主控台
+
+Start every Lua mod again
+重新啟動所有 Lua 模組
+
+Reload starts every Lua mod again from its files (not online).
+「重新載入」會從檔案重新啟動所有 Lua 模組（連線時不可用）。
+
+Nothing yet: what Lua mods print, and their errors, show here.
+暫無內容：Lua 模組輸出的資訊和錯誤會顯示在這裡。
+
+A Lua mod stopped (Lua console: {LUA}):
+有 Lua 模組已停止（Lua 主控台：{LUA}）：
+
+Lua: running.
+Lua：執行中。
+
+Lua: stopped by an error (the Lua console, {LUA}, has it all):
+Lua：因錯誤停止（Lua 主控台{LUA}中有完整資訊）：
+
+Lua: paused: the other player's Lua mods aren't the same.
+Lua：已暫停：對方玩家的 Lua 模組不同。
+
+Lua: runs as a display only: the other player's Lua mods aren't the same.
+Lua：僅作顯示執行：對方玩家的 Lua 模組不同。
+
+Lua: starts with the game.
+Lua：隨遊戲啟動。

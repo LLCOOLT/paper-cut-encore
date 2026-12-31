@@ -484,7 +484,7 @@ static EVT_BEGIN(hz_soft_evt)
     END_SIBLING_EVENT
     CALL(btlevtcmd_JumpPosition, BTL_UNIT_SELF, LW(0), LW(1), LW(2), 20, -1)
     DELETE_EVENT(LW(13))
-    CALL(btlevtcmd_ResultAC)
+    LUIGI_AC_TIMED_WINDOW
     CALL(btlevtcmd_GetResultAC, LW(7))
     CALL(btlevtcmd_StopAC)
     IF_INT_NOT_EQUAL(LW(6), 1)

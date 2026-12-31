@@ -1,0 +1,101 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The quiz party (port/settings/features/quiz.cpp, port/src/aurora/quiz_aurora.c)
+
+Quiz party
+問答派對
+
+Trivia for up to four players on one screen, about the game itself: what an item restores or sells for, a badge's BP, the enemies' HP, Attack and Defense. Each player answers with {A}, {B}, {X} or {Y} on their own controller; a right answer is worth 100 points and up to 50 more for being quick. Ten questions to a round.
+最多四名玩家同螢幕的遊戲知識問答：道具回復多少或賣多少錢、徽章的BP、敵人的HP、攻擊力和防禦力。每位玩家用自己的控制器按{A}、{B}、{X}或{Y}作答；答對得100分，答得快最多再加50分。每輪十題。
+
+Start a quiz party
+開始問答派對
+
+The quiz begins once this page is closed.
+關閉此頁面後開始問答。
+
+The quiz begins once the menu is closed.
+關閉選單後開始問答。
+
+Game trivia for up to four players, once the menu closes.
+最多四人的遊戲問答，關閉選單後開始。
+
+The last quiz: a draw at %d points.
+上次問答：%d分平局。
+
+The last quiz: player %d won with %d points.
+上次問答：玩家%d以%d分獲勝。
+
+The field stands still while it's up. Not during a replay.
+進行中場景會靜止。重播中不可用。
+
+A party game is already up.
+已有派對遊戲在進行中。
+
+Quiz party!
+問答派對！
+
+Ten questions about the game. Each player presses {A} on their own controller to join; then {START} begins.
+十道關於遊戲的題目。每位玩家在自己的控制器上按{A}加入；然後按{START}開始。
+
+Player %d: in!
+玩家%d：已加入！
+
+Player %d: press {A}
+玩家%d：請按{A}
+
+You are player %d.
+你是玩家%d。
+
+Player %d: -
+玩家%d：-
+
+{A}: join   {START}: begin   {B} on the first controller: leave
+{A}：加入   {START}：開始   第一個控制器按{B}：離開
+
+The results
+結果
+
+Player %d: %d points
+玩家%d：%d分
+
+A draw!
+平局！
+
+Player %d wins!
+玩家%d獲勝！
+
+{A}: play again   {B}: leave
+{A}：再玩一次   {B}：離開
+
+Question %d of %d
+第%d題 / 共%d題
+
+Answer with {A}, {B}, {X} or {Y}. {Z} on the first controller ends the quiz.
+用{A}、{B}、{X}或{Y}作答。第一個控制器按{Z}結束問答。
+
+How much HP does %s restore?
+%s能回復多少HP？
+
+How much FP does %s restore?
+%s能回復多少FP？
+
+How many BP does %s cost to wear?
+裝備%s需要多少BP？
+
+How many coins does a shop give for %s?
+商店收購%s給多少金幣？
+
+Which of these costs the most in a shop?
+以下哪個在商店裡最貴？
+
+Which of these enemies has the most HP?
+以下哪個敵人的HP最多？
+
+What is the Defense of %s?
+%s的防禦力是多少？
+
+How much damage does the strongest plain attack of %s do?
+%s最強的普通攻擊造成多少傷害？
+
+Which of these is a badge?
+以下哪個是徽章？

@@ -1,4 +1,4 @@
-/* Paper Mario 64's sound effects (core/include/port/pm64_sfx.h), our own half: the archive (its file table, banks,
+/* Paper Mario 64's sound effects (port/include/port/pm64_sfx.h), our own half: the archive (its file table, banks,
  * samples), the table that says which of the game's sounds become which of PM64's, the places they play on, the
  * mixer. The scripts are read by the player behind pm64_fx_player.h. */
 #include "port/file_pc.h"

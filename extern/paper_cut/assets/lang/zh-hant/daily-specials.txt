@@ -1,0 +1,29 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Daily shop specials (port/settings/features/postgame.cpp, port/src/aurora/daily_shop_aurora.c)
+
+Daily shop specials
+每日商店特價
+
+Five shops each sell one rare item at 30% off, a different one each day and the same for everyone. It takes one shelf's place for the day. From the next room.
+五家商店每天各以七折出售一件稀有道具，每天不同，所有人相同。當天它會佔據一個貨架的位置。從下一個房間開始。
+
+Today's specials
+今日特價
+
+Today's specials (%s, UTC):
+今日特價（%s，UTC）：
+
+Turn on Daily shop specials above to see them.
+請在上方開啟「每日商店特價」檢視。
+
+a rare item
+一件稀有道具
+
+%s: %s for %d coins (usually %d)
+%s：%s，%d 金幣（原價 %d）
+
+Load a save file to see the items' names.
+載入存檔後可檢視道具名稱。
+
+Today's special: %s, %d coins (usually %d)
+今日特價：%s，%d 金幣（原價 %d）

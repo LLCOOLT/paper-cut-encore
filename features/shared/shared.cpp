@@ -5,7 +5,11 @@
 #include <string.h>
 
 #include <algorithm>
+#include <chrono>
 #include <fstream>
+#include <mutex>
+#include <set>
+#include <thread>
 
 #include "../framework/kit.h"
 #include "../framework/mode.h"
@@ -411,9 +415,29 @@ bool ReadValue(const features::Option& option, const std::string& text, int* val
 
 stdfs::path GetSaveFolder() { return stdfs::u8path(files::GetSaveDirectory()); }
 
+// The files that are there and couldn't be read because another program holds them (a backup, a virus scanner). To the reader
+// such a one looks empty, and what it then writes back would be all there is.
+std::mutex s_HeldLock;
+std::set<stdfs::path> s_HeldFiles;
+
 std::vector<std::string> ReadLines(const stdfs::path& file) {
     std::vector<std::string> lines;
     std::ifstream stream(file, std::ios::binary);
+    std::error_code error;
+    for (int tries = 0; !stream.is_open() && tries < 5 && stdfs::is_regular_file(file, error); tries++) {
+        std::this_thread::sleep_for(std::chrono::milliseconds(40));  // (mostly it is for a moment)
+        stream.open(file, std::ios::binary);
+    }
+    {
+        const bool isHeld = !stream.is_open() && stdfs::is_regular_file(file, error);
+        std::lock_guard<std::mutex> guard(s_HeldLock);
+        if (isHeld) {
+            fprintf(stderr, "[files] %s is held by another program: not read\n", file.filename().u8string().c_str());
+            s_HeldFiles.insert(file);
+        } else {
+            s_HeldFiles.erase(file);
+        }
+    }
     for (std::string line; std::getline(stream, line);) {
         if (!line.empty() && line.back() == '\r') {
             line.pop_back();
@@ -426,6 +450,21 @@ std::vector<std::string> ReadLines(const stdfs::path& file) {
 bool WriteLines(const stdfs::path& file, const std::vector<std::string>& lines) {
     std::error_code error;
     stdfs::create_directories(file.parent_path(), error);
+    {
+        // One that was never read keeps what it has, beside the new one.
+        std::lock_guard<std::mutex> guard(s_HeldLock);
+        if (s_HeldFiles.count(file) != 0) {
+            stdfs::path kept = file;
+            kept += ".kept";
+            if (stdfs::exists(file, error) && !stdfs::exists(kept, error)) {
+                stdfs::rename(file, kept, error);
+                if (error) {
+                    return false;  // (held still)
+                }
+            }
+            s_HeldFiles.erase(file);
+        }
+    }
     stdfs::path next = file;
     next += ".new";
     {

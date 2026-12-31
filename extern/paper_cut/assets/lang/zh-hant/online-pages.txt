@@ -1,0 +1,55 @@
+# The Multiplayer page's short pages (port/src/aurora/pause_online_pages.inc), in 简体中文: an English line, then its translation, then a blank line.
+
+Seats...
+座位...
+
+Who plays whom, Brothers mode and the team bonus.
+誰是誰、兄弟模式和團隊獎勵。
+
+Party and more...
+派對與更多...
+
+Party games and other ways to play.
+派對遊戲和其他玩法。
+
+Options...
+選項...
+
+Settings, help and a report for a problem.
+設定、幫助和問題報告。
+
+Other ways...
+其他方式...
+
+On this network, by address, or only to watch.
+本地網路、透過位址，或只觀看。
+
+Online options...
+連線選項...
+
+Your name, streamer mode and who can find your room.
+你的名字、直播模式，以及誰能找到你的房間。
+
+Streamer mode, see-through players and more.
+直播模式、半透明玩家等。
+
+No rooms on this network
+此網路上沒有房間
+
+Play with a friend again, no code needed.
+再和朋友一起玩，無需代碼。
+
+Your own room together, with no code.
+屬於你們的房間，無需代碼。
+
+A room with a code for your friends: up to four play.
+帶代碼的房間，供朋友加入：最多四人。
+
+Give your friends this address: Online, Other ways, then Join by address.
+把這個位址給朋友：連線，其他方式，然後用位址加入。
+
+Playing on %s's rules: Multiplayer, Options, Rules lists them.
+按 %s 的規則遊玩：多人遊戲、選項、規則中會列出。
+
+The room's code, the invite link and your friends.
+房間代碼、邀請連結和朋友。

@@ -2,6 +2,7 @@
 // folder and getting it ready.
 #include "launcher.h"
 
+#include "known_games.h"
 #include "pce/files.h"
 #include "pce/testing.h"
 #include "prepare.h"
@@ -46,14 +47,11 @@ extern "C" int pce_ios_pick_folder_begin();
 extern "C" int pce_ios_pick_folder_poll(char* out, size_t size);
 extern "C" int pce_ios_pick_file_begin();
 extern "C" int pce_ios_pick_file_poll(char* out, size_t size);
-extern "C" void pce_ios_store_path(const char* path, char* out, size_t size);
-extern "C" void pce_ios_resolve_path(const char* stored, char* out, size_t size);
 #endif
 #endif
 
 #include <atomic>
 #include <filesystem>
-#include <fstream>
 #include <mutex>
 #include <string>
 #include <vector>
@@ -100,35 +98,6 @@ stdfs::path GetExeDir() {
 #endif
 }
 #endif
-
-stdfs::path GetDataFile(const std::string& data, const char* name) { return stdfs::u8path(data) / name; }
-
-std::string StoreRememberedPath(const std::string& path) {
-#if defined(__APPLE__) && defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE
-    char out[4096] = {};
-    pce_ios_store_path(path.c_str(), out, sizeof(out));
-    return out;
-#else
-    return path;
-#endif
-}
-
-std::string ResolveRememberedPath(const std::string& stored) {
-#if defined(__APPLE__) && defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE
-    char out[4096] = {};
-    pce_ios_resolve_path(stored.c_str(), out, sizeof(out));
-    return out;
-#else
-    return stored;
-#endif
-}
-
-void WriteLines(const std::string& data, const char* name, const std::vector<std::string>& lines) {
-    std::ofstream file(GetDataFile(data, name), std::ios::trunc);
-    for (const std::string& line : lines) {
-        file << line << '\n';
-    }
-}
 
 std::string AskForFolder(const std::string& title) {
 #if defined(_WIN32)
@@ -493,13 +462,17 @@ bool RunLauncher(Launch* launch, bool isInGame) {
     shown.places.push_back("/storage/emulated/0/PaperCutEncore");
     shown.places.push_back("/storage/emulated/0/Download");
 #endif
-    shown.findGame = [](const std::string& folder, std::string* files, std::string* reason) {
-        return FindGame(ResolveRememberedPath(folder), files, reason);
+    shown.findGame = [launch](const std::string& chosen, files::RomSource* game, std::string* reason) {
+        return FindGame(ResolveRememberedPath(chosen), launch->data, game, reason);
     };
+    shown.findUpdate = [](const std::string& chosen, std::string* update) { return FindUpdate(ResolveRememberedPath(chosen), update); };
+    shown.findUpdateBeside = [](const std::string& game) { return FindUpdateBeside(game); };
+    shown.getUpdateOf = [launch](const std::string& game) { return GetUpdateOf(launch->data, game); };
+    shown.setUpdateOf = [launch](const std::string& game, const std::string& update) { SetUpdateOf(launch->data, game, update); };
     shown.isPrepared = [launch] { return IsPrepared(launch->data); };
-    shown.prepare = [launch](const std::string& files, const std::function<void(double)>& progress, std::string* reason) {
+    shown.prepare = [launch](const files::RomSource& game, const std::function<void(double)>& progress, std::string* reason) {
         SetProgressListener([&progress](double part, const std::string&) { progress(part); });
-        const int code = Prepare(files, launch->data, reason);
+        const int code = Prepare(game, launch->data, reason);
         SetProgressListener(nullptr);
         return code == 0;
     };
@@ -507,11 +480,17 @@ bool RunLauncher(Launch* launch, bool isInGame) {
     shown.askForFolder = [] { return AskForFolder(launcher::GetText("LAUNCHER_CHOOSE")); };
     shown.askForFile = [](const std::string& filter) { return AskForFile(launcher::GetText("LAUNCHER_CHOOSE_FILE"), filter); };
     shown.tellProblem = [](const std::string& text) { TellProblem(text); };
-    if (!paper_cut::RunLauncher(shown, &launch->game)) {
+    files::RomSource game;
+    if (!paper_cut::RunLauncher(shown, &game)) {
         return false;
     }
+    launch->game = game.game;
+    launch->update = game.update;
     // main.cpp starts with this one when the player skips the launcher.
-    WriteLines(launch->data, "games.txt", {StoreRememberedPath(launch->game)});
+    SetLastGame(launch->data, launch->game);
+    if (!launch->update.empty()) {
+        SetUpdateOf(launch->data, launch->game, launch->update);  // (it may have been found in the folder that was added)
+    }
     return true;
 }
 

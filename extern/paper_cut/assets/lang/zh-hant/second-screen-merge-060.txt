@@ -1,0 +1,7 @@
+# Settings merge 8 (port/settings/features/companion.cpp: Second screen and its buttons one choice), in 简体中文: an English line, then its translation, then a blank line.
+
+Menu with buttons
+帶按鈕的選單
+
+On a device with a second screen of its own (a dual-screen handheld): the Start menu there, live while you play. With buttons: the on-screen buttons under it; without, the menu fills the screen and takes the controller (Start) or touch.
+在自帶第二螢幕幕的裝置（雙螢幕掌機）上：在那裡即時顯示開始選單。帶按鈕：下方顯示螢幕按鈕；不帶時，選單佔滿螢幕，用控制器（Start）或觸控操作。

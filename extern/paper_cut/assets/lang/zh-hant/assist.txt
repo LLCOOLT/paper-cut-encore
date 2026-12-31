@@ -1,0 +1,65 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# assist: see tools/port/gen_lang.py
+
+Message log
+訊息記錄
+
+The last 200 pages of the message windows, to read again at your own pace: newest at the bottom. L on the keyboard opens it too. The game waits while it is open (online it goes on).
+訊息視窗的最近 200 頁，可按自己的節奏重讀：最新的在底部。鍵盤上的 L 也可開啟。開啟時遊戲暫停（連線時繼續）。
+
+The game waits while this is open. {LOG} or {BACK}: back to the game.
+開啟時遊戲暫停。{LOG} 或 {BACK}：返回遊戲。
+
+Online, the game goes on under it. {LOG} or Esc: back to the game.
+連線時遊戲在後面繼續。{LOG} 或 Esc：返回遊戲。
+
+Nothing yet: what the message windows say shows here.
+還沒有內容：訊息視窗的內容會顯示在這裡。
+
+Open the message log
+開啟訊息記錄
+
+%d pages kept
+已保留 %d 頁
+
+Game speed
+遊戲速度
+
+Slower, for more time for the action commands: the game plays the same, only slower. Not while playing online (both games must keep the same pace) or fast-forwarding. The frame rate counter reads lower too.
+更慢，給動作指令更多時間：遊戲內容不變，只是變慢。連線遊玩時（雙方遊戲必須保持同步）或加速時無效。幀率顯示也會變低。
+
+100% (off)
+100%（關）
+
+Slower only in battle
+僅戰鬥中變慢
+
+The field at full speed, the battles at the speed above.
+場景全速，戰鬥按上方速度進行。
+
+One-handed controls
+單手操作
+
+Everything on one half of the controller. Left hand: the stick moves, the D-pad is A, B, X and Y, the left bumper Z, the left trigger R, the stick pressed in L, Back Start. Right hand: the right stick moves, the face buttons, right bumper and trigger as they are, the right stick pressed in L. Change any button afterwards under Bindings; Reset all there undoes it. Back and the stick presses then play instead of opening Settings or fast-forwarding (the Start menu's Settings tab, F1 and Tab still do).
+所有操作都在控制器的一半上。左手：搖桿移動，十字鍵為 A、B、X 和 Y，左肩鍵為 Z，左扳機為 R，按下搖桿為 L，Back 為 Start。右手：右搖桿移動，功能鍵、右肩鍵和右扳機保持不變，按下右搖桿為 L。之後可在「按鍵綁定」中更改任意按鍵；那裡的「全部重置」可撤銷。此時 Back 和按下搖桿用於遊戲，而不是開啟設定或加速（開始選單的「設定」分頁、F1 和 Tab 仍然可用）。
+
+Left hand
+左手
+
+Right hand
+右手
+
+Set for the left hand.
+已設為左手。
+
+Set for the right hand.
+已設為右手。
+
+No controller is this player.
+此玩家沒有控制器。
+
+Hold instead of mashing
+按住代替連打
+
+In the action commands that ask you to press a button again and again, holding it counts: it presses about 12 times a second for you.
+在要求反覆按鍵的動作指令中，按住也算：每秒自動為你按約 12 次。

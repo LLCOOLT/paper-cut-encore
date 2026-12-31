@@ -3,21 +3,20 @@
 #include <algorithm>
 #include <cstdint>
 #include <cstring>
-#include <fstream>
+#include <memory>
+#include <utility>
 #include <vector>
 
 namespace pce {
 namespace host {
 namespace {
 
-namespace stdfs = std::filesystem;
-
 const size_t HEAD_SIZE = 0x1000;
 
 uint32_t Get32(const unsigned char* at) { return at[0] | at[1] << 8 | at[2] << 16 | static_cast<uint32_t>(at[3]) << 24; }
 
 /** Whether a Zstandard file has its last block. */
-bool IsZstdWhole(std::ifstream& file, const unsigned char* head, uint64_t size) {
+bool IsZstdWhole(files::RomFile& file, const unsigned char* head, uint64_t size) {
     const unsigned char flags = head[4];
     const bool isSingleSegment = (flags & 0x20) != 0;
     const int dictionarySizes[] = {0, 1, 2, 4};
@@ -32,8 +31,7 @@ bool IsZstdWhole(std::ifstream& file, const unsigned char* head, uint64_t size) 
         if (at + sizeof(block) <= HEAD_SIZE) {
             std::memcpy(block, head + at, sizeof(block));
         } else {
-            file.seekg(static_cast<std::streamoff>(at));
-            if (!file.read(reinterpret_cast<char*>(block), sizeof(block))) {
+            if (file.ReadAt(static_cast<int64_t>(at), block, sizeof(block)) != static_cast<int64_t>(sizeof(block))) {
                 return false;
             }
         }
@@ -45,22 +43,17 @@ bool IsZstdWhole(std::ifstream& file, const unsigned char* head, uint64_t size) 
     return at + ((flags & 4) != 0 ? 4 : 0) <= size;
 }
 
-bool IsWhole(const stdfs::path& path, uint64_t size) {
+bool IsWhole(files::RomFiles& game, const std::string& path, uint64_t size) {
     unsigned char head[HEAD_SIZE] = {};
-    std::ifstream file(path, std::ios::binary);
-    if (!file || size == 0) {
+    const std::unique_ptr<files::RomFile> file = game.OpenFile(path);
+    if (file == nullptr || size == 0 || file->ReadAt(0, head, sizeof(head)) != static_cast<int64_t>(std::min<uint64_t>(size, sizeof(head)))) {
         return false;
     }
-    file.read(reinterpret_cast<char*>(head), sizeof(head));
-    if (static_cast<uint64_t>(file.gcount()) != std::min<uint64_t>(size, sizeof(head))) {
-        return false;
-    }
-    file.clear();
     if (size < 0x20) {
         return true;  // too short to tell
     }
     if (Get32(head) == 0xfd2fb528) {
-        return IsZstdWhole(file, head, size);
+        return IsZstdWhole(*file, head, size);
     }
     if (std::memcmp(head, "FSAR", 4) == 0) {
         return Get32(head + 0xc) <= size;
@@ -75,23 +68,32 @@ bool IsWhole(const stdfs::path& path, uint64_t size) {
     return true;
 }
 
-}  // namespace
+typedef std::vector<std::pair<std::string, uint64_t>> Sizes;  // of the files, by their places
 
-std::string FindCutFile(const stdfs::path& game, const std::function<void(double)>& progress, const std::atomic<bool>& isCancelled) {
-    std::vector<std::pair<stdfs::path, uint64_t>> files;
-    std::error_code error;
-    for (stdfs::recursive_directory_iterator at(game, error), end; !error && at != end; at.increment(error)) {
-        std::error_code unknown;
-        if (at->is_regular_file(unknown)) {
-            files.emplace_back(at->path(), at->file_size(unknown));
+void ListAll(files::RomFiles& game, const std::string& folder, Sizes* files) {
+    std::vector<files::RomEntry> entries;
+    game.List(folder, &entries);
+    for (const files::RomEntry& entry : entries) {
+        const std::string path = folder.empty() ? entry.name : folder + "/" + entry.name;
+        if (entry.isFolder) {
+            ListAll(game, path, files);
+        } else {
+            files->emplace_back(path, entry.size);
         }
     }
+}
+
+}  // namespace
+
+std::string FindCutFile(files::RomFiles& game, const std::function<void(double)>& progress, const std::atomic<bool>& isCancelled) {
+    Sizes files;
+    ListAll(game, "", &files);
     for (size_t i = 0; i < files.size() && !isCancelled; i++) {
-        const std::string extension = files[i].first.extension().string();
+        const std::string extension = files[i].first.substr(std::min(files[i].first.rfind('.'), files[i].first.size()));
         // (nothing else in the folder is the game's to judge: notes, pictures of the system)
         if ((extension == ".zst" || extension == ".bfsar" || extension == ".msbt" || extension == ".msbp" || extension == ".opus") &&
-            !IsWhole(files[i].first, files[i].second)) {
-            return files[i].first.lexically_relative(game).generic_u8string();
+            !IsWhole(game, files[i].first, files[i].second)) {
+            return files[i].first;
         }
         if (i % 64 == 0) {
             progress(static_cast<double>(i) / static_cast<double>(files.size()));

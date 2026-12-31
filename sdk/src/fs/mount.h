@@ -59,8 +59,8 @@ public:
     std::set<std::unique_ptr<Node>*> nodes;
 };
 
-/** Null when the folder is missing. */
-std::shared_ptr<Mount> MakeRomMount(const std::string& directory);
+/** The game and, over it, its update, each a folder or a RomFS image; no update: "". Null when the game's can't be read. */
+std::shared_ptr<Mount> MakeRomMount(const std::string& game, const std::string& update);
 /** The same for a folder that is not the game's: nothing in it is redirected. */
 std::shared_ptr<Mount> MakeFolderMount(const std::string& directory);
 /** Null when the folder can't be prepared. */

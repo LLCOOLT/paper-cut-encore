@@ -398,11 +398,13 @@ GAME_FILES_LOOKING = Die Dateien werden angesehen...
 GAME_FILES_THIS_GAME = dieses Spiel, entpackt
 GAME_FILES_THIS_GAME_ABOUT = Die Legende vom Äonentor für Nintendo Switch,\nVersion 1.0.1. Die nutzt das Programm.
 GAME_FILES_OLD_VERSION = dieses Spiel, 1.0.0
-GAME_FILES_OLD_VERSION_ABOUT = Die Legende vom Äonentor für Nintendo Switch,\nVersion 1.0.0. Nötig ist Version 1.0.1:\nEntpacke das Spiel mit seinem Update.
+GAME_FILES_OLD_VERSION_ABOUT = Die Legende vom Äonentor für Nintendo Switch,\nVersion 1.0.0. Das Programm spielt sie genauso\nwie Version 1.0.1.
 GAME_FILES_OTHER_VERSION = dieses Spiel, Version unbekannt
-GAME_FILES_OTHER_VERSION_ABOUT = Die Legende vom Äonentor für Nintendo Switch,\naber nicht in Version 1.0.1, oder es fehlen\nDateien.
+GAME_FILES_OTHER_VERSION_ABOUT = Die Legende vom Äonentor für Nintendo Switch,\naber nicht in Version 1.0.0 oder 1.0.1, oder es\nfehlen Dateien.
+GAME_FILES_UPDATE = das Update dieses Spiels
+GAME_FILES_UPDATE_ABOUT = Das Update auf Version 1.0.1, ohne das Spiel.\nIm Launcher kommt es zum Ordner des Spiels\ndazu.
 GAME_FILES_CONSOLE_PACKAGE = Switch-Spiel, gepackt
-GAME_FILES_CONSOLE_PACKAGE_ABOUT = Ein gepacktes Switch-Spiel ist verschlüsselt und\nwird hier nie geöffnet. Nötig ist der entpackte\nOrdner deiner Kopie (ihr RomFS).
+GAME_FILES_CONSOLE_PACKAGE_ABOUT = Ein gepacktes Switch-Spiel ist verschlüsselt und\nwird hier nie geöffnet. Nötig sind die Dateien\ndeiner Kopie: als entpackter Ordner, einfaches\nRomFS-Abbild oder .nup-Datei.
 GAME_FILES_PM64_ABOUT = Paper Mario für Nintendo 64, %s.\nDie Datei kann gelesen werden.
 GAME_FILES_CARTRIDGE = anderes N64-Spiel
 GAME_FILES_CARTRIDGE_ABOUT = Ein Spiel für Nintendo 64, aber nicht\nPaper Mario. Hier wird es nicht gebraucht.
@@ -1183,6 +1185,10 @@ YOUR_TROUBLES_PAID = Du bekommst: %s.
 YOUR_TROUBLES_MARK_TURNIN = ! ABGEBEN
 YOUR_TROUBLES_MARK_REQUEST = ? AUFTRAG
 
+GLITZ_CAREER_PAPER_HALL = Arena-Anzeiger: "EINE LEGENDE! Der Champion bezwingt %s!"
+GLITZ_CAREER_HALL = Sieg gegen %s! Niemand fordert dich mehr heraus. Ab in die Ruhmeshalle, Mario!
+ONLINE_COPY_OWN = Deine eigene Datei von vor dem gemeinsamen Spiel. Wähle sie zweimal, dann hat sie diese leere Datei.
+YOUR_TROUBLES_NONE = Aufträge von Spielern für Spieler.\nNoch gibt es keine. Möchtest du\neinen schreiben?
 # Taken over from Paper Cut by tools/menu_languages.py; written by hand is what stands above.
 ACHIEVEMENTS_TITLE = Erfolge
 ADVENTURE_BOOK_DEFEATS = Besiegte Gegner

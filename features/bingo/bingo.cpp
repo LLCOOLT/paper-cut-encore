@@ -13,10 +13,15 @@
 #include "port/together.h"
 #include "port/online_menu.h"
 
+bool pce_IsGuestFile();  // features/online/world.cpp
+
 namespace pce {
 namespace {
 
 using namespace modes;
+
+// The seed of the card that this player has as a guest of another one's adventure; "": none.
+const char GUEST_CARD[] = "bingo.guest";
 
 const int SIZE = 5;
 const int CELLS = PORT_BINGO_CELLS;
@@ -106,6 +111,7 @@ void OpenCard(int cursor);
 
 /** A new card; with no code a random one. */
 void Begin(const std::string& code) {
+    online::SetMemory(GUEST_CARD, "");
     portBingoNew(code.c_str());
     // What the file has already is marked at once, without a word.
     bingo::Check();
@@ -165,6 +171,7 @@ void OpenCard(int cursor) {
 void JoinRoom() {
     const std::string room = AskText(GetText("BINGO_ROOM_KEYBOARD"), 8);
     if (!room.empty()) {
+        online::SetMemory(GUEST_CARD, "");  // (each player's own from here on)
         portBingoJoinOnline(room.c_str(), portOnlineMenuName(), portBingoSeed());
     }
     if (portBingoRoom()[0] == '\0') {
@@ -256,18 +263,30 @@ Mode s_Mode("bingo", Start);
 
 }  // namespace
 
-void bingo::StartTogether(const char* seed) {
+bool bingo::IsCardOfFile() {
+    return (online::GetMemory(GUEST_CARD) == portBingoSeed()) == pce_IsGuestFile();
+}
+
+void bingo::StartTogether(const char* seed, bool isTeam) {
     std::string room;
     for (const char* code = portStateSyncCode(); *code != '\0'; code++) {
         if (*code != '-') {
             room += *code;
         }
     }
-    if (room.empty() || online::IsWorldShared()) {
+    if (room.empty() || isTeam) {
         // (in one adventure there is one card, which everybody fills, and nobody is first)
-        portBingoNew(seed);
+        portBingoLeaveRoom();
+        online::SetMemory(GUEST_CARD, isTeam && online::GetRoom().isInRoom() && !online::GetRoom().isHost() ? seed : "");
+        if (!isTeam || strcmp(portBingoSeed(), seed) != 0) {
+            portBingoNew(seed);
+        }
+        if (isTeam) {
+            portBingoSetTeam();
+        }
         return;
     }
+    online::SetMemory(GUEST_CARD, "");
     portBingoJoinOnline(room.c_str(), portOnlineMenuName(), seed);
 }
 

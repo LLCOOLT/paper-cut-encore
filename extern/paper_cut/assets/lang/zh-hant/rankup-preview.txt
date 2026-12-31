@@ -1,0 +1,22 @@
+# Rank-up preview (port/settings/features/rankup_preview.cpp, port/src/common/rankup_preview_pc.c) (简体中文). An English line, then its translation, then a blank line.
+
+Rank-up moves
+升階招式
+
+At Merlon's, beside the partner list: the move each partner learns at its next rank, its FP cost and what it does.
+在 Merlon 的同伴列表旁：顯示每個同伴在下一階級學會的招式、其FP消耗和效果。
+
+Super Rank
+超級階級
+
+Ultra Rank
+究極階級
+
+Rank-up preview
+升階預覽
+
+Merlon's partner list shows the move each rank teaches, its FP cost and what it does.
+Merlon 的同伴列表顯示每個階級教的招式、其FP消耗和效果。
+
+Rank-up moves: Merlon's partner list shows the move each partner learns next, its FP and what it does. Settings, Helpers, Partners and badges.
+升階招式：Merlon 的同伴列表顯示每個同伴接下來學會的招式、其FP和效果。設定、輔助、同伴與徽章。

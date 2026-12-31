@@ -1,0 +1,40 @@
+# daynight: see tools/port/gen_lang.py
+
+Day and night
+晝夜
+
+Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
+戶外場所會有清晨、日落和星空之夜，屋內和戰鬥也會配上更柔和的光線。即時跟隨你的時鐘；循環按「一天時長」走完一天。僅影響外觀：有自己固定時段的場所保持不變。
+
+Real time
+即時
+
+Cycle
+循環
+
+Day length
+一天時長
+
+How long one day lasts with Day and night's Cycle, from sunrise to sunrise. A night's sleep moves it on 8 hours.
+晝夜循環中一天（從日出到日出）持續多久。睡一晚會前進8小時。
+
+12 minutes
+12 分鐘
+
+24 minutes
+24 分鐘
+
+48 minutes
+48 分鐘
+
+2 hours
+2 小時
+
+Time of day
+一天中的時間
+
+Safe graphics is on, so this stays off. Turn Safe graphics off, then start the game again.
+安全圖形已開啟，因此此項保持關閉。請關閉安全圖形，然後重新啟動遊戲。
+
+This device's graphics driver can't draw it, so it stays off.
+此裝置的圖形驅動無法顯示，因此此項保持關閉。

@@ -1,0 +1,10 @@
+# The Goomba King, a Paper Mario 64 boss (0.7.2)
+
+Crowned No More
+王冠はもうない
+
+Beat the Goomba King.
+クリキングを倒す。
+
+That's the Goomba King, with his two sidekicks, Red and Blue Goomba.<p>I'm a Goomba too, and I never voted for him!<k>
+クリキングね。手下のアカクリボーとアオクリボーもいっしょよ。<p>わたしもクリボーだけど、彼に投票したおぼえはないわ！<k>

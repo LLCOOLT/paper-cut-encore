@@ -40,6 +40,8 @@
 #include "wld/btl/battle.h"
 #include "wld/btl/seq/steps.h"
 
+void pce_NoteWait();  // features/paper_cut/flight.cpp
+
 extern "C" {
 int portSettingsIsOpen(void);
 const char* portPracticeEditRefusal(void);  // (practice_tools.h has names that stats.h has too)
@@ -145,6 +147,7 @@ void HoldFrame() {
     tools::Press hold, step;
     while (portFrameAdvanceTake() && !gfx::IsWindowClosing()) {
         std::this_thread::sleep_for(std::chrono::milliseconds(4));
+        pce_NoteWait();
         const tools::Pad pad = tools::ReadPlayersPad();
         if (hold.update(IsHoldDown(pad))) {
             portFrameAdvanceHold(0);

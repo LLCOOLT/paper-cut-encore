@@ -23,6 +23,7 @@
 #include "tool_kit/tools.h"
 
 extern "C" int portStateSyncOn(void);
+void pce_NoteWait();  // features/paper_cut/flight.cpp
 
 namespace pce {
 namespace coop {
@@ -75,6 +76,7 @@ void Hold() {
     bool isKey = false;
     while (!gfx::IsWindowClosing() && !isKey) {
         std::this_thread::sleep_for(std::chrono::milliseconds(4));
+        pce_NoteWait();  // (no picture comes, and that is no freeze)
         const int plus = FindPlus();
         if (plus < 0 && down >= 0) {
             break;  // (let go again: nobody else may take it for a press)

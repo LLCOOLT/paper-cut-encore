@@ -1,0 +1,97 @@
+# Plan 1: every mode's on/off on the Modes tab (port/settings/features/mode_switches.cpp), in zh-hant: an English line, then its translation, then a blank line.
+
+Show or hide modes
+顯示或隱藏模式
+
+Show Versus battle
+顯示對戰
+
+Show Raid boss
+顯示團隊頭目
+
+Show Quiz party
+顯示問答派對
+
+Show Bingo
+顯示賓果
+
+Show Tattle cards
+顯示Tattle 卡
+
+Show Pit of 100 Trials in co-op
+顯示合作挑戰100層地下城
+
+Show Dungeon master
+顯示地下城主
+
+Show Boss rush
+顯示頭目連戰
+
+Show Boss Rush 2.0
+顯示頭目連戰2.0
+
+Show Boss refights
+顯示頭目再戰
+
+Show Endless Glitz Pit
+顯示無盡鬥技場
+
+Show Glitz Pit career
+顯示鬥技場生涯
+
+Show Battle puzzles
+顯示戰鬥謎題
+
+Show Action-command dojo
+顯示動作指令道場
+
+Show Leaderboards
+顯示排行榜
+
+Show Ghost races
+顯示幽靈競速
+
+Show Time trials
+顯示計時挑戰
+
+Show Roguelike
+顯示 Roguelike
+
+Show Pit of 1000
+顯示Pit of 1000
+
+Show Chapter select
+顯示章節選擇
+
+Show The Paper Tower
+顯示紙片之塔
+
+Show Trophy room
+顯示獎盃室
+
+Show Exhibition matches
+顯示表演賽
+
+Show Curtain call
+顯示謝幕
+
+Show Your Troubles
+顯示你的委託
+
+Show Box Office
+顯示售票處
+
+Show This week
+顯示本週
+
+Show Daily seed
+顯示每日種子
+
+Show Remix
+顯示混編
+
+Show Map editor
+顯示地圖編輯器
+
+Show Your levels
+顯示你的關卡

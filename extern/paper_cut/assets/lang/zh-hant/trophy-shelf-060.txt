@@ -1,0 +1,32 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The trophy shelf in Mario's house (Lab trophy_shelf; port/src/aurora/trophy_shelf_aurora.c), in Deutsch: an English line, then its translation, then a blank line.
+
+Trophy shelf
+獎盃架
+
+What you've earned stands on a shelf in Mario's house; visit it from the Journal's map (Special places).
+你獲得的東西擺在瑪利歐家的架子上；從旅行記錄的地圖前往（特別地點）。
+
+Earned on %s.
+獲得於 %s。
+
+Achievements: %d of %d earned on this file.
+成就：此存檔已獲得 %d / %d。
+
+Paper Tower: the highest floor reached is %d.
+紙之塔：到達的最高層為 %d。
+
+Best time to the top: %s.
+登頂最佳時間：%s。
+
+Pit of 100 Trials in co-op: the deepest floor reached is %d.
+合作模式的100層地下城：到達的最深層為 %d。
+
+Best time to the bottom: %s.
+到底最佳時間：%s。
+
+Pit of 1000: the deepest floor reached is %d; runs played: %d.
+Pit of 1000：到達的最深層為 %d；挑戰次數：%d。
+
+Roguelike mode: %d medals earned in all.
+Roguelike 模式：共獲得 %d 枚獎牌。

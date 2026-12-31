@@ -90,3 +90,8 @@ features::EachFrame s_Update(Update);
 int portGoldLookUnlocked(void) {
     return pce::features::IsInGame() && pouch::g_PouchData != nullptr && pouch::g_PouchData->checkItem(pce::gold_look::MEDAL) != 0;
 }
+
+// Missing: the look of Mario's shadow (Paper Cut's reward for Doopliss). Its row isn't in the wardrobe, so nobody has it.
+int portShadowLookUnlocked(void) { return 0; }
+int portShadowLookChosen(void) { return 0; }
+void portShadowLookSet(int) {}

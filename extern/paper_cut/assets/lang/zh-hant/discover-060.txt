@@ -1,0 +1,180 @@
+# Finding features (0.6.0): paper notes' own off, feature notices, Things to try
+Hide paper notes
+隱藏紙片留言
+
+Paper notes hidden. Turn them back on in Settings: Multiplayer.
+已隱藏紙片留言。可在「設定：多人遊戲」中重新開啟。
+
+Link your own Paper Mario 64, Super Paper Mario or the remake for more: Settings, Games and mods, Your games.
+連接你自己的 Paper Mario 64、Super Paper Mario 或重製版，可解鎖更多內容：設定，遊戲與模組，你的遊戲。
+
+Your Paper Mario 64 is linked: its partners, bosses and music are in Settings, Games and mods, Paper Mario 64.
+你的 Paper Mario 64 已連接：其同伴、Boss 和音樂位於設定，遊戲與模組，Paper Mario 64。
+
+Needs your own Paper Mario 64 linked: Settings, Games and mods, Your games.
+需要連接你自己的 Paper Mario 64：設定，遊戲與模組，你的遊戲。
+
+Your Super Paper Mario is linked: its music and Pixls are in Settings, Games and mods, Your games.
+你的 Super Paper Mario 已連接：其音樂和 Pixl 位於設定，遊戲與模組，你的遊戲。
+
+Needs your own Super Paper Mario linked: Settings, Games and mods, Your games.
+需要連接你自己的 Super Paper Mario：設定，遊戲與模組，你的遊戲。
+
+Pixls of your Super Paper Mario can join you: Settings, Games and mods, Your games, Pixls.
+你的 Super Paper Mario 中的 Pixl 可以加入你：設定，遊戲與模組，你的遊戲，Pixl。
+
+Needs the files of your own remake linked: Settings, Games and mods, Your games.
+需要連接你自己的重製版檔案：設定，遊戲與模組，你的遊戲。
+
+Play as Luigi, Peach or Bowser: Settings, Adventure, Style and hero, Play as.
+扮演路易吉、碧姬或庫巴：設定，冒險，風格與主角，扮演。
+
+Brothers mode: Luigi comes along on the adventure, for one player or two. Settings, Multiplayer.
+兄弟模式：路易吉與你一同冒險，可單人或雙人。設定，多人遊戲。
+
+Hold {Z} in the field (or {R}) for the item wheel: point at an item and let go.
+在場上按住 {Z}（或 {R}）開啟道具輪盤：指向道具後鬆開。
+
+Hold {SWAP} for the partner wheel: point at a partner and let go.
+按住 {SWAP} 開啟同伴輪盤：指向同伴後鬆開。
+
+Needs two partners.
+需要兩位同伴。
+
+{PHOTO}: Photo mode, the game held still, the camera all the way round, a picture taken. Settings, Tools, Editors.
+{PHOTO}：拍照模式，遊戲靜止，鏡頭可環繞一週，拍下一張照片。設定，工具，編輯器。
+
+Fast travel: go to a place you've been from the Journal's map. Settings, Helpers, Travel and maps.
+快速移動：從旅行記錄的地圖前往去過的地點。設定，輔助，旅行與地圖。
+
+Needs a few places visited.
+需要去過幾個地點。
+
+More rooms can join the Journal map's Special places: Settings, Helpers, Travel and maps.
+更多房間可加入旅行記錄地圖的特殊地點：設定，輔助，旅行與地圖。
+
+%d new things to try: Settings > General > Things to try.
+%d 項新內容可嘗試：設定 > 常規 > 可嘗試。
+
+Paper Cut's features you haven't tried yet, each with where it is. A row's A goes there.
+你還沒試過的 Paper Cut 功能，並標明所在位置。在某一行按 A 即可前往。
+
+When a feature becomes ready (a game linked, a story point), one line at the top of the picture says where it is.
+當某項功能可用時（已連接遊戲、劇情進展），畫面頂部會用一行說明它在哪裡。
+
+Things to try
+可嘗試
+
+Feature notices
+功能提示
+
+Show these again
+再次顯示
+
+Every feature shows here and in its notice again.
+所有功能會再次顯示在這裡和它的提示中。
+
+Show me
+帶我去看
+
+New
+新
+
+Seen
+已看
+
+The Scrapbook keeps a picture of each of the story's big moments: Settings, Journal, Progress.
+剪貼本會儲存劇情中每個重要時刻的畫面：設定，旅行記錄，進度。
+
+Partners can chat about the chapter while Mario sleeps at an inn: Settings, Extras, Just for fun.
+瑪利歐在旅館睡覺時，同伴可以聊聊本章：設定，額外內容，純屬娛樂。
+
+A list in battle of who acts next: Settings, Accessibility, Turn order in battle.
+戰鬥中用列表顯示誰下一個行動：設定，輔助功能，戰鬥中的行動順序。
+
+Legend rank: a fourth partner rank after Ultra, a new move for each partner. Settings, Helpers, Partners and badges.
+傳說階級：Ultra 之後的第四個同伴階級，每位同伴都有新招式。設定，輔助，同伴與徽章。
+
+Combine two badges into one that does both: Settings, Extras, New badges and dishes.
+把兩個徽章合併成一個，兼具兩者效果：設定，額外內容，新徽章與料理。
+
+Remix: new enemy groups, traits and bosses with new phases in the story. Settings, Adventure, Twists.
+混音：劇情中出現新的敵人組合、特性，以及帶有新階段的 Boss。設定，冒險，變化。
+
+Your remake's files are linked: its characters and menus are on, and its rooms can join them. Settings, Graphics.
+你的重製版檔案已連線：其角色和選單已開啟，其房間也可加入。設定，圖形。
+
+Small changes after the story: the Moon cannon, Rawk Hawk in the locker room, dusk rides on the Excess Express. Settings, Extras, After the story.
+劇情之後的小改動：月球大炮、更衣室裡的 Rawk Hawk、豪華高速列車上的黃昏之旅。設定，額外內容，通關後。
+
+Needs chapter 3 cleared.
+需要通關第3章。
+
+The Director's Cut: new rooms and changes after the credits. Settings, Adventure, Twists.
+導演剪輯版：片尾之後的新房間和改動。設定，冒險，變化。
+
+Needs the story cleared.
+需要通關劇情。
+
+Chapter select: each chapter's stamp, best time and a fair kit. Settings, Modes, Story.
+章節選擇：每章的印章、最佳用時和公平的裝備。設定，模式，劇情。
+
+Champions' medals: three medals a team in the exhibition matches, and a gauntlet. Settings, Modes, Battles.
+冠軍獎牌：表演賽中每隊三枚獎牌，外加一輪連戰。設定，模式，戰鬥。
+
+With players apart in co-op, the screen can split in two: Settings, Multiplayer, Co-op.
+合作時玩家分開後，螢幕可以一分為二：設定，多人遊戲，合作。
+
+Needs a second player.
+需要第二位玩家。
+
+Paper echoes: faint shapes of other players passing through your room. Settings, Multiplayer.
+紙片回聲：其他玩家淡淡的身影從你的房間經過。設定，多人遊戲。
+
+A room can go on without its host, be passed to a guest, or let each play their own game: Settings, Multiplayer.
+房間可以在沒有房主的情況下繼續、交給來賓，或讓每個人玩自己的遊戲：設定，多人遊戲。
+
+Needs an online room played.
+需要玩過連線房間。
+
+A shuffled adventure on a new file: items and badges in new places. Settings, Adventure, Randomizer.
+在新存檔上進行打亂的冒險：道具和徽章出現在新地點。設定，冒險，隨機器。
+
+Archipelago: one adventure shared with other games and players, no mod needed. Settings, Adventure, Randomizer.
+Archipelago：與其他遊戲和玩家共享的一場冒險，無需 Mod。設定，冒險，隨機器。
+
+Help with action commands, text size, reading aloud and more: Settings, Accessibility.
+動作指令、文字大小、朗讀等輔助：設定，輔助功能。
+
+Mods and texture packs from the mods folder: Settings, Games and mods, Mods.
+來自 mods 資料夾的 Mod 和材質包：設定，遊戲與模組，模組。
+
+Bros. Attacks: Mario and Luigi's combo moves, from the Bros. entry in battle. Settings, Multiplayer.
+兄弟招式：瑪利歐和路易吉的組合技，在戰鬥中透過「兄弟」項使用。設定，多人遊戲。
+
+Needs Brothers mode on.
+需要開啟兄弟模式。
+
+The cast can take a bow after the credits, your adventure summed up: Settings, Modes, Story.
+片尾之後，演員們會謝幕，總結你的冒險：設定，模式，劇情。
+
+Needs chapter 8 reached.
+需要到達第8章。
+
+
+# Spin Dash without a ROM (0.6.0, discover_pc.c)
+Spin Dash: a tap of {L} and Mario dashes forward spinning. Settings, Adventure.
+旋轉衝刺：輕按 {L}，瑪利歐就會旋轉著向前衝刺。設定、冒險。
+
+No need to change your clock for the Happy Lottery: Settings, Tools, Edit the file, Lottery editor.
+Happy 彩票不必改動時鐘：設定，工具，編輯存檔，彩票編輯器。
+
+Needs a lottery ticket.
+需要一張彩票。
+
+# the item editor in Things to try (Discord #testers 11-26: found only by search)
+Give Mario any item, badge or key item (counts as practice): Settings, Tools, Edit the file, Items.
+給瑪利歐任意道具、徽章或重要道具（算作練習）：設定，工具，編輯存檔，道具。
+
+Your remake's files are linked: its characters and menus are on. Settings, Graphics.
+你的重製版檔案已連接：其角色和選單已開啟。設定，圖形。

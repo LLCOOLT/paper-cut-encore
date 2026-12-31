@@ -1,0 +1,119 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0 Team attacks v2: the Bros. Attacks with a job each (port/src/common/bros_attacks_pc.c), the duo moves' jobs (the Lab team_attacks, port/src/common/duo_pc.c), the dojo's Team attacks (Deutsch)
+
+Leapfrog Stomp
+跳馬踩踏
+
+Catapult Hammer
+彈射鎚擊
+
+Pinwheel Line
+風車連線
+
+Ember Fan
+火焰扇風
+
+Fault Line
+斷層地震
+
+Piggyback Smash
+騎肩重擊
+
+Spotlight Encore
+聚光安可
+
+The brothers stomp in turn, faster\nand faster. Cheap; keep the chain going!
+兄弟輪流踩踏，越來越快。\n消耗少；保持連擊！
+
+One hammer flings the other high.\nGrounds fliers; reaches the ceiling.
+一人用鎚子把另一人高高拋起。\n擊落飛行敵人；能打到天花板。
+
+Spin from enemy to enemy down the\nline. Pierces Defense.
+沿著佇列從一個敵人旋轉到下一個。\n無視防禦力。
+
+Mash to fan the Fire Flower's\nflames onto every enemy. Burns!
+連打，把 Fire Flower 的火焰扇向\n所有敵人。燒傷！
+
+Slam in turn, then together: a\nquake that flips shells.
+輪流重擊，再一起重擊：\n引發能掀翻龜殼的地震。
+
+Ride your brother's shoulders and\nhammer from above. Safe from spikes.
+騎在兄弟肩上從上方鎚擊。\n不怕尖刺。
+
+Strike Stylish poses in turn. Each\none wins the crowd's Star Power.
+輪流擺出華麗姿勢。每一次\n都能贏得觀眾的 Star Power。
+
+{A} is Mario's, {B} Luigi's: press as he lands, or hold and let go as the meter fills!
+{A} 是瑪利歐的，{B} 是路易吉的：在他落地時按下，或按住並在計量表滿時鬆開！
+
+Your own {A}: press as your brother lands, or hold and let go as the meter fills!
+你自己的 {A}：在兄弟落地時按下，或按住並在計量表滿時鬆開！
+
+Mash {A} and {B} to fan the flames!
+連打 {A} 和 {B} 扇旺火焰！
+
+Both players mash {A} to fan the flames!
+兩名玩家都連打 {A} 扇旺火焰！
+
+{A} on Mario's slams, {B} on Luigi's, then both at once!
+瑪利歐重擊時按 {A}，路易吉重擊時按 {B}，最後兩個一起按！
+
+Press {A} on your brother's slams, then both together!
+在兄弟重擊時按 {A}，最後一起按！
+
+Press {A} as Mario's pose peaks and {B} as Luigi's!
+瑪利歐的姿勢到頂點時按 {A}，路易吉的到頂點時按 {B}！
+
+Press {A} as your brother's pose peaks!
+在兄弟的姿勢到頂點時按 {A}！
+
+Goombella finds the weak spot: her\nbonk after Mario's pierces Defense.
+Goombella 找到弱點：她在瑪利歐之後\n的頭鎚無視防禦力。
+
+Mash together, then both stomp. It\npierces Defense and can daze.
+一起連打，再一起踩踏。\n無視防禦力，還能使敵人暈眩。
+
+Koops's shell cracks the armour as\nMario lands: Defense -1.
+Koops 的龜殼在瑪利歐落地時\n擊碎護甲：防禦力 -1。
+
+Shell and hammer at once: flips\nshells, cracks Defense, can daze.
+龜殼與鎚子同時出擊：掀翻龜殼、\n擊碎防禦，還能使敵人暈眩。
+
+Yoshi pounds it first, then Mario.\nNever misses; reaches fliers.
+耀西先猛擊，然後是瑪利歐。\n必定命中；能打到飛行敵人。
+
+Mash, then pound it hard. Never\nmisses; lowers its Attack.
+連打，然後用力猛擊。必定\n命中；降低敵人攻擊力。
+
+Mash, then Flurrie's gust slams it\ndown: fliers fall to the ground.
+連打，然後 Flurrie 的狂風將敵人\n砸下：飛行敵人掉到地面。
+
+Flurrie's slam knocks fliers down\nand can put the enemy to sleep.
+Flurrie 的重擊能擊落飛行敵人，\n還能讓敵人睡著。
+
+Vivian's Shade Fist and Mario's\nhammer: fire, for icy foes. Burns.
+Vivian 的 Shade Fist 加瑪利歐的\n鎚子：火焰剋制冰系敵人。燒傷。
+
+Mash: Vivian's fire and Mario's\nhammer. Can't be guarded; burns.
+連打：Vivian 的火焰和瑪利歐的\n鎚子。無法防禦；燒傷。
+
+Mash to light the fuse: the blast\nflips shells, safe from fiery foes.
+連打點燃引信：爆炸掀翻龜殼，\n不怕火焰敵人。
+
+Bobbery's big blast as Mario lands:\nflips shells, pierces Defense.
+瑪利歐落地時 Bobbery 的大爆炸：\n掀翻龜殼，無視防禦力。
+
+Ms. Mowz's slap, Mario's hammer.\nA good one wins Star Power.
+Ms. Mowz 的巴掌，瑪利歐的鎚子。\n打得好能贏得 Star Power。
+
+Slap and hammer: wins Star Power\nand can leave the enemy dizzy.
+巴掌加鎚子：贏得 Star Power，\n還能讓敵人頭暈。
+
+Duo moves with a job each
+各有分工的雙人招式
+
+Each partner's duo moves get a role: pierce Defense, crack armour, never miss, ground fliers, fire, flip shells or win Star Power.
+每位同伴的雙人招式都有定位：無視防禦、擊碎護甲、必定命中、擊落飛行敵人、火焰、掀翻龜殼或贏得 Star Power。
+
+Team attacks
+組隊攻擊

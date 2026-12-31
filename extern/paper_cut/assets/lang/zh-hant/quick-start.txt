@@ -1,0 +1,26 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Start in Rogueport (port/src/common/gameplus_pc.c, src/sequence/seq_load.c), in Deutsch: an English line, then its translation, then a blank line.
+
+Start from the beginning
+從頭開始
+
+Start in Rogueport
+從惡棍鎮開始
+
+Start new files in Rogueport
+新存檔從惡棍鎮開始
+
+A new file on the file menu starts with {A} from the beginning, or with {Y} in Rogueport's plaza: the opening skipped (the letter, the ship, the harbour and Lord Crump), Goombella just joined and what the opening gives given. On: {A} starts in Rogueport and {Y} from the beginning. Not offered online or in Console-accurate mode.
+在存檔選單中新建存檔時，按{A}從頭開始，按{Y}則從惡棍鎮廣場開始：跳過開場（信件、船、港口和 Lord Crump），Goombella 剛剛加入，開場給予的東西也已給予。開啟時：{A}從惡棍鎮開始，{Y}從頭開始。連線或主機原樣模式中不提供。
+
+From the beginning
+從頭開始
+
+The whole opening: the letter, the ship and the harbour.
+完整的開場：信件、船和港口。
+
+In the plaza with Goombella: the opening done.
+和 Goombella 在廣場：開場已完成。
+
+New Game
+新遊戲

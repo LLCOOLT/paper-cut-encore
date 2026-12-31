@@ -1,0 +1,102 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Link your Paper Mario 64 ROM (port/settings/features/pm64_link.cpp, port/src/aurora/pm64_aurora.c) (Deutsch)
+# Paper Mario's Spin Dash (0.5.1, GitHub #51: pm64_link.cpp, bindings.cpp)
+
+Link Paper Mario 64
+關聯 Paper Mario64
+
+Your own Paper Mario ROM (US, Japan, Europe or iQue) for the N64 partners. It's read on this device only, into a cache in the user folder (its sprites, text, moves and music); nothing from it is uploaded, and the ROM itself isn't kept. Unlink deletes the cache.
+你自己的 Paper Mario ROM（美版、日版、歐版或 iQue 版），用於 N64 同伴。僅在本裝置上讀取，存入使用者資料夾中的快取（精靈圖、文字、招式和音樂）；不會上傳任何內容，ROM 本身也不會保留。取消關聯會刪除快取。
+
+Paper Mario 64 partners
+Paper Mario64同伴
+
+With your Paper Mario ROM linked: Goombario, Kooper, Bombette, Parakarry, Watt, Sushie, Lakilester and Bow. Each joins you when a TTYD partner does (Goombario with Goombella, Kooper with Koops, Bombette with Bobbery, Parakarry with Yoshi, Lakilester with Flurrie, Sushie and Bow with Vivian, and Watt, in Ms. Mowz's place, after chapter 4 even without her) and takes that partner's place and field ability, with their own moves in battle. Chosen on the Partner wheel. Online, only when everyone has the ROM linked.
+關聯 Paper Mario ROM 後：Goombario、Kooper、Bombette、Parakarry、Watt、Sushie、Lakilester 和 Bow。每位在對應的 TTYD 同伴加入時加入你（Goombario 隨 Goombella，Kooper 隨 Koops，Bombette 隨 Bobbery，Parakarry 隨耀西，Lakilester 隨 Flurrie，Sushie 和 Bow 隨 Vivian，Watt 代替 Ms. Mowz，在第4章之後加入，即使沒有她也一樣），並接替該同伴的位置和場景能力，戰鬥中使用自己的招式。在同伴輪盤中選擇。連線時僅當所有人都關聯了 ROM 才可用。
+
+Paper Mario 64 partners from the start
+從一開始就有 Paper Mario64同伴
+
+They're on the Partner wheel as soon as their TTYD partners have joined, without the notices.
+對應的 TTYD 同伴一加入，他們就會出現在同伴輪盤中，不顯示通知。
+
+Not linked.
+未關聯。
+
+Linked: Paper Mario (%s).
+已關聯：Paper Mario（%s）。
+
+Linked: Paper Mario (%s). The ROM itself isn't kept.
+已關聯：Paper Mario（%s）。ROM 本身不會保留。
+
+Choose your Paper Mario ROM...
+選擇你的 Paper Mario ROM……
+
+Link another ROM...
+關聯另一個 ROM……
+
+Unlink
+取消關聯
+
+Unlinked: the cache is deleted.
+已取消關聯：快取已刪除。
+
+Nintendo 64 ROM
+Nintendo 64 ROM
+
+That file isn't an N64 ROM.
+該檔案不是 N64 ROM。
+
+The ROM is too short.
+ROM 太短。
+
+The cache couldn't be written in the user folder.
+無法在使用者資料夾中寫入快取。
+
+The cache couldn't be written in the user folder (is it full?).
+無法在使用者資料夾中寫入快取（空間已滿？）。
+
+The cache couldn't be put in place in the user folder.
+無法將快取放到使用者資料夾中。
+
+iQue
+iQue
+
+The Paper Mario 64 partners are on in one game only: every player needs their own Paper Mario ROM linked and the partners on, or every player off.
+Paper Mario64同伴在同一場遊戲中只能統一開啟：每位玩家都需要關聯自己的 Paper Mario ROM 並開啟同伴，或者所有玩家都關閉。
+
+Field abilities
+場景能力
+
+Like their partner
+與對應同伴相同
+
+Full: Parakarry's flutter flies three times as far, Lakilester floats over spikes and lava unhurt, and Sushie carries Mario across deep water, so some parts of the game can be skipped (never to a place with no way back). Like their partner: each reaches only what the TTYD partner in their place does (Watt's light and sparks stay).
+完整：Parakarry 的振翅能飛三倍遠，Lakilester 能毫髮無傷地飄過尖刺和岩漿，Sushie 能載著瑪利歐渡過深水，因此可以跳過遊戲的某些部分（絕不會到達無法返回的地方）。與對應同伴相同：每位只能到達其所代替的 TTYD 同伴能到達的地方（Watt 的照明和電火花保留）。
+
+%s joined too!
+%s 也加入了！
+
+That file is too big to be a Paper Mario ROM.
+該檔案太大，不可能是 Paper Mario ROM。
+
+Not while playing online: link or unlink once the session is over.
+連線遊戲中無法使用：請在連線結束後再關聯或取消關聯。
+
+Reading the ROM...
+正在讀取 ROM……
+
+Spin Dash
+旋轉衝刺
+
+Mario dashes forward spinning, with Z on the keyboard or a tap of L (Spin Dash in Bindings). With your Paper Mario ROM linked and its sounds on, it's Paper Mario's spin; with Paper Mario 64 badges on, Rowf sells badges that improve it.
+瑪利歐旋轉著向前衝刺，用鍵盤 Z 或輕按 L（按鍵綁定中的「旋轉衝刺」）。關聯 Paper Mario ROM 並開啟其音效後，就是 Paper Mario 的旋轉；開啟 Paper Mario64徽章後，Rowf 會出售強化它的徽章。
+
+Pixls are on in one game only: every player needs their own Super Paper Mario disc linked and Pixls on, or every player off.
+僅一方遊戲啟用了像素精靈：所有玩家都需要關聯自己的《超級紙片瑪利歐》光碟並開啟像素精靈，或全部關閉。
+
+Paper Mario 64 partners or Pixls differ between players: every player needs the same linked games on or off.
+玩家之間的《紙片瑪利歐64》夥伴或像素精靈設定不一致：所有玩家必須開啟或關閉相同的關聯遊戲。
+
+Paper Mario 64 partners: changed once the session is over.
+Paper Mario64同伴：連線結束後才會更改。

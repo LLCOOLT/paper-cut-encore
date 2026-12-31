@@ -1,0 +1,7 @@
+# Remake characters over a mod's character (port/src/common/remake_3d_pc.c's notice, port/settings/features/mods_manager.cpp's card): an English line, then its translation, then a blank line.
+
+Remake characters is covering a mod's character. Turn it off in Settings > Graphics > Remake look and HD.
+重製版角色遮住了模組的角色：請在 設定 > 圖形 > 重製版外觀與高畫質 中關閉。
+
+Remake characters is on: it draws the remake's models over this mod's characters. Switch it off in Settings > Graphics > Remake look and HD to see them.
+重製版角色已開啟：它會用重製版的模型蓋住此模組的角色。在 設定 > 圖形 > 重製版外觀與高畫質 中關閉即可看到。

@@ -1,0 +1,20 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The mouse camera (port/settings/features/view.cpp): an English line, then its translation, then a blank line.
+
+Mouse camera
+滑鼠鏡頭
+
+With the free camera on, the mouse turns it too while Mario walks, and the window holds the cursor then; menus and scenes give it back. A middle click centres the camera.
+開啟自由鏡頭時，瑪利歐行走時滑鼠也能轉動鏡頭，此時視窗會鎖定游標；選單和過場時釋放。中鍵點擊使鏡頭居中。
+
+Mouse camera speed
+滑鼠鏡頭速度
+
+How far the camera turns for a move of the mouse.
+滑鼠移動一下鏡頭轉動的幅度。
+
+Invert mouse camera
+反轉滑鼠鏡頭
+
+Moving the mouse up moves the camera out and higher.
+滑鼠上移時鏡頭拉遠並升高。

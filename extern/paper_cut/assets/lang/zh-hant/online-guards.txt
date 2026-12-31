@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# online-guards: see tools/port/gen_lang.py
+
+Removed: the host removed you from the room.
+已移出：房主把你移出了房間。
+
+The relay is holding this network's tries back a moment: it tries again by itself.
+中繼伺服器正暫時限制此網路的嘗試：稍後會自動重試。
+
+The relay closed the connection: this game sent too much at once.
+中繼伺服器關閉了連線：此遊戲一次傳送的資料過多。

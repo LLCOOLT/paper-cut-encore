@@ -1,0 +1,8 @@
+# Paper Cut: Raid: fight a past boss: an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+Fight a past boss
+挑戰過往的頭目
+
+Any of the six bosses again, here and offline, with this week's rules: left and right pick the boss, it begins once the menu is closed. A win counts for every boss beaten.
+六個頭目中的任何一個都可以再次挑戰，在這裡離線進行，採用本週規則：左右選擇頭目，關閉選單後開始。獲勝會計入每一個已擊敗的頭目。

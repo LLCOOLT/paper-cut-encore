@@ -29,7 +29,7 @@ const char MARK[] = "MENU_LANGUAGE_MARK";
 
 /** The code of the language that Paper Cut's texts are in, by the numbers of portTrLanguage. */
 std::string GetCode() {
-    static const char* const CODES[] = {"en", "de", "fr", "es", "it", "ja", "pt", "ru", "pl", "nl", "zh-Hans", "ko"};
+    static const char* const CODES[] = {"en", "de", "fr", "es", "it", "ja", "pt", "ru", "pl", "nl", "zh-Hans", "ko", "zh-Hant"};
     const int language = portTrLanguage();
     return language >= 0 && language < static_cast<int>(sizeof(CODES) / sizeof(CODES[0])) ? CODES[language] : "en";
 }
@@ -73,7 +73,7 @@ void Apply() {
     for (const features::Package& package : features::GetPackages()) {
         ReadFile(shared::GetFeatureFile(package.id + "/texts/en.txt"), code != "en");
     }
-    // "zh-Hans" takes zh, then zh-Hans.
+    // "zh-Hans" takes zh, then zh-Hans; "zh-Hant" the same way.
     std::vector<std::string> codes = {code.substr(0, code.find('-'))};
     if (code != codes[0]) {
         codes.push_back(code);

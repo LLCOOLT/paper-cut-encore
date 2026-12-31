@@ -1,4 +1,5 @@
 # DRAFT, review: pending. Machine-assisted Dutch for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, nl/GLOSSARY.md).
+
 # replay: see tools/port/gen_lang.py
 
 Replays
@@ -9,6 +10,9 @@ Neem de invoer van een run op in een klein bestand en speel hem exact af: vanaf 
 
 Record a run's input to a small file, and play it back exactly.
 Neem de invoer van een run op in een klein bestand en speel hem exact af.
+
+The recording ends with the chapter. The replay is saved.
+De opname eindigt met het hoofdstuk. De replay is opgeslagen.
 
 The replay couldn't be saved.
 De replay kon niet worden opgeslagen.

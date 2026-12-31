@@ -1,0 +1,13 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+
+Free camera
+自由視角
+
+In the field, the right stick turns the camera a little around Mario and moves it in or out. Let go and it eases back.
+在野外，右搖桿可讓鏡頭繞瑪利歐稍微轉動，並拉近或拉遠。鬆開後會緩緩復原。
+
+Mirror mode
+鏡像模式
+
+The world flipped left to right, with the stick and D-pad turned around to match while Mario walks. Menus and messages stay readable.
+世界左右翻轉，瑪利歐行走時搖桿和十字鍵也相應反轉。選單和訊息保持可讀。

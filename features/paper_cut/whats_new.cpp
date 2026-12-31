@@ -36,8 +36,9 @@ const char portWhatsNewVersion[] = PCE_VERSION;
 const char portWhatsNewBuild[] = PCE_VERSION;
 
 const PortWhatsNewLine portWhatsNewHighlights[] = {
-    LINE(PORT_WHATS_NEW_ITEM, "Paper Cut's settings, modes and extras in the remake itself."),
-    LINE(PORT_WHATS_NEW_ITEM, "As long as you change none, the game is as it always was."),
+    LINE(PORT_WHATS_NEW_ITEM, "Menus in Traditional Chinese, and fan translations of the game under Text language."),
+    LINE(PORT_WHATS_NEW_ITEM, "The game and its update can stay in two folders, and a RomFS image or a .nup works too."),
+    LINE(PORT_WHATS_NEW_ITEM, "The game no longer closes in rooms where no partner is with Mario."),
 };
 const int portWhatsNewHighlightCount = std::size(portWhatsNewHighlights);
 

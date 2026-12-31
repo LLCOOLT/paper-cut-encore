@@ -500,6 +500,10 @@ stdfs::path GetDumpFolder() { return pce::shared::GetSaveFolder() / "texture_dum
 
 extern "C" {
 
+// (the list is read when it is asked for: shared::ReadLines waits for one that another program holds)
+int portModsListAgain(void) { return 0; }
+int portModsListUnread(void) { return 0; }
+
 int portModsCount(void) {
     Get(0);
     return static_cast<int>(s_Mods.size());

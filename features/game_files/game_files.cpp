@@ -23,8 +23,8 @@ const size_t FOUND_MAX = 60;
 const size_t NAME_LENGTH = 24;  // what a row has room for beside the kind
 
 // The labels of the kinds; LABEL_ABOUT says more. In the order of Kind.
-const char* const LABELS[] = {"", "GAME_FILES_THIS_GAME", "GAME_FILES_OLD_VERSION", "GAME_FILES_OTHER_VERSION", "GAME_FILES_CONSOLE_PACKAGE",
-                              "GAME_FILES_PM64", "GAME_FILES_CARTRIDGE", "GAME_FILES_SPM", "GAME_FILES_SPM_PLAIN", "GAME_FILES_TTYD",
+const char* const LABELS[] = {"", "GAME_FILES_THIS_GAME", "GAME_FILES_OLD_VERSION", "GAME_FILES_OTHER_VERSION", "GAME_FILES_UPDATE",
+                              "GAME_FILES_CONSOLE_PACKAGE", "GAME_FILES_PM64", "GAME_FILES_CARTRIDGE", "GAME_FILES_SPM", "GAME_FILES_SPM_PLAIN", "GAME_FILES_TTYD",
                               "GAME_FILES_DISC", "GAME_FILES_DAMAGED"};
 
 struct Found {

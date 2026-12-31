@@ -1,0 +1,215 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0's mod and practice tools (port/settings/features/lua_console.cpp, practice_states.cpp, dev_view.cpp, obs_overlay.cpp; the game's sides in port/src/aurora): an English line, then its translation, then a blank line.
+
+Lua dev mode: fix the file and the mod reloads by itself.
+Lua 開發模式：修正檔案後，模組會自動重新讀取。
+
+Lua dev mode: reloaded.
+Lua 開發模式：已重新讀取。
+
+Lua dev mode
+Lua 開發模式
+
+For mod makers: a folder Lua mod reloads as soon as its files change, and its errors stay on screen until fixed. Not online or in a replay.
+面向模組作者：資料夾形式的 Lua 模組在檔案更改後立即重新讀取，錯誤會留在螢幕上直到修正。連線或重播中不可用。
+
+Practice state saved (%zu MiB, %llu ms)
+已儲存練習存檔（%zu MiB，%llu ms）
+
+Practice state loaded (%llu ms)
+已讀取練習存檔（%llu ms）
+
+Practice states: not in a replay.
+練習存檔：重播中不可用。
+
+Practice states: not while playing online.
+練習存檔：連線遊玩時不可用。
+
+Give the state a name first.
+請先為存檔命名。
+
+Practice state "%s" saved.
+已儲存練習存檔「%s」。
+
+Practice states: only in the field with Mario free to move here.
+練習存檔：僅限在場景中、瑪利歐可自由移動時。
+
+Practice state "%s" isn't there any more.
+練習存檔「%s」已不存在。
+
+That isn't a practice state file.
+這不是練習存檔檔案。
+
+That state is of another release of the game (%s).
+該存檔屬於遊戲的另一個版本（%s）。
+
+"%s" was saved in a battle or a scene: it loads only in the run that made it.
+「%s」是在戰鬥或過場中儲存的：只能在建立它的那次遊玩中讀取。
+
+Practice states: only in the field, a battle or the title.
+練習存檔：僅限場景、戰鬥或標題畫面。
+
+Practice state "%s" loaded (from its save).
+已讀取練習存檔「%s」（從其存檔）。
+
+Practice states: one at a time.
+練習存檔：一次一個。
+
+Practice state "%s" loaded.
+已讀取練習存檔「%s」。
+
+Practice state "%s" saved, for this run only (a battle or a scene).
+已儲存練習存檔「%s」，僅限本次遊玩（戰鬥或過場）。
+
+Practice state "%s" couldn't be written in the user folder.
+無法在使用者資料夾中寫入練習存檔「%s」。
+
+That isn't a practice state file of this release of the game.
+這不是此遊戲版本的練習存檔檔案。
+
+The state couldn't be written in the user folder.
+無法在使用者資料夾中寫入存檔。
+
+Imported "%s" into %s.
+已將「%s」匯入到 %s。
+
+State exported.
+已匯出存檔。
+
+The state couldn't be exported there.
+無法匯出到那裡。
+
+Exact (this run)
+精確（本次遊玩）
+
+From its save
+從其存檔
+
+Gone (battle or scene)
+已失效（戰鬥或過場）
+
+Export...
+匯出...
+
+Delete it?
+刪除嗎？
+
+Save here
+儲存到這裡
+
+Import a state file...
+匯入存檔檔案...
+
+Paper Cut practice state
+Paper Cut 練習存檔
+
+A state for each trick, by name, in folders. This run keeps the newest few exactly; another run, or someone you send the file to, loads a field state from its save, with Mario where he stood. Not online or in a replay.
+每個技巧一個存檔，按名稱分資料夾存放。本次遊玩會精確保留最新的幾個；在其他遊玩中，或你傳送檔案的對象，會從其存檔讀取場景存檔，瑪利歐位於原處。連線或重播中不可用。
+
+Name (the trick)
+名稱（技巧）
+
+No practice states yet: give one a name and Save here.
+還沒有練習存檔：取個名字，然後「儲存到這裡」。
+
+Practice states
+練習存檔
+
+Named save states, one per trick, in folders: save and load them here, or share them as files.
+命名的即時存檔，每個技巧一個，按資料夾存放：在這裡儲存和讀取，或以檔案分享。
+
+Not while playing online.
+連線遊玩時不可用。
+
+Collision
+碰撞
+
+Loading zones
+傳送區
+
+Hitboxes
+判定框
+
+Collision: light blue walls and floors, red hurts (spikes, lava, deep water), blue shallow water, yellow blocks and other objects, grey what Mario walks through. Hitboxes: Mario white, enemies red, other characters orange.
+碰撞：淺藍為牆壁和地面，紅色會受傷（尖刺、岩漿、深水），藍色為淺水，黃色為磚塊和其他物體，灰色為瑪利歐可穿過的東西。判定框：瑪利歐白色，敵人紅色，其他角色橙色。
+
+Noclip: on
+穿牆：開
+
+Noclip: off
+穿牆：關
+
+Fly through the room: the stick moves Mario, A rises, B sinks, R is faster. Counts as practice.
+在房間中飛行：搖桿移動瑪利歐，A 上升，B 下降，R 加速。算作練習。
+
+This room's exits and triggers
+這個房間的出口和觸發器
+
+Developer view
+開發者檢視
+
+The room's collision, triggers, loading zones and hitboxes drawn over the field, through the walls. Counts as a rule change; off online.
+房間的碰撞、觸發器、傳送區和判定框繪製在場景上，可透過牆壁看到。算作規則更改；連線時關閉。
+
+Developer tools
+開發者工具
+
+What the developer view draws, and noclip: Mario flies through the room.
+開發者檢視繪製的內容，以及穿牆：瑪利歐可在房間中飛行。
+
+Personal best
+個人最佳
+
+Runs
+挑戰次數
+
+Wins
+勝利次數
+
+Best floor
+最佳層數
+
+Daily run
+每日挑戰
+
+Fastest win
+最快勝利
+
+Turn the OBS overlay on above, then add its address as a Browser source.
+先在上方開啟 OBS 疊加層，然後將其位址新增為瀏覽器來源。
+
+That port is taken (or there is no network): pick another.
+該連接埠已被佔用（或沒有網路）：請換一個。
+
+The OBS overlay isn't in the browser.
+瀏覽器版沒有 OBS 疊加層。
+
+In OBS: Sources, +, Browser, and this address (width 640, height 480):
+在 OBS 中：來源，+，瀏覽器，以及此位址（寬 640，高 480）：
+
+One panel alone: add input, timer, splits, run or rogue after the slash (/splits). ?scale=1.5 makes it bigger.
+僅單個面板：在斜槓後加 input、timer、splits、run 或 rogue（/splits）。?scale=1.5 可放大。
+
+From another device on this network: http://%s:%d/
+從此網路上的其他裝置：http://%s:%d/
+
+OBS overlay
+OBS 疊加層
+
+Serves a page on this computer for a streaming program's browser source: your inputs, timer, splits and run, kept up to date.
+在本機上提供一個網頁，供直播軟體的瀏覽器來源使用：你的輸入、計時器、分段和挑戰，即時更新。
+
+OBS overlay port
+OBS 疊加層連接埠
+
+The port its address uses (18934 unless it's taken).
+其位址使用的連接埠（預設 18934，被佔用時除外）。
+
+OBS overlay for other devices
+其他裝置的 OBS 疊加層
+
+Lets other devices on your network open the overlay too, such as a second computer that streams. Off: this computer only.
+讓網路上的其他裝置也能開啟疊加層，例如用於直播的第二台電腦。關：僅本機。
+
+OBS overlay's address
+OBS 疊加層位址

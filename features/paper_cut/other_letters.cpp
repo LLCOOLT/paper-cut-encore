@@ -19,6 +19,7 @@
 #include "fs/memory.h"
 #include "outline_font.h"
 #include "port/tr.h"
+#include "script/game.h"
 
 extern "C" {
 extern const unsigned char portFontNoto[];
@@ -32,11 +33,12 @@ using nn::font::Glyph;
 
 const s32 MESSAGES = 0, OUTLINES = 1;  // among the font files
 const size_t SECOND = 16;  // where a pair keeps its second font, behind its first 8 bytes (font_Font.h)
-const int POLISH = 8, CHINESE = 10, KOREAN = 11;  // by the numbers of portTrLanguage
+const int POLISH = 8, CHINESE = 10, KOREAN = 11, TAIWANESE = 12;  // by the numbers of portTrLanguage
 const int FIRST_LENT = 5;  // Japanese: those before it, and Portuguese and Dutch, have all their letters in every font
 
 /** The game's outlines for a menu language; those of the languages that aren't here are in its font for Europe. */
 const s32 STYLES[] = {2, 4, 5};  // among the font files: the letters of titles, of buttons, and of large buttons
+const s32 PAIRS[] = {3, 5, 6};   // the pair fonts that the Chinese and the Korean game has in their place (font/manager.cpp)
 const int STYLE_COUNT = static_cast<int>(std::size(STYLES));
 const struct {
     int language;
@@ -45,6 +47,7 @@ const struct {
     {5, "contents:/font/YoshiFont_JP.bfotf"},
     {CHINESE, "contents:/font/cn/YoshiFont_CN.bfttf"},
     {KOREAN, "contents:/font/kr/YoshiFont_KR.bfttf"},
+    {TAIWANESE, "contents:/font/tw/YoshiFont_TW.bfttf"},
 };
 
 /**
@@ -71,17 +74,24 @@ public:
     bool IsBorderEffectEnabled() const override { return m_Own->IsBorderEffectEnabled(); }
     void SetAlternateChar(uint32_t code) override { m_Own->SetAlternateChar(code); }
 
-    bool HasGlyph(uint32_t c) const override { return m_Own->HasGlyph(c) || find(c) != nullptr; }
+    bool HasGlyph(uint32_t c) const override {
+        c = ToSpace(c);
+        return m_Own->HasGlyph(c) || find(c) != nullptr;
+    }
     int GetKerning(uint32_t c0, uint32_t c1) const override {
+        c0 = ToSpace(c0);
+        c1 = ToSpace(c1);
         const Font *const first = choose(c0), *const second = choose(c1);
         return first == second ? first->GetKerning(c0, c1) : 0;
     }
     int GetCharWidth(uint32_t c) const override {
+        c = ToSpace(c);
         Glyph glyph;
         const Font* const font = choose(c);
         return font != m_Own && (m_IsTitle || pce::paper_cut::IsSpreadLetter(c)) && GetGlyph(&glyph, c) ? glyph.charWidth : font->GetCharWidth(c);
     }
     bool GetGlyph(Glyph* glyph, uint32_t c) const override {
+        c = ToSpace(c);
         const Font* const font = choose(c);
         const bool isThere = font->GetGlyph(glyph, c);
         if (font != m_Own) {
@@ -107,6 +117,9 @@ private:
     static const int GAP = 2;    // beside a letter, of the 50 that a line is high
     static const int UNIT = 64;  // the size of a letter as its font has it
 
+    /** French has spaces that no line may break at before some marks; the game's fonts only know the plain one. */
+    static uint32_t ToSpace(uint32_t c) { return c == 0xa0 || c == 0x202f ? ' ' : c; }
+
     int getSize(const Font* font) const {
         const int own = m_Own->GetBaselinePos(), lent = font->GetBaselinePos();
         return own > 0 && lent > 0 ? std::clamp(own * UNIT / lent, UNIT / 2, 3 * UNIT) : UNIT;
@@ -131,6 +144,22 @@ private:
         return other != nullptr ? other : m_Own;
     }
 };
+
+bool HasAllLetters(int language) { return language < FIRST_LENT || language == 6 || language == 9; }
+
+/** The game's language has pairs for the buttons and titles. */
+bool IsPairLanguage() {
+    switch (static_cast<s32>(sys::g_Language)) {
+    case nn::settings::Language_Chinese:
+    case nn::settings::Language_SimplifiedChinese:
+    case nn::settings::Language_Taiwanese:
+    case nn::settings::Language_TraditionalChinese:
+    case nn::settings::Language_Korean:
+        return true;
+    default:
+        return false;
+    }
+}
 
 LendingFont s_Font, s_Styles[STYLE_COUNT];
 font::FontFile* s_File = nullptr;
@@ -175,10 +204,16 @@ pce::features::EachFrame s_Frame([] {
     Font* const others[3] = {GetFont(s_File), fonts->m_Files[OUTLINES]->getFont(), language == POLISH ? s_Polish : nullptr};
     for (int i = 0; i < STYLE_COUNT; i++) {
         font::FontFile* const file = fonts->m_Files[STYLES[i]];
-        s_Styles[i].m_Own = file != nullptr ? file->getFont() : nullptr;
-        memcpy(s_Styles[i].m_Others, others, sizeof(others));
+        const bool isPaired = IsPairLanguage();
+        s_Styles[i].m_Own = isPaired ? &fonts->pairFont(PAIRS[i]) : file != nullptr ? file->getFont() : nullptr;
+        if (HasAllLetters(language)) {
+            std::fill(std::begin(s_Styles[i].m_Others), std::end(s_Styles[i].m_Others), nullptr);
+        } else {
+            memcpy(s_Styles[i].m_Others, others, sizeof(others));
+        }
         s_Styles[i].m_IsTitle = true;
-        s_Styles[i].m_LendsWhole = language == CHINESE || language == KOREAN;
+        // (In the Chinese or Korean game its own titles have to stay as they are drawn: only the letters that are missing are lent.)
+        s_Styles[i].m_LendsWhole = !isPaired && (language == CHINESE || language == KOREAN || language == TAIWANESE);
     }
     u8* const pair = fonts->pairFont(0).storage_08 + SECOND;
     Font* second;
@@ -198,7 +233,7 @@ pce::features::EachFrame s_Frame([] {
 }  // namespace
 
 const Font* pce_LendLetters(u32 file, const Font* own) {
-    if (s_Language < FIRST_LENT || s_Language == 6 || s_Language == 9) {
+    if (s_Language <= 0) {
         return own;
     }
     for (int i = 0; i < STYLE_COUNT; i++) {

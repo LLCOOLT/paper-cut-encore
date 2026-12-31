@@ -184,6 +184,12 @@ static bool HasAnime(ChrHandle handle, const as::string& anime, bool other) {
 /** The name of a character's animation on channel `index`. */
 static as::string GetAnimeName(ChrHandle handle, s32 index) {
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (handle.get() == nullptr) {
+        return as::string("");
+    }
+#endif
     return as::string(handle->m_ModelLoads.m_AnimeNames[index].c_str());
 }
 
@@ -423,6 +429,12 @@ static void FixAnime(ChrHandle handle, bool is_fix) {
 /** Whether a character is kept in its present animation. */
 static bool IsFixAnime(ChrHandle handle) {
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (handle.get() == nullptr) {
+        return false;
+    }
+#endif
     return handle->m_FixAnime;
 }
 

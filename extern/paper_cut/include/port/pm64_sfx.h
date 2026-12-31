@@ -28,12 +28,12 @@ extern "C" {
  *        CALL(evt_snd_sfxon, STRING("SOUND_BOW_UNSEEN|SFX_AUDIENCE_TELESA_INVISIBLE1"), 0)
  *    With a ROM linked and "pm64_sfx" on, PM64's SOUND_BOW_UNSEEN plays, with the stand-in's timing, 3D
  *    placement, volume, fades and stop (it runs silently underneath). Otherwise the stand-in plays, as before.
- *    The names are listed in core/include/port/pm64_sound_ids.h;
- *    a name with LOOP in it loops until the game's sound is stopped (psndSFXOff).
+ *    The names are our own (port/include/port/pm64_sound_ids.h, from tools/port/pm64_sounds.tsv); any other sound
+ *    goes by its number, SOUND_0x2019. One with LOOP in its name goes on until the game's sound is stopped (psndSFXOff).
  * 2. From C, with no stand-in (centred, volume 0-127): portPm64SfxPlayName("SOUND_BOW_BOO", 100), or
  *    portPm64SfxPlay(PM64_SOUND_BOW_BOO, 100) with port/pm64_sound_ids.h's constants. */
 
-/* name's PM64 sound id ("SOUND_BOW_SLAP", "PM64_SOUND_BOW_SLAP" or "BOW_SMACK"), 0 if there is none */
+/* name's PM64 sound id ("SOUND_BOW_SLAP", "PM64_SOUND_BOW_SLAP" or "BOW_SLAP"), 0 if there is none */
 unsigned portPm64SfxId(const char* name);
 /* id's name without "SOUND_", or NULL */
 const char* portPm64SfxName(unsigned id);

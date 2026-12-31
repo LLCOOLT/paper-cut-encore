@@ -398,11 +398,13 @@ GAME_FILES_LOOKING = Esamino i file...
 GAME_FILES_THIS_GAME = questo gioco, estratto
 GAME_FILES_THIS_GAME_ABOUT = Il Portale Millenario per Nintendo Switch,\nversione 1.0.1. È quella che il programma usa.
 GAME_FILES_OLD_VERSION = questo gioco, 1.0.0
-GAME_FILES_OLD_VERSION_ABOUT = Il Portale Millenario per Nintendo Switch,\nversione 1.0.0. Serve la versione 1.0.1:\nestrai il gioco con il suo aggiornamento.
+GAME_FILES_OLD_VERSION_ABOUT = Il Portale Millenario per Nintendo Switch,\nversione 1.0.0. Il programma la usa come la\nversione 1.0.1.
 GAME_FILES_OTHER_VERSION = questo gioco, versione ignota
-GAME_FILES_OTHER_VERSION_ABOUT = Il Portale Millenario per Nintendo Switch, ma non\nin versione 1.0.1, o mancano dei file.
+GAME_FILES_OTHER_VERSION_ABOUT = Il Portale Millenario per Nintendo Switch, ma non\nin versione 1.0.0 o 1.0.1, o mancano dei file.
+GAME_FILES_UPDATE = l'aggiornamento di questo gioco
+GAME_FILES_UPDATE_ABOUT = L'aggiornamento alla versione 1.0.1, senza il\ngioco. Nel launcher si aggiunge alla cartella\ndel gioco stesso.
 GAME_FILES_CONSOLE_PACKAGE = Gioco Switch, impacchettato
-GAME_FILES_CONSOLE_PACKAGE_ABOUT = Un gioco Switch impacchettato è cifrato e qui\nnon viene mai aperto. Serve la cartella estratta\ndalla tua copia (il suo RomFS).
+GAME_FILES_CONSOLE_PACKAGE_ABOUT = Un gioco Switch impacchettato è cifrato e qui\nnon viene mai aperto. Servono i file della tua\ncopia: in una cartella, in un'immagine RomFS\nsemplice o in un file .nup.
 GAME_FILES_PM64_ABOUT = Paper Mario per Nintendo 64, %s.\nIl file si può leggere.
 GAME_FILES_CARTRIDGE = un altro gioco N64
 GAME_FILES_CARTRIDGE_ABOUT = Un gioco Nintendo 64, ma non Paper Mario.\nQui non serve a niente.
@@ -1183,6 +1185,10 @@ YOUR_TROUBLES_PAID = Ottieni questo: %s.
 YOUR_TROUBLES_MARK_TURNIN = ! CONSEGNA
 YOUR_TROUBLES_MARK_REQUEST = ? PROBLEMA
 
+GLITZ_CAREER_PAPER_HALL = Gazzetta dello Stadio: "UNA LEGGENDA! Il campione stende %s!"
+GLITZ_CAREER_HALL = Hai battuto %s! Non c'è più nessuno che ti sfidi. Nella Hall of Fame, Mario!
+ONLINE_COPY_OWN = Il tuo file com'era prima di giocare insieme. Sceglilo due volte e questo file vuoto l'avrà.
+YOUR_TROUBLES_NONE = Problemi da giocatori per giocatori.\nNon ce ne sono ancora. Vuoi\nscriverne uno?
 # Taken over from Paper Cut by tools/menu_languages.py; written by hand is what stands above.
 ACHIEVEMENTS_TITLE = Obiettivi
 ADVENTURE_BOOK_DEFEATS = Nemici sconfitti

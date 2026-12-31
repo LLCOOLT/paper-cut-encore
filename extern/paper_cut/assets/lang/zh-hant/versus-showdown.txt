@@ -1,0 +1,251 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# versus-showdown (Glitz Pit Showdown, Champions' medals): see tools/port/gen_lang.py
+
+Glitz Pit Showdown
+鬥技場決戰
+
+Format
+賽制
+
+What Fight! starts: one fight, a best-of set, or a night of bouts for 2 to 4 players.
+「開戰！」開始的內容：一場戰鬥、多局制系列賽，或 2 到 4 名玩家的連夜比賽。
+
+Grubba's cards
+Grubba 的卡牌
+
+Each bout, Grubba draws a rule for both sides: no items, no badges, 1 HP...
+每場比賽，Grubba 為雙方抽一條規則：禁用道具、禁用徽章、1 HP...
+
+Underdog cheer
+弱者加油
+
+In a set, the last bout's loser starts the next with 2 Star Power units and 5 more HP.
+系列賽中，上一場的輸家下一場開始時有 2 格 Star Power 和多 5 點 HP。
+
+Crowd meter
+觀眾計量表
+
+Style the audience pays for fills a side's meter, dull turns drain it. Full: a Star Power unit.
+觀眾喜歡的花樣會填滿一方的計量表，無聊的回合會使其減少。滿時：1 格 Star Power。
+
+How many take part in the night: 2 to 4, two at a time.
+當晚參加的人數：2 到 4 人，每次兩人。
+
+A player's name for the night: A, a click or a tap types it.
+玩家當晚的名字：用 A、點擊或輕點輸入。
+
+Swap sides
+交換陣營
+
+The two sides trade loadouts: the same builds, the other player on each.
+雙方交換配置：同樣的配置，各由另一名玩家操作。
+
+Start the Showdown
+開始決戰
+
+Starts the format above with the Versus battle page's set-up.
+以上方的賽制開始，使用對戰頁面的設定。
+
+Sets won
+贏得的系列賽
+
+Mario's side, then Luigi's, in every set so far.
+迄今每場系列賽中，先瑪利歐一方，後路易吉一方。
+
+Longest run of sets
+最長系列賽連勝
+
+The most sets one side has won in a row.
+一方連續贏得的最多系列賽。
+
+Last champion
+上屆冠軍
+
+Who won the last night of bouts.
+上一個比賽之夜的獲勝者。
+
+Swapped: each side has the other's loadout now.
+已交換：雙方現在使用對方的配置。
+
+Player's name
+玩家名字
+
+The night's champion:
+當晚的冠軍：
+
+Luigi's side took the set:
+路易吉一方贏下了系列賽：
+
+Mario's side took the set:
+瑪利歐一方贏下了系列賽：
+
+Bout
+比賽
+
+Crowd
+觀眾
+
+Plain match
+普通比賽
+
+Badges off
+禁用徽章
+
+Partners sit out
+同伴休息
+
+Boots and hammer only
+僅限靴子和鎚子
+
+Danger!
+危險！
+
+Crowd-pleaser
+觀眾寵兒
+
+Sudden death
+突然死亡
+
+No card this bout: the set-up as it is.
+本場沒有卡牌：按原設定進行。
+
+Both bags are empty this bout.
+本場雙方的道具袋都是空的。
+
+No badges on either side this bout.
+本場雙方都沒有徽章。
+
+Mario and Luigi fight alone this bout.
+本場瑪利歐和路易吉單獨作戰。
+
+Both sides with the plain boots and hammer this bout.
+本場雙方都使用普通的靴子和鎚子。
+
+Both sides start with a third of their HP.
+雙方開始時只有三分之一的 HP。
+
+Both sides start with three units of Star Power.
+雙方開始時都有三格 Star Power。
+
+1 HP each: the first clean hit wins. Guard well!
+各 1 HP：先打中一下的人獲勝。好好防禦！
+
+Best of 3
+三局兩勝
+
+Best of 5
+五局三勝
+
+Winner stays on
+勝者留場
+
+Round robin
+循環賽
+
+Luigi's side wins the set!
+路易吉一方贏得系列賽！
+
+Mario's side wins the set!
+瑪利歐一方贏得系列賽！
+
+Luigi's side takes the bout.
+路易吉一方贏下本場。
+
+Mario's side takes the bout.
+瑪利歐一方贏下本場。
+
+A new champion of the ring!
+擂台的新冠軍誕生！
+
+The round robin is over!
+循環賽結束！
+
+Next bout: pass the controllers!
+下一場：交接控制器！
+
+A night of bouts is for one screen; online, play a set.
+比賽之夜僅限同螢幕；連線時請進行系列賽。
+
+A set: the first side to win 2 bouts takes it. Grubba draws a card each bout.
+系列賽：先贏 2 場的一方獲勝。Grubba 每場抽一張卡。
+
+A set: the first side to win 3 bouts takes it. Grubba draws a card each bout.
+系列賽：先贏 3 場的一方獲勝。Grubba 每場抽一張卡。
+
+Players pass the controllers; the winner stays on. Three straight wins take the belt.
+玩家輪流交接控制器；勝者留場。連贏三場即可獲得冠軍腰帶。
+
+Every pair of players fights once; the most wins take the belt.
+每對玩家各戰一次；勝場最多者獲得冠軍腰帶。
+
+A night at the Glitz Pit: a best-of set between the brothers, or 2 to 4 players passing the controllers, winner stays on or a round robin. Grubba draws a card for each bout, the crowd cheers style, and the record is kept.
+鬥技場之夜：兄弟間的多局制系列賽，或 2 到 4 名玩家交接控制器，勝者留場或循環賽。Grubba 每場抽一張卡，觀眾為花樣歡呼，並保留戰績。
+
+Set it up in the Start menu: Modes, Glitz Pit Showdown, and the Versus battle page's last row.
+在開始選單中設定：模式，鬥技場決戰，以及對戰頁面的最後一行。
+
+Sets won, Mario's side and Luigi's:
+贏得的系列賽，瑪利歐一方和路易吉一方：
+
+Bouts won, Mario's side and Luigi's:
+贏得的比賽，瑪利歐一方和路易吉一方：
+
+Nights:
+比賽之夜：
+
+the last champion:
+上屆冠軍：
+
+Versus as best-of sets or a night of bouts for 2 to 4 players, with Grubba's cards, the crowd meter and a record; once on: Modes > Party.
+以多局制系列賽或 2 到 4 名玩家連夜比賽進行的對戰，附帶 Grubba 的卡牌、觀眾計量表和戰績；開啟後：模式 > 同伴。
+
+Champions' medals
+冠軍獎牌
+
+Exhibition matches with three medals per team (a win, Grubba's condition, Heat) and a champions' gauntlet; once on: Modes > Battles.
+每支隊伍有三枚獎牌的表演賽（勝利、Grubba 的條件、熱度），以及冠軍連戰；開啟後：模式 > 戰鬥。
+
+Exhibition
+表演賽
+
+Grubba's condition
+Grubba 的條件
+
+Heat
+熱度
+
+Champions' gauntlet
+冠軍連戰
+
+The top five teams back to back, no rest between; the Golden Talon last after the credits.
+排名前五的隊伍接連上場，中間不休息；通關後最後是 Golden Talon。
+
+Left and right: a win, Grubba's condition kept, or Heat (the condition, the team stronger).
+左右：勝利、遵守 Grubba 的條件，或熱度（遵守條件，且對手更強）。
+
+A gold medal!
+金牌！
+
+A silver medal!
+銀牌！
+
+A bronze medal!
+銅牌！
+
+Grubba's condition was broken: no medal this time.
+違反了 Grubba 的條件：這次沒有獎牌。
+
+The next champion steps into the ring!
+下一位冠軍走上擂台！
+
+The whole gauntlet beaten!
+整個冠軍連戰全部擊敗！
+
+The top five teams must be ranked below Mario first.
+必須先讓排名前五的隊伍排在瑪利歐之下。
+
+Next bout
+下一場
+
+Bouts won
+贏得的比賽

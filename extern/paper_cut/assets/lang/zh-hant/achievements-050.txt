@@ -1,0 +1,701 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.5.0's achievements (port/src/common/achievements_pc.c) and the page's groups (port/settings/features/achievements.cpp)
+
+Exploration
+探索
+
+Collection
+收集
+
+Secrets
+秘密
+
+A secret: it shows once earned.
+秘密：獲得後顯示。
+
+Goomba Scholar
+Goomba 學者
+
+Have Goombario join you.
+讓 Goombario 加入。
+
+Shell Shocked
+龜殼衝擊
+
+Have Kooper join you.
+讓 Kooper 加入。
+
+Pink and Explosive
+粉紅又爆炸
+
+Have Bombette join you.
+讓 Bombette 加入。
+
+Special Delivery
+特快專遞
+
+Have Parakarry join you.
+讓 Parakarry 加入。
+
+Bright Idea
+靈光一閃
+
+Have Watt join you.
+讓 Watt 加入。
+
+Nanny on Board
+保姆上船
+
+Have Sushie join you.
+讓 Sushie 加入。
+
+On Cloud Nine
+飄飄欲仙
+
+Have Lakilester join you.
+讓 Lakilester 加入。
+
+Boo-tiful
+幽靈美人
+
+Have Bow join you.
+讓 Bow 加入。
+
+Old Friends
+老朋友
+
+Have all eight Paper Mario 64 partners join you.
+讓 Paper Mario 64 的全部八位同伴加入。
+
+Know-It-All
+無所不知
+
+Use Goombario's move in the field.
+在場景中使用 Goombario 的招式。
+
+Shell Game
+龜殼遊戲
+
+Toss Kooper's shell in the field.
+在場景中扔出 Kooper 的龜殼。
+
+Blast Radius
+爆炸半徑
+
+Set off Bombette in the field.
+在場景中引爆 Bombette。
+
+Airmail
+航空郵件
+
+Fly with Parakarry.
+和 Parakarry 一起飛行。
+
+Lights On
+點亮光明
+
+Light the way with Watt.
+用 Watt 照亮道路。
+
+Smooth Sailing
+一帆風順
+
+Swim with Sushie.
+和 Sushie 一起游泳。
+
+Spike Strip
+尖刺之路
+
+Ride Lakilester.
+乘坐 Lakilester。
+
+Now You See Me
+看得見我嗎
+
+Hide with Bow.
+和 Bow 一起隱身。
+
+Playground Bully
+操場霸王
+
+Beat Jr. Troopa.
+打敗 Jr. Troopa。
+
+Four Shells Down
+四殼倒地
+
+Beat the Koopa Bros.
+打敗 Koopa Bros.。
+
+Mummy's the Word
+木乃伊之謎
+
+Beat Tutankoopa.
+打敗 Tutankoopa。
+
+Heart of the Matter
+心之所在
+
+Beat Tubba Blubba.
+打敗 Tubba Blubba。
+
+Toy Box Shake-Up
+玩具箱大亂
+
+Beat General Guy.
+打敗 General Guy。
+
+Hot Potted Plant
+火熱盆栽
+
+Beat Lava Piranha.
+打敗 Lava Piranha。
+
+Blown Away
+一吹而散
+
+Beat Huff N. Puff.
+打敗 Huff N. Puff。
+
+Shattered Ice
+冰晶粉碎
+
+Beat the Crystal King.
+打敗 Crystal King。
+
+Grounded Broom
+掃帚落地
+
+Beat Kammy Koopa.
+打敗 Kammy Koopa。
+
+Koopa King, Again
+再戰庫巴
+
+Beat Paper Mario 64's Bowser.
+打敗 Paper Mario 64 的庫巴。
+
+Seven Stars Saved
+七星得救
+
+Beat all ten Paper Mario 64 bosses.
+打敗 Paper Mario 64 的全部十個頭目。
+
+Two Adventures, One Rush
+兩段冒險，一場連戰
+
+Win a boss rush with the Paper Mario 64 bosses in it.
+在包含 Paper Mario 64 頭目的頭目連戰中獲勝。
+
+Tayce T.'s Apprentice
+Tayce T. 的徒弟
+
+Cook a Paper Mario 64 dish.
+烹飪一道 Paper Mario 64 的料理。
+
+Toad Town Gourmet
+Toad Town 美食家
+
+Cook every Paper Mario 64 dish.
+烹飪 Paper Mario 64 的所有料理。
+
+Rowf's Best Customer
+Rowf 的頭號顧客
+
+Own every badge from Rowf's shop.
+擁有 Rowf 商店的所有徽章。
+
+Mushroom Kingdom Field Guide
+Mushroom Kingdom 野外圖鑑
+
+Meet 20 kinds of Paper Mario 64 enemy.
+遇見 20 種 Paper Mario 64 的敵人。
+
+Know Your Goombas
+Goomba 知多少
+
+Meet every Paper Mario 64 enemy in its Tattle Log.
+在 Tattle Log 中收錄 Paper Mario 64 的所有敵人。
+
+Star Spirit Sighting
+目擊 Star Spirit
+
+See a Star Spirit cheer on a Special move.
+看到 Star Spirit 為 Special Moves 加油。
+
+All Seven Stars
+七星齊聚
+
+See all seven Star Spirits cheer on Special moves.
+看到全部七位 Star Spirit 為 Special Moves 加油。
+
+Two Heads Are Better
+人多力量大
+
+Finish a chapter with two or more players.
+以兩名或更多玩家完成一個章節。
+
+Full Table
+滿座
+
+Play with four players at once.
+四名玩家同時遊戲。
+
+Super Mario Bros.
+超級瑪利歐兄弟
+
+Finish a chapter in Brothers mode.
+在兄弟模式中完成一個章節。
+
+Borrowed Buddy
+借來的夥伴
+
+Have a lent partner join another player.
+讓借出的同伴加入另一位玩家。
+
+From the Cheap Seats
+來自廉價座位
+
+Land a throw from the audience.
+從觀眾席成功投擲一次。
+
+Heckler
+起鬨者
+
+Land 10 throws from the audience.
+從觀眾席成功投擲 10 次。
+
+Expressive
+表情豐富
+
+Use all six emotes.
+使用全部六種表情。
+
+Musical Chairs
+搶椅子
+
+Swap seats with Who's who.
+用「誰是誰」交換座位。
+
+Teamwork!
+團隊合作！
+
+Earn a team bonus.
+獲得一次團隊獎勵。
+
+Dream Team
+夢之隊
+
+Earn 10 team bonuses.
+獲得 10 次團隊獎勵。
+
+Bragging Rights
+吹噓的資本
+
+Win a versus battle.
+贏得一場對戰。
+
+Quiz Whiz
+問答達人
+
+Win the party quiz.
+贏得派對問答。
+
+Card Shark
+卡牌高手
+
+Win a Tattle-card duel.
+贏得一場 Tattle 卡牌對決。
+
+Complete a line in Bingo.
+在 Bingo 中連成一條線。
+
+Party Animal
+派對達人
+
+Win each party game: Versus, Raid, Boss rush, Quiz, Tattle-card duel and Bingo.
+贏得每種派對遊戲：對戰、團戰、頭目連戰、問答、Tattle 卡牌對決和 Bingo。
+
+Long-Distance Party
+遠端派對
+
+Play online with four games linked.
+四台遊戲連線遊玩。
+
+Plus One
+多一人
+
+Join someone else's online game as a guest.
+以客人身份加入別人的連線遊戲。
+
+Souvenir
+紀念品
+
+As a guest, keep the co-op copy in a file.
+作為客人，將合作副本儲存到存檔。
+
+Iron Wall
+銅牆鐵壁
+
+Superguard 100 times.
+Superguard 100 次。
+
+Showboat
+炫技達人
+
+Pull off 500 Stylish moves.
+成功使出 500 次華麗動作。
+
+Untouchable
+毫髮無傷
+
+Beat a chapter boss without Mario taking any damage.
+瑪利歐不受任何傷害打敗章節頭目。
+
+By a Thread
+千鈞一髮
+
+Win a battle with Mario at 1 HP.
+瑪利歐在 1 HP 時贏得戰鬥。
+
+One and Done
+一回定勝負
+
+Win a battle in a single turn.
+在一回合內贏得戰鬥。
+
+Danger Zone
+危險地帶
+
+Win a battle with Mario in Danger.
+瑪利歐在危險狀態下贏得戰鬥。
+
+Star Studded
+星光璀璨
+
+Use all eight Special moves.
+使用全部八種 Special Moves。
+
+Hammer Time
+鎚子時間
+
+Win a battle with Mario using only his hammer.
+瑪利歐只用鎚子贏得戰鬥。
+
+Strike First
+先下手為強
+
+Strike first in the field 50 times.
+在場景中先制攻擊 50 次。
+
+Seasoned Brawler
+身經百戰
+
+Win 500 battles.
+贏得 500 場戰鬥。
+
+Thousand Foes
+千敵斬
+
+Defeat 1,000 enemies.
+打敗 1,000 個敵人。
+
+Top Marks
+最高評價
+
+Earn an S battle grade.
+獲得 S 級戰鬥評價。
+
+Crowd Pleaser
+觀眾寵兒
+
+Appeal to the audience 100 times.
+向觀眾 Appeal 100 次。
+
+Royal Rescue
+皇家救援
+
+Finish a chapter playing as Peach.
+扮演碧姬完成一個章節。
+
+King of the Koopas
+Koopa Troopa 之王
+
+Finish a chapter playing as Bowser.
+扮演庫巴完成一個章節。
+
+Change of Cast
+換角登場
+
+Finish a chapter as Luigi, as Peach and as Bowser.
+分別扮演路易吉、碧姬和庫巴完成章節。
+
+Year of Luigi
+路易吉之年
+
+Finish three chapters playing as Luigi.
+扮演路易吉完成三個章節。
+
+Too Cool
+酷過頭
+
+Finish a chapter with Cool Mode on.
+開啟酷炫模式完成一個章節。
+
+Odd Jobs
+打零工
+
+Solve 10 troubles at the Trouble Center.
+在 Trouble Center 解決 10 個委託。
+
+Early Bird
+早起的鳥兒
+
+Find 10 Shine Sprites before Chapter 3 is over.
+在第3章結束前找到 10 個 Shine Sprites。
+
+Sprite Spotter
+Shine Sprites 偵察員
+
+Find 21 Shine Sprites.
+找到 21 個 Shine Sprites。
+
+Plumbing Inspector
+水管檢查員
+
+Open every warp pipe in Rogueport's underground.
+開啟惡棍鎮地下的所有傳送水管。
+
+Pen Pal
+筆友
+
+Read 30 letters on the Mailbox SP.
+在 Mailbox SP 上閱讀 30 封信。
+
+Stop and Smell the Petals
+駐足聞花香
+
+Visit every room of Petal Meadows.
+走遍朵拉朵拉平原的每個房間。
+
+Castle Crawler
+城堡探索者
+
+Visit every room of Hooktail Castle.
+走遍轟巴巴城堡的每個房間。
+
+Into the Woods
+走進森林
+
+Visit every room of Boggly Woods.
+走遍神秘森林的每個房間。
+
+Branching Out
+開枝散葉
+
+Visit every room of the Great Tree.
+走遍大樹的每個房間。
+
+Ringside Seat
+擂台邊座位
+
+Visit every room of Glitzville.
+走遍烏龍街的每個房間。
+
+Steeple Chase
+Steeple 追逐
+
+Visit every room of Creepy Steeple.
+走遍驚魂寺院的每個房間。
+
+Castaway
+漂流者
+
+Visit every room of Keelhaul Key.
+走遍熱帶小島的每個房間。
+
+Grotto Spelunker
+洞窟探險家
+
+Visit every room of the Pirate's Grotto.
+走遍海盜洞窟的每個房間。
+
+Every Car, Every Cabin
+每節車廂，每間客房
+
+Visit every room of the Excess Express.
+走遍豪華高速列車的每個房間。
+
+Cold Feet
+冷腳
+
+Visit every room of Fahr Outpost.
+走遍邊境之村的每個房間。
+
+Infiltrator
+潛入者
+
+Visit every room of the X-Naut Fortress.
+走遍X軍團的根據地的每個房間。
+
+Shadow Walker
+暗影行者
+
+Visit every room of the Palace of Shadow.
+走遍暗影宮殿的每個房間。
+
+Packed to the Brim
+塞得滿滿
+
+Carry 20 items at once.
+同時攜帶 20 個道具。
+
+Fashion Plate
+時尚達人
+
+Wear 50 different badges.
+穿戴 50 種不同的徽章。
+
+Full Gauge
+滿格能量
+
+Have all eight Star Power gauges.
+擁有全部八格 Star Power。
+
+Veteran
+老手
+
+Reach level 50.
+達到等級 50。
+
+Maxed Out
+滿級
+
+Reach level 99.
+達到等級 99。
+
+Big Spender
+揮金如土
+
+Spend 5,000 coins.
+花費 5,000 金幣。
+
+Coin Magnet
+金幣磁鐵
+
+Collect 10,000 coins.
+收集 10,000 金幣。
+
+Points Card
+積分卡
+
+Claim a shop-points prize.
+領取商店積分獎品。
+
+Fast Forward
+快進
+
+Start in Rogueport and finish Chapter 1.
+從惡棍鎮開始並完成第1章。
+
+Seen It Before
+看過了
+
+Skip 50 scenes.
+跳過 50 段劇情。
+
+Quest Master
+大師任務達人
+
+Finish a chapter in Master Quest.
+在大師任務中完成一個章節。
+
+Master of the Door
+門之大師
+
+Defeat the Shadow Queen in Master Quest.
+在大師任務中打敗 Shadow Queen。
+
+Everything Shuffled
+全部打亂
+
+Play an open-world file with every pool, option and entrance shuffle on.
+遊玩開啟所有池、選項和入口打亂的開放世界存檔。
+
+Daily Grind
+日常積累
+
+Reach the goal of a daily seed.
+達成每日種子的目標。
+
+Seven-Day Streak
+連續七天
+
+Reach the daily seed's goal seven days in a row.
+連續七天達成每日種子的目標。
+
+Iron Plumber
+鋼鐵水管工
+
+Defeat the Shadow Queen on a hardcore (one-life) file.
+在硬核（一條命）存檔中打敗 Shadow Queen。
+
+Better Luck Next Time
+下次好運
+
+Lose a battle.
+輸掉一場戰鬥。
+
+Strategic Retreat
+戰略撤退
+
+Run away from 50 battles.
+從 50 場戰鬥中逃跑。
+
+Dizzy Yet?
+轉暈了嗎？
+
+Spin Jump 1,000 times in the field.
+在場景中 Spin Jump 1,000 次。
+
+Marathon
+馬拉松
+
+Walk 42.195 kilometres.
+步行 42.195 公里。
+
+Whack-a-Lot
+敲個不停
+
+Swing the hammer 1,000 times in the field.
+在場景中揮鎚 1,000 次。
+
+Jumpman
+跳躍達人
+
+Jump 10,000 times in the field.
+在場景中跳躍 10,000 次。
+
+Fifty-Point Smash
+五十點重擊
+
+Deal 50 damage in a single hit.
+一擊造成 50 傷害。
+
+Dedicated
+全心投入
+
+Play this file for 100 hours.
+此存檔遊玩 100 小時。
+
+Flat Broke
+身無分文
+
+Have no coins at all after Chapter 1.
+第1章之後一枚金幣都沒有。
+
+Flower Power
+花之力量
+
+Spend 1,000 FP in battle.
+在戰鬥中花費 1,000 FP。

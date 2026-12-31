@@ -2,11 +2,17 @@
 //
 //   STAGE/new/...   the release's files, unpacked (its one top folder dropped), for the next start
 //   STAGE/ready     the version, once new/ is complete
+//   STAGE/moving    the list of the moves under way, for the next start to finish after a power cut
 //   STAGE/old/...   what they replaced, removed at the start after
+//   STAGE/lock      held by the program that moves them
 //
 // The running program can't overwrite itself on Windows, but it can be moved aside: at the next start, before anything
 // else, each of new/'s entries takes the place of the install's own of that name, which goes to old/. A move that fails
-// puts back the ones done, so the install isn't one version in half and another in the other.
+// puts back the ones done, and moves cut off are gone on with, so the install isn't one version in half and another in the
+// other. Where an entry is says how far its move got: still in new/, not moved yet; gone from there, in place. A file
+// that is replaced is never missing where the disk has hard links: the program that finishes the moves is one of them.
+//
+// The list is Paper Cut's own (port/update_moves.h): what either wrote, the other can finish.
 #include <stdlib.h>
 #include <string.h>
 
@@ -33,6 +39,8 @@ const unsigned MODE_KIND = 0170000, MODE_LINK = 0120000, MODE_RIGHTS = 0777;
 const char* const NO_INSTALL = "this isn't a release's install";
 const char* const NO_ROOM = "can't write beside the install";
 const char* const NO_MEMORY = "out of memory";
+const char* const NOT_FINISHED = "the last update isn't finished";
+const char* const LIST_KIND = "papercut-update 1";
 
 bool SetWhy(std::string* why, const std::string& text) {
     *why = text;
@@ -108,7 +116,8 @@ bool Unpack(std::istream& zip, const ZipEntry& entry, const std::string& name, c
     MakeFolder(GetParent(to));
     std::string error;
     // (WriteFile checks the close: on a full disk only that fails, and a file cut short would move into the install)
-    if (!WriteFile(to, bytes.data(), bytes.size(), NO_SYNC, &error)) {
+    // (on the disk before the version is marked as ready: a power cut would leave empty files to be moved in)
+    if (!WriteFile(to, bytes.data(), bytes.size(), SYNC, &error)) {
         return SetWhy(why, std::string(NO_ROOM) + " (" + error + ")");
     }
     SetRights(to, entry.GetMode());
@@ -121,6 +130,9 @@ bool FillStage(const std::string& zipPath, const std::string& version, const Ins
                const Fill& fill) {
     if (install.root.empty() || install.stage.empty()) {
         return SetWhy(why, NO_INSTALL);
+    }
+    if (Exists(JoinPath(install.stage, "moving"))) {  // (what it still needs is in new/ and old/)
+        return SetWhy(why, NOT_FINISHED);
     }
     const std::string ready = JoinPath(install.stage, "ready"), folder = JoinPath(install.stage, "new");
     RemoveFile(ready);
@@ -167,7 +179,7 @@ bool Keep(const std::string& from, const std::string& link, const std::string& p
     if (link.empty()) {
         std::vector<uint8_t> bytes;
         MakeFolder(GetParent(to));
-        return (ReadFile(from, &bytes) && WriteFile(to, bytes.data(), bytes.size(), NO_SYNC)) ||
+        return (ReadFile(from, &bytes) && WriteFile(to, bytes.data(), bytes.size(), SYNC)) ||
                SetWhy(why, "a file the update keeps isn't here: " + path);
     }
     if (IsWindows()) {
@@ -190,11 +202,165 @@ bool HoldsPlayersFolder(const Install& install, const std::string& path) {
     return false;
 }
 
+/** An entry of STAGE/new and its three places. */
 struct Step {
-    std::string name;  // in STAGE/new
-    std::string to;
-    bool isDone = false, hadOld = false;
+    std::string name;
+    bool hadOld = false;  // the install has one of that name
+    std::string from, to, aside;
 };
+
+struct Moves {
+    std::string version, was, old;  // the new version, the one that made the list, the folder in STAGE for what is replaced
+    std::vector<Step> steps;
+};
+
+void SetPlaces(const Install& install, Moves* moves) {
+    for (Step& step : moves->steps) {
+        step.from = JoinPath(JoinPath(install.stage, "new"), step.name);
+        step.to = install.isApp ? install.root : JoinPath(install.root, step.name);
+        step.aside = JoinPath(JoinPath(install.stage, moves->old), step.name);
+    }
+}
+
+bool WriteMoves(const std::string& path, const Moves& moves) {
+    std::string text = std::string(LIST_KIND) + "\n" + moves.version + "\n" + moves.was + "\n" + moves.old + "\n";
+    for (const Step& step : moves.steps) {
+        text += std::string(step.hadOld ? "1" : "0") + " 0 " + step.name + "\n";
+    }
+    return WriteFile(path, text + "end\n");
+}
+
+/** False: it isn't a whole list. Nothing has moved then: it is on the disk before the first move. */
+bool ReadMoves(const std::string& path, Moves* moves) {
+    std::vector<uint8_t> bytes;
+    ReadFile(path, &bytes, 1 << 20);
+    std::vector<std::string> lines(1);
+    for (const uint8_t byte : bytes) {
+        if (byte == '\n') {
+            lines.emplace_back();
+        } else {
+            lines.back() += char(byte);
+        }
+    }
+    if (lines.size() < 7 || lines[0] != LIST_KIND || lines[lines.size() - 2] != "end") {
+        return false;
+    }
+    moves->version = lines[1];
+    moves->was = lines[2];
+    moves->old = lines[3];
+    for (size_t i = 4; i < lines.size() - 2; i++) {
+        const size_t space = lines[i].find(' ', 2);
+        Step step;
+        step.hadOld = lines[i][0] == '1';
+        step.name = space == std::string::npos ? std::string() : lines[i].substr(space + 1);
+        if (!IsPathInside(step.name) || step.name.find_first_of("/\\") != std::string::npos) {
+            return false;
+        }
+        moves->steps.push_back(step);
+    }
+    return IsPathInside(moves->old);
+}
+
+bool IsPlainFile(const std::string& path) {
+    std::error_code error;
+    return std::filesystem::symlink_status(ToPath(path), error).type() == std::filesystem::file_type::regular;
+}
+
+/** Two names of one file. */
+bool IsSameFile(const std::string& a, const std::string& b) {
+    std::error_code error;
+    return IsPlainFile(a) && IsPlainFile(b) && std::filesystem::equivalent(ToPath(a), ToPath(b), error) && !error;
+}
+
+/** Frees a name: removed, or renamed where Windows doesn't let a program that runs be removed. */
+bool FreeName(const std::string& path) {
+    std::string ignored;
+    return RemoveFile(path) || Move(path, path + "~", &ignored);
+}
+
+/** `in` put at `at`, and what is there at `out`, a name nothing has. False: as it was. */
+bool Exchange(const std::string& in, const std::string& at, const std::string& out, std::string* why) {
+    std::string ignored;
+    if (IsPlainFile(in) && IsPlainFile(at)) {
+        std::error_code error;
+        std::filesystem::create_hard_link(ToPath(at), ToPath(out), error);
+        if (!error) {  // a second name for the old one, then its first name taken over in one step
+            if (Move(in, at, why)) {
+                return true;
+            }
+            if (!FreeName(out)) {
+                return false;
+            }
+        }
+    } else if (SwapNames(in, at)) {
+        if (Move(in, out, why)) {
+            return true;
+        }
+        SwapNames(in, at);
+        return false;
+    }
+    if (!Move(at, out, why)) {
+        return false;
+    }
+    if (Move(in, at, why)) {
+        return true;
+    }
+    Move(out, at, &ignored);
+    return false;
+}
+
+/** The entry in place, from wherever it is. `moved`: true when that took a move. */
+bool Place(const Step& step, bool* moved, std::string* why) {
+    if (!Exists(step.from)) {
+        // in place already; or the new one is lost (a virus scanner took it), and what stands there is the old one
+        return (Exists(step.to) && (!step.hadOld || Exists(step.aside))) || SetWhy(why, "it is gone");
+    }
+    *moved = true;
+    if (!Exists(step.to)) {
+        return Move(step.from, step.to, why);
+    }
+    std::string aside = step.aside;
+    if (IsSameFile(aside, step.to)) {  // cut off between the two steps of Exchange
+        FreeName(aside);
+    } else if (Exists(aside)) {  // something has the name again: a package unpacked over it by hand
+        aside += "~";
+    }
+    return Exchange(step.from, step.to, aside, why);
+}
+
+/** The entry as it was before. */
+bool TakeBack(const Step& step, std::string* why) {
+    const bool isPlaced = !Exists(step.from) && Exists(step.to);
+    if (!Exists(step.aside)) {
+        return step.hadOld || !isPlaced || Move(step.to, step.from, why);
+    }
+    if (isPlaced) {
+        // (the old one goes back even when the new one can't be moved away: a file takes its place)
+        return Exchange(step.aside, step.to, step.from, why) || Move(step.aside, step.to, why);
+    }
+    return !Exists(step.to) ? Move(step.aside, step.to, why)
+                            : IsSameFile(step.aside, step.to) || Exchange(step.aside, step.to, step.aside + "~", why);
+}
+
+/** Every entry in place, or every one as it was. `isWhole`: false when neither could be. */
+bool Run(const Moves& moves, bool* moved, bool* isWhole) {
+    std::string why;
+    *isWhole = true;
+    for (const Step& step : moves.steps) {
+        if (Place(step, moved, &why)) {
+            continue;
+        }
+        Log("[update] can't move %s into place: %s", step.to.c_str(), why.c_str());
+        for (size_t i = moves.steps.size(); i-- > 0;) {
+            if (!TakeBack(moves.steps[i], &why)) {
+                Log("[update] can't put %s back: %s", moves.steps[i].to.c_str(), why.c_str());
+                *isWhole = false;
+            }
+        }
+        return false;
+    }
+    return true;
+}
 
 }  // namespace
 
@@ -347,74 +513,94 @@ std::string GetStaged(const Install& install) {
 
 Applied ApplyStaged(const Install& install, std::string* version) {
     version->clear();
-    if (install.root.empty() || install.stage.empty() || IsLauncherStarted()) {
+    if (install.root.empty() || install.stage.empty() || IsLauncherStarted() || !Exists(install.stage)) {
         return APPLIED_NONE;
     }
-    const std::string folder = JoinPath(install.stage, "new"), old = JoinPath(install.stage, "old");
-    RemoveTree(old);  // the last update's (on Windows, once that program has ended)
+    const FileLock lock(JoinPath(install.stage, "lock"));
+    if (!lock.IsHeld()) {
+        return APPLIED_NONE;  // another copy of the game is at it, or the folder can't be written
+    }
+    const std::string folder = JoinPath(install.stage, "new"), moving = JoinPath(install.stage, "moving");
+    Moves moves;
+    bool moved = false, isWhole = true;
+    if (Exists(moving)) {  // cut off
+        if (!ReadMoves(moving, &moves)) {
+            RemoveFile(moving);
+        } else if (IsNewer(install.version, moves.version)) {  // (unpacked over the install by hand since)
+            Log("[update] %s was being put in place: this one is newer, and stays", moves.version.c_str());
+            RemoveFile(moving);
+            RemoveFile(JoinPath(install.stage, "ready"));
+        } else {
+            *version = moves.version;
+            SetPlaces(install, &moves);
+            const bool ok = Run(moves, &moved, &isWhole);
+            Log("[update] %s was cut off: %s", version->c_str(),
+                ok ? "finished" : isWhole ? "the version before is back" : "tried again at the next start");
+            if (!isWhole) {
+                return APPLIED_FAILED;
+            }
+            RemoveFile(JoinPath(install.stage, "ready"));
+            if (!RemoveFile(moving)) {
+                return ok && moved ? APPLIED_DONE : APPLIED_FAILED;
+            }
+            if (!ok) {
+                version->clear();  // (the program that runs may be the new one all the same)
+            }
+            if (!ok || moved) {
+                RemoveTree(folder);
+                return APPLIED_DONE;
+            }
+        }
+        RemoveTree(folder);
+    }
+    for (const std::string& name : ListFolder(install.stage)) {
+        if (name == "old" || name.compare(0, 5, "old (") == 0) {
+            RemoveTree(JoinPath(install.stage, name));  // the last update's (on Windows, once that program has ended)
+        }
+    }
     *version = GetStaged(install);
     if (version->empty()) {
         return APPLIED_NONE;
     }
+    moves = Moves();
+    moves.version = *version;
+    moves.old = "old";
+    for (int i = 2; Exists(JoinPath(install.stage, moves.old)); i++) {
+        moves.old = "old (" + std::to_string(i) + ")";
+    }
+    moves.was = install.version.empty() ? "?" : install.version;
+    for (const std::string& name : ListFolder(folder)) {
+        // (of an app's package the app alone: the notes beside it stay out of the folder for apps)
+        if (!install.isApp || (name.size() > 4 && name.compare(name.size() - 4, 4, ".app") == 0 && moves.steps.empty())) {
+            Step step;
+            step.name = name;
+            moves.steps.push_back(step);
+        }
+    }
+    SetPlaces(install, &moves);
+    for (size_t i = moves.steps.size(); i-- > 0;) {
+        const std::string to = moves.steps[i].to;
+        if (IsSamePath(to, install.stage) || HoldsPlayersFolder(install, to)) {
+            Log("[update] %s left as it is (the update's or the player's folder)", to.c_str());
+            moves.steps.erase(moves.steps.begin() + long(i));
+        } else {
+            moves.steps[i].hadOld = Exists(to);
+        }
+    }
+    const bool isListed = !moves.steps.empty() && MakeFolder(JoinPath(install.stage, moves.old)) && WriteMoves(moving, moves);
     // Tried once: a failure isn't tried at every start. (Were it to stay, nothing is begun: each start would do it again.)
     if (!RemoveFile(JoinPath(install.stage, "ready"))) {
+        RemoveFile(moving);
         return APPLIED_FAILED;
     }
-    std::vector<Step> steps;
-    for (const std::string& name : ListFolder(folder)) {
-        Step step;
-        step.name = name;
-        step.to = JoinPath(install.root, name);
-        if (install.isApp) {
-            // the app alone (the notes beside it stay out of the folder for apps), at the path it has here
-            if (name.size() <= 4 || name.compare(name.size() - 4, 4, ".app") != 0) {
-                continue;
-            }
-            step.to = install.root;
-        }
-        steps.push_back(step);
-    }
-    bool ok = !steps.empty();
-    std::string why;
-    MakeFolder(old);
-    for (Step& step : steps) {
-        if (IsSamePath(step.to, install.stage) || HoldsPlayersFolder(install, step.to)) {
-            Log("[update] %s left as it is (the update's or the player's folder)", step.to.c_str());
-            continue;
-        }
-        const std::string aside = JoinPath(old, step.name);
-        step.hadOld = Exists(step.to);
-        if (step.hadOld && !Move(step.to, aside, &why)) {
-            Log("[update] can't move %s aside: %s", step.to.c_str(), why.c_str());
-            ok = false;
-            break;
-        }
-        if (!Move(JoinPath(folder, step.name), step.to, &why)) {
-            Log("[update] can't move %s into place: %s", step.name.c_str(), why.c_str());
-            if (step.hadOld && !Move(aside, step.to, &why)) {
-                Log("[update] can't put %s back: %s", step.to.c_str(), why.c_str());
-            }
-            ok = false;
-            break;
-        }
-        step.isDone = true;
-    }
-    if (ok) {
+    if (isListed && Run(moves, &moved, &isWhole)) {
+        RemoveFile(moving);
         RemoveTree(folder);
-        Log("[update] %s is in place (%d entries)", version->c_str(), int(steps.size()));
+        Log("[update] %s is in place (%d entries)", version->c_str(), int(moves.steps.size()));
         return APPLIED_DONE;
     }
-    // put back what was moved: the install stays the version it was
-    for (size_t i = steps.size(); i-- > 0;) {
-        const Step& step = steps[i];
-        if (!step.isDone) {
-            continue;
-        }
-        // (the old one goes back even when the new one can't be moved away: a file takes its place)
-        const bool isAway = Move(step.to, JoinPath(folder, step.name), &why);
-        if (step.hadOld ? !Move(JoinPath(old, step.name), step.to, &why) : !isAway) {
-            Log("[update] can't put %s back: %s", step.to.c_str(), why.c_str());
-        }
+    if (isWhole) {
+        RemoveFile(moving);
     }
     Log("[update] %s was not installed; this version goes on", version->c_str());
     return APPLIED_FAILED;

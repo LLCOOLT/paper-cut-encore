@@ -14,7 +14,7 @@ inline const char* const kPerFile[] = {
     "remake_balance", "fast_battle_menus", "gameover_retry", "skip_scenes", "fast_travel", "new_game_plus",
     "pit_plus", "glitz_pit_kind", "battle_popups", "free_tattle", "new_game_plus_from", "badge_loadouts",
     "storage_anywhere", "walk_boost", "walk_boost_speed", "coin_multiplier", "exp_multiplier",
-    "collectible_tracker", "fast_field_text", "sell_helper", "challenge_ohko", "challenge_guard",
+    "collectible_tracker", "collectible_tracker_scope", "fast_field_text", "sell_helper", "challenge_ohko", "challenge_guard",
     "challenge_commands", "challenge_no_battle_items", "remix_enemies", "remix_badge_draft", "remix_seed",
     "coin_cap", "full_bag_use", "levelup_heal_party", // (qol_pc.c)
     "stat_caps", // (gameplus_pc.c, 0.6.0)

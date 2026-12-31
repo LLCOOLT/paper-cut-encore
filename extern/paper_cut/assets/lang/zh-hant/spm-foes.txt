@@ -1,0 +1,14 @@
+# Super Paper Mario's enemies in the modes (port/src/common/spm_foes_pc.c, port/settings/features/spm_foes.cpp). An English line, then its translation, then a blank line.
+
+Super Paper Mario foes
+Super Paper Mario 敵人
+
+With your Super Paper Mario linked, its enemies join half of the modes' fights: the Pits, Master Quest, the boss rush, the Paper Tower, the raid and the roguelike. Its Goombas and Koopas fight as ours do; its own, a Squiglet or a Cherbil, with the moves of one of ours.
+連接你的 Super Paper Mario 後，它的敵人會加入各模式一半的戰鬥：深坑、大師任務、頭目連戰、紙之塔、團隊戰和 Roguelike 模式。它的板栗仔和慢慢龜像我們的一樣戰鬥；它獨有的敵人，如 Squiglet 或 Cherbil，用我們某個敵人的招式戰鬥。
+
+Enemies from your linked Super Paper Mario in half of the modes' fights.
+你連接的 Super Paper Mario 的敵人出現在各模式一半的戰鬥中。
+
+Super Paper Mario's enemies join the modes' fights, Tippi's Tattles with them: Settings, Games and mods, Your games.
+Super Paper Mario 的敵人帶著 Tippi 的解說加入各模式的戰鬥：設定，遊戲與模組，你的遊戲。
+

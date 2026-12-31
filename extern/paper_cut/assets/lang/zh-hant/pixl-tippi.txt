@@ -1,0 +1,244 @@
+# Pixls v2: Tippi, her own partner (port/src/common/pixl_tippi_pc.c): the Party tab help, the partner button's line, her four moves and their help, and the sentences of her own Tattle
+
+Tippi, the Pixl who guides. Point her at people, foes and hidden things.
+引路的皮克斯。用她指向人物、敵人和隱藏的東西。
+
+Tippi points: steer her light to find hidden blocks and hear what she knows.
+指引：移動她的光芒，找出隱藏磚塊，聽聽她知道的事。
+
+Tattle
+指點
+
+Point at an enemy to learn about it. A perfect point finds a weak spot.
+指向敵人以了解它。指得準還能找到弱點。
+
+Rainbow Flutter
+彩虹振翅
+
+Flutter in an enemy's face. It may get dizzy.
+在敵人面前振翅。可能使其頭暈。
+
+Revelation
+啟示
+
+Light up every enemy: learn about them all and strip their veils.
+照亮所有敵人：了解它們，並揭去它們的隱身之紗。
+
+Heartlight
+心之光
+
+Tippi's warm light heals Mario and cures what ails him.
+她溫暖的光芒為瑪利歐恢復體力並消除不良狀態。
+
+Mario... that's %s.
+瑪利歐……那是%s。
+
+Oh... %s. I've seen its kind before.
+哦……%s。我以前見過這種。
+
+Look, Mario. That's %s.
+你看，瑪利歐。那是%s。
+
+Hmm... %s. Let me see...
+嗯……%s。讓我看看……
+
+Its max HP is %d, and its Defense is %d.
+最大HP為%d，防禦力為%d。
+
+Its Attack is %d.
+攻擊力為%d。
+
+There are spikes on its back. Don't jump on it, Mario. Your hammer is safer.
+它背上有刺。別踩它，瑪利歐。用鎚子比較安全。
+
+Its front is spiky... A hammer would hurt you. Jump on it instead.
+它正面帶刺……用鎚子會受傷。還是踩它吧。
+
+It burns to the touch. Something icy would hurt it most.
+碰到它會被燙傷。冰屬性的攻擊最有效。
+
+It's freezing cold to touch. Fire should melt it down.
+碰到它會凍僵。用火應該能融化它。
+
+It crackles with electricity. Touching it will shock you.
+它身上帶電。碰到它會觸電。
+
+Touching it could poison you. Please be careful.
+碰到它可能會中毒。請小心。
+
+It might explode. Don't stay too close!
+它可能會爆炸。別靠太近！
+
+It clings to the ceiling, out of your hammer's reach.
+它貼在天花板上，鎚子夠不著。
+
+It flies. Knock it out of the air and it gets much weaker.
+它會飛。把它打下來就會弱很多。
+
+That shell is its strength. Flip it over and its Defense is gone.
+它的殼是它的力量所在。把它翻過來，防禦力就沒了。
+
+It can fade from sight... but my light can find it.
+它能隱去身形……但我的光能找到它。
+
+Even when it falls, it may get back up again.
+即使倒下，它也可能再站起來。
+
+It's very hard. Attacks that pierce Defense will work best.
+它非常堅硬。無視防禦的攻擊最有效。
+
+I don't sense any tricks. Just a foe to be faced.
+我沒感覺到什麼花招。正面迎戰吧。
+
+Be careful, Mario.
+要小心，瑪利歐。
+
+Its heart feels heavy... Let's end this quickly.
+它的心情好沉重……快點結束吧。
+
+I believe in you, Mario.
+我相信你，瑪利歐。
+
+There's something sad about it, isn't there?
+它看起來有點悲傷，不是嗎？
+
+Their heart feels warm, Mario. I think we can trust them.
+這顆心很溫暖，瑪利歐。我想可以信任。
+
+There's a lot on their mind, I think.
+我覺得心裡裝著很多事。
+
+They seem cheerful... though hearts can hide things.
+看起來很開朗……不過心是會藏事情的。
+
+Their heart feels a little lonely.
+這顆心有點寂寞。
+
+They're braver than they look.
+比看上去要勇敢。
+
+So busy... I don't think they even noticed me.
+好忙啊……好像都沒注意到我。
+
+Their heart is kind. Be gentle with them, Mario.
+善良的心。溫柔一點哦，瑪利歐。
+
+They seem nervous. I wonder why.
+好像很緊張。為什麼呢？
+
+Such a proud heart! It's almost bright.
+好驕傲的心！簡直在發光。
+
+They're curious about you, Mario. I can tell.
+對你很好奇呢，瑪利歐。我感覺得到。
+
+Something sad lingers in their heart.
+心裡殘留著某種悲傷。
+
+Hmm... they're hard to read. Talk with them, Mario.
+嗯……看不太透。跟對方聊聊吧，瑪利歐。
+
+%s... so many hearts here, Mario, and not all of them honest.
+%s……這裡有好多顆心，瑪利歐，但不是都誠實。
+
+It's so dark down here. Something old sleeps under this town... I can feel it.
+下面好暗。這座城鎮底下沉睡著古老的東西……我感覺得到。
+
+What a peaceful meadow. The flowers almost seem to be smiling.
+好寧靜的草原。花兒好像在微笑。
+
+The people here are gentle. Their hearts feel calm, Mario.
+這裡的人們很溫和。他們的心很平靜，瑪利歐。
+
+This castle is cold... A great, hungry heart lives here.
+這座城堡好冷……這裡住著一顆巨大而飢餓的心。
+
+These woods are so quiet. Even the trees seem to be holding their breath.
+這片森林好安靜。連樹木都屏住了呼吸。
+
+This tree is alive, Mario. I can feel its heart beating, slow and old.
+這棵樹是活的，瑪利歐。我感到它古老的心在緩緩跳動。
+
+So much noise and light! Everyone here wants to be seen.
+好吵好亮！這裡的每個人都想被看見。
+
+This town is full of fear. Every heart here trembles.
+這個小鎮充滿了恐懼。每一顆心都在顫抖。
+
+A lonely road... I wouldn't want to walk it alone.
+好寂寞的路……我可不想一個人走。
+
+Something in this steeple is watching us. Stay close, Mario.
+這座尖塔裡有東西在盯著我們。別走遠，瑪利歐。
+
+This island is wild. The air smells of salt and old secrets.
+這座島好荒涼。空氣裡有海鹽和古老秘密的味道。
+
+Water and darkness... and a heart that has waited a very long time.
+水與黑暗……還有一顆等待了很久很久的心。
+
+The train hums like a heartbeat. Someone aboard is hiding something.
+列車像心跳一樣嗡嗡作響。車上有人在隱瞞什麼。
+
+This station is empty and rusted. Only the wind is waiting for a train.
+這座車站空無一人，鏽跡斑斑。只有風在等火車。
+
+Such fine houses. But gold doesn't make a heart any richer, does it?
+好氣派的房子。不過金子並不能讓心變得富有吧？
+
+It's freezing! Even so, the people here have warm hearts.
+好冷！不過這裡的人們心都很溫暖。
+
+The Moon... It's so silent here. I can see the whole world.
+月亮……這裡好安靜。整個世界都看得見。
+
+Machines everywhere... No warmth at all. I don't like it, Mario.
+到處都是機器……一點溫度都沒有。我不喜歡，瑪利歐。
+
+This place is full of shadows. Whatever waits at the end is very old and very angry.
+這裡滿是陰影。在盡頭等待的東西非常古老，也非常憤怒。
+
+Deeper and deeper... Mario, how far down does this go?
+越來越深……瑪利歐，這到底有多深？
+
+Hmm... I can't read this place yet, Mario. Let's look around.
+嗯……我還讀不懂這個地方，瑪利歐。到處看看吧。
+
+{STICK}: move Tippi   {A}: Tattle   {B}: Back
+{STICK}：移動蒂皮　{A}：指點　{B}：返回
+
+I can feel fierce hearts all around us. Be careful, Mario.
+周圍都是好鬥的心。小心，瑪利歐。
+
+So many warm hearts up here among the stars. I feel safe, Mario.
+星星之間有好多溫暖的心。我覺得很安心，瑪利歐。
+
+Every prize here remembers a brave day. Your heart does too, Mario.
+這裡的每件獎品都記得勇敢的一天。你的心也記得。
+
+So hushed in here... as if old stories are waiting to wake up.
+這裡好安靜……彷彿古老的故事正等著醒來。
+
+Your home, Mario... It feels so warm. No wonder you come back.
+你的家，瑪利歐……好溫暖。難怪你總會回來。
+
+A thousand floors, one after another... Don't wear out your heart, Mario.
+一層又一層，足足一千層……別累壞了你的心。
+
+Each floor feels different. Go gently, Mario. We only get one try.
+每一層感覺都不一樣。小心走，瑪利歐，機會只有一次。
+
+We've walked here before... but now I feel no kind hearts. Only foes.
+這裡我們來過……可現在感覺不到善良的心了。
+
+So many places stacked into one... My head is spinning, Mario.
+這麼多地方疊在一起……我頭都暈了，瑪利歐。
+
+Such restless hearts! Everyone here dreams of reaching the top.
+好躁動的心！這裡人人都夢想登頂。
+
+This room is keeping a secret. Let's think it through together.
+這個房間藏著秘密。我們一起想想吧。
+
+A quiet spot to watch and learn. Look closely, Mario.
+一個適合觀察學習的安靜角落。仔細看，瑪利歐。

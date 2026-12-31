@@ -1,0 +1,97 @@
+# Exploring the world's helpers (port/settings/features/explore_aids.cpp, port/src/common/explore_aids_pc.c, discover_pc.c, partner_wheel.cpp): an English line, then its translation, then a blank line
+
+Landing marker
+落點標記
+
+While Mario is in the air, a small paper dot on the floor under him shows where he comes down.
+瑪利歐在空中時，他腳下地面上的小紙點會顯示他將落在哪裡。
+
+Corner map
+角落地圖
+
+A small map of the area in a corner: the rooms you've been in, the ways between them, and where Mario is in his room.
+在角落顯示區域小地圖：去過的房間、房間之間的通路，以及瑪利歐在房間裡的位置。
+
+Signposts
+路牌
+
+Pipes and doors you've used show a small label saying where they lead while Mario is near.
+用過的水管和門會在瑪利歐靠近時顯示小標籤，告訴你通往哪裡。
+
+Partner aids
+同伴輔助
+
+Guides on the floor for partner moves that are hard to judge: Bobbery's fuse, Yoshi's flutter, Flurrie's gust and Koops's shell.
+在地面上為難以把握的同伴技能顯示提示：Bobbery的引線、耀西的振翅、Flurrie的吹風和Koops的龜殼。
+
+Foes stay beaten
+敗敵不復現
+
+Field enemies you beat stay away for your next three visits to their room, instead of coming back so soon. Story fights are never kept away.
+被你打敗的野外敵人在你接下來三次進入它們的房間時都不會出現，而不是很快就回來。劇情戰鬥始終保留。
+
+Quicker moments
+更快的瞬間
+
+Small waits the game repeats go by faster: Mario's item-get pose, chests opening, a Save Block's jump and pipe trips.
+遊戲反覆出現的小等待會更快：瑪利歐獲得道具的姿勢、寶箱開啟、存檔方塊的跳動和水管移動。
+
+Item-get pose
+獲得道具姿勢
+
+Mario's pose as he gets an item, and its window opening.
+瑪利歐獲得道具時的姿勢和視窗開啟。
+
+Chests
+寶箱
+
+A treasure chest's lid opening.
+寶箱蓋子開啟。
+
+Save Block jump
+存檔方塊跳動
+
+A Save Block's jump before the save.
+存檔前存檔方塊的跳動。
+
+Pipe trips
+水管移動
+
+Going down a pipe and coming out of the other.
+鑽進一根水管再從另一根出來。
+
+Wheel abilities
+輪盤使用能力
+
+On the partner wheel, point at a partner and press {X}: they come out and use their ability at once.
+在同伴輪盤上指向一位同伴並按{X}：他會出場並立刻使用能力。
+
+A paper dot under Mario in the air shows where he lands: Settings, Accessibility, Finding your way.
+瑪利歐在空中時腳下的紙點顯示落點：設定、輔助功能、尋路。
+
+A small live map of the area can sit in a corner of the picture: Settings, Accessibility, Finding your way.
+可以在畫面角落顯示區域即時小地圖：設定、輔助功能、尋路。
+
+Pipes and doors you've used say where they lead as you pass: Settings, Accessibility, Finding your way.
+用過的水管和門會在你經過時顯示通往哪裡：設定、輔助功能、尋路。
+
+Guides on the floor for Bobbery's fuse, Yoshi's flutter, Flurrie's gust and Koops's shell: Settings, Accessibility, Finding your way.
+在地面上顯示Bobbery的引線、耀西的振翅、Flurrie的吹風和Koops的龜殼：設定、輔助功能、尋路。
+
+Needs Koops, Flurrie, Yoshi or Bobbery in your party.
+需要隊伍中有Koops、Flurrie、耀西或Bobbery。
+
+Foes you beat stay away for your next three visits to their room: Settings, Adventure, Twists.
+被打敗的敵人在你接下來三次進入它們的房間時不會出現：設定、冒險、變化。
+
+Item-get poses, chests, Save Blocks and pipes go by faster: Settings, Helpers, Speed.
+獲得道具姿勢、寶箱、存檔方塊和水管會更快：設定、輔助、速度。
+
+On the partner wheel, point at a partner and press {X}: out they come, using their ability. Settings, Controls.
+在同伴輪盤上指向一位同伴並按{X}：他會出場並使用能力。設定、操作。
+
+Needs two partners in your party.
+需要隊伍中有兩位同伴。
+
+{X} Use
+{X} 使用

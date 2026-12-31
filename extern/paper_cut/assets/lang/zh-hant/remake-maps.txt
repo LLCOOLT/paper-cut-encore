@@ -1,0 +1,122 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# remake-maps: see tools/port/gen_lang.py
+
+The remake's map changes
+重製版的地圖改動
+
+Warp pipes in the sewers
+下水道的傳送水管
+
+The Director's Cut sewer pipe rooms open from the room before the Pit of 100 Trials, and their last pipe asks where to: Rogueport's plaza, and each chapter's town once its Crystal Star is in. Travel to stays as it is.
+導演剪輯版的下水道水管房間從100層地下城的前一個房間開放，最後一根水管會詢問目的地：惡棍鎮廣場，以及已獲得 Crystal Stars 的各章節城鎮。「前往」保持不變。
+
+The remake's pipe room
+重製版的水管房間
+
+The sewers' two warp pipe rooms as in the remake: a numbered pipe to each chapter's town and one back there, open once that chapter is over, and a pipe to Rogueport by a blue switch.
+下水道的兩個傳送水管房間與重製版相同：通往各章城鎮的編號水管和返回的水管在該章結束後開啟，通往惡棍鎮的水管由藍色開關開啟。
+
+The remake's shortcut pipes
+重製版的捷徑水管
+
+A pipe where Last Stand P was in Hooktail Castle, down to the castle's gate; one in the Creepy Steeple's basement to Twilight Town; one in the Palace of Shadow's last hall back to its gate, and once it has been used, one at the gate back up to that hall.
+轟巴巴城堡中原本放 Last Stand P 處有一根通往城堡大門的水管；驚魂寺院地下室有一根通往陰暗村的水管；暗影宮殿最後的大廳有一根返回大門的水管，使用後大門處還會出現一根返回該大廳的水管。
+
+Excess Express skips Riverside
+豪華高速列車跳過河畔
+
+After chapter 6, going to sleep on the train asks whether to stop at Riverside Station or ride straight through to Poshley Heights or Rogueport.
+第6章之後，在火車上睡覺時會詢問是在河畔車站停靠，還是直達比亮麗山莊或惡棍鎮。
+
+Chapter shortcuts
+章節捷徑
+
+Pipes for the long walks back and forth: Twilight Town and the Creepy Steeple both ways once the Steeple has been reached, and the Palace of Shadow's riddle tower back to its gate.
+為長途往返設定的水管：到達驚魂寺院後陰暗村與 Steeple 之間雙向相連，以及暗影宮殿的謎題塔返回大門。
+
+Keelhaul Key and the Grotto
+熱帶小島與洞窟
+
+Jump stands between the castaways' camp and Skull Rock once Bobbery has joined, the Pirate's Grotto's floating barrels back after chapter 5 (two, as in the remake), and the jungle's Fuzzies stay. After chapter 5, Sushie can also swim from the Grotto's hidden dock, where Cortez's ship lay, out to the beach. The barrels, the Fuzzies and that way out from the next room.
+Bobbery 加入後，漂流者營地和骷髏巖之間設有跳台；第5章之後海盜洞窟的浮桶迴歸（與重製版一樣有兩個）；叢林的 Fuzzy 也會留下。第5章之後，還可以騎著 Sushie 從 Cortez 的船曾停靠的洞窟隱秘碼頭游到海灘。浮桶、Fuzzy 和這條路從下一個房間開始生效。
+
+Jump down the Steeple's stairs
+跳下 Steeple 的樓梯
+
+The stairs in the Creepy Steeple's stair room lose their side fences, so Mario can jump down from them.
+驚魂寺院樓梯間的樓梯去掉側面護欄，瑪利歐可以從上面跳下。
+
+A shorter hunt for General White
+縮短尋找白色將軍的過程
+
+In chapter 7, Petalburg's hint is enough for Twilight Town's: Glitzville and Boggly Woods are skipped on the way back to Fahr Outpost.
+第7章中，花花村的提示即可代替陰暗村的：返回邊境之村的途中跳過烏龍街和神秘森林。
+
+New Save and Heart Blocks
+新的存檔方塊和愛心方塊
+
+The Save Blocks and Heart Blocks the remake added: the Pit of 100 Trials' entrance, Boggly Woods, Twilight Trail, the Steeple, the Pirate's Grotto, the Excess Express, Riverside Station, the X-Naut Fortress and the Palace of Shadow.
+重製版新增的存檔方塊和愛心方塊：100層地下城入口、神秘森林、陰暗小徑、Steeple、海盜洞窟、豪華高速列車、河畔車站、X軍團的根據地和暗影宮殿。
+
+New ambush battles
+新的伏擊戰鬥
+
+The remake's new ambushes: on the path to Shhwonk Fortress, in the Pirate's Grotto and an Elite X-Naut in the X-Naut Fortress. From the next room.
+重製版新增的伏擊：Path to 石咚城寨上、海盜洞窟中，以及X軍團的根據地中的一名 Elite X-Naut。從下一個房間開始生效。
+
+Charlieton and a Grotto salesman
+Charlieton 和洞窟商人
+
+Charlieton sells in Boggly Woods by the Great Tree's pipe, and a Toad salesman waits at the end of the Pirate's Grotto.
+Charlieton 在神秘森林的大樹水管旁出售商品，海盜洞窟盡頭還有一位 Toad 商人等候。
+
+Where would you like to go?
+你想去哪裡？
+
+Stay here
+留在這裡
+
+Stop at Riverside Station\non the way?
+途中在河畔車站停靠嗎？
+
+Stop at Riverside
+在河畔停靠
+
+Ride straight through
+直達
+
+Well, well! Fancy meeting you\nout here in the woods, pal!\n<k>\n<p>\nI brought a few of my finest\nwares along. Take a look!<k>
+哎呀哎呀！真巧，\n竟然在森林裡遇到你，朋友！<k>\n<p>\n我帶了幾件上等好貨\n過來。來看看吧！<k>
+
+Come back anytime, pal!<k>
+隨時再來啊，朋友！<k>
+
+Whoa there! You're a little\nshort on coins, buddy.<k>
+哎喲！你的金幣\n不太夠哦，兄弟。<k>
+
+Your hands are full, pal!\nCome back when there's room.<k>
+你拿不下了，朋友！\n騰出地方再來吧。<k>
+
+Pleasure doing business!\nAnything else catch your eye?<k>
+合作愉快！\n還有什麼看中的嗎？<k>
+
+Sorry, pal, I'm all sold out!\nCatch me in Rogueport later.<k>
+抱歉，朋友，全賣光了！\n之後到惡棍鎮來找我吧。<k>
+
+Phew, you made it through!\nI've got supplies for the\nrest of the trip.<k>
+呼，你總算過來了！\n我這裡有補給，\n夠你走完剩下的路。<k>
+
+Good luck out there!<k>
+路上小心！<k>
+
+Oh no, you don't have\nenough coins for that.<k>
+哎呀，你的金幣\n不夠買這個。<k>
+
+You can't carry any more!<k>
+你拿不下更多了！<k>
+
+Thanks! Anything else?<k>
+謝謝！還要別的嗎？<k>
+
+A pipe where Last Stand P was in Hooktail Castle, down to the castle's gate; one in the Creepy Steeple's basement to Twilight Town; one in the Palace of Shadow's last hall back to its gate.
+轟巴巴城堡中原本放 Last Stand P 處有一根通往城堡大門的水管；驚魂寺院地下室有一根通往陰暗村的水管；暗影宮殿最後的大廳有一根返回大門的水管。

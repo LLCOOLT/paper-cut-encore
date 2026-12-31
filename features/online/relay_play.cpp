@@ -209,7 +209,7 @@ tools::Task s_Task([] {
         s_Arrived.clear();  // nobody gets a file who has not switched this on
         return;
     }
-    if (!s_Arrived.empty() && tools::IsFieldFree() && !IsWorldShared()) {
+    if (!s_Arrived.empty() && tools::IsFieldFree() && !IsWorldShared() && !IsFileLent()) {
         if (s_WriteAt < 0.0) {
             const Bytes file = std::move(s_Arrived);
             s_Arrived.clear();
@@ -225,7 +225,7 @@ tools::Task s_Task([] {
         }
         return;
     }
-    if (tools::IsFieldFree() && !IsWorldShared()) {
+    if (tools::IsFieldFree() && !IsWorldShared() && !IsFileLent()) {
         Count();
     }
 });
@@ -234,7 +234,7 @@ tools::Task s_Task([] {
 
 bool CanHandFile(int seat) {
     return s_IsOn != 0 && IsTogether() && GetRoom().getPlayer(seat).isHere && seat != GetRoom().getSeat() && !IsWorldShared() &&
-           tools::GetMario() != nullptr;
+           !IsFileLent() && tools::GetMario() != nullptr;
 }
 
 void HandFile(int seat) {

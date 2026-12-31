@@ -26,3 +26,18 @@ settings/features/window.cpp            # Aurora's window; this host's window ha
 settings/features/room_offscreen.cpp    # draws rooms with Aurora beside the picture
 src/aurora/postgame_aurora.c            # the GameCube ending's script; features/curtain_call is this game's
 settings/features/online_leave.cpp      # only leaves a room; features/paper_cut/online_page.cpp has its place, with the rest of the room
+# Files of 0.7.2 that aren't here at all: the same reasons.
+settings/features/gpu_lost.cpp          # starts again after Aurora's graphics card was lost; host/src/vulkan has its own way
+settings/features/save_records.cpp      # the records beside the memory card's saves; features/file_records is this game's
+src/aurora/pm64_bosses/goomba_king.c    # Paper Mario 64's Goomba King: his places in the field and his Goomnut aren't drawn here yet
+src/aurora/disc_error_aurora.c          # a disc image that can't be read while playing
+src/aurora/field_windows_aurora.c       # which of the GameCube game's windows is up
+src/aurora/file_pay_aurora.c            # one-time rewards and the memory card; features/owed_prizes answers
+src/common/disc_error_pc.c              # a disc image that can't be read while playing
+src/common/disc_file_check_pc.c         # the disc's own list of files; the host's checks are in game/src/pce
+src/common/disc_image_pc.c              # the same
+src/common/shown_text_pc.c              # the text windows of the GameCube game
+src/common/walkers_pc.c                 # its people who walk with Mario
+# Merged by hand up to the commit in COMMIT (0.7.2). What that version has and this copy hasn't, as each needs a part of the game
+# that isn't written here: the Goomba King (and his achievement), the Shadow look, Low HP warnings and Mute Mario in
+# chapter 4.

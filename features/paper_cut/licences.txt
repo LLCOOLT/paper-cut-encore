@@ -27,7 +27,7 @@ Paper Cut Encore contains the work of others:
 - Font Fredoka: SIL Open Font License 1.1
 - Font Atkinson Hyperlegible: SIL Open Font License 1.1
 - Fonts Noto Sans: SIL Open Font License 1.1
-- Fonts Noto Sans SC and KR: SIL Open Font License 1.1
+- Fonts Noto Sans SC, TC and KR: SIL Open Font License 1.1
 - MoltenVK (Mac, iPhone and iPad): Apache License 2.0
 - libadrenotools (Android): BSD, 2 clauses
 - The GameCube decompilation of the game: MIT
@@ -2007,7 +2007,7 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 
-=== Fonts Noto Sans SC and KR
+=== Fonts Noto Sans SC, TC and KR
 
 Noto Sans CJK (https://github.com/notofonts/noto-cjk): Copyright 2014-2021 Adobe (http://www.adobe.com/).
 

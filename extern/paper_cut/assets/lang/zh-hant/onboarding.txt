@@ -1,0 +1,175 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Onboarding: the launcher's What's new card, the Paper Mario 64 card and the multiplayer help (port/settings/features/launcher_onboard.cpp), the first-time tips (port/src/aurora/tips_aurora.c), the Multiplayer page's help (port/src/aurora/pause_online_aurora.c) (Deutsch)
+
+Online co-op on any mix of devices: computers, phones and handhelds together
+在任意裝置組合上連線合作：電腦、手機和掌機一起玩
+
+The Multiplayer page, and {PADSTART} on any controller to join
+多人頁面，在任意控制器上按 {PADSTART} 加入
+
+Lent partners so every player has someone, and the audience in battle
+借用同伴，讓每位玩家都有角色可玩，還有戰鬥中的觀眾
+
+Link Paper Mario 64: its partners, bosses, enemies, badges, recipes and sounds
+連接《Paper Mario 64》：它的同伴、頭目、敵人、徽章、料理和聲音
+
+Start in Rogueport: a new file begins in the plaza
+從惡棍鎮開始：新存檔從廣場開始
+
+Skip any scene: hold {START}
+跳過任何過場：按住 {START}
+
+Presets: many settings in one choice
+預設集：一次選擇多項設定
+
+Achievements, read from your save
+成就，從你的存檔讀取
+
+Cool Mode: sunglasses on everyone
+酷炫模式：每個人都戴上墨鏡
+
+How it works
+使用方法
+
+The full list: Settings > General > What's new. Reopen this card from About.
+完整列表：設定 > 常規 > 新內容。可在「關於」中重新開啟此卡片。
+
+How multiplayer works
+多人遊戲的玩法
+
+On one screen
+同螢幕
+
+Don't show again
+不再顯示
+
+Press {PADSTART} on a controller to join: it takes the next free seat.
+在控制器上按 {PADSTART} 加入：佔據下一個空位。
+
+1P is Mario, 2P the partner (Luigi in Brothers mode), 3P and 4P companions.
+1P 是瑪利歐，2P 是同伴（兄弟模式中為路易吉），3P 和 4P 為夥伴。
+
+Players 2-4's {START} opens their own card: character, Who's who, emotes, controls.
+玩家 2-4 的 {START} 開啟各自的卡片：角色、誰是誰、表情、操作。
+
+Mario's {START} opens the full Start menu and pauses everyone.
+瑪利歐的 {START} 開啟完整的 Start 選單並暫停所有人。
+
+Hold {Z} for the emote wheel: the stick points, let go to show it.
+按住 {Z} 開啟表情輪盤：搖桿指向，鬆開即顯示。
+
+Who's who swaps seats, at the next calm moment.
+「誰是誰」在下一個平靜時刻交換座位。
+
+No one of yours in a battle? You're in the audience: cheer, and throw gifts or rocks.
+戰鬥中沒有你的角色？你在觀眾席：歡呼，扔禮物或石頭。
+
+The camera follows Mario: anyone who wanders off comes back to his side.
+鏡頭跟隨瑪利歐：走遠的人會回到他身邊。
+
+Host a room: you get a code to read out, or copy the invite link.
+建立房間：你會得到一個可以念出的代碼，或複製邀請連結。
+
+The host's rules: everyone plays the host's adventure and settings; the host is Mario.
+房主的規則：所有人玩房主的冒險和設定；房主是瑪利歐。
+
+Your game keeps a copy of the host's save: keep it as a file of your own next time.
+你的遊戲會保留房主存檔的副本：下次可以保留為你自己的存檔。
+
+Leave the room any time: each of you goes on alone with what you have.
+隨時可以離開房間：每個人帶著已有的東西各自繼續。
+
+Have Paper Mario 64? Link it
+有《Paper Mario 64》嗎？連接它
+
+Its partners, bosses, enemies, badges, recipes and sounds join this game.
+它的同伴、頭目、敵人、徽章、料理和聲音會加入本遊戲。
+
+Its partners join yours, with their own moves
+它的同伴加入你的隊伍，帶著各自的招式
+
+Its bosses and enemies to fight
+可與它的頭目和敵人戰鬥
+
+Its badges and recipes
+它的徽章和料理
+
+Its sounds and music
+它的聲音和音樂
+
+Your own ROM, read on this device only; the ROM itself isn't kept.
+使用你自己的 ROM，僅在此裝置上讀取；不保留 ROM 本身。
+
+Rogueport: Goombella with you in the plaza, the prologue done and Lord Crump's Star Points. Items and coins as any new file's.
+惡棍鎮：Goombella 和你在廣場，序幕已完成，並獲得 Lord Crump 的 Star Points。道具和金幣與任何新存檔相同。
+
+Tips
+提示
+
+The first-time tips (a borrowed partner, the audience, Skip any scene, Start in Rogueport, where the settings are) show once each. Show tips again brings them back.
+首次提示（借用同伴、觀眾、跳過任何過場、從惡棍鎮開始、設定在哪裡）每個只顯示一次。「再次顯示提示」可讓它們重新出現。
+
+Show tips again
+再次顯示提示
+
+The tips show again, each once.
+提示會再次顯示，每個一次。
+
+The first-time tips (a borrowed partner, the audience, Skip any scene, Start in Rogueport, where the settings are) show again, each once.
+首次提示（借用同伴、觀眾、跳過任何過場、從惡棍鎮開始、設定在哪裡）會再次顯示，每個一次。
+
+Borrowed partner: just for fun: no field ability, no battle turns.
+借用同伴：僅供娛樂：沒有場景能力，沒有戰鬥回合。
+
+In the audience: {A} cheer, {B} boo, {X} clap, {Y} jump. Hold {L} to throw a gift, {R} a rock.
+在觀眾席：{A} 歡呼，{B} 喝倒彩，{X} 鼓掌，{Y} 跳躍。按住 {L} 扔禮物，{R} 扔石頭。
+
+Start in Rogueport: Goombella with you in the plaza, the prologue done and Lord Crump's Star Points. Items and coins as any new file's.
+從惡棍鎮開始：Goombella 和你在廣場，序幕已完成，並獲得 Lord Crump 的 Star Points。道具和金幣與任何新存檔相同。
+
+Notes from other players: face one and press {A} to read it. Turn them off in Settings: Multiplayer.
+其他玩家的留言：面向一條留言按 {A} 閱讀。可在「設定：多人遊戲」中關閉。
+
+Notes from other players: {NOTE} reads one. Turn them off in Settings: Multiplayer.
+其他玩家的留言：{NOTE} 閱讀一條。可在「設定：多人遊戲」中關閉。
+
+? How multiplayer works
+? 多人遊戲的玩法
+
+On one screen and online: joining, the seats, the cards, the audience, rooms and codes.
+同螢幕和連線：加入、座位、卡片、觀眾、房間和代碼。
+
+Left and right turn the pages; {B} goes back.
+左右翻頁；{B} 返回。
+
+# 0.6.0: the What's new card's lines (launcher_onboard.cpp kNews)
+
+Super Paper Mario's Pixls join your party
+《超級紙片瑪利歐》的 Pixl 加入你的隊伍
+
+Paper Mario 64's bosses in their chapters, and its partners in TTYD's style
+Paper Mario 64 的頭目在各自章節，其夥伴採用千年之門風格
+
+Remake characters, menus and soundtrack
+重製版的角色、選單和原聲音樂
+
+New modes: a Roguelike, the Pit of 1000 and more
+新模式：Roguelike、Pit of 1000 等
+
+Seven new Bros. Attacks, Luigi as a partner, and better duo moves
+七個新的兄弟招式、路易吉作為夥伴，以及更好的雙人招式
+
+HD textures made from your own disc
+用你自己的光碟製作的 HD 材質
+
+A new launcher, with mods by drag and drop
+全新啟動器，拖放即可安裝模組
+
+Settings regrouped into 13 tabs, with search
+設定重新整理為 13 個分頁，支援搜尋
+
+Each save file keeps its own hero, rules and seed
+每個存檔都保留自己的主角、規則和種子
+
+Menus in 11 languages, or your own language pack
+11 種語言的選單，或你自己的語言包

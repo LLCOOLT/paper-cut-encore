@@ -1,0 +1,26 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Online Labs (port/src/common/online_labs_pc.c, statesync_coop_pc.inc): the notice a guest gets when the host plays an online mode that is a Lab here, in Deutsch: an English line, then its translation, then a blank line.
+
+The host is playing an experimental mode (Labs). Turn it on in Labs to join.
+房主正在玩實驗性模式（實驗室）。在實驗室中開啟後即可加入。
+
+Race rooms are in Labs: switch them on there first.
+競速房間在實驗室中：請先在那裡開啟。
+
+Each in their own game online
+連線時各玩各的
+
+In a room, each player plays their own adventure instead of the host's together; once on: the host's pick.
+在房間中，每位玩家玩自己的冒險，而不是一起玩房主的冒險；開啟後由房主選擇。
+
+Watching online games
+觀看連線遊戲
+
+Join a room to watch its players instead of playing; once on: Watch... on the Multiplayer page.
+加入房間觀看其玩家而不參與遊玩；開啟後：多人遊戲頁面中的「觀看...」。
+
+Party games online
+連線派對遊戲
+
+Versus, the raid boss, a boss rush, the quiz, card duels, bingo and a dungeon master in a room; once on: Party... on the Multiplayer page.
+對戰、團隊頭目戰、頭目連戰、問答、卡牌對決、賓果和地下城主，均可在房間中進行；開啟後：多人遊戲頁面中的「派對...」。

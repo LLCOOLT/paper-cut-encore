@@ -1,25 +1,7 @@
 # shared-core-072: see tools/port/gen_lang.py
 
-DeathLink: another player fell before this file was loaded.
-デスリンク：このファイルを読みこむ前に、他のプレイヤーが倒れました。
-
-Those are two permalinks: paste one of them alone.
-パーマリンクが2つあります。どちらか1つだけを貼りつけてください。
-
 Put mine back
 自分の設定に戻す
-
-Your settings as they were before the last code.
-最後のコードを使う前の設定です。
-
-Your settings couldn't be saved, so this mode stays off.
-設定を保存できなかったため、このモードはオフのままです。
-
-The run is here, but you played on. Choose it again to start it.
-プレイの準備ができましたが、ゲームが先に進んでいます。始めるにはもう一度選んでください。
-
-It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
-メモリが足りなくなりました。他のプログラムを閉じるか、設定 > グラフィックのスーパーサンプリングとテクスチャのアップスケールを下げてください。
 
 Dutch
 オランダ語
@@ -48,12 +30,6 @@ Skip to the game next time. To see this screen again: Settings > General in it.
 The largest size a texture pack's pictures load at: lower saves graphics memory with less detailed pictures; Auto picks for your device. A picture that is loaded keeps its size until the game loads it again.
 テクスチャパックの画像を読みこむ最大サイズです。下げるとグラフィックメモリを節約できますが、画像は粗くなります。自動は端末に合わせて選びます。読みこんだ画像は、ゲームがもう一度読みこむまでサイズが変わりません。
 
-The stage attacks.
-ステージが攻撃！
-
-The crowd throws something.
-観客が何かを投げた！
-
 Today's quiz
 今日のクイズ
 
@@ -62,9 +38,6 @@ Today's quiz: %d of %d, %d right
 
 The same ten questions for everyone today. The first try counts.
 今日は全員が同じ10問です。最初の挑戦だけが記録されます。
-
-Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
-外の場所に朝、夕焼け、星空の夜が来て、家の中やバトルもそれに合うやわらかい光になります。リアルタイムはあなたの時計に合わせ、サイクルは1日の長さで1日が過ぎます。変わるのは見た目だけです。決まった時間帯がある場所はそのままです。
 
 Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
 Paper Cutのメニューと設定。ゲームのストーリーとセリフは、ゲームの言語のままです。

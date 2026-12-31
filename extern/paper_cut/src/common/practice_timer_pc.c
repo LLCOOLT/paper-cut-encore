@@ -2,6 +2,7 @@
  * splits with LiveSplit's commands, frame advance's hold, and whether practice changed the game. What the game has to say
  * for them comes through practice_timer.h. */
 #include "port/practice_timer.h"
+#include "port/record_file.h"
 #include "port/file_pc.h"
 #include "port/practice.h"
 #include "port/settings.h"
@@ -90,6 +91,7 @@ static Split sSplits[SPLIT_MAX];
 static int sSplitCount, sNext;
 static int sLoadedCategory = -1;
 static int sLastStory = -1; /* "Every story step": the value split at last */
+static int sState;          /* the timer's (PORT_TIMER_*) */
 
 /* Any%: each chapter ends when the next one's title card comes */
 static const struct {
@@ -177,6 +179,9 @@ static void readCustom(void) {
 
 void portSplitsReload(void) {
     size_t i;
+    if (sState == PORT_TIMER_RUNNING) {
+        return; /* a run keeps the splits it began with: read again, each one passed was split once more, at no time */
+    }
     portPracticeDeclare();
     sSplitCount = 0;
     sNext = 0;
@@ -222,7 +227,6 @@ int portSplitNext(void) {
 
 /* --- the timer ------------------------------------------------------------ */
 
-static int sState;
 static unsigned long long sFrames; /* game frames counted */
 static double sRealStart, sRealEnd;
 static int sLoading;
@@ -288,6 +292,7 @@ void portTimerReset(void) {
 
 void portTimerStart(void) {
     portPracticeDeclare();
+    portTimerReset(); /* (first: a run going on is counted, with its best segments, in its own category's file) */
     if (sLoadedCategory != *sCategory || *sCategory == CATEGORY_CUSTOM) {
         portSplitsReload(); /* splits.txt read at each start: edits apply to the next run */
     }
@@ -418,6 +423,7 @@ int portPracticeFileLoads(void) {
 }
 
 void portPracticeTaintEnd(void) {
+    portRecordOwedNow(); /* (those that couldn't be written, before the others forget whose they are) */
     sTainted = 0;
 }
 

@@ -71,6 +71,9 @@ bool Renderer::Initialize() {
         return true;
     }
     if (!device.Create(options.validation)) {
+        if (options.onNoCard != nullptr) {
+            options.onNoCard(device.problem);
+        }
         return false;
     }
     VkSemaphoreTypeCreateInfo type = {VK_STRUCTURE_TYPE_SEMAPHORE_TYPE_CREATE_INFO};

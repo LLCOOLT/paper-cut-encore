@@ -1,0 +1,119 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper Mario 64 extras: the soundtrack, enemies, badges, small touches (docs/ROM_EXTRAS.md)
+
+Paper Mario 64's
+Paper Mario64的
+
+Paper Mario 64's and the game's, by area
+Paper Mario64與本遊戲的，按區域
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. The remake's: the music you extracted from your own copy of the remake, from the folder you pick (Link the remake), everywhere or in about half the areas. Only you hear it.
+你的音樂：音樂資料夾中的檔案會替換同名的曲目。打亂：每個房間的音樂換成遊戲中的另一首，場景音樂換場景音樂，戰鬥音樂換戰鬥音樂；過場、短曲和號角保持不變。選你的音樂時，資料夾中的檔案也會加入。Paper Mario64的：關聯 Paper Mario ROM 後（遊戲與模組），每個地點和戰鬥都會播放一首合適的 Paper Mario 曲目，可以是所有區域，也可以是約一半區域。重製版的：你從自己的重製版中提取的音樂，來自你選擇的資料夾（關聯 重製版），可以是所有區域，也可以是約一半區域。只有你能聽到。
+
+New Paper Mario 64 enemy
+新的 Paper Mario64敵人
+
+Paper Mario 64 enemies in the modes
+模式中的 Paper Mario64敵人
+
+With your Paper Mario ROM linked: Paper Mario's own enemies come into every battle mode: the Pit of 100 Trials, Master Quest, the boss rush, the endless Glitz Pit, the Paper Tower, the raid, the dojo, versus, the card duel and the dungeon master's battles. Goombas, Koopas, Fuzzies, Clefts, Dry Bones and the rest take their TTYD cousins' places; Shy Guys, Clubbas, Duplighosts and others with no cousin join with their own moves. Their HP and attack grow with the mode's floor, step or chapter. Not online.
+關聯 Paper Mario ROM 後：Paper Mario 的敵人會進入每個戰鬥模式：100層地下城、大師任務、頭目連戰、無盡鬥技場、紙片之塔、突襲、道場、對戰、卡牌對決和地下城主的戰鬥。Goomba、Koopa Troopa、Fuzzy、Cleft、Dry Bones 等會代替 TTYD 中的同類；Shy Guy、Clubba、Duplighost 等沒有同類的敵人會帶著自己的招式加入。它們的 HP 和攻擊力隨模式的層數、階段或章節增長。連線時不可用。
+
+Enemies in the modes: how many
+模式中的敵人：數量
+
+How many of a mode's fights have Paper Mario's enemies (and how many of a card player's cards are theirs).
+一個模式中有多少場戰鬥出現 Paper Mario 的敵人（以及卡牌玩家的卡牌中有多少張是它們）。
+
+A quarter of the fights
+四分之一的戰鬥
+
+Half the fights
+一半的戰鬥
+
+Three quarters of the fights
+四分之三的戰鬥
+
+Every fight
+所有戰鬥
+
+Tattle Log: Paper Mario 64
+Tattle Log：Paper Mario64
+
+Link your Paper Mario ROM (Games and mods > Paper Mario 64) to see these.
+關聯你的 Paper Mario ROM（遊戲與模組 > Paper Mario 64）即可檢視。
+
+%d of %d met in battle
+已在戰鬥中遇到 %d / %d
+
+HP %d
+HP %d
+
+Paper Mario
+Paper Mario
+
+%d met
+已遇到 %d
+
+No. %d
+No. %d
+
+Max HP %d
+最大 HP %d
+
+Fights as: %s
+作為：%s 戰鬥
+
+(No Tattle in this ROM's text.)
+（這個 ROM 的文字中沒有 Tattle。）
+
+Not met yet. Paper Mario's enemies turn up in the Pit of 100 Trials and in Master Quest.
+尚未遇到。Paper Mario 的敵人會出現在100層地下城和大師任務中。
+
+Paper Mario's enemies you've met, with Goombario's Tattles.
+你遇到過的 Paper Mario 敵人，附 Goombario 的 Tattle。
+
+Paper Mario 64 badges
+Paper Mario64徽章
+
+With your Paper Mario ROM linked: Rowf comes from Toad Town to the Star Haven corner of Rogueport's plaza with the Paper Mario badges TTYD hasn't got: stronger jumps, hammer blows and quakes, three items in one turn, less damage taken, every enemy's HP shown, coins for the damage you take and other attack sounds; with Spin Dash on, three for it too. The icons come from your ROM, and so do the names and descriptions if it has the game's language; if not, they are Paper Cut's own. Online only when every player has a ROM linked.
+關聯 Paper Mario ROM 後：Rowf 會從 Toad Town 來到惡棍鎮廣場的星之港灣角落，帶來 TTYD 沒有的 Paper Mario 徽章：更強的跳躍、鎚擊和地震，一回合使用三個道具，減少受到的傷害，顯示所有敵人的 HP，按受到的傷害獲得金幣，以及其他攻擊音效；開啟旋轉衝刺後，還有三枚用於它的徽章。圖示取自你的 ROM；如果 ROM 含有遊戲的語言，名稱和說明也取自它，否則由 Paper Cut 提供。連線時僅當所有玩家都關聯了 ROM 才可用。
+
+Hello there! I'm Rowf. I've come\nall the way from Toad Town\nwith my badges.<p>Badges like these you won't\nfind anywhere around here!\nHave a look!<k>
+你好！我是 Rowf。我從 Toad Town\n遠道而來，\n帶來了我的徽章。<p>這樣的徽章\n在這附近可找不到哦！\n看看吧！<k>
+
+Come again!<k>
+歡迎再來！<k>
+
+Oh, you don't have\nenough coins.<k>
+哎呀，你的金幣\n不夠呢。<k>
+
+You can't carry\nany more badges!<k>
+你帶不了\n更多徽章了！<k>
+
+Thank you! Anything else?<k>
+謝謝！還要別的嗎？<k>
+
+Paper Mario 64 Star Spirits
+Paper Mario64星星精靈
+
+With your Paper Mario ROM linked: while Mario does a Special move, one of the seven Star Spirits looks on from the top of the screen, drawn from your ROM.
+關聯 Paper Mario ROM 後：瑪利歐使用 Special Moves 時，七位星星精靈之一會在畫面上方觀看，取自你的 ROM。
+
+Paper Mario 64 look
+Paper Mario64外觀
+
+Mario as his Paper Mario sprite, from your linked ROM: in the field and in battle.
+瑪利歐顯示為 Paper Mario 中的精靈圖，取自你關聯的 ROM：場景和戰鬥中都是。
+
+Paper Mario sound effects
+Paper Mario 音效
+
+With your Paper Mario ROM linked: the Paper Mario partners, the Paper Mario enemies, the Star Spirits and the Star Haven corner make Paper Mario's own sounds, read from your ROM: Goombario's Headbonk, Kooper's shell, Bombette's fuse and blast, Parakarry's wings, Watt's sparks, Sushie's splash, Lakilester's cloud and Spiny. Off: the game's own sounds. Only you hear it.
+關聯 Paper Mario ROM 後：Paper Mario 的同伴、Paper Mario 的敵人、星星精靈和星之港灣角落會發出 Paper Mario 原本的聲音，從你的 ROM 讀取：Goombario 的 Headbonk、Kooper 的龜殼、Bombette 的引線和爆炸、Parakarry 的翅膀、Watt 的電火花、Sushie 的水花、Lakilester 的雲和 Spiny。關：使用遊戲本身的聲音。只有你能聽到。
+
+Paper Mario sounds for everyday actions
+日常動作使用 Paper Mario 音效
+
+With your Paper Mario ROM linked: Mario's jump and hammer, coins, hearts, flowers, Star Points, items and the menus' cursor use Paper Mario's sounds, read from your ROM. Only you hear it.
+關聯 Paper Mario ROM 後：瑪利歐的跳躍和鎚子、金幣、愛心、花朵、Star Points、道具和選單游標都使用 Paper Mario 的聲音，從你的 ROM 讀取。只有你能聽到。

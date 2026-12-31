@@ -1,0 +1,38 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# settings-v2: Paper Cut's own menus in Português do Brasil (see ../pt-br.txt)
+
+Back to defaults (%d changed)
+恢復預設（已更改%d項）
+
+Put this page's changed settings back to their defaults?
+將本頁更改過的設定恢復為預設？
+
+Back to defaults
+恢復預設
+
+changed
+已更改
+
+Back to its default
+恢復為預設
+
+%d changed
+已更改%d項
+
+Press {A} again to put them back to their defaults.
+再按一次{A}恢復為預設。
+
+Puts this page's changed settings (marked with a square) back to their defaults. Press {A} twice.
+將本頁更改過的設定（標有方塊）恢復為預設。按兩次{A}。
+
+Back to %s
+返回%s
+
+What differs
+差異
+
+Settings this build doesn't show.
+本版本不顯示的設定。
+
+Custom: the nearest preset, and how many of your settings differ from it. {A}: see the presets; picking one puts every setting that changes play back to it.
+自訂：最接近的預設集，以及你有多少設定與之不同。{A}：檢視預設集；選擇一個會把所有影響玩法的設定恢復為該預設集。

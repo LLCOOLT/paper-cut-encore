@@ -112,6 +112,12 @@ static inline wld::chr::Chr* GetChrLikely(const wld::chr::ChrHandle& h) {
 
 /** Gives a message the voice of a partner or another character. Without either it keeps its own. */
 static void SetChrVoice(msg::Handle<msg::Message> handle, wld::chr::ChrHandle chr) {
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr.get() == nullptr) {
+        return;
+    }
+#endif
     wld::fld::npc::NpcHandle npc = wld::fld::npc::GetHandle(GetChrLikely(chr)->m_Name, wld::fld::npc::NpcHandle());
     wld::fld::party::PartyHandle party = wld::fld::party::GetHandle(chr.get()->m_Name, wld::fld::party::PartyHandle());
     wld::chr::Chr* speaker = party.get();

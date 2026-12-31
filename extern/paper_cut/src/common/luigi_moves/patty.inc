@@ -12,11 +12,11 @@ static PoseTableEntry kBattlePoses[] = {
 static BattleWeapon sHop, sSpin, sSpinFull, sToss, sBun, sFirst, sOrder;
 /* the party menu's rows, in rank order (Normal: Spin Hop, Top Spin; Super: Layer Toss; Ultra: Tall Order) */
 static BattleWeapon* sWaza[4] = {&sHop, &sSpin, &sToss, &sOrder};
-static int sOrderLayers; /* Tall Order: the buttons of the order pressed (0 .. 4) */
+static int sOrderLayers PORT_STATE_DATA; /* Tall Order: the buttons of the order pressed (0 .. 4) */
 static BattleUnitKind sKind;
 static BattleUnitKindPart sParts[1];
 static BattleDataEntry sData[16];
-static int sSpinLevel; /* Top Spin's gauge level reached (0 missed .. 3 full) */
+static int sSpinLevel PORT_STATE_DATA; /* Top Spin's gauge level reached (0 missed .. 3 full) */
 
 static const char* moveName(const BattleWeapon* w) {
     return w == NULL ? "?" : w == &sHop ? "Spin Hop" : w == &sSpin || w == &sSpinFull ? "Top Spin"
@@ -95,7 +95,7 @@ static void orderPose(EventEntry* event, char kind, int n) {
 /* Tall Order's command while it runs (blocks until it is over): each button pressed springs him a layer taller
    (A_4B<n>), then he teeters there (A_4C<n>); out: the buttons pressed */
 static USER_FUNC(patty_order_build) {
-    static int sShown, sSince;
+    static int sShown PORT_STATE_DATA, sSince PORT_STATE_DATA;
     const BattleActions* ac = &_battleWorkPointer->actionCommands;
     const int running = ac->maincb != NULL && ac->acState < 1002;
     int n = *(const s32*)&ac->outputParams[0];

@@ -1,0 +1,16 @@
+# Settings merges 4 and 6 (port/settings/features/remaster.cpp, hd_textures.cpp: Remaster with soft light, HD textures as one row), in 简体中文: an English line, then its translation, then a blank line.
+
+The graphics upgrades in one choice (phones and tablets get a lighter set). With soft light adds Soft shadows and bounce light where it works. Custom shows each part.
+圖形增強合為一個選項（手機和平板使用較輕的一套）。帶柔光會在可用之處加上柔和陰影與反射光。自訂會顯示每一項。
+
+Remaster with soft light
+重製版（帶柔光）
+
+The game's textures sharper. Sharper as they load: a filter as each one loads (more video memory). Smooth and HD: made once on this device from your own disc, by a classic scaler or an upscaling network; prepare them below. From the next start.
+讓遊戲材質更清晰。載入時銳化：每張材質載入時用濾鏡處理（佔用更多視訊記憶體）。平滑與 HD：在本裝置上用你自己的光碟製作一次，使用經典縮放器或放大網路；請在下方準備。下次啟動起生效。
+
+Sharper as they load 2x
+載入時銳化 2x
+
+Sharper as they load 4x
+載入時銳化 4x

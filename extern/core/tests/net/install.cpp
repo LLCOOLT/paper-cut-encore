@@ -2,6 +2,7 @@
 #include <stdlib.h>
 
 #include <fstream>
+#include <functional>
 
 #include "check.h"
 #include "package.h"
@@ -38,6 +39,14 @@ Install MakeInstall() {
 std::string ReadText(const std::string& path) {
     std::vector<uint8_t> bytes;
     return ReadFile(path, &bytes) ? std::string(bytes.begin(), bytes.end()) : "(none)";
+}
+
+/** The folder without the lock's empty file, which stays except on Windows. */
+Files ReadInstall(const std::string& folder) {
+    Files files = ReadFolder(folder);
+    files.erase("update/lock");
+    files.erase(".game-update/lock");
+    return files;
 }
 
 bool StageZip(const std::string& zip, const Install& install, std::string* why) {
@@ -141,7 +150,7 @@ void TestApply() {
     CHECK(after["update/old/game"] == "old" && after["update/old/data/gone"] == "x");  // until the next start
     CHECK(ApplyStaged(install, &version) == APPLIED_NONE);
     const Files expected = {{"game", "new"}, {"data/a", "new a"}, {"added", "+"}, {"other", "kept"}, {"saves/1", "mine"}};
-    CHECK(ReadFolder("install") == expected);
+    CHECK(ReadInstall("install") == expected);
 
     CHECK(ApplyStaged(Install(), &version) == APPLIED_NONE);
 }
@@ -177,6 +186,68 @@ void TestGoingBack() {
     }
     CHECK(after.count("b") == 0);
     CHECK(ApplyStaged(install, &version) == APPLIED_NONE);  // not tried again
+}
+
+/** The power goes after any of the moves: the next start finishes them, or takes them back, and nothing is left over. */
+void TestCutOff() {
+    Install install = MakeInstall();
+    install.version = "1.0.0";
+    const std::string list = "papercut-update 1\n2.0.0\n1.0.0\nold\n0 0 added\n1 0 data\n1 0 game\nend\n";
+    const auto move = [](const std::string& from, const std::string& to) {
+        std::filesystem::rename("install/" + from, "install/" + to);
+    };
+    const std::vector<std::function<void()>> moves = {
+        [&] { move("update/new/added", "added"); },
+        [&] { move("data", "update/old/data"); },
+        [&] { move("update/new/data", "data"); },
+        [&] { std::filesystem::create_hard_link("install/game", "install/update/old/game"); },
+        [&] { move("update/new/game", "game"); },
+    };
+    const Files before = {{"data/a", "old a"}, {"game", "old"}};
+    const Files after = {{"added", "+"}, {"data/a", "new a"}, {"game", "new"}};
+    const auto cut = [&](size_t count) {
+        std::string why;
+        std::filesystem::remove_all("install");
+        MakeFiles("install", before);
+        CHECK(StageZip(MakeZip({{"g/added", "+"}, {"g/data/a", "new a"}, {"g/game", "new"}}), install, &why));
+        std::filesystem::create_directories("install/update/old");
+        WriteFile("install/update/moving", list);
+        for (size_t i = 0; i < count; i++) {
+            moves[i]();
+        }
+        CHECK(!StageZip("another", install, &why) && why == "the last update isn't finished");
+    };
+    std::string version;
+    for (size_t count = 0; count <= moves.size(); count++) {
+        cut(count);
+        // (all in place: the program that runs is the new one already)
+        const bool isAll = count == moves.size();
+        CHECK(ApplyStaged(install, &version) == (isAll ? APPLIED_NONE : APPLIED_DONE) && (isAll || version == "2.0.0"));
+        CHECK(ApplyStaged(install, &version) == APPLIED_NONE);
+        CHECK(ReadInstall("install") == after);
+
+        // the new game's file is gone: all of it goes back
+        if (count < moves.size()) {
+            cut(count);
+            RemoveFile("install/update/new/game");
+            RemoveFile("install/update/old/game");
+            CHECK(ApplyStaged(install, &version) == APPLIED_DONE && version.empty());
+            CHECK(ApplyStaged(install, &version) == APPLIED_NONE);
+            CHECK(ReadInstall("install") == before);
+        }
+    }
+    // a newer version unpacked by hand over it stays
+    cut(3);
+    MakeFiles("install", {{"added", "3"}, {"data/a", "3"}, {"game", "3"}});
+    install.version = "3.0.0";
+    CHECK(ApplyStaged(install, &version) == APPLIED_NONE);
+    CHECK((ReadInstall("install") == Files{{"added", "3"}, {"data/a", "3"}, {"game", "3"}}));
+    // half a list was never begun
+    install.version = "1.0.0";
+    cut(0);
+    WriteFile("install/update/moving", list.substr(0, 40));
+    RemoveFile("install/update/ready");
+    CHECK(ApplyStaged(install, &version) == APPLIED_NONE && ReadInstall("install") == before);
 }
 
 /** Windows: the new file can't go back to new/ (no rights to add files there): the old one takes its place again all the
@@ -277,12 +348,12 @@ void TestApp() {
     CHECK(StageDelta(manifest, "delta.zip", "2.0.0", install, &counts, &why) && counts.fromDelta == 1 && counts.kept == 1);
     CHECK(ApplyStaged(install, &version) == APPLIED_DONE);
     CHECK(ApplyStaged(install, &version) == APPLIED_NONE);
-    CHECK((ReadFolder("apps") == Files{{"My Name.app/Contents/MacOS/game", "new"}, {"My Name.app/Contents/lib", "lib"}}));
+    CHECK((ReadInstall("apps") == Files{{"My Name.app/Contents/MacOS/game", "new"}, {"My Name.app/Contents/lib", "lib"}}));
 
     // the whole package has notes beside the app: they aren't installed
     CHECK(StageZip(MakeZip({{"g/Game.app/Contents/MacOS/game", "3"}, {"g/HOW TO PLAY.txt", "play"}}), install, &why));
     CHECK(ApplyStaged(install, &version) == APPLIED_DONE && ApplyStaged(install, &version) == APPLIED_NONE);
-    CHECK((ReadFolder("apps") == Files{{"My Name.app/Contents/MacOS/game", "3"}}));
+    CHECK((ReadInstall("apps") == Files{{"My Name.app/Contents/MacOS/game", "3"}}));
 }
 
 void TestWay() {
@@ -310,6 +381,7 @@ int main() {
     TestOutside();
     TestApply();
     TestGoingBack();
+    TestCutOff();
     TestPlayersLink();
     if (IS_WINDOWS) {
         TestGoingBackOver();

@@ -79,6 +79,9 @@ bool HasOwnTime(const std::string& map) {
     return false;
 }
 
+/** A battle's stage is up. The field's own isBattle says so as soon as an enemy is met, with the curtain still closing over the room. */
+bool IsOnStage() { return pouch::g_PouchData != nullptr && pouch::g_PouchData->inBattle; }
+
 int GetRoom(const std::string& map) {
     if (IsHeld()) {
         return PORT_DAYNIGHT_OUTDOOR;
@@ -86,7 +89,7 @@ int GetRoom(const std::string& map) {
     if (!hud::IsInGame() || HasOwnTime(map)) {
         return PORT_DAYNIGHT_NONE;
     }
-    if (wld::fld::g_Manager->isBattle()) {
+    if (IsOnStage()) {
         return portDayNightRoomKind(map.c_str());  // a battle has the hour of the room it is fought from
     }
     // A fog that a script has put up is a scene's own light.
@@ -125,7 +128,7 @@ hud::Updater s_Updater([] {
         s_Eased.room = room;  // kept while the look goes away
     }
     // (into a battle and out of it as into another room: behind the game's own cover)
-    const bool isBattle = hud::IsInGame() && wld::fld::g_Manager->isBattle();
+    const bool isBattle = hud::IsInGame() && IsOnStage();
     if (map != s_Eased.map) {
         s_House.clear();
     }
@@ -310,3 +313,4 @@ void OnScriptFade(s32 channel, const char* fade, s32 milliseconds) {
 
 // (the pass over the finished scene is this host's own, and there wherever the game runs)
 extern "C" int portDayNightAvailable(void) { return 1; }
+extern "C" const char* portDayNightWhyLocked(const int*) { return nullptr; }

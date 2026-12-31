@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# sleep-save: see tools/port/gen_lang.py
+
+Save before sleep
+休眠前儲存
+
+Linux and the Steam Deck: before the system sleeps, where you are is saved for quick resume, so a battery that runs out in its sleep loses nothing.
+Linux和Steam Deck：系統休眠前儲存當前位置供快速繼續，即使休眠中電池耗盡也不會丟失進度。
+
+This system doesn't tell Paper Cut when it goes to sleep: nothing is saved then.
+此系統休眠時不會通知Paper Cut，因此那時不會儲存。

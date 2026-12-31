@@ -1,0 +1,41 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Remake look, live (port/settings/features/remake_toggle.cpp, port/src/common/remake_toggle_pc.c; Experimental)
+
+Remake look
+重製版外觀
+
+GameCube look
+GameCube外觀
+
+GameCube look (the game's music from the next track)
+GameCube外觀（從下一首起播放遊戲原版音樂）
+
+Remake look (the remake's music from the next track)
+重製版外觀（從下一首起播放重製版音樂）
+
+Show the remake look
+顯示重製版外觀
+
+Show the GameCube look
+顯示GameCube外觀
+
+Swaps between the remake's look and the GameCube's, to compare them. Only for now: your settings stay as they are, and play is the same either way.
+在重製版外觀和GameCube外觀之間切換，用於對比。僅限當前：你的設定保持不變，玩法也完全相同。
+
+Remake look, live
+重製版外觀（即時）
+
+Swaps between the remake's look and the GameCube's while you play, and back, to compare them. Only for now: your settings stay as they are, and play is the same either way. Also on a key or button (Controls > Bindings: Remake look) and the Start menu's Settings.
+遊戲中在重製版外觀和GameCube外觀之間來回切換，用於對比。僅限當前：你的設定保持不變，玩法也完全相同。也可用按鍵或按鈕（操作 > 按鍵綁定：重製版外觀）及開始選單的設定切換。
+
+Turn on Remake look first, with the folder you extracted from your own copy of the remake.
+請先開啟重製版外觀，並選擇從你自己的重製版中提取的資料夾。
+
+While you play.
+遊戲進行中。
+
+Remake look (on, off)
+重製版外觀（開、關）
+
+Console-accurate mode is on: the GameCube's look and sound, no remake.
+主機還原模式已開啟：GameCube的外觀和聲音，不用重製版。

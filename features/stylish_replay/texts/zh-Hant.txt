@@ -1,0 +1,4 @@
+STYLISH_REPLAY_OFFER = 重播 {Z}
+STYLISH_REPLAY_SKIP = 重播   跳過 {B}   儲存 {Y}
+STYLISH_REPLAY_SAVED = 重播   跳過 {B}   已儲存
+STYLISH_REPLAY_WATCHING = 回合重播   跳過 {B}

@@ -1,0 +1,8 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Text fixes (port/settings/features/text_fixes.cpp, port/src/common/text_fixes_pc.c), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Text fixes
+文字修正
+
+Fixes slips in the original English text, as the remake does: Tattle numbers, the Dark Lakitu's eggs, Freddy's name, two e-mails and Koopie Koo's post-game line. Also Bow's home in a linked Paper Mario 64.
+像重製版一樣修正原版英文文字中的錯誤：Tattle 數值、Dark Lakitu 的蛋、Freddy 的名字、兩封郵件，以及通關後 Koopie Koo 的台詞。另外還有已關聯的 Paper Mario 64 中 Bow 的住處。

@@ -187,7 +187,7 @@ static void readSetup(void) {
     sSetupRead = 1;
     portVersusSetupDefaults(&sSetup);
     setupPath(path, sizeof(path));
-    if ((f = portFopen(path, "r")) != NULL) {
+    if ((f = portKeptOpen(path, "r", &sSetupRead)) != NULL) {
         while (fgets(line, sizeof(line), f) != NULL) {
             parseLine(line);
         }
@@ -413,31 +413,47 @@ static void recordPath(char* out, size_t size) {
     snprintf(out, size, "%s/versus_record.txt", portSettingsUserPath());
 }
 
+static void recordWrite(void);
+
+/* (again: it couldn't be read before, and what was fought meanwhile is added to it) */
 static void recordRead(void) {
     char path[512], line[128];
     FILE* f;
+    int again;
     if (sRecordRead) {
         return;
     }
     sRecordRead = 1;
-    memset(&sRecord, 0, sizeof(sRecord));
     recordPath(path, sizeof(path));
-    if ((f = portFopen(path, "r")) == NULL) {
+    again = portKeptHeld(path);
+    if ((f = portKeptOpen(path, "r", &sRecordRead)) == NULL) {
         return;
     }
     while (fgets(line, sizeof(line), f) != NULL) {
+        int a, b, c;
         line[strcspn(line, "\r\n")] = '\0';
-        if (sscanf(line, "sets=%d,%d", &sRecord.sets[0], &sRecord.sets[1]) == 2 ||
-            sscanf(line, "bouts=%d,%d", &sRecord.bouts[0], &sRecord.bouts[1]) == 2 ||
-            sscanf(line, "run=%d,%d,%d", &sRecord.run, &sRecord.runSide, &sRecord.bestRun) == 3 ||
-            sscanf(line, "nights=%d", &sRecord.nights) == 1) {
-            continue;
-        }
-        if (strncmp(line, "champion=", 9) == 0) {
+        if (sscanf(line, "sets=%d,%d", &a, &b) == 2) {
+            sRecord.sets[0] += a;
+            sRecord.sets[1] += b;
+        } else if (sscanf(line, "bouts=%d,%d", &a, &b) == 2) {
+            sRecord.bouts[0] += a;
+            sRecord.bouts[1] += b;
+        } else if (sscanf(line, "run=%d,%d,%d", &a, &b, &c) == 3) {
+            if (sRecord.run == 0) {
+                sRecord.run = a;
+                sRecord.runSide = b;
+            }
+            sRecord.bestRun = c > sRecord.bestRun ? c : sRecord.bestRun;
+        } else if (sscanf(line, "nights=%d", &a) == 1) {
+            sRecord.nights += a;
+        } else if (strncmp(line, "champion=", 9) == 0 && sRecord.lastChampion[0] == '\0') {
             snprintf(sRecord.lastChampion, sizeof(sRecord.lastChampion), "%s", line + 9);
         }
     }
     fclose(f);
+    if (again) {
+        recordWrite();
+    }
 }
 
 static void recordWrite(void) {

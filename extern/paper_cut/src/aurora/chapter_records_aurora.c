@@ -1,11 +1,13 @@
 /* Chapter select's records and the names of its splits (core/include/port/playmodes.h): what the Playbill's pages, the
  * boards and the recording tools read. The replays themselves are the game's half
  * (port/src/aurora/chapters_aurora.c), which has each split's step of the story and writes the records as one ends. */
+#include "port/replay.h"
 #include "port/chapter_records.h"
 #include "port/file_pc.h"
 #include "port/file_write.h"
 #include "port/labs.h"
 #include "port/playmodes.h"
+#include "port/record_file.h"
 #include "port/settings.h"
 
 #include <stdio.h>
@@ -67,7 +69,22 @@ static void recPath(char* out, size_t size) {
     snprintf(out, size, "%s/chapter_records.txt", portSettingsUserPath());
 }
 
+/* the file's line of a chapter and kit, r, joined to what a run made here while the file couldn't be read */
+static void recJoin(PortChapterRecord* to, const PortChapterRecord* r) {
+    if (r->best != 0 && (to->best == 0 || r->best < to->best)) {
+        to->best = r->best;
+        memcpy(to->splits, r->splits, sizeof(to->splits));
+    }
+    to->pieces = r->pieces > to->pieces ? r->pieces : to->pieces;
+    to->shines = r->shines > to->shines ? r->shines : to->shines;
+    to->clears += r->clears;
+    if (r->fewestBattles >= 0 && (to->fewestBattles < 0 || r->fewestBattles < to->fewestBattles)) {
+        to->fewestBattles = r->fewestBattles;
+    }
+}
+
 void portChapterRecordsLoad(void) {
+    static int sBegun;
     char path[1024], line[256];
     FILE* f;
     int c, k;
@@ -75,13 +92,14 @@ void portChapterRecordsLoad(void) {
         return;
     }
     sRecLoaded = 1;
-    for (c = 0; c <= PORT_CHAPTERS; c++) {
+    for (c = 0; c <= PORT_CHAPTERS && !sBegun; c++) {
         for (k = 0; k < PORT_CHAPTER_KITS; k++) {
             sRec[c][k].fewestBattles = -1;
         }
     }
+    sBegun = 1;
     recPath(path, sizeof(path));
-    f = portFopen(path, "r");
+    f = portKeptOpen(path, "r", &sRecLoaded);
     if (f == NULL) {
         return;
     }
@@ -92,9 +110,9 @@ void portChapterRecordsLoad(void) {
         if (sscanf(line, "record %d %d %u %u %u %u %u %u %d %d %d %d", &c, &k, &r.best, &r.splits[0], &r.splits[1],
                    &r.splits[2], &r.splits[3], &r.splits[4], &r.pieces, &r.shines, &r.clears, &r.fewestBattles) == 12 &&
             c >= 1 && c <= PORT_CHAPTERS && k >= 0 && k < PORT_CHAPTER_KITS) {
-            sRec[c][k] = r;
+            recJoin(&sRec[c][k], &r);
         } else if (sscanf(line, "stamps %d %u", &c, &mask) == 2 && c >= 1 && c <= PORT_CHAPTERS) {
-            sStamps[c] = mask & ((1u << PORT_CHAPTER_STAMPS) - 1);
+            sStamps[c] |= mask & ((1u << PORT_CHAPTER_STAMPS) - 1);
         }
     }
     fclose(f);
@@ -104,9 +122,14 @@ void portChapterRecordsSave(void) {
     char path[1024];
     FILE* f;
     int c, k;
+    if (portReplayApart()) {
+        return; /* (watched or raced: a run of someone's, not this player's) */
+    }
+    portChapterRecordsLoad();
     recPath(path, sizeof(path));
-    f = portFileWriteOpen(path, "w");
+    f = sRecLoaded ? portFileWriteOpen(path, "w") : NULL; /* (never over records not read yet) */
     if (f == NULL) {
+        portRecordOwedDevice(portChapterRecordsSave);
         return;
     }
     fprintf(f, "# Chapter select's records (Paper Cut): best times in game frames (60 a second)\n");
@@ -122,7 +145,9 @@ void portChapterRecordsSave(void) {
             fprintf(f, "stamps %d %u\n", c, sStamps[c]);
         }
     }
-    portFileWriteClose(f, path);
+    if (!portFileWriteClose(f, path)) {
+        portRecordOwedDevice(portChapterRecordsSave);
+    }
 }
 
 PortChapterRecord* portChapterRecord(int chapter, int kit) {

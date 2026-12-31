@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Fast travel map: the rooms' pictures, their name cards and why a room cannot be gone to now (port/src/aurora/warp_map_aurora.c travelSide)
+
+No picture yet
+暫無圖片
+
+Can't go there now.
+現在無法前往那裡。
+
+{B}: the map.
+{B}：地圖。

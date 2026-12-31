@@ -111,7 +111,7 @@ void portPit1000HistoryAdd(const PortPit1000Run* r) {
     char p[1024], cause[64];
     FILE* f;
     size_t i;
-    if (portReplayPlaying()) {
+    if (portReplayApart()) {
         printf("[pit1000] history: a replay's run, not written\n");
         fflush(stdout);
         return;

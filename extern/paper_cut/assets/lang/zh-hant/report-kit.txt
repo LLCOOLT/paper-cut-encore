@@ -1,0 +1,49 @@
+# Make a report file, and the developer tools' Load a report's settings (port/settings/features/report_kit.cpp): see tools/port/gen_lang.py
+
+Make a report file
+製作報告檔案
+
+One zip of your settings, system and last log, for whoever is helping you. No saves; your name is taken out of folder paths.
+一個包含你的設定、系統和最近日誌的zip，交給正在幫你的人。不含存檔；資料夾路徑中的你的名字會被去除。
+
+The report file couldn't be made: %s
+無法製作報告檔案：%s
+
+Made %s in the reports folder. Pick where to send or keep it.
+已在reports資料夾中製作%s。請選擇傳送或儲存的位置。
+
+Made %s in the reports folder. Send it to whoever is helping you.
+已在reports資料夾中製作%s。請把它發給正在幫你的人。
+
+A short summary is on your clipboard too.
+簡短摘要也已複製到剪貼簿。
+
+That isn't a report file: it has no settings.txt.
+這不是報告檔案：其中沒有settings.txt。
+
+Your settings couldn't be backed up, so nothing was changed.
+無法備份你的設定，因此沒有做任何更改。
+
+Put in place %d settings from %s. Yours are backed up as reports/%s. Some take effect at the next start.
+已套用%d項設定（來自%s）。你的設定已備份為reports/%s。部分設定在下次啟動時生效。
+
+Load a report's settings...
+載入報告中的設定...
+
+A tester's report file's settings in place of yours, to see what they see. Yours are backed up in the reports folder first.
+用測試者報告檔案中的設定替換你的設定，以便看到他們看到的情況。你的設定會先備份到reports資料夾。
+
+Put the settings from %s in place of yours? Yours are backed up first.
+用%s中的設定替換你的設定嗎？你的設定會先備份。
+
+Put them in
+套用
+
+The zip couldn't be saved there. Try again, or copy the report as text.
+無法在那裡儲存zip。請重試，或將報告複製為文字。
+
+Copy as text
+複製為文字
+
+The report is on your clipboard: paste it where you were asked for it.
+報告已複製到剪貼簿：請貼上到向你索取它的地方。

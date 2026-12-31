@@ -1,0 +1,646 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Texts the code builds or passes at run time (TTYD_TR_MISS's list): an English line, its translation.
+# What's new (docs/release_notes/<version>.md's highlights, tools/port/whats_new.py)
+# A speedrun category's name: the same in every language
+
+As on a PAL TV: the game's 50 Hz mode, a little slower. 60 Hz otherwise.
+如同 PAL 電視：遊戲的 50 Hz 模式，稍慢一些。否則為 60 Hz。
+
+On-screen controls' opacity
+螢幕按鍵的不透明度
+
+Reading a chat isn't in the browser yet.
+瀏覽器版暫不支援讀取聊天。
+
+Saves are brought from iCloud Drive when the game starts: restart it to get another device's progress.
+存檔在遊戲啟動時從 iCloud Drive 讀取：重啟遊戲以獲取其他裝置的進度。
+
+Saves are in the app's folder (Files app / storage).
+存檔在應用程式的資料夾中（檔案應用程式 / 儲存）。
+
+The computer's
+電腦的
+
+The file can't be read any more: it was moved or deleted, or Android took back Paper Cut's access to it. Add it again.
+無法再讀取該檔案：它已被移動或刪除，或 Android 收回了 Paper Cut 對它的存取權限。請重新新增。
+
+The file isn't there any more.
+該檔案已不存在。
+
+The language of the game's own text.
+遊戲自身文字的語言。
+
+This is %s, and its build (ttyd-%s) isn't beside this one.
+這是 %s，它的版本（ttyd-%s）不在此程式旁邊。
+
+This is %s, which the port doesn't play.
+這是 %s，本移植版無法執行。
+
+This isn't a disc image of Paper Mario: The Thousand-Year Door that can be read.
+這不是可讀取的《Paper Mario: The Thousand-Year Door》光碟映像檔。
+
+90 Hz
+90 Hz
+
+120 Hz
+120 Hz
+
+144 Hz
+144 Hz
+
+240 Hz
+240 Hz
+
+60 Hz
+60 Hz
+
+16:9
+16:9
+
+21:9
+21:9
+
+4:3
+4:3
+
+Archipelago seed
+Archipelago 種子
+
+Archipelago
+Archipelago
+
+Auto-run
+自動奔跑
+
+Boss %d/%d: %s
+頭目 %d/%d：%s
+
+Boss rush done in %s.
+頭目連戰完成，用時 %s。
+
+Boss rush done in %s: a new best!
+頭目連戰完成，用時 %s：新紀錄！
+
+Boss rush over at %s (%d of %d).
+頭目連戰結束於 %s（%d / %d）。
+
+Bought: the hint is under the row.
+已購買：提示在該行下方。
+
+Cannot open %s
+無法開啟 %s
+
+Cannot read %s
+無法讀取 %s
+
+Choose a corner above to keep the ticked ones on screen.
+在上方選擇一個角落，使勾選的項目留在螢幕上。
+
+Coins
+金幣
+
+Connecting to #%s...
+正在連線 #%s...
+
+Connects when the game runs.
+遊戲執行時連線。
+
+Copied to %s (%d of its files and their backups).
+已複製到 %s（%d 個檔案及其備份）。
+
+Could not copy %s: %s
+無法複製 %s：%s
+
+Could not restore it: %s
+無法恢復：%s
+
+Could not start %s: %s
+無法啟動 %s：%s
+
+Could not write it: %s
+無法寫入：%s
+
+Could not write the memory card: %s
+無法寫入記憶卡：%s
+
+Deutsch
+Deutsch
+
+English
+English
+
+Español
+Español
+
+Français
+Français
+
+Italiano
+Italiano
+
+日本語
+日本語
+
+Endless Glitz Pit: %d rounds won, a new best!
+無盡鬥技場：贏了 %d 輪，新紀錄！
+
+Endless Glitz Pit: %d rounds won.
+無盡鬥技場：贏了 %d 輪。
+
+Glitz Pit team %d of %d
+鬥技場隊伍 %d / %d
+
+%s: beaten again in %s.
+%s：再次擊敗，用時 %s。
+
+%s: left.
+%s：已離開。
+
+Every Star Piece and Shine Sprite has been found.
+所有 Star Pieces 和 Shine Sprites 都已找到。
+
+Export the %zu shown
+匯出顯示的 %zu 項
+
+Filter
+篩選
+
+Fixed stick
+固定搖桿
+
+Frame advance: %s one frame, %s go on
+逐幀前進：%s 前進一幀，%s 繼續
+
+HP and FP at the left edge; Star Power, Star Points and coins at the right, in the field and in battle. Off: the 4:3 middle.
+HP 和 FP 在左邊緣； Star Power、Star Points 和金幣在右邊，場景和戰鬥中都是。關：4:3 居中。
+
+HP and FP at the left edge; Star Power, Star Points and coins at the right.
+HP 和 FP 在左邊緣； Star Power、Star Points 和金幣在右邊。
+
+Haptic tap on button press
+按鍵時觸覺回饋
+
+Held upright, the picture is at the top and the controls below it.
+豎握時，畫面在上方，操作按鍵在下方。
+
+In LiveSplit: Edit Layout, add Control > LiveSplit Server, then right-click > Control > Start Server. Compare against Game Time for load removal.
+在 LiveSplit 中：Edit Layout，新增 Control > LiveSplit Server，然後右鍵 > Control > Start Server。對比 Game Time 以去除讀取時間。
+
+Keep clear of the notch
+避開劉海
+
+Landscape
+橫向
+
+Loaded %s
+已讀取 %s
+
+Loaded state %d (%llu ms)
+已讀取即時存檔 %d（%llu ms）
+
+Loading...
+讀取中...
+
+Master
+全部
+
+Max FP (base)
+最大 FP（基礎）
+
+Max HP (base)
+最大 HP（基礎）
+
+Max Star Power
+最大 Star Power
+
+Mute %s
+靜音 %s
+
+Unmute %s
+取消靜音 %s
+
+Not connected (%s); trying again in 10 seconds.
+未連線（%s）；10 秒後重試。
+
+Not enough memory for a save state
+記憶體不足，無法即時存檔
+
+Not enough memory to load the state
+記憶體不足，無法讀取即時存檔
+
+Not on a hardcore file
+硬核存檔中不可用
+
+On screen and a tap
+螢幕顯示並輕觸
+
+A small push of the on-screen stick is enough to run.
+螢幕搖桿輕推即可奔跑。
+
+Only the first time. Press any button to start now.
+僅限第一次。按任意鍵立即開始。
+
+Open the save folder
+開啟存檔資料夾
+
+Orientation
+螢幕方向
+
+Paper Cut %s is out
+Paper Cut %s 已發布
+
+Portrait
+直向
+
+Preparing graphics
+正在準備圖形
+
+Reading the chat of #%s.
+正在讀取 #%s 的聊天。
+
+Refight: %s
+再戰：%s
+
+Restored the save of %s.
+已恢復 %s 的存檔。
+
+Round %d: %s
+第 %d 輪：%s
+
+Run at 50 Hz (PAL)
+以 50 Hz 執行（PAL）
+
+Save states
+即時存檔
+
+Save states: %s
+即時存檔：%s
+
+Save warps
+存檔傳送
+
+Saved state %d (%zu MiB, %llu ms)
+已即時存檔 %d（%zu MiB，%llu ms）
+
+Saved to Photos.
+已儲存到照片。
+
+Saved to Pictures/Paper Cut. Keyboard: F12.
+已儲存到 Pictures/Paper Cut。鍵盤：F12。
+
+Saves are the same as in the sync folder
+存檔與同步資料夾中的相同
+
+%d save file(s) brought from the sync folder
+從同步資料夾取回了 %d 個存檔
+
+%d save file(s) copied to the sync folder
+已複製 %d 個存檔到同步資料夾
+
+The sync folder is set: saves go there as you play.
+已設定同步資料夾：遊玩時存檔會儲存到那裡。
+
+Screenshot failed
+截圖失敗
+
+Screenshots are not available on this GPU
+此 GPU 不支援截圖
+
+Sharp text (distance field)
+清晰文字（距離場）
+
+Shown while a game is in the field.
+遊戲處於場景中時顯示。
+
+Skip the launcher
+跳過啟動器
+
+Splits are added as the story moves.
+分段隨劇情推進而新增。
+
+Sync saves with iCloud Drive
+用 iCloud Drive 同步存檔
+
+Take a screenshot
+截圖
+
+Tap the picture to press A
+輕觸畫面按 A
+
+Test: a viewer named test sends each command in turn.
+測試：名為 test 的觀眾依次傳送每個命令。
+
+That slot is empty
+該欄位為空
+
+The on-screen stick stays in one place instead of appearing under your thumb.
+螢幕搖桿固定在一處，而不是出現在你的拇指下。
+
+This is %s. This app plays %s; the app for that version plays this disc.
+這是 %s。此應用程式執行 %s；對應版本的應用程式才能執行這張光碟。
+
+Too many open files for a save state
+開啟的檔案過多，無法即時存檔
+
+Tricks
+技巧
+
+Turn with the device
+隨裝置旋轉
+
+VSync
+垂直同步
+
+Vibrate without a controller
+無控制器時振動
+
+Waiting for the battle to end...
+正在等待戰鬥結束...
+
+Widescreen HUD at the edges
+寬螢幕 HUD 靠邊顯示
+
+%dx%d: larger than this screen
+%dx%d：大於此螢幕
+
+not on the main thread
+不在主執行緒上
+
+only in the field or a battle
+僅限場景或戰鬥中
+
+not while the memory card is in use
+記憶卡使用中時不可用
+
+not while a window is open
+視窗開啟時不可用
+
+not while a chapter from chapter select is played
+從章節選擇遊玩章節時不可用
+
+not in the Paper Tower
+在紙片塔中不可用
+
+not during a Pit co-op run
+Pit 合作挑戰中不可用
+
+not during a battle puzzle
+戰鬥謎題中不可用
+
+not during a versus fight
+對戰中不可用
+
+not while the badge draft is up
+徽章選秀進行中不可用
+
+not during a dungeon master's battle
+地下城主的戰鬥中不可用
+
+The iCloud Drive folder can't be opened (%s): choose it again
+無法開啟 iCloud Drive 資料夾（%s）：請重新選擇
+
+iCloud Drive is off on this Mac (System Settings > Apple Account > iCloud)
+此 Mac 上的 iCloud Drive 已關閉（系統設定 > Apple 賬戶 > iCloud）
+
+%d save file(s) brought from iCloud Drive
+從 iCloud Drive 取回了 %d 個存檔
+
+Saves are the same as in iCloud Drive
+存檔與 iCloud Drive 中的相同
+
+%d save file(s) copied to iCloud Drive
+已複製 %d 個存檔到 iCloud Drive
+
+Saves sync with %s
+存檔與 %s 同步
+
+No iCloud Drive folder
+沒有 iCloud Drive 資料夾
+
+File %d (%s)
+存檔 %d（%s）
+
+Co-op (%.40s)
+合作（%.40s）
+
+That's %s, from Paper Mario.<p>Max HP is %d.<k>
+那是 %s，來自《Paper Mario》。<p>最大 HP 為 %d。<k>
+
+Hmm... I can't tell you much about this place, Mario.<p>Let's look around and see what we find!<k>
+嗯……關於這個地方，我說不出什麼，瑪利歐。<p>我們四處看看，找找有什麼吧！<k>
+
+%d %%
+%d %%
+
+%d%%
+%d%%
+
+%d s
+%d 秒
+
+%d
+%d
+
+%+d
+%+d
+
+%dx
+%dx
+
+1x
+1x
+
+1.5x
+1.5x
+
+2x
+2x
+
+3x
+3x
+
+4x
+4x
+
+5x
+5x
+
+6x
+6x
+
+7x
+7x
+
+8x
+8x
+
+16x
+16x
+
+x1
+x1
+
+x1.5
+x1.5
+
+x2
+x2
+
+x2.5
+x2.5
+
+x3
+x3
+
+50%
+50%
+
+60%
+60%
+
+70%
+70%
+
+80%
+80%
+
+90%
+90%
+
+125%
+125%
+
+150%
+150%
+
+A
+A
+
+B
+B
+
+X
+X
+
+Y
+Y
+
+Z
+Z
+
+L
+L
+
+R
+R
+
+LS
+LS
+
+RS
+RS
+
+LT
+LT
+
+RT
+RT
+
+LB
+LB
+
+RB
+RB
+
+Xbox
+Xbox
+
+PlayStation
+PlayStation
+
+Switch
+Switch
+
+Steam Deck
+Steam Deck
+
+Peach
+碧姬
+
+Jr. Troopa
+Jr. Troopa
+
+Koopa Bros.
+Koopa Bros.
+
+Tutankoopa
+Tutankoopa
+
+Tubba Blubba
+Tubba Blubba
+
+General Guy
+General Guy
+
+Lava Piranha
+Lava Piranha
+
+Huff N. Puff
+Huff N. Puff
+
+Crystal King
+Crystal King
+
+Kammy Koopa
+Kammy Koopa
+
+Co-op for up to four, on one screen or online, on any devices.
+最多四人合作，同螢幕或連線，任何裝置均可。
+
+Start on a controller joins; every player has their own card.
+在控制器上按 Start 即可加入；每位玩家都有自己的卡片。
+
+Online rebuilt: a bad connection no longer drops you.
+連線重做：網路不好也不會再掉線。
+
+Paper Mario 64's partners, bosses and more, from your own ROM.
+《Paper Mario 64》的同伴、頭目等，來自你自己的 ROM。
+
+The remake's changes, with one switch for all.
+重製版的改動，一個開關全部啟用。
+
+Presets, with a picker on your first start.
+預設集，首次啟動時可選擇。
+
+181 achievements, and guests earn them too.
+181 個成就，客人也能獲得。
+
+Bowser breathes fire, Peach floats, Luigi jumps higher.
+庫巴會噴火，碧姬會飄浮，路易吉跳得更高。
+
+Stereoscopic 3D, ray-traced lighting, paper shadows.
+立體 3D、光線追蹤光照、紙片陰影。
+
+Restorations of the Japanese release.
+還原日版內容。
+
+Linux from Ubuntu 22.04, Linux handhelds, portable mode.
+支援 Ubuntu 22.04 起的 Linux、Linux 掌機、便攜模式。
+
+Any%
+Any%
+
+Names from the decomp (include/evt/evt_story.h); hover one for its comment.
+名稱來自反編譯（include/evt/evt_story.h）；懸停檢視其註解。
+
+Set
+設定
+
+Can't read the game
+無法讀取遊戲
+
+Is its card, drive or network folder still connected?
+儲存卡、驅動器或網路資料夾還連線著嗎？
+
+where the game stood still for a while
+遊戲停住一段時間的位置

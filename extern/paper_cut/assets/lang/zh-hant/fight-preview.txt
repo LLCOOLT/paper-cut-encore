@@ -1,0 +1,22 @@
+# Fight preview (port/src/common/fight_preview_pc.c, port/settings/features/battle_notes.cpp): an English line, then its translation, then a blank line.
+
+Fight preview
+戰鬥預覽
+
+Near a foe whose kind is in the Tattle Log, a small card over it names the group its fight brings.
+靠近種類已記入 Tattle Log 的敵人時，它頭上的小卡片會列出這場戰鬥的敵人。
+
+Near a Tattled foe, a small card names the group its fight brings.
+靠近已 Tattle 的敵人時，小卡片列出這場戰鬥的敵人。
+
+Near a foe you've Tattled, a card shows the group its fight brings: Settings, Accessibility, Ways to play.
+靠近已 Tattle 的敵人時，卡片會列出這場戰鬥的敵人：設定、輔助功能、遊玩方式。
+
+Needs a foe's kind in the Tattle Log.
+需要 Tattle Log 中有敵人種類。
+
+In this fight
+這場戰鬥
+
+, may bring more
+，可能還會更多

@@ -9,6 +9,9 @@
 
 #include "../framework/kit.h"
 #include "../framework/mode.h"
+#include "angelscript.h"
+#include "as/context.h"
+#include "as/manager.h"
 #include "pouch/pouch.h"
 #include "pouch/switch.h"
 #include "wld/chr/style_mode.h"
@@ -116,7 +119,33 @@ std::string WritePlace(const Player& mario) {
     return place;
 }
 
+/**
+ * Keelhaul Key's shop and inn have no door of the houses' script: the room's own opens their front as Mario walks in, and they are
+ * shut again when the room loads.
+ */
+void FollowKeelhaulHouses() {
+    static const struct { const char* function; const char* house; } EVENTS[] = {
+        {"mise_open_event", "mise"}, {"yado_open_event", "yado"}, {"mise_close_event", ""}, {"yado_close_event", ""}};
+    if (as::g_Manager == nullptr || pouch::g_PouchData == nullptr || pouch::g_PouchData->mapName != "muj_01") {
+        return;
+    }
+    for (as::Context* list : as::g_Manager->m_ContextLists) {
+        for (as::Context* context = list; context != nullptr; context = context->m_Next) {
+            asIScriptContext* const script = context->m_State == as::Context::STATE_RUNNING ? context->m_ScriptContext : nullptr;
+            for (asUINT level = 0; script != nullptr && level < script->GetCallstackSize(); level++) {
+                const asIScriptFunction* const function = script->GetFunction(level);
+                for (const auto& event : EVENTS) {
+                    if (function != nullptr && strcmp(function->GetName(), event.function) == 0) {
+                        pce_SetHouse(event.house);
+                    }
+                }
+            }
+        }
+    }
+}
+
 features::EachFrame s_FollowOutside([] {
+    FollowKeelhaulHouses();
     // Mario may leave a house without its door (fast travel, a mode): with its map it is closed again.
     const wld::fld::Manager* const field = wld::fld::g_Manager;
     if (!s_House.empty() && (field == nullptr || !field->m_MapLoaded || !IsInHouse())) {

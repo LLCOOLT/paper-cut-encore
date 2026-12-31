@@ -16,6 +16,16 @@ struct NVNtexture;
 namespace pce {
 namespace gfx {
 
+/** The best graphics card there is when none can draw the game. */
+struct Card {
+    std::string name;      // empty: none was found
+    uint32_t vendor = 0;   // as the PCI bus has them
+    uint32_t device = 0;
+    uint32_t version = 0;  // of Vulkan, in Vulkan's own packing; 0: it has no Vulkan
+    bool isStandIn = false;  // a program that draws in the card's place
+    std::string missing;   // parts of Vulkan 1.3 that the driver should have and hasn't, with ", " between
+};
+
 /** Set these before the game starts; the device is made by nn::gfx::Device::Initialize. */
 struct Options {
     /** Vulkan's validation layer, when it is installed. Its errors are counted in Statistics. */
@@ -28,6 +38,8 @@ struct Options {
     bool verticalSync = false;
     /** False: nothing is drawn or computed, for tests that only need the game itself. Uploads and copies go on. */
     bool draws = true;
+    /** Called when no graphics card can draw the game, on the thread that starts it, which ends the program afterwards. */
+    void (*onNoCard)(const Card& best) = nullptr;
 };
 void SetOptions(const Options& options);
 const Options& GetOptions();

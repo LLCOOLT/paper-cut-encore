@@ -65,6 +65,10 @@ void portLauncherBackFrame(void);
  * taken out of the environment, so a version started from the launcher
  * doesn't inherit it). */
 int portLauncherBackForced(void);
+/* What this start was told to load ($TTYD_LOAD_SAVE: a Continue of this version from another's program) forgotten, before
+ * a launcher shows that this start didn't come for: this one's, and that of a start whose disc can't be opened
+ * (disc_aurora.c). Else its next plain Play loaded a game nobody asked for, or took it for another file. */
+void portStartSaveForget(void);
 
 #ifdef __cplusplus
 }

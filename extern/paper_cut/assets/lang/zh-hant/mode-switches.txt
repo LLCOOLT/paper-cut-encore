@@ -1,0 +1,17 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Every mode's own on/off: Enhancements > Field > Modes (mode_switches.cpp, settings_layout.cpp's kModes)
+
+Off: this mode leaves the Modes list and its place in the world. What you've done in it is kept.
+關：此模式從模式列表和世界中的位置消失。你在其中的進度會保留。
+
+That mode is switched off: Enhancements, Field, Modes.
+該模式已關閉：增強、場景、模式。
+
+Time trials
+計時挑戰
+
+Remix
+混編
+
+On: the mode is in the Modes list and has its place in the world. Off: it leaves both. What you've done in it is kept.
+開：此模式在模式列表中，並在世界中有它的位置。關：兩處都消失。你在其中的進度會保留。

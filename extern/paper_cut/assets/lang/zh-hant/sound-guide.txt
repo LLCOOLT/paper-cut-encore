@@ -1,0 +1,154 @@
+# Find your way by sound (port/settings/features/sound_guide.cpp, port/src/common/sound_guide_pc.c): an English line, then its translation, then a blank line
+
+Sound guide
+聲音嚮導
+
+Soft sounds from the ways out, people, enemies, Save Blocks and items near Mario, to play without sight. Where am I? (J, or the Start menu's Settings) reads the room aloud.
+瑪利歐附近的出口、人物、敵人、存檔方塊和道具會發出輕柔的聲音，不看畫面也能玩。「我在哪？」（J，或開始選單的設定）會朗讀房間情況。
+
+Things nearby
+附近的東西
+
+Things nearby and the way on
+附近的東西和前進的路
+
+Guide volume
+嚮導音量
+
+How loud the guide's sounds are.
+嚮導聲音的大小。
+
+Guide reach
+嚮導範圍
+
+How far off things can be and still sound.
+多遠的東西仍會發出聲音。
+
+Near
+近處
+
+Around you
+周圍
+
+The whole room
+整個房間
+
+Guide pace
+嚮導節奏
+
+How often the sounds come.
+聲音出現的頻率。
+
+Often
+頻繁
+
+Now and then
+時不時
+
+Seldom
+偶爾
+
+Finding your way
+尋路
+
+Find your way by sound
+用聲音尋路
+
+Soft sounds point to the ways out, people, Save Blocks and items, and Where am I? reads the room aloud.
+輕柔的聲音指出出口、人物、存檔方塊和道具的位置，「我在哪？」會朗讀房間情況。
+
+Sounds that point to the ways out, people and items, and the room read aloud: Settings, Accessibility, Finding your way.
+指出出口、人物和道具的聲音，以及房間朗讀：設定、輔助功能、尋路。
+
+Where am I?
+我在哪？
+
+Closes the menu and says where you are: the place, the ways out, who and what is near, and the way on.
+關閉選單並說出你在哪裡：地點、出口、附近的人和東西，以及前進的路。
+
+right here
+就在這裡
+
+to the right
+右邊
+
+up and right
+右上方
+
+up
+上方
+
+up and left
+左上方
+
+to the left
+左邊
+
+down and left
+左下方
+
+down
+下方
+
+down and right
+右下方
+
+a way %s
+%s有路
+
+a door %s
+%s有門
+
+a pipe %s
+%s有水管
+
+Ways out: %s.
+出口：%s。
+
+No ways out found.
+沒有找到出口。
+
+someone
+某人
+
+something
+某樣東西
+
+One person: %s, %s.
+一個人：%s，%s。
+
+%d people. The nearest: %s, %s.
+%d個人。最近的：%s，%s。
+
+One enemy, %s.
+一個敵人，%s。
+
+%d enemies. The nearest: %s.
+%d個敵人。最近的：%s。
+
+A Save Block, %s.
+存檔方塊，%s。
+
+A Heart Block, %s.
+回復方塊，%s。
+
+One item: %s, %s.
+一件道具：%s，%s。
+
+%d items. The nearest: %s, %s.
+%d件道具。最近的：%s，%s。
+
+The way on: %s.
+前進的路：%s。
+
+The story goes on in this area.
+故事在這個區域繼續。
+
+Where am I? works in the field.
+「我在哪？」只能在探索時使用。
+
+%d more closed for now.
+另有%d處暫時關閉。
+
+No open way on from here yet.
+從這裡還沒有開放的前進道路。

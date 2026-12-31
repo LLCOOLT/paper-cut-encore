@@ -5,6 +5,7 @@
 #include "port/bg_write.h"
 #include "port/file_pc.h"
 #include "port/labs.h"
+#include "port/mode_lending.h"
 #include "port/settings.h"
 #include <stdio.h>
 #include <stdlib.h>
@@ -438,8 +439,10 @@ static const PortDiscoverInfo kInfo[] = {
     /* (star_finder_pc.c: ready while Dazzle has it; used once it is worn) */
     {"star_finder", "Dazzle has a badge that chimes near Star Pieces and Shine Sprites not found yet: Settings, Extras, "
      "New badges and dishes.", "Extras", "Star Finder", NULL, NULL},
-    {"side_bar_info", "The bars beside the picture can show the party's HP, the map and the Trouble taken: Settings, Display, Picture.",
+    {"side_bar_info", "The bars beside the picture can show the party's HP, the map and the Trouble taken: Settings, Display, HUD and pop-ups.",
      "Display", "Side bar info", NULL, "side_bar_info"},
+    {"side_bar_counters", "The bars beside the picture count your Star Pieces, Shine Sprites, badges and Tattles: Settings, Display, HUD and pop-ups.",
+     "Display", "Side bar counters", NULL, "side_bar_counters"},
     /* (ballot 2: rando_tracker.cpp, move_items_pc.c, ap_yaml.cpp) */
     {"rando_why", "Why can I reach this? In the Journal's Tracker, point at a place: the help box says what the logic counted on.",
      "Adventure", "Built-in randomizer", "Needs a randomizer file with logic (the open world)."},
@@ -450,7 +453,8 @@ static const PortDiscoverInfo kInfo[] = {
 };
 #define COUNT ((int)(sizeof(kInfo) / sizeof(kInfo[0])))
 
-enum { READY = 1, TOLD = 2, LOOKED = 4, USED = 8 };
+enum { READY = 1, TOLD = 2, LOOKED = 4, USED = 8, HINT_A = 16, HINT_B = 32 };
+#define MARKS 63u
 static unsigned char sState[COUNT];
 static int sLoaded;
 
@@ -477,7 +481,8 @@ static void path(char* out, size_t size) {
     snprintf(out, size, "%s/discover.txt", dir != NULL && dir[0] != '\0' ? dir : ".");
 }
 
-/* discover.txt: a line per feature with any mark, "<id> <marks>" (READY 1, TOLD 2, LOOKED 4, USED 8) */
+/* discover.txt: a line per feature with any mark, "<id> <marks>" (READY 1, TOLD 2, LOOKED 4, USED 8; 16 and 32
+   the two hints of it done with, portDiscoverHintDone) */
 static void load(void) {
     char p[512], line[128], id[64];
     unsigned marks;
@@ -495,7 +500,7 @@ static void load(void) {
         if (sscanf(line, "%63s %u", id, &marks) == 2) {
             const int i = portDiscoverFind(id);
             if (i >= 0) {
-                sState[i] = (unsigned char)(marks & 15u);
+                sState[i] = (unsigned char)(marks & MARKS);
             }
         }
     }
@@ -575,6 +580,33 @@ static int sTestReadying; /* testReady's own call */
 
 int (*gPortDiscoverHere)(const struct PortDiscoverInfo* feature);
 
+/* ready by how far the story is, or by the partners, the hammer and the Star Powers, while a visit, a level or a mode lends
+   its own (port/mode_lending.h): not this file's. (These are asked again and again; a feature that says it once a run looks
+   for itself) */
+static int byLent(const char* id) {
+    static const struct {
+        const char* id;
+        int what; /* PORT_LEND_* */
+    } kBy[] = {
+        {"photo_jobs", PORT_LEND_WORDS},     {"wanted_posters", PORT_LEND_WORDS},
+        {"treasure_maps", PORT_LEND_WORDS},  {"parlor_league", PORT_LEND_WORDS},
+        {"chapter_boards", PORT_LEND_WORDS}, {"field_trials", PORT_LEND_WORDS | PORT_LEND_POUCH},
+        {"fight_preview", PORT_LEND_POUCH},  {"stylish_cue", PORT_LEND_POUCH},
+        {"partner_aids", PORT_LEND_POUCH},   {"wheel_abilities", PORT_LEND_POUCH},
+        {"easy_first_strike", PORT_LEND_POUCH},
+    };
+    size_t i;
+    if (!portGameLends(PORT_LEND_WORDS | PORT_LEND_POUCH)) {
+        return 0;
+    }
+    for (i = 0; i < sizeof(kBy) / sizeof(kBy[0]); i++) {
+        if (strcmp(kBy[i].id, id) == 0) {
+            return portGameLends(kBy[i].what);
+        }
+    }
+    return 0;
+}
+
 void portDiscoverReady(const char* id) {
     /* ($TTYD_DISCOVER_POLL=0 with a list: only the test's listed ones, not the features' own readies either, so a
        Show me row's feature is the panel's first) */
@@ -583,7 +615,7 @@ void portDiscoverReady(const char* id) {
         const char* e = getenv("TTYD_DISCOVER_POLL");
         sOnlyListed = e != NULL && atoi(e) == 0 && getenv("TTYD_DISCOVER_READY") != NULL;
     }
-    if (sOnlyListed && !sTestReadying) {
+    if (!sTestReadying && (sOnlyListed || (id != NULL && byLent(id)))) {
         return;
     }
     if (gPortDiscoverHere != NULL && portDiscoverFind(id) >= 0 && !gPortDiscoverHere(portDiscoverAt(portDiscoverFind(id)))) {
@@ -598,6 +630,16 @@ void portDiscoverUsed(const char* id) {
 
 void portDiscoverLooked(const char* id) {
     mark(id, LOOKED, "looked at");
+}
+
+void portDiscoverHintDone(const char* id, int which) {
+    mark(id, which ? HINT_B : HINT_A, which ? "hint 2 done:" : "hint 1 done:");
+}
+
+int portDiscoverHintIsDone(const char* id, int which) {
+    const int i = portDiscoverFind(id);
+    load();
+    return i >= 0 && (sState[i] & (which ? HINT_B : HINT_A)) != 0;
 }
 
 int portDiscoverIsReady(int i) {

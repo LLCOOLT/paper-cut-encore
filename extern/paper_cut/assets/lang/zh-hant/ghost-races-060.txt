@@ -1,0 +1,59 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Ghost races, 0.6.0: any replay, a leaderboard run's, the splits (replay.cpp, boards.cpp, play_modes.cpp)
+
+Its ghost is kept: it can be raced now.
+它的幽靈已保留：現在可以與之競速。
+
+This replay has no ghost yet: play it to its end once and its ghost is kept, then it can be raced.
+這個重播還沒有幽靈：完整播放一次即可保留它的幽靈，之後就能與之競速。
+
+Race a replay's ghost: the game starts again from the replay's start with you in control, and its Mario runs beside you, see-through, in the same rooms. Each room is a split: how far ahead or behind the ghost you are there.
+與重播的幽靈競速：遊戲從重播的起點重新開始並由你操控，它的瑪利歐以半透明的樣子在同樣的房間裡與你並肩奔跑。每個房間是一個分段：顯示你在那裡領先或落後幽靈多少。
+
+No replay with a ghost yet: record one (Tools, Replays), or watch a leaderboard run to its end.
+還沒有帶幽靈的重播：請錄製一個（工具，重播），或完整觀看一次排行榜的記錄。
+
+Ghost
+幽靈
+
+A leaderboard's run is raced from Modes > Leaderboards (Race its ghost), the daily seed's best among them.
+排行榜的記錄可在「模式 > 排行榜」中競速（與其幽靈競速），其中包括每日種子的最佳記錄。
+
+The game starts again as it was before the race.
+遊戲將恢復到競速之前的狀態。
+
+Race a ghost
+與幽靈競速
+
+Left and right choose the replay; the game starts again from its start with you in control and its Mario beside you, see-through. Each room says how far ahead or behind you are.
+用左右選擇重播；遊戲從它的起點重新開始並由你操控，它的瑪利歐以半透明的樣子在你身旁。每個房間都會顯示你領先或落後多少。
+
+The game can't start again here to race it.
+這裡無法重新開始遊戲來競速。
+
+Ghost races
+幽靈競速
+
+Split %d:
+分段%d：
+
+Finished %.2f s ahead of the ghost
+以領先幽靈%.2f秒完成
+
+Finished %.2f s behind the ghost
+以落後幽靈%.2f秒完成
+
+The ghost's run ended at %s
+幽靈的記錄在%s結束
+
+This run was sent without its ghost: watch it to its end once and its ghost is kept, then race it.
+這條記錄傳送時沒有附帶幽靈：完整觀看一次即可保留它的幽靈，然後與之競速。
+
+Race its ghost: the game starts again from the run's start with you in control, and the run's Mario runs beside you, see-through. Each room says how far ahead or behind you are.
+與它的幽靈競速：遊戲從記錄的起點重新開始並由你操控，記錄中的瑪利歐以半透明的樣子在你身旁奔跑。每個房間都會顯示你領先或落後多少。
+
+Race a run's ghost
+與記錄的幽靈競速
+
+Left and right choose a run; the game starts again from its start with you in control and its Mario beside you, see-through. Each room says how far ahead or behind you are.
+用左右選擇記錄；遊戲從它的起點重新開始並由你操控，它的瑪利歐以半透明的樣子在你身旁。每個房間都會顯示你領先或落後多少。

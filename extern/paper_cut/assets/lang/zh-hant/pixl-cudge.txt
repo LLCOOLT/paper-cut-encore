@@ -1,0 +1,34 @@
+# Pixls v2: Cudge, his own partner (port/src/common/pixl_cudge_pc.c): the Party tab help, the partner button's line, his four moves and their help
+
+A Pixl who is a hammer, and a heavy one. Smashes blocks Mario's hammer can't.
+本身就是一把鎚子的精靈，而且非常沉重。能砸碎瑪利歐的鎚子砸不碎的磚塊。
+
+Smash with Cudge: one swing each press. With the Ultra Hammer he breaks even the toughest blocks.
+用鎚子精靈砸：每按一次揮一下。有了超級鎚，連最堅硬的磚塊也能砸碎。
+
+Cudge Smash
+鎚子精靈重砸
+
+Smash the front enemy with titanic force.
+以千鈞之力砸向最前面的敵人。
+
+Crack
+碎甲
+
+Crack the front enemy's guard: pierces Defense and lowers it.
+擊碎最前面敵人的防禦：無視防禦力並使其降低。
+
+Domino Smash
+多米諾重砸
+
+Knock the front enemy into the ones behind it.
+把最前面的敵人砸向它身後的敵人。
+
+Megaton Cudge
+百萬噸鎚
+
+Charge up and bring down the biggest smash of all.
+蓄足力量，砸下最強的一擊。
+
+%s can't hide.\nSwitch to %s.<k>
+%s不會躲藏。\n換成%s吧。<k>

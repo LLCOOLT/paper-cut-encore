@@ -6,6 +6,7 @@
 #include "port/file_write.h"
 #include "port/postgame_extra.h"
 #include "port/practice.h"
+#include "port/record_file.h"
 #include <stdio.h>
 #include <string.h>
 
@@ -21,24 +22,50 @@ static void triedPath(char* out, size_t size) {
     snprintf(out, size, "%s/guide.txt", portPracticeUserDir());
 }
 
+static void triedWrite(void) {
+    char path[1024];
+    FILE* f;
+    int i, ok = 0;
+    triedPath(path, sizeof(path));
+    if ((f = portFileWriteOpen(path, "w")) != NULL) { /* (to .tmp, renamed over it once whole) */
+        fprintf(f, "# Paper Cut's guide in Rogueport: the modes run on this device\n");
+        for (i = 0; i < sTriedCount; i++) {
+            fprintf(f, "tried %s\n", sTried[i]);
+        }
+        ok = portFileWriteClose(f, path);
+    }
+    if (!ok) {
+        portRecordOwedDevice(triedWrite);
+    }
+}
+
+/* (one that is there and can't be read now, another program holds it, is asked for again, and nothing goes over it) */
 static void triedRead(void) {
     char path[1024], line[96];
     FILE* f;
+    int again, i;
     if (sTriedRead) {
         return;
     }
-    sTriedRead = 1;
     triedPath(path, sizeof(path));
-    if ((f = portFopen(path, "r")) == NULL) {
+    again = portKeptHeld(path);
+    if ((f = portKeptOpen(path, "r", &sTriedRead)) == NULL) {
         return;
     }
     while (fgets(line, sizeof(line), f) != NULL && sTriedCount < TRIED) {
         if (strncmp(line, "tried ", 6) == 0) {
             line[strcspn(line, "\r\n")] = '\0';
-            snprintf(sTried[sTriedCount++], sizeof(sTried[0]), "%s", line + 6);
+            for (i = 0; i < sTriedCount && strcmp(sTried[i], line + 6) != 0; i++) {
+            }
+            if (i == sTriedCount) {
+                snprintf(sTried[sTriedCount++], sizeof(sTried[0]), "%s", line + 6);
+            }
         }
     }
     fclose(f);
+    if (again) {
+        triedWrite();
+    }
 }
 
 int portGuideTried(const char* name) {
@@ -53,21 +80,11 @@ int portGuideTried(const char* name) {
 }
 
 void portGuideTriedAdd(const char* name) {
-    char path[1024];
-    FILE* f;
-    int i;
     if (name == NULL || portGuideTried(name) || sTriedCount >= TRIED) {
         return;
     }
     snprintf(sTried[sTriedCount++], sizeof(sTried[0]), "%s", name);
-    triedPath(path, sizeof(path));
-    if ((f = portFileWriteOpen(path, "w")) != NULL) { /* (to .tmp, renamed over it once whole) */
-        fprintf(f, "# Paper Cut's guide in Rogueport: the modes run on this device\n");
-        for (i = 0; i < sTriedCount; i++) {
-            fprintf(f, "tried %s\n", sTried[i]);
-        }
-        portFileWriteClose(f, path);
-    }
+    triedWrite();
     printf("[guide] mode run: %s\n", name);
     fflush(stdout);
 }

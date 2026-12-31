@@ -18,9 +18,6 @@ Não foi possível salvar suas configurações, então este modo continua deslig
 The run is here, but you played on. Choose it again to start it.
 A partida chegou, mas você continuou jogando. Escolha-a de novo para começar.
 
-It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
-A memória acabou. Fechar outros programas ajuda, assim como baixar Supersampling e Upscaling de texturas em Configurações > Gráficos.
-
 Dutch
 Holandês
 
@@ -51,9 +48,6 @@ O maior tamanho em que as imagens de um pacote de texturas são carregadas: meno
 The stage attacks.
 O palco ataca.
 
-The crowd throws something.
-A plateia joga alguma coisa.
-
 Today's quiz
 O quiz de hoje
 
@@ -62,9 +56,6 @@ O quiz de hoje: %d de %d, %d certas
 
 The same ten questions for everyone today. The first try counts.
 Hoje, as mesmas dez perguntas para todos. Vale a primeira tentativa.
-
-Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
-Lugares ao ar livre ganham manhã, pôr do sol e noite estrelada; casas e batalhas ganham uma luz mais suave para combinar. Tempo real segue o seu relógio; Ciclo passa um dia na Duração do dia. Só a aparência: lugares com sua própria hora do dia a mantêm.
 
 Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
 Os menus e configurações do Paper Cut. A história e os diálogos do jogo continuam no idioma do jogo.

@@ -1,0 +1,15 @@
+# Fast travel and the story's walk home (port/src/common/fast_travel_story_pc.c, GitHub #149): the Journal's map
+# names a story scene on the way, and the door no trip stands in for. An English line, then its translation, then a
+# blank line.
+
+Story scene on the way
+途中有劇情
+
+Not yet: walk out through the door first.
+還不行：請先從門走出去。
+
+Not yet: a story scene waits in this room. Walk on first.
+還不行：這個房間裡有一段劇情在等待。請先往前走。
+
+Not yet: a match is booked. Go with the guard.
+還不行：已經約好了比賽。請跟著保安走。

@@ -1,0 +1,169 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Your games: the player's own other games linked on one page (port/settings/features/your_games.cpp; docs/YOUR_GAMES.md)
+
+Your games
+你的遊戲
+
+Link your games
+關聯你的遊戲
+
+Your own Paper Mario ROM, Super Paper Mario and the remake's folder: link them here, see what each one unlocks, and get help when a pick can't be used.
+你自己的 Paper Mario ROM、Super Paper Mario 和 重製版資料夾：在這裡關聯它們，檢視各自解鎖的內容，選項無法使用時獲取幫助。
+
+One page to link your own Paper Mario ROM, Super Paper Mario and the remake's folder, with what each one unlocks; once on: Games and mods > Your games.
+一個頁面關聯你自己的 Paper Mario ROM、Super Paper Mario 和 重製版資料夾，並顯示各自解鎖的內容；開啟後：遊戲與模組 > 你的遊戲。
+
+Link your own copies of other Paper Mario games to bring their partners, music and looks into this one. Each is read on this device only; nothing from it is uploaded or shared.
+關聯你自己擁有的其他 Paper Mario 遊戲，把它們的同伴、音樂和外觀帶進這款遊戲。每個都只在此裝置上讀取；不會上傳或分享任何內容。
+
+What it unlocks
+解鎖內容
+
+Needs the game linked
+需要關聯該遊戲
+
+Turn on
+開啟
+
+Turn off
+關閉
+
+Turn them all on
+全部開啟
+
+Where Paper Cut looks
+Paper Cut 尋找的位置
+
+Put the ROM (.z64, .n64 or .v64) in one of these, and it's listed above to link:
+把 ROM（.z64、.n64 或 .v64）放進以下任一位置，它就會出現在上方以供關聯：
+
+That's a plain disc image (.iso or .wbfs): its game data is encrypted, and Paper Cut never decrypts. Convert it with Dolphin first, then pick the new file:
+這是普通的光碟映像檔（.iso 或 .wbfs）：其遊戲資料經過加密，而 Paper Cut 絕不解密。請先用 Dolphin 轉換，然後選擇新檔案：
+
+1. In Dolphin's game list, right-click Super Paper Mario and choose Convert File...
+1. 在 Dolphin 的遊戲列表中，右鍵點擊 Super Paper Mario，選擇 Convert File...
+
+2. Set Format to RVZ and press Convert.
+2. 將 Format 設為 RVZ，然後按 Convert。
+
+3. Here, press Choose an RVZ or WIA file... and pick the .rvz file.
+3. 在這裡按「選擇 RVZ 或 WIA 檔案...」，然後選擇 .rvz 檔案。
+
+Pick the folder Dolphin extracted (it has files and sys in it), or an RVZ or WIA file.
+選擇 Dolphin 提取的資料夾（裡面有 files 和 sys），或者一個 RVZ 或 WIA 檔案。
+
+Found %s: a plain disc image, which can't be used as it is.
+找到了 %s：普通的光碟映像檔，無法直接使用。
+
+With the Pixls in the partners' places, each Pixl has abilities of its own. Its moves are set under Pixl moves.
+Pixl 取代同伴的位置，每個 Pixl 擁有自己的能力。招式在「Pixl招式」中設定。
+
+An RVZ or WIA file, or a folder named spm_disc, in one of these is listed above to link:
+以下任一位置中的 RVZ 或 WIA 檔案，或名為 spm_disc 的資料夾，會出現在上方以供關聯：
+
+The remake
+重製版
+
+The folder you extracted from your own copy of the remake. It must be your own copy, extracted by you.
+從你自己的 重製版中提取的資料夾。必須是你自己擁有的、由你自己提取的。
+
+(turned off)
+（已關閉）
+
+Needs Prepare, in the launcher
+需要在啟動器中「準備」
+
+Needs Prepare
+需要準備
+
+Not in this folder
+不在此資料夾中
+
+Folder: %s
+資料夾：%s
+
+The right folder has sound, ui, character, map, font and msg in it.
+正確的資料夾裡有 sound、ui、character、map、font 和 msg。
+
+Everything is there: sound, ui, character, map, font and msg.
+全部齊全：sound、ui、character、map、font 和 msg。
+
+This is the game's program folder (exefs), not its files. Pick the romfs folder: the one with sound, ui, character and map in it.
+這是遊戲的程式資料夾（exefs），不是它的檔案。請選擇 romfs 資料夾：裡面有 sound、ui、character 和 map 的那個。
+
+This looks like the game's update folder: it has only some of the game's files. Pick the folder extracted from the full game: the one with sound, ui, character and map in it.
+這看起來是遊戲的更新資料夾：只包含部分遊戲檔案。請選擇從完整遊戲中提取的資料夾：裡面有 sound、ui、character 和 map 的那個。
+
+No sound folder found, so there's no music.
+找不到 sound 資料夾，因此沒有音樂。
+
+Not found here: %s.
+此處找不到：%s。
+
+None of the remake's folders are here. Pick the folder you extracted from your own copy: the one with sound, ui, character and map in it.
+這裡沒有任何重製版的資料夾。請選擇從你自己的副本中提取的資料夾：裡面有 sound、ui、character 和 map 的那個。
+
+Prepare the 2D art
+準備 2D 美術
+
+Made once on this device from your folder and your own disc; it shows from the next start.
+在此裝置上根據你的資料夾和你自己的光碟製作一次；下次啟動時顯示。
+
+With no folder picked, Paper Cut uses this one when it's there:
+未選擇資料夾時，如果以下資料夾存在，Paper Cut 會使用它：
+
+Your games has all your linked games on one page, with what each one unlocks.
+「你的遊戲」在一個頁面上列出所有已關聯的遊戲，以及各自解鎖的內容。
+
+Open Your games
+開啟「你的遊戲」
+
+Turns it on or off. It needs that game linked.
+開啟或關閉。需要關聯該遊戲。
+
+Link that game first: its own rows are above.
+請先關聯該遊戲：它的設定在上方。
+
+The remake's icons, menus and windows are made once from your folder: press Prepare in the launcher, on Games and mods, Your games. They show from the next start.
+重製版的圖示、選單和視窗會根據你的資料夾製作一次：在啟動器的「遊戲與模組，你的遊戲」中按「準備」。下次啟動時顯示。
+
+Your remake folder
+你的重製版資料夾
+
+What was found
+找到的內容
+
+All of it
+全部
+
+Not the right folder
+資料夾不正確
+
+Remake 2D art
+重製版 2D 美術
+
+Ready
+就緒
+
+Not in this folder: the right folder has sound, ui, character and map in it.
+不在此資料夾中：正確的資料夾裡有 sound、ui、character 和 map。
+
+Remake models
+重製版模型
+
+Remake maps
+重製版地圖
+
+This is a folder inside the remake's files. Pick the folder above it: the one with sound, ui, character and map in it.
+這是重製版檔案中的一個子資料夾。請選擇它的上一級資料夾：裡面有 sound、ui、character 和 map 的那個。
+
+# Games and mods' second Paper Mario 64 page (settings_layout.cpp)
+PM64: foes and more
+PM64：敵人及更多
+
+# the Games and mods strip's short names (pause_settings_aurora.c kStripAs)
+Games
+遊戲
+
+PM64 foes
+PM64 敵人

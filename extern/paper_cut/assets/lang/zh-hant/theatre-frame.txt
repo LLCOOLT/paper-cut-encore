@@ -1,0 +1,13 @@
+# Theatre frame (port/include/port/theatre_frame.h, port/settings/features/theatre_frame.cpp) (zh-hant): an English line, then its translation, then a blank line.
+
+Theatre frame
+劇場框
+
+Where the picture has bars, beside a 4:3 picture or where a room's set ends, a paper theatre's curtains and footlights stand in them instead of black. Made from your disc's own stage curtain.
+畫面有黑邊的地方（4:3 畫面的兩側，或房間佈景結束處），會用紙劇場的幕布和腳燈代替黑色。由你自己光碟裡的舞台幕布製成。
+
+A paper theatre's curtains and footlights in the picture's bars instead of black.
+在畫面的黑邊處用紙劇場的幕布和腳燈代替黑色。
+
+A paper theatre's curtains can fill the black bars beside the picture: Settings, Graphics, Paper and 3D.
+紙劇場的幕布可以填滿畫面兩側的黑邊：設定，圖形，紙片與 3D。

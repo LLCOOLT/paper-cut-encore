@@ -1,0 +1,38 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# language packs: see tools/port/gen_lang.py
+
+Language packs
+語言包
+
+A language pack translates Paper Cut's own menus: a folder in the mods folder holding a lang folder of text files. It adds a language to Menu language, or changes the texts of one that is there.
+語言包用於翻譯 Paper Cut 自己的選單：它是模組資料夾中的一個資料夾，內含存放文字檔案的 lang 資料夾。它會在「選單語言」中新增一種語言，或更改已有語言的文字。
+
+Reload language packs
+重新載入語言包
+
+Make a language pack template
+製作語言包範本
+
+The template could not be written.
+無法寫入範本。
+
+%s already has every text.
+%s已包含所有文字。
+
+Written: %s, with %d texts to translate.
+已寫入：%s，有%d條文字待翻譯。
+
+New letters for the menus' fonts show after a restart.
+選單字型的新字元將在重啟後顯示。
+
+No language packs yet.
+還沒有語言包。
+
+a language of its own
+獨立的語言
+
+changes %s
+更改%s
+
+mods/%s: %d texts translated, %d not translated yet.
+mods/%s：已翻譯%d條文字，尚有%d條未翻譯。

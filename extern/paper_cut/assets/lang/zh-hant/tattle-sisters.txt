@@ -1,0 +1,28 @@
+# The Tattle Log's Super Paper Mario and Sticker Star logs (port/src/aurora/tattle_sisters_aurora.c)
+
+Not met yet. Super Paper Mario's enemies turn up in about half the fights of the Pits, Master Quest, the boss rush, the Paper Tower, the raid and the roguelike.
+尚未遇到。Super Paper Mario 的敵人會出現在深坑、大師任務、頭目連戰、紙之塔、團隊戰和 Roguelike 模式大約一半的戰鬥中。
+
+The same enemy as this game's %s, as Super Paper Mario draws it. Max HP is %d, Attack is %d, and Defense is %d.
+與本作的%s是同一種敵人，樣子是 Super Paper Mario 裡的。最大 HP %d，攻擊 %d，防禦 %d。
+
+One of Super Paper Mario's own enemies. Here it fights with the moves of a %s. Max HP is %d, Attack is %d, and Defense is %d.
+Super Paper Mario 獨有的敵人。在這裡它用%s的招式戰鬥。最大 HP %d，攻擊 %d，防禦 %d。
+
+Not tattled yet. Have Goombella tattle it in its fight in Star Haven.
+尚未使用 Tattle。請在 Star Haven 的戰鬥中讓 Goombella 使用 Tattle。
+
+Not met yet. Ask Mr. L in Star Haven for his rematch.
+尚未遇到。去 Star Haven 找 Mr. L 再戰一場。
+
+Not met yet. It waits in Star Haven, above the clouds, reached from Rogueport's plaza.
+尚未遇到。它在雲端之上的 Star Haven 等你，從 Rogueport 廣場可達。
+
+Not met yet. It comes to Star Haven after chapter %d.
+尚未遇到。第 %d 章之後它會來到 Star Haven。
+
+A Super Paper Mario boss
+Super Paper Mario 的頭目
+
+A Sticker Star boss
+貼紙星球的頭目

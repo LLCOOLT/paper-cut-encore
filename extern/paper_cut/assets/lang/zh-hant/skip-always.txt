@@ -1,0 +1,17 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Skip scenes and the interludes: Off / Seen only / Always (gameplus.cpp, qol.cpp)
+
+Skip scenes
+跳過劇情
+
+Seen only
+僅看過的
+
+Long repeated scenes go fast or straight to their end: Crystal Star fanfares, cooking, Glitz Pit matches, tickets, inn rests, upgrades, ship and train trips and more. Seen only: once you've seen them on this file. Always: the first time too. You still get everything they give. To skip any scene by hand: Helpers, Skip any scene.
+冗長的重複場景會加速或直接跳到結尾：Crystal Star 的慶祝、料理、鬥技場比賽、車票、旅館休息、升級、乘船和乘車等。僅看過的：在本存檔看過之後。總是：第一次也跳過。你仍會得到它們給的一切。手動跳過任意劇情：輔助，跳過任意劇情。
+
+Skip Peach's and Bowser's interludes
+跳過碧姬和庫巴的幕間劇情
+
+The story goes straight on with Mario, with all the interlude would have left. Seen only: an interlude seen on any file before. Always: the first time too. Not online.
+劇情直接繼續瑪利歐的部分，幕間劇情會留下的一切照常保留。僅看過的：任一存檔看過的幕間劇情。總是：第一次也跳過。連線時無效。

@@ -398,11 +398,13 @@ GAME_FILES_LOOKING = Смотрю файлы...
 GAME_FILES_THIS_GAME = эта игра, распакована
 GAME_FILES_THIS_GAME_ABOUT = The Thousand-Year Door для Nintendo Switch,\nверсия 1.0.1. Ею пользуется программа.
 GAME_FILES_OLD_VERSION = эта игра, 1.0.0
-GAME_FILES_OLD_VERSION_ABOUT = The Thousand-Year Door для Nintendo Switch,\nверсия 1.0.0. Нужна версия 1.0.1:\nраспакуй игру вместе с обновлением.
+GAME_FILES_OLD_VERSION_ABOUT = The Thousand-Year Door для Nintendo Switch,\nверсия 1.0.0. Программа запускает её так же,\nкак версию 1.0.1.
 GAME_FILES_OTHER_VERSION = эта игра, неизвестная версия
-GAME_FILES_OTHER_VERSION_ABOUT = The Thousand-Year Door для Nintendo Switch, но не\nверсии 1.0.1 или части файлов не хватает.
+GAME_FILES_OTHER_VERSION_ABOUT = The Thousand-Year Door для Nintendo Switch, но не\nверсии 1.0.0 или 1.0.1, или части файлов\nне хватает.
+GAME_FILES_UPDATE = обновление этой игры
+GAME_FILES_UPDATE_ABOUT = Обновление до версии 1.0.1, без самой игры.\nВ лаунчере оно добавляется к папке\nсамой игры.
 GAME_FILES_CONSOLE_PACKAGE = игра Switch, упакована
-GAME_FILES_CONSOLE_PACKAGE_ABOUT = Упакованная игра Switch зашифрована и здесь\nникогда не открывается. Нужна папка,\nраспакованная из твоей копии (её RomFS).
+GAME_FILES_CONSOLE_PACKAGE_ABOUT = Упакованная игра Switch зашифрована и здесь\nникогда не открывается. Нужны файлы из твоей\nкопии: в папке, в обычном образе RomFS или\nв файле .nup.
 GAME_FILES_PM64_ABOUT = Paper Mario для Nintendo 64, %s.\nФайл читается.
 GAME_FILES_CARTRIDGE = другая игра N64
 GAME_FILES_CARTRIDGE_ABOUT = Игра для Nintendo 64, но не Paper Mario.\nЗдесь она не используется.
@@ -1603,6 +1605,10 @@ WARDROBE_PICKER_OWN = Собственный цвет игры
 WARDROBE_PICKER_HELP = {L} {R}: другая часть. Влево, вправо: смешать цвет; надевается сразу. {X}: цвет игры. {B}: назад.
 QUIZ_PARTY_ABOUT = Вопросы о предметах, значках и врагах\nдля одного–четырёх игроков.
 
+GLITZ_CAREER_PAPER_HALL = Glitz Pit Gazette: «ЛЕГЕНДА! Чемпион победил %s!»
+GLITZ_CAREER_HALL = Победа над %s! Бросить тебе вызов больше некому. В Зал славы, Марио!
+ONLINE_COPY_OWN = Твой собственный файл, каким он был до совместной игры. Выбери дважды, и он попадёт в этот пустой файл.
+YOUR_TROUBLES_NONE = Troubles от игроков для игроков.\nПока нет ни одного.\nНапишешь свой?
 # Taken over from Paper Cut by tools/menu_languages.py; written by hand is what stands above.
 ACHIEVEMENTS_TITLE = Достижения
 ADVENTURE_BOOK_DEFEATS = Счёт побед

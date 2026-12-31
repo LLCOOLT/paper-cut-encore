@@ -46,6 +46,12 @@ static void SystemShow(ChrHandle handle) {
 /** Whether a character's model is shown. */
 static bool IsShow(ChrHandle handle) {
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (handle.get() == nullptr) {
+        return false;
+    }
+#endif
     return handle->m_ModelLoads.m_Model->m_Visible;
 }
 

@@ -476,8 +476,10 @@ static USER_FUNC(cudgeDominoWeapon) {
 
 #define CUDGE_RATING                                                                                        \
     CALL(btlevtcmd_GetResultPrizeLv, LW(3), 0, LW(6))                                                       \
-    CALL(btlevtcmd_GetHitPos, LW(3), LW(4), LW(0), LW(1), LW(2))                                            \
-    CALL(btlevtcmd_ACSuccessEffect, LW(6), LW(0), LW(1), LW(2))                                             \
+    IF_INT_NOT_EQUAL(LW(3), -1) /* (no foe left to show it at) */                                           \
+        CALL(btlevtcmd_GetHitPos, LW(3), LW(4), LW(0), LW(1), LW(2))                                        \
+        CALL(btlevtcmd_ACSuccessEffect, LW(6), LW(0), LW(1), LW(2))                                         \
+    END_IF                                                                                                  \
     CALL(btlevtcmd_AudienceDeclareACResult, LW(12), LW(6))
 
 #define CUDGE_HIT(flags)                                                                                    \

@@ -1,0 +1,17 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0's turn order and enemy intent (port/settings/features/battle_order.cpp, port/src/common/battle_order_pc.c) (Deutsch)
+
+Shows in battle who acts next and, with enemies' moves, what each enemy will do. It only shows: battles play the same.
+在戰鬥中顯示接下來輪到誰行動；開啟敵人招式時，還會顯示每個敵人將要做什麼。僅作顯示：戰鬥本身不變。
+
+Who acts next
+下一個行動者
+
+Who acts next and what enemies will do
+下一個行動者及敵人動向
+
+ATK %d
+攻擊 %d
+
+ATK %d all
+攻擊 %d 全體

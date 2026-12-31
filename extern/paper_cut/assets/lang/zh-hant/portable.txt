@@ -1,0 +1,47 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# portable: see tools/port/gen_lang.py
+
+Portable mode
+便攜模式
+
+Settings and saves are in %s
+設定和存檔位於 %s
+
+This copy is portable: portable.txt beside the program keeps its settings, saves and mods in its own User folder.
+這是便攜版：程式旁的 portable.txt 讓設定、存檔和模組儲存在它自己的 User 資料夾中。
+
+Leave portable mode (User stays beside the program)
+退出便攜模式（User 保留在程式旁）
+
+Leave portable mode
+退出便攜模式
+
+From the next start, the system's folder is used again.
+下次啟動時重新使用系統資料夾。
+
+Portable mode keeps everything beside the program (a USB stick, a folder of its own): the settings, saves and mods are copied to User there.
+便攜模式把所有內容放在程式旁（隨身碟或單獨的資料夾）：設定、存檔和模組會複製到那裡的 User 資料夾。
+
+Copy everything and make this copy portable
+複製所有內容並將此副本設為便攜版
+
+Make this copy portable
+將此副本設為便攜版
+
+Done: it applies from the next start.
+完成：下次啟動時生效。
+
+Could not remove portable.txt: 
+無法刪除 portable.txt：
+
+Could not write it: 
+無法寫入：
+
+There is a User folder beside the program already, with saves and settings of its own. It is kept whole, under a name with today's date. To use that one again instead: close the game and put an empty file named portable.txt beside the program.
+程式旁邊已有一個 User 資料夾，裡面有它自己的存檔和設定。它會完整保留，並改為帶有今天日期的名稱。如果想重新使用那個資料夾：請關閉遊戲，在程式旁邊放一個名為 portable.txt 的空檔案。
+
+The User folder that was there is kept whole beside it: %s. To go back to it: close the game, rename User, then name that folder User.
+原來的 User 資料夾已完整保留在旁邊：%s。要換回它：請關閉遊戲，給 User 改名，再把那個資料夾命名為 User。
+
+Not copied (links that can't be followed): %s
+未複製（無法跟隨的連結）：%s

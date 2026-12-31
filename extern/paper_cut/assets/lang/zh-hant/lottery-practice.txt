@@ -1,0 +1,82 @@
+# Practice > Happy Lottery (port/settings/features/lottery_practice.cpp, port/src/common/lottery_practice_pc.c; GitHub #93): an English line, then its translation, then a blank line.
+
+Happy Lottery
+Happy 彩票
+
+The Pianta Parlor's lottery: the ticket, today's number, the prize days and the clock-change mark.
+Pianta Parlor 的彩票：彩票、今天的號碼、中獎日和改動時鐘的標記。
+
+Lottery editor
+彩票編輯器
+
+The lottery's ticket, today's number, the prize days and the clock-change mark, to see and set; once on: Tools > Edit the file.
+檢視和設定彩票、今天的號碼、中獎日和改動時鐘的標記；開啟後：工具 > 編輯存檔。
+
+Ticket: %04d
+彩票：%04d
+
+No ticket yet.
+還沒有彩票。
+
+Today's number: none (the clock-change mark).
+今天的號碼：無（改動時鐘的標記）。
+
+Today's number: not drawn yet.
+今天的號碼：尚未開獎。
+
+Today's number: %04d
+今天的號碼：%04d
+
+Days to each prize: all four digits %d, the last three %d, the last two %d, the last digit %d.
+距各獎項的天數：四位全中 %d，後三位 %d，後兩位 %d，最後一位 %d。
+
+The next visit to the board or to Lucky draws:
+下次去看公告板或找 Lucky 時開出：
+
+All four digits
+四位全中
+
+The last three
+後三位
+
+The last two
+後兩位
+
+The last digit
+最後一位
+
+A new number
+新號碼
+
+Set the ticket's number
+設定彩票號碼
+
+Clock-change mark: on
+改動時鐘的標記：有
+
+Clock-change mark: off
+改動時鐘的標記：無
+
+Set the mark
+加上標記
+
+Clear the mark
+清除標記
+
+Set for the next visit.
+已為下次到訪設定。
+
+Not changed: only in a game, offline.
+未更改：僅限遊戲中且離線時。
+
+The ticket's number is set.
+彩票號碼已設定。
+
+The lottery is marked.
+彩票已被標記。
+
+The mark is cleared.
+標記已清除。
+
+The game marks the lottery when the clock is set back: the board shows a notice and Lucky deals again a day later. A ticket and the Lottery Pick are given if there is none. Counts as practice.
+時鐘被調回時，遊戲會標記彩票：公告板顯示通知，Lucky 要到第二天才會再營業。若沒有彩票，會給你一張並附帶道具。算作練習。

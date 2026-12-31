@@ -216,14 +216,24 @@ extern "C" {
 int portCompanionSetting(void) {
 #if defined(__ANDROID__)
     static const int* const s_Value = portSettingsDeclare("second_screen", 1, 0, 1);
-    return *s_Value;
+    const int* const addOn = portCompanionAddOn();
+    return addOn != nullptr ? *addOn != 0 : *s_Value;
 #else
     return pce::companion::GetTestFile() != nullptr;
 #endif
 }
 
+/** A plugged-in display's choice is one of its own: 0 off, 1 the dashboard, 2 the menu, 3 with buttons. */
+int* portCompanionAddOn(void) {
+    static int* const s_Value = portSettingsDeclare("second_screen_add_on", 0, 0, 3);
+    return pce::companion::s_IsDual == PORT_COMPANION_ADD_ON ? s_Value : nullptr;
+}
+
 int portCompanionDashView(void) {
     static const int* const s_Value = portSettingsDeclare("second_screen_view", 0, 0, 1);
+    if (const int* const addOn = portCompanionAddOn()) {
+        return *addOn <= 1;
+    }
     return *s_Value == 0;
 }
 
@@ -236,6 +246,9 @@ int portCompanionTouchMode(void) { return portLabOn("second_screen_controls"); }
 
 int portCompanionButtonsShown(void) {
     static const int* const s_Value = portSettingsDeclare("second_screen_buttons", 0, 0, 1);
+    if (const int* const addOn = portCompanionAddOn(); addOn != nullptr && *addOn != 0) {
+        return portCompanionTouchMode() == 0 || *addOn == 3;
+    }
     return portCompanionTouchMode() == 0 || *s_Value != 0;
 }
 

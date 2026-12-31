@@ -1,0 +1,53 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Archipelago's seed file chosen in the game (port/settings/features/ap_seed_file.cpp, archipelago_page.cpp, port/settings/settings_ui.cpp) (Traditional Chinese)
+
+That isn't an Archipelago seed (.apttyd).
+這不是Archipelago種子（.apttyd）。
+
+That file is too big for a seed.
+這個檔案太大，不像種子。
+
+The seed couldn't be copied to the user folder.
+無法把種子複製到使用者資料夾。
+
+Seed loaded.
+種子已載入。
+
+No seed file is chosen.
+未選擇種子檔案。
+
+%s, slot %d
+%s，欄位 %d
+
+%d places
+%d個地點
+
+Seed's options
+種子選項
+
+Your slot's .apttyd file, from the room's host: copied into the user folder, its places and options played from the next start.
+房間主持人給你的欄位的.apttyd檔案：複製到使用者資料夾，其地點和選項從下次啟動起生效。
+
+This start's seed: its places and options are in the game.
+本次啟動的種子：其地點和選項已在遊戲中。
+
+The chosen seed can't be read.
+無法讀取所選的種子。
+
+Every option the seed file sets, and its places. {A}: show them.
+種子檔案設定的每個選項及其地點。{A}：檢視。
+
+Clear the seed
+清除種子
+
+No seed file from the next start: the server's seed is played (or the built-in randomizer's). Press {A} twice.
+從下次啟動起不用種子檔案：玩伺服器的種子（或內建隨機器的種子）。按兩次{A}。
+
+The file picker is open already.
+檔案選擇器已經開啟。
+
+No seed file from the next start.
+從下次啟動起不用種子檔案。
+
+Some of this seed's options (Full Run Bar, Permanent Peekaboo and more) are only in its .apttyd file: choose it with Adventure > Randomizer > Archipelago > Choose a seed... in the Start menu's Settings tab, or in the settings' Archipelago tab, then start again.
+此種子的部分選項（Full Run Bar、Permanent Peekaboo 等）只在它的 .apttyd 檔案裡：請在開始選單設定分頁的 冒險 > 隨機器 > Archipelago > 選擇種子... 中，或在設定的 Archipelago 分頁中選擇它，然後重新開始。

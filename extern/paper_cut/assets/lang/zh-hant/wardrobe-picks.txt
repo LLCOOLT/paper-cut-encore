@@ -1,0 +1,95 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Wardrobe for whoever Play as picks (port/settings/features/cosmetics.cpp, port/src/aurora/wardrobe_aurora.c, docs/COSTUMES.md), in Deutsch: an English line, then its translation, then a blank line.
+
+Luigi's cap and shirt
+路易吉的帽子和上衣
+
+Luigi's overalls
+路易吉的揹帶褲
+
+Peach's dress
+碧姬的裙子
+
+Peach's crown
+碧姬的王冠
+
+Peach's hair
+碧姬的頭髮
+
+Peach's gloves
+碧姬的手套
+
+Peach's earrings
+碧姬的耳環
+
+Peach's shoes
+碧姬的鞋子
+
+Bowser's shell
+庫巴的龜殼
+
+Bowser's hair
+庫巴的頭髮
+
+Bowser's skin
+庫巴的皮膚
+
+Bowser's horns and spikes
+庫巴的角和尖刺
+
+Bowser's bracelets
+庫巴的手環
+
+Crown
+王冠
+
+Gloves
+手套
+
+Earrings
+耳環
+
+Shoes
+鞋子
+
+Horns and spikes
+角和尖刺
+
+Bracelets
+手環
+
+Fire Luigi
+火焰路易吉
+
+Ice Luigi
+冰雪路易吉
+
+Luigi as his brother or his rivals, in one press.
+一鍵把路易吉打扮成他的哥哥或對手。
+
+Change how Luigi, his partners and the status bar look.
+更改路易吉、他的同伴和狀態列的外觀。
+
+Change how Peach, her partners and the status bar look.
+更改碧姬、她的同伴和狀態列的外觀。
+
+Change how Bowser, his partners and the status bar look.
+更改庫巴、他的同伴和狀態列的外觀。
+
+This outfit doesn't fit Mario, so he doesn't wear it.
+這套服裝不適合瑪利歐，所以他不會穿。
+
+This outfit doesn't fit Luigi, so he doesn't wear it.
+這套服裝不適合路易吉，所以他不會穿。
+
+This outfit doesn't fit Peach, so she doesn't wear it. Left and right: the ones that do.
+這套服裝不適合碧姬，所以她不會穿。左右：適合的服裝。
+
+This outfit doesn't fit Bowser, so he doesn't wear it. Left and right: the ones that do.
+這套服裝不適合庫巴，所以他不會穿。左右：適合的服裝。
+
+Mr. L
+Mr. L
+
+Luigi (player 2)
+路易吉（玩家 2）

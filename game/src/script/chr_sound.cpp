@@ -24,6 +24,12 @@ using wld::base::Model;
 static snd::VoiceHandle PlaySE(ChrHandle handle, as::string flagname, f32 vol) {
     as::Context::current()->done();
     Chr* chr = handle.get();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return snd::VoiceHandle();
+    }
+#endif
     return chr->playSE(pce_GetFriendSound(flagname.c_str(), chr), vol, 0.0f);
 }
 
@@ -31,6 +37,12 @@ static snd::VoiceHandle PlaySE(ChrHandle handle, as::string flagname, f32 vol) {
 static snd::VoiceHandle PlaySE(ChrHandle handle, as::string name, as::string flagname, f32 vol) {
     as::Context::current()->done();
     Chr* chr = handle.get();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return snd::VoiceHandle();
+    }
+#endif
     return chr->playSE(name.c_str(), flagname.c_str(), vol, 0.0f);
 }
 
@@ -38,6 +50,12 @@ static snd::VoiceHandle PlaySE(ChrHandle handle, as::string name, as::string fla
 static snd::VoiceHandle PlaySE(ChrHandle handle, as::string flagname, f32 vol, f32 fade) {
     as::Context::current()->done();
     Chr* chr = handle.get();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return snd::VoiceHandle();
+    }
+#endif
     return chr->playSE(flagname.c_str(), vol, fade);
 }
 
@@ -48,6 +66,12 @@ static snd::VoiceHandle PlaySE(ChrHandle handle, as::string flagname, f32 vol, f
 static snd::VoiceHandle PlaySE(ChrHandle handle, as::string name, as::string flagname, f32 vol, f32 fade) {
     as::Context::current()->done();
     Chr* chr = handle.get();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return snd::VoiceHandle();
+    }
+#endif
     return chr->playSE(name.c_str(), flagname.c_str(), vol, fade);
 }
 

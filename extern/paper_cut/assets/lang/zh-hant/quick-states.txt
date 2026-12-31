@@ -1,0 +1,67 @@
+# Quick states (port/settings/features/quick_states.cpp, port/src/aurora/quick_states_aurora.c): the Start menu's Save state and Load state and their slots' page: an English line, then its translation, then a blank line.
+
+Quick states
+快速存檔
+
+Save state and Load state on the Start menu's Settings page, with three quick slots for this run. A load counts as practice: no achievements or autosave until you load a file.
+在開始選單的設定頁加入即時存檔和即時讀檔，本次遊玩有三個快速欄位。讀檔算作練習：在讀取存檔檔案之前沒有成就，也不會自動存檔。
+
+Save state and Load state on the Start menu's Settings page, in three quick slots; once on: the Start menu.
+在開始選單的設定頁加入即時存檔和即時讀檔，三個快速欄位；開啟後：開始選單。
+
+Saves the whole game in one of three quick slots, for this run. Your save file stays as it is.
+把整個遊戲存到三個快速欄位之一（僅限本次遊玩）。你的存檔檔案保持不變。
+
+Puts the game back as a quick slot kept it: what you played since is lost. Counts as practice: no achievements until a file is loaded.
+把遊戲恢復到快速欄位儲存時的樣子：之後玩的內容會丟失。算作練習：讀取存檔檔案之前沒有成就。
+
+in a battle
+戰鬥中
+
+Save states aren't available here.
+這裡無法使用即時存檔。
+
+Not in an Archipelago game: items sent and received can't go back.
+Archipelago 遊戲中不可用：已傳送和收到的物品無法撤回。
+
+Not during a time trial.
+計時挑戰中不可用。
+
+Not in a run for the leaderboards.
+排行榜挑戰中不可用。
+
+Not while a mode runs: leave it first.
+模式進行中不可用：請先退出。
+
+The game was busy: the state wasn't taken. Try again.
+遊戲正忙：沒有存下狀態。請再試一次。
+
+This slot is empty: save a state in it first.
+該欄位為空：請先在這裡存檔。
+
+{A} again: load it. What you played since is lost.
+再按{A}：讀檔。之後玩的內容會丟失。
+
+{A}: load this state. {B}: back.
+{A}：讀取此存檔。{B}：返回。
+
+{A}: save the game here. {B}: back.
+{A}：在這裡存檔。{B}：返回。
+
+{A} again: save over this state.
+再按{A}：覆蓋此存檔。
+
+{A}: save here instead of this state. {B}: back.
+{A}：在這裡存檔，替換此存檔。{B}：返回。
+
+Quick save (last slot)
+快速存檔（上次的欄位）
+
+Quick load (last slot)
+快速讀檔（上次的欄位）
+
+Save and load the game in quick slots from the Start menu: Settings, Tools, Practice states, Quick states.
+在開始選單把遊戲存到快速欄位並讀取：設定、工具、練習存檔、快速存檔。
+
+Empty
+空

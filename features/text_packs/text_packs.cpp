@@ -166,6 +166,11 @@ void portMessageDumpWrite(PortMessageDump* out) {
         }
         file->m_Manager->release(file);
     }
+    // What makes a translation of it, for who wants to: nothing counts while the lines are notes.
+    if (const stdfs::path about = mods::GetModsFolder() / PACK / "translation.txt"; !stdfs::exists(about, error)) {
+        shared::WriteLines(about, {"# For a translation into a language of its own: take the # away, fill in, and it stands in the list \"Text language\".",
+                                   "# name = Português (Brasil)", "# code = pt-br", "# over = " + language, "# credits = "});
+    }
     TurnOff();
 }
 

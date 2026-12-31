@@ -1,0 +1,58 @@
+# shared-core-072: see tools/port/gen_lang.py
+
+Those are two permalinks: paste one of them alone.
+這是兩個永久連結：請只貼上其中一個。
+
+Put mine back
+恢復我的設定
+
+Your settings couldn't be saved, so this mode stays off.
+無法儲存你的設定，因此此模式保持關閉。
+
+Dutch
+荷蘭語
+
+Fight after fight against the computer, each one harder, until Mario falls.
+與電腦一場接一場地戰鬥，一場比一場難，直到瑪利歐倒下。
+
+Mario and his partners against a copy of him, two players on one screen: player 2 picks the copy's moves.
+瑪利歐和夥伴們對戰他的分身，兩名玩家同螢幕：玩家 2 選擇分身的行動。
+
+The computer can have the copy instead: Glitz Pit Showdown, Player 2.
+分身也可以由電腦操作：鬥技場決戰，玩家 2。
+
+Set it up in the Start menu: Modes, Glitz Pit Showdown.
+在開始選單中設定：模式，鬥技場決戰。
+
+Who plays the other side: a player on the second controller, or the computer.
+由誰操作另一方：使用第二個控制器的玩家，或電腦。
+
+None in this game yet.
+這個遊戲裡還沒有。
+
+Skip to the game next time. To see this screen again: Settings > General in it.
+下次直接進入遊戲。要再次看到這個畫面：遊戲中的 設定 > 常規。
+
+The largest size a texture pack's pictures load at: lower saves graphics memory with less detailed pictures; Auto picks for your device. A picture that is loaded keeps its size until the game loads it again.
+材質包圖片載入時的最大尺寸：較低可節省視訊記憶體，但圖片細節較少；自動會根據你的裝置選擇。已載入的圖片保持原尺寸，直到遊戲再次載入它。
+
+The stage attacks.
+舞台發動攻擊。
+
+The crowd throws something.
+觀眾扔來了東西。
+
+Today's quiz
+今日問答
+
+Today's quiz: %d of %d, %d right
+今日問答：第 %d 題，共 %d 題，答對 %d 題
+
+The same ten questions for everyone today. The first try counts.
+今天所有人都是同樣的十道題。以第一次嘗試為準。
+
+Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
+Paper Cut 的選單和設定。遊戲本身的劇情和對話仍為遊戲的語言。
+
+The game as it came. Every extra off.
+遊戲發售時的樣子。所有額外內容關閉。

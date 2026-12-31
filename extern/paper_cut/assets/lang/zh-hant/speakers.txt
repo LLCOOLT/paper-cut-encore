@@ -1,0 +1,20 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# speakers: see tools/port/gen_lang.py
+
+Speakers
+揚聲器
+
+Surround: the game's own surround sound to the rear speakers (it was made for Dolby Pro Logic II) instead of folded into the front two. Your device's output must be set to 5.1 or 7.1 too. Headphones (3D): the same surround heard around your head, in front and behind, on any headphones.
+環繞聲：遊戲自身的環繞聲輸出到後置揚聲器（它是為杜比定向邏輯II製作的），而不是混入前方兩個。你的裝置輸出也必須設為5.1或7.1。耳機（3D）：在任何耳機上都能聽到前後環繞的同樣環繞聲。
+
+Stereo
+立體聲
+
+5.1 surround
+5.1環繞聲
+
+7.1 surround
+7.1環繞聲
+
+Headphones (3D)
+耳機（3D）

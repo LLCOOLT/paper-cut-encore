@@ -1,0 +1,100 @@
+# Sticker Star's Things (port/src/common/ss_things_pc.c, port/src/aurora/ss_things_aurora.c, port/settings/features/ss_things.cpp): an English line, then its translation, then a blank line.
+
+Fan
+電風扇
+
+Scissors
+剪刀
+
+Trumpet
+小號
+
+Lightbulb
+電燈泡
+
+Bowling Ball
+保齡球
+
+Sponge
+海綿
+
+Baseball Bat
+棒球棒
+
+Pocket Lighter
+打火機
+
+Shaved Ice
+刨冰
+
+Battery
+電池
+
+Pocket Watch
+懷錶
+
+A Thing. Its gale hits all foes for 3 and can blow them away.
+物品。強風對所有敵人造成3點傷害，還可能把它們吹走。
+
+A Thing. Snips all foes for 6, right through Defense.
+物品。剪下所有敵人造成6點傷害，無視防禦。
+
+A Thing. A blast hits all foes for 4 and makes them dizzy.
+物品。巨響對所有敵人造成4點傷害並使其眩暈。
+
+A Thing. A blinding flash: 2 damage, all foes dizzy 3 turns.
+物品。刺眼閃光：2點傷害，所有敵人眩暈3回合。
+
+A Thing. Rolls into foes on the ground for 8; flips shells.
+物品。滾向地面上的敵人造成8點傷害；掀翻龜殼。
+
+A Thing. You and your partner: 15 HP, 10 FP and Defense +1.
+物品。你和夥伴：恢復15 HP、10 FP，防禦+1。
+
+A Thing. A home-run swing: 14 damage to one foe, through Defense.
+物品。全壘打一擊：對一個敵人造成14點傷害，無視防禦。
+
+A Thing. 5 fire damage to all foes, and it burns them.
+物品。對所有敵人造成5點火焰傷害，並使其燒傷。
+
+A Thing. 4 ice damage to all foes, and it can freeze them.
+物品。對所有敵人造成4點冰凍傷害，可能將其凍住。
+
+A Thing. 7 electric damage to all foes, right through Defense.
+物品。對所有敵人造成7點電擊傷害，無視防禦。
+
+A Thing. Stops time: no foe can move for 4 turns.
+物品。時間停止：4回合內敵人無法行動。
+
+Welcome! I collect Things: odd objects from the real world.<p>In battle each one makes a single huge attack, then it's gone. I have only one of each!<p>Have a look!<k>
+歡迎！我收集物品：來自真實世界的奇怪東西。<p>在戰鬥中，每件只能發動一次巨大的攻擊，然後就沒了。每樣我只有一件！<p>看看吧！<k>
+
+Oh, you don't have enough coins.<k>
+哎呀，你的金幣不夠。<k>
+
+You can't carry any more items!<k>
+你帶不了更多道具了！<k>
+
+Thank you! Use it well. Anything else?<k>
+謝謝！好好用它。還要別的嗎？<k>
+
+That's every Thing I have! Use them well.<k>
+我的物品就這些了！好好使用吧。<k>
+
+More Things are on their way to me. Come back after your next adventure!<k>
+更多物品正在送來。下次冒險之後再來吧！<k>
+
+Just so you know: every Thing is a one-time buy! I have only one of each, and once you use it in battle, it's gone for good.<p>Still want it?<o>
+先說清楚：每件物品只能買一次！每樣我只有一件，在戰鬥中用掉就永遠沒了。<p>還要買嗎？<o>
+
+Sticker Star Things
+Sticker Star 物品
+
+With your Sticker Star linked, a Toad in Star Haven sells its Things, one of each: rare battle items, each one big attack played by the Thing itself. More come with each chapter.
+連接你的 Sticker Star 後，星之港灣的奇諾比奧會出售它的物品，每樣一件：稀有的戰鬥道具，每件都由物品本身發動一次大招。每過一章都會增加。
+
+Your linked Sticker Star's Things as rare battle items, sold in Star Haven.
+把你連接的 Sticker Star 的物品變成稀有戰鬥道具，在星之港灣出售。
+
+A Toad in Star Haven, above the clouds, reached from Rogueport's plaza, sells your Sticker Star's Things: Settings, Games and mods, Sticker Star.
+從惡棍鎮廣場可達、雲端之上的星之港灣裡，一位奇諾比奧在出售你的 Sticker Star 的物品：設定，遊戲與模組，貼紙星球。

@@ -1,0 +1,7 @@
+# The Jukebox by chapter (qol.cpp, qol_pc.c portJukeboxUnlocked). An English line, then its translation, then a blank line.
+
+By chapter: its Shine Sprites found
+按章節：找齊該章的 Shine Sprites
+
+Which tracks the Jukebox lists: those heard on this file; also, with the remake linked, a chapter's once it's done and all its Shine Sprites are found; or every track.
+點唱機列出哪些曲目：本存檔聽過的；關聯重製版後，完成一章並找到該章全部 Shine Sprites，也會列出該章的曲目；或全部曲目。

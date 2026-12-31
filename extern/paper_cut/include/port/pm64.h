@@ -107,7 +107,7 @@ const char* portPm64LinkFound(int i);
 #define PM64_SEG_MESSAGES_ES PM64_TAG('M', 'S', 'G', 'S')
 #define PM64_SEG_AUDIO PM64_TAG('S', 'B', 'N', ' ') /* the audio's SBN archive, for the soundtrack */
 #define PM64_SEG_MOVES PM64_TAG('M', 'O', 'V', 'E') /* the table of moves, found by its contents */
-#define PM64_SEG_ICONS PM64_TAG('I', 'C', 'O', 'N') /* the item icon archive (core/include/port/pm64_media.h) */
+#define PM64_SEG_ICONS PM64_TAG('I', 'C', 'O', 'N') /* the item icon archive (port/include/port/pm64_media.h) */
 #define PM64_SEG_ITEMS PM64_TAG('I', 'T', 'E', 'M') /* the item table, found by its contents */
 /* the Star Beam effect's graphics (as the N64 maps them at 0x09000000: its beam's texture, Twink and the seven
  * Star Spirits); optional (a cache linked before 0.7.0 hasn't got it): port/pm64_spirits.h */
@@ -221,8 +221,7 @@ int portPm64RasterDrawTex(const Pm64Sprite* s, int i, int pal, Pm64DrawTex* out)
 #define PM64_PAPER_PAD 3
 const void* portPm64RasterPaperTexture(const Pm64Sprite* s, int i, int pal, int* texW, int* texH);
 
-/* An animation playing: the sprite's parts and where each is. */
-#include "port/pm64_sprite_parts.h"
+#include "port/pm64_sprite_parts.h" /* an animation playing: Pm64Anim and its parts */
 
 /* Starts animation anim (0 .. count-1) of s from its first frame. */
 void portPm64AnimStart(Pm64Anim* a, const Pm64Sprite* s, int anim);
@@ -433,7 +432,8 @@ int portPm64JoinByBoss(void);
  * Blubba, General Guy, Lava Piranha, Huff N. Puff, the Crystal King, Kammy Koopa, Bowser. The eleventh is the Koopa
  * Bros.' rematch (the same boss and stage, its own beaten mark: in the story once Bobbery has joined; it brings
  * Bombette, the first Koopa Bros. fight Kooper alone); it isn't in the rush. The boss list and the board show it
- * after the first Koopa Bros. fight (portPm64FightAt). */
+ * after the first Koopa Bros. fight (portPm64FightAt). (Paper Cut's twelfth, the Goomba King, isn't in
+ * this game yet: leave_out.txt.) */
 #define PM64_BOSS_FIGHTS 11
 #define PM64_BOSS_RUSH_FIGHTS 10
 #define PM64_FIGHT_KOOPA_BROS 1
@@ -712,6 +712,8 @@ int portPm64ShockingBody(struct BattleUnit* attacker, struct BattleUnit* target,
 void portPm64MoveCut(struct BattleUnit* attacker);
 /* the PM64 battle row a move has unit's sprite on, -1 none (tests) */
 int portPm64UnitRow(const struct BattleUnit* unit);
+/* the row drawn over it and where it is from the unit, -1 none (tests) */
+int portPm64UnitOverlay(const struct BattleUnit* unit, float off[3]);
 /* unit_party_chuchurina.c: Tease's weapon as it's made (Mega Shock's). */
 struct BattleWeapon;
 void portPm64MadowaseWeapon(struct BattleWeapon* weapon);

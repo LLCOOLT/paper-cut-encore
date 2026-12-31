@@ -58,6 +58,12 @@ static void EnableBackFace(ChrHandle handle) {
 static f32 GetDir(ChrHandle handle) {
     Chr* chr = handle.get();
     as::Context::current()->done();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return 0.0f;
+    }
+#endif
     return chr->m_Dir;
 }
 
@@ -685,6 +691,12 @@ static inline f32 GetDirFromCamera(Chr* chr) {
 static bool CheckLookFront(ChrHandle handle) {
     as::Context::current()->done();
     Chr* chr = handle.get();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return false;
+    }
+#endif
     if (IsRollingPlayer(chr)) {
         f32 dir = GetDirFromCamera(chr);
         return dir >= 90.0f && dir <= 270.0f;
@@ -696,6 +708,12 @@ static bool CheckLookFront(ChrHandle handle) {
 static bool CheckLookLeft(ChrHandle handle) {
     as::Context::current()->done();
     Chr* chr = handle.get();
+#if ENCORE
+    // Nobody is there: the scene counts on a partner, and none came along.
+    if (chr == nullptr) {
+        return false;
+    }
+#endif
     if (IsRollingPlayer(chr)) {
         f32 dir = GetDirFromCamera(chr);
         return dir >= 180.0f && dir <= 360.0f;

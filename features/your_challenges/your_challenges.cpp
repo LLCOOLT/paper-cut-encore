@@ -12,6 +12,7 @@
 #include "encore/features.h"
 #include "framework/package.h"
 #include "framework/settings.h"
+#include "port/code_seal.h"
 #include "port/remix2.h"
 #include "port/settings.h"
 #include "tool_kit/codes.h"
@@ -87,12 +88,17 @@ bool IsKnown(const std::string& name) {
            (std::any_of(std::begin(RULES), std::end(RULES), [&](const char* rule) { return name == rule; }) && portSettingsFind(name.c_str()) != nullptr);
 }
 
-std::string MakeCode(const Set& set) {
-    std::string body = set.name + "|";
+/** `isShared`: with a check in front of its rules, so that one cut short is refused (port/code_seal.h); not in the list's own file. */
+std::string MakeCode(const Set& set, bool isShared = false) {
+    std::string rules;
     for (const auto& value : set.values) {
-        body += (body.back() == '|' ? "" : ";") + value.first + "=" + std::to_string(value.second);
+        rules += (rules.empty() ? "" : ";") + value.first + "=" + std::to_string(value.second);
     }
-    return tools::MakeCode(PREFIX, body);
+    char seal[PORT_CODE_SEAL_MAX] = "";
+    if (isShared && !rules.empty()) {
+        portCodeSeal("zz", rules.c_str(), seal);
+    }
+    return tools::MakeCode(PREFIX, set.name + "|" + seal + rules);
 }
 
 bool ReadCode(const std::string& code, Set* set) {
@@ -102,7 +108,8 @@ bool ReadCode(const std::string& code, Set* set) {
         return false;
     }
     const size_t bar = body.find('|');
-    if (bar == std::string::npos || !tools::ReadValues(body.substr(bar + 1), &values)) {
+    const char* const rules = bar != std::string::npos ? portCodeUnseal("zz", body.c_str() + bar + 1) : nullptr;
+    if (rules == nullptr || !tools::ReadValues(rules, &values)) {
         return false;
     }
     set->name = tools::UnescapeValue(body.substr(0, std::min<size_t>(bar, NAME_LENGTH)));
@@ -186,7 +193,7 @@ void OpenSet(size_t index) {
                 tools::LeaveList();
             }},
             {tools::GetText("YOUR_CHALLENGES_COPY"), [index] {
-                const bool isCopied = tools::CopyText(MakeCode(GetSets()[index]));
+                const bool isCopied = tools::CopyText(MakeCode(GetSets()[index], true));
                 tools::Notify(tools::GetText(isCopied ? "YOUR_CHALLENGES_COPIED" : "YOUR_CHALLENGES_NOT_COPIED"));
             }},
             {tools::GetText("YOUR_CHALLENGES_RENAME"), [index] {

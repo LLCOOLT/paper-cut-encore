@@ -1,0 +1,74 @@
+# Archipelago: Grubba's bribe (port/include/port/ap_bribe.h, port/src/common/ap_bribe_pc.c) (简体中文)
+
+Gonzales! Looking for a little shortcut, huh? I like it!<p>You're No. %d right now. Grease my palm, and I'll put you wherever you want on the board.
+Gonzales！想走點捷徑，是吧？我喜歡！<p>你現在是第%d名。給我塞點好處，排行榜上你想站哪兒就站哪兒。
+
+So, where do you wanna be?<o>
+說吧，你想排第幾？<o>
+
+Pleasure doing business! You're No. %d now. And hey... this never happened, got it?<k>
+合作愉快！你現在是第%d名了。還有……這事從沒發生過，懂嗎？<k>
+
+Heh, your pockets are a little light, Gonzales. Come back with more coins!<k>
+嘿，你的口袋有點輕啊，Gonzales。帶夠金幣再來吧！<k>
+
+Suit yourself! My door's always open... for the right price.<k>
+隨你便！我的門一直開著……只要價錢合適。<k>
+
+Mr. Grubba's old arrangement? The office still honors it, I'm afraid.<p>You're No. %d at the moment.
+Grubba 先生的老規矩？恐怕辦公室還在照辦。<p>你目前是第%d名。
+
+Which place would you like?<o>
+你想要第幾名？<o>
+
+Done. You're No. %d now. Please don't make a habit of this.<k>
+辦好了。你現在是第%d名。請別養成習慣。<k>
+
+You don't have enough coins, I'm afraid.<k>
+恐怕你的金幣不夠。<k>
+
+Very well.<k>
+好的。<k>
+
+Busy, busy! Go out there and win me some matches, Gonzales!<k>
+忙死了忙死了！快去給我贏幾場比賽，Gonzales！<k>
+
+Moving up or down is free.
+往上往下都免費。
+
+Moving up costs %d coins a place. Moving down is free.
+往上每名%d金幣。往下免費。
+
+Moving down costs %d coins a place. Moving up is free.
+往下每名%d金幣。往上免費。
+
+Moving up or down costs %d coins a place.
+往上往下每名都是%d金幣。
+
+
+No. %d to %d
+第%d～%d名
+
+Never mind
+算了
+
+No. %d: %d coins
+第%d名：%d金幣
+
+No. %d: free
+第%d名：免費
+
+No. %d, then. That's %d coins.<o>
+第%d名是吧。要%d金幣。<o>
+
+No. %d, then. That one's free.<o>
+第%d名是吧。這個免費。<o>
+
+Pay
+付錢
+
+Don't pay
+不付
+
+Go ahead
+就這樣

@@ -11,6 +11,8 @@
 #include <functional>
 #include <string>
 
+#include "pce/rom_files.h"
+
 namespace pce {
 namespace host {
 
@@ -20,7 +22,7 @@ bool IsPrepared(const std::string& data);
  * Prints "progress NUMBER TEXT" lines to stdout, from 0 to 1, as RecompLauncher shows them. Returns 0 or an ExitCode, with
  * the reason in `*reason`.
  */
-int Prepare(const std::string& game, const std::string& data, std::string* reason);
+int Prepare(const files::RomSource& game, const std::string& data, std::string* reason);
 
 /** Tells the progress to `listener` too, in the thread that prepares. An empty function: no longer. */
 void SetProgressListener(std::function<void(double progress, const std::string& text)> listener);

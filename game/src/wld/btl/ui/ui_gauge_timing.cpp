@@ -6,6 +6,9 @@
 
 #include "pouch/pouch.h"
 #include "wld/btl/ac.h"
+#if ENCORE
+#include "wld/btl/ac/constants.h"
+#endif
 #include "wld/btl/battle.h"
 #include "wld/btl/constants.h"
 #include "wld/btl/ui/btl_pad.h"
@@ -46,6 +49,12 @@ void UIGaugeTiming::entry() {
     m_Check = new UILayer(m_Manager);
     addChild(m_Check);
     m_Check->load("check", "ui/battle", "AC_Parts_Check");
+#if ENCORE
+    // Always loaded: which one the move uses is only known when its command starts.
+    m_Key = new UILayer(m_Manager);
+    addChild(m_Key);
+    m_Key->load("button", "ui/battle", "AC_Parts_Key");
+#endif
     UIBase::entry();
 }
 
@@ -92,6 +101,26 @@ void UIGaugeTiming::update() {
         }
     }
 }
+
+#if ENCORE
+/** Whether A stops the gauge of this command and not the stick (ac::GaugeTimingMain reads that button for this kind). */
+bool UIGaugeTiming::IsKeyUsed() {
+    return g_BattleWork->m_AC->m_Params[0] == ac::ACGAUGETIMING_INPUTTYPE_A;
+}
+
+/** Draws A as it should be pressed: down while a press counts, as the held gauge's button (UIPowerGauge::drawAC). */
+void UIGaugeTiming::drawKey() {
+    ACWork* ac = g_BattleWork->m_AC;
+    bool isDown = ac->m_Result != ac::ACSTATUS_WAIT ? ac->m_StickStep == 2
+                                                    : ac->m_Step == AC_STEP_HOLD && ac->m_StickHeld;
+    m_Key->changeAnime(isDown ? "AC_Parts_Key_Pressed" : "AC_Parts_Key_Default", 1, 0, 0.0f);
+    if (ac->m_Result == ac::ACSTATUS_SUCCESS) {
+        m_Key->changeAnime("AC_Parts_Key_Glow", 3, 0, 0.0f);
+    } else if (ac->m_Result == ac::ACSTATUS_FAILED) {
+        m_Key->changeAnime("AC_Parts_Key_Glow_Off", 3, 0, 0.0f);
+    }
+}
+#endif
 
 /** Draws the gauge at the place it has reached, the stick as it should be held, and the result. */
 void UIGaugeTiming::draw() {
@@ -198,6 +227,12 @@ void UIGaugeTiming::draw() {
                 m_Check->isShow();
                 m_Stick->changeAnime("AC_Parts_Stick_Glow_Off", 2, 0, 0.0f);
             }
+#if ENCORE
+            // (the stick is hidden then)
+            if (IsKeyUsed()) {
+                drawKey();
+            }
+#endif
         }
     }
     UIBase::draw();
@@ -247,7 +282,31 @@ void UIGaugeTiming::start() {
             m_Check->changeAnime("AC_Parts_Check_Off", 0, 0, 0.0f);
         }
         m_Check->hide();
+#if ENCORE
+        // A move that A stops shows A where the stick would be.
+        m_Gauge->clearFollow(m_Key);
+        m_Gauge2->clearFollow(m_Key);
+        if (IsKeyUsed()) {
+            m_Key->changeAnime("AC_Parts_Key_Type", 0, 0, 0.0f);
+            m_Key->setAnimeFrame(0.0f, 0);
+            m_Key->setAnimeSpeed(0.0f, 0);
+            m_Key->changeAnime("AC_Parts_Key_Default", 1, 0, 0.0f);
+            m_Key->changeAnime("AC_Parts_Key_Glow_Off", 3, 0, 0.0f);
+            if (ac->m_Params[2] == 1) {
+                m_Gauge2->changeAnime("AC_Gauge_Longpush_Key", 1, 0, 0.0f);
+                m_Gauge2->setFollow("Lct_Input", m_Key, false);
+            } else {
+                m_Gauge->setFollow("Lct_Stick", m_Key, false);
+            }
+            m_Stick->hide();
+            m_Key->show();
+        } else {
+            m_Key->hide();
+            m_Stick->show();
+        }
+#else
         m_Stick->show();
+#endif
         m_Frame = 0.0f;
     }
     m_State = GAUGE_TIMING_STATE_SHOWN;
@@ -261,10 +320,20 @@ void UIGaugeTiming::hide() {
     m_Gauge2->hide();
     m_Star->hide();
     m_Stick->hide();
+#if ENCORE
+    m_Key->hide();  // (A in the stick's place)
+#endif
 }
 
 /** Once the layouts are loaded, creates their locators and hides them. */
 void UIGaugeTiming::setup() {
+#if ENCORE
+    // (A in the stick's place is one more to wait for)
+    if (!m_Key->isReady()) {
+        return;
+    }
+    m_Key->hide();
+#endif
     if (m_Base->isReady() && m_Gauge->isReady() && m_Gauge2->isReady() && m_Star->isReady() &&
         m_Stick->isReady() && m_Check->isReady()) {
         m_Base->createLocator("Lct_Gauge");

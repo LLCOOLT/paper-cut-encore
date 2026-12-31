@@ -1,0 +1,38 @@
+# Texture packs in Mods > Browse and Installed (port/settings/features/mods_browse.cpp, texpack_games.cpp, mods_pickup.cpp, mods_install.cpp): an English line, then its translation, then a blank line.
+
+Texture packs on GameBanana for this game and the games you've linked. Get opens the pack's page in your web browser; you download it there yourself.
+GameBanana 上本遊戲及你已關聯遊戲的材質包。「獲取」會在網頁瀏覽器中開啟材質包頁面，由你自己在那裡下載。
+
+All games
+所有遊戲
+
+%d of %d texture packs
+%d / %d 個材質包
+
+No texture pack matches the search.
+沒有符合搜尋的材質包。
+
+No texture packs listed yet.
+還沒有列出材質包。
+
+For your linked games: each one's own textures.
+用於你關聯的遊戲：各自的材質。
+
+a Paper Mario texture pack
+Paper Mario 的材質包
+
+a Super Paper Mario texture pack
+Super Paper Mario 的材質包
+
+a Sticker Star texture pack
+貼紙星球的材質包
+
+Installed %s for %s.
+已安裝 %s（用於 %s）。
+
+Replaced %s for %s (the old one is in mods_old).
+已替換 %s（用於 %s，舊的在 mods_old 中）。
+
+%s: can't be put in the textures folder: %s
+%s：無法放入材質資料夾：%s
+

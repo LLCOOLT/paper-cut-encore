@@ -1,0 +1,11 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Co-op pings (port/src/common/ping_pc.c, port/settings/features/pings.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Co-op pings
+合作標記
+
+Mark a spot or an enemy with a paper arrow both players see (online too): hold {PING} and aim with the {CSTICK}, click the picture, or tap it.
+用雙方都能看到的紙箭頭標記一個地點或敵人（連線也可以）：按住 {PING} 並用 {CSTICK} 瞄準，或點擊畫面，或輕觸畫面。
+
+Co-op ping (hold to aim)
+合作標記（按住瞄準）

@@ -1,22 +1,13 @@
 # shared-core-072: see tools/port/gen_lang.py
 
-DeathLink: another player fell before this file was loaded.
-DeathLink: een andere speler viel voordat dit bestand was geladen.
-
 Those are two permalinks: paste one of them alone.
 Dat zijn twee permalinks: plak er maar één.
-
-Put mine back
-De mijne terugzetten
 
 Your settings as they were before the last code.
 Je instellingen zoals ze waren vóór de laatste code.
 
 Your settings couldn't be saved, so this mode stays off.
 Je instellingen konden niet worden opgeslagen, dus deze modus blijft uit.
-
-The run is here, but you played on. Choose it again to start it.
-De run is er, maar je speelde verder. Kies hem nog eens om hem te starten.
 
 It ran out of memory. Closing other programs helps, as do lower Supersampling and Texture upscaling in Settings > Graphics.
 Het geheugen was vol. Andere programma's sluiten helpt, net als lagere Supersampling en Textuuropschaling in Instellingen > Graphics.
@@ -62,9 +53,6 @@ De quiz van vandaag: %d van %d, %d goed
 
 The same ten questions for everyone today. The first try counts.
 Vandaag dezelfde tien vragen voor iedereen. De eerste poging telt.
-
-Outdoor places get morning, sunset and starry night; houses and battles get a softer light to match. Real time follows your clock; Cycle runs a day in the Day length. Only the look: places with their own time of day keep it.
-Buitenplekken krijgen ochtend, zonsondergang en een sterrennacht; huizen en gevechten krijgen er een zachter licht bij. Echte tijd volgt je klok; Cyclus laat een dag zo lang duren als de Daglengte. Alleen het uiterlijk: plekken met een eigen tijd van de dag houden die.
 
 Paper Cut's menus and settings. The game's own story and dialogue keep the game's language.
 De menu's en instellingen van Paper Cut. Het verhaal en de dialogen van het spel zelf blijven in de taal van het spel.

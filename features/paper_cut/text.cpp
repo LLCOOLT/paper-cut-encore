@@ -51,7 +51,8 @@
 #include "travel/travel.h"
 #include "wld/fld/player/player.h"
 
-const char* pce_GetChosenLanguage();  // comfort_language.cpp
+const char* pce_GetChosenLanguage();     // comfort_language.cpp
+const char* pce_GetTranslationLanguage();
 
 namespace {
 
@@ -191,6 +192,9 @@ extern "C" {
 // Paper Cut's menus follow a translation of the game's before anything else; here the game's own language is what they
 // follow, and before it starts the one chosen for it. Null leaves them the computer's.
 const char* portTranslationMenuLanguage(void) {
+    if (const char* const code = pce_GetTranslationLanguage()) {
+        return code;
+    }
     const Language* language = GetLanguage();
     return language != nullptr ? language->code : pce_GetChosenLanguage();
 }
@@ -199,6 +203,9 @@ const char* portTranslationMenuLanguage(void) {
 const PortTranslationInfo* portTranslationActive(void) { return nullptr; }
 
 int portPlayAsGameTextLang(void) {
+    if (pce_GetTranslationLanguage() != nullptr) {
+        return 6;  // (only the names: the words around them are of a language whose rules aren't known)
+    }
     const Language* language = GetLanguage();
     return language != nullptr ? language->place : 0;
 }

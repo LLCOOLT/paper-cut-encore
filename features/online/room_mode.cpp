@@ -15,6 +15,7 @@
 #include "mode_battle.h"
 #include "mode_kit/kit.h"
 #include "online.h"
+#include "port/party.h"
 #include "port/playmodes.h"
 #include "port/tr.h"
 #include "pouch/pouch.h"
@@ -67,6 +68,7 @@ struct Run {
     u32 absent = 0;   // a bit for each seat that isn't in it
     u32 known = 0;    // and for each that was told of it
     u32 late = 0;     // and for each on the way into the battle that is on
+    uint32_t ids[MAX_PLAYERS] = {};  // who sat there: a game that was started again has its place, but knows nothing
     s8 partner = 0;   // the host's in that battle, for a guest
     int players = 1;
     int master = -1;  // the seat that has the enemies
@@ -75,6 +77,14 @@ struct Run {
 Run s_Run;
 int s_NextMaster = -1;
 bool s_IsMissed = false;
+
+/** The host: the bingo card of this room, for whoever comes later. */
+struct Card {
+    std::string seed;  // "": none
+    bool isTeam = false;
+    uint32_t told[MAX_PLAYERS] = {};  // the players who have it
+};
+Card s_Card;
 
 const double BEGIN_SECONDS = 60.0;  // a guest's mode begins once he can walk
 const u32 SEED_STEP = 0x9e3779b9u;
@@ -113,8 +123,9 @@ void Take(const Room::Message& message) {
     const Step step = reader.get<Step>();
     if (step == STEP_BINGO) {
         const std::string seed = reader.text();
-        if (message.from == 0 && reader.isGood && !seed.empty()) {
-            bingo::StartTogether(seed.c_str());
+        const bool isTeam = reader.left() != 0 ? reader.get<u8>() != 0 : IsWorldShared();  // (0.1.0 doesn't say it)
+        if (message.from == 0 && !GetRoom().isHost() && reader.isGood && !seed.empty()) {
+            bingo::StartTogether(seed.c_str(), isTeam);
         }
         return;
     }
@@ -136,8 +147,10 @@ void Take(const Room::Message& message) {
         if (GetRoom().isHost() && step == STEP_CANT) {
             const u32 bit = 1u << message.from;
             s_Run.absent |= bit;
-            // One who gave up a battle on the way is asked again; who is busy isn't, or it would never end.
-            s_Run.known &= (s_Run.late & bit) != 0 && reader.get<u8>() != 0 ? ~bit : ~0u;
+            // One who gave up a battle on the way is asked again, and one who has no file open yet, once he has; who is busy isn't, or
+            // it would never end.
+            const bool isAgain = ((s_Run.late & bit) != 0 && reader.get<u8>() != 0) || GetFigureMap(message.from).empty();
+            s_Run.known &= isAgain ? ~bit : ~0u;
             s_Run.late &= ~bit;
         }
         return;
@@ -181,14 +194,49 @@ void TellNewcomers() {
     const Bytes asked = FindKind(s_Run.id)->pack(true);
     for (int seat = 1; seat < MAX_PLAYERS && !asked.empty(); seat++) {
         const u32 bit = 1u << seat;
-        if ((seats & bit) == 0) {
-            continue;
+        if ((seats & bit) == 0 || GetFigureMap(seat).empty()) {
+            continue;  // (he can't follow from the title: told as soon as he is on a map)
         }
         s_Run.known |= bit;
         s_Run.absent &= ~bit;
         s_Run.late |= s_Run.isFightOn ? bit : 0;
         SendStart(seat, asked, true);
         fprintf(stderr, "[online] player %d comes to %s%s\n", seat + 1, s_Run.id.c_str(), s_Run.isFightOn ? ", while its battle is on" : "");
+    }
+}
+
+/** Whoever has another player's place, or has started his game again, is new to all of it. */
+void ForgetStrangers() {
+    for (int seat = 1; seat < MAX_PLAYERS; seat++) {
+        const uint32_t id = GetRoom().getPlayer(seat).id;
+        if (s_Run.ids[seat] != id) {
+            s_Run.ids[seat] = id;
+            s_Run.known &= ~(1u << seat);
+            s_Run.late &= ~(1u << seat);
+        }
+    }
+}
+
+void SendCard(int seat) {
+    GetRoom().send(MESSAGE_MODE, Writer().put(STEP_BINGO).text(s_Card.seed).put<u8>(s_Card.isTeam ? 1 : 0).bytes, seat, true);
+}
+
+/** The host: a late player gets the room's card, as long as it is the one in play. */
+void TellCard() {
+    if (s_Card.seed.empty()) {
+        return;
+    }
+    if (!GetRoom().isInRoom() || !GetRoom().isHost() || s_Card.seed != portBingoSeed() || (s_Card.isTeam && !IsWorldShared() && IsTogether())) {
+        s_Card = Card();
+        return;
+    }
+    for (int seat = 1; seat < MAX_PLAYERS; seat++) {
+        const Player& player = GetRoom().getPlayer(seat);
+        if (player.isHere && player.id != s_Card.told[seat] && !GetFigureMap(seat).empty()) {
+            s_Card.told[seat] = player.id;
+            SendCard(seat);
+            fprintf(stderr, "[online] player %d gets the room's bingo card\n", seat + 1);
+        }
     }
 }
 
@@ -205,6 +253,8 @@ tools::Task s_Task([] {
     static const bool s_IsListening = (Listen(MESSAGE_MODE, Take), true);
     static_cast<void>(s_IsListening);
     s_Run.known &= GetSeats();  // (whoever takes a seat that was left is new)
+    ForgetStrangers();
+    TellCard();
     if (s_Run.isOn && !features::IsModeOn()) {
         if (s_Run.isHost) {
             SayMissed();
@@ -254,10 +304,19 @@ int GetRoomModePlayers() { return s_Run.isOn ? s_Run.players : 1; }
 
 void StartRoomBingo() {
     const std::string seed = modes::MakeSeed();
-    if (IsTogether() && GetRoom().isHost()) {
-        GetRoom().send(MESSAGE_MODE, Writer().put(STEP_BINGO).text(seed).bytes, EVERYONE, true);
+    const bool isTeam = IsWorldShared();
+    if (GetRoom().isInRoom() && GetRoom().isHost()) {
+        s_Card = Card();
+        s_Card.seed = seed;
+        s_Card.isTeam = isTeam;
+        for (int seat = 1; seat < MAX_PLAYERS; seat++) {
+            s_Card.told[seat] = GetRoom().getPlayer(seat).isHere ? GetRoom().getPlayer(seat).id : 0;
+        }
+        if (IsTogether()) {
+            SendCard(EVERYONE);
+        }
     }
-    bingo::StartTogether(seed.c_str());
+    bingo::StartTogether(seed.c_str(), isTeam);
 }
 
 const char* StartRoomPit() {
@@ -291,6 +350,7 @@ void BeginRoomMode(const char* id) {
     s_Run.id = id;
     s_Run.number = math::g_RandomDevice();
     s_Run.players = GetRoom().getPlayerCount();
+    ForgetStrangers();
     s_Run.known = GetSeats();
     s_Run.master = s_NextMaster;
     s_NextMaster = -1;

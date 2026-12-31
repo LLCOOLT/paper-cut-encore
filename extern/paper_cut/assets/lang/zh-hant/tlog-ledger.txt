@@ -1,0 +1,62 @@
+# Defeat counts and Where it's sold (port/include/port/tlog_ledger.h)
+
+Defeated:
+擊敗數：
+
+Defeated: %d
+擊敗數：%d
+
+Sold:
+出售：
+
+%s %d coins
+%s %d金幣
+
+%s %d Star Pieces
+%s %d星之碎片
+
+%s %d Piantas
+%s %d籌碼
+
+Westside
+西區
+
+Howz of Badges
+徽章店
+
+Charlieton in the Pit
+百層迷宮的查理頓
+
+Merchant
+商人
+
+Dazzle
+達澤
+
+Pianta Parlor
+遊戲廳
+
+Defeat counts
+擊敗數
+
+Each Tattle Log page says how many of that foe this file has defeated. At 100 its picture gets a gold frame. The Paper Mario 64, Super Paper Mario and Sticker Star pages too.
+圖鑑的每一頁會顯示本存檔擊敗該敵人的次數。達到100時，圖片會換上金色邊框。紙片瑪利歐64、超級紙片瑪利歐和貼紙星的頁面也一樣。
+
+Where sold
+出售地點
+
+An item's or badge's description ends with the shops that sell it and their prices, as each shop last had it on this file. Every shop adds the shops not visited yet, except on a randomizer or Archipelago file.
+道具或徽章的說明末尾會列出出售它的商店及價格，按本存檔上次光顧時的貨架為準。「所有商店」會加上尚未去過的商店（隨機器和Archipelago存檔除外）。
+
+Shops visited
+去過的商店
+
+Every shop
+所有商店
+
+Each Tattle Log page counts the foes of its kind this file has defeated, and turns gold at 100.
+圖鑑的每一頁會統計本存檔擊敗的該種敵人，達到100時變為金色。
+
+Item and badge descriptions list the shops that sell them and their prices.
+道具和徽章的說明會列出出售它們的商店及價格。
+

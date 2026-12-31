@@ -1,0 +1,365 @@
+# Side jobs in the world (port/include/port/side_jobs.h): Parlor league, Zess T.'s orders, Photo assignments, Merluvlee's readings, Chapter boards. An English line, then its translation, then a blank line.
+
+Side jobs
+支線任務
+
+Parlor league
+Parlor 聯賽
+
+Medals for each Pianta Parlor game and a weekly target, read at the Parlor's ranking board. Every medal: a plaque for the trophy room.
+每個 Pianta Parlor 遊戲都有獎牌和每週目標，可在 Parlor 的排行榜告示牌上檢視。每一枚獎牌，都會在獎盃室裡多一塊銘牌。
+
+Zess T.'s orders
+Zess T. 的訂單
+
+Zess T. posts a dish of the day. Bring it to her that day for coins, a rare ingredient and a chef rank.
+Zess T. 每天會貼出一道今日菜品。當天送到她手上，可獲得金幣、稀有食材和廚師等級。
+
+Photo assignments
+攝影委託
+
+A reporter in Rogueport's plaza hands out photo jobs. Take the picture and he pays for it.
+惡棍鎮廣場上的記者會發布拍照任務。拍好照片交給他，他就會付報酬。
+
+Merluvlee's readings
+Merluvlee 的占卜
+
+In randomizer and Archipelago files, Merluvlee tells where a partner, hammer, boots or curse landed, for 10 coins.
+在隨機化和 Archipelago 存檔中，Merluvlee 會以 10 金幣告訴你同伴、鎚子、靴子或詛咒落在了哪裡。
+
+Chapter boards
+章節排行榜
+
+Leaderboards for each chapter played on the Stage kit, and the Playbill's row to race the board's best ghost.
+在舞台套裝上遊玩的每一章都有排行榜，節目單裡還有與榜首幽靈競速的一欄。
+
+Medals for each Pianta Parlor game and a weekly target, read at the Parlor's ranking board; every medal: a plaque for the trophy room.
+每個 Pianta Parlor 遊戲都有獎牌和每週目標，可在 Parlor 的排行榜告示牌上檢視；集齊每一枚獎牌，獎盃室裡就會多一塊銘牌。
+
+Zess T. posts a dish of the day; brought to her that day, it pays coins, a rare ingredient and a chef rank.
+Zess T. 每天貼出一道今日菜品；當天送到她手上，可獲得金幣、稀有食材和廚師等級。
+
+A reporter in Rogueport's plaza hands out photo jobs; take the picture and he pays for it.
+惡棍鎮廣場上的記者會發布拍照任務；拍好照片交給他，他就會付報酬。
+
+In randomizer and Archipelago files, Merluvlee tells where a partner, hammer, boots or curse landed.
+在隨機化和 Archipelago 存檔中，Merluvlee 會告訴你同伴、鎚子、靴子或詛咒落在了哪裡。
+
+Leaderboards for each chapter on the Stage kit, and the Playbill's row to race the board's best ghost.
+舞台套裝上每一章都有排行榜，節目單裡還有與榜首幽靈競速的一欄。
+
+The Pianta Parlor's games have medals and a weekly target: read the Parlor's ranking board.
+Pianta Parlor 的遊戲有獎牌和每週目標：去 Parlor 的排行榜告示牌看看。
+
+Zess T. posts a dish of the day in Rogueport's plaza: bring it to her that day.
+Zess T. 每天會在惡棍鎮廣場貼出一道今日菜品：當天送到她手上。
+
+Needs Zess T.'s kitchen open.
+需要 Zess T. 的廚房已開放。
+
+A reporter in Rogueport's plaza pays for pictures: talk to him for a photo job.
+惡棍鎮廣場上的記者願意花錢買照片：找他談談，接下拍照任務。
+
+Needs chapter 1 begun.
+需要已開始第 1 章。
+
+In a randomizer file, Merluvlee under Rogueport tells where a partner or a key item landed.
+在隨機化存檔中，惡棍鎮地下的 Merluvlee 會告訴你同伴或關鍵道具落在了哪裡。
+
+Needs a randomizer or Archipelago file.
+需要隨機化或 Archipelago 存檔。
+
+Each chapter has its own leaderboard, and the Playbill can race the board's best ghost.
+每一章都有自己的排行榜，節目單可以與榜首幽靈競速。
+
+Needs the story finished.
+需要已通關劇情。
+
+Gold Pianta
+黃金 Pianta
+
+Win every medal of the Pianta Parlor league.
+贏得 Pianta Parlor 聯賽的所有獎牌。
+
+Zess T.'s Right Hand
+Zess T. 的得力助手
+
+Bring Zess T. ten of her orders.
+給 Zess T. 送去十份她的訂單。
+
+Front Page
+頭版頭條
+
+Finish every photo assignment of Rogueport's reporter.
+完成惡棍鎮記者的所有拍照委託。
+
+Plane
+飛機
+
+Paper
+紙
+
+Tube
+管道
+
+Boat
+船
+
+bronze
+銅
+
+silver
+銀
+
+gold
+金
+
+%s: %s.
+%s：%s。
+
+Parlor league: a %s medal in the %s game! %d Piantas.
+Parlor 聯賽：獲得%s獎牌！（%s遊戲）%d 枚籌碼。
+
+Parlor league: every medal! The Gold Pianta plaque and 100 Piantas.
+Parlor 聯賽：集齊所有獎牌！獲得黃金 Pianta 銘牌和 100 枚籌碼。
+
+Parlor league: this week's target met! 30 Piantas.
+Parlor 聯賽：達成本週目標！30 枚籌碼。
+
+The Parlor league's medals.
+Parlor 聯賽的獎牌。
+
+This week's target: a %s medal's result in the %s game.
+本週目標：在%s遊戲中拿到%s獎牌的成績。
+
+Met this week!
+本週已達成！
+
+30 Piantas when it's met.
+達成後獲得 30 枚籌碼。
+
+Every medal is yours: the Gold Pianta plaque hangs in your trophy room.
+所有獎牌都是你的了：黃金 Pianta 銘牌掛在你的獎盃室裡。
+
+Medals pay Piantas. All twelve: the Gold Pianta plaque for your trophy room.
+獎牌能換籌碼。集齊全部十二枚：黃金 Pianta 銘牌將掛進你的獎盃室。
+
+The Parlor league's medals.<k>
+Parlor 聯賽的獎牌。<k>
+
+My cards are quiet... You already hold all of those, dear.
+我的牌很安靜……這些你已經全都有了，親愛的。
+
+The spirits of the other worlds can't hear me... Connect to the server first, dear.
+其他世界的靈魂聽不到我……先連上伺服器吧，親愛的。
+
+My cards are quiet... Nothing of that kind waits for you anywhere, dear.
+我的牌很安靜……哪裡都沒有這類東西在等你，親愛的。
+
+I see... %s waits close by, in Rogueport or beneath it.
+我看到了……%s就在附近，在惡棍鎮或它的地下等著你。
+
+I see... %s waits in the lands of chapter %d.
+我看到了……%s在第 %d 章的土地上等著你。
+
+I see... %s sleeps in %s.
+我看到了……%s沉睡在%s。
+
+The spirits of the other worlds answer...
+其他世界的靈魂回應了……
+
+The spirits are slow tonight... Their answer will come to your Archipelago hints.
+今晚靈魂們有些遲緩……答案會送到你的 Archipelago 提示裡。
+
+Oh my... Your world has been shuffled, hasn't it? My cards can see where its treasures were scattered. Shall I look?<o>
+哎呀……你的世界被打亂了，對吧？我的牌能看到它的寶物散落在哪裡。要我看看嗎？<o>
+
+The shuffled world (10 coins)
+被打亂的世界（10 金幣）
+
+My usual readings
+我平常的占卜
+
+What do you seek, dear?<o>
+你在尋找什麼，親愛的？<o>
+
+The next hammer
+下一把鎚子
+
+The next boots
+下一雙靴子
+
+A curse
+一個詛咒
+
+Come back when you're ready, dear.<k>
+準備好了再來吧，親愛的。<k>
+
+Even the spirits want their 10 coins, dear.<k>
+就連靈魂也想要那 10 金幣，親愛的。<k>
+
+Ooooh... Cards, show me what this world has hidden...<o>
+哦哦哦……牌啊，讓我看看這個世界藏了什麼……<o>
+
+My cards are quiet...<k>
+我的牌很安靜……<k>
+
+You're my %s, with %d orders filled.
+你是我的%s，已經完成了 %d 份訂單。
+
+Fill one and you're on my kitchen staff!
+完成一份訂單，你就是我廚房的人了！
+
+Today's order is filled. Come back tomorrow for the next one!
+今天的訂單已經完成。明天再來領下一份！
+
+Now, shall I cook something for you?
+好了，要我給你做點什麼嗎？
+
+Today's order: two %s! I make them from %s. Bring them to me before the day is out.
+今天的訂單：兩份%s！用%s做。天黑之前送到我這兒來。
+
+Today's order: %s! I make it from %s. Bring it to me before the day is out.
+今天的訂單：%s！用%s做。天黑之前送到我這兒來。
+
+You haven't got two %s yet! Cook them here, then bring them back.
+你還沒有兩份%s呢！先在這兒做好，再送回來。
+
+You haven't got %s yet! Cook it here, then bring it back.
+你還沒有%s呢！先在這兒做好，再送回來。
+
+Perfect! Just what my customer wanted. Here's %d coins, and %s for your own cooking.
+完美！正是我的客人想要的。給你 %d 金幣，還有%s給你自己做菜用。
+
+Perfect! Just what my customer wanted. Here's %d coins, and 15 more: your bag's full.
+完美！正是我的客人想要的。給你 %d 金幣，再加 15 金幣：你的揹包滿了。
+
+You're my %s now!
+你現在是我的%s了！
+
+Taster
+試吃員
+
+Kitchen helper
+廚房學徒
+
+Line cook
+灶台廚師
+
+Sous-chef
+副廚
+
+Chef
+廚師
+
+Master chef
+大廚
+
+Today's order!<o>
+今日訂單！<o>
+
+Perfect!<k>
+完美！<k>
+
+Hand over the dish
+交出菜品
+
+Cook something
+做點什麼
+
+Come back anytime, and bring an appetite!<k>
+隨時再來，記得帶上好胃口！<k>
+
+Two Toads in one shot, on Rogueport's west side.
+惡棍鎮西區的兩個 Toad，一張照片拍下。
+
+Professor Frankly, at home among his books.
+Professor Frankly，在書堆裡的家中。
+
+Merluvlee, the fortune teller under the town.
+Merluvlee，鎮子地下的占卜師。
+
+Goombas in the wild: two of them, in Petal Meadows.
+野外的 Goomba：兩隻，在朵拉朵拉平原。
+
+The Koopas of Petalburg: two in one shot.
+花花村的 Koopa：一張照片裡拍兩隻。
+
+Punies of the Great Tree: two in one shot.
+大樹的 Punies：一張照片裡拍兩隻。
+
+Don Pianta himself. Careful!
+Don Pianta 本人。小心！
+
+The people of Twilight Town: two in one shot.
+陰暗村的居民：一張照片裡拍兩個。
+
+Three crows in one shot, in Twilight Town.
+陰暗村的三隻烏鴉，一張照片拍下。
+
+The Bob-ombs of Fahr Outpost: two in one shot.
+邊境之村的 Bob-omb：一張照片裡拍兩隻。
+
+Photo assignment: got it! Show the reporter in Rogueport's plaza.
+拍照委託：拍到了！拿給惡棍鎮廣場上的記者看看。
+
+What a shot! It's going on the front page, with your byline. Here's %d coins.
+好照片！它要上頭版了，還署上你的名字。給你 %d 金幣。
+
+That's every job I had! Take 100 coins more: you're the best photographer in Rogueport.
+我手裡的活兒全都幹完了！再拿 100 金幣：你是惡棍鎮最棒的攝影師。
+
+Bylines so far: %d of %d. Come back for the next job!
+目前署名的照片：%d / %d。下一份活兒，回頭再來！
+
+The best photographer in Rogueport! Every front page this season was yours.
+惡棍鎮最棒的攝影師！本季每一個頭版都是你的。
+
+No jobs for now. Come back once you've seen more of the world!
+暫時沒有任務。多去外面的世界看看，再回來吧！
+
+Got a camera? I need a picture for the paper:
+有相機嗎？我報紙上缺一張照片：
+
+Photo mode or a screenshot, with them in the shot. It pays %d coins.
+用拍照模式或截圖，把他們拍進畫面。報酬 %d 金幣。
+
+Got a camera?<k>
+有相機嗎？<k>
+
+I'm on it
+包在我身上
+
+A different job
+換一個任務
+
+Later
+以後再說
+
+Race the best ghost
+與最佳幽靈競速
+
+Race from the game's own Start menu.
+在遊戲自帶的開始選單中競速。
+
+Fetching the board's best run... The race starts as it arrives.
+正在獲取排行榜最佳成績……到達後比賽隨即開始。
+
+Race the ghost of the best run on this chapter's leaderboard, on the Stage kit. The game starts again from that run's start.
+在舞台套裝上與本章排行榜最佳成績的幽靈競速。遊戲會從該成績的起點重新開始。
+
+The game starts again from where you are, recording, and this chapter starts on the Stage kit, the same for everyone; the clock stops at the chapter's end. Needs the story finished. Then check and upload it below.
+遊戲會從你當前的位置重新開始並錄製，本章從舞台套裝開始，對所有人都一樣；本章結束時計時停止。需要已通關劇情。然後在下方檢查並上傳。
+
+No run is on this chapter's board yet: record one and be the first.
+本章排行榜上還沒有成績：錄一個，成為第一名。
+
+Chapter boards are off: Settings, Modes, Story.
+章節排行榜已關閉：設定，模式，劇情。
+
+Ghost races are off.
+幽靈競速已關閉。
+
+The board is busy: try again in a moment.
+排行榜正忙：請稍後再試。
+

@@ -1,0 +1,55 @@
+# Badge loadout codes (port/include/port/loadout_codes.h): the Badges page's loadouts' Share as code and Load code. An English line, then its translation, then a blank line.
+
+Loadout codes
+配置代碼
+
+On the Badges page's loadouts: share a loadout as a code (or a picture) and load a friend's code into one. Badges Mario doesn't have yet are listed.
+在徽章頁面的配置中：把一套配置分享為代碼（或圖片），或把朋友的代碼載入一套配置。瑪利歐還沒有的徽章會被列出。
+
+Share as code
+分享代碼
+
+Load code
+載入代碼
+
+Copies this loadout as a short code to paste wherever you share it.
+把這套配置複製為一段短代碼，貼上到你要分享的地方。
+
+{A} types or pastes a friend's code: it becomes this loadout. Badges Mario doesn't have are listed.
+{A} 輸入或貼上朋友的代碼：它會成為這套配置。瑪利歐沒有的徽章會被列出。
+
+Badges made with the badge maker are yours alone: this loadout has nothing else to share.
+用徽章製作器做的徽章只屬於你：這套配置沒有其他可分享的內容。
+
+Code copied. Badges made with the badge maker stay out of it: they're yours alone.
+代碼已複製。用徽章製作器做的徽章不包括在內：它們只屬於你。
+
+Loaded. Mario's bag hasn't %d of its badges.
+已載入。瑪利歐的揹包中缺少其中 %d 個徽章。
+
+Loaded: %d badges, every one in Mario's bag.
+已載入：%d 個徽章，全都在瑪利歐的揹包裡。
+
+This code is from a newer Paper Cut: update to load it.
+這段代碼來自更新版本的 Paper Cut：請更新後再載入。
+
+That isn't a badge loadout code. Nothing changed.
+這不是徽章配置代碼。沒有任何改變。
+
+Press {A} again: a code replaces this loadout's badges.
+再按一次 {A}：代碼會替換這套配置的徽章。
+
+Badge loadout code
+徽章配置代碼
+
+Not in Mario's bag
+不在瑪利歐的揹包裡
+
+Not in Mario's bag yet: the loadout keeps them, worn once he has them. "A + B" is two badges fused into one with Fuse badges.
+還不在瑪利歐的揹包裡：配置會保留它們，等他擁有後再穿戴。"A + B" 是用合成徽章合為一個的兩個徽章。
+
+A Paper Mario 64 badge (link your game)
+Paper Mario 64 的徽章（請連接你的遊戲）
+
+Share a badge loadout as a code, or load a friend's: the Badges page's Loadouts.
+把徽章配置分享為代碼，或載入朋友的配置：徽章頁面的配置。

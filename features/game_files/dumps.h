@@ -10,10 +10,11 @@ namespace game_files {
 
 enum Kind {
     KIND_NONE,             // no copy of a game
-    KIND_THIS_GAME,        // the extracted files of the Switch version, 1.0.1
-    KIND_OLD_VERSION,      // the same, 1.0.0
+    KIND_THIS_GAME,        // the Switch version, 1.0.1: its extracted files, or a RomFS image or .nup of them
+    KIND_OLD_VERSION,      // the same, 1.0.0, which plays, too
     KIND_OTHER_VERSION,    // the same, but another version, or some of it is missing
-    KIND_CONSOLE_PACKAGE,  // .nsp, .xci or .nca: encrypted
+    KIND_UPDATE,           // the files of its update alone
+    KIND_CONSOLE_PACKAGE,  // .nsp, .xci, .nca and the like: encrypted
     KIND_PM64,             // Paper Mario for Nintendo 64
     KIND_CARTRIDGE,        // another game for it
     KIND_SPM,              // Super Paper Mario in a kind of file that keeps it decrypted (RVZ, WIA)

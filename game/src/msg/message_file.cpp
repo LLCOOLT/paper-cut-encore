@@ -25,6 +25,9 @@
 #include "wld/res/res.h"
 #include "fs/memory.h"
 #include "script/field.h"
+#if ENCORE
+#include "encore/letter_kinds.h"  // (behind the others, which know the C library's)
+#endif
 
 namespace msg {
 

@@ -1,0 +1,85 @@
+# Audience notes (port/src/common/crowd_notes_pc.c, port/settings/features/battle_notes.cpp): an English line, then its translation, then a blank line.
+
+Audience notes
+觀眾說明
+
+Point at someone in the crowd, or pick The crowd in Tactics, to read what that kind does: who throws items, who heckles, who sings the fans to sleep.
+指向觀眾，或在戰術中選擇「觀眾」，就能看到這種觀眾會做什麼：誰會扔道具、誰會喝倒彩、誰會唱歌讓粉絲睡著。
+
+Point at someone in the crowd, or pick The crowd in Tactics, to read what they do.
+指向觀眾，或在戰術中選擇「觀眾」，檢視他們會做什麼。
+
+Find out what each kind in the crowd does: point at one, or pick The crowd in Tactics.
+了解每種觀眾會做什麼：指向一個，或在戰術中選擇「觀眾」。
+
+The crowd
+觀眾
+
+What each kind in the stands does:\nwho throws, who heckles, who sings.
+看台上每種觀眾會做什麼：\n誰扔東西、誰喝倒彩、誰唱歌。
+
+%s x%d
+%s ×%d
+
+X-Naut
+X-Naut
+
+Hammer Bro
+鎚子兄弟
+
+Dull Bones
+Dull Bones
+
+Shy Guy
+嘿呼
+
+Crazee Dayzee
+Crazee Dayzee
+
+Koopa
+慢慢龜
+
+Bulky Bob-omb
+Bulky Bob-omb
+
+Piranha Plant
+吞食花
+
+Toads cheer the loudest: each brings three times a fan's Star Power. Please the crowd and one may throw you a Mushroom, a Fire Flower or even a Shooting Star.
+奇諾比奧的歡呼聲最大：每個帶來的星之力是普通粉絲的三倍。讓觀眾開心的話，可能會扔來蘑菇、火焰花，甚至流星。
+
+X-Nauts heckle: a flop, or a hit that does no damage, can bring a rock or a can down on you, and more of them as a battle drags on.
+X-Naut 會喝倒彩：失誤或打出沒有傷害的攻擊時，可能會有石頭或空罐飛來，戰鬥拖得越久越多。
+
+Boos play tricks: one may fly down and make anyone on the stage see-through for a while, friend or foe. They throw Boo's Sheets, Repel Capes, Spite Pouches or junk.
+害羞幽靈愛惡作劇：會有一隻飛下來，讓舞台上的某個人暫時變透明，不分敵我。它們會扔幽靈床單、隱身斗篷、怨恨袋或垃圾。
+
+Hammer Bros. throw hammers at you, most of all after a Hammer attack goes wrong.
+鎚子兄弟會朝你扔鎚子，尤其是在鎚子攻擊失手之後。
+
+Dull Bones bring no Star Power at all, and throw bones when the crowd is unhappy.
+Dull Bones 完全不提供星之力，觀眾不滿時還會扔骨頭。
+
+Shy Guys make trouble: one may run onto the stage and drop a prop or set off its sprays. They throw items too, good or bad.
+嘿呼會搗亂：可能會有一隻跑上舞台，弄掉道具佈景或啟動噴霧裝置。它們也會扔道具，有好有壞。
+
+Crazee Dayzees sing the crowd to sleep, and sleeping fans bring no Star Power until they wake.
+Crazee Dayzee 會用歌聲讓觀眾睡著，睡著的粉絲在醒來前不提供星之力。
+
+Punies flock in after a Stylish move, and all run off when something falls into the stands or a Bulky Bob-omb blows up. They throw small treats.
+華麗動作之後 Puni 會蜂擁而來；看台上掉下東西或 Bulky Bob-omb 爆炸時，它們會全部逃走。它們會扔些小零食。
+
+Koopas hide in their shells when you flop, and bring no Star Power until they come out. They may throw a Courage Shell, a POW Block or junk.
+失誤時慢慢龜會縮排殼裡，出來前不提供星之力。它們可能會扔勇氣龜殼、POW磚塊或垃圾。
+
+Bulky Bob-ombs light their fuses when the crowd gets restless. A few turns later they blow up, and the fans around them run off.
+觀眾不耐煩時 Bulky Bob-omb 會點燃引線，幾個回合後爆炸，周圍的粉絲都會逃走。
+
+Goombas now and then throw a rock or a can at you.
+栗寶寶偶爾會朝你扔石頭或空罐。
+
+Piranha Plants may bite the fan next to them, who leaves the show.
+吞食花可能會咬旁邊的粉絲，被咬的粉絲會離場。
+
+Luigi cheers his brother on, and may throw a Mushroom, a Jammin' Jelly or a Shooting Star.
+路易吉會為哥哥加油，可能會扔來蘑菇、果醬果凍或流星。

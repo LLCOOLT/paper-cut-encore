@@ -1,0 +1,47 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# A replay saved as a video (port/settings/features/video_export.cpp, replay.cpp)
+
+Export video
+匯出影片
+
+Export video: the game starts again and plays the replay, as fast as this computer can, into an MP4 video in the Videos folder (Paper Cut). Esc or {BACK} cancels.
+匯出影片：遊戲會重新啟動並以這台電腦能達到的最快速度播放重播，生成 MP4 影片儲存到「影片」資料夾（Paper Cut）。按 Esc 或 {BACK} 取消。
+
+Export video: the game starts again and plays the replay, as fast as this device can, into an MP4 video in the Videos folder in Paper Cut's own files. Esc or {BACK} cancels.
+匯出影片：遊戲會重新啟動並以這台裝置能達到的最快速度播放重播，生成 MP4 影片儲存到 Paper Cut 自己檔案中的 Videos 資料夾。按 Esc 或 {BACK} 取消。
+
+Exporting video
+正在匯出影片
+
+Frame %u of %u (%dx%d, %d fps)
+第 %u 幀，共 %u 幀（%dx%d，%d fps）
+
+%.1fx real time
+%.1f 倍即時速度
+
+Encoder: %s
+編碼器：%s
+
+Finishing the file...
+正在完成檔案...
+
+Cancelling...
+正在取消...
+
+Esc or {BACK} cancels: the partial file is removed.
+按 Esc 或 {BACK} 取消：未完成的檔案會被刪除。
+
+Video saved:
+影片已儲存：
+
+No video encoder was found on this system, so the replay was saved as pictures and sound (a PNG sequence and a WAV file) instead:
+此系統上找不到影片編碼器，因此重播改為儲存為圖片和聲音（PNG 序列和 WAV 檔案）：
+
+The video export was cancelled.
+影片匯出已取消。
+
+The video couldn't be exported:
+無法匯出影片：
+
+Open the videos folder
+開啟影片資料夾

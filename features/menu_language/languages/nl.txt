@@ -453,11 +453,13 @@ GAME_FILES_LOOKING = Bestanden bekijken...
 GAME_FILES_THIS_GAME = dit spel, uitgepakt
 GAME_FILES_THIS_GAME_ABOUT = The Thousand-Year Door voor Nintendo Switch,\nversie 1.0.1. Dit gebruikt het programma.
 GAME_FILES_OLD_VERSION = dit spel, 1.0.0
-GAME_FILES_OLD_VERSION_ABOUT = The Thousand-Year Door voor Nintendo Switch,\nversie 1.0.0. Versie 1.0.1 is nodig:\npak het spel uit met zijn update.
+GAME_FILES_OLD_VERSION_ABOUT = The Thousand-Year Door voor Nintendo Switch,\nversie 1.0.0. Het programma speelt die net zo\ngoed als versie 1.0.1.
 GAME_FILES_OTHER_VERSION = dit spel, onbekende versie
-GAME_FILES_OTHER_VERSION_ABOUT = The Thousand-Year Door voor Nintendo Switch,\nmaar niet in versie 1.0.1, of er ontbreken\nbestanden.
+GAME_FILES_OTHER_VERSION_ABOUT = The Thousand-Year Door voor Nintendo Switch,\nmaar niet in versie 1.0.0 of 1.0.1, of er\nontbreken bestanden.
+GAME_FILES_UPDATE = de update van dit spel
+GAME_FILES_UPDATE_ABOUT = De update naar versie 1.0.1, zonder het spel.\nIn de launcher komt hij bij de map van het\nspel zelf.
 GAME_FILES_CONSOLE_PACKAGE = Switch-spel, ingepakt
-GAME_FILES_CONSOLE_PACKAGE_ABOUT = Een ingepakt Switch-spel is versleuteld en wordt\nhier nooit geopend. De uit jouw kopie gehaalde\nmap (de RomFS) is nodig.
+GAME_FILES_CONSOLE_PACKAGE_ABOUT = Een ingepakt Switch-spel is versleuteld en wordt\nhier nooit geopend. De bestanden uit jouw kopie\nzijn nodig: in een map, als gewoon RomFS-bestand\nof in een .nup-bestand.
 GAME_FILES_PM64_ABOUT = Paper Mario voor Nintendo 64, %s.\nHet bestand kan worden gelezen.
 GAME_FILES_CARTRIDGE = een ander N64-spel
 GAME_FILES_CARTRIDGE_ABOUT = Een spel voor Nintendo 64, maar niet\nPaper Mario. Niets hier gebruikt het.
@@ -1331,6 +1333,10 @@ WHO_SPEAKS_NAME_VINNY = Vincenzo
 WHO_SPEAKS_NAME_WONKY = Fabel
 WHO_SPEAKS_NAME_ZIP_TOAD = Toadivo
 
+GLITZ_CAREER_PAPER_HALL = Knokwijck Krant: "EEN LEGENDE! De kampioen vloert %s!"
+GLITZ_CAREER_HALL = Je hebt %s verslagen! Niemand daagt je nog uit. De eregalerij in, Mario!
+ONLINE_COPY_OWN = Je eigen bestand zoals het was voordat jullie samen speelden. Kies het twee keer en dit lege bestand heeft het.
+YOUR_TROUBLES_NONE = Klusjes van spelers voor spelers.\nEr zijn er nog geen. Wil je er\neen schrijven?
 # Taken over from Paper Cut by tools/menu_languages.py; written by hand is what stands above.
 ACHIEVEMENTS_TITLE = Prestaties
 ADVENTURE_BOOK_DEFEATS = Aantal verslagen

@@ -618,7 +618,7 @@ static EVT_BEGIN(bl_hold)
     END_IF
     CALL(btlevtcmd_SetFallAccel, BTL_UNIT_SELF, FLOAT(0.5f))
     CALL(btlevtcmd_JumpPosition, BTL_UNIT_SELF, LW(0), LW(1), LW(2), 20, -1)
-    CALL(btlevtcmd_ResultAC)
+    LUIGI_AC_TIMED_WINDOW
     CALL(btlevtcmd_GetResultAC, LW(7))
     CALL(btlevtcmd_StopAC)
     IF_INT_NOT_EQUAL(LW(6), 1)

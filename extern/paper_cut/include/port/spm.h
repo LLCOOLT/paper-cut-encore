@@ -187,8 +187,12 @@ void portSpmPixlDeclare(void);
    moved, once (both backends' settings loads) */
 void portSpmPixlSpreadCarryOver(void);
 /* evt_pouch_party_join: host (party id) just joined; it is itself, never its Pixl, until Mario leaves the room (and
-   through its primer's story span: spm_pixl_party_pc.c) */
-void portSpmPixlJustJoined(int host);
+   through its primer's story span: spm_pixl_party_pc.c). back: no new one, a scene only sent it away before
+   (portOpenPartyBack): the player's pick in its place stays */
+void portSpmPixlJustJoined(int host, int back);
+/* host's partner is about to join: unless it's with Mario already, a Pixl found before it (the randomizer's) leaves its
+   place to it, until the player picks that Pixl again */
+void portSpmPixlPlaceGiven(int host);
 const char* portSpmPixlMenuName(int host);
 /* the Party tab's move in slot k for host's place: a Pixls v2 Pixl's own, else hostMove */
 struct BattleWeapon* portSpmPixlMenuWeapon(int host, int k, struct BattleWeapon* hostMove);

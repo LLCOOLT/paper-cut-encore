@@ -1,0 +1,16 @@
+# plaza-toadette: the Ultra Hammer's teacher back in Rogueport's plaza after the story: see tools/port/gen_lang.py
+
+Mario! Oh, it really is you! The last time I saw you was right here, when that Ultra Hammer came crashing down!
+瑪利歐！哇，真的是你！上次見到你就是在這裡，那把究極鎚子從天而降的時候！
+
+And now you've gone and saved the whole world! Everybody in Rogueport is talking about you!
+現在你居然拯救了整個世界！整個惡棍鎮都在談論你呢！
+
+I'm so happy to see you again! If you ever need a refresher lesson, you know where to find me!
+能再見到你真是太開心了！如果想再複習一下課程，你知道去哪兒找我！
+
+Teehee! Seeing you around the plaza always makes my day, Mario!
+嘻嘻！在廣場上看到你，我一整天都會很開心哦，瑪利歐！
+
+That's the Toad girl who taught you the Ultra Hammer, right here in the plaza.<p>She came all the way back just to see you again. Aww! Somebody has a fan, Mario!<k>
+她就是在這個廣場上教你用究極鎚子的奇諾比奧女孩。<p>她特地回來，就是為了再見你一面。哎呀！有人有粉絲了呢，瑪利歐！<k>

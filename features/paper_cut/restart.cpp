@@ -122,11 +122,13 @@ std::vector<std::string> GetNextArguments(bool toLauncher) {
     if (toLauncher) {
         next.push_back("--launcher");
     } else if (!hasGame) {
-        // Started from the launcher: the folder played last is the first in its list (host/src/launcher.h).
+        // Started from the launcher: the copy played last, which is in the first line or, an image, in the second (host/src/known_games.h).
         const stdfs::path data = stdfs::u8path(files::GetSaveDirectory()).parent_path();
-        const std::vector<std::string> games = shared::ReadLines(data / "games.txt");
-        if (!games.empty() && !games[0].empty()) {
-            next.push_back("--game=" + games[0]);
+        for (const std::string& game : shared::ReadLines(data / "games.txt")) {
+            if (!game.empty()) {
+                next.push_back("--game=" + game);
+                break;
+            }
         }
     }
     return next;

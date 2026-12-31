@@ -1,0 +1,49 @@
+# Sorry, Mario (port/src/common/sorry_pc.c; port/include/port/sorry.h): after the story, Doopliss, Beldam and Marilyn say sorry, and Goombella's Tattles of them. An English line, then its translation, then a blank line.
+
+Oh. It's you. The REAL Mario. Great. Just great.<p>Go on, then. Laugh at the guy who lost his big starring role.<k>
+哦。是你啊。真正的瑪利歐。太好了。真是太好了。<p>來吧，儘管嘲笑這個丟了大主角的傢伙吧。<k>
+
+...You're not laughing? Hmph. Then I suppose I'll have to say it.<p>Ahem! I, the great Doopliss, am... am... SORRY! For stealing your name, your body, your friends and your whole show!<p>There! I said it! And I'm never saying it again, so don't ask for an encore!<k>
+……你沒笑？哼。那我只好說出來了。<p>咳咳！我，偉大的 Doopliss，對……對……對不起！偷了你的名字、你的身體、你的夥伴，還有你的整場演出！<p>好了！我說了！我再也不會說第二遍，所以別想要我返場！<k>
+
+And you, Vivian... I called you a traitor back there. That was a cheap line, even for me.<k>
+還有你，Vivian……我那時罵你是叛徒。那句台詞太低階了，就連我都這麼覺得。<k>
+
+...Thank you, Doopliss. That's the nicest thing you've ever said.<k>
+……謝謝你，Doopliss。這是你說過最溫柔的話了。<k>
+
+What, you want an encore? Forget it! That apology was a one-night-only show!<p>...OK, fine. I'm still sorry. Now shoo! I'm rehearsing!<k>
+什麼，你想要返場？想都別想！那次道歉可是只演一場！<p>……好吧好吧。我還是很抱歉。現在走開！我在排練！<k>
+
+Well, well. If it isn't the mustached meddler himself.<p>Hmph! Don't look at me like that. I'm only here because Vivian made me promise to be... nicer.<k>
+哎呀哎呀。這不是那個多管閒事的小鬍子嘛。<p>哼！別那樣看著我。我來這裡只是因為 Vivian 讓我答應要……友善一點。<k>
+
+So. I am... s-s... sor... Ugh! SORRY! There! For the ice, the Super Bombomb, the Shadow Queen... all of it.<p>And if you tell anyone I said that, I'll freeze your mustache solid!<k>
+所以。我……對、對……對不……呃！對不起！好了！為了冰凍、超級炸彈、Shadow Queen……所有的一切。<p>要是你敢跟別人說我說過這話，我就把你的鬍子凍成冰！<k>
+
+And Vivian, darling... I haven't been mean to you once all week. Not even a tiny bit. You saw that, didn't you?<k>
+還有 Vivian，親愛的……我這一整個星期都沒對你兇過一次。一點點都沒有。你都看到了吧？<k>
+
+I saw, Beldam. Keep it up, OK?<k>
+我看到了，Beldam。繼續保持哦。<k>
+
+What? I've already apologized! Once is more than any meddler deserves.<p>...Hmph. Are you eating well? Not that I care.<k>
+什麼？我已經道過歉了！一次就已經超過一個多管閒事的傢伙該得的了。<p>……哼。你有好好吃飯嗎？我可不是關心你。<k>
+
+Nnnngh...<p>Nngh. Nnnngh nngh...<p>...S-sowwy.<k>
+嗯嗯嗯呃……<p>呃。嗯嗯呃 呃……<p>……對、對不起。<k>
+
+Marilyn means it, Mario. She told me she felt bad about zapping you. ...Well, she grunted it. I could tell.<k>
+Marilyn 是真心的，瑪利歐。她跟我說她很後悔用閃電劈你。……嗯，她是哼哼著說的。不過我聽懂了。<k>
+
+Nngh! Nnngh nngh!<k>
+呃！嗯嗯呃 呃！<k>
+
+That's Doopliss. He's the one who stole your name and your body, and took your place on our adventure!<p>Looks like he's been hiding up here ever since, rehearsing an apology.<p>Honestly? I think he means it. He's just way too dramatic to say it like a normal person.<k>
+那是 Doopliss。就是他偷走了你的名字和身體，還在我們的冒險裡冒充你！<p>看來他從那以後就一直躲在這上面，排練怎麼道歉。<p>說實話？我覺得他是真心的。只是他太愛演了，沒法像普通人那樣說出來。<k>
+
+That's Beldam, the oldest of the Shadow Sirens. She bossed Vivian around and tried to stop us everywhere we went!<p>She promised Vivian she'd never be mean to her again. I guess saying sorry to you is part of the deal.<p>She's trying SO hard not to look like she means it... but I think she kinda does!<k>
+那是 Beldam，Shadow Sirens 的大姐。她總是對 Vivian 指手畫腳，還在我們去的每個地方都想阻止我們！<p>她答應 Vivian 再也不欺負她了。我猜向你道歉也是約定的一部分。<p>她拼命裝作不是真心的樣子……但我覺得她多少是真心的！<k>
+
+That's Marilyn, the middle Shadow Siren. She's super strong and super quiet. She mostly just grunts.<p>She zapped us with lightning plenty of times, but look at her now! She can't even look you in the eye.<p>I think that's a Marilyn apology, Mario. From her, that's a lot!<k>
+那是 Marilyn，Shadow Sirens 的二姐。她力氣超大，話超少，基本上只會哼哼。<p>她用閃電劈過我們好多次，可你看看她現在！她連看你的眼睛都不敢。<p>我覺得這就是 Marilyn 式的道歉，瑪利歐。對她來說，這已經很了不起了！<k>

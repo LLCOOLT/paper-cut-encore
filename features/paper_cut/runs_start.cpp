@@ -135,7 +135,7 @@ const char* portModeStartRefusal(void) {
 const char* portModeSceneRefusal(void) { return nullptr; }
 int portModeStartWaits(void) { return pce::features::IsFieldFree() ? 0 : 1; }
 
-int portModeLending(void) { return pce::features::IsModeOn() ? PORT_LEND_POUCH | PORT_LEND_MAP : 0; }
+int portModeLending(void) { return pce::features::IsModeOn() ? PORT_LEND_POUCH | PORT_LEND_MAP | PORT_LEND_WORDS : 0; }
 
 int portModeHoldingBlack(void) { return 0; }  // (between two fights this game shows the room, with Mario waiting in it)
 

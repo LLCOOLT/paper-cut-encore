@@ -1,0 +1,380 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The Start menu's last sections (port/include/port/pause_forms.h) in German: an English line, then its translation, then a blank line.
+
+{A}: pick the colour; Controller light becomes Custom colour.
+{A}：選擇顏色；控制器燈光變為自訂顏色。
+
+Couldn't open it.
+無法開啟。
+
+SDL didn't take the mapping.
+SDL 未接受該對映。
+
+It is set up: it works now, and next time.
+已設定好：現在可用，下次也可用。
+
+It is set up for now; it couldn't be saved for next time.
+已暫時設定好；無法儲存到下次。
+
+Step %d of %d: press
+第 %d 步，共 %d 步：按下
+
+Press it on the controller being set up. {A}: skip this one. {B}: stop.
+在正在設定的控制器上按下。{A}：跳過此項。{B}：停止。
+
+{B}: back.
+{B}：返回。
+
+Not recognised: {A} asks for each of its buttons in turn.
+未識別：{A} 依次詢問它的每個按鍵。
+
+A controller
+控制器
+
+A listed controller works once its buttons are set.
+列出的控制器設定好按鍵後即可使用。
+
+On an HDR display, the picture at the brightness you choose for white.
+在 HDR 顯示器上，畫面以你選擇的白色亮度顯示。
+
+Not available here: needs a display with HDR turned on and the Direct3D or Metal graphics backend.
+此處不可用：需要開啟了 HDR 的顯示器，以及 Direct3D 或 Metal 圖形後端。
+
+How bright white is, in nits: left and right change it.
+白色的亮度，單位尼特：左右調整。
+
+%d nits
+%d 尼特
+
+The brightest highlights a little brighter still.
+讓最亮的高光再亮一些。
+
+Turn on HDR output first.
+請先開啟 HDR 輸出。
+
+Not on the second screen: use the game's Start menu.
+第二螢幕幕上不可用：請使用遊戲的 Start 選單。
+
+Travel there: the trip starts once the menu is closed.
+前往該處：關閉選單後出發。
+
+Not reached yet: one more hub opens with each Crystal Star.
+尚未到達：每獲得一顆 Crystal Star 開放一個據點。
+
+The trip starts once the menu is closed.
+關閉選單後出發。
+
+%d of %d
+%d / %d
+
+Trouble Center
+Trouble Center
+
+Not solved yet
+尚未解決
+
+The Trouble Center's jobs still open.
+Trouble Center 仍未完成的委託。
+
+Badges found
+已找到的徽章
+
+Recipes cooked
+已做過的料理
+
+Tattle Log
+Tattle Log
+
+Star Pieces held
+持有的 Star Pieces
+
+Shine Sprites held
+持有的 Shine Sprites
+
+%s: %d badges
+%s：%d 個徽章
+
+%s: empty
+%s：空
+
+Wears this loadout in place of the badges worn now (in the field, when Mario's BP covers it).
+用此搭配替換當前裝備的徽章（在場景中，瑪利歐的 BP 足夠時）。
+
+This loadout becomes the badges worn now.
+此搭配成為當前裝備的徽章。
+
+Rename
+重新命名
+
+{A} types its name.
+{A} 輸入名稱。
+
+This loadout is empty: Store worn fills it.
+此搭配為空：「儲存當前裝備」可填入。
+
+Stored: the badges worn now.
+已儲存：當前裝備的徽章。
+
+Change them under Controls, Bindings.
+在「操作」的「按鍵綁定」中更改。
+
+Star Pieces
+Star Pieces
+
+Shine Sprites
+Shine Sprites
+
+No tracks heard on this file yet.
+此存檔中尚未聽過任何曲目。
+
+Track
+曲目
+
+Left and right: the tracks heard on this file. {A} plays it, until the next room's music.
+左右：此存檔中聽過的曲目。{A} 播放，直到下一個房間的音樂。
+
+Reads the mods folder's language packs again.
+重新讀取模組資料夾中的語言包。
+
+Writes a pack for a translator to start from in the mods folder: each text in English, with room for its translation.
+在模組資料夾中寫入一個供譯者起步的語言包：每條文字為英文，留有翻譯的位置。
+
+Shows the mods folder; each pack is a folder in it.
+顯示模組資料夾；每個語言包是其中的一個資料夾。
+
+Restart for the new letters
+重啟以載入新字元
+
+A language pack translates Paper Cut's own menus: a folder in the mods folder holding a lang folder of text files.
+語言包可翻譯 Paper Cut 自己的選單：模組資料夾中的一個資料夾，內含裝有文字檔案的 lang 資料夾。
+
+Some of its lines couldn't be read: Make a language pack template shows the format.
+部分行無法讀取：「製作語言包範本」會顯示格式。
+
+A language pack in the mods folder: its texts translated, and those not yet.
+模組資料夾中的語言包：已翻譯的文字與尚未翻譯的文字。
+
+Language packs read again.
+已重新讀取語言包。
+
+The template already has every text.
+範本已包含所有文字。
+
+Written to the mods folder: the texts to translate are in it.
+已寫入模組資料夾：要翻譯的文字都在裡面。
+
+Nothing yet: the message windows' pages show here.
+還沒有內容：對話框的頁面會顯示在這裡。
+
+Up and down scroll, left and right by page. {B}: back.
+上下滾動，左右翻頁。{B}：返回。
+
+Read the message log
+閱讀對話記錄
+
+The last 200 pages of the message windows, to read again at your own pace: newest at the bottom.
+對話框的最近 200 頁，可按自己的節奏重讀：最新的在底部。
+
+The music folder. Name a file after the game's track, as tracks.txt in the folder lists them (BGM_STG1_NOK1.wav), and it plays in its place.
+音樂資料夾。按遊戲曲目命名檔案（如資料夾中 tracks.txt 所列，BGM_STG1_NOK1.wav），它就會替換該曲目播放。
+
+Shows the music folder on the desktop.
+在桌面上顯示音樂資料夾。
+
+Playing
+播放中
+
+Your file playing now in place of the game's track.
+正在替換遊戲曲目播放的你的檔案。
+
+Player
+玩家
+
+Whose controller is set: left and right change it.
+設定誰的控制器：左右切換。
+
+The stick moves, the D-pad is ABXY, LB is Z and LT is R.
+搖桿移動，十字鍵為 ABXY，LB 為 Z，LT 為 R。
+
+The right stick moves; face buttons, RB and RT unchanged.
+右搖桿移動；正面按鍵、RB 和 RT 不變。
+
+Rewind button
+倒帶按鍵
+
+Stops in %d:%02d
+%d:%02d 後停止
+
+{A}: copy the address. {X}: stop sending. {B}: back (it goes on sending).
+{A}：複製位址。{X}：停止傳送。{B}：返回（繼續傳送）。
+
+{A}: the address and its QR code again.
+{A}：再次顯示位址及其二維碼。
+
+{A}: type the address the other device shows under Send saves.
+{A}：輸入另一台裝置在「傳送存檔」下顯示的位址。
+
+Paste the address
+貼上位址
+
+The address you copied, put in.
+填入你複製的位址。
+
+Gets the other device's saves; then pick what to replace.
+獲取另一台裝置的存檔；然後選擇要替換的。
+
+Replace: the other device's file here (backed up first).
+替換：用另一台裝置的存檔替換這裡的（先備份）。
+
+Replace
+替換
+
+Keep
+保留
+
+File %d: %s over %s
+存檔 %d：%s 覆蓋 %s
+
+The save here is kept as a backup first.
+這裡的存檔會先保留為備份。
+
+Could not receive the saves.
+無法接收存檔。
+
+Nothing copied yet.
+尚未複製任何內容。
+
+Type the address first.
+請先輸入位址。
+
+Choose a file to replace first.
+請先選擇要替換的存檔。
+
+Player 1 (Mario)
+玩家 1（瑪利歐）
+
+Player 1's controller, or the keyboard.
+玩家 1 的控制器，或鍵盤。
+
+The keyboard
+鍵盤
+
+Player 2 (the partner)
+玩家 2（同伴）
+
+Nobody yet: press {START} on another controller to join.
+還沒有人：在另一個控制器上按 {START} 加入。
+
+Co-op is off.
+合作已關閉。
+
+Player 2's controller.
+玩家 2 的控制器。
+
+Nobody
+無人
+
+Choosing player 1's controller moves it to player 2, and player 1 plays on the keyboard.
+選擇玩家 1 的控制器會把它移給玩家 2，玩家 1 改用鍵盤。
+
+Player 2's controller plays as nobody until it joins again.
+玩家 2 的控制器在重新加入前不操作任何角色。
+
+Updated to Paper Cut
+已更新到 Paper Cut
+
+No new version found
+未發現新版本
+
+Checked at start, when Check for updates at start is on.
+開啟「啟動時檢查更新」後，啟動時檢查。
+
+A newer Paper Cut is out. {A}: open its release page.
+Paper Cut 有新版本了。{A}：開啟發布頁面。
+
+Update the Flatpak
+更新 Flatpak
+
+Download the new .flatpak from the release page.
+從發布頁面下載新的 .flatpak。
+
+Update the AppImage
+更新 AppImage
+
+With AppImageUpdate, or download the new one.
+使用 AppImageUpdate，或下載新版本。
+
+Only Paper Cut's own build, from its releases, checked against the release's checksum; put in place at the next start.
+僅限 Paper Cut 自己發布的版本，並校驗發布的校驗和；下次啟動時替換。
+
+Downloading
+下載中
+
+{A}: stop the download.
+{A}：停止下載。
+
+Installed
+已安裝
+
+Not installed
+未安裝
+
+Press {A} twice: the game starts again on the new version.
+按兩次 {A}：遊戲以新版本重新啟動。
+
+Mute everything
+全部靜音
+
+Mute the music
+音樂靜音
+
+Mute sound effects
+音效靜音
+
+Mute ambience
+環境音靜音
+
+Every volume back to 100%, nothing muted.
+所有音量恢復為 100%，不靜音。
+
+Everything the game plays.
+遊戲播放的一切聲音。
+
+The songs.
+歌曲。
+
+Jumps, hits, menus, voices' blips: anything not music or ambience.
+跳躍、擊打、選單、對話音效：音樂和環境音以外的一切。
+
+The colour it is now.
+當前的顏色。
+
+Colour
+顏色
+
+Space
+空格
+
+Delete
+刪除
+
+Done
+完成
+
+{A}: keep this text. {B}: leave it as it was.
+{A}：保留此文字。{B}：保持原樣。
+
+{A}: the text you copied, typed here.
+{A}：在這裡輸入你複製的文字。
+
+{A} types the key, {B} rubs out a letter (on none, it goes back), {START} is Done.
+{A} 輸入按鍵，{B} 刪除一個字（沒有字時返回），{START} 為完成。
+
+Type on the keyboard: Enter is Done, Esc goes back.
+用鍵盤輸入：Enter 為完成，Esc 返回。
+
+Enter: keep this text. Esc: leave it as it was.
+Enter：保留此文字。Esc：保持原樣。
+
+Ctrl+V: the text you copied, typed here.
+Ctrl+V：在這裡輸入你複製的文字。

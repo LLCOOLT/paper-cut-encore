@@ -40,7 +40,7 @@ These protect the project. A pull request that breaks one can't be merged, howev
 ## Text and translations
 
 - The text shared with Paper Cut lives in `extern/paper_cut/assets/lang/<language>/`, a feature's own in its `texts/<language>.txt`,
-  in English and up to eleven translations (German, Spanish, French, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Russian and Chinese). English stands in for a text
+  in English and up to twelve translations (German, Spanish, French, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Russian, and Chinese in simplified and traditional letters). English stands in for a text
   that isn't translated yet. After editing, run `tools/check_features.py` to check the features' files.
 - Use the game's own terms in each language (item, badge and character names as that release of the game says
   them).

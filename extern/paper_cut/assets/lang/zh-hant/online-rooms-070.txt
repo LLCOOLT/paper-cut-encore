@@ -1,0 +1,8 @@
+# Paper Cut: Online: rooms of your region, and a room whose game differs: an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+No open rooms for your region right now (others may be private or another region).
+你所在的區域目前沒有公開的房間（其他房間可能是私密的，或在別的區域）。
+
+Can't join: that room's game differs from yours (version, disc, mods). Yours: %s
+無法加入：該房間的遊戲與你的不同（版本、光碟、模組）。你的：%s

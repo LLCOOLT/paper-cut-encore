@@ -1,0 +1,31 @@
+# The Star Beam (port/src/common/pm64_spirits_pc.c, pm64_media.cpp, discover_pc.c, pm64_bosses_aurora.c's barrier hint), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Star Spirit power: Star Beam
+Star Beam
+
+Star Spirit power: Peach Beam
+Peach Beam
+
+The Star Spirits' beam: every\nenemy's boosts and barriers end.
+Star Spirits 的光束：所有敵人的\n強化和屏障都會消失。
+
+Peach's wish powers it up: it\nbreaks Bowser's Star Rod power.
+碧姬的願望讓它更強：能打破\n庫巴 Star Rod 的力量。
+
+The Star Beam became\nthe Peach Beam!
+Star Beam 變成了 Peach Beam！
+
+Star Beam
+Star Beam
+
+With your Paper Mario ROM linked: once Mario has all seven Crystal Stars, the Star Spirits give him Paper Mario's Star Beam, the last of his Specials. It costs no Star Power and does no damage: it ends every enemy's boosts (Attack and Defense Up, Charge, Dodgy and the rest) and breaks Sir Grodus's barrier. Against Paper Mario's Bowser it becomes the Peach Beam. Works online; not in versus fights.
+關聯你的 Paper Mario ROM 後：瑪利歐集齊七顆 Crystal Stars 時，Star Spirits 會把 Paper Mario 的 Star Beam 交給他，作為最後一個 Special Move。它不消耗 Star Power，也不造成傷害：會消除所有敵人的強化（攻擊和防禦提升、Charge、Dodgy 等），並打破 Sir Grodus 的屏障。面對 Paper Mario 的庫巴時會變成 Peach Beam。可線上使用；對戰中不可用。
+
+The Star Spirits' Star Beam ends every enemy's boosts: the last Special in battle. Settings, Games and mods.
+Star Spirits 的 Star Beam 會消除所有敵人的強化：戰鬥中最後一個 Special Move。設定，遊戲與模組。
+
+Needs your own Paper Mario 64 linked and all seven Crystal Stars.
+需要關聯你自己的 Paper Mario 64，並集齊七顆 Crystal Stars。
+
+Ordinary attacks can't get through that barrier. Try the Star Beam, the last of the Specials!
+普通攻擊無法穿透那道屏障。試試 Star Beam，最後一個 Special Move！

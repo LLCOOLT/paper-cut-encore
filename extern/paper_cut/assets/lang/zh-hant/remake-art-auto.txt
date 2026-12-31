@@ -1,0 +1,25 @@
+# The remake's 2D art made by itself (port/settings/features/remake_art_auto.cpp, remake_icons.cpp, remake_ui.cpp, your_games.cpp), 简体中文: an English line, then its translation, then a blank line.
+
+Getting the remake's art ready: %d%%
+正在準備重製版影像：%d%%
+
+Made by itself on this device from your folder and your own disc; play on meanwhile.
+在此裝置上根據你的資料夾和你自己的光碟自動生成；期間可以繼續遊戲。
+
+Troubleshooting: the remake's art is made again from your folder, by itself.
+疑難解答：根據你的資料夾自動重新生成重製版影像。
+
+Rebuild remake art
+重新生成重製版影像
+
+Couldn't make the remake's icons from that folder.
+無法從該資料夾生成重製版圖示。
+
+Couldn't make the remake's windows from that folder.
+無法從該資料夾生成重製版視窗。
+
+Getting ready
+正在準備
+
+The remake's icons, menus and windows are made by themselves from your folder, on this device, while you play. They show once they are ready.
+重製版的圖示、選單和視窗會在你遊玩時於此裝置上根據你的資料夾自動生成，準備好後即會顯示。

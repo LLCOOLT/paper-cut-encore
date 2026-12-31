@@ -11,3 +11,4 @@ SAVE_BACKUPS_YES = Put it back
 SAVE_BACKUPS_DONE = File %s is as it was then.\nThe game goes to the title screen now.
 SAVE_BACKUPS_FAILED = That didn't work.\nYour save is as it was.
 SAVE_BACKUPS_BACK = File %s is as it was then.
+SAVE_BACKUPS_REPLACED = before an import

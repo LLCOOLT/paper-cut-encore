@@ -26,6 +26,8 @@ static const struct {
     {"coin_multiplier", 0, 0, 4},
     {"exp_multiplier", 0, 0, 4},
     {"collectible_tracker", 0, 0, 4},
+    {"collectible_tracker_scope", 0, 0, 2}, /* PORT_COLLECT_ROOM... */
+    {"side_bar_counters", 3, 0, 3},         /* 0 off, else PORT_COLLECT_ROOM... + 1 (side_bars.cpp) */
     {"fast_field_text", 0, 0, 1},
     {"jukebox", 0, 0, 1},
     {"sell_helper", 0, 0, 1},

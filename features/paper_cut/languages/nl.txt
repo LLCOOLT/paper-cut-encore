@@ -258,8 +258,8 @@ Een bestand...
 Missing folder
 Map ontbreekt
 
-None yet. Add the folder that you extracted from your own copy of the game.
-Nog geen. Voeg de map toe die je uit je eigen exemplaar van het spel hebt uitgepakt.
+None yet. Add the folder that you extracted from your own copy of the game, its RomFS image (romfs.bin) or its .nup file.
+Nog geen. Voeg de map toe die je uit je eigen exemplaar van het spel hebt uitgepakt, het RomFS-bestand ervan (romfs.bin) of het .nup-bestand ervan.
 
 Add the folder of your copy of the game to play.
 Voeg de map van je exemplaar van het spel toe om te spelen.
@@ -411,12 +411,6 @@ Het bestand kan niet worden gelezen of is te groot.
 The game's files can't be read any more:
 De bestanden van het spel kunnen niet meer worden gelezen:
 
-The graphics card stopped twice in a few minutes.
-De grafische kaart is in een paar minuten twee keer gestopt.
-
-The graphics card stopped, so Paper Cut has to close. Open it again to go on.
-De grafische kaart is gestopt, dus Paper Cut moet sluiten. Open het opnieuw om verder te gaan.
-
 The key fits, but this door isn't meant to open yet. Win more matches first!
 De sleutel past, maar deze deur hoort nog niet open te gaan. Win eerst meer gevechten!
 
@@ -440,9 +434,6 @@ Deze afbeelding kan niet worden gelezen.
 
 Using the host's settings
 Met de instellingen van de host
-
-Where you were is kept.
-Waar je was, blijft bewaard.
 
 You have a bad feeling about this... Something you'll need after this fight isn't with you yet!
 Je hebt hier een slecht gevoel over... Iets wat je na dit gevecht nodig hebt, heb je nog niet!
@@ -509,9 +500,6 @@ Paper Cuts eigen wereld
 
 Slots of the game "Paper Cut" play here: achievements and Paper Cut's own places. The game's own places need the open world, which this game hasn't got.
 Slots van het spel "Paper Cut" werken hier: prestaties en de eigen plekken van Paper Cut. De plekken van het spel vragen de open wereld, die dit spel niet heeft.
-
-%s: no room for %d. Remove some of yours, and they join at the next start.
-%s: geen plek voor %d. Verwijder er een paar van jou, dan doen ze mee bij de volgende start.
 
 What's new in Paper Cut Encore %s
 Nieuw in Paper Cut Encore %s
@@ -963,8 +951,8 @@ Je spelbestanden worden gezocht.
 Reading your own files, on this device only.
 Je eigen bestanden worden gelezen, alleen op dit apparaat.
 
-Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.
-Paper Cut Encore speelt Paper Mario: The Thousand-Year Door als native programma, zonder emulator. Je hebt je eigen kopie van het Nintendo Switch-spel nodig, versie 1.0.0 of 1.0.1: de map die je eruit hebt gehaald.
+Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it, its RomFS image or its .nup file.
+Paper Cut Encore speelt Paper Mario: The Thousand-Year Door als native programma, zonder emulator. Je hebt je eigen kopie van het Nintendo Switch-spel nodig, versie 1.0.0 of 1.0.1: de map die je eruit hebt gehaald, het RomFS-bestand of het .nup-bestand ervan.
 
 Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.
 De instellingen, modi en extra's van Paper Cut in de remake zelf. Zolang je niets wijzigt, is het spel zoals altijd.
@@ -2025,21 +2013,6 @@ Van het spel (900 lijnen)
 6K (3240 lines)
 6K (3240 lijnen)
 
-Side bar counters
-Tellers in de zijbalken
-
-Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, Tattles and recipes too.
-Waar het beeld balken ernaast heeft, tellen ze de gevonden sterrenstukken en zonnetekens. Heel spel telt ook penningen, tips en recepten.
-
-Tracker counts
-Tracker telt
-
-What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.
-Wat de tracker voor sterrenstukken en zonnetekens telt. Heel spel telt ook penningen en tips.
-
-Whole game
-Heel spel
-
 Pictures a second
 Beelden per seconde
 
@@ -2079,17 +2052,14 @@ Te laat
 Mario can't go there now.
 Mario kan daar nu niet heen.
 
-Not yet: a match is booked. Go with the guard.
-Nog niet: er staat een partij. Ga mee met de bewaker.
-
 The game's (16:9)
 Van het spel (16:9)
 
 Paper Cut Encore could not start
 Paper Cut Encore kon niet starten
 
-That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your own copy into a folder first, and choose that folder.
-Dat is een spelpakket. Paper Cut Encore kan geen pakketten openen: pak eerst de bestanden van het spel (de RomFS) uit je eigen kopie uit in een map en kies die map.
+That is a game package, and those are encrypted. Paper Cut Encore opens none and asks for no keys. It needs the game's files from your own copy: extracted into a folder, as one plain RomFS image (romfs.bin) or in a .nup file.
+Dat is een spelpakket, en die zijn versleuteld. Paper Cut Encore opent er geen en vraagt niet om sleutels. Het heeft de bestanden van het spel uit je eigen kopie nodig: uitgepakt in een map, als één gewoon RomFS-bestand (romfs.bin) of in een .nup-bestand.
 
 The game isn't in that folder. Choose the folder you extracted from your own copy of the game: sound, ui, character and map are right inside it.
 Het spel staat niet in die map. Kies de map die je uit je eigen kopie van het spel hebt uitgepakt: sound, ui, character en map staan er direct in.
@@ -2099,3 +2069,102 @@ Deze versie van het spel wordt niet ondersteund. Paper Cut Encore heeft versie 1
 
 This device's graphics chip can't draw all of the game: characters and objects will be missing.
 De grafische chip van dit apparaat kan niet het hele spel tekenen: personages en voorwerpen zullen ontbreken.
+
+Erase
+Wissen
+
+Some of what you changed counts from the next start: close the app and open it again.
+Een deel van je wijzigingen telt vanaf de volgende start: sluit de app en open hem opnieuw.
+
+You chose another copy of the game. Close the app and open it again to play that one. Until then the one from before goes on.
+Je hebt een andere kopie van het spel gekozen. Sluit de app en open hem opnieuw om die te spelen. Tot dan gaat de vorige door.
+
+Press <icon PAD_Z_ON 0.6 1 2 6>\nwhen the gauge is high!
+Druk op <icon PAD_Z_ON 0.6 1 2 6>\nals de meter hoog staat!
+
+The game's RomFS image (romfs.bin) or .nup file, a Paper Mario 64 ROM, or a file of another of your games
+Het RomFS-bestand (romfs.bin) of .nup-bestand van het spel, een ROM van Paper Mario 64 of een bestand van een ander spel van jou
+
+That file isn't the game. Choose the folder you extracted from your own copy of the game, its plain RomFS image (romfs.bin) or its .nup file.
+Dat bestand is niet het spel. Kies de map die je uit je eigen kopie van het spel hebt uitgepakt, het gewone RomFS-bestand (romfs.bin) of het .nup-bestand ervan.
+
+That file is damaged, or wasn't copied to its end. Make it again from your own copy of the game.
+Dat bestand is beschadigd of niet tot het einde gekopieerd. Maak het opnieuw van je eigen kopie van het spel.
+
+That file can't be read. Close other programs that use it, or copy it here again.
+Dat bestand kan niet worden gelezen. Sluit andere programma's die het gebruiken, of kopieer het opnieuw hierheen.
+
+Android doesn't let Paper Cut Encore read that file where it is. Choose the folder that it lies in instead, and allow the access to files.
+Android laat Paper Cut Encore dat bestand daar niet lezen. Kies in plaats daarvan de map waarin het staat, en sta de toegang tot bestanden toe.
+
+Put that file into this app's own folder first (Files, On My iPhone, PC Encore). It is found there by itself.
+Zet dat bestand eerst in de eigen map van deze app (Bestanden, Op mijn iPhone, PC Encore). Daar wordt het vanzelf gevonden.
+
+That is only the update. The folder of the game itself is needed as well.
+Dat is alleen de update. De map van het spel zelf is ook nodig.
+
+Some of the game's files are missing in that folder. Extract the whole game again, together with its update.
+In die map ontbreken bestanden van het spel. Pak het hele spel opnieuw uit, samen met de update.
+
+The folder with your game isn't there any more. Choose it again.
+De map met je spel is er niet meer. Kies hem opnieuw.
+
+The game and its update are read together, as version 1.0.1.
+Het spel en de update worden samen gelezen, als versie 1.0.1.
+
+This is version 1.0.0, and it plays as it is. If you have extracted the update as well, add its folder the same way.
+Dit is versie 1.0.0, en die werkt zoals hij is. Heb je de update ook uitgepakt, voeg de map ervan dan op dezelfde manier toe.
+
+This is version 1.0.0, and it plays as it is. The update lies beside it. To play version 1.0.1, add that folder as well: %s
+Dit is versie 1.0.0, en die werkt zoals hij is. De update staat ernaast. Voeg ook die map toe om versie 1.0.1 te spelen: %s
+
+The update is added to your game, which is version 1.0.1 now.
+De update is aan je spel toegevoegd, dat nu versie 1.0.1 is.
+
+Your game has this update already.
+Je spel heeft deze update al.
+
+That is only the update. It is remembered: now add the folder of the game itself.
+Dat is alleen de update. Hij wordt onthouden: voeg nu de map van het spel zelf toe.
+
+Paper Cut Encore needs a graphics card with Vulkan 1.3.
+Paper Cut Encore heeft een grafische kaart met Vulkan 1.3 nodig.
+
+No graphics card with Vulkan was found.
+Er is geen grafische kaart met Vulkan gevonden.
+
+Found: %s, without Vulkan.
+Gevonden: %s, zonder Vulkan.
+
+Found: %s, with Vulkan %s.
+Gevonden: %s, met Vulkan %s.
+
+Its driver lacks: %s.
+Het stuurprogramma mist: %s.
+
+On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it.
+Op een telefoon of tablet kan alleen een update van het systeem een nieuwer stuurprogramma brengen, en veel oudere krijgen die nooit.
+
+This card is too old: no driver for it has Vulkan 1.3. The game needs a newer card or another computer.
+Deze kaart is te oud: geen enkel stuurprogramma ervoor heeft Vulkan 1.3. Het spel heeft een nieuwere kaart of een andere computer nodig.
+
+The card is new enough, but its driver is too old or isn't installed. Get the newest driver from the maker of the card, then try again.
+De kaart is nieuw genoeg, maar het stuurprogramma is te oud of niet geïnstalleerd. Haal het nieuwste stuurprogramma bij de maker van de kaart en probeer het opnieuw.
+
+Update the driver of your graphics card and try again. If this message comes back, the card is too old.
+Werk het stuurprogramma van je grafische kaart bij en probeer het opnieuw. Komt deze melding terug, dan is de kaart te oud.
+
+Paper Cut Encore's settings: the gear in the Start menu, or {SETTINGS}.
+De instellingen van Paper Cut Encore: het tandwiel in het Startmenu, of {SETTINGS}.
+
+Paper Cut Encore's settings: the gear in the Start menu, or the three-bar button.
+De instellingen van Paper Cut Encore: het tandwiel in het Startmenu, of de knop met drie streepjes.
+
+Menus in Traditional Chinese, and fan translations of the game under Text language.
+Menu's in traditioneel Chinees, en fanvertalingen van het spel onder Teksttaal.
+
+The game and its update can stay in two folders, and a RomFS image or a .nup works too.
+Het spel en de update mogen in twee mappen blijven, en een RomFS-image of een .nup werkt ook.
+
+The game no longer closes in rooms where no partner is with Mario.
+Het spel sluit niet meer af in kamers waar geen partner bij Mario is.

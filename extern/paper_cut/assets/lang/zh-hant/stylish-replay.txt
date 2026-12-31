@@ -1,0 +1,50 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Instant replay of stylish turns (Lab stylish_replay; port/settings/features/turn_replay.cpp, port/src/aurora/turn_replay_aurora.c): an English line, then its translation, then a blank line.
+
+Instant replay of stylish turns
+華麗回合即時重播
+
+After a turn of Stylish moves or Superguards, watch it again from another angle; saved ones: Tools > Practice states.
+一回合中使出華麗動作或 Superguard 後，從另一個角度再看一遍；儲存的重播：工具 > 練習存檔。
+
+Turn replays
+回合重播
+
+Turn replay
+回合重播
+
+Stylish turns you saved from their instant replay, to watch again this session.
+從即時重播中儲存的華麗回合，可在本次遊戲中再次觀看。
+
+After a turn of Stylish moves, Superguards or a big finish, Replay shows it again from another angle; Save keeps it here until the game closes.
+一回合中使出華麗動作、Superguard 或精彩收尾後，「重播」會從另一個角度再播放一遍；「儲存」會將其留在這裡，直到關閉遊戲。
+
+No turn replays saved yet.
+還沒有儲存回合重播。
+
+Turn replay: not enough memory.
+回合重播：記憶體不足。
+
+Turn replay: not enough memory to keep it.
+回合重播：記憶體不足，無法儲存。
+
+Turn replay saved: Settings, Tools, Practice states.
+回合重播已儲存：設定，工具，練習存檔。
+
+Turn replays play in the field or a battle, where save states work.
+回合重播在場景中或戰鬥中播放，這些地方可以使用即時存檔。
+
+That turn replay is gone.
+該回合重播已不存在。
+
+A turn replay is already playing.
+已有回合重播正在播放。
+
+Turn replays need save states, which this build doesn't have.
+回合重播需要即時存檔，而此版本不支援。
+
+Save states: not while a turn replay plays.
+即時存檔：回合重播播放時不可用。
+
+Unavailable: this device is low on memory.
+不可用：此裝置記憶體不足。

@@ -258,8 +258,8 @@ A file...
 Missing folder
 Папка не найдена
 
-None yet. Add the folder that you extracted from your own copy of the game.
-Пока нет. Добавьте папку, извлечённую из вашей собственной копии игры.
+None yet. Add the folder that you extracted from your own copy of the game, its RomFS image (romfs.bin) or its .nup file.
+Пока нет. Добавьте папку, извлечённую из вашей собственной копии игры, её образ RomFS (romfs.bin) или её файл .nup.
 
 Add the folder of your copy of the game to play.
 Добавьте папку вашей копии игры, чтобы играть.
@@ -411,12 +411,6 @@ The file can't be read, or it is too large.
 The game's files can't be read any more:
 Файлы игры больше не читаются:
 
-The graphics card stopped twice in a few minutes.
-Видеокарта дважды остановилась за несколько минут.
-
-The graphics card stopped, so Paper Cut has to close. Open it again to go on.
-Видеокарта остановилась, и Paper Cut нужно закрыть. Откройте его снова, чтобы продолжить.
-
 The key fits, but this door isn't meant to open yet. Win more matches first!
 Ключ подходит, но эта дверь пока не должна открываться. Сначала выиграйте больше боёв!
 
@@ -440,9 +434,6 @@ This picture can't be read.
 
 Using the host's settings
 С настройками хоста
-
-Where you were is kept.
-Место, где вы были, сохранено.
 
 You have a bad feeling about this... Something you'll need after this fight isn't with you yet!
 У вас дурное предчувствие... При вас ещё нет того, что понадобится после этого боя!
@@ -509,9 +500,6 @@ Paper Cut's own world
 
 Slots of the game "Paper Cut" play here: achievements and Paper Cut's own places. The game's own places need the open world, which this game hasn't got.
 Здесь играют слоты игры "Paper Cut": достижения и собственные места Paper Cut. Местам самой игры нужен открытый мир, которого здесь нет.
-
-%s: no room for %d. Remove some of yours, and they join at the next start.
-%s: нет места для %d. Убери что-то из своих, и они войдут при следующем запуске.
 
 What's new in Paper Cut Encore %s
 Что нового в Paper Cut Encore %s
@@ -963,8 +951,8 @@ Looking for your game's files.
 Reading your own files, on this device only.
 Читаю твои файлы только на этом устройстве.
 
-Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.
-Paper Cut Encore запускает Paper Mario: The Thousand-Year Door как обычную программу, без эмулятора. Нужна твоя копия игры для Nintendo Switch, версии 1.0.0 или 1.0.1: папка, извлечённая из неё.
+Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it, its RomFS image or its .nup file.
+Paper Cut Encore запускает Paper Mario: The Thousand-Year Door как обычную программу, без эмулятора. Нужна твоя копия игры для Nintendo Switch, версии 1.0.0 или 1.0.1: папка, извлечённая из неё, её образ RomFS или её файл .nup.
 
 Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.
 Настройки, режимы и добавки Paper Cut прямо в ремейке. Пока ничего не меняешь, игра такая же, как всегда.
@@ -2025,21 +2013,6 @@ The game's (900 lines)
 6K (3240 lines)
 6K (3240 строк)
 
-Side bar counters
-Счётчики на боковых полях
-
-Where the picture has bars beside it, they count the Star Pieces and Shine Sprites found. Whole game counts badges, Tattles and recipes too.
-Если у картинки есть поля по бокам, они считают найденные Star Piece и Shine Sprite. «Вся игра» считает и значки, Tattle и рецепты.
-
-Tracker counts
-Что считает трекер
-
-What the Star Piece and Shine Sprite tracker counts. Whole game counts badges and Tattles too.
-Что считает трекер Star Piece и Shine Sprite. «Вся игра» считает и значки с Tattle.
-
-Whole game
-Вся игра
-
 Pictures a second
 Кадров в секунду
 
@@ -2079,17 +2052,14 @@ Too late
 Mario can't go there now.
 Сейчас Марио туда не пойти.
 
-Not yet: a match is booked. Go with the guard.
-Ещё нет: назначен бой. Иди с охранником.
-
 The game's (16:9)
 Как в игре (16:9)
 
 Paper Cut Encore could not start
 Не удалось запустить Paper Cut Encore
 
-That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your own copy into a folder first, and choose that folder.
-Это пакет с игрой. Paper Cut Encore не открывает пакеты: сначала извлеките файлы игры (её RomFS) из собственной копии в папку и выберите эту папку.
+That is a game package, and those are encrypted. Paper Cut Encore opens none and asks for no keys. It needs the game's files from your own copy: extracted into a folder, as one plain RomFS image (romfs.bin) or in a .nup file.
+Это пакет с игрой, а пакеты зашифрованы. Paper Cut Encore их не открывает и не просит ключей. Нужны файлы игры из собственной копии: извлечённые в папку, одним обычным образом RomFS (romfs.bin) или в файле .nup.
 
 The game isn't in that folder. Choose the folder you extracted from your own copy of the game: sound, ui, character and map are right inside it.
 В этой папке нет игры. Выберите папку, извлечённую из вашей собственной копии игры: sound, ui, character и map лежат прямо в ней.
@@ -2099,3 +2069,102 @@ This version of the game isn't supported. Paper Cut Encore needs version 1.0.0 o
 
 This device's graphics chip can't draw all of the game: characters and objects will be missing.
 Графический чип этого устройства не может нарисовать всю игру: персонажей и предметов не будет видно.
+
+Erase
+Стереть
+
+Some of what you changed counts from the next start: close the app and open it again.
+Часть изменений подействует со следующего запуска: закрой приложение и открой снова.
+
+You chose another copy of the game. Close the app and open it again to play that one. Until then the one from before goes on.
+Выбрана другая копия игры. Чтобы играть в неё, закрой приложение и открой снова. До тех пор работает прежняя.
+
+Press <icon PAD_Z_ON 0.6 1 2 6>\nwhen the gauge is high!
+Нажми <icon PAD_Z_ON 0.6 1 2 6>,\nкогда шкала высоко!
+
+The game's RomFS image (romfs.bin) or .nup file, a Paper Mario 64 ROM, or a file of another of your games
+Образ RomFS игры (romfs.bin) или её файл .nup, ROM Paper Mario 64 или файл другой твоей игры
+
+That file isn't the game. Choose the folder you extracted from your own copy of the game, its plain RomFS image (romfs.bin) or its .nup file.
+Этот файл — не игра. Выбери папку, извлечённую из собственной копии игры, её обычный образ RomFS (romfs.bin) или её файл .nup.
+
+That file is damaged, or wasn't copied to its end. Make it again from your own copy of the game.
+Этот файл повреждён или скопирован не до конца. Сделай его заново из собственной копии игры.
+
+That file can't be read. Close other programs that use it, or copy it here again.
+Этот файл не читается. Закрой другие программы, которые его используют, или скопируй его сюда ещё раз.
+
+Android doesn't let Paper Cut Encore read that file where it is. Choose the folder that it lies in instead, and allow the access to files.
+Android не даёт Paper Cut Encore читать этот файл там, где он лежит. Выбери вместо него папку, в которой он находится, и разреши доступ к файлам.
+
+Put that file into this app's own folder first (Files, On My iPhone, PC Encore). It is found there by itself.
+Сначала положи этот файл в папку этого приложения (Файлы, На iPhone, PC Encore). Там он найдётся сам.
+
+That is only the update. The folder of the game itself is needed as well.
+Это только обновление. Нужна ещё и папка самой игры.
+
+Some of the game's files are missing in that folder. Extract the whole game again, together with its update.
+В этой папке не хватает файлов игры. Извлеки всю игру заново вместе с обновлением.
+
+The folder with your game isn't there any more. Choose it again.
+Папки с игрой там больше нет. Выбери её ещё раз.
+
+The game and its update are read together, as version 1.0.1.
+Игра и её обновление читаются вместе, как версия 1.0.1.
+
+This is version 1.0.0, and it plays as it is. If you have extracted the update as well, add its folder the same way.
+Это версия 1.0.0, и она работает как есть. Если обновление тоже извлечено, добавь его папку так же.
+
+This is version 1.0.0, and it plays as it is. The update lies beside it. To play version 1.0.1, add that folder as well: %s
+Это версия 1.0.0, и она работает как есть. Обновление лежит рядом. Чтобы играть в версию 1.0.1, добавь и эту папку: %s
+
+The update is added to your game, which is version 1.0.1 now.
+Обновление добавлено к игре, теперь это версия 1.0.1.
+
+Your game has this update already.
+У твоей игры уже есть это обновление.
+
+That is only the update. It is remembered: now add the folder of the game itself.
+Это только обновление. Оно запомнено: теперь добавь папку самой игры.
+
+Paper Cut Encore needs a graphics card with Vulkan 1.3.
+Paper Cut Encore нужна видеокарта с Vulkan 1.3.
+
+No graphics card with Vulkan was found.
+Видеокарта с Vulkan не найдена.
+
+Found: %s, without Vulkan.
+Найдена: %s, без Vulkan.
+
+Found: %s, with Vulkan %s.
+Найдена: %s, с Vulkan %s.
+
+Its driver lacks: %s.
+Её драйверу не хватает: %s.
+
+On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it.
+На телефоне или планшете новый драйвер приходит только с обновлением системы, и многие старые устройства его не получают.
+
+This card is too old: no driver for it has Vulkan 1.3. The game needs a newer card or another computer.
+Эта видеокарта слишком старая: ни один её драйвер не поддерживает Vulkan 1.3. Игре нужна более новая видеокарта или другой компьютер.
+
+The card is new enough, but its driver is too old or isn't installed. Get the newest driver from the maker of the card, then try again.
+Видеокарта достаточно новая, но её драйвер слишком старый или не установлен. Скачай новейший драйвер у производителя видеокарты и попробуй снова.
+
+Update the driver of your graphics card and try again. If this message comes back, the card is too old.
+Обнови драйвер видеокарты и попробуй снова. Если это сообщение появится опять, видеокарта слишком старая.
+
+Paper Cut Encore's settings: the gear in the Start menu, or {SETTINGS}.
+Настройки Paper Cut Encore: шестерёнка в меню Start или {SETTINGS}.
+
+Paper Cut Encore's settings: the gear in the Start menu, or the three-bar button.
+Настройки Paper Cut Encore: шестерёнка в меню Start или кнопка с тремя полосками.
+
+Menus in Traditional Chinese, and fan translations of the game under Text language.
+Меню на традиционном китайском и фанатские переводы игры в разделе «Язык текста».
+
+The game and its update can stay in two folders, and a RomFS image or a .nup works too.
+Игра и её обновление могут лежать в двух папках, подойдёт и образ RomFS или файл .nup.
+
+The game no longer closes in rooms where no partner is with Mario.
+Игра больше не закрывается в комнатах, где с Марио нет напарника.

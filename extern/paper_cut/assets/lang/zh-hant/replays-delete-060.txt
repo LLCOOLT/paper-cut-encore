@@ -1,0 +1,17 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Replays, 0.6.0: Delete on the Replays page, asked first (replay.cpp)
+
+Delete it
+刪除
+
+Delete '%s' for good? It can't be undone.
+永久刪除「%s」？此操作無法撤銷。
+
+Replay deleted.
+重播已刪除。
+
+The replay couldn't be deleted:
+重播無法刪除：
+
+Not during a replay or a recording: stop it first.
+重播或錄製中不可用：請先停止。

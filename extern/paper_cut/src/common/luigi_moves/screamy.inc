@@ -36,7 +36,7 @@ static PoseTableEntry kBattlePoses[] = {
 static BattleWeapon sSwarm, sScream, sScreamWeak, sScreamLv1, sScreamLv2, sShade, sShadeUltra, sSap;
 /* the party menu's list, in rank order (Scream from Super rank, Soul Sap from Ultra), as the battle menu offers them */
 static BattleWeapon* sWaza[4] = {&sSwarm, &sShade, &sScream, &sSap};
-static int sSapLevel; /* Soul Sap's gauge level reached (0 failed .. 3 full) */
+static int sSapLevel PORT_STATE_DATA; /* Soul Sap's gauge level reached (0 failed .. 3 full) */
 static BattleUnitKind sKind;
 static BattleUnitKindPart sParts[1];
 static BattleUnitDefense sDefense = {{0, 0, 0, 0, 0}};

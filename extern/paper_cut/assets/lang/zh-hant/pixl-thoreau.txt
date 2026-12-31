@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Pixls v2: Thoreau's own moves and help (port/src/common/pixl_thoreau_pc.c)
+
+Grab Throw
+抓投
+
+Grab the front enemy and throw it into the one behind it.
+抓住最前面的敵人，把它扔向後面的敵人。
+
+Air Grab
+空中抓取
+
+Grab a flying enemy and slam it to the ground.
+抓住飛行的敵人，把它摔到地上。
+
+Block Toss
+擲方塊
+
+Hurl a heavy block down the line of enemies on the ground.
+把沉重的方塊擲向地面上的一排敵人。
+
+Big Fling
+大回旋投
+
+Spin the front enemy around and fling it out of the battle.
+掄起最前面的敵人，把它甩出戰鬥。
+
+Thoreau grabs foes and things, and throws them. A gentleman of the hand.
+Thoreau會抓住敵人和東西並扔出去。手之紳士。
+
+Grab a foe, an item or a block; press again to throw it.
+抓住敵人、道具或方塊；再按一次扔出。
+
+Throw
+投擲

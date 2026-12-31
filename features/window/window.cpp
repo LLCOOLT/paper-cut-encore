@@ -14,6 +14,8 @@
 #include "pce/display.h"
 #include "wide_picture/wide_picture.h"
 
+void pce_NoteWait();  // features/paper_cut/flight.cpp
+
 using namespace pce::features;
 using pce::gfx::WindowMode;
 
@@ -70,6 +72,7 @@ void WaitInBackground() {
     // A window that is closed meanwhile has to let the game save.
     while (!pce::gfx::IsWindowInFront() && !pce::gfx::IsWindowClosing()) {
         std::this_thread::sleep_for(std::chrono::milliseconds(20));
+        pce_NoteWait();
     }
     pce::audio::SetPaused(false);
 }

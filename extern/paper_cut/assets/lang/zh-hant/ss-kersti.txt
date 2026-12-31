@@ -1,0 +1,109 @@
+# ss-kersti: Kersti beside Mario, from your own linked Sticker Star (ss_kersti_pc.c): see tools/port/gen_lang.py
+
+Kersti
+Kersti
+
+Kersti from your own linked Sticker Star floats beside Mario. Ask her about the room, the people and the foes here with {KERSTI}, or click or tap her.
+來自你連結的《貼紙星》的 Kersti 飄在瑪利歐身邊。按 {KERSTI} 問她這個房間、這裡的人和敵人，或點擊、輕觸她。
+
+Ask Kersti
+問 Kersti
+
+Kersti floats beside Mario: ask her about a room with {KERSTI}, or click or tap her. Settings, Games and mods, Sticker Star.
+Kersti 飄在瑪利歐身邊：按 {KERSTI} 問她房間的事，或點擊、輕觸她。設定、遊戲與模組、貼紙星球。
+
+Need something? Ask away.
+需要什麼嗎？儘管問。
+
+The people here
+這裡的人
+
+The foes here
+這裡的敵人
+
+We're in %s.
+我們在%s。
+
+The story's all done. Let's go wherever you like!
+故事已經結束了。想去哪兒就去哪兒吧！
+
+What we need next is right here in %s. Keep looking!
+接下來需要的東西就在%s這裡。繼續找找！
+
+Nothing for the story here. Next stop: %s.
+這裡沒有故事要做的事。下一站：%s。
+
+Star Pieces still hidden in this room: %d.
+這個房間裡還藏著的星星碎片：%d。
+
+Shine Sprites still hidden in this room: %d.
+這個房間裡還藏著的閃光精靈：%d。
+
+You've found everything hidden in this room. Nice work!
+這個房間裡藏著的東西你都找到了。幹得好！
+
+Nobody here but us. Quiet, isn't it?
+這裡只有我們。挺安靜的，對吧？
+
+People in this room: %d.
+這個房間裡的人：%d。
+
+That's %s over there. Go on, talk to them: folks always know more than they let on.
+那邊是%s。去跟他聊聊吧：大家知道的總比說的多。
+
+%s? Worth a chat. You never know what someone's heard.
+%s？值得聊一聊。誰知道別人聽說過什麼。
+
+See %s? Say hi. People around here love to talk.
+看到%s了嗎？打個招呼。這裡的人都愛聊天。
+
+Someone's over there. Go say hello: they might know something.
+那邊有人。去打個招呼：也許他知道些什麼。
+
+No foes around. Let's enjoy the peace while it lasts.
+附近沒有敵人。趁安寧的時候好好享受吧。
+
+That one's a foe, but I can't tell what kind. Careful!
+那是個敵人，但我看不出是哪種。小心！
+
+Look out, %s! HP: %d. Defense: %d.
+小心，%s！HP：%d。防禦：%d。
+
+It's not alone: %d foes in that fight.
+它不是單獨一個：那場戰鬥有 %d 個敵人。
+
+Spikes on top: don't jump on it. Use your hammer.
+上面有刺：別踩它。用鎚子。
+
+Spikes in front: hammering it hurts. Jump on it instead.
+前面有刺：用鎚子會受傷。改成踩它吧。
+
+It's on fire! Stomping it burns. Try ice, or keep your distance.
+它著火了！踩它會燙傷。試試冰，或者離遠點。
+
+It's freezing to the touch. Fire works wonders on it.
+它摸起來冰冷刺骨。用火對付它效果奇佳。
+
+It's all charged up: touching it gives you a shock.
+它全身帶電：碰到它會被電到。
+
+Touching it poisons you. Careful!
+碰到它會中毒。小心！
+
+It blows up when it's hit! Don't stand too close.
+它被打中會爆炸！別站太近。
+
+It hangs from the ceiling, out of your hammer's reach. Jump!
+它掛在天花板上，鎚子夠不著。跳吧！
+
+It flies. Jump on it to bring it down to earth.
+它會飛。踩它就能讓它落地。
+
+Flip it over first, and that shell won't help it one bit.
+先把它翻過來，那個殼就一點用都沒有了。
+
+That's one tough hide. Moves that pierce defense will help.
+它皮糙肉厚。能穿透防禦的招式會有幫助。
+
+Nothing tricky about it. Just stomp it!
+沒什麼難的。踩它就行！

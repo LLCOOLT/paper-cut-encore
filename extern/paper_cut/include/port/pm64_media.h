@@ -132,6 +132,7 @@ int portPm64HavenRoomMake(void);
 int portPm64HavenOn(void);
 const char* portPm64HavenMap(void);
 int portPm64HavenHere(void);
+int portPm64HavenRoom(void); /* the room is this one, in its battles and map changes too (Here: in its field alone) */
 void portPm64HavenRowfAt(float* x, float* y, float* z, float* ry);
 void portPm64HavenBoardAt(float* x, float* y, float* z);
 /* Fast travel to Star Haven (the Journal map's Special places, warp_map_aurora.c): its row is shown while it is open
@@ -288,7 +289,8 @@ int portPm64MarioLookAnimMove(const char* ttyd, int battle, int frames, int* spr
 /* Mario's paper forms the look draws as PM64's sprites, not TTYD's folded model: the Spring Jump (paperFile
  * "p_jyabara", paperAnim its PM_J_* animation; or, both NULL, the field's hang from a spring hook, poseAnim M_J_5A),
  * the pipes ("p_dokan_x" / "p_dokan_y"), the effects over his pose (portPm64MarioPaperOver: a miss's dodge as PM64's
- * Lucky, the status flickers and the Veil's shimmer his own pose's look), played for frames so far; -1 for any other (the plane, boat, tube and paper-thin
+ * Lucky, the status flickers and the Veil his own pose's look, sunk into the shadow in the Veil), played for frames
+ * so far; -1 for any other (the plane, boat, tube and paper-thin
  * side, which PM64 has no frames of: TTYD's folded model, anim_parity.py's PM64_PAPER_DELIBERATE) */
 /* the field's paper animation Mario's motion last set (marioChgPaper), NULL with no paper form on */
 const char* portPm64MarioFieldPaper(void);

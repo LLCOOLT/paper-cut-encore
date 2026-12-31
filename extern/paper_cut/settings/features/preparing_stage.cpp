@@ -212,7 +212,7 @@ int presentLink(void (*work)(void*), void* user) {
       if (drawLinkStage(static_cast<float>(SDL_GetTicks() - start) / 1000.f, st)) {
         portLinkCancel();
       }
-      aurora_end_frame();
+      portAuroraEndFrame();
       launcherShotFrame(static_cast<float>(SDL_GetTicks() - start) / 1000.f); // tests: $TTYD_LAUNCHER_SHOT
       portAuroraBeginFrame(); // exits the program if the window is closed
       portWatchdogFrame();    // a frame drawn ($TTYD_WATCHDOG: the wait is no hang)

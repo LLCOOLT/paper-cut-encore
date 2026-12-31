@@ -1,0 +1,233 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# online-social-060: hub lobbies, friends by code, streamer mode, cross-version play and the online notes (see tools/port/gen_lang.py)
+
+Emote...
+表情...
+
+A word in a balloon over you, for everyone on this map.
+在你頭上的氣泡中顯示一個詞，此地圖上的所有人都能看到。
+
+Say...
+說話...
+
+A set phrase in a balloon over you, in each player's own language.
+在你頭上的氣泡中顯示一句固定短語，以每位玩家自己的語言顯示。
+
+The trophy room
+獎盃室
+
+Walk Rogueport's streets with other players: you see them on the map you're on. No battles together; each of you plays their own game.
+與其他玩家一起逛惡棍鎮的街道：你能看到同一地圖上的他們。不能一起戰鬥；每人玩自己的遊戲。
+
+Walk Glitzville with other players: you see them on the map you're on. No battles together; each of you plays their own game.
+與其他玩家一起逛烏龍街：你能看到同一地圖上的他們。不能一起戰鬥；每人玩自己的遊戲。
+
+Meet other players in the trophy room under Rogueport, each with their own trophies.
+在惡棍鎮地下的獎盃室與其他玩家見面，每人展示自己的獎盃。
+
+Go to the trophy room
+前往獎盃室
+
+Mario goes there now, from the field.
+瑪利歐立即從場景中前往那裡。
+
+Leave the hub
+離開聚集地
+
+The others stop seeing you, and you them.
+其他人不再看到你，你也看不到他們。
+
+Hello!
+你好！
+
+Bye!
+再見！
+
+Cheers!
+乾杯！
+
+Ha ha!
+哈哈！
+
+Sorry!
+對不起！
+
+Follow me!
+跟我來！
+
+Wait for me!
+等等我！
+
+Nice!
+不錯！
+
+Shown over you for a few seconds.
+在你頭上顯示幾秒鐘。
+
+Shown over you for a few seconds, in each player's own language.
+在你頭上顯示幾秒鐘，以每位玩家自己的語言顯示。
+
+Friend %d
+好友 %d
+
+Play with them again, send them an invite, or forget them.
+再次與他們遊玩、傳送邀請，或忘記他們。
+
+The same code as when you played: copy the invite link and send it, and they come back in.
+與你們遊玩時相同的代碼：複製邀請連結併傳送，對方就能回來。
+
+Join their room
+加入他們的房間
+
+Their room's code from when you played: they need to have it open.
+你們遊玩時其房間的代碼：對方需要保持房間開放。
+
+A papercut:// link to that room, to the clipboard: send it to them (it never shows on screen).
+將該房間的 papercut:// 連結複製到剪貼簿：傳送給對方（它不會顯示在螢幕上）。
+
+Forget
+忘記
+
+Taken off this list (on this device only).
+已從此列表中移除（僅限此裝置）。
+
+A room open to anyone
+對所有人開放的房間
+
+Streamer mode
+直播模式
+
+Room codes, addresses and other players' names are never on screen: invite with Copy invite link.
+房間代碼、位址和其他玩家的名字絕不會顯示在螢幕上：用「複製邀請連結」邀請。
+
+%d walker
+%d 人在逛
+
+%d walkers
+%d 人在逛
+
+A papercut:// link to the clipboard: it opens Paper Cut on this room. Streamer mode keeps it off the screen.
+將 papercut:// 連結複製到剪貼簿：它會開啟 Paper Cut 並進入此房間。直播模式下不會顯示在螢幕上。
+
+Hub lobbies...
+聚集地大廳...
+
+Walk Rogueport, Glitzville or the trophy room with up to 15 other players: emotes and set phrases, no battles.
+與最多 15 名其他玩家一起逛惡棍鎮、烏龍街或獎盃室：表情和固定短語，沒有戰鬥。
+
+Friends...
+好友...
+
+People you've played with online, remembered on this device: play with them again.
+在此裝置上記住的連線玩伴：再次與他們遊玩。
+
+You're in this hub: the others on this map are drawn where they walk.
+你在此聚集地：此地圖上的其他人會顯示在他們行走的地方。
+
+You're in this hub: walk to its streets to meet the others.
+你在此聚集地：走到它的街道上與其他人見面。
+
+Joining the hub...
+正在加入聚集地...
+
+Joining the hub: walk there to meet the others (they see you once you're on its streets).
+正在加入聚集地：走到那裡與其他人見面（你到達街道後他們就能看到你）。
+
+Off to the trophy room.
+前往獎盃室。
+
+Sent.
+已傳送。
+
+You left the hub.
+你離開了聚集地。
+
+On its way: the status above says how it goes.
+進行中：上方的狀態會顯示進展。
+
+Copied: send the link, and a click on it opens Paper Cut on that room.
+已複製：傳送連結，點擊後會開啟 Paper Cut 並進入那個房間。
+
+Forgotten.
+已忘記。
+
+Paper Cut %s or newer plays with your friend's.
+Paper Cut %s 或更新版本可與你朋友的版本一起遊玩。
+
+Your friend needs Paper Cut %s or newer to play with you.
+你的朋友需要 Paper Cut %s 或更新版本才能與你遊玩。
+
+Hub lobbies
+聚集地大廳
+
+In %s's hub: %d walking, %d on this map.
+在 %s 的聚集地：%d 人在逛，%d 人在此地圖。
+
+You're away from its streets: the others see you again once you're back.
+你離開了它的街道：回去後其他人就能再次看到你。
+
+Pick a place to walk with other players. Each of you plays their own game.
+選擇一個與其他玩家一起逛的地方。每人玩自己的遊戲。
+
+Friends
+好友
+
+People you've played with online, remembered on this device only: no account, nothing sent.
+連線玩伴，僅在此裝置上記住：無需賬戶，不傳送任何內容。
+
+That friend isn't in the list any more.
+該好友已不在列表中。
+
+Leave the room you're in first.
+請先離開你所在的房間。
+
+A moment: one at a time.
+稍等：一次一個。
+
+Every Rogueport, Glitzville and trophy room hub is full: try again later.
+惡棍鎮、烏龍街和獎盃室的聚集地都已滿：請稍後再試。
+
+Leave the room first: you can't be in a room and a hub at once.
+請先離開房間：不能同時在房間和聚集地裡。
+
+That isn't a hub.
+那不是聚集地。
+
+That isn't a set phrase.
+那不是固定短語。
+
+That isn't an emote.
+那不是表情。
+
+The hub lobbies are closed for today: they open again at midnight UTC. Rooms with friends still work.
+聚集地大廳今天已關閉：UTC 午夜重新開放。與好友的房間仍可使用。
+
+There's no relay in this build: hub lobbies need one.
+此版本沒有中繼伺服器：聚集地大廳需要它。
+
+You left the hub for a room.
+你離開聚集地去了一個房間。
+
+You're not in a hub.
+你不在聚集地中。
+
+Different disc release (yours %s, your friend's %s): both need the same release.
+光碟版本不同（你的 %s，朋友的 %s）：雙方需要相同的版本。
+
+Different disc release (yours %s revision %.2s, your friend's %.2s): both need the same release.
+光碟版本不同（你的 %s 修訂版 %.2s，朋友的 %.2s）：雙方需要相同的版本。
+
+The connection to the relay was closed.
+與中繼伺服器的連線已關閉。
+
+The game there isn't this version's online play (an older Paper Cut, or another program). Both need the same build.
+那邊的遊戲不是此版本的連線遊玩（較舊的 Paper Cut 或其他程式）。雙方需要相同的版本。
+
+The host's game has four players already.
+房主的遊戲已有四名玩家。
+
+The host's relay needs an update before players 3 and 4 can join.
+房主的中繼伺服器需要更新，玩家 3 和 4 才能加入。
+
+This relay needs an update before players 3 and 4 can join: two can still play.
+此中繼伺服器需要更新，玩家 3 和 4 才能加入：兩人仍可遊玩。

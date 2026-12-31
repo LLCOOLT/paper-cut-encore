@@ -5,6 +5,7 @@
 //
 //   PCRULE1:<base64url of "name|key=value;key=value...">
 //
+// (one that is shared has a check as its first pair, port/include/port/code_seal.h: a code cut short is refused).
 // A code holds the rules that differ from their defaults; putting one in
 // place sets every rule below, the others back to their defaults.
 #include "port/code_seal.h"
@@ -209,22 +210,23 @@ bool parse(const std::string& typed, RuleSet& out, bool shared = false) {
 // --- the list, <user>/challenges.txt: a code a line ---
 
 std::vector<RuleSet> sSets;
+std::string sUnread; // the file's lines this version can't use: written back as they are
 bool sRead;
 
 std::string listPath() { return std::string(portSettingsUserPath()) + "/challenges.txt"; }
 
+bool writeList();
+
+// (one that is there and can't be read now is asked for again, and what was made meanwhile stays beside what it has)
 void readList() {
   if (sRead) {
     return;
   }
-  sRead = true;
-  size_t size = 0;
-  char* text = static_cast<char*>(SDL_LoadFile(listPath().c_str(), &size));
-  if (text == nullptr) {
+  const std::string all = portfile::readKept(listPath(), sRead);
+  if (!sRead) {
     return;
   }
-  const std::string all(text, size);
-  SDL_free(text);
+  const bool late = !sSets.empty();
   size_t at = 0;
   while (at < all.size()) {
     size_t end = all.find('\n', at);
@@ -232,12 +234,18 @@ void readList() {
       end = all.size();
     }
     RuleSet s;
-    if (parse(all.substr(at, end - at), s)) {
+    const std::string line = all.substr(at, end - at);
+    if (parse(line, s)) {
       sSets.push_back(s);
+    } else if (line[0] != '#' && line.find_first_not_of(" \t\r") != std::string::npos) {
+      sUnread += line + "\n";
     }
     at = end + 1;
   }
   std::printf("[challenges] %d of your challenges read\n", static_cast<int>(sSets.size()));
+  if (late) {
+    writeList();
+  }
 }
 
 // false when the file couldn't be written (the page says so)
@@ -246,6 +254,7 @@ bool writeList() {
   for (const RuleSet& s : sSets) {
     text += codeOf(s) + "\n";
   }
+  text += sUnread;
   return portfile::writeAll(listPath(), text.data(), text.size());
 }
 

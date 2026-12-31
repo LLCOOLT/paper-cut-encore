@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.5.1: every setting says plainly what it does (settings names and descriptions)
+
+Enemy HP when Difficulty is Custom; 100 is the original.
+難度為自訂時的敵人HP；100為原版。
+
+Enemy damage when Difficulty is Custom; 100 is the original.
+難度為自訂時的敵人傷害；100為原版。
+
+How much faster Mario moves while the boost is held.
+按住加速時瑪利歐移動快多少。
+
+The save file New Game+ copies from.
+二周目從哪個存檔複製。
+
+Keeps the picture and buttons away from the notch, camera cutout and rounded corners.
+讓畫面和按鈕避開劉海、攝像頭開孔和圓角。
+
+The phone or tablet vibrates when no controller can.
+沒有控制器能震動時，手機或平板會震動。
+
+A light buzz each time you press an on-screen button.
+每次按下螢幕按鈕時輕微震動。
+
+How see-through the on-screen controls are.
+螢幕操作按鈕的透明度。
+
+Tapping the game picture presses A.
+點擊遊戲畫面相當於按A。
+
+Co-op camera
+合作鏡頭
+
+Allow every guard, only Superguards, or no guarding at all.
+允許所有格擋、僅 Superguard，或完全不能格擋。

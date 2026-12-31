@@ -1,0 +1,152 @@
+# The mod browser and the Downloads pickup (port/settings/features/mods_browse.cpp, mods_pickup.cpp)
+
+Mod browser
+模組瀏覽器
+
+Mods > Browse lists this game's mods on GameBanana and opens a mod's page in your web browser, where you download it yourself; a mod that arrives in your Downloads folder is offered for installing.
+模組 > 瀏覽會列出 GameBanana 上本遊戲的模組，並在網頁瀏覽器中開啟模組頁面，由你自己下載；出現在「下載」資料夾中的模組會提示安裝。
+
+Watch the Downloads folder
+監視「下載」資料夾
+
+While Paper Cut runs, a mod, texture pack or language pack that arrives in your Downloads folder is offered for installing (a copy: the file stays where it is). Nothing is downloaded by Paper Cut.
+Paper Cut 執行時，出現在「下載」資料夾中的模組、材質包或語言包會提示安裝（複製一份：原檔案保持不動）。Paper Cut 不會下載任何東西。
+
+Mods for this game on GameBanana. Paper Cut only lists them: Get opens the mod's page in your web browser, and you download it there yourself.
+GameBanana 上本遊戲的模組。Paper Cut 只列出它們：「獲取」會在網頁瀏覽器中開啟模組頁面，由你自己在那裡下載。
+
+Then drop it on this window, or Paper Cut finds it in your Downloads folder and offers to install it.
+然後把它拖到這個視窗上，或者讓 Paper Cut 在「下載」資料夾中找到它並提示安裝。
+
+Then add it here with Add a mod, on the Installed tab.
+然後在「已安裝」頁用「新增模組」把它加進來。
+
+All categories
+所有分類
+
+Last updated
+最近更新
+
+Most liked
+最多點贊
+
+Most viewed
+最多瀏覽
+
+Newest
+最新
+
+Loading the list from GameBanana...
+正在從 GameBanana 載入列表...
+
+No connection: this is the list from %s.
+無網路連線：這是 %s 的列表。
+
+No connection: the list can't be loaded now. Try again once you're online.
+無網路連線：現在無法載入列表。聯網後再試一次。
+
+%d of %d mods
+%d / %d 個模組
+
+No mod matches the search.
+沒有符合搜尋的模組。
+
+Get
+獲取
+
+%d like
+%d 個贊
+
+%d likes
+%d 個贊
+
+Updated %s
+更新於 %s
+
+For %s
+適用於 %s
+
+Browse
+瀏覽
+
+a mod
+模組
+
+a language pack
+語言包
+
+a folder of mods
+模組資料夾
+
+a texture pack
+材質包
+
+a texture
+材質
+
+a Lua mod
+Lua 模組
+
+a mod made for Dolphin
+為 Dolphin 製作的模組
+
+a Riivolution mod
+Riivolution 模組
+
+a .7z archive
+.7z 壓縮檔
+
+a .rar archive
+.rar 壓縮檔
+
+In your Downloads: %s (%s).
+「下載」中有：%s（%s）。
+
+(you opened its page with Get)
+（你用「獲取」開啟過它的頁面）
+
+Install %s?
+安裝 %s？
+
+Paper Cut can't open a .rar file: unpack it in Downloads, and the folder is offered.
+Paper Cut 無法開啟 .rar 檔案：在「下載」中解壓後，就會提示安裝該資料夾。
+
+Install copies it: the file in Downloads stays where it is.
+安裝會複製一份：「下載」中的檔案保持不動。
+
+New mod in Downloads
+「下載」中有新模組
+
+Mod in Downloads
+「下載」中的模組
+
+Install %s? It's in the Start menu's Mods.
+安裝 %s？在 Start 選單的模組中。
+
+%s: unpack it, and Paper Cut offers the folder.
+%s：解壓後，Paper Cut 會提示安裝該資料夾。
+
+In your Downloads folder: {A} installs a copy of it; the file stays where it is.
+在「下載」資料夾中：{A} 安裝一份副本；原檔案保持不動。
+
+Install %s
+安裝 %s
+
+%s (unpack it first)
+%s（請先解壓）
+
+Browse mods...
+瀏覽模組...
+
+Paper Cut's full page on Mods > Browse: mods for this game on GameBanana, listed. Get opens a mod's page in your web browser; you download it there yourself.
+Paper Cut 完整頁面的模組 > 瀏覽：GameBanana 上本遊戲的模組列表。「獲取」會在網頁瀏覽器中開啟模組頁面；由你自己下載。
+
+Installing a copy: the Mod manager shows it once it's in.
+正在安裝副本：完成後會顯示在模組管理器中。
+
+%d-%d of %d
+第 %d-%d 個，共 %d 個
+
+Page
+翻頁
+

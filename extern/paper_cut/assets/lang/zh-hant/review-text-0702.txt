@@ -1,0 +1,55 @@
+# Rows and help lines added in 0.7.0 that had no translation yet (zh-hant): an English line, then its translation, then a blank line.
+
+Excess Express mysteries
+豪華高速列車謎題
+
+After chapter 6, repeat rides on the Excess Express bring new mysteries to solve across the train's cars. Not online.
+第6章之後，再次乘坐豪華高速列車會在車廂中出現新的謎題等你解開。連線時無效。
+
+After chapter 6, repeat rides on the Excess Express bring new mysteries to solve across the train's cars.
+第6章之後，再次乘坐豪華高速列車會在車廂中出現新的謎題等你解開。
+
+Guard notes
+防禦筆記
+
+A Tattle card in the Journal lists that foe's moves you've seen: their damage, whether they can be Superguarded, what they leave you with, and how your guards went.
+旅行記錄中的 Tattle 卡片會列出你見過的敵人招式：傷害、能否超級防禦、會給你留下什麼，以及你的防禦結果。
+
+A Tattle card in the Journal lists the foe's moves you've seen, with their damage and Superguards.
+旅行記錄中的 Tattle 卡片會列出你見過的敵人招式，附帶傷害和超級防禦。
+
+Another Paper Mario's music in place of this one's, from files you extract from your own copy into the music folder's color_splash or origami_king folder. Its tracks.txt pairs a track with a file; the rest pick by kind.
+用另一部 Paper Mario 的音樂代替本作的音樂，來自你從自己的副本中提取到音樂資料夾的 color_splash 或 origami_king 資料夾裡的檔案。其中的 tracks.txt 將曲目與檔案配對，其餘按類型挑選。
+
+Color Splash's or The Origami King's music, from files you extract from your own copy.
+來自你從自己的副本中提取的檔案的 Color Splash 或 The Origami King 的音樂。
+
+Player 2 in their own window
+玩家2使用獨立視窗
+
+Shows players 2 to 4's camera in a second window while player 1 keeps the main window full screen. Off online.
+在第二個視窗顯示玩家2到4的鏡頭，玩家1的主視窗保持全螢幕。連線時關閉。
+
+With your Paper Mario ROM linked: Jr. Troopa, the Koopa Bros., Tutankoopa, Tubba Blubba, General Guy, Lava Piranha, Huff N. Puff, the Crystal King, Kammy Koopa and Bowser, drawn from your ROM, end the boss rush and can be fought any time in Boss refights, each to its own battle theme and matched to Mario's level. Where they wait as the story reaches them: Rogueport, or the chapter they belong to (a Shine Sprite when beaten there). Beaten ones wait in Star Haven to refight. Not online. The Goomba King, who isn't in the boss rush, is in the story and the list too.
+連結你的 Paper Mario ROM 後：Jr. Troopa、Koopa Bros.、Tutankoopa、Tubba Blubba、General Guy、Lava Piranha、Huff N. Puff、Crystal King、Kammy Koopa 和 Bowser 取自你的 ROM，作為頭目連戰的終點，可隨時在頭目再戰中挑戰，各有自己的戰鬥音樂，並匹配瑪利歐的等級。隨劇情推進他們等待的地方：惡棍鎮或所屬章節（在那裡擊敗可得 Shine Sprite）。已擊敗的會在星之港灣等你再戰。連線時無效。Goomba King 不在首領連戰中，但在故事和列表裡也有。
+
+Text from the remake
+重製版的文字
+
+Shows the game's dialogue and text from your own linked Switch remake, in the game's text language. Needs your remake linked under Your games.
+用你自己連結的 Switch 重製版中的對話和文字，以遊戲的文字語言顯示。需要在你的遊戲中連結重製版。
+
+The Start menu's Settings starts with a key of the few settings that fit where you are: the Pianta Parlor, the Glitz Pit, the Pit, before a boss.
+開始選單的設定以一個鍵開頭，列出少數適合你當前所在位置的設定：Pianta Parlor、鬥技場、Pit、頭目戰前。
+
+A badge loadout shared as a code or a picture, and a friend's code loaded into one; the badges you don't own are listed.
+將徽章配置以代碼或圖片分享，並可載入朋友的代碼；你沒有的徽章會列出。
+
+Say where I am
+我在哪？
+
+Reads the room aloud, as the Where am I? key does.
+像「我在哪？」鍵一樣，大聲讀出房間。
+
+Turn the Sound guide on first.
+請先開啟聲音嚮導。

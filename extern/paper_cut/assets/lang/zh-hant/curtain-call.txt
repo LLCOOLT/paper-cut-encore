@@ -1,0 +1,65 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# curtain-call: the curtain call after the credits and Your TTYD Wrapped (port/include/port/wrapped.h); see tools/port/gen_lang.py
+
+Curtain call
+謝幕
+
+{A} Skip
+{A} 跳過
+
+Your TTYD Wrapped
+你的TTYD年度回顧
+
+Game Overs
+遊戲結束次數
+
+Favorite partner
+最愛的同伴
+
+Most-used badge
+最常用的徽章
+
+Toughest boss
+最難纏的頭目
+
+First try, every time!
+每次都一次通過！
+
+%s (%d tries)
+%s（%d 次嘗試）
+
+{X} Save a picture
+{X} 儲存圖片
+
+{A} Close
+{A} 關閉
+
+{L}{R}: turn the page. {X}: your Wrapped.
+{L}{R}：翻頁。{X}：你的年度回顧。
+
+{L}{R}: turn the page. {X}: your Wrapped. {Y}: the curtain call.
+{L}{R}：翻頁。{X}：你的年度回顧。{Y}：謝幕。
+
+{L}{R}: turn the page. {A}: this file or all files. {X}: your Wrapped.
+{L}{R}：翻頁。{A}：本存檔或所有存檔。{X}：你的年度回顧。
+
+{L}{R}: turn the page. {A}: this file or all files. {X}: your Wrapped. {Y}: the curtain call.
+{L}{R}：翻頁。{A}：本存檔或所有存檔。{X}：你的年度回顧。{Y}：謝幕。
+
+Curtain call and Wrapped
+謝幕和年度回顧
+
+Replay the curtain call
+重播謝幕
+
+Show your Wrapped
+顯示你的年度回顧
+
+Once the file has seen the credits.
+本存檔看過工作人員名單後。
+
+After the credits, the partners and the bosses step out on the battle stage and take a bow. Then Your TTYD Wrapped: the file's hours, battles, Superguards, favorite partner, most-used badge, coins, Game Overs and toughest boss, on a card you can save as a picture.
+工作人員名單之後，同伴和頭目們會走上戰鬥舞台鞠躬致意。然後是你的TTYD年度回顧：本存檔的遊戲時長、戰鬥、Superguard、最愛的同伴、最常用的徽章、金幣、遊戲結束次數和最難纏的頭目，做成一張可儲存為圖片的卡片。
+
+Starring
+主演

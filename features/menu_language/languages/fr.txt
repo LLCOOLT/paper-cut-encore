@@ -398,11 +398,13 @@ GAME_FILES_LOOKING = Examen des fichiers...
 GAME_FILES_THIS_GAME = ce jeu, extrait
 GAME_FILES_THIS_GAME_ABOUT = La Porte Millénaire sur Nintendo Switch,\nversion 1.0.1. Le programme utilise celle-ci.
 GAME_FILES_OLD_VERSION = ce jeu, 1.0.0
-GAME_FILES_OLD_VERSION_ABOUT = La Porte Millénaire sur Nintendo Switch,\nversion 1.0.0. Il faut la version 1.0.1 :\nextrais le jeu avec sa mise à jour.
+GAME_FILES_OLD_VERSION_ABOUT = La Porte Millénaire sur Nintendo Switch,\nversion 1.0.0. Le programme la lit aussi bien\nque la version 1.0.1.
 GAME_FILES_OTHER_VERSION = ce jeu, version inconnue
-GAME_FILES_OTHER_VERSION_ABOUT = La Porte Millénaire sur Nintendo Switch, mais pas\nen version 1.0.1, ou il manque des fichiers.
+GAME_FILES_OTHER_VERSION_ABOUT = La Porte Millénaire sur Nintendo Switch, mais pas\nen version 1.0.0 ou 1.0.1, ou il manque des\nfichiers.
+GAME_FILES_UPDATE = la mise à jour de ce jeu
+GAME_FILES_UPDATE_ABOUT = La mise à jour vers la version 1.0.1, sans le\njeu. Dans le lanceur, elle s'ajoute au dossier\ndu jeu lui-même.
 GAME_FILES_CONSOLE_PACKAGE = Jeu Switch, empaqueté
-GAME_FILES_CONSOLE_PACKAGE_ABOUT = Un jeu Switch empaqueté est chiffré et n'est\njamais ouvert ici. Il faut le dossier extrait de\nta propre copie (son RomFS).
+GAME_FILES_CONSOLE_PACKAGE_ABOUT = Un jeu Switch empaqueté est chiffré et n'est\njamais ouvert ici. Il faut les fichiers de ta\ncopie : dans un dossier, une image RomFS simple\nou un fichier .nup.
 GAME_FILES_PM64_ABOUT = Paper Mario pour Nintendo 64, %s.\nLe fichier est lisible.
 GAME_FILES_CARTRIDGE = un autre jeu N64
 GAME_FILES_CARTRIDGE_ABOUT = Un jeu Nintendo 64, mais pas Paper Mario.\nRien ici ne l'utilise.
@@ -1183,6 +1185,10 @@ YOUR_TROUBLES_PAID = Tu reçois ceci : %s.
 YOUR_TROUBLES_MARK_TURNIN = ! À RENDRE
 YOUR_TROUBLES_MARK_REQUEST = ? ENNUI
 
+GLITZ_CAREER_PAPER_HALL = La Gazette des Arènes : « UNE LÉGENDE ! Le champion terrasse %s ! »
+GLITZ_CAREER_HALL = Victoire contre %s ! Plus personne ne peut te défier. Au Panthéon, Mario !
+ONLINE_COPY_OWN = Ton propre fichier, tel qu'il était avant de jouer ensemble. Choisis-le deux fois et ce fichier vide l'aura.
+YOUR_TROUBLES_NONE = Des Ennuis de joueurs pour les joueurs.\nIl n'y en a pas encore. Veux-tu\nen écrire un ?
 # Taken over from Paper Cut by tools/menu_languages.py; written by hand is what stands above.
 ACHIEVEMENTS_TITLE = Succès
 ADVENTURE_BOOK_DEFEATS = Ennemis vaincus

@@ -1,0 +1,15 @@
+ENDLESS_PIT_CLOSED = 故事中鬥技場的章節結束後，這裡才會開放。
+ENDLESS_PIT_PAGE = 你能堅持多久？\n最佳：%s 輪，粉絲 %s
+ENDLESS_PIT_LOADOUT = 配置：%s
+ENDLESS_PIT_MATCH = 第 %s 輪\n你的對手：%s
+ENDLESS_PIT_TITLE_MATCH = 第 %s 輪：冠軍賽！\n你的對手：%s
+ENDLESS_PIT_RETIRE = 退出
+ENDLESS_PIT_RETIRE_ASK = 要在這裡停下嗎？\n贏得的金幣歸你。
+ENDLESS_PIT_STRIKE = 你贏了，但違反了條件。\n警告 %s / %s！將會重賽。
+ENDLESS_PIT_WON = 你打敗了 %s！\n新粉絲 %s，金幣 %s。
+ENDLESS_PIT_REST = 冠軍賽後你在更衣室休息。大家都精神飽滿！
+ENDLESS_PIT_LOST = 你被擊倒了。
+ENDLESS_PIT_OUT = 第三次警告：你出局了！
+ENDLESS_PIT_RETIRED = 你自己走下了擂台。
+ENDLESS_PIT_RESULT = 獲勝輪數：%s\n粉絲：%s\n帶回家的金幣：%s
+ENDLESS_PIT_RECORD = 新紀錄！

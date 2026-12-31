@@ -1,0 +1,145 @@
+# Battle aids and Who's speaking (port/src/common/battle_aids_pc.c, port/src/common/who_speaks_pc.c, port/settings/features/battle_aids.cpp): Damage preview, Retry this battle, Calmer camera, Who's speaking, Audience requests. An English line, then its translation, then a blank line.
+
+Damage preview
+傷害預覽
+
+While you pick a target, the damage one hit of the move would do shows beside it, once its HP shows. "Up to" when a missed action command or a dodge could make it less.
+選擇目標時，旁邊會顯示該招式一擊的傷害（僅限能看到HP的敵人）。動作指令失敗或被閃避可能使傷害降低時，顯示"最多"。
+
+Retry this battle
+重新挑戰戰鬥
+
+Tactics gets Retry: the battle starts over from its first turn, items, coins and HP as they were. Not on a hardcore file, in a mode or online.
+戰術中多出"重試"：戰鬥從第一回合重新開始，道具、金幣和HP恢復原樣。硬核存檔、模式中和連線時不可用。
+
+Calmer camera
+平穩鏡頭
+
+The battle camera's swoops and zooms go half as far and glide gently, and room changes fade instead of turning a page. For motion sickness.
+戰鬥鏡頭的移動和縮放只走一半，並平緩滑動；切換房間時用淡入淡出代替翻頁。適合容易暈動的玩家。
+
+Who's speaking
+誰在說話
+
+A name tag on each speech balloon says who's talking: Mario, the partner, a battle's speaker, the story's people by name or kind. Colours: one for each.
+每個對話氣泡上都有名牌，顯示誰在說話：瑪利歐、夥伴、戰鬥中說話的人、故事裡的人物（按名字或種類）。顏色：每人一種。
+
+Names
+名字
+
+Names and colours
+名字和顏色
+
+Audience requests
+觀眾請求
+
+Now and then the crowd calls out a wish, like a Superguard or a win with no items. Grant it for new fans, and Star Power for the harder ones.
+觀眾偶爾會喊出請求，比如超級防禦或不用道具獲勝。滿足請求可獲得新粉絲，較難的請求還能獲得星之力。
+
+While you pick a target, the damage the move would do shows beside it.
+選擇目標時，旁邊會顯示招式的傷害。
+
+Tactics gets Retry: the battle starts over from its first turn.
+戰術中多出"重試"：戰鬥從第一回合重新開始。
+
+The battle camera's swoops and zooms go half as far and glide gently.
+戰鬥鏡頭的移動和縮放只走一半，並平緩滑動。
+
+A name tag on each speech balloon says who's talking.
+每個對話氣泡上都有名牌，顯示誰在說話。
+
+Now and then the crowd calls out a wish, and pays for it granted.
+觀眾偶爾會喊出請求，滿足後會給予獎勵。
+
+See the damage a move would do as you pick its target: Settings, Accessibility, Ways to play.
+選擇目標時檢視招式傷害：設定、輔助功能、遊玩方式。
+
+Start a battle over from its first turn, from Tactics: Settings, Helpers, Skip and rewind.
+在戰術中讓戰鬥從第一回合重來：設定、輔助、跳過與倒帶。
+
+A gentler battle camera, for motion sickness: Settings, Accessibility, Seeing.
+更柔和的戰鬥鏡頭，減輕暈動：設定、輔助功能、視覺。
+
+Name tags on speech balloons say who's talking: Settings, Accessibility, Hearing and reading.
+對話氣泡上的名牌顯示誰在說話：設定、輔助功能、聽覺和閱讀。
+
+Let the crowd call out wishes in battle, for fans and Star Power: Settings, Adventure, Twists.
+讓觀眾在戰鬥中喊出請求，贏得粉絲和星之力：設定、冒險、變化。
+
+up to %d
+最多%d
+
+%d damage
+%d傷害
+
+heals %d
+回復%d
+
+misses
+打不中
+
+hurts back
+反傷自己
+
+Start this battle over from its first\nturn, as it was. Choose it twice.
+讓這場戰鬥從第一回合\n原樣重來。請選擇兩次。
+
+Retry: choose it again to start this battle over.
+重試：再選一次即可讓戰鬥重新開始。
+
+This battle starts over.
+戰鬥重新開始。
+
+Puni
+普尼
+
+Pianta
+皮安塔
+
+Punio
+普尼奧
+
+Flavio
+弗拉維奧
+
+The crowd calls out: %s
+觀眾喊道：%s
+
+The crowd sighs: %s
+觀眾嘆氣：%s
+
+Request granted! %d coins and new fans.
+請求達成！%d金幣和新粉絲。
+
+Request granted! Star Power and new fans.
+請求達成！星之力和新粉絲。
+
+Request granted! New fans.
+請求達成！新粉絲。
+
+A Superguard!
+來個超級防禦！
+
+Something Stylish!
+來點華麗動作！
+
+Win it with no items!
+不用道具獲勝！
+
+Let's see your partner fight!
+讓夥伴出手吧！
+
+Win it without a scratch!
+毫髮無傷地獲勝！
+
+Win it in three turns!
+三回合內獲勝！
+
+Appeal to us!
+向我們表演一下！
+
+A Special move!
+來個特殊技！
+
+Toad
+奇諾比奧

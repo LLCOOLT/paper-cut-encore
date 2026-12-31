@@ -2,6 +2,7 @@
 
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 
 #include <algorithm>
 #include <atomic>
@@ -145,6 +146,99 @@ int CountLines(const stdfs::path& folder) {
     return count;
 }
 
+// ---------------------------------------------------------------------------------------------------------------------
+// Translations
+// ---------------------------------------------------------------------------------------------------------------------
+
+/** The folders of the game's texts, and the language that a translation in the place of each is chosen by (comfort_language.cpp). */
+const struct {
+    const char* folder;
+    const char* over;
+} TEXT_FOLDERS[] = {
+    {"us_english_final", "en-US"}, {"eu_english", "en-GB"}, {"eu_german", "de"}, {"eu_french", "fr"}, {"us_french", "fr-CA"},
+    {"eu_spanish", "es-ES"}, {"us_spanish", "es"}, {"eu_italian", "it"}, {"eu_dutch", "nl"}, {"jpja", "ja"},
+    {"krko", "ko"}, {"cnzh", "zh"}, {"twzh", "zh-TW"},
+};
+const int WHOLE_TEXT = 30;  // of the 47 files that a language has: fewer are a mod that changes some texts
+
+std::mutex& s_ChosenMutex = *new std::mutex;
+std::string& s_Chosen = *new std::string;  // the mod of the chosen translation
+
+bool IsChosen(const std::string& name) {
+    std::lock_guard<std::mutex> lock(s_ChosenMutex);
+    return s_Chosen == name;
+}
+
+Translation ReadTranslation(const stdfs::path& folder) {
+    Translation translation;
+    for (const std::string& line : ReadModFile(folder / "translation.txt")) {
+        const size_t equals = line.find('=');
+        const auto trim = [](std::string text) {
+            const size_t begin = text.find_first_not_of(" \t\r");
+            return begin == std::string::npos ? std::string() : text.substr(begin, text.find_last_not_of(" \t\r") - begin + 1);
+        };
+        if (equals == std::string::npos) {
+            continue;
+        }
+        const std::string key = ToSmall(trim(line.substr(0, equals))), value = trim(line.substr(equals + 1));
+        if (key == "name") {
+            translation.name = value;
+        } else if (key == "code") {
+            translation.code = ToSmall(value);
+        } else if (key == "over") {
+            translation.over = value;
+        } else if (key == "credits") {
+            translation.credits = value;
+        }
+    }
+    if (translation.name.empty()) {
+        translation.name = translation.code;
+    }
+    if (!translation.name.empty() && translation.over.empty()) {
+        translation.over = "en-US";
+    }
+    return translation;
+}
+
+/**
+ * A translation for the console has no translation.txt and lies in the place of one of the game's languages. Those over another language
+ * than American English would never be seen by somebody who doesn't know which one to choose.
+ */
+Translation GuessTranslation(const stdfs::path& folder, const std::string& name) {
+    Translation translation;
+    std::vector<stdfs::path> places = {folder};
+    std::error_code error;
+    for (stdfs::directory_iterator it(folder, error); !error && it != stdfs::directory_iterator(); it.increment(error)) {
+        std::error_code ignored;
+        if (it->is_directory(ignored)) {
+            places.push_back(it->path());  // ("atmosphere/contents/ID" is deeper: the installer takes such folders away)
+        }
+    }
+    for (const stdfs::path& place : places) {
+        for (stdfs::directory_iterator it(place / "romfs" / "msg", error); !error && it != stdfs::directory_iterator(); it.increment(error)) {
+            const std::string language = ToSmall(it->path().filename().u8string());
+            for (const auto& known : TEXT_FOLDERS) {
+                if (language != known.folder || strcmp(known.over, "en-US") == 0) {
+                    continue;
+                }
+                int count = 0;
+                std::error_code inner;
+                for (stdfs::directory_iterator file(it->path(), inner); !inner && file != stdfs::directory_iterator(); file.increment(inner)) {
+                    count++;
+                }
+                if (count >= WHOLE_TEXT) {
+                    translation.name = IsArchiveName(name) ? stdfs::u8path(name).stem().u8string() : name;
+                    translation.over = known.over;
+                    translation.isGuessed = true;
+                    return translation;
+                }
+            }
+        }
+        error.clear();
+    }
+    return translation;
+}
+
 struct State {
     bool isUsed;
     int number;
@@ -154,7 +248,7 @@ struct State {
         std::set<std::string> taken;
         for (const Entry& entry : ReadList()) {
             Mod mod = ReadMod(entry.name);
-            mod.isOn = entry.isOn;
+            mod.isOn = entry.isOn && (mod.translation.name.empty() || IsChosen(mod.name));
             if (mod.isOn) {
                 for (const auto& file : mod.files) {
                     mod.conflictCount += taken.insert(file.first).second ? 0 : 1;
@@ -484,20 +578,55 @@ stdfs::path GetModsFolder() {
     return s_Folder;
 }
 
+/** Where a mod's files are; with why nothing of it can be read, a folder that isn't there. */
+static stdfs::path FindFolder(const std::string& name, std::string* problem) {
+    const stdfs::path folder = GetModsFolder() / stdfs::u8path(name);
+    std::error_code error;
+    if (!stdfs::is_regular_file(folder, error)) {
+        return folder;
+    }
+    const stdfs::path unpacked = GetUnpacked(name, problem);
+    return unpacked.empty() ? shared::GetSaveFolder() / "mods_unpacked" / "none" : unpacked;
+}
+
+std::vector<std::pair<std::string, Translation>> FindTranslations() {
+    std::vector<std::pair<std::string, Translation>> found;
+    if (features::GetSetting("mods.use") == 0) {
+        return found;
+    }
+    for (const Entry& entry : ReadList()) {
+        std::string problem;
+        const stdfs::path folder = entry.isOn ? FindFolder(entry.name, &problem) : stdfs::path();
+        if (!entry.isOn || !problem.empty()) {
+            continue;
+        }
+        Translation translation = ReadTranslation(folder);
+        if (translation.name.empty()) {
+            translation = GuessTranslation(folder, entry.name);
+        }
+        if (!translation.name.empty()) {
+            found.emplace_back(entry.name, translation);
+        }
+    }
+    return found;
+}
+
+bool ChooseTranslation(const std::string& mod) {
+    std::lock_guard<std::mutex> lock(s_ChosenMutex);
+    const bool isAnother = s_Chosen != mod;
+    s_Chosen = mod;
+    return isAnother;
+}
+
 Mod ReadMod(const std::string& name) {
     Mod mod;
     mod.name = name;
-    mod.folder = GetModsFolder() / stdfs::u8path(name);
     std::error_code error;
-    if (stdfs::is_regular_file(mod.folder, error)) {
-        const stdfs::path unpacked = GetUnpacked(name, &mod.problem);
-        if (unpacked.empty()) {
-            // (a folder that isn't there: nothing of it is found)
-            mod.folder = shared::GetSaveFolder() / "mods_unpacked" / "none";
-            return mod;
-        }
-        mod.folder = unpacked;
+    mod.folder = FindFolder(name, &mod.problem);
+    if (!mod.problem.empty()) {
+        return mod;
     }
+    mod.translation = ReadTranslation(mod.folder);
     Search(mod.folder, 0, &mod);
     ReadFonts(mod.folder, &mod);
     mod.textCount = CountLines(mod.folder / "texts");
@@ -516,6 +645,7 @@ void AddMadeFile(const std::string& name, const stdfs::path& file) {
 
 const std::vector<Mod>& GetMods() { return GetState().mods; }
 bool AreModsUsed() { return GetState().isUsed; }
+bool IsListRead() { return s_State.load() != nullptr; }
 int GetListNumber() { return GetState().number; }
 
 void Refresh() {

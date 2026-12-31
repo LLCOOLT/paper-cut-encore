@@ -1,0 +1,22 @@
+# Own partners (co-op players' own partners and levels: port/src/common/coop_partners_pc.c, port/settings/features/second_player.cpp), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Own partners
+自己的夥伴
+
+In co-op on one screen, players 2 to 4 each walk and fight with a partner of their own, never Mario's, with their own level, HP, FP and BP from the Star Points of the battles they fight in. Kept in the save. Not online yet.
+在同螢幕合作中，玩家2到4各自帶著自己的夥伴（不是瑪利歐的）行走和戰鬥，並憑藉所參加戰鬥的星星點數提升自己的等級、HP、FP和BP。儲存在存檔中。暫不支援線上。
+
+Co-op players' own partners
+合作玩家自己的夥伴
+
+In co-op, players 2 to 4 each fight with a partner of their own, with their own level and stats.
+在合作中，玩家2到4各自帶著自己的夥伴，以自己的等級和能力值戰鬥。
+
+%dP is now level %d: HP up.
+%dP升到了%d級：HP提升。
+
+%dP is now level %d: FP up.
+%dP升到了%d級：FP提升。
+
+%dP is now level %d: BP up.
+%dP升到了%d級：BP提升。

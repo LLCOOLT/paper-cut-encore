@@ -11,7 +11,11 @@
  * idle between turns, they sit in the crowd. The run ends
  * when Mario leaves the Pit (its pipe home, or the 100th floor's way out), at
  * a Game Over or at the title; then he goes back to the room he started in
- * if he isn't in Rogueport already. Online (portPitCoopStartOnline, the
+ * if he isn't in Rogueport already, and the file's floor is
+ * floor 1's again, however the run ended: only the Pit's own pipe home did
+ * that, and a run left from the menu on a rest floor kept the rest floor's
+ * number for the next visit, whose first room then had no way out. Online
+ * (portPitCoopStartOnline, the
  * host's Pit together on the Online tab): every player's game starts the
  * same run, each player on their own Mario (no second player), and they go
  * down the floors together (statesync_modes_pc.inc). How Mario gets there and
@@ -34,6 +38,8 @@ static int sStopAsked;       /* __atomic */
 static int sOnline;          /* online: each player on their own Mario, no second player */
 static unsigned long long sStartedAt;
 static int sResultCount, sResultFloor;
+static int sRunFloor; /* the deepest floor this run was on (the pipe home clears the file's before the run ends) */
+static int sBeaten;   /* floor 100's Bonetail is gone: beaten now, or by this file before. A fall to him isn't the bottom */
 static unsigned long long sResultMs;
 static int sBestFloor;
 static unsigned long long sBestMs;
@@ -43,21 +49,30 @@ static void bestPath(char* out, size_t size) {
     snprintf(out, size, "%s/pit_coop.txt", portSettingsUserPath());
 }
 
+static void writeBest(void);
+
+/* (again: it couldn't be read before, and what was reached meanwhile stands beside it: the better of the two) */
 static void readBest(void) {
     char p[1024];
+    unsigned long long ms;
+    int floor, again;
     FILE* f;
     if (sBestRead) {
         return;
     }
     sBestRead = 1;
     bestPath(p, sizeof(p));
-    f = portFopen(p, "r");
+    again = portKeptHeld(p);
+    f = portKeptOpen(p, "r", &sBestRead);
     if (f != NULL) {
-        if (fscanf(f, "floor %d ms %llu", &sBestFloor, &sBestMs) != 2) {
-            sBestFloor = 0;
-            sBestMs = 0;
+        if (fscanf(f, "floor %d ms %llu", &floor, &ms) == 2) {
+            sBestFloor = floor > sBestFloor ? floor : sBestFloor;
+            sBestMs = sBestMs == 0 || (ms != 0 && ms < sBestMs) ? ms : sBestMs;
         }
         fclose(f);
+        if (again) {
+            writeBest();
+        }
     }
 }
 
@@ -119,6 +134,12 @@ int portPitCoopStart(const char** why) {
         *why = "The Pit of 100 Trials opens once this file has found it (or after chapter 2).";
         return 0;
     }
+    portRunPlace(&now);
+    if (!sOnline && now.at == PORT_RUN_AT_FIELD && now.inPit) {
+        /* (the floor he is on would be lost. Everyone's run online takes whoever is in it along, as ever) */
+        *why = "Not in the Pit: leave it first.";
+        return 0;
+    }
     if ((refusal = portPitCoopGameRefusal()) != NULL) {
         /* (another mode, indoors, someone following Mario, and the story's stretches: the run ends in Rogueport, and
            from the Excess Express, Keelhaul Key or the Moon there was no way back; port/story_line.h) */
@@ -165,12 +186,8 @@ int portPitCoopAutosave(void) {
 }
 
 static void endRun(int goHome) {
-    PortRunPlace now;
-    int floor, bottom;
-    portRunPlace(&now);
-    floor = now.at != PORT_RUN_AT_NONE ? now.pitFloor + 1 : 0;
-    bottom = now.at != PORT_RUN_AT_NONE && now.pitFloor >= 99;
-    sResultFloor = sEntered ? floor : 0;
+    const int bottom = sEntered && sBeaten;
+    sResultFloor = sEntered ? sRunFloor : 0;
     sResultMs = portRunClock() - sStartedAt;
     sResultCount++;
     readBest();
@@ -181,7 +198,7 @@ static void endRun(int goHome) {
         sBestMs = sResultMs;
     }
     writeBest();
-    printf("[pit] co-op run over at floor %d, %llu ms\n", sResultFloor, sResultMs);
+    printf("[pit] co-op run over at floor %d, %llu ms%s\n", sResultFloor, sResultMs, bottom ? ": the Pit beaten" : "");
     fflush(stdout);
     if (sEntered) {
         /* the Playbill (port/playbill.h; per device, so each player's game online): a run down together is the
@@ -229,7 +246,12 @@ void portPitCoopFrame(void) {
             return;
         }
         if (now.inPit) {
+            const int floor = now.pitFloor + 1;
             sEntered = 1;
+            if (floor > sRunFloor && floor <= 100) {
+                sRunFloor = floor;
+            }
+            sBeaten |= floor == 100 && now.pitBeaten;
         } else if (sEntered || __atomic_load_n(&sStopAsked, __ATOMIC_SEQ_CST)) {
             __atomic_store_n(&sStopAsked, 0, __ATOMIC_SEQ_CST);
             endRun(1); /* out of the Pit */
@@ -253,6 +275,8 @@ void portPitCoopFrame(void) {
         __atomic_exchange_n(&sStartAsked, 0, __ATOMIC_SEQ_CST)) {
         sActive = 1;
         sEntered = 0;
+        sRunFloor = 0;
+        sBeaten = 0;
         sStartedAt = portRunClock();
         portPitCoopGameBegin(sOnline);
     }

@@ -1,0 +1,91 @@
+# Plan your own randomizer in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Plan your own
+自定計劃
+
+Pick where some randomizer items go and share the plan: Settings, Adventure, Randomizer, Plan your own.
+自選部分隨機器道具的位置並分享計劃：設定，冒險，隨機器，自定計劃。
+
+Pick where some randomizer items go; the rest are shuffled around them.
+自選部分隨機器道具的位置；其餘的圍繞它們打亂。
+
+Pick where some items go yourself; the randomizer shuffles the rest around them and checks the game can still be finished.
+自己選擇部分道具的位置；隨機器會圍繞它們打亂其餘道具，並確認遊戲仍可通關。
+
+Turn on the built-in randomizer first.
+請先開啟內建隨機器。
+
+Nothing to plan with these settings.
+這些設定下沒有可規劃的內容。
+
+These settings don't make a game: %s
+這些設定無法生成遊戲：%s
+
+Find a place
+尋找位置
+
+Region
+區域
+
+Everywhere
+所有地方
+
+Location
+地點
+
+Pick a place
+選擇位置
+
+planned
+已計劃
+
+(the game's own: %s)
+（遊戲原本：%s）
+
+Item
+道具
+
+Pick an item
+選擇道具
+
+Place it
+放置
+
+No places planned: the seed is shuffled as usual.
+沒有計劃位置：種子照常打亂。
+
+Planned:
+已計劃：
+
+Remove
+刪除
+
+Check the plan
+檢查計劃
+
+Copy the plan code
+複製計劃代碼
+
+Copied. Whoever pastes it plays this same game.
+已複製。貼上它的人會玩到同樣的遊戲。
+
+Clear the plan
+清除計劃
+
+Paste a plan code
+貼上計劃代碼
+
+Plan code put in place.
+計劃代碼已套用。
+
+The session's settings can't be changed here.
+此處無法更改本次會話的設定。
+
+Changes apply the next time the game starts.
+更改在下次啟動遊戲時生效。
+
+Not a plan code (a permalink, a |, then the plan).
+不是計劃代碼（永久連結，一個 |，然後是計劃）。
+
+Not a plan code: its seed and its plan don't belong together.
+不是計劃代碼：其種子與計劃不匹配。

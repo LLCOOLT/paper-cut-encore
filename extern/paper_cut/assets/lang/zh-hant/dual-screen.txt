@@ -1,0 +1,110 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The second screen (port/include/port/companion.h, port/settings/features/companion.cpp, TtydCompanion.java)
+
+Second screen
+第二螢幕幕
+
+Paper Cut companion
+Paper Cut 助手
+
+The Start menu's information, the map and the battle show here while a game runs.
+遊戲執行時，這裡會顯示開始選單的資訊、地圖和戰鬥。
+
+Party
+同伴
+
+Map
+地圖
+
+Battle
+戰鬥
+
+Level
+等級
+
+Star Points
+Star Points
+
+FP
+FP
+
+HP
+HP
+
+BP
+BP
+
+BP left
+剩餘BP
+
+Star Power
+Star Power
+
+Crystal Stars
+Crystal Stars
+
+With Mario
+與瑪利歐同行
+
+Away
+不在隊中
+
+Tap a partner to switch.
+輕觸同伴即可切換。
+
+The bag is empty.
+包裡是空的。
+
+Use on
+使用對象
+
+Tap an item to use it.
+輕觸道具即可使用。
+
+Tap an item to use it; hold it for the partner.
+輕觸道具即可使用；長按則給同伴使用。
+
+Items can be used in the field.
+道具可在場景中使用。
+
+Badges worn
+已裝備的徽章
+
+No badges worn.
+沒有裝備徽章。
+
+Where next
+下一個目的地
+
+This room
+本房間
+
+No Star Pieces or Shine Sprites here.
+這裡沒有 Star Pieces 或 Shine Sprites。
+
+Partner
+同伴
+
+People
+人物
+
+Enemies
+敵人
+
+No battle now.
+當前沒有戰鬥。
+
+Turn
+回合
+
+Turn order
+行動順序
+
+Defense
+防禦力
+
+Not tattled yet.
+尚未使用 Tattle。
+
+Sent to the game: it happens there as soon as Mario is free.
+已傳送到遊戲：瑪利歐一有空就會執行。

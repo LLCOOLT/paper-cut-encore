@@ -55,10 +55,9 @@ set(_ios_icons
 target_sources(paper-cut-encore PRIVATE ${_ios_icons})
 set_property(TARGET paper-cut-encore APPEND PROPERTY LINK_DEPENDS ${_ios_icons})
 
-# The app's page in the Settings app (settings_app.mm).
+# The app's page in the Settings app (settings_app.mm), copied after the link below: as a source with a place in the bundle it
+# never got there.
 set(_ios_settings ${CMAKE_CURRENT_LIST_DIR}/Settings.bundle/Root.plist)
-target_sources(paper-cut-encore PRIVATE ${_ios_settings})
-set_source_files_properties(${_ios_settings} PROPERTIES MACOSX_PACKAGE_LOCATION Settings.bundle)
 set_property(TARGET paper-cut-encore APPEND PROPERTY LINK_DEPENDS ${_ios_settings})
 
 configure_file(${CMAKE_CURRENT_LIST_DIR}/Info.plist.in ${CMAKE_BINARY_DIR}/ios/Info.plist @ONLY)
@@ -91,7 +90,8 @@ target_link_libraries(paper-cut-encore PRIVATE
   "-framework UniformTypeIdentifiers"
   "-framework OpenGLES")
 
-# Bundle extern/core's launcher assets (fonts, UI strings), features/*.txt texts, and AppIcon PNGs.
+# Bundle extern/core's launcher assets (fonts, UI strings), features/*.txt texts, AppIcon PNGs and the Settings app's page.
+# (before the signing further down: the steps after the link run in the order in which they stand here)
 add_custom_command(TARGET paper-cut-encore POST_BUILD
   COMMAND ${CMAKE_COMMAND} -E copy_directory "${PROJECT_SOURCE_DIR}/extern/core/assets"
     "$<TARGET_BUNDLE_DIR:paper-cut-encore>/assets"
@@ -100,8 +100,10 @@ add_custom_command(TARGET paper-cut-encore POST_BUILD
   COMMAND rsync -a --include=*/ --include=*.txt --include=*.as --exclude=* "${PROJECT_SOURCE_DIR}/features/"
     "$<TARGET_BUNDLE_DIR:paper-cut-encore>/features/"
   COMMAND ${CMAKE_COMMAND} -E copy_if_different ${_ios_icons} "$<TARGET_BUNDLE_DIR:paper-cut-encore>/"
+  COMMAND ${CMAKE_COMMAND} -E make_directory "$<TARGET_BUNDLE_DIR:paper-cut-encore>/Settings.bundle"
+  COMMAND ${CMAKE_COMMAND} -E copy_if_different "${_ios_settings}" "$<TARGET_BUNDLE_DIR:paper-cut-encore>/Settings.bundle/Root.plist"
   VERBATIM
-  COMMENT "Bundling launcher assets, feature texts, and iOS app icons")
+  COMMENT "Bundling launcher assets, feature texts, iOS app icons, and the Settings page")
 
 # The shader tool, which makes the game's shaders on the phone itself at the first start (host/src/prepare.cpp).
 if(PCE_IOS_PLATFORM_NAME STREQUAL "iPhoneSimulator")

@@ -93,6 +93,7 @@ struct Install {
     std::string root;     // what an update replaces: the program's folder, on macOS the app. Empty: nothing to replace
     std::string stage;    // where the new version is put together: ROOT/update, on macOS beside the app
     bool isApp = false;   // root is a macOS app
+    std::string version;  // the running program's, to be set by the game: an update cut off is left alone by a newer one
     /** The player's folders (saves, settings, mods), to be set by the game: whatever is or holds one is never moved. */
     std::vector<std::string> keeps;
 };
@@ -172,12 +173,13 @@ std::string GetStaged(const Install& install);
 
 enum Applied {
     APPLIED_NONE,    // nothing waited
-    APPLIED_DONE,    // the new version is in place: start `install.program` again, with the same arguments, and end
-    APPLIED_FAILED,  // put back as it was: go on. It isn't tried again
+    APPLIED_DONE,    // another version is in place: start `install.program` again, with the same arguments, and end
+    APPLIED_FAILED,  // put back as it was, or nothing could be moved: go on. One put back isn't tried again
 };
 
 /** Moves a version that waits into place: the very first thing at the start, before other files of the install are
- *  open. Also removes what the update before replaced. `version` gets the new one's. */
+ *  open. Also removes what the update before replaced. Moves that were cut off (the power went) are finished first, or
+ *  taken back. `version` gets the new one's; empty with APPLIED_DONE: the one before is back. */
 Applied ApplyStaged(const Install& install, std::string* version);
 
 }  // namespace update

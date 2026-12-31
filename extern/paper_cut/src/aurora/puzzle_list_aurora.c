@@ -440,25 +440,35 @@ static void resultsPath(char* out, size_t size) {
     snprintf(out, size, "%s/puzzles.txt", portSettingsUserPath());
 }
 
+static void writeBest(void);
+
+/* (again: it couldn't be read before, and what was solved meanwhile stands beside it: the fewer turns of each) */
 static void readBest(void) {
     char path[1024];
+    int again;
     FILE* f;
     if (sBestRead) {
         return;
     }
     sBestRead = 1;
     resultsPath(path, sizeof(path));
-    if ((f = portFopen(path, "r")) != NULL) {
+    again = portKeptHeld(path);
+    if ((f = portKeptOpen(path, "r", &sBestRead)) != NULL) {
         int n, t, m;
         char line[64];
         while (fgets(line, sizeof(line), f) != NULL) {
             const int got = sscanf(line, "%d %d %d", &n, &t, &m);
             if (got >= 2 && n >= 1 && n <= PUZZLE_COUNT) {
-                gPortPzBest[n - 1] = t > 0 ? t : 0;
-                gPortPzMasterBest[n - 1] = got == 3 && m > 0 ? m : 0;
+                t = t > 0 ? t : 0;
+                m = got == 3 && m > 0 ? m : 0;
+                gPortPzBest[n - 1] = gPortPzBest[n - 1] == 0 || (t != 0 && t < gPortPzBest[n - 1]) ? t : gPortPzBest[n - 1];
+                gPortPzMasterBest[n - 1] = gPortPzMasterBest[n - 1] == 0 || (m != 0 && m < gPortPzMasterBest[n - 1]) ? m : gPortPzMasterBest[n - 1];
             }
         }
         fclose(f);
+        if (again) {
+            writeBest();
+        }
     }
 }
 

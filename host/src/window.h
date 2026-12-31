@@ -47,6 +47,15 @@ void SetBackgroundDrainCallback(void (*fn)());
  */
 void SetBackgroundSave(void (*ask)(), bool (*isDone)());
 
+/**
+ * An iPhone's game goes on while a Control Centre or a call's banner lies over it, as others play with it and would lose it;
+ * only the background holds it then. Otherwise it stands still behind them.
+ */
+void SetKeepsRunning(bool keepsRunning);
+
+/** Nobody can see the window (a Mac's, in the Dock, hidden or covered): the system may let a picture for it wait for a second. */
+bool IsWindowUnseen();
+
 /** Called for each file or folder that is dropped on the game's window, on the window's thread; the path is UTF-8. */
 void SetDropCallback(void (*fn)(const char* path));
 

@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Rewind and faster battles (Deutsch)
+
+Rewind
+倒帶
+
+Hold {REWIND} and the game steps back through its last seconds; let go to play on from there. Uses some memory and a little time every few frames. Not in online co-op.
+按住{REWIND}，遊戲會倒退到最近幾秒；鬆開即從那裡繼續。每隔幾幀佔用一些記憶體和少量時間。連線合作時不可用。
+
+Rewind length
+倒帶長度
+
+Rewind key
+倒帶鍵
+
+Press a key...
+請按一個鍵...
+
+Not in online co-op.
+連線合作時不可用。
+
+Kept now: %.1f s, %.0f MiB (and %.0f MiB for the newest whole); %.1f ms a state, every 6 frames
+當前保留：%.1f 秒，%.0f MiB（最新完整狀態另佔%.0f MiB）；每個狀態%.1f ms，每6幀一次
+
+<< Rewind  %.1f s
+<< 倒帶  %.1f 秒
+
+Faster battles
+更快的戰鬥
+
+Battles play faster, but never while you act: action commands, Stylish moves, the menus and Star Specials stay at normal speed, and guards and Superguards keep their timing. Not in online co-op.
+戰鬥加快，但你行動時不會：動作指令、華麗動作、選單和 Star Power Special Moves 保持正常速度，格擋和 Superguard 的時機不變。連線合作時不可用。
+
+How far back Rewind can go.
+倒帶最多能回退多久。

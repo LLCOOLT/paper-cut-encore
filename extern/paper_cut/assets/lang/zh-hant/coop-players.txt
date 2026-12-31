@@ -1,0 +1,56 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Co-op (up to 4 players) and its Players section (port/settings/features/second_player.cpp)
+
+Co-op (up to 4 players)
+合作（最多4人）
+
+Players 2 to 4 join with {START} on their own controller: player 2 plays the partner (Luigi in Brothers mode), players 3 and 4 play companions, in the field and in battle. In the field, {A} hops, {B} talks or hits and {X} uses the partner's ability. On a handheld or phone, its built-in controls are player 1.
+玩家2到4在自己的控制器上按{START}加入：玩家2操作同伴（兄弟模式下為路易吉），玩家3和4操作夥伴，在野外和戰鬥中都可參與。在野外，{A}跳躍，{B}交談或攻擊，{X}使用同伴的能力。在掌機或手機上，內建操控為玩家1。
+
+Player %d (%s): online: %s
+玩家 %d（%s）：連線：%s
+
+Player %d (%s): %s
+玩家 %d（%s）：%s
+
+Player %d: nobody (co-op is off).
+玩家 %d：無人（合作已關閉）。
+
+Player %d: nobody yet. Press {START} on another controller to join.
+玩家 %d：暫無人。在另一個控制器上按{START}加入。
+
+Player %d: %s
+玩家 %d：%s
+
+Choose player 3's controller
+選擇玩家3的控制器
+
+Choose player 4's controller
+選擇玩家4的控制器
+
+Press {A} on player 3's controller...
+在玩家3的控制器上按{A}...
+
+Press {A} on player 4's controller...
+在玩家4的控制器上按{A}...
+
+Let player 3 go
+讓玩家3離開
+
+Let player 4 go
+讓玩家4離開
+
+Players 2 to 4 each play on a controller of their own: Mario keeps his. Each player's buttons are set under Bindings.
+玩家2到4各自使用自己的控制器：瑪利歐保留他的。每位玩家的按鍵在「按鍵綁定」中設定。
+
+This player's controller.
+此玩家的控制器。
+
+This player's controller plays as nobody until it joins again.
+此玩家的控制器在再次加入前不操作任何角色。
+
+the partner
+同伴
+
+a companion
+夥伴

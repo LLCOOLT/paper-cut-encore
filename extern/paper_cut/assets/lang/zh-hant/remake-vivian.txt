@@ -1,0 +1,19 @@
+# Vivian's lines as in the remake (port/settings/features/remake_vivian.cpp, port/src/aurora/remake_vivian_aurora.c; GitHub #99), in Traditional Chinese: an English line, then its translation, then a blank line. The setting's own texts only: the game's lines come from the player's own remake.
+
+Vivian's lines as in the remake
+Vivian 的台詞如重製版
+
+The lines about Vivian as the remake has them, from your own remake's text in the game's language: the Shadow Sirens' first meeting, Goombella's Tattle, the Tattle Log, the party menu, Twilight Town and the epilogue. The remake rewrote them to present Vivian as the Japanese release does, as a trans woman. Needs your remake linked under Your games.
+關於 Vivian 的台詞按重製版的樣子，取自你自己的重製版中遊戲語言的文字：與 Shadow Sirens 的初次相遇、Goombella 的指點、Tattle Log、夥伴選單、陰暗村和尾聲。重製版重寫了這些台詞，像日版一樣把 Vivian 呈現為跨性別女性。需要在「你的遊戲」中關聯你的重製版。
+
+Vivian's lines: from your remake, in the game's language.
+Vivian 的台詞：來自你的重製版，使用遊戲語言。
+
+Vivian's lines: your remake lacks one of them in this language, so the disc's stay.
+Vivian 的台詞：你的重製版在此語言中缺少其中一句，因此保留光碟的台詞。
+
+Needs your own remake: link it under Your games.
+需要你自己的重製版：在「你的遊戲」中關聯。
+
+The lines about Vivian as your own remake has them, in the game's language.
+關於 Vivian 的台詞按你自己的重製版的樣子，使用遊戲語言。

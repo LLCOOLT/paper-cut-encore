@@ -1,0 +1,104 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# statesync: see tools/port/gen_lang.py
+
+Online mode
+連線模式
+
+The same game: you both play one game from its start. Your own games: each keeps their own game and file, and the story, items and battles you share follow each other.
+同一個遊戲：你們從頭一起玩同一個遊戲。各自的遊戲：每人保留自己的遊戲和存檔，你們共享的劇情、道具和戰鬥相互同步。
+
+The same game
+同一個遊戲
+
+Your own games
+各自的遊戲
+
+Each of you goes on alone from here, with everything you have now.
+從這裡開始你們各自獨自繼續，保留現有的一切。
+
+Copied: send it to the other player (Join by code).
+已複製：發給另一位玩家（用代碼加入）。
+
+Couldn't start hosting.
+無法建立房間。
+
+Couldn't join.
+無法加入。
+
+Leave the online game first.
+請先離開連線遊戲。
+
+Playing online, each in your own game.
+正在連線，各玩各的遊戲。
+
+Watching the other player's scene: you can move again once it's over.
+正在觀看另一位玩家的劇情：結束後即可再次移動。
+
+Your story, items and the battles you share follow each other.
+你們的劇情、道具和共享的戰鬥相互同步。
+
+Play online, each in your own game
+連線遊玩，各玩各的遊戲
+
+One hosts, the other joins: each plays their own game, and the story, items and battles are shared.
+一人建立房間，另一人加入：每人玩自己的遊戲，劇情、道具和戰鬥共享。
+
+No one is hosting that room
+沒有人在主持該房間
+
+That room is full
+該房間已滿
+
+That isn't a room code: 8 letters and numbers, like K7P2-QX9M.
+這不是房間代碼：8位字母和數字，如K7P2-QX9M。
+
+The network couldn't be started.
+無法啟動網路。
+
+Versus fight
+對戰
+
+A versus fight with another player (left and right choose who), on your Versus page's set-up: you're Mario's side, they're Luigi's. It starts once the menu is closed.
+與另一位玩家對戰（左右鍵選擇對象），使用你對戰頁的設定：你是瑪利歐一方，對方是路易吉一方。關閉選單後開始。
+
+The versus fight begins once the menu is closed.
+關閉選單後對戰開始。
+
+Not connected to the other player.
+未與另一位玩家連線。
+
+The host starts a versus fight: their set-up is the fight's.
+房主開始對戰：以房主的設定為準。
+
+A shared battle or scene is under way.
+正在進行共享的戰鬥或劇情。
+
+The other player is busy: try again once they're free in the field.
+另一位玩家正忙：等他們在場上空閒時再試。
+
+Versus fights are in the windowed build only.
+對戰僅限視窗版。
+
+The other player started a versus fight: you're Luigi's side.
+另一位玩家開始了對戰：你是路易吉一方。
+
+Opens a room with a code to give the others: up to four play.
+建立一個帶代碼的房間，把代碼給其他人：最多四人一起玩。
+
+The name your listed room has in the room list.
+你公開的房間在房間列表中的名稱。
+
+That room has its second player, and this relay can't take a third yet (it needs an update).
+該房間已有第二位玩家，此中繼伺服器還不能容納第三位（需要更新）。
+
+Join the invite's room
+加入邀請的房間
+
+An invite link came for this room: join it.
+收到了此房間的邀請連結：加入它。
+
+The name the other players see, and your listed room's in the room list.
+其他玩家看到的名字，以及你公開的房間在房間列表中的名稱。
+
+The game starts, and online play begins with it: the Start menu's Online tab then shows the room's code, who's here, and Leave.
+遊戲開始，連線也隨之開始：開始選單的連線頁會顯示房間代碼、在場的人和離開。

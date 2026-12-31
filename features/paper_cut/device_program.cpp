@@ -196,12 +196,24 @@ int portStickCalMarioMotion(void) {
 // (what watches over a start until the first pictures: failed_start.cpp)
 void portCrashBootDone(void) {}
 int portCrashBooting(void) { return 0; }
+int portCrashBootStage(int) { return 0; }
+void portFreezeWatchHold(int) {}
+// (why the program is about to end, for the log that a report takes along)
+void portCrashSetMessage(const char* text) {
+    if (text[0] != '\0') {
+        fprintf(stderr, "[crash] %s\n", text);
+    }
+}
 
 // Missing: the European GameCube disc's corrected lines. This game has its own text.
 int portEuTextLinked(void) { return 0; }
 
 // Missing: the "Your games" page this points to; without it the pointer would open nothing, so nothing is drawn.
 void portYourGamesPointer(const char*) {}
+
+// Paper Cut's room online is told that the device goes to sleep. This game's rooms notice a lost line by themselves
+// (features/online). Weak: the iPhone's own answer is in port/ios.
+__attribute__((weak)) void portStateSyncBackground(int) {}
 
 // The remake's files are this game's own: their folder is never gone.
 const char* portRemakeFolderGoneText(void) { return ""; }

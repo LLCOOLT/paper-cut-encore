@@ -1,0 +1,93 @@
+# Link your Sticker Star (port/settings/features/ss_link.cpp, your_games.cpp, port/src/common/sticker_star_pc.c, music.cpp, gameplus2.cpp; Experimental, ss_link)
+Link your Sticker Star
+連接你的貼紙星球
+
+Your own Paper Mario: Sticker Star (a decrypted .3ds or .cia, or its RomFS folder) for its music; once on: Games and mods > Sticker Star, and Audio > Soundtrack.
+你自己的紙片瑪利歐 貼紙星球（解密的.3ds或.cia，或它的RomFS資料夾），用於它的音樂；開啟後：遊戲與模組 > 貼紙星球，以及聲音 > 配樂。
+
+Link Sticker Star
+連接貼紙星球
+
+Paper Mario: Sticker Star
+紙片瑪利歐 貼紙星球
+
+Your own Paper Mario: Sticker Star: a decrypted .3ds, .cci, .zcci or .cia file made from your own game, or the RomFS folder you extracted from it. It's read on this device only; nothing from it is copied, uploaded or shared. An encrypted file can't be used, and Paper Cut never asks for keys.
+你自己的紙片瑪利歐 貼紙星球：用你自己的遊戲製作的解密.3ds、.cci、.zcci或.cia檔案，或你從中提取的RomFS資料夾。只在本裝置上讀取；其中的任何內容都不會被複制、上傳或分享。加密的檔案無法使用，Paper Cut也從不索要金鑰。
+
+Pick the decrypted .3ds, .cci, .zcci or .cia file made from your own game.
+請選擇用你自己的遊戲製作的解密.3ds、.cci、.zcci或.cia檔案。
+
+Pick the RomFS folder you extracted from your own game.
+請選擇你從自己的遊戲中提取的RomFS資料夾。
+
+Your Sticker Star, found on this device. Choose it to link it.
+在本裝置上找到了你的貼紙星球。選擇它即可連接。
+
+Linked: Sticker Star (%s, %s).
+已連接：貼紙星球（%s，%s）。
+
+%d music tracks
+%d首音樂
+
+Choose a .3ds or .cia file...
+選擇.3ds或.cia檔案...
+
+Choose a RomFS folder...
+選擇RomFS資料夾...
+
+Sticker Star music
+貼紙星球音樂
+
+A .3ds, .cci, .zcci or .cia file, or a folder named sticker_star_romfs, in one of these is listed above to link:
+這些位置中的.3ds、.cci、.zcci或.cia檔案，或名為sticker_star_romfs的資料夾，會列在上方供連接：
+
+Your Sticker Star
+你的貼紙星球
+
+Decrypted 3DS game (.3ds, .cci, .zcci, .cia)
+解密的3DS遊戲（.3ds、.cci、.zcci、.cia）
+
+Sticker Star linked.
+已連接貼紙星球。
+
+That file's game data is encrypted, so Paper Cut can't read it. Pick a decrypted .3ds or .cia made from your own game, or the RomFS folder you extracted from it.
+該檔案的遊戲資料是加密的，Paper Cut無法讀取。請選擇用你自己的遊戲製作的解密.3ds或.cia，或你從中提取的RomFS資料夾。
+
+That isn't a 3DS game file or a RomFS folder.
+這不是3DS遊戲檔案，也不是RomFS資料夾。
+
+That isn't Paper Mario: Sticker Star.
+這不是紙片瑪利歐 貼紙星球。
+
+That file is damaged or cut short.
+該檔案已損壞或不完整。
+
+That can't be read.
+無法讀取。
+
+3DS file
+3DS檔案
+
+CIA
+CIA
+
+RomFS folder
+RomFS資料夾
+
+Sticker Star's tracks
+貼紙星球的曲目
+
+Sticker Star track
+貼紙星球曲目
+
+Left and right: Sticker Star's tracks. {A} plays one until the next room's music.
+左右：貼紙星球的曲目。{A}播放，直到下一個房間的音樂響起。
+
+Sticker Star's
+貼紙星球的
+
+Your Sticker Star is linked: its music is in Settings, Audio, Soundtrack.
+你的貼紙星球已連接：它的音樂位於設定，聲音，配樂。
+
+Needs your own Sticker Star linked: Settings, Games and mods, Sticker Star.
+需要連接你自己的貼紙星球：設定，遊戲與模組，貼紙星球。

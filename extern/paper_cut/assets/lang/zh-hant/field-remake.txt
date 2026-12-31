@@ -1,0 +1,50 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Remake field changes (port/settings/features/field_remake.cpp, port/src/common/field_remake_pc.c) (Deutsch)
+
+Enemies must see you
+敵人看見才會察覺
+
+You can walk up behind them or hide behind a wall. Once you're out of sight for a while, they give up.
+可以從背後接近，也可以躲在牆後。離開視線一會兒後，敵人就會放棄。
+
+Field projectiles hurt
+場景投射物造成傷害
+
+A bone, hammer, Bullet Bill or beam an enemy sends at Mario in the field takes 1 HP instead of starting a battle, as in the remake. At 1 HP the battle starts as before.
+敵人在場景中向瑪利歐投出的骨頭、鎚子、Bullet Bill 或光線，會扣除1 HP而不是進入戰鬥，與重製版相同。剩1 HP時則照常進入戰鬥。
+
+Pipes with A
+用A進入水管
+
+Standing on a pipe shows the "!" over Mario and {A} goes down it, instead of holding down; he comes out of a pipe facing the camera, as in the remake.
+站在水管上時瑪利歐頭上會顯示「!」，按{A}即可進入，無需按住下；他從水管出來時會面向鏡頭，與重製版相同。
+
+Remake field hammer
+重製版場景鎚子
+
+Mario's hammer in the field also hits behind him as it swings over, shakes bushes, makes people and the partner flinch, shows a hidden Star Piece panel it lands near, and knocks a coin out of Rogueport's cockroaches, as in the remake.
+瑪利歐在場景中揮鎚時也會打到身後，能搖動草叢，讓路人和同伴嚇一跳，顯示落點附近隱藏的 Star Pieces 面板，並能從惡棍鎮的蟑螂身上打出金幣，與重製版相同。
+
+Koops' aim
+Koops 的瞄準
+
+While Koops' shell goes out or is held, a ring marks where it stops and stretches back to him, as in the remake.
+Koops 的龜殼飛出或被按住時，會有圓環標出它停下的位置並延伸回他身邊，與重製版相同。
+
+Steadier Paper Plane
+更穩的紙飛機
+
+The Paper Plane keeps its height until it is clear of the panel it took off from, as in the remake.
+紙飛機在離開起飛面板之前會保持高度，與重製版相同。
+
+Remake Yoshi rides
+重製版耀西騎乘
+
+Riding Yoshi: he keeps his speed off an edge, {A} talks to people and opens doors without getting off, and Mario is back on him after a jump stand, as in the remake. His flutter lasts longer too, which is Paper Cut's own.
+騎乘耀西時：離開邊緣時保持速度，按{A}可不下來直接與人交談和開門，跳躍台之後瑪利歐會回到他背上，與重製版相同。撲騰也持續更久，這是 Paper Cut 自己的改動。
+
+Guard stances
+格擋姿勢
+
+In battle, pressing {A} or {B} as an enemy's attack comes shows Mario bracing for a Guard or thrusting out for a Superguard, as in the remake.
+戰鬥中，敵人攻擊來襲時按{A}或{B}，會顯示瑪利歐擺出格擋架勢或做出 Superguard 的推出動作，與重製版相同。

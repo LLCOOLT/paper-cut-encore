@@ -1,0 +1,137 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The badge builder (port/src/aurora/badge_builder_aurora.c, port/settings/features/badge_builder.cpp, badge_loadouts_aurora.c's row): an English line, then its translation, then a blank line.
+
+Fuse badges
+合成徽章
+
+Combine two of Mario's badges into one that does both, for coins or Star Pieces, and split it back any time (its page: the button over the Badges page's list). Turned off, every combined badge is split back; not online.
+花費金幣或 Star Pieces，將瑪利歐的兩個徽章合成為兼具兩者效果的一個，隨時可拆分（其頁面：徽章頁面列表上方的按鈕）。關閉時所有合成徽章都會拆分；連線時不可用。
+
+Open Fuse badges
+開啟合成徽章
+
+Combine two badges into one that does both, or split one back.
+將兩個徽章合成為兼具兩者效果的一個，或將其拆分。
+
+Turn on Fuse badges first.
+請先開啟合成徽章。
+
+%s and %s in one badge, both at work. Split it back in Fuse badges.
+%s 和 %s 合為一個徽章，兩者同時生效。可在合成徽章中將其拆分。
+
+Combined badge
+合成徽章
+
+A combined badge whose two badges this save doesn't hold. It does nothing.
+此存檔不持有其兩個原徽章的合成徽章。沒有任何效果。
+
+At most %d combined badges can be worn at once.
+最多同時穿戴 %d 個合成徽章。
+
+A combined badge worn already has this effect, and it works only once.
+已穿戴的合成徽章已有此效果，且只生效一次。
+
+Fuse badges is off: turn it on in the Settings tab's Enhancements.
+合成徽章已關閉：請在「設定」分頁的「增強」中開啟。
+
+Not during online play: a combined badge is each game's own.
+連線遊玩時不可用：合成徽章僅屬於各自的遊戲。
+
+Pick two badges in the bag.
+從揹包中選擇兩個徽章。
+
+Two of the same badge can't be combined.
+兩個相同的徽章不能合成。
+
+Only the game's own badges combine: not Paper Cut's, Paper Mario 64's or a combined one.
+只有遊戲原有的徽章可以合成：Paper Cut 的、Paper Mario 64 的或合成徽章不行。
+
+These two undo each other: they can't be combined.
+這兩個效果相互抵消：無法合成。
+
+No room in the badge list for both badges.
+徽章列表沒有空位放下兩個徽章。
+
+This combined badge's two badges aren't in the save: it can't be split.
+存檔中沒有此合成徽章的兩個原徽章：無法拆分。
+
+Needs %d coins: more than Mario has.
+需要 %d 金幣：瑪利歐的不夠。
+
+Needs %d Star Pieces: more than Mario has.
+需要 %d 個 Star Pieces：瑪利歐的不夠。
+
+All %d combined badges are made: split one first.
+%d 個合成徽章已全部製作：請先拆分一個。
+
+On the game's own screen only.
+僅限遊戲自己的畫面。
+
+Press {A} again to combine them for %d Star Pieces.
+再按一次 {A}，花費 %d 個 Star Pieces 合成。
+
+Press {A} again to combine them for %d coins.
+再按一次 {A}，花費 %d 金幣合成。
+
+Made %s. It's in the badge list, not worn yet.
+已製作 %s。它在徽章列表中，尚未穿戴。
+
+No combined badges yet.
+還沒有合成徽章。
+
+Press {A} again to split it back into its two badges.
+再按一次 {A}，將其拆分回兩個徽章。
+
+Split back into %s and %s.
+已拆分為 %s 和 %s。
+
+First badge
+第一個徽章
+
+Second badge
+第二個徽章
+
+Pay with
+支付方式
+
+Combine
+合成
+
+Split back
+拆分
+
+Coins (10 a BP of the result) or Star Pieces (one for every two BP).
+金幣（成品每 BP 10 枚）或 Star Pieces（每兩 BP 一個）。
+
+One badge that does both: their BP together, a quarter off. {A} twice.
+兼具兩者效果的一個徽章：BP 為兩者之和減四分之一。按兩次 {A}。
+
+Gives back its two badges, free. {A} twice.
+免費返還其兩個徽章。按兩次 {A}。
+
+Star Pieces (%d held)
+Star Pieces（持有 %d）
+
+Coins (%d held)
+金幣（持有 %d）
+
+%d BP for %d Star Pieces
+%d BP，%d 個 Star Pieces
+
+%d BP for %d coins
+%d BP，%d 金幣
+
+(can't combine these)
+（這兩個無法合成）
+
+%d BP back to the two
+返還兩者 %d BP
+
+{X} Fuse badges
+{X} 合成徽章
+
+Pick one from the list.
+從列表中選擇一個。
+
+No badges in the bag.
+揹包中沒有徽章。

@@ -625,6 +625,7 @@ void label() {
   int board = -1, done = 0;
   unsigned frames = 0;
   std::string text;
+  const char* why = nullptr;
   if (portReplayPlayingBoard(&board, &frames, &done)) {
     std::lock_guard<std::mutex> lock(sLock);
     text = sNews;
@@ -636,9 +637,12 @@ void label() {
     }
   } else if (portReplayRecording() && portBoardRunBoard() >= 0) {
     const int state = portBoardRunState();
-    char line[200];
+    char line[400];
+    // (a start that is refused, for good on this file or until he steps outside, says why)
+    why = state == PORT_BOARD_RUN_ARMED ? portBoardRunWhy() : nullptr;
     std::snprintf(line, sizeof(line), "%s: %s", portTr(portBoardTitle(portBoardRunBoard())),
-                  state == PORT_BOARD_RUN_ARMED
+                  why != nullptr ? portTr(why)
+                  : state == PORT_BOARD_RUN_ARMED
                       ? portTr(portBoardRunBoard() == PORT_BOARD_PIT ? "the clock starts on floor 1"
                                                                      : "starting in the field")
                       : clock(portBoardRunFrames()).c_str());
@@ -650,7 +654,8 @@ void label() {
   // its out-of-step lines. A fixed 56 put it on a battle's command ring round Mario (r56 uis17_board_label_rush_mid)
   const float under = portReplayRecording() ? 24.f * 0.8f + 2.f : 56.f;
   portUiPostText("boardlabel", -portUiSafeHalfWidth() + 16.f, portUiTopClearCorner(1, 8.f) - under, 0.7f, 0xFFE696FFu,
-                 PORT_UI_EDGE, 0.f, portUiGameTextMade(text.c_str())); // (made of translations)
+                 PORT_UI_EDGE, why != nullptr ? 2.f * portUiSafeHalfWidth() - 32.f : 0.f, // (a reason: on two lines)
+                 portUiGameTextMade(text.c_str())); // (made of translations)
 }
 
 // --- the section ---

@@ -1,0 +1,308 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# The mod manager (port/settings/features/mods_manager.cpp, mods_install.cpp): an English line, then its translation, then a blank line.
+
+file
+個檔案
+
+files
+個檔案
+
+texture
+個材質
+
+textures
+個材質
+
+message
+條文字
+
+messages
+條文字
+
+data change
+項資料更改
+
+data changes
+項資料更改
+
+hook
+個鉤子
+
+hooks
+個鉤子
+
+map
+張地圖
+
+maps
+張地圖
+
+changes nothing the game loads (code only, or empty)
+不更改遊戲讀取的任何內容（僅代碼，或為空）
+
+Files
+檔案
+
+Textures
+材質
+
+Text
+文字
+
+Data
+資料
+
+Scripts
+腳本
+
+Lua
+Lua
+
+Code
+代碼
+
+Language pack
+語言包
+
+Online: yours alone (it only changes the look), so it needn't match.
+連線：僅你自己（只改變外觀），無需一致。
+
+Online: a Lua mod: it runs when every player has the same Lua mods.
+連線：Lua 模組：所有玩家的 Lua 模組相同時才會執行。
+
+Online: every player needs it on, or the game won't start together.
+連線：所有玩家都需開啟，否則無法一起開始遊戲。
+
+Also changed by %s: %s (%s).
+%s 也更改了：%s（%s）。
+
+Both run, this one first if it is higher in the list.
+兩者都執行，在列表中靠上的先執行。
+
+Both replace it: only the higher one's replacement runs.
+兩者都替換它：只執行靠上那個的替換。
+
+This mod's are used (it is higher in the list).
+使用此模組的（它在列表中靠上）。
+
+Those of %s are used (it is higher in the list).
+使用 %s 的（它在列表中靠上）。
+
+(From the next start.)
+（下次啟動時生效。）
+
+Can't be used: see why.
+無法使用：檢視原因。
+
+by %s
+作者：%s
+
+Overlaps another mod
+與其他模組重疊
+
+Add a mod...
+新增模組...
+
+Add a folder...
+新增資料夾...
+
+To add a mod: put it in the Files app's Paper Cut folder, Saves/mods, then press Reload.
+新增模組：放入檔案應用程式的 Paper Cut 資料夾中的 Saves/mods，然後按「重新讀取」。
+
+Add a mod picks a .ttydmod or .zip file from your phone and installs it.
+「新增模組」從你的手機中選擇 .ttydmod 或 .zip 檔案並安裝。
+
+Drop mods on this window to install them: a .ttydmod or .zip, a mod's folder, a texture pack or a .lua file. Only your own files: Paper Cut never downloads mods.
+將模組拖到此視窗即可安裝：.ttydmod 或 .zip、模組資料夾、材質包或 .lua 檔案。僅限你自己的檔案：Paper Cut 從不下載模組。
+
+Drop mods on the game's window to install them: a .ttydmod or .zip, a mod's folder, a texture pack or a .lua file.
+將模組拖到遊戲視窗即可安裝：.ttydmod 或 .zip、模組資料夾、材質包或 .lua 檔案。
+
+Installing %s...
+正在安裝 %s...
+
+more waiting
+個等待中
+
+Safe mode: every mod is off for this start. They stay as they are, and come back at the next start.
+安全模式：本次啟動關閉所有模組。它們保持原樣，下次啟動時恢復。
+
+Start with mods after all
+仍然帶模組啟動
+
+Restart with mods
+帶模組重啟
+
+Online: the other player has the same Lua mods, so they run.
+連線：對方的 Lua 模組相同，因此會執行。
+
+Online: the other player's Lua mods aren't the same: they're paused (display-only ones still draw).
+連線：對方的 Lua 模組不同：已暫停（僅顯示類的仍會繪製）。
+
+Online, Lua mods run only when every player has the same ones.
+連線時，只有所有玩家的 Lua 模組相同時才會執行。
+
+Online, every player needs the same mods on (all but texture packs, language packs and Lua mods).
+連線時，所有玩家需開啟相同的模組（材質包、語言包和 Lua 模組除外）。
+
+Version
+版本
+
+Code:
+代碼：
+
+Code: starts with the game.
+代碼：隨遊戲啟動。
+
+Turned off, the menus leave its language; Language > Menu language chooses it.
+關閉後，選單不再使用其語言；在「語言 > 選單語言」中選擇。
+
+Move up
+上移
+
+Move down
+下移
+
+Show its folder
+顯示其資料夾
+
+Remove: sure?
+移除：確定嗎？
+
+Moves it out of the mods folder into mods_old beside it: nothing is deleted.
+將其從模組資料夾移到旁邊的 mods_old 中：不會刪除任何內容。
+
+No mods yet. A mod is a folder or a .ttydmod/.zip file with a mod.json; Add a mod or drop one here.
+還沒有模組。模組是含有 mod.json 的資料夾或 .ttydmod/.zip 檔案；用「新增模組」或拖到這裡。
+
+%d mods, %d on. The higher one wins where two change the same thing.
+%d 個模組，%d 個開啟。兩個模組更改同一內容時，靠上的優先。
+
+A Dolphin texture pack works as it comes: put its folder in the textures folder, or in a mod's textures folder; or drop it on the window and it becomes a mod of its own.
+Dolphin 材質包可直接使用：將其資料夾放入 textures 資料夾，或模組的 textures 資料夾；也可拖到視窗上，它會成為一個獨立的模組。
+
+Names given by more than one file
+多個檔案給出的名稱
+
+Paper Cut closed while starting last time, with these mods on:
+上次 Paper Cut 在啟動時關閉，當時開啟了這些模組：
+
+Start with every mod off this time? They stay as they are, and come back at the next start.
+這次關閉所有模組啟動嗎？它們保持原樣，下次啟動時恢復。
+
+Start with mods off
+關閉模組啟動
+
+Start with mods on
+開啟模組啟動
+
+Safe mode
+安全模式
+
+Drop to install the mod
+鬆開以安裝模組
+
+Paper Cut closed while starting last time
+上次 Paper Cut 在啟動時關閉
+
+These mods were on:
+這些模組當時是開啟的：
+
+Keep them on
+保持開啟
+
+See the mods
+檢視模組
+
+Safe mode: mods off for this start
+安全模式：本次啟動關閉模組
+
+Every mod is off for this start: they stay as they are and come back at the next start.
+本次啟動關閉所有模組：它們保持原樣，下次啟動時恢復。
+
+Starts the game again with the mods on; quick resume brings you back.
+帶模組重新啟動遊戲；快速恢復會把你帶回這裡。
+
+A mod is a folder or a .ttydmod or .zip file in the mods folder; drop one on the window.
+模組是模組資料夾中的資料夾或 .ttydmod、.zip 檔案；可拖到視窗上。
+
+This mod can't be used: the full page (Mod manager) says why.
+此模組無法使用：完整頁面（模組管理器）會說明原因。
+
+A mod: {A} turns it on or off; files change from the next room. Online, every player needs it on.
+模組：{A} 開啟或關閉；檔案從下一個房間起更改。連線時所有玩家都需開啟。
+
+A Lua mod: {A} turns it on or off. Online, it runs when every player has the same Lua mods.
+Lua 模組：{A} 開啟或關閉。連線時，所有玩家的 Lua 模組相同時才會執行。
+
+A mod that changes the look: {A} turns it on or off; it shows at once.
+改變外觀的模組：{A} 開啟或關閉；立即顯示。
+
+Mod manager...
+模組管理器...
+
+Paper Cut's full settings page on Mods: the order, what each mod changes, its settings and installing.
+Paper Cut 完整設定中的模組頁：順序、每個模組更改的內容、其設定和安裝。
+
+Reload mods
+重新讀取模組
+
+Reads the mods folder again: a mod added or changed.
+重新讀取模組資料夾：用於新增或更改了模組時。
+
+Shows the mods folder, in the user folder: the system's folder for app data, or User beside the program with portable.txt. The full page shows its path.
+顯示模組資料夾，位於使用者資料夾中：系統的應用程式資料資料夾，或有 portable.txt 時程式旁的 User。完整頁面會顯示其路徑。
+
+Its code follows at the next start.
+其代碼在下次啟動時生效。
+
+The mods folder read again.
+已重新讀取模組資料夾。
+
+can't read %s: %s
+無法讀取 %s：%s
+
+can't write %s: %s
+無法寫入 %s：%s
+
+can't copy %s: %s
+無法複製 %s：%s
+
+can't make the folder %s: %s
+無法建立資料夾 %s：%s
+
+the one installed can't be moved aside (is it in use?): %s
+無法移開已安裝的版本（是否正在使用？）：%s
+
+%s: can't be put in the mods folder: %s
+%s：無法放入模組資料夾：%s
+
+Installed %s.
+已安裝 %s。
+
+Updated %s from %s to %s (the old one is in mods_old).
+已將 %s 從 %s 更新到 %s（舊版在 mods_old 中）。
+
+Replaced %s (the old one is in mods_old).
+已替換 %s（舊版在 mods_old 中）。
+
+%s: no mod here (no mod.json, language pack, texture pack or disc files).
+%s：這裡沒有模組（沒有 mod.json、語言包、材質包或光碟檔案）。
+
+%s: no mod in this zip (no mod.json, language pack, texture pack or disc files).
+%s：此 zip 中沒有模組（沒有 mod.json、語言包、材質包或光碟檔案）。
+
+%s is in the mods folder already.
+%s 已在模組資料夾中。
+
+%s is in the textures folder: it shows at once.
+%s 在 textures 資料夾中：立即顯示。
+
+%s is a disc image, not a mod: add it on the Play tab.
+%s 是光碟映像檔，不是模組：請在「遊玩」頁新增。
+
+A language pack for Paper Cut's own menus.
+Paper Cut 自身選單的語言包。
+
+Which mods are on can't be read: another program holds mods.txt. Close it and try again, or start with every mod off this time.
+無法讀取哪些模組已開啟：mods.txt 正被其他程式佔用。請關閉該程式後重試，或者這次關閉所有模組啟動。

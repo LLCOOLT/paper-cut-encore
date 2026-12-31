@@ -121,8 +121,9 @@ void readBest() {
   }
   // (one that is there and can't be read now, another program holds it, is asked for again: the best of each stays)
   const Best mine = sBest;
-  FILE* f = portFopen(bestPath().c_str(), "r");
-  sBestRead = f != nullptr || errno == ENOENT;
+  int read = 0;
+  FILE* f = portKeptOpen(bestPath().c_str(), "r", &read);
+  sBestRead = read != 0;
   if (f == nullptr) {
     return;
   }

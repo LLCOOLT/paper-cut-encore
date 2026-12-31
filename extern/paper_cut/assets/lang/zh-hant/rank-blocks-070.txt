@@ -1,0 +1,41 @@
+# Paper Cut: Super Blocks (Paper Mario 64's, in its own words): an English line, then its translation, then a blank line.
+# (tools/port/gen_lang.py makes port/settings/lang_tables.inc.)
+
+This is a Super Block. With this, you can upgrade one of your party members. The member you upgrade will gain attack power. The party member will also master a new ability. Which party member do you want to upgrade?
+這是超級方塊。用它可以強化一名隊伍成員。被強化的成員攻擊力會提升，還會掌握一項新能力。要強化哪一名隊伍成員？
+
+With this, you can upgrade one of your party members. Which party member do you want to upgrade?
+用它可以強化一名隊伍成員。要強化哪一名隊伍成員？
+
+You have no member you can upgrade now.
+現在沒有可以強化的成員。
+
+Select a member to upgrade!
+請選擇要強化的成員！
+
+Do you want to upgrade this member?
+要強化這名成員嗎？
+
+That one's already Super-ranked.
+那位已經是超級階級了。
+
+That one's already Ultra-ranked.
+那位已經是究極階級了。
+
+%s is upgraded to Super-rank!
+%s 強化到超級階級了！
+
+%s is upgraded to Ultra-rank!
+%s 強化到究極階級了！
+
+With it, the Super Blocks can raise your Paper Mario 64 partners to Ultra rank.
+有了它，超級方塊就能把紙片瑪利歐64的夥伴提升到究極階級。
+
+Needs an Ultra Stone to reach Ultra rank.
+需要究極石才能達到究極階級。
+
+Ultra Stone: found
+究極石：已找到
+
+Needs an Ultra Stone
+需要究極石

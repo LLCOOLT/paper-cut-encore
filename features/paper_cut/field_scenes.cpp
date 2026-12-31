@@ -36,6 +36,8 @@
 #include "wld/fld/manager.h"
 #include "wld/fld/player/player.h"
 
+void pce_NoteWait();  // features/paper_cut/flight.cpp
+
 extern "C" int portReplayActive(void);
 
 namespace {
@@ -251,6 +253,7 @@ void HoldGame() {
     audio::SetPaused(true);
     while (s_IsPaused && !pce::gfx::IsWindowClosing()) {
         std::this_thread::sleep_for(std::chrono::milliseconds(16));
+        pce_NoteWait();
         keys::NextFrame();
         hid::g_Manager->main();
         if ((hid::g_Manager->m_PadTrigger & hid::PAD_PLUS) != 0) {

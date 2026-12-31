@@ -1,0 +1,254 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# catchup-060: see tools/port/gen_lang.py
+
+Second language: not with a translation in use.
+第二語言：使用翻譯時不可用。
+
+Your music: the music folder's files play in place of the tracks they are named after. Shuffled: each room's music is another of the game's, field music for field music, battle music for battle music; scenes, jingles and fanfares stay as they are. With yours, the folder's files join in. Paper Mario 64's: with your Paper Mario ROM linked (Games and mods), each place and battle plays a fitting Paper Mario song, everywhere or in about half the areas. The remake's: the music you extracted from your own copy of the remake, from the folder you pick (Link the remake), everywhere or in about half the areas. Super Paper Mario's: with your own disc linked (Games and mods > Super Paper Mario). Only you hear it.
+你的音樂：音樂資料夾中的檔案會替換同名的曲目。打亂：每個房間的音樂換成遊戲中的另一首，場景音樂換場景音樂，戰鬥音樂換戰鬥音樂；過場、短曲和號角保持不變。選你的音樂時，資料夾中的檔案也會加入。Paper Mario64的：關聯 Paper Mario ROM 後（遊戲與模組），每個地點和戰鬥都會播放一首合適的 Paper Mario 曲目，可以是所有區域，也可以是約一半區域。重製版的：你從自己的重製版中提取的音樂，來自你選擇的資料夾（關聯 重製版），可以是所有區域，也可以是約一半區域。Super Paper Mario的：關聯你自己的光碟後（遊戲與模組 > Super Paper Mario）。只有你能聽到。
+
+Remake sound effects
+重製版音效
+
+The game's sound effects the remake has its own of (menus, pick-ups, Mario's hammer, voices...) play as the remake's, read from the same folder's sound archive (sound/sound.bfsar). The rest stay the game's.
+重製版有自己版本的遊戲音效（選單、拾取、瑪利歐的鎚子、語音……）改為播放重製版的，從同一資料夾的聲音檔案（sound/sound.bfsar）讀取。其餘保持遊戲原樣。
+
+No splits.txt in the user folder yet (a line each: a story value or STORY_ name, then the split's name).
+使用者資料夾中還沒有 splits.txt（每行一個：劇情值或 STORY_ 名稱，然後是分段的名稱）。
+
+Share your settings as a code or a file, or use a code or file someone shared. Only the settings that change the game go in (gameplay, challenges, accessibility, cosmetics, mirror mode...), not this device's own (window, graphics, keys, controllers). For ready-made sets, see Adventure's Presets.
+以代碼或檔案分享你的設定，或使用別人分享的代碼或檔案。只包含改變遊戲的設定（遊戲玩法、挑戰、輔助功能、外觀、鏡像模式……），不包含本裝置自己的設定（視窗、圖形、按鍵、控制器）。現成的組合請看冒險中的預設集。
+
+Key items (open world: needs the TTYD AP mod)
+重要道具（開放世界：需要 TTYD AP 模組）
+
+Write a spoiler log
+寫入劇透日誌
+
+No such replay in the list.
+列表中沒有該重播。
+
+Pick a replay first.
+請先選擇一個重播。
+
+Press Delete first: it asks before deleting.
+請先按「刪除」：刪除前會先確認。
+
+No replay is playing.
+沒有正在播放的重播。
+
+From where you are needs quick resume's save: record from the title.
+「從當前位置」需要快速繼續的存檔：請從標題畫面錄製。
+
+Sending saves isn't in the browser.
+瀏覽器版不支援傳送存檔。
+
+How many dated copies of each save file to keep, one made each time you save; past that, the oldest goes. 0: none.
+每個存檔保留多少份帶日期的副本，每次儲存時生成一份；超過後刪除最舊的。0：不備份。
+
+Puts one of a file's dated backups back in its place (the file as it is now becomes a backup too, so this can be undone).
+將存檔的一份帶日期備份放回原處（當前的存檔也會成為一份備份，所以可以撤銷）。
+
+Copies a save file to the Japanese, American or European game's memory card, so you can go on with it there.
+將存檔複製到日版、美版或歐版遊戲的記憶卡，以便在那邊繼續玩。
+
+Writes a save file as a .gci the original game can load, in Dolphin or on a GameCube; what only Paper Cut has is left out.
+將存檔寫成原版遊戲可在 Dolphin 或 GameCube 上讀取的 .gci；只有 Paper Cut 才有的內容會被略去。
+
+Linux and the Steam Deck: before the system sleeps, where you are is saved for quick resume, so a battery that runs out in its sleep loses nothing. Takes effect at the next start.
+Linux和Steam Deck：系統休眠前儲存當前位置供快速繼續，即使休眠中電池耗盡也不會丟失進度。下次啟動時生效。
+
+No voice found
+未找到語音
+
+Text language: your translation is in use, so its text is shown.
+文字語言：正在使用你的翻譯，因此顯示其文字。
+
+None (the disc's own text)
+無（光碟自帶的文字）
+
+The patch file couldn't be opened.
+無法開啟補丁檔案。
+
+A patch goes on a plain disc image (.iso or .gcm) of your game: add one in Your discs first. (A compressed image, .rvz or .ciso, can't take a patch; play from it as before once the translation is added.)
+補丁要打在你的遊戲的普通光碟映像檔（.iso 或 .gcm）上：請先在「你的光碟」中新增一個。（壓縮映像檔 .rvz 或 .ciso 無法打補丁；新增翻譯後，照常用它遊玩即可。）
+
+Checking your disc images...
+正在檢查你的光碟映像檔……
+
+None of your disc images is the one this patch is for (it wants a disc with CRC-32 %08X).
+你的光碟映像檔中沒有此補丁對應的那一張（它需要 CRC-32 為 %08X 的光碟）。
+
+Found: %s, for the %s disc (%s), it seems: your disc image %s is the one it's made for. If it's another translation, give it its own name.
+找到：%s，似乎是%s光碟用的（%s）：你的光碟映像檔 %s 正是它對應的那一張。如果是另一個翻譯，請另起名字。
+
+Found: a translation patch for the %s disc (its checksum matches your disc image %s). Name it, then add it.
+找到：%s光碟用的翻譯補丁（校驗和與你的光碟映像檔 %s 一致）。先命名，再新增。
+
+Found: a translation patch. Paper Cut doesn't know it: it will be tried on your %s disc image %s (and your other discs if that isn't the one). Name it, then add it.
+找到：一個翻譯補丁。Paper Cut 不認識它：將在你的%s光碟映像檔 %s 上嘗試（如果不是那張，再試你的其他光碟）。先命名，再新增。
+
+Not enough free space: adding it needs about %.1f GB free for a moment (%.1f GB is).
+可用空間不足：新增時需要暫時約 %.1f GB 的可用空間（現有 %.1f GB）。
+
+Applying the patch...
+正在套用補丁……
+
+The patch, your disc image or the user folder couldn't be opened.
+無法開啟補丁、你的光碟映像檔或使用者資料夾。
+
+Checking the result...
+正在檢查結果……
+
+Keeping the files it changes...
+正在儲存它改動的檔案……
+
+The translation's files couldn't be written (is the storage full?).
+無法寫入翻譯的檔案（儲存空間滿了嗎？）。
+
+This patch doesn't change any of the game's files Paper Cut reads (only its code, which Paper Cut doesn't run): there's nothing to add.
+此補丁沒有改動 Paper Cut 讀取的任何遊戲檔案（只改了代碼，而 Paper Cut 不執行代碼）：沒有可新增的內容。
+
+The patched image couldn't be read back.
+無法讀回打過補丁的映像檔。
+
+The translation couldn't be saved in the user folder.
+無法將翻譯儲存到使用者資料夾。
+
+Cancelled: nothing was added.
+已取消：未新增任何內容。
+
+None of your disc images is the one this patch is for.
+你的光碟映像檔中沒有此補丁對應的那一張。
+
+Not while playing online: add it once the session is over.
+連線遊戲中無法使用：請在連線結束後再新增。
+
+Reading the patch...
+正在讀取補丁……
+
+Translation patch
+翻譯補丁
+
+Translation
+翻譯
+
+For the %s disc: it's used when that disc is played.
+用於%s光碟：玩那張光碟時使用。
+
+It takes the place of the game's %s.
+它會取代遊戲的%s。
+
+Online, everyone needs the same translation (it changes more than text and pictures).
+連線時所有人都需要相同的翻譯（它改動的不只是文字和圖片）。
+
+Add or delete translations in the launcher.
+請在啟動器中新增或刪除翻譯。
+
+A fan translation you added from its patch, applied to your own disc image on this device and kept as the files it changes. Its language becomes the game's, and Paper Cut's menus follow it where they have it.
+你透過補丁新增的粉絲翻譯，在本裝置上套用到你自己的光碟映像檔，並以它改動的檔案儲存。它的語言會成為遊戲的語言，Paper Cut 的選單在有該語言時也會跟隨。
+
+Translation: %s is for the %s disc, so this game plays with its own text.
+翻譯：%s 是給%s光碟用的，因此本遊戲使用自身的文字。
+
+Translation: %s is incomplete (its folder was changed), so this game plays with its own text. Delete it and add it again.
+翻譯：%s 不完整（其資料夾被改動過），因此本遊戲使用自身的文字。請刪除後重新新增。
+
+PNG sequence and WAV
+PNG 序列和 WAV
+
+Your translations
+你的翻譯
+
+Ray-traced lighting
+光線追蹤光照
+
+Your own translation
+你自己的翻譯
+
+A fan translation's patch you supply, applied on this device to your own disc image.
+由你提供的粉絲翻譯補丁，在本裝置上套用到你自己的光碟映像檔。
+
+Mario as the remake's paper model, from the folder you extracted from your own copy; once on: Graphics > Remake look and HD.
+以 重製版的紙片模型顯示瑪利歐，來自你從自己的副本中提取的資料夾；開啟後：圖形 > 重製版外觀與高畫質。
+
+Rooms drawn as the remake builds them, from your own extracted copy; once on: Graphics > Remake look and HD.
+按 重製版的構造繪製房間，來自你自己提取的副本；開啟後：圖形 > 重製版外觀與高畫質。
+
+Start with the last disc played, without the launcher. It still shows after a crash or when you go Back to the launcher.
+不經啟動器，直接用上次玩的光碟啟動。崩潰後或選擇「返回啟動器」時仍會顯示啟動器。
+
+Saved to Pictures/Paper Cut (a portable copy: Photos beside the saves). Keyboard: F12.
+已儲存到 Pictures/Paper Cut（便攜版：存檔旁邊的 Photos）。鍵盤：F12。
+
+Opens the folder with your saves: the memory cards (one per region) and settings.txt.
+開啟存檔所在的資料夾：記憶卡（每個地區一張）和 settings.txt。
+
+The last crash's report: copy it, or send it on GitHub or as a zip, to whoever is helping you.
+上次崩潰的報告：複製它，或透過 GitHub 或 zip 發給正在幫助你的人。
+
+Makes one zip of what helps a bug report (shown to you first), then opens GitHub's page for a new issue to attach it to.
+將有助於錯誤報告的內容打成一個 zip（先給你看），然後開啟 GitHub 新建問題的頁面來附加它。
+
+Last room
+上次的房間
+
+The room you joined last: join it again.
+你上次加入的房間：再次加入。
+
+No room was joined from here yet.
+還沒有從這裡加入過房間。
+
+The host starts a raid: their game's is everyone's.
+突襲由房主發起：房主的遊戲就是所有人的遊戲。
+
+Not in this build.
+此版本中沒有。
+
+For a cooler phone with the remake look: Frame rate 60, Supersampling and Texture upscaling off (Graphics).
+想在重製版外觀下讓手機更涼快：幀率 60，關閉超級取樣和材質放大（圖形）。
+
+Your device is hot: 30 frames a second until it cools.
+裝置過熱：降溫前以每秒 30 幀執行。
+
+Your device is hot: lighter graphics until it cools.
+裝置過熱：降溫前降低畫面負荷。
+
+Hardcore files are single-player: they can't play online.
+硬核存檔僅限單人：無法連線遊玩。
+
+Leaderboard runs are single-player: they can't play online.
+排行榜挑戰僅限單人：無法連線遊玩。
+
+The other player can't fight now: try again once they're free in the field.
+對方現在無法戰鬥：等對方在場景中空閒時再試。
+
+The other player's game is out of reach.
+無法連線到對方的遊戲。
+
+A battle began here before the other player's answer.
+對方回應之前，這邊已經開始了戰鬥。
+
+No answer from the other player.
+對方沒有回應。
+
+The other player's versus fight isn't on.
+對方的對戰並未進行。
+
+We're building new sets for the stage! Want to build a room of your own?
+我們正在為舞台搭建新佈景！想自己搭一個房間嗎？
+
+We're building new sets for the stage! Want to play a room somebody made?
+我們正在為舞台搭建新佈景！想玩別人做的房間嗎？
+
+European
+歐版
+
+other
+其他
+
+My translation
+我的翻譯
+
+Opens the folder with your saves.
+開啟存檔所在的資料夾。

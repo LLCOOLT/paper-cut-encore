@@ -11,7 +11,7 @@ import glob, io, os, sys, textwrap
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))).replace('\\', '/')
 OUT = ROOT + '/features/menu_language/languages/'
 # Paper Cut's name of each language, and the console's (nn::settings::LanguageCode) or, where it has none, the usual one.
-LANGUAGES = {'de': 'de', 'es': 'es', 'fr': 'fr', 'it': 'it', 'nl': 'nl', 'pl': 'pl', 'pt-br': 'pt', 'ru': 'ru', 'ja': 'ja', 'ko': 'ko', 'zh-hans': 'zh-Hans'}
+LANGUAGES = {'de': 'de', 'es': 'es', 'fr': 'fr', 'it': 'it', 'nl': 'nl', 'pl': 'pl', 'pt-br': 'pt', 'ru': 'ru', 'ja': 'ja', 'ko': 'ko', 'zh-hans': 'zh-Hans', 'zh-hant': 'zh-Hant'}
 MARK = '# Taken over from Paper Cut by tools/menu_languages.py; written by hand is what stands above.'
 LINE, LINES = 48, 4  # what the game's window has room for
 

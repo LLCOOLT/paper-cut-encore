@@ -1,0 +1,32 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# controller-light: see tools/port/gen_lang.py
+
+Controller light
+控制器燈光
+
+A controller's coloured light (DualSense, DualShock 4 and others with one): each player's colour, Mario's HP (green to red, pulsing when he's nearly out), a colour of your own, or the partner's colour, red in Danger and Peril.
+控制器的彩色燈光（DualSense、DualShock 4等帶燈光的控制器）：每位玩家的顏色、瑪利歐的HP（從綠到紅，快沒血時閃爍）、自選顏色，或同伴的顏色，危險和瀕死時變紅。
+
+The controller's own
+控制器原本的
+
+Each player's colour
+每位玩家的顏色
+
+Mario's HP
+瑪利歐的HP
+
+Custom colour
+自訂顏色
+
+The light's colour
+燈光顏色
+
+The partner's colour, red in Peril
+同伴的顏色，瀕死時變紅
+
+Touchpad scrolls menus
+觸控板滾動選單
+
+A DualSense's or DualShock 4's touchpad: a swipe scrolls the map, the Journal and the game's lists, as the stick does.
+DualSense或DualShock 4的觸控板：滑動可滾動地圖、旅行記錄和遊戲中的列表，與搖桿相同。

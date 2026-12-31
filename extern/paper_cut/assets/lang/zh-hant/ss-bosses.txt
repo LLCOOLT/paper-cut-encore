@@ -1,0 +1,158 @@
+# Paper Mario: Sticker Star's bosses in Star Haven (port/src/aurora/ss_bosses_aurora.c, port/settings/features/ss_bosses.cpp). An English line, then its translation, then a blank line.
+
+Sticker Star bosses
+貼紙星球頭目
+
+With your Sticker Star linked, its bosses wait in Star Haven, above the clouds, reached from Rogueport's plaza, one more after each chapter, from Megasparkle Goomba to Bowser. Talk to one to fight; the first win over each gives a badge.
+關聯貼紙星球後，它的頭目們會在 從惡棍鎮廣場可達、雲端之上的星之港灣等你，每過一章多一個，從超閃耀栗寶寶一直到庫巴。和其中一個說話即可開戰；每個首次獲勝可得一枚徽章。
+
+Sticker Star's bosses wait in Star Haven, above the clouds, reached from Rogueport's plaza: Settings, Games and mods, Sticker Star.
+貼紙星球的頭目們在 從惡棍鎮廣場可達、雲端之上的星之港灣等你：設定，遊戲與模組，貼紙星球。
+
+Eight bosses from your linked Sticker Star, as turn-based fights in Star Haven.
+來自你所關聯的貼紙星球的 8 位頭目，在星之港灣以回合制對戰。
+
+Megasparkle Goomba
+超閃耀栗寶寶
+
+Tower Power Pokey
+高塔仙人掌
+
+Gooper Blooper
+巨大烏賊
+
+Petey Piranha
+巨型食人花
+
+Mizzter Blizzard
+暴風雪先生
+
+Kamek
+卡美克
+
+Bowser Jr.
+庫巴Jr.
+
+Bring it on!
+放馬過來！
+
+We are sixteen Goombas, and together we are SHINY!<p>Want to see what sixteen times the Goomba can do, Mario?<o>
+我們是十六隻栗寶寶，合在一起閃閃發光！<p>想見識一下十六倍栗寶寶的本事嗎，瑪利歐？<o>
+
+Sixteen of us can wait. We're very good at standing still.<k>
+我們十六個可以等。我們最擅長站著不動了。<k>
+
+Ow, ow, ow... that's sixteen headaches! Here, take this. We're going to sit down. Separately.<k>
+哎喲喲……十六個腦袋一起疼！給，這個拿去。我們要坐下了。分開坐。<k>
+
+Enough! Time to put on the crown and get serious!<k>
+夠了！該戴上王冠認真起來了！<k>
+
+That's Megasparkle Goomba: sixteen Goombas stacked into one big, shiny show-off.<p>Max HP is 70, Attack is 3, and Defense is 0.<p>It stomps, throws shiny Goombas, and every third turn it slams down and shakes the stage.<p>At half its HP it crowns itself and gets a Defense of 1. Keep your guard up!<k>
+這是超閃耀栗寶寶：十六隻栗寶寶疊成的一個閃閃發光的大愛炫耀鬼。<p>最大 HP 70，攻擊 3，防禦 0。<p>它會踐踏、扔閃亮的栗寶寶，每三回合還會砸下來震動舞台。<p>HP 剩一半時它會給自己戴上王冠，防禦變成 1。要注意防守！<k>
+
+Look up, little plumber. Higher. HIGHER. Yes, it's all me.<p>Think you can cut the tallest Pokey down to size?<o>
+抬頭看，小水管工。再高點。再高點！沒錯，這全是我。<p>你覺得能把最高的仙人掌打倒嗎？<o>
+
+Hah! The tower stands. Come back when you've grown a bit.<k>
+哈！高塔屹立不倒。等你長高點再來吧。<k>
+
+Timber... I feel so short now. Take this, and don't tell the desert.<k>
+轟隆……我現在感覺好矮。這個拿去，別告訴沙漠。<k>
+
+My body! Fine, a head is all a Pokey needs!<k>
+我的身體！算了，仙人掌有個腦袋就夠了！<k>
+
+That's Tower Power Pokey, the tallest Pokey of them all.<p>Max HP is 75, Attack is 4, and Defense is 0.<p>It's covered in spikes, so don't jump on it! Use your hammer.<p>It slams down, throws its own segments, and shakes the stage. At half its HP its body falls apart and the head keeps fighting.<k>
+這是高塔仙人掌，所有仙人掌裡最高的一隻。<p>最大 HP 75，攻擊 4，防禦 0。<p>它渾身是刺，別踩它！用鎚子。<p>它會砸下來、扔出自己的身體節段，還會震動舞台。HP 剩一半時身體會散架，只剩腦袋繼續戰鬥。<k>
+
+The giant Blooper rises from the deep and waves its tentacles.<p>Blooooop!<p>Fight it?<o>
+巨大的烏賊從深處浮起，揮舞著觸手。<p>咕咚咚咚！<p>要和它戰鬥嗎？<o>
+
+Bloop... blub.<k>
+咕……咕咚。<k>
+
+Bloop! Blubblub!<p>It coughs up a badge and sinks away, a little less gooey.<k>
+咕咚！咕咚咕咚！<p>它吐出一枚徽章後沉了下去，沒那麼粘糊了。<k>
+
+BLOOOOOP!<p>The giant Blooper thrashes all its tentacles at once!<k>
+咕咚咚咚咚！<p>巨大的烏賊把所有觸手同時揮舞起來！<k>
+
+That's Gooper Blooper, a giant Blooper full of nasty ink.<p>Max HP is 80, Attack is 4, and Defense is 0. It really hates electricity.<p>It slaps with its tentacles, sprays ink that makes you dizzy, and every so often its poison ink hits all of us.<p>Below half its HP its tentacles go wild. Have something for poison ready!<k>
+這是巨大烏賊，一隻滿肚子噁心墨汁的巨型烏賊。<p>最大 HP 80，攻擊 4，防禦 0。它特別怕電。<p>它會用觸手拍打，噴出讓人頭暈的墨汁，偶爾還會用毒墨汁擊中我們所有人。<p>HP 低於一半時觸手會狂舞。準備好解毒的東西！<k>
+
+GRAAAAH!<p>Petey Piranha stomps his feet and flaps his leaves. He wants a fight!<o>
+吼啊啊啊！<p>巨型食人花跺著腳、拍著葉子。它想打一架！<o>
+
+Grrr... GRAH.<k>
+嗚嗚……吼。<k>
+
+Graaah... gah.<p>Petey spits out a badge, then flops over for a nap.<k>
+吼啊啊……啊。<p>巨型食人花吐出一枚徽章，然後倒下去睡午覺了。<k>
+
+GRAAAAAAAAH!!<p>Petey's really mad now!<k>
+吼啊啊啊啊啊啊！！<p>巨型食人花這下真的生氣了！<k>
+
+That's Petey Piranha, a huge Piranha Plant with a huge appetite.<p>Max HP is 85, Attack is 5, and Defense is 1. Fire works well on him.<p>He chomps, spits poison goop, and every third turn belly-flops onto the stage.<p>Below half his HP he gets angry, his Attack goes up, and he whips up storms of leaves.<k>
+這是巨型食人花，體型龐大、胃口也龐大的食人花。<p>最大 HP 85，攻擊 5，防禦 1。火對他很有效。<p>他會啃咬、吐毒液團，每三回合還會肚皮朝下砸到舞台上。<p>HP 低於一半時他會發怒，攻擊上升，並掀起葉子風暴。<k>
+
+Well, well. A visitor, all the way down here? How cool.<p>Care for a frosty duel, Mario? I promise to be chilling.<o>
+喲，喲。這麼深的地方居然有客人？真酷。<p>要來場冰冷的對決嗎，瑪利歐？我保證讓你涼透。<o>
+
+No? Then I'll just chill here. It's what I do best.<k>
+不要？那我就在這兒涼快著吧。這是我的拿手好戲。<k>
+
+I'm... melting a little. Take this, and keep your cool, Mario.<k>
+我……有點融化了。這個拿去，保持冷靜，瑪利歐。<k>
+
+You're making me sweat! Time for a cold snap!<k>
+你讓我出汗了！該來一場寒潮了！<k>
+
+That's Mizzter Blizzard, a snowman with style and a royal crown.<p>Max HP is 85, Attack is 4, and Defense is 1. Fire hurts him more, and ice does nothing.<p>He throws snowballs, slams, and every third turn a blizzard can freeze us.<p>Below half his HP he packs on fresh snow once, then gathers the cold for an avalanche.<k>
+這是暴風雪先生，一個有品位、戴著王冠的雪人。<p>最大 HP 85，攻擊 4，防禦 1。火對他傷害更大，冰則沒有效果。<p>他會扔雪球、撞擊，每三回合的暴風雪還可能凍住我們。<p>HP 低於一半時他會一次性裹上新雪，然後聚集寒氣引發雪崩。<k>
+
+Mario! I knew you'd come snooping. His Royal Koopaness isn't here, but I am.<p>Shall I teach you some real magic?<o>
+瑪利歐！我就知道你會來打探。庫巴大人不在，但我在。<p>要我教你一些真正的魔法嗎？<o>
+
+Run along, then. My spells will keep.<k>
+那就走吧。我的咒語可以等。<k>
+
+Grr! My magic... Take this, and don't you dare tell Lord Bowser!<k>
+咕！我的魔法……這個拿去，敢告訴庫巴大人你就完了！<k>
+
+Enough games! Now you face my strongest spells!<k>
+遊戲結束！現在面對我最強的咒語吧！<k>
+
+That's Kamek, the Magikoopa who's looked after Bowser since he was little.<p>Max HP is 90, Attack is 5, and Defense is 1.<p>He blasts magic, casts three spells at once, and every fourth turn he tries to shrink you.<p>Below half his HP he flies at you on his broom, hides behind mirror magic, and casts a spell storm.<k>
+這是卡美克，從小照顧庫巴的魔法龜。<p>最大 HP 90，攻擊 5，防禦 1。<p>他會發射魔法、同時施放三個咒語，每四回合還會試圖把你變小。<p>HP 低於一半時他會騎著掃帚衝向你，躲在鏡子魔法後面，還會施放咒語風暴。<k>
+
+You! You're the one who keeps beating my papa!<p>I'm gonna beat you myself! Ready or not!<o>
+你！就是你一直在打敗我爸爸！<p>我要親自打敗你！不管你準備好沒有！<o>
+
+Chicken! Fine, I'll wait. But not for long!<k>
+膽小鬼！好吧，我等你。不過不會等很久！<k>
+
+No fair! You cheated! ...Fine, take this. I'm telling Papa!<k>
+不公平！你作弊！……好吧，這個拿去。我要告訴爸爸！<k>
+
+Grrr! Now I'm really mad! Shell power!<k>
+嗚！這下我真的生氣了！龜殼之力！<k>
+
+That's Bowser Jr., Bowser's son. He's a real brat, and pretty tough.<p>Max HP is 95, Attack is 5, and Defense is 2.<p>He spins in his shell, stomps, and throws fire that can burn.<p>Below half his HP he hides in his shell to raise his Defense, hits many times, and pounds the stage.<k>
+這是庫巴Jr.，庫巴的兒子。他是個十足的熊孩子，而且相當厲害。<p>最大 HP 95，攻擊 5，防禦 2。<p>他會縮排龜殼旋轉、踐踏，還會扔能造成灼傷的火焰。<p>HP 低於一半時他會躲進龜殼提升防禦，連續多次攻擊，並捶打舞台。<k>
+
+GWAHAHA! Mario! Did you think you'd find peace and quiet down here?<p>Face the King of the Koopas!<o>
+咕哇哈哈！瑪利歐！你以為在這麼深的地方能清靜嗎？<p>來面對龜族之王吧！<o>
+
+Running away? Typical! I'll be right here, getting stronger!<k>
+要逃跑？真是老樣子！我就在這裡，變得更強！<k>
+
+Grrraaagh! Not again! Take it, take your prize! This isn't over!<k>
+咕啊啊啊！怎麼又輸了！拿去，拿走你的獎品！這還沒完！<k>
+
+Enough! Time to show you how BIG a king can get!<k>
+夠了！讓你見識一下國王能有多大！<k>
+
+That's Bowser, the King of the Koopas himself!<p>Max HP is 110, Attack is 7, and Defense is 2.<p>He swipes with his claws, breathes fire that burns, slams his shell, and his roar lowers our Attack.<p>At half his HP he grows into a giant with a Defense of 3. Giant stomps, huge fireballs... be careful, Mario!<k>
+這是庫巴，龜族的國王本人！<p>最大 HP 110，攻擊 7，防禦 2。<p>他會用爪子揮擊、噴出灼燒的火焰、用龜殼猛砸，他的咆哮還會降低我們的攻擊。<p>HP 剩一半時他會變成防禦 3 的巨人。巨人踐踏、巨大火球……小心，瑪利歐！<k>
+

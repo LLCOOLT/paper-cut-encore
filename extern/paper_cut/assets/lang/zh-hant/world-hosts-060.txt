@@ -1,0 +1,29 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md).
+# Modes in the world: the hosts of Bingo, the daily seed, the Pit in co-op, Dungeon master and the leaderboards (world_entrances_aurora.c)
+
+Bingo night: a card of goals to fill in, alone or racing friends for every square.
+賓果之夜：填滿一張目標卡，可以獨自玩，也可以和朋友搶每一格。
+
+Today's seed: one shuffled adventure, the same for everyone all day, and a board for the times.
+每日種子：一場打亂的冒險，全天所有人都一樣，還有記錄時間的榜單。
+
+Leaderboards: post your best runs, proved by their replays, and race the best ghosts.
+排行榜：上傳由重播證明的最佳成績，和最強的幽靈比賽。
+
+We're building new sets for the stage! Want to play the enemies' side of the story's battles, as dungeon master?
+我們正在為舞台搭建新佈景！想當地下城主，在劇情戰鬥裡操控敵人嗎？
+
+We're building new sets for the stage! Build a room of your own, or run the story's battles as dungeon master?
+我們正在為舞台搭建新佈景！自己搭一個房間，還是當地下城主主持劇情戰鬥？
+
+We're building new sets for the stage! Play a room somebody made, or run the story's battles as dungeon master?
+我們正在為舞台搭建新佈景！玩別人做的房間，還是當地下城主主持劇情戰鬥？
+
+We're building new sets for the stage! Build a room, play somebody's, or run the story's battles as dungeon master?
+我們正在為舞台搭建新佈景！搭房間、玩別人的房間，還是當地下城主主持劇情戰鬥？
+
+Down this pipe, the Pit of 100 Trials. Want to take it on together, with your friends?
+這根水管下面是100層地下城。想和朋友們一起挑戰嗎？
+
+Down this pipe, the Pit of 100 Trials, alone or with friends. Looking for something deeper? Or a tour of the old floors?
+這根水管下面是100層地下城，一個人或和朋友都行。想找更深的地方？還是想參觀舊樓層？

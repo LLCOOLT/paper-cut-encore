@@ -1,0 +1,33 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# 0.6.0: online and streaming polish (the gaps pass): an English line, then its translation, then a blank line.
+# the Streaming tab's sites: names, the same in every language
+
+Party modes from Lua mods are in Labs: switch them on there first.
+來自 Lua 模組的派對模式在實驗室中：請先在那裡開啟。
+
+Online rooms can connect straight to the other games when both networks allow it, once Direct connection below is on in every game; the relay carries on when it can't.
+當雙方網路允許，且所有遊戲都開啟了下方的「直接連線」時，連線房間可直接連線到其他遊戲；無法直連時由中繼伺服器繼續。
+
+Chat drives the audience
+聊天控制觀眾
+
+In battles, viewers' commands in your stream's chat make the crowd throw items, give or take a little Star Power, fill the Bingo cards, cheer, leave or come. Twitch's chat, or another site's (Chat from, below).
+戰鬥中，觀眾在你直播聊天中的命令會讓觀眾席扔道具、增減少量 Star Power、填寫賓果卡、歡呼、離開或到來。支援 Twitch 的聊天，或其他網站的聊天（見下方的「聊天來源」）。
+
+Twitch
+Twitch
+
+Kick
+Kick
+
+Rumble.com
+Rumble.com
+
+Pomf.tv
+Pomf.tv
+
+Social Stream Ninja
+Social Stream Ninja
+
+Off.
+關。

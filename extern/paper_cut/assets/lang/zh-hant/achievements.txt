@@ -1,0 +1,341 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Achievement names and notes (port/src/common/achievements_pc.c)
+
+Achievement
+成就
+
+A Paper Adventure
+紙片冒險
+
+Finish the prologue.
+完成序幕。
+
+Castle Crasher
+城堡破壞者
+
+Finish Chapter 1: Castle and Dragon.
+完成第1章：「Castle and Dragon」。
+
+Tree Hugger
+擁抱大樹
+
+Finish Chapter 2: The Great Boggly Tree.
+完成第2章：「The Great Boggly Tree」。
+
+Champ
+冠軍
+
+Finish Chapter 3: Of Glitz and Glory.
+完成第3章：「Of Glitz and Glory」。
+
+Name Recalled
+名字找回
+
+Finish Chapter 4: For Pigs the Bell Tolls.
+完成第4章：「For Pigs the Bell Tolls」。
+
+Shipwrecked
+船難
+
+Finish Chapter 5: The Key to Pirates.
+完成第5章：「The Key to Pirates」。
+
+All Aboard
+全體上車
+
+Finish Chapter 6: 3 Days of Excess.
+完成第6章：「3 Days of Excess」。
+
+Moonwalker
+月球漫步
+
+Finish Chapter 7: Mario Shoots the Moon.
+完成第7章：「Mario Shoots the Moon」。
+
+The Door Closes
+門已關閉
+
+Defeat the Shadow Queen.
+打敗 Shadow Queen。
+
+Happily Ever After
+從此幸福快樂
+
+See the end credits.
+觀看片尾字幕。
+
+Shiny Things
+閃閃發光
+
+Find 50 Star Pieces.
+找到 50 個 Star Pieces。
+
+Star Piece Collector
+Star Pieces 收藏家
+
+Find every Star Piece.
+找到所有 Star Pieces。
+
+Sprite Hunter
+Shine Sprites 獵人
+
+Find every Shine Sprite.
+找到所有 Shine Sprites。
+
+First Course
+第一道菜
+
+Have Zess T. cook a dish.
+讓 Zess T. 烹飪一道料理。
+
+Master Chef
+主廚
+
+Fill in every recipe in the Journal.
+填滿旅行記錄中的所有料理。
+
+Badge Fan
+徽章愛好者
+
+Find 40 kinds of badge.
+找到 40 種徽章。
+
+Badge Log Complete
+徽章列表完成
+
+Find every kind of badge.
+找到所有種類的徽章。
+
+Know Your Enemy
+知己知彼
+
+Tattle 60 kinds of enemy.
+檢視 60 種敵人的 Tattle。
+
+Tattle Log Complete
+Tattle Log 完成
+
+Tattle every enemy in the Tattle Log.
+檢視 Tattle Log 中所有敵人的 Tattle。
+
+Halfway Down
+下到一半
+
+Reach the 50th floor of the Pit of 100 Trials.
+到達100層地下城的第 50 層。
+
+Pit of 100 Trials
+100層地下城
+
+Defeat Bonetail at the bottom of the Pit.
+在 Pit 底層打敗 Bonetail。
+
+Trouble Shooter
+麻煩終結者
+
+Solve every trouble at the Trouble Center.
+解決 Trouble Center 的所有委託。
+
+Full Party
+同伴齊全
+
+Have all seven partners join.
+讓全部七位同伴加入。
+
+Seasoned
+經驗豐富
+
+Reach level 20.
+達到等級 20。
+
+Rich Uncle
+富翁叔叔
+
+Carry 999 coins.
+攜帶 999 金幣。
+
+Know Your Way Around
+輕車熟路
+
+Visit every room of Rogueport on its area map.
+在區域地圖上走遍惡棍鎮的每個房間。
+
+Down Under
+深入地下
+
+Visit every room of Rogueport's underground.
+走遍惡棍鎮地下的每個房間。
+
+Explorer
+探險家
+
+Visit 100 rooms on the area maps.
+在區域地圖上走過 100 個房間。
+
+Cartographer
+製圖師
+
+Visit every room on the area maps.
+走遍區域地圖上的每個房間。
+
+Hall of Fame
+名人堂
+
+Visit the trophy room.
+參觀獎盃室。
+
+A Full Shelf
+滿滿的展架
+
+Visit the trophy room with every Crystal Star and every boss in it.
+在集齊所有 Crystal Stars 和所有頭目時參觀獎盃室。
+
+Ten Floors Up
+登上十層
+
+Reach the 10th floor of the Paper Tower.
+到達紙之塔的第 10 層。
+
+Thin Air
+空氣稀薄
+
+Reach the 20th floor of the Paper Tower.
+到達紙之塔的第 20 層。
+
+Top of the Tower
+塔頂
+
+Climb all 30 floors of the Paper Tower.
+登完紙之塔全部 30 層。
+
+Paper Airplane
+紙飛機
+
+Climb the Paper Tower in under 30 minutes.
+在 30 分鐘內登完紙之塔。
+
+Bargain Hunter
+淘便宜
+
+Buy a daily shop special.
+購買一次每日商店特價商品。
+
+Regular Customer
+老顧客
+
+Buy 10 daily shop specials.
+購買 10 次每日商店特價商品。
+
+Brotherly Rivalry
+兄弟之爭
+
+Finish a versus battle.
+完成一場對戰。
+
+Old Rivals
+宿敵
+
+Finish 10 versus battles.
+完成 10 場對戰。
+
+Shuffled
+打亂了
+
+Play an open-world randomizer file.
+遊玩開放世界隨機器存檔。
+
+Stars Anywhere
+星星無處不在
+
+Hold three Crystal Stars on an open-world file.
+在開放世界存檔中持有三顆 Crystal Stars。
+
+Seed Master
+種子大師
+
+Hold all seven Crystal Stars on an open-world file.
+在開放世界存檔中持有全部七顆 Crystal Stars。
+
+Racing a Ghost
+與幽靈賽跑
+
+Race a ghost.
+與幽靈賽跑一次。
+
+Faster Than Your Shadow
+快過影子
+
+Get 10 seconds ahead of a ghost.
+領先幽靈 10 秒。
+
+Better Together
+一起更好
+
+Reach the 25th floor of the Pit in co-op.
+在合作模式中到達 Pit 第 25 層。
+
+Rock Bottom, Together
+一起觸底
+
+Reach the Pit's 100th floor in co-op.
+在合作模式中到達 Pit 第 100 層。
+
+Boss Rush
+頭目連戰
+
+Win a boss rush.
+贏得一次頭目連戰。
+
+Crowd Favorite
+觀眾最愛
+
+Win 10 rounds in one endless Glitz Pit run.
+在一次無盡鬥技場中贏得 10 回合。
+
+Rematch
+再戰
+
+Win a boss refight.
+贏得一次頭目再戰。
+
+Once More, With Feeling
+再來一次，更有感覺
+
+Finish a chapter again in chapter select.
+在章節選擇中再次完成一個章節。
+
+One Life
+一條命
+
+Finish chapter 1 on a hardcore (one-life) file.
+在硬核（一條命）存檔中完成第1章。
+
+Remixed
+混音版
+
+Finish a chapter with remixed fights.
+以混搭戰鬥完成一個章節。
+
+Green Thunder
+綠色雷霆
+
+Finish a chapter playing as Luigi.
+扮演路易吉完成一個章節。
+
+Say Cheese
+茄子
+
+Take a picture in photo mode.
+在拍照模式中拍一張照片。
+
+Photo Album
+相簿
+
+Take 25 pictures in photo mode.
+在拍照模式中拍 25 張照片。
+
+Two Plumbers, Two Places
+兩個水管工，兩個地方
+
+Play online co-op.
+連線合作遊玩。

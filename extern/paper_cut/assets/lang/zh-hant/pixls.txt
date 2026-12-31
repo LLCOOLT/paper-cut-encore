@@ -1,0 +1,10 @@
+# Pixls (port/settings/features/pixls.cpp: one switch for Super Paper Mario's Pixls), in Traditional Chinese: an English line, then its translation, then a blank line.
+
+Pixls
+Pixl
+
+Super Paper Mario's Pixls from your own linked disc, in the partners' places in the field and in battle.
+來自你自己關聯光碟的《超級紙片瑪利歐》Pixl，在場景和戰鬥中代替夥伴。
+
+Needs your own Super Paper Mario: link it under Your games.
+需要你自己的《超級紙片瑪利歐》：請在「你的遊戲」中關聯。

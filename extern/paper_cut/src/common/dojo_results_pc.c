@@ -57,15 +57,18 @@ static void statsPath(char* out, size_t size) {
     snprintf(out, size, "%s/dojo.txt", portSettingsUserPath());
 }
 
+/* (again: it couldn't be read before, and what was tried meanwhile is added to it) */
 void portDojoReadLife(void) {
     char path[1024], line[160];
+    int again;
     FILE* f;
     if (sLifeRead) {
         return;
     }
     sLifeRead = 1;
     statsPath(path, sizeof(path));
-    f = portFopen(path, "r");
+    again = portKeptHeld(path);
+    f = portKeptOpen(path, "r", &sLifeRead);
     if (f == NULL) {
         return;
     }
@@ -80,11 +83,17 @@ void portDojoReadLife(void) {
         }
         for (i = 0; i < PORT_DOJO_TYPES; i++) {
             if (strcmp(key, kKeys[i]) == 0) {
-                gPortDojoLife[i] = s;
+                gPortDojoLife[i].attempts += s.attempts;
+                gPortDojoLife[i].hits += s.hits;
+                gPortDojoLife[i].measured += s.measured;
+                gPortDojoLife[i].early += s.early;
+                gPortDojoLife[i].late += s.late;
+                gPortDojoLife[i].offsetSum += s.offsetSum;
             }
         }
     }
     fclose(f);
+    gPortDojoLifeDirty |= again;
 }
 
 void portDojoWriteLife(void) {

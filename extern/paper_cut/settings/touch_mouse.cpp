@@ -140,8 +140,7 @@ void portTouchMouseEvent(const void* sdlEvent) {
   if (e->type == SDL_EVENT_FINGER_DOWN || e->type == SDL_EVENT_FINGER_MOTION || e->type == SDL_EVENT_FINGER_UP ||
       e->type == SDL_EVENT_FINGER_CANCELED) {
     touchToMouse(e);
-  } else if (e->type == SDL_EVENT_WINDOW_FOCUS_LOST || e->type == SDL_EVENT_WILL_ENTER_BACKGROUND ||
-             e->type == SDL_EVENT_DID_ENTER_FOREGROUND) {
+  } else if (e->type == SDL_EVENT_WINDOW_FOCUS_LOST) { // (a phone's app put away too)
     touchForget();
   }
 }

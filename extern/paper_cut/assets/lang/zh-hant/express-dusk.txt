@@ -1,0 +1,10 @@
+# Dusk rides on the Excess Express (port/settings/features/express_dusk.cpp, port/src/common/express_dusk_pc.c; GitHub #95): an English line, then its translation, then a blank line.
+
+Dusk rides on the Excess Express
+黃昏的豪華高速列車之旅
+
+After chapter 6, a ride from Rogueport or Poshley Heights starts at dusk, in the evening light chapter 6 had: walk the cars before a sleep takes the train on.
+第 6 章之後，從惡棍鎮或比亮麗山莊出發的旅程在黃昏開始，沿用第 6 章的傍晚光線：在睡一覺讓列車前進之前，可以在車廂裡走動。
+
+After chapter 6, a ride on the Excess Express starts at dusk, its cars in the evening light.
+第 6 章之後，豪華高速列車的旅程在黃昏開始，車廂處於傍晚的光線中。

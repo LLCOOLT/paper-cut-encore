@@ -7,9 +7,11 @@
 #include <algorithm>
 #include <atomic>
 #include <filesystem>
+#include <memory>
 #include <vector>
 
 #include "encore/version.h"
+#include "known_games.h"
 #include "pce/launcher.h"
 
 #if defined(_WIN32)
@@ -168,100 +170,190 @@ bool IsFolder(const stdfs::path& path) {
     return stdfs::is_directory(path, error);
 }
 
-/** The size of a file; -1 when there is none. */
-long long GetSize(const stdfs::path& path) {
-    std::error_code error;
-    const auto size = stdfs::file_size(path, error);
-    return error ? -1 : static_cast<long long>(size);
-}
-
 std::string MakeAbsolute(const std::string& path) {
     std::error_code error;
     const stdfs::path absolute = stdfs::absolute(stdfs::u8path(path), error);
     return path.empty() || error ? path : absolute.u8string();
 }
 
-bool HasGameFolders(const stdfs::path& path) {
-    return IsFolder(path / "sound") && IsFolder(path / "ui") && IsFolder(path / "character") && IsFolder(path / "map");
+const char PACKAGE_REASON[] = "That is a game package, and those are encrypted. Paper Cut Encore opens none and asks for no keys. It needs the "
+                              "game's files from your own copy: extracted into a folder, as one plain RomFS image (romfs.bin) or in a .nup file.";
+const char UPDATE_REASON[] = "That is only the update. The folder of the game itself is needed as well.";
+
+/** A folder, an image or a .nup, as far as FindGame has to know it. */
+struct Place {
+    std::string path;
+    files::RomVersion version;
+};
+
+files::RomVersion LookAt(const files::RomSource& source) {
+    const std::shared_ptr<files::RomFiles> opened = files::RomFiles::Open(source);
+    return opened != nullptr ? files::GetRomVersion(*opened) : files::ROM_OTHER_GAME;
 }
 
-// A text that the update to 1.0.1 changed tells the versions apart by its size.
-const char VERSION_FILE[] = "msg/US_English_Final/muj.msbt";
-const long long VERSION_FILE_SIZE_100 = 128480, VERSION_FILE_SIZE_101 = 128496;
+/** Whether a file in a folder is worth a look: a folder of downloads may have thousands. */
+bool IsContainerName(const stdfs::path& file) {
+    std::string name = file.filename().u8string();
+    std::transform(name.begin(), name.end(), name.begin(), [](unsigned char c) { return c < 128 ? static_cast<char>(tolower(c)) : static_cast<char>(c); });
+    const std::string ending = name.size() > 4 ? name.substr(name.size() - 4) : "";
+    return name.find("romfs") != std::string::npos || ending == ".bin" || ending == ".nup";
+}
 
-/** Whether the files are a whole copy of version 1.0.0 or 1.0.1. They are only looked at, not read. */
-bool CheckGame(const stdfs::path& game, std::string* reason) {
-    const long long size = GetSize(game / VERSION_FILE);
-    if (size != VERSION_FILE_SIZE_100 && size != VERSION_FILE_SIZE_101) {
-        *reason = "This version of the game isn't supported. Paper Cut Encore needs version 1.0.0 or 1.0.1.";
-    } else if (!IsFolder(game / "shaders") || !IsFolder(game / "effect")) {
-        *reason = "Some of the game's files are missing in that folder. Extract the whole game again, together with its update.";
-    } else {
-        return true;
+/** The folder itself and what lies in it, down to a folder "romfs" in a folder in it, as far as it has to do with the game. */
+std::vector<Place> FindPlaces(const stdfs::path& top, bool* hasPackage) {
+    const auto list = [](const stdfs::path& folder) {
+        std::vector<stdfs::path> children;
+        std::error_code error;
+        for (stdfs::directory_iterator at(folder, error), end; !error && at != end; at.increment(error)) {
+            children.push_back(at->path());
+        }
+        std::sort(children.begin(), children.end());
+        return children;
+    };
+    std::vector<Place> places;
+    const auto look = [&places](const stdfs::path& place) {
+        // (at first without its lists, which take long for a folder with many files)
+        const bool isLikely = IsFolder(place) ? IsFolder(place / "msg") || IsFolder(place / "sound") : IsContainerName(place) && files::IsRomContainer(place.u8string());
+        const files::RomVersion version = isLikely ? LookAt({place.u8string(), ""}) : files::ROM_OTHER_GAME;
+        if (version != files::ROM_OTHER_GAME) {
+            places.push_back({place.u8string(), version});
+        }
+        return version != files::ROM_OTHER_GAME;
+    };
+    *hasPackage = false;
+    if (look(top) || look(top / "romfs")) {
+        return places;
     }
-    return false;
+    for (const stdfs::path& child : list(top)) {
+        if (!IsFolder(child)) {
+            look(child);
+            const std::string name = child.u8string();
+            *hasPackage = *hasPackage || (name.size() > 4 && name[name.size() - 4] == '.' && files::IsGamePackage(name));
+        } else if (!look(child) && !look(child / "romfs")) {
+            look(child / "romfs.bin");
+        }
+    }
+    return places;
 }
 
-const char PACKAGE_REASON[] = "That is a game package. Paper Cut Encore can't open packages: extract the game's files (its RomFS) from your "
-                              "own copy into a folder first, and choose that folder.";
+bool IsWhole(files::RomVersion version) { return version == files::ROM_100 || version == files::ROM_101; }
 
-/** Whether a file is one of the console's packages, by its name. They are encrypted: nothing here opens one. */
-bool IsPackage(const stdfs::path& file) {
-    std::string ending = file.extension().u8string();
-    std::transform(ending.begin(), ending.end(), ending.begin(), [](unsigned char c) { return c < 128 ? static_cast<char>(tolower(c)) : static_cast<char>(c); });
-    for (const char* package : {".nsp", ".xci", ".nca", ".nsz", ".xcz"}) {
-        if (ending == package) {
+const char* GetReason(files::RomVersion version, bool isImage) {
+    switch (version) {
+    case files::ROM_UPDATE_ONLY: return UPDATE_REASON;
+    case files::ROM_INCOMPLETE:
+        return "Some of the game's files are missing in that folder. Extract the whole game again, together with its update.";
+    case files::ROM_UNKNOWN_VERSION: return "This version of the game isn't supported. Paper Cut Encore needs version 1.0.0 or 1.0.1.";
+    default:
+        return isImage ? "That file isn't the game. Choose the folder you extracted from your own copy of the game, its plain RomFS image "
+                         "(romfs.bin) or its .nup file."
+                       : "The game isn't in that folder. Choose the folder you extracted from your own copy of the game: "
+                         "sound, ui, character and map are right inside it.";
+    }
+}
+
+/** A file as the game. False: `*reason` says why not. */
+bool FindInFile(const std::string& file, files::RomVersion* version, std::string* reason) {
+    files::RomProblem problem;
+    const std::shared_ptr<files::RomFiles> opened = files::RomFiles::Open({file, ""}, &problem);
+    *version = opened != nullptr ? files::GetRomVersion(*opened) : files::ROM_OTHER_GAME;
+    *reason = opened != nullptr                    ? GetReason(*version, true)
+              : files::IsGamePackage(file)         ? PACKAGE_REASON
+              : problem == files::ROM_DAMAGED      ? "That file is damaged, or wasn't copied to its end. Make it again from your own copy of the game."
+              : problem == files::ROM_UNREADABLE   ? "That file can't be read. Close other programs that use it, or copy it here again."
+                                                   : GetReason(*version, true);
+    return IsWhole(*version);
+}
+
+}  // namespace
+
+bool FindGame(const std::string& chosen, const std::string& data, files::RomSource* game, std::string* reason) {
+    if (chosen.compare(0, 10, "content://") == 0) {
+        *reason = "Android doesn't let Paper Cut Encore read that file where it is. Choose the folder that it lies in instead, and allow the access to files.";
+        return false;
+    }
+    const stdfs::path top = stdfs::u8path(chosen);
+    std::error_code error;
+#if defined(__APPLE__) && defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE
+    if (chosen.find("/tmp/") != std::string::npos && stdfs::is_regular_file(top, error) && files::IsRomContainer(chosen)) {
+        // The system's picker gives a copy, which it throws away again.
+        *reason = "Put that file into this app's own folder first (Files, On My iPhone, PC Encore). It is found there by itself.";
+        return false;
+    }
+#endif
+    if (!stdfs::exists(top, error)) {
+        *reason = "The folder with your game isn't there any more. Choose it again.";
+        return false;
+    }
+    files::RomVersion version = files::ROM_OTHER_GAME;
+    std::string beside;
+    if (!IsFolder(top)) {
+        if (!FindInFile(chosen, &version, reason)) {
+            return false;
+        }
+        game->game = chosen;
+    } else {
+        // The folder may hold several copies: one that works is taken, and otherwise the first one's fault is told.
+        bool hasPackage;
+        const std::vector<Place> places = FindPlaces(top, &hasPackage);
+        // (the newest: a .nup with an update may have all of the game's files in it)
+        auto whole = std::find_if(places.begin(), places.end(), [](const Place& place) { return place.version == files::ROM_101; });
+        if (whole == places.end()) {
+            whole = std::find_if(places.begin(), places.end(), [](const Place& place) { return place.version == files::ROM_100; });
+        }
+        const auto update = std::find_if(places.begin(), places.end(), [](const Place& place) { return place.version == files::ROM_UPDATE_ONLY; });
+        if (whole == places.end()) {
+            *reason = !places.empty() ? GetReason(places[0].version, false) : hasPackage ? PACKAGE_REASON : GetReason(files::ROM_OTHER_GAME, false);
+            return false;
+        }
+        game->game = whole->path;
+        version = whole->version;
+        beside = update != places.end() ? update->path : "";
+    }
+    // The update that the player laid over it, or else the one in the same folder.
+    game->update.clear();
+    if (version == files::ROM_100) {
+        for (const std::string& update : {GetUpdateOf(data, game->game), beside}) {
+            if (!update.empty() && LookAt({game->game, update}) == files::ROM_101) {
+                game->update = update;
+                break;
+            }
+        }
+    }
+    return true;
+}
+
+bool FindUpdate(const std::string& chosen, std::string* update) {
+    bool ignored;
+    std::string reason;
+    files::RomVersion version;
+    const stdfs::path top = stdfs::u8path(chosen);
+    if (!IsFolder(top)) {
+        std::error_code error;
+        if (stdfs::exists(top, error)) {
+            FindInFile(chosen, &version, &reason);
+            // (a file that was chosen as the update may have all of the newer version's)
+            *update = version == files::ROM_UPDATE_ONLY || version == files::ROM_101 ? chosen : "";
+            return !update->empty();
+        }
+        return false;
+    }
+    for (const Place& place : FindPlaces(top, &ignored)) {
+        if (place.version == files::ROM_UPDATE_ONLY) {
+            *update = place.path;
             return true;
         }
     }
     return false;
 }
 
-}  // namespace
-
-bool FindGame(const std::string& folder, std::string* game, std::string* reason) {
-    const stdfs::path top = stdfs::u8path(folder);
-    std::error_code error;
-    if (!IsFolder(top)) {
-        *reason = IsPackage(top) && stdfs::exists(top, error) ? PACKAGE_REASON
-                  : stdfs::exists(top, error)
-                      ? "That is a file. Choose the folder you extracted from your own copy of the game (its RomFS)."
-                      : "The folder with your game isn't there any more. Choose it again.";
-        return false;
-    }
-    std::vector<stdfs::path> places = {top, top / "romfs"};
-    std::vector<stdfs::path> children;
-    for (stdfs::directory_iterator at(top, error), end; !error && at != end; at.increment(error)) {
-        children.push_back(at->path());
-    }
-    std::sort(children.begin(), children.end());
-    for (const stdfs::path& child : children) {
-        places.push_back(child);
-        places.push_back(child / "romfs");
-    }
-    // The folder may hold several copies: the first that works is taken, and otherwise the first one's fault is told.
-    std::string fault;
-    for (const stdfs::path& place : places) {
-        if (HasGameFolders(place)) {
-            if (CheckGame(place, reason)) {
-                *game = place.u8string();
-                return true;
-            }
-            if (fault.empty()) {
-                fault = *reason;
-            }
-        } else if (fault.empty() &&
-                   (GetSize(place / VERSION_FILE) == VERSION_FILE_SIZE_101 || GetSize(place / VERSION_FILE) == VERSION_FILE_SIZE_100)) {
-            fault = "That folder holds only the update. Extract the whole game together with its update.";
-        }
-    }
-    if (fault.empty() && std::any_of(children.begin(), children.end(), IsPackage)) {
-        fault = PACKAGE_REASON;  // (the folder that the dump was put in)
-    }
-    *reason = !fault.empty() ? fault
-                             : "The game isn't in that folder. Choose the folder you extracted from your own copy of the game: "
-                               "sound, ui, character and map are right inside it.";
-    return false;
+std::string FindUpdateBeside(const std::string& game) {
+    const stdfs::path place = stdfs::u8path(game);
+    // (one further up when the files are in a folder "romfs" of a folder for the game)
+    const bool isInOwnFolder = place.filename() == "romfs" || place.filename() == "romfs.bin";
+    const stdfs::path above = isInOwnFolder ? place.parent_path().parent_path() : place.parent_path();
+    std::string update;
+    return above.has_relative_path() && FindUpdate(above.u8string(), &update) ? update : "";
 }
 
 bool ReadLaunch(int argc, char** argv, Launch* launch, int* exitCode) {
@@ -272,8 +364,9 @@ bool ReadLaunch(int argc, char** argv, Launch* launch, int* exitCode) {
         freopen("CONOUT$", "w", stderr);
     }
 #endif
-    std::string chosen;
+    std::string chosen, update;
     launch->game = PCE_VARIABLE("PCE_ROM");
+    launch->update = PCE_VARIABLE("PCE_ROM_UPDATE");
     launch->shaders = PCE_VARIABLE("PCE_SHADERS");
     launch->log = PCE_VARIABLE("PCE_LOG");
     launch->dump = PCE_VARIABLE("PCE_DUMP");
@@ -327,8 +420,12 @@ bool ReadLaunch(int argc, char** argv, Launch* launch, int* exitCode) {
                 continue;
             }
         }
-        std::string* target = name == "--game" ? &chosen : name == "--data" ? &launch->data : name == "--rom" ? &launch->game
-                                                                          : name == "--save"  ? &save : nullptr;
+        std::string* target = name == "--game"     ? &chosen
+                              : name == "--update" ? &update
+                              : name == "--data"   ? &launch->data
+                              : name == "--rom"    ? &launch->game
+                              : name == "--save"   ? &save
+                                                   : nullptr;
         if (target == nullptr) {
             fprintf(stderr, "Unknown argument: %s\n", arguments[i].c_str());
             continue;
@@ -344,15 +441,28 @@ bool ReadLaunch(int argc, char** argv, Launch* launch, int* exitCode) {
     }
     if (!chosen.empty() || launch->isPreparing) {
 #if !defined(_WIN32)
-        if (!chosen.empty() && !IsFolder(stdfs::u8path(MakeAbsolute(chosen)))) {
+        std::error_code error;
+        if (!chosen.empty() && !stdfs::exists(stdfs::u8path(MakeAbsolute(chosen)), error)) {
             const stdfs::path dataCandidate = GetDefaultDataFolder() / stdfs::u8path(chosen);
-            if (IsFolder(dataCandidate)) {
+            if (stdfs::exists(dataCandidate, error)) {
                 chosen = dataCandidate.u8string();
             }
         }
 #endif
+        if (launch->data.empty()) {
+            launch->data = GetDefaultDataFolder().u8string();
+        }
         std::string reason = "No folder was given. Choose the folder you extracted from your own copy of the game (its RomFS).";
-        if (chosen.empty() || !FindGame(MakeAbsolute(chosen), &launch->game, &reason)) {
+        files::RomSource found;
+        bool isFound = !chosen.empty() && FindGame(MakeAbsolute(chosen), launch->data, &found, &reason);
+        if (isFound && !update.empty()) {
+            // (a copy that is up to date already goes without)
+            isFound = LookAt({found.game, ""}) == files::ROM_101 || FindUpdate(MakeAbsolute(update), &found.update);
+            reason = "The update of the game isn't in the folder given for it. Leave it out, or choose the folder with the update's own files (its RomFS).";
+        }
+        launch->game = found.game;
+        launch->update = found.update;
+        if (!isFound) {
             if (launch->isPreparing) {
                 printf("wrong-input game %s\n", reason.c_str());
                 fflush(stdout);
@@ -360,9 +470,6 @@ bool ReadLaunch(int argc, char** argv, Launch* launch, int* exitCode) {
             TellProblem(reason);
             *exitCode = EXIT_CODE_GAME;
             return false;
-        }
-        if (launch->data.empty()) {
-            launch->data = GetDefaultDataFolder().u8string();
         }
     }
     launch->isChoosing = !launch->isPreparing && (launch->isChoosing || (launch->game.empty() && IsStartedByHand()));
@@ -398,7 +505,7 @@ bool ReadLaunch(int argc, char** argv, Launch* launch, int* exitCode) {
     if (!save.empty()) {
         launch->save = save;
     }
-    for (std::string* path : {&launch->game, &launch->save, &launch->shaders, &launch->log, &launch->dump}) {
+    for (std::string* path : {&launch->game, &launch->update, &launch->save, &launch->shaders, &launch->log, &launch->dump}) {
         *path = MakeAbsolute(*path);
     }
     // The packages of features are looked for where the program was started. A launcher may start it anywhere.

@@ -1,0 +1,19 @@
+# Pause during scenes (port/src/common/scene_skip_pc.c, port/settings/features/scene_pause.cpp). An English line, then its translation, then a blank line.
+
+Pause during scenes
+劇情中暫停
+
+Press {START} in a scene to hold it, its music too, and again to go on. With Skip any scene, holding {START} still skips. Not online.
+在劇情中按{START}可連同音樂一起暫停，再按一次繼續。開啟「跳過任意劇情」時，按住{START}仍會跳過。連線時不可用。
+
+{START} in a scene holds it, and its music, until it is pressed again.
+劇情中按{START}會連同音樂一起暫停，直到再次按下。
+
+Hold a scene and its music with {START}: Settings, Helpers, Skip and rewind.
+用{START}暫停劇情和音樂：「設定 > 輔助 > 跳過與倒帶」。
+
+Paused
+已暫停
+
+The scene and its music wait. {START}, a click or a tap: go on.
+劇情和音樂正在等待。{START}、點擊或輕觸：繼續。

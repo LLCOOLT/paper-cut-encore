@@ -1,0 +1,50 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Gameplay presets, the first-run picker, Everything Paper Mario 64 (port/settings/features/enhancement_presets.cpp, launcher_ui.cpp)
+
+Vanilla
+原版
+
+Challenge
+挑戰
+
+Completionist
+全收集
+
+Couch party
+沙發派對
+
+Accessible
+無障礙
+
+Nearest
+最接近
+
+Choose later
+稍後選擇
+
+Everything Paper Mario 64
+全部 Paper Mario 64 內容
+
+Link your Paper Mario ROM first: Enhancements, Paper Mario 64, Link Paper Mario 64.
+請先關聯你的 Paper Mario ROM：增強功能，Paper Mario 64，關聯 Paper Mario 64。
+
+Link your Paper Mario ROM first (Link Paper Mario 64, above): then one switch turns all of its content on.
+請先關聯你的 Paper Mario ROM（上方的關聯 Paper Mario 64）：之後一個開關即可開啟其全部內容。
+
+%d of these %d are on.
+已開啟%d項，共%d項。
+
+With your Paper Mario ROM linked, on or off together: its partners, its enemies in the story, its bosses with their music, Rowf's badges, Tayce T.'s recipes, its sounds and the Star Spirits. Off puts each back to its default. Each one is also below, to change on its own.
+關聯 Paper Mario ROM 後，以下內容一起開啟或關閉：其同伴、劇情中的敵人、頭目及其音樂、Rowf 的徽章、Tayce T. 的料理、音效和 Star Spirits。關閉會將每項恢復為預設值。每項也在下方，可單獨更改。
+
+Turn on all Paper Mario 64 content?
+開啟全部 Paper Mario 64 內容？
+
+Its partners, its enemies in the story, its bosses with their music, Rowf's badges, Tayce T.'s recipes, its sounds and the Star Spirits: the Everything Paper Mario 64 switch (Games and mods > Paper Mario 64). Each can be changed on its own after.
+其同伴、劇情中的敵人、頭目及其音樂、Rowf 的徽章、Tayce T. 的料理、音效和 Star Spirits：即「全部 Paper Mario 64 內容」開關（遊戲與模組 > Paper Mario 64）。之後每項都可單獨更改。
+
+No, leave them as they are
+不，保持原樣
+
+How do you want to play?
+你想怎麼玩？

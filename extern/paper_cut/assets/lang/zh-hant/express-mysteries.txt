@@ -1,0 +1,58 @@
+# Excess Express mysteries (port/src/aurora/express_mysteries_aurora.c): the detective's and the witnesses' lines. An English line, then its translation, then a blank line.
+
+Excuse me, Mario! The conductor's timetable went missing on this run. Could you ask around the dining car and the front car?
+打擾一下，瑪利歐！這趟車上列車長的時刻表不見了。能請你去餐車和前面的車廂打聽一下嗎？
+
+So someone hurried toward the front car with a folded paper? Check the front car next!
+有人拿著折起來的紙匆匆去了前面的車廂？接下來去前面的車廂看看吧！
+
+You found the timetable! Thank you, Mario. Please take these 30 coins for solving the case!
+你找到時刻表了！謝謝你，瑪利歐。這30枚金幣是破案的謝禮，請收下！
+
+A passenger's trunk is locked with a 3-digit code! Folks in the dining car and front car might remember the numbers.
+一位乘客的箱子被3位數的密碼鎖住了！餐車和前面車廂的人也許記得那些數字。
+
+Do you know the 3-digit combination for the locked trunk?
+你知道那個鎖住的箱子的3位數密碼嗎？
+
+Someone's been whistling in the corridor at odd hours. Ask in the dining car and front car if anyone saw who it is.
+有人總在奇怪的時間在走廊裡吹口哨。去餐車和前面的車廂問問有沒有人看到是誰吧。
+
+A floating shadow headed toward the front car? Keep following that lead!
+一個飄浮的影子去了前面的車廂？順著這條線索繼續追吧！
+
+A stowaway Boo playing pranks! Case closed, Mario. Here are 30 coins for your trouble!
+原來是偷偷上車搞惡作劇的害羞幽靈！結案了，瑪利歐。這30枚金幣是給你的辛苦費！
+
+Click! 3-1-4 opened the trunk! Thank you, Mario. Here are 30 coins for your help!
+咔嗒！3-1-4開啟了箱子！謝謝你，瑪利歐。這30枚金幣是謝禮！
+
+Hmm, that didn't open it. Double-check the clues in the other cars!
+嗯，這樣打不開。再去確認一下其他車廂的線索吧！
+
+I saw a passenger in a hurry grab a folded timetable off the counter and head toward the front car!
+我看見一位匆忙的乘客從櫃台上拿走一張折起來的時刻表，往前面的車廂去了！
+
+The owner of that trunk said the first digit is 3, and the second digit is 1.
+那個箱子的主人說，第一位數字是3，第二位數字是1。
+
+I heard a spooky whistle right outside, then saw a pale shadow drift toward the front car!
+我聽見外面有嚇人的口哨聲，然後看見一個蒼白的影子飄向前面的車廂！
+
+Oh! Is this the conductor's timetable? I thought it was a souvenir menu! Please take it back to the detective.
+哎呀！這是列車長的時刻表嗎？我還以為是紀念選單呢！請把它還給偵探吧。
+
+I just got here from the dining car. Did someone drop something?
+我剛從餐車過來。有人掉了什麼東西嗎？
+
+Oh, the locked trunk? The last digit of the code is 4! Tell the detective!
+哦，那個鎖住的箱子？密碼的最後一位是4！快告訴偵探吧！
+
+I heard someone forgot a 3-digit trunk code. Maybe the dining car knows?
+聽說有人忘了箱子的3位數密碼。餐車那邊的人也許知道？
+
+Heehee! Caught me! I was just whistling to pass the ride. I'll behave, let the detective know!
+嘻嘻！被發現了！我只是吹吹口哨打發時間而已。我會乖乖的，幫我告訴偵探吧！
+
+Boo? Who said anything about a Boo?
+害羞幽靈？誰說什麼害羞幽靈了？

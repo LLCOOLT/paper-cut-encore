@@ -1,0 +1,34 @@
+# Pixls v2: Boomer (port/src/common/pixl_boomer_pc.c)
+
+A Pixl that's a bomb. He blows up cracked walls, rocks and foes, then pops right back.
+一個本身就是炸彈的皮克爾。他能炸開裂開的牆、岩石和敵人，然後馬上回來。
+
+Set Boomer down. Press again to blow him up, or wait for the fuse.
+放下布瑪。再按一次引爆他，或者等引線燒完。
+
+Boomer Blast
+布瑪爆破
+
+Set Boomer on an enemy and press A as he flashes to detonate. Hits flying foes too.
+把布瑪放到敵人身上，在他閃光時按A引爆。也能打到飛行的敵人。
+
+Chain Blast
+連環爆破
+
+Boomer hops from enemy to enemy. Press A as he lands on each one.
+布瑪在敵人之間跳來跳去。他落到每個敵人身上時按A。
+
+Remote Blast
+遙控爆破
+
+Plant Boomer by an enemy: he blows up when it moves, stopping its attack.
+把布瑪埋在敵人旁邊：敵人一動他就爆炸，打斷它的攻擊。
+
+Pixl Burst
+皮克爾大爆炸
+
+Mash A to swell Boomer, then blow up every enemy at once.
+連按A讓布瑪膨脹，然後一次炸飛所有敵人。
+
+Boomer blew up first!
+布瑪搶先爆炸了！

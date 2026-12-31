@@ -154,7 +154,7 @@ static void seenRead(void) {
     }
     sSeenRead = 1;
     seenPath(path, sizeof(path));
-    if ((f = portFopen(path, "r")) == NULL) {
+    if ((f = portKeptOpen(path, "r", &sSeenRead)) == NULL) {
         return;
     }
     while (fgets(line, sizeof(line), f) != NULL) {
@@ -280,25 +280,58 @@ static void bossKeysPath(char* out, size_t size) {
     snprintf(out, size, "%s/pm64_boss_tattles.txt", portSettingsUserPath());
 }
 
+static int sBossKeysRead;
+
+static int bossKeysWrite(void) {
+    char path[1024];
+    FILE* f;
+    int i;
+    bossKeysPath(path, sizeof(path));
+    if ((f = portFileWriteOpen(path, "w")) == NULL) {
+        return 0;
+    }
+    fprintf(f, "# Paper Mario 64 bosses tattled (each one's own Tattle Log entry)\n");
+    for (i = 0; i < sBossKeys; i++) {
+        fprintf(f, "%s\n", sBossKey[i]);
+    }
+    return portFileWriteClose(f, path);
+}
+
+/* (it couldn't be read before: those tattled meanwhile stay, the file's others after them) */
 static void bossKeysRead(void) {
     char path[1024], line[64];
+    int met, i;
     FILE* f;
-    if (sBossKeys >= 0) {
+    if (sBossKeysRead) {
         return;
     }
-    sBossKeys = 0;
+    met = sBossKeys = sBossKeys < 0 ? 0 : sBossKeys;
     bossKeysPath(path, sizeof(path));
-    if ((f = portFopen(path, "r")) == NULL) {
+    if ((f = portKeptOpen(path, "r", &sBossKeysRead)) == NULL) {
         return;
     }
     while (sBossKeys < BOSS_KEYS && fgets(line, sizeof(line), f) != NULL) {
-        size_t n = strcspn(line, "\r\n");
+        const size_t n = strcspn(line, "\r\n");
+        int c = n == sizeof(line) - 1 ? 0 : '\n';
+        /* (a line longer than this, as the file's heading is: its end is no key. Read as one, "y)", it was written back
+           and one more came each time, until none of the bosses' own had room) */
+        while (c != '\n' && c != EOF) {
+            c = fgetc(f);
+        }
+        if (n == 2 && line[0] == 'y' && line[1] == ')') {
+            line[0] = '#'; /* (one an older version wrote: not taken, so the next write leaves it out) */
+        }
         line[n] = '\0';
-        if (n > 0 && line[0] != '#') {
+        for (i = 0; i < met && strcmp(sBossKey[i], line) != 0; i++) {
+        }
+        if (n > 0 && line[0] != '#' && i == met) {
             snprintf(sBossKey[sBossKeys++], sizeof(sBossKey[0]), "%s", line);
         }
     }
     fclose(f);
+    if (met > 0) {
+        bossKeysWrite();
+    }
 }
 
 int portPm64BossTattledKey(const char* key) {
@@ -313,28 +346,15 @@ int portPm64BossTattledKey(const char* key) {
 }
 
 int portPm64BossTattleMarkKey(const char* key) {
-    char path[1024];
-    FILE* f;
-    int i;
     if (key == NULL || key[0] == '\0' || portPm64BossTattledKey(key) || sBossKeys >= BOSS_KEYS) {
         return 0;
     }
     snprintf(sBossKey[sBossKeys++], sizeof(sBossKey[0]), "%s", key);
-    bossKeysPath(path, sizeof(path));
-    if ((f = portFileWriteOpen(path, "w")) == NULL) {
-        return 1;
-    }
-    fprintf(f, "# Paper Mario 64 bosses tattled (each one's own Tattle Log entry)\n");
-    for (i = 0; i < sBossKeys; i++) {
-        fprintf(f, "%s\n", sBossKey[i]);
-    }
-    portFileWriteClose(f, path);
+    (void)bossKeysWrite();
     return 1;
 }
 
 int portPm64BossTattleClearKey(const char* key) {
-    char path[1024];
-    FILE* f;
     int i, at = -1;
     bossKeysRead();
     for (i = 0; key != NULL && i < sBossKeys; i++) {
@@ -347,14 +367,6 @@ int portPm64BossTattleClearKey(const char* key) {
     }
     memmove(sBossKey[at], sBossKey[at + 1], sizeof(sBossKey[0]) * (size_t)(sBossKeys - at - 1));
     sBossKeys--;
-    bossKeysPath(path, sizeof(path));
-    if ((f = portFileWriteOpen(path, "w")) == NULL) {
-        return 1;
-    }
-    fprintf(f, "# Paper Mario 64 bosses tattled (each one's own Tattle Log entry)\n");
-    for (i = 0; i < sBossKeys; i++) {
-        fprintf(f, "%s\n", sBossKey[i]);
-    }
-    portFileWriteClose(f, path);
+    (void)bossKeysWrite();
     return 1;
 }

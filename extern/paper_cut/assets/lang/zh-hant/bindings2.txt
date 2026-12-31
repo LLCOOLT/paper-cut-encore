@@ -1,0 +1,116 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Bindings: second buttons, keys with modifiers, profiles (Deutsch)
+
+Ctrl
+Ctrl
+
+Now the key (or let go)...
+現在按下按鍵（或鬆開）...
+
+Press a key (or a combination)...
+請按一個鍵（或組合鍵）...
+
+Second button
+第二按鈕
+
+Profile
+配置
+
+Profiles
+配置
+
+Save as...
+另存為...
+
+Rename...
+重新命名...
+
+Default for this kind of controller
+此類控制器的預設配置
+
+Changes are saved into %s.
+更改將儲存到 %s。
+
+Save the bindings as
+將按鍵綁定儲存為
+
+Rename the profile
+重新命名配置
+
+Delete the profile %s?
+刪除配置 %s？
+
+Save as new...
+另存為新配置...
+
+Default for this controller
+此控制器的預設配置
+
+No profiles yet: Save as new... keeps these bindings under a name.
+還沒有配置：「另存為新配置...」可將當前綁定以一個名稱儲存。
+
+Left, right: choose a profile. {A}: load it. Changes are then saved into it.
+左、右：選擇配置。{A}：載入。之後的更改會儲存到該配置。
+
+{A}: these bindings kept under a name of your choosing.
+{A}：以你選擇的名稱儲存這些綁定。
+
+{A}: a new name for the chosen profile.
+{A}：為所選配置取新名稱。
+
+Press {A} again to delete the chosen profile.
+再按一次{A}刪除所選配置。
+
+{A} twice: the chosen profile deleted.
+按兩次{A}：刪除所選配置。
+
+On: the chosen profile is loaded whenever a controller of this kind connects.
+開：此類控制器連線時自動載入所選配置。
+
+{A}: change. {Y}: none. {X}: reset. {L}{R}: keyboard.
+{A}：更改。{Y}：設為無。{X}：重置。{L}{R}：鍵盤。
+
+{A}: change. {Y}: none. {X}: reset. {L}{R}: controller.
+{A}：更改。{Y}：設為無。{X}：重置。{L}{R}：控制器。
+
+Saved: changes now go into this profile.
+已儲存：之後的更改將儲存到此配置。
+
+That name can't be used.
+不能使用這個名稱。
+
+Renamed.
+已重新命名。
+
+Loaded.
+已載入。
+
+That profile couldn't be read.
+無法讀取該配置。
+
+Choose a profile on the Profile row first.
+請先在「配置」行選擇一個配置。
+
+Deleted.
+已刪除。
+
+No controller is player 1's.
+沒有屬於玩家1的控制器。
+
+(none yet)
+（暫無）
+
+Sure?
+確定嗎？
+
+Profile name
+配置名稱
+
+Loaded onto a player whenever a controller of this kind (%s) becomes theirs.
+此類控制器（%s）分配給某位玩家時，自動為其載入。
+
+An action's key can have Ctrl, Shift or Alt held with it: hold them, then press the key (a modifier alone: press it and let go). With Ctrl + F5 and F5 both bound, Ctrl + F5 does only its own. A second button on a game row can be any button, stick or trigger direction: a trigger as A, the right stick as the D-pad.
+動作的按鍵可以同時按住Ctrl、Shift或Alt：先按住它們，再按該鍵（僅修飾鍵：按下後鬆開）。若Ctrl + F5和F5都已綁定，Ctrl + F5只執行它自己的動作。遊戲行的第二按鈕可以是任意按鈕、搖桿或扳機方向：例如把扳機當作A，把右搖桿當作十字鍵。
+
+%s is already the game's %s button.
+%s 已經是遊戲的 %s 按鈕。

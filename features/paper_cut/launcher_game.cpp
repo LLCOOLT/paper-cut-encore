@@ -1,5 +1,5 @@
 // What Paper Cut's launcher asks of the game it starts (launcher_game.h), for the Switch game: a copy of it is the folder
-// that the player extracted from their own cartridge, and there is one version that plays. Its looks are Paper Cut's own but
+// that the player extracted from their own cartridge, or a RomFS image or .nup of it, and one program plays both versions. Its looks are Paper Cut's own but
 // for the brand: the word Encore, the dark blue sky, the orange stars and the confetti.
 #include "shared/windows_headers.h"  // before SDL, which brings the processor's own instructions
 
@@ -18,6 +18,7 @@
 #include <filesystem>
 #include <fstream>
 #include <map>
+#include <memory>
 #include <mutex>
 #include <string>
 #include <vector>
@@ -83,13 +84,14 @@ const char* GetLogoName() {
     case 2: return "TitleLogo_Line_fr";
     case 3: return "TitleLogo_Line_es";
     case 10: return "TitleLogo_Line_CNzh";
+    case 12: return "TitleLogo_Line_TWzh";
     default: return "TitleLogo_Line_Global";
     }
 }
 
-bool ReadLogo(const std::string& files, hd::Image* logo) {
+bool ReadLogo(files::RomFiles& game, hd::Image* logo) {
     std::vector<uint8_t> bytes;
-    if (!rtex::readFile(files + "/ui/demo/Title_Logo.bfres.zst", bytes)) {
+    if (!paper_cut::ReadUnpacked(game, "ui/demo/Title_Logo.bfres.zst", &bytes)) {
         return false;
     }
     const char* const name = GetLogoName();
@@ -135,13 +137,13 @@ void MakeCard(const hd::Image& logo, std::vector<unsigned char>* px, int* width,
 LauncherGame& GetGame();
 const char* const ANY_VERSION = "Nintendo Switch, version 1.0.0 or 1.0.1";
 
+std::map<std::string, bool> s_IsUpdated;  // by the copy's place
+
 /** The line under the copy's name says which version it is, as long as all copies on the list are of the same one. */
-void NoteVersion(const std::string& path, const std::string& files) {
-    static std::map<std::string, bool> s_IsUpdated;
-    std::error_code error;
-    const auto size = stdfs::file_size(stdfs::u8path(files) / "msg/US_English_Final/muj.msbt", error);  // (host/src/launch.cpp tells them apart by it)
+void NoteVersion(const std::string& path, files::RomFiles& game) {
+    const bool isUpdated = files::GetRomVersion(game) == files::ROM_101;
     std::lock_guard<std::mutex> lock(s_LogoMutex);
-    s_IsUpdated[path] = !error && size == 128496;
+    s_IsUpdated[path] = isUpdated;
     bool isSame = true;
     for (const auto& copy : s_IsUpdated) {
         isSame = isSame && copy.second == s_IsUpdated.begin()->second;
@@ -153,12 +155,30 @@ void NoteVersion(const std::string& path, const std::string& files) {
 
 const LauncherGame& launcherGame() { return GetGame(); }
 
+void pce::paper_cut::NoteVersions() {
+    std::vector<std::string> copies;
+    {
+        std::lock_guard<std::mutex> lock(s_LogoMutex);
+        for (const auto& copy : s_IsUpdated) {
+            copies.push_back(copy.first);
+        }
+    }
+    for (const std::string& copy : copies) {
+        files::RomSource source;
+        std::string ignored;
+        const std::shared_ptr<files::RomFiles> game = GetLauncherHost()->findGame(copy, &source, &ignored) ? files::RomFiles::Open(source) : nullptr;
+        if (game != nullptr) {
+            NoteVersion(copy, *game);
+        }
+    }
+}
+
 namespace {
 LauncherGame& GetGame() {
     static LauncherGame s_Game = [] {
         LauncherGame game = {};
         game.copies = "Your game";
-        game.noCopies = "None yet. Add the folder that you extracted from your own copy of the game.";
+        game.noCopies = "None yet. Add the folder that you extracted from your own copy of the game, its RomFS image (romfs.bin) or its .nup file.";
         game.addCopy = "Add the folder of your copy of the game to play.";
         game.unknownCopy = "Not the game";
         game.notTheGame = "Not the game";
@@ -168,7 +188,8 @@ LauncherGame& GetGame() {
         game.reading = "Looking for your game's files.";
         game.readingPicked = "Reading your own files, on this device only.";
         game.about = "Paper Cut Encore plays Paper Mario: The Thousand-Year Door as a native program, with no emulator. You need "
-                     "your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it.";
+                     "your own copy of the Nintendo Switch game, version 1.0.0 or 1.0.1: the folder that you extracted from it, its "
+                     "RomFS image or its .nup file.";
         game.version = "Encore " PCE_VERSION;
         game.folders = true;
         game.isRemake = true;
@@ -192,16 +213,18 @@ void launcherCopyProbe(const std::string& userDir, LauncherCopy& copy) {
     copy.fault.clear();
     copy.pictureTried = false;
     const paper_cut::LauncherHost* const host = paper_cut::GetLauncherHost();
-    std::string files;
-    if (host != nullptr && host->findGame(copy.path, &files, &copy.fault)) {
+    files::RomSource source;
+    const std::shared_ptr<files::RomFiles> game =
+        host != nullptr && host->findGame(copy.path, &source, &copy.fault) ? files::RomFiles::Open(source) : nullptr;
+    if (game != nullptr) {
         copy.version = portVersionSelf();
-        NoteVersion(copy.path, files);
+        NoteVersion(copy.path, *game);
         // (here, as every way to a copy comes by, before the launcher looks for the pictures)
-        if (!userDir.empty() && paper_cut::MakeLauncherPictures(userDir, files)) {
+        if (!userDir.empty() && paper_cut::MakeLauncherPictures(userDir, *game)) {
             launcherPopupCastMade(userDir.c_str(), copy.version->id);
         }
         hd::Image logo;
-        const bool hasLogo = ReadLogo(files, &logo);
+        const bool hasLogo = ReadLogo(*game, &logo);
         std::lock_guard<std::mutex> lock(s_LogoMutex);
         s_Logos.erase(copy.path);
         if (hasLogo) {
@@ -268,9 +291,10 @@ std::vector<std::string> launcherCopiesFound(const std::string& userDir) {
         }
     }
     for (const std::string& place : host->places) {
-        std::string files, ignored;
-        if (!place.empty() && host->findGame(place, &files, &ignored)) {
-            add(files);
+        files::RomSource game;
+        std::string ignored;
+        if (!place.empty() && host->findGame(place, &game, &ignored)) {
+            add(game.game);
         }
     }
     return found;

@@ -1,0 +1,28 @@
+# 0.6.0 close-out: Sprint (once Walk-speed boost) and the help lines changed with the settings regroup; in 简体中文: an English line, then its translation, then a blank line.
+
+Sprint
+衝刺
+
+Mario runs faster while the Sprint key or button is held (Left Shift, the right stick pressed in; on a touch screen, the Sprint button: a tap runs, a tap again walks).
+按住衝刺鍵或按鈕時瑪利歐跑得更快（左 Shift、按下右搖桿；觸控螢幕上為衝刺按鈕：點一下跑，再點一下走）。
+
+How much faster Mario moves while Sprint is held.
+按住衝刺時瑪利歐快多少。
+
+Lists the music heard on this file on the settings page (Tracks, below); pick a track to play it.
+在設定頁面（下方的曲目）列出此存檔中聽過的音樂；選擇一首即可播放。
+
+Makes the HD textures from your own disc on this device, in the launcher or while you play (each one shows as soon as it is made).
+在啟動器中或遊玩時，用你自己的光碟在本裝置上製作 HD 材質（每張做好後立即顯示）。
+
+The game's textures sharper. Sharper as they load: a filter as each one loads (more video memory). Smooth and HD: made once on this device from your own disc, by a classic scaler or an upscaling network; prepare them below, in the launcher or while you play.
+讓遊戲材質更清晰。載入時銳化：每張材質載入時用濾鏡處理（佔用更多視訊記憶體）。平滑與 HD：在本裝置上用你自己的光碟製作一次，使用經典縮放器或放大網路；請在下方、啟動器中或遊玩時準備。
+
+The fields ticked in Memory watch, on screen.
+在螢幕上顯示記憶體監視中勾選的項目。
+
+The game's random numbers start from a fixed seed (RNG, below) at each room and battle, so a room plays out the same way each try.
+遊戲的隨機數在每個房間和戰鬥中從固定種子（下方的 RNG）開始，每次嘗試時房間的進展都一樣。
+
+The cross above the stick, for menus and the shortcuts on the D-pad.
+搖桿上方的十字鍵，用於選單和十字鍵上的快捷操作。

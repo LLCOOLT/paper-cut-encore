@@ -1,0 +1,35 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Paper looks and the pop-up launcher (port/settings/features/paper_visuals.cpp), in Deutsch: an English line, then its translation, then a blank line.
+
+Paper shadows
+紙片影子
+
+Characters cast soft shadows shaped like their paper cut-outs on the floor in front of them, turned by the lamps around them, instead of the round ones. High: longer, darker and sharper, with a dark contact shadow at the feet.
+角色會在面前的地面上投下與其紙片剪影形狀相同的柔和影子，隨周圍燈光轉動，取代圓形影子。高：更長、更暗、更清晰，腳下還有深色的接觸陰影。
+
+Paper physics
+紙片物理
+
+Characters bend like paper: they lean into fast moves, flutter on quick turns and squash on hard landings. Only the look changes.
+角色會像紙一樣彎曲：快速移動時前傾，急轉時飄動，重重落地時壓扁。只改變外觀。
+
+Subtle
+輕微
+
+Lively
+活潑
+
+High
+高
+
+Smooth paper edges
+平滑紙片邊緣
+
+Clean outlines on the paper cut-outs at high resolutions instead of jagged steps; smoothest with anti-aliasing (MSAA) on.
+高解析度下紙片剪影的輪廓乾淨，沒有鋸齒；開啟抗鋸齒（MSAA）時最平滑。
+
+Pop-up launcher
+立體書啟動器
+
+The launcher's stage builds like a pop-up book as it opens: the curtains part, the title unfolds and Mario and his partners spring up (once the game has run on that disc). Any button skips it.
+啟動器的舞台開啟時會像立體書一樣搭起來：幕布拉開，標題展開，瑪利歐和同伴們彈出（需該光碟已執行過遊戲）。按任意鍵跳過。

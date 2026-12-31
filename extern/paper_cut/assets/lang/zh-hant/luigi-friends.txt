@@ -1,0 +1,194 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Luigi's partners: the Party tab's (and battle Change Partner's) description of each (port/src/common/luigi_*_pc.c menuText).
+# The game's names (Blooper, Bob-omb, Buzzy Beetle, Dayzee, Smorg, Plumpbelly) stay in English (GLOSSARY.md). Patty's is in luigi-patty.txt.
+
+A Blooper with a big heart. His\nhometown calls him the White Torpedo.
+心胸寬廣的Blooper。\n家鄉的人叫他\n「白色魚雷」。
+
+Plumpbelly's champion. A Bob-omb\nof honor, fuse and very few\nregrets.
+Plumpbelly的英雄。\n有榮譽、有引信的Bob-omb，\n幾乎沒有遺憾。
+
+A Buzzy Beetle mechanic.\nBuilds things. Fixes things.\nDoesn't talk about feelings.
+Buzzy Beetle機械師。\n會造東西，會修東西。\n不談感情。
+
+A Dayzee theater producer.\nBelieves in you. Believes in\neveryone. Can't help it.
+Dayzee劇場製作人。\n相信你，也相信每一個人。\n就是忍不住。
+
+A little Smorg from the white\nruin. Sees what's hidden.\nStartles easily. Very easily.
+來自白色廢墟的小Smorg。\n能看見隱藏之物。\n很容易受驚。非常容易。
+
+# Ultra moves (12-17): Jerry's Demolition, Torque's Shell Drop
+
+Demolition
+爆破拆除
+
+Goes off through a foe's armor:\nits Defense drops for 2 turns.
+連同敵人的鎧甲一起爆炸：\n2回合內防禦力下降。
+
+Press the buttons as they\nappear to pack the charge!
+按出現的順序按下按鈕，\n把炸藥填進去！
+
+Shell Drop
+甲殼墜落
+
+Drops out of the rafters onto\none foe. Flyers and spikes too.
+從高處砸向一個敵人。\n飛行的和帶刺的敵人也行。
+
+Press <icon PAD_A 0.6 1 2 6> just as\nTorque hits!
+在Torque撞上的瞬間\n按下<icon PAD_A 0.6 1 2 6>！
+
+# Luigi's partners (12-17): their names, moves, help and action command lines (port/src/common/luigi_*_pc.c kText).
+# Partner names stay in English (GLOSSARY.md); keep tags like <icon PAD_A ...>, <k> and <p> as they are.
+
+Blooey
+Blooey
+
+Torpedo
+魚雷
+
+Winds up and shoots head first\nat one foe, then bounces off.
+蓄力後頭朝前衝向一個敵人，\n然後彈回來。
+
+Hold the Control Stick left to\nwind him up. Let go when the\nstar lights up!
+把搖桿推向左邊給它蓄力，\n星星亮起時鬆開！
+
+Ink Squirt
+噴墨
+
+Inks every foe on the ground:\nthey get dizzy and can miss.
+向地面上的所有敵人噴墨：\n它們會眩暈，攻擊可能落空。
+
+Tentacle Hold
+觸手纏繞
+
+Wraps one foe up tight: it can't\nmove for a turn (two at Ultra).
+緊緊纏住一個敵人：它1回合\n無法行動（究極階級為2回合）。
+
+Press <icon PAD_A 0.6 1 2 6> just as his\ntentacles close around\nthe foe!
+在觸手纏住敵人的瞬間\n按下<icon PAD_A 0.6 1 2 6>！
+
+Ink Read
+墨水朗讀
+
+Reads one foe out loud. Its HP\nshows from then on.
+大聲念出一個敵人。\n之後會一直顯示它的HP。
+
+Jerry
+Jerry
+
+Lit Fuse
+點燃引信
+
+Walks his lit fuse up to a foe\nand goes off. Spikes or not.
+帶著點燃的引信走向敵人並爆炸。\n有刺也不怕。
+
+Hold <icon PAD_A 0.6 1 2 6> and let go when the\nfuse meter lights up!
+按住<icon PAD_A 0.6 1 2 6>，\n引信量表亮起時鬆開！
+
+Big Bang
+大爆炸
+
+Jerry swells up and bursts,\ncatching every foe in the blast.
+Jerry膨脹後爆開，\n爆炸波及所有敵人。
+
+Press <icon PAD_A 0.6 1 2 6> as fast as you can to\nfill the blast gauge!
+儘快連按<icon PAD_A 0.6 1 2 6>，\n填滿爆炸量表！
+
+Jerry winds himself up and\ncharges Mario's next attack.
+Jerry給自己上緊發條，\n為瑪利歐的下次攻擊蓄力。
+
+Rotate <icon STICK 0.6 0 12 -6> until the fuse\ncatches!
+轉動<icon STICK 0.6 0 12 -6>，\n直到引信點燃！
+
+Torque
+Torque
+
+Shell Slide
+甲殼滑行
+
+Slides through every foe on the\nground. Flips shelled foes over.
+滑過地面上的所有敵人。\n能把帶殼的敵人翻過來。
+
+Wrench Work
+扳手維修
+
+Tunes Mario up with his wrench.\nPress the buttons shown for HP.
+用扳手給瑪利歐調整一下。\n按下顯示的按鈕回復HP。
+
+Spike Guard
+尖刺防禦
+
+Bristles over Mario: a foe that\nlands on him meets the spikes.
+在瑪利歐身上豎起尖刺：\n踩上來的敵人會被刺到。
+
+Press <icon PAD_A 0.6 1 2 6> when Torque's\nshell glints!
+在Torque的甲殼閃光時\n按下<icon PAD_A 0.6 1 2 6>！
+
+<system>\n<col 0000ffff>Tune-up</col>: stand by a broken\nmachine and press <icon PAD_X_ON 0.5 -20 35 -10>. Torque gets\nunder it with his wrench.\n<k>\n<p>\nTap <icon PAD_A 0.6 -20 34 -10> to keep him working\nuntil the gauge fills. A machine\nyou've fixed stays fixed.\n<k>
+<system>\n<col 0000ffff>維修</col>：站在壞掉的機器旁\n按下<icon PAD_X_ON 0.5 -20 35 -10>。Torque會\n拿著扳手鑽到下面去。\n<k>\n<p>\n連按<icon PAD_A 0.6 -20 34 -10>讓他一直工作，\n直到量表填滿。\n修好的機器會一直保持修好。\n<k>
+
+Hayzee
+Hayzee
+
+Soft Shoe
+輕舞步
+
+A little footwork: hop over and\ntap one foe with a heel.
+一點小舞步：跳過去\n用腳跟輕點一個敵人。
+
+Press <icon PAD_A 0.6 1 2 6> just as he lands!
+在他落地的瞬間按下<icon PAD_A 0.6 1 2 6>！
+
+Sings every foe a slow, soft\nsong. Sleepy ones nod off.
+給所有敵人唱一首輕柔的慢歌。\n睏倦的敵人會睡著。
+
+Press <icon PAD_A 0.6 1 2 6> on each beat,\nas the signals light up!
+訊號亮起時，\n跟著節拍按下<icon PAD_A 0.6 1 2 6>！
+
+The spotlight swings back to\nMario: he gets another move.
+聚光燈轉回瑪利歐：\n他可以再行動一次。
+
+Press <icon PAD_A 0.6 1 2 6> when the gauge\nswells into the band!
+量表漲到色帶裡時\n按下<icon PAD_A 0.6 1 2 6>！
+
+The crowd sings along, hitting\nevery foe. More crowd, more hit.
+觀眾一起合唱，打中所有敵人。\n觀眾越多，傷害越高。
+
+Mash <icon PAD_A 0.6 1 2 6> to get the crowd\nsinging!
+連按<icon PAD_A 0.6 1 2 6>，\n讓觀眾唱起來！
+
+Lie Low
+隱身
+
+Lights off the Grass: the next\nhit on him misses. Once an act.
+草叢熄燈：下一次對他的攻擊\n會落空。每幕一次。
+
+Sing it back:
+跟著唱：
+
+Screamy
+Screamy
+
+Swarm
+群襲
+
+Screamy darts at one foe, again\nand again: a hit for every light.
+Screamy一次又一次撲向一個敵人：\n每亮一盞燈就攻擊一次。
+
+Press <icon PAD_A 0.6 1 2 6> each time a light\ncomes on!
+每次燈亮時\n按下<icon PAD_A 0.6 1 2 6>！
+
+Scream
+尖叫
+
+A scream so loud that foes may\nrun away, or freeze for a turn.
+尖叫聲大到敵人可能逃跑，\n或者僵住1回合。
+
+Hold <icon PAD_A 0.6 1 2 6> to fill the gauge, but\nlet go while the button is down!
+按住<icon PAD_A 0.6 1 2 6>填滿量表，\n但要在按鈕按下時鬆開！
+
+Shade
+暗影
+
+Hides Mario in Screamy's shadow:\nfoes may miss him for a turn.
+把瑪利歐藏進Screamy的影子裡：\n1回合內敵人可能打不中他。

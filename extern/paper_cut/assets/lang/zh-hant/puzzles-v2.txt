@@ -1,0 +1,501 @@
+# DRAFT, review: pending. Machine-assisted Traditional Chinese for Paper Cut's own menus: every line below needs a native speaker's review (docs/TRANSLATING.md, zh-hant/GLOSSARY.md).
+# Battle puzzles v2: the new tracks' puzzles, goals, the results screen and the Start menu's form
+# The second set (64-88)
+
+Clean Sweep
+一掃而空
+
+Two moves that hit every Fuzzy: who pays for which?
+兩招都能打中所有 Fuzzy：誰來出哪招？
+
+Five FP is exactly enough for both of them.
+5 FP 剛好夠兩人各用一次。
+
+Wishbone
+許願骨
+
+The red one is the only one that matters, and the shell can't reach the rest.
+只有紅色的那個才重要，而龜殼夠不到其餘的。
+
+One swing for the floor, one shell for the leader.
+一鎚打地面，一殼打領頭的。
+
+Hyper Drive
+超級驅動
+
+They spend their first turn charging up: that is the only turn you can spare.
+它們第一回合在蓄力：那是你唯一能浪費的回合。
+
+Four FP, eight HP each: count what one move does to all three.
+4 FP，每個8 HP：算算一招對三個能造成多少傷害。
+
+Last Stand
+堅守到底
+
+You can't beat it: you only need to be standing.
+你贏不了：只需要站著就行。
+
+Every guarded hit loses a point.
+每次格擋的攻擊都會少一點傷害。
+
+Perfect Parry
+完美招架
+
+One HP, and they hit for eight. A guard won't do.
+1 HP，而它們一擊8點。普通格擋不夠。
+
+Press B just as the blow lands.
+在攻擊命中的瞬間按B。
+
+Bodyguard
+保鏢
+
+Goombella has one HP left: don't give them a turn to use it.
+Goombella 只剩1 HP：別給它們出手的回合。
+
+Each X-Naut has four HP; each of you does two a stomp.
+每個 X-Naut 有4 HP；你們每人踩一次造成2點。
+
+The crowd pays for a show, not for a quick win.
+觀眾付錢是為了看表演，不是為了看速勝。
+
+Tactics has a way to play to them.
+戰術裡有討好觀眾的方法。
+
+Head of the Table
+首席
+
+The red one rebuilds the others: they have to be gone before he is.
+紅色的會讓其他的復活：必須在它之前把其他的消滅。
+
+One bounce across the whole table first, then the red one.
+先一次彈跳掃過整排，再打紅色的。
+
+Red Bones
+Red Bones
+
+Finishing Touch
+最後一擊
+
+Save the bolt for the last one standing.
+把閃電留給最後站著的那個。
+
+The Goomba goes down to anything; the Koopa doesn't.
+Goomba 什麼都能打倒； Koopa Troopa 不行。
+
+Pocket Change
+零錢
+
+No jump, no hammer, no partner: what's in the bag?
+不能跳、不能鎚、沒有同伴：揹包裡有什麼？
+
+The red one puts the others back together: leave nothing standing to do it.
+紅色的會把其他的重新拼起來：別留下任何能被拼的。
+
+Hands Off
+放手
+
+No timed presses: every attack lands once, for its plain damage.
+沒有時機按鍵：每次攻擊只命中一次，造成基礎傷害。
+
+Two of you, two turns, two X-Nauts of four HP.
+你們兩人，兩回合，兩個4 HP的 X-Naut。
+
+Bone Yard
+骨頭場
+
+Two fights, six FP, two turns.
+兩場戰鬥，6 FP，兩回合。
+
+The same swing clears the small ones in both.
+同一鎚在兩場中都能清掉小的。
+
+Dull Bones, then Red Bones and Dull Bones
+Dull Bones，然後是 Red Bones 和 Dull Bones
+
+Tutorial
+教學
+
+Lethal
+致命
+
+Hold the Line
+守住防線
+
+Hit List
+擊殺名單
+
+Odd Tools
+奇特工具
+
+Gauntlet
+連戰
+
+a jump
+跳躍
+
+a Star Power
+Star Power
+
+Hold out for 1 turn
+堅持1回合
+
+Hold out for %d turns
+堅持%d回合
+
+Win %d waves in %d turns
+贏下%d波，限%d回合
+
+, earning %d.%d bars of Star Power
+，獲得%d.%d格 Star Power
+
+, the partner never down
+，同伴從未倒下
+
+, with no direct hits
+，未受直接攻擊
+
+, with items only
+，只用道具
+
+, with no action commands
+，不用動作指令
+
+, the last knock-out by %s
+，最後一擊由%s完成
+
+, %s down first
+，先打倒%s
+
+, %s down last
+，最後打倒%s
+
+, with a Superguard
+，使用一次 Superguard
+
+, with %d Superguards
+，使用%d次 Superguard
+
+, without Star Powers
+，不用 Star Power
+
+Wave %d of %d
+第%d波 / 共%d波
+
+%sStar Power %d.%d of %d.%d
+%sStar Power %d.%d / %d.%d
+
+%sSuperguards %d of %d
+%sSuperguard %d / %d
+
+Solve it at par first.
+請先在標準回合內解開。
+
+This one has no Master variant.
+此題沒有大師變體。
+
+Puzzle solved!
+謎題解開了！
+
+Not solved this time
+這次沒有解開
+
+Variant
+變體
+
+Hint
+提示
+
+Its Master variant is open.
+大師變體已開放。
+
+Next puzzle
+下一題
+
+Fixed battles to win under a condition, like chess puzzles, in tracks from a tutorial up to Master variants. They are picked and played from the Start menu: Settings, Modes, Battle puzzles.
+在條件下取勝的固定戰鬥，就像國際象棋殘局題，按題組從教學到大師變體排列。在開始選單中選擇並遊玩：設定，模式，戰鬥謎題。
+
+%d of %d solved, %d stars
+已解開%d / %d，%d顆星
+
+%s, difficulty %d of 5
+%s，難度%d / 5
+
+Par %d. Your best: %d turns, %s
+標準%d回合。你的最佳：%d回合，%s
+
+Par %d. Not solved yet.
+標準%d回合。尚未解開。
+
+Master: %s %s
+大師：%s %s
+
+{A} shows a second hint.
+{A} 顯示第二條提示。
+
+ (Master)
+（大師）
+
+The same puzzle for everyone today, gentler early in the week and hardest at the weekend: it begins once the menu is closed.
+今天大家的謎題都一樣，周初較溫和，週末最難：關閉選單後開始。
+
+Left and right: another track. Each is built around one kind of goal; the Tutorial holds the first lessons.
+左右：切換題組。每個題組圍繞一種目標；教學包含入門課程。
+
+Left and right: another puzzle of the track. {A}: play it, once the menu is closed.
+左右：題組中的其他謎題。{A}：關閉選單後開始遊玩。
+
+Play the Master variant
+挑戰大師變體
+
+The same puzzle made tighter: less to work with, or a turn fewer.
+同一謎題的更嚴苛版本：資源更少，或少一回合。
+
+Solve this puzzle at par first.
+請先在標準回合內解開此謎題。
+
+Who's fought, the goal, the set-up, par, and hints.
+對手、目標、佈陣、標準回合和提示。
+
+%s, difficulty %d of 5, par %d
+%s，難度%d / 5，標準%d回合
+
+Puzzle track
+謎題題組
+
+Master variant
+大師變體
+
+Overdrive
+超載
+
+They spend their first turn charging: there is no second one.
+它們會蓄力一回合：沒有第二個回合了。
+
+Mario's bounce leaves each at half. What hits all three from the partner's side?
+瑪利歐的彈跳讓每個只剩一半。同伴那邊有什麼能同時打中三個？
+
+Last Call
+最後一輪
+
+Spikes on every head: nothing from above.
+每個頭上都有刺：不能從上方攻擊。
+
+The ground shakes for all three; the shell rolls under all three.
+地面震動波及三個；龜殼從三個底下滾過。
+
+Weed Whacker
+除草機
+
+Four plants, one turn, and a hammer that shakes the ground.
+四株植物，一回合，還有一把能震動地面的鎚子。
+
+The quake leaves them at one HP: the shell does the rest.
+地震讓它們只剩1 HP：剩下的交給龜殼。
+
+Stand Firm
+站穩腳跟
+
+You don't have to win: just be standing in two turns.
+不必取勝：兩回合後還站著就行。
+
+A press of A as the blow lands takes a point off.
+在攻擊命中時按A可減少1點傷害。
+
+Unbroken
+堅不可摧
+
+One HP for four turns of eight-damage hits.
+1 HP，撐過四回合每次8點傷害的攻擊。
+
+Every hit has to be met with B, right as it lands.
+每次攻擊都必須在命中瞬間按B應對。
+
+Fortress
+要塞
+
+Spiked and charged, and you on one HP.
+帶刺又蓄力，而你只有1 HP。
+
+Superguards hit back: a point each, and they add up.
+Superguard 會反擊：每次1點，積少成多。
+
+Warm-Up Act
+暖場表演
+
+Before the Goomba goes down, give them something to watch.
+在 Goomba 倒下前，給觀眾點東西看。
+
+Appeal is under Tactics.
+Appeal 在戰術裡。
+
+Two of you can play to the crowd, and timed hits please it too.
+你們兩人都能討好觀眾，時機準確的攻擊也能讓觀眾開心。
+
+Appeal twice, then win with good timing.
+Appeal 兩次，然後用好時機取勝。
+
+Standing Ovation
+全場起立鼓掌
+
+They charge for a turn: the crowd likes a show while they do.
+它們會蓄力一回合：這時觀眾想看表演。
+
+Their charged hit pays the crowd too, if you Superguard it.
+如果 Superguard 它們的蓄力攻擊，觀眾也會買賬。
+
+Curtain Call
+謝幕
+
+The bones fall fast; the crowd wants a longer show.
+骨頭倒得很快；觀眾想看更久的表演。
+
+Appeal first, then one sweep each turn.
+先 Appeal，然後每回合一次橫掃。
+
+Matinee
+日場
+
+Four small Fuzzies make a long show if you let them.
+四隻小 Fuzzy，如果你願意，可以演很久。
+
+Appeal, both of you, then bounce across them.
+兩人都 Appeal，然後彈跳掃過它們。
+
+Partner's Credit
+同伴的功勞
+
+The last blow is Goombella's to land.
+最後一擊要由 Goombella 完成。
+
+Mario can do something else this turn.
+瑪利歐這回合可以做別的。
+
+Shell First
+龜殼優先
+
+The Koopa goes down before the Goomba does.
+Koopa Troopa 要比 Goomba 先倒下。
+
+The ground-shaker takes the Goomba too: pick the move that hits only the Koopa, through its shell.
+震地招式會連 Goomba 一起打倒：選一招只打 Koopa Troopa、能穿透龜殼的招式。
+
+the Koopa Troopa
+Koopa Troopa
+
+Grand Finale
+盛大終場
+
+The crowd wants the last ones down by a Star Power.
+觀眾想看最後幾個被 Star Power 打倒。
+
+Leave them all low first, then shake the stage.
+先把它們都打殘，再震動舞台。
+
+The last ones go down to the hammer.
+最後幾個要被鎚子打倒。
+
+Leave them all low first, then shake the floor.
+先把它們都打殘，再震動地面。
+
+Return to Sender
+退回寄件人
+
+You may not hit it: let it come to you.
+你不能攻擊它：讓它自己過來。
+
+A Superguard hits back for one.
+Superguard 會反擊1點。
+
+Thin Skin
+薄皮
+
+No hitting, and one HP.
+不能攻擊，而且只有1 HP。
+
+Every blow it throws must come back to it.
+它的每次攻擊都必須反彈回去。
+
+Live Wire
+帶電
+
+Two spiked Goombas, one HP, and you may not touch them.
+兩隻 Spiky Goomba，1 HP，而且你不能碰它們。
+
+Each Superguard is a point back: they have two each.
+每次 Superguard 反擊1點：它們各有2 HP。
+
+Bag of Tricks
+錦囊妙計
+
+They hit for eight once they've charged: one turn, and only the bag.
+它們蓄力後一擊8點：只有一回合，只能用揹包。
+
+Five to all from one, three to all from the other: two hands, two items.
+一個對全體造成5點，另一個對全體造成3點：兩人，兩個道具。
+
+Silent Running
+靜默行動
+
+No timed presses: every stomp lands once, for its plain damage.
+沒有時機按鍵：每次踩踏只命中一次，造成基礎傷害。
+
+Four of them, two of you, two turns: one each, each time.
+它們四個，你們兩人，兩回合：每次各打一個。
+
+Double Feature
+雙片連映
+
+Two fights, two turns: one blow each.
+兩場戰鬥，兩回合：每場一擊。
+
+The second one has spikes.
+第二個有刺。
+
+a Goomba, then a Spiky Goomba
+一隻 Goomba，然後一隻 Spiky Goomba
+
+Air and Ground
+空中與地面
+
+Wings first, then spikes.
+先打翅膀，再打尖刺。
+
+The shell only reaches the front one.
+龜殼只能打到最前面的。
+
+a Paragoomba, then two Spiky Goombas
+一隻 Paragoomba，然後兩隻 Spiky Goomba
+
+Graveyard Shift
+墓地夜班
+
+Three fights, nine FP, three turns.
+三場戰鬥，9 FP，三回合。
+
+Each fight is one swing, and one shell for the leader.
+每場一鎚，再一殼打領頭的。
+
+Dull Bones, Red Bones and Dull Bones, Dull Bones again
+Dull Bones，Red Bones 和 Dull Bones，再來 Dull Bones
+
+Three fights, three turns, and the FP has to last all of them.
+三場戰鬥，三回合，FP要撐到最後。
+
+The quake for the spikes, a bounce for the plain ones, the shell every time.
+地震對付帶刺的，彈跳對付普通的，每次都用龜殼。
+
+three Hyper Spiky Goombas, then three Hyper Goombas twice
+三隻超絕 Spiky Goomba，然後兩次三隻 Hyper Goomba
+
+Night Shift
+夜班
+
+Spiked first, then plain: the shell rolls under both.
+先帶刺的，再普通的：龜殼從兩者底下滾過。
+
+The quake for the spikes, the bounce for the rest.
+地震對付帶刺的，彈跳對付其餘的。
+
+three Hyper Spiky Goombas, then three Hyper Goombas
+三隻超絕 Spiky Goomba，然後三隻 Hyper Goomba
