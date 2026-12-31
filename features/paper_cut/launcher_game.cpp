@@ -358,15 +358,11 @@ void launcherLicences() {
 
 // The same things as in whats_new.cpp, each with a button to where it is. A release changes both (docs/RELEASING.md).
 const LauncherNewsLine* launcherNews(int* count) {
-    enum { TAB_SETTINGS = 1, TAB_MODS = 2 };  // (extern/paper_cut/settings/launcher_ui.cpp)
+    enum { TAB_PLAY = 0 };  // (Text language is on it; extern/paper_cut/settings/launcher_ui.cpp)
     static const LauncherNewsLine LINES[] = {
-        {"Paper Cut's settings, modes and extras in the remake itself. As long as you change none, the game is as it always was.", "Settings##news_settings",
-         TAB_SETTINGS, "General", nullptr, false},
-        {"Any shape of picture, larger pictures and up to 240 of them a second.", "Show##news_display", TAB_SETTINGS, "Display", nullptr, false},
-        {"Keyboard, mouse, touch and controllers, with every key and button yours to choose.", "Show##news_controls", TAB_SETTINGS, "Controls", nullptr, false},
-        {"Co-op and versus, at home and online.", "How it works##news_help", TAB_SETTINGS, nullptr, nullptr, true},
-        {"Mods made for the Switch game work: put them into the folder \"mods\".", "Mods##news_mods", TAB_MODS, nullptr, nullptr, false},
-        {"Bring saves from a Switch or an emulator, and take them back.", "Show##news_saves", TAB_SETTINGS, "Saves", nullptr, false},
+        {"Menus in Traditional Chinese, and fan translations of the game under Text language.", "Show##news_language", TAB_PLAY, nullptr, nullptr, false},
+        {"The game and its update can stay in two folders, and a RomFS image or a .nup works too.", nullptr, 0, nullptr, nullptr, false},
+        {"The game no longer closes in rooms where no partner is with Mario.", nullptr, 0, nullptr, nullptr, false},
     };
     *count = static_cast<int>(std::size(LINES));
     return LINES;

@@ -4,7 +4,7 @@ Releases are on this repository's [Releases](https://github.com/LLCOOLT/paper-cu
 
 ## Cutting a release
 
-1. **The version.** Set `PCE_VERSION` in `game/include/encore/version.h`, in the form 1.2.3. All systems take theirs from there; phones also get a build number made of it, which has to grow with each release. Say what is new: a line for each headline in `features/paper_cut/whats_new.cpp`, and the notes in `docs/release_notes/VERSION.md`. Commit all of it.
+1. **The version.** Set `PCE_VERSION` in `game/include/encore/version.h`, in the form 1.2.3. All systems take theirs from there; phones also get a build number made of it, which has to grow with each release. Say what is new: a line for each headline in `features/paper_cut/whats_new.cpp` and on the launcher's card (`launcherNews` in `features/paper_cut/launcher_game.cpp`), and the notes in `docs/release_notes/VERSION.md`. Commit all of it.
 2. **The program.** Build and link it from a clean checkout with its submodules, as [BUILDING.md](BUILDING.md#windows) says. Configure it with `-DPCE_PACKAGE=ON`, which leaves the names of your folders out of it.
 3. **The shader tool,** once for each change to `tools/shaders`: `sh tools/shaders/package.sh`. If the change makes other shaders than before, raise the number of `STAMP` in `host/src/prepare.cpp`, so that every player's are made again.
 4. **The package:** `python tools/release.py 1.2.3 --game <your own game folder>`. It makes `dist/paper-cut-encore-1.2.3-windows-x64.zip` and `dist/SHA256SUMS.txt`.
