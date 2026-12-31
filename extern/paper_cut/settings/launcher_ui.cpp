@@ -501,7 +501,7 @@ bool gameLikeName(const char* path) {
 int launcherDropEvent(const void* sdlEvent) {
   const SDL_Event* e = static_cast<const SDL_Event*>(sdlEvent);
   if (!gPortLauncherShown || e->type != SDL_EVENT_DROP_FILE || e->drop.data == nullptr ||
-      SDL_strncasecmp(e->drop.data, "papercut:", 9) == 0) {
+      portIsInviteLink(e->drop.data)) {
     return 0;
   }
   PortGameFound f;
@@ -3868,6 +3868,29 @@ void drawAbout(Launcher& l, float scale) {
   ImGui::Spacing();
   ImGui::TextWrapped("%s", portTr(launcherGame().about));
   ImGui::Spacing();
+  if (const LauncherGame& game = launcherGame(); game.otherLink != nullptr) {
+    // the program for another version of the game, high enough to be seen without scrolling (a link it couldn't open: shown)
+    static std::string sOtherSaid;
+    static const ImTextureID sOtherIcon = launcherIconTexture(game.otherIcon, game.otherIconSize);
+    const bool isHere = game.otherIsHere();
+    if (sOtherIcon != ImTextureID{}) {
+      const float side = ImGui::GetTextLineHeight() + 16.f * scale; // (as tall as the button: launcherButton)
+      const ImVec2 at = ImGui::GetCursorScreenPos();
+      ImGui::GetWindowDrawList()->AddImage(sOtherIcon, at, ImVec2(at.x + side, at.y + side));
+      ImGui::Dummy(ImVec2(side, side));
+      ImGui::SameLine(0.f, 10.f * scale);
+    }
+    if (launcherButton((std::string(portTr(isHere ? game.otherOpen : game.otherGet)) + "##about_other").c_str(), ImVec2(0, 0),
+                       scale)) {
+      char why[600];
+      sOtherSaid = (isHere && game.otherStart()) || portOpenUrl(game.otherLink)
+                       ? std::string()
+                       : std::string(portOpenError(why, sizeof(why), game.otherLink, false));
+    }
+    testItem("about_other"); // (tests: tap:about_other)
+    note(sOtherSaid.empty() ? portTr(isHere ? game.otherOpenNote : game.otherGetNote) : sOtherSaid.c_str());
+    ImGui::Spacing();
+  }
   // the app's icon beside its version
   if (const ImTextureID icon = launcherBrandIconTexture(); icon != ImTextureID{}) {
     const float side = 64.f * scale;

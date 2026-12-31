@@ -28,7 +28,7 @@
   <string>Screenshots you take in the game are saved to your photo library.</string>
   <key>NSLocalNetworkUsageDescription</key>
   <string>Online play connects straight to your friends' games on this network when you play by address or with Direct connection on.</string>
-  <!-- Invite links, papercut://join/CODE (features/paper_cut/device_start.cpp). -->
+  <!-- Invite links, papercut-encore://join/CODE (features/paper_cut/device_start.cpp). -->
   <key>CFBundleURLTypes</key>
   <array>
     <dict>
@@ -36,15 +36,16 @@
       <string>Paper Cut invite</string>
       <key>CFBundleURLSchemes</key>
       <array>
-        <string>papercut</string>
+        <string>papercut-encore</string>
       </array>
     </dict>
   </array>
-  <!-- Whether AltStore or SideStore is there, for new versions (Settings, General). -->
+  <!-- Whether AltStore or SideStore is there, for new versions (Settings, General), and Paper Cut (About). -->
   <key>LSApplicationQueriesSchemes</key>
   <array>
     <string>altstore</string>
     <string>sidestore</string>
+    <string>papercut</string>
   </array>
   <key>LSRequiresIPhoneOS</key>
   <true/>

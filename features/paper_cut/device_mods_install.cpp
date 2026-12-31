@@ -39,6 +39,7 @@
 #include "port/pm64.h"
 #include "port/safe_path.h"
 #include "port/settings.h"
+#include "port/statesync.h"
 #include "port/tr.h"
 #include "settings_ui.h"
 #include "shared/shared.h"
@@ -626,7 +627,7 @@ int OnEvent(const void* sdlEvent) {
             const char* const path = event->drop.data;
             std::error_code error;
             // Only what a mod can come in: this game's own files are dropped here, too (host/src/launcher.cpp).
-            if (path == nullptr || SDL_strncasecmp(path, "papercut:", 9) == 0 ||
+            if (path == nullptr || portIsInviteLink(path) ||
                 (!IsWanted(path) && !stdfs::is_directory(stdfs::u8path(path), error)) || portPm64LinkIsRom(path)) {
                 return 0;
             }

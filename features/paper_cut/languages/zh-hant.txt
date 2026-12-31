@@ -2168,3 +2168,15 @@ The game and its update can stay in two folders, and a RomFS image or a .nup wor
 
 The game no longer closes in rooms where no partner is with Mario.
 在沒有夥伴跟隨瑪利歐的房間裡，遊戲不會再退出。
+
+Get Paper Cut
+取得 Paper Cut
+
+Have the GameCube version, too? Paper Cut is the one for it. This opens its newest release in your browser.
+你也有 GameCube 版嗎？Paper Cut 就是為它而做的。這會在瀏覽器中開啟其最新版本的頁面。
+
+Open Paper Cut
+開啟 Paper Cut
+
+Paper Cut plays the GameCube version. It is on this device already.
+Paper Cut 用於遊玩 GameCube 版。它已在這台裝置上。

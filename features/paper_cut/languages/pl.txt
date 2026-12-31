@@ -2168,3 +2168,15 @@ Gra i jej aktualizacja mogą zostać w dwóch folderach, działa też obraz RomF
 
 The game no longer closes in rooms where no partner is with Mario.
 Gra nie zamyka się już w pomieszczeniach, w których Mario jest bez partnera.
+
+Get Paper Cut
+Pobierz Paper Cut
+
+Have the GameCube version, too? Paper Cut is the one for it. This opens its newest release in your browser.
+Masz też wersję na GameCube? Do niej służy Paper Cut. To otwiera jego najnowsze wydanie w przeglądarce.
+
+Open Paper Cut
+Otwórz Paper Cut
+
+Paper Cut plays the GameCube version. It is on this device already.
+Paper Cut służy do wersji na GameCube. Jest już na tym urządzeniu.

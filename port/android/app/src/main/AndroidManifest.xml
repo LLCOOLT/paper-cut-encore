@@ -24,6 +24,8 @@
         <intent>
             <action android:name="android.intent.action.TTS_SERVICE" />
         </intent>
+        <!-- Paper Cut, for the button on the launcher's About page (SystemBridge.openPaperCut). -->
+        <package android:name="dev.ttyd.port.us" />
     </queries>
 
     <application
@@ -71,12 +73,12 @@
                 android:minWidth="640dp"
                 android:minHeight="360dp"
                 android:gravity="center" />
-            <!-- Invite links, papercut://join/CODE (PaperCutEncoreActivity.takeInvite). -->
+            <!-- Invite links, papercut-encore://join/CODE (PaperCutEncoreActivity.takeInvite). -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
-                <data android:scheme="papercut" android:host="join" />
+                <data android:scheme="papercut-encore" android:host="join" />
             </intent-filter>
             <!-- A controller plugged in by cable is given to the game that is open. -->
             <intent-filter>

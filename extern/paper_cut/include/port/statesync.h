@@ -630,6 +630,9 @@ int portStateSyncAllTravel(void);
  * system: the arguments, an open-URL event, Android's intent). The link's room code (8 characters,
  * no dash), 1; 0 when the text isn't one. The format is 0.4's, unchanged. */
 int portStateSyncInviteCode(const char* url, char* out, size_t size);
+/* what this program's links begin with: "papercut", or another game's own word. Paper Cut's are read by every one. */
+extern const char* gPortInviteScheme;
+int portIsInviteLink(const char* url); /* 1: such a link, whatever it asks for */
 /* the link to this game's room (papercut://join/K7P2-QX9M); 0 when it isn't in one */
 int portStateSyncInviteLink(char* out, size_t size);
 /* The launcher's Online tab: the game about to start goes online once it runs (host: a new room,

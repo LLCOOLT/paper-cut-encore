@@ -22,6 +22,7 @@
 #include "port/resume.h"
 #include "port/settings.h"
 #include "port/soft_crash.h"
+#include "port/statesync.h"
 #include "port/safe_graphics.h"
 #include "port/gpu_start.h"
 #include "port/versions.h"
@@ -124,6 +125,12 @@ struct Report {
 // A report of this game goes to its own project.
 [[maybe_unused]] const bool s_HasIssuesPage = [] {
     gPortIssuesPage = "https://github.com/LLCOOLT/paper-cut-encore/issues";
+    return true;
+}();
+
+// So do its invite links: each program can join only its own rooms.
+[[maybe_unused]] const bool s_HasInviteScheme = [] {
+    gPortInviteScheme = "papercut-encore";
     return true;
 }();
 

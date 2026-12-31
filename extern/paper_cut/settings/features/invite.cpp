@@ -32,12 +32,18 @@
 #include <windows.h>
 #endif
 
+const char* gPortInviteScheme = "papercut";
+
 namespace {
 
 std::mutex sLock; // (Android's link comes on its Java thread)
 std::string sPending;
 
-bool isInvite(const char* url) { return url != nullptr && SDL_strncasecmp(url, "papercut:", 9) == 0; }
+bool begins(const char* url, const char* scheme) {
+  const size_t n = std::strlen(scheme);
+  return SDL_strncasecmp(url, scheme, n) == 0 && url[n] == ':';
+}
+bool isInvite(const char* url) { return url != nullptr && (begins(url, gPortInviteScheme) || begins(url, "papercut")); }
 
 #ifdef _WIN32
 // HKCU\Software\Classes\<name>: a value written only when it isn't already that
@@ -71,7 +77,9 @@ void registerScheme() {
   if (n == 0 || n >= sizeof(exe) / sizeof(exe[0])) {
     return;
   }
-  const std::wstring key = test ? L"Software\\Classes\\papercut-test" : L"Software\\Classes\\papercut";
+  const std::wstring key = std::wstring(L"Software\\Classes\\") +
+                           (test ? std::wstring(L"papercut-test")
+                                 : std::wstring(gPortInviteScheme, gPortInviteScheme + std::strlen(gPortInviteScheme)));
   setValue(key, nullptr, L"URL:Paper Cut invite");
   setValue(key, L"URL Protocol", L"");
   setValue(key + L"\\DefaultIcon", nullptr, std::wstring(L"\"") + exe + L"\",0");
@@ -80,6 +88,8 @@ void registerScheme() {
 #endif
 
 } // namespace
+
+extern "C" int portIsInviteLink(const char* url) { return isInvite(url) ? 1 : 0; }
 
 // The room's code in an invite link (papercut://join/K7P2-QX9M, any case, a
 // dash or none), as the code itself (K7P2QX9M), or 0 when it isn't one.

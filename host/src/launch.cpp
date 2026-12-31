@@ -393,7 +393,7 @@ bool ReadLaunch(int argc, char** argv, Launch* launch, int* exitCode) {
             launch->isChoosing = true;
             continue;
         }
-        if (name.compare(0, 9, "papercut:") == 0) {
+        if (name.compare(0, 16, "papercut-encore:") == 0 || name.compare(0, 9, "papercut:") == 0) {
             // A friend's link to an online room. The game asks once it runs (features/paper_cut/device_start.cpp).
 #ifdef _WIN32
             _putenv_s("PCE_INVITE", arguments[i].c_str());

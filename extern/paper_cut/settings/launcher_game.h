@@ -53,6 +53,17 @@ struct LauncherGame {
   bool isRemake;           // the game is the remake itself: no card to link it in Your games
   bool ownTextOnly;        // it reads no other release's text: no Text language in the language row
   const char* noLinks;     // it can't use any other game yet: said under Your games in place of the lines (nullptr: it can)
+  // the About page's button to the program for another version of the game: that one opened when it is on this device, else
+  // the page to get it from
+  const char* otherLink;      // the page (nullptr: no button)
+  const char* otherGet;       // the button's label while it isn't here, and the line under it
+  const char* otherGetNote;
+  const char* otherOpen;      // the same once it is
+  const char* otherOpenNote;
+  const unsigned char* otherIcon; // its picture beside the button, a PNG of 512 x 512
+  unsigned otherIconSize;
+  bool (*otherIsHere)();      // asked for each frame
+  bool (*otherStart)();       // false: it couldn't (the page is opened)
 };
 const LauncherGame& launcherGame();
 

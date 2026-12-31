@@ -2168,3 +2168,15 @@ Het spel en de update mogen in twee mappen blijven, en een RomFS-image of een .n
 
 The game no longer closes in rooms where no partner is with Mario.
 Het spel sluit niet meer af in kamers waar geen partner bij Mario is.
+
+Get Paper Cut
+Paper Cut downloaden
+
+Have the GameCube version, too? Paper Cut is the one for it. This opens its newest release in your browser.
+Heb je ook de GameCube-versie? Daar is Paper Cut voor. Dit opent de nieuwste versie in je browser.
+
+Open Paper Cut
+Paper Cut openen
+
+Paper Cut plays the GameCube version. It is on this device already.
+Paper Cut speelt de GameCube-versie. Het staat al op dit apparaat.

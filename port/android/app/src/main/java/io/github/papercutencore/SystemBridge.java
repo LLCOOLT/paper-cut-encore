@@ -880,6 +880,32 @@ abstract class SystemBridge extends SDLActivity {
         super.onActivityResult(requestCode, resultCode, data);
     }
 
+    // --- Paper Cut, the app for the GameCube version (features/paper_cut/other_program.cpp) ---
+
+    private static Intent paperCutStart() {
+        final Context context = SDLActivity.getContext();
+        return context == null ? null : context.getPackageManager().getLaunchIntentForPackage("dev.ttyd.port.us");
+    }
+
+    public static int hasPaperCut() {
+        return paperCutStart() != null ? 1 : 0;
+    }
+
+    /** 0: it isn't there, or doesn't start. */
+    public static int openPaperCut() {
+        final Intent start = paperCutStart();
+        if (start == null) {
+            return 0;
+        }
+        try {
+            SDLActivity.getContext().startActivity(start.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+            return 1;
+        } catch (Exception e) {
+            Log.w(TAG, "Paper Cut doesn't start", e);
+            return 0;
+        }
+    }
+
     // --- The app started again, for a setting or for the launcher (features/paper_cut/restart.cpp) ---
 
     private static final String START_FILE = "next_start.txt";

@@ -186,8 +186,8 @@ extern "C" int portOnlineMenuPaste(char* out, int size) {
   if (char* clip = SDL_GetClipboardText()) { // (read only when asked; never sent anywhere)
     std::string text = clip;
     SDL_free(clip);
-    if (text.compare(0, 16, "papercut://join/") == 0) {
-      text = text.substr(16);
+    if (const size_t at = text.find("://join/"); at != std::string::npos && portIsInviteLink(text.c_str())) {
+      text = text.substr(at + 8);
     }
     found = text.size() < 64 ? portonline::strictRoomCode(text.c_str()) : std::string();
   }

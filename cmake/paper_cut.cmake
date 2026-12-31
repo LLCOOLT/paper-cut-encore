@@ -65,6 +65,7 @@ paper_cut_embed(${PAPER_CUT_ASSETS}/fonts/NotoSansSC-Medium-pc.otf portFontNotoS
 paper_cut_embed(${PAPER_CUT_ASSETS}/fonts/NotoSansTC-Medium-pc.otf portFontNotoTc)
 paper_cut_embed(${CMAKE_SOURCE_DIR}/features/paper_cut/icon/encore-512.png portLogo512)
 paper_cut_embed(${CMAKE_SOURCE_DIR}/features/paper_cut/icon/encore-64.rgba portIcon64)
+paper_cut_embed(${PAPER_CUT_ASSETS}/icon/papercut-512.png portPaperCutIcon512)
 paper_cut_embed(${PAPER_CUT_ASSETS}/controllers/gamecontrollerdb.txt portControllerDb)
 paper_cut_embed(${PAPER_CUT_ASSETS}/hd/realesr-animevideov3.pcsr portHdWeights)
 paper_cut_embed(${PAPER_CUT_ASSETS}/gameplay_mods.txt portGameplayModsList)

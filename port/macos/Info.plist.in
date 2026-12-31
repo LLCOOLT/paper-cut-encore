@@ -22,7 +22,7 @@
   <string>@PCE_APP_VERSION@</string>
   <key>CFBundleVersion</key>
   <string>@PCE_APP_BUILD@</string>
-  <!-- Invite links, papercut://join/CODE (features/paper_cut/device_start.cpp). -->
+  <!-- Invite links, papercut-encore://join/CODE (features/paper_cut/device_start.cpp). -->
   <key>CFBundleURLTypes</key>
   <array>
     <dict>
@@ -30,7 +30,7 @@
       <string>Paper Cut invite</string>
       <key>CFBundleURLSchemes</key>
       <array>
-        <string>papercut</string>
+        <string>papercut-encore</string>
       </array>
     </dict>
   </array>

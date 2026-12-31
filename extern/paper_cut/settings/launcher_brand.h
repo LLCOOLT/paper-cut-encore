@@ -56,6 +56,8 @@ void launcherBrandIcon(ImDrawList* dl, ImVec2 min, float size, float time, float
 // The app icon as the platforms show it (port/assets/icon/papercut-512.png: launcherBrandIcon's
 // tile with rounded corners, made by tools/port/make_icons.py), 128 px, for the About page; or none.
 ImTextureID launcherBrandIconTexture();
+// Any such tile, a PNG of 512 x 512, made into a texture once for each call; or none.
+ImTextureID launcherIconTexture(const unsigned char* png, unsigned size);
 
 // The paper look's pointing glove: a white glove pointing right, its fingertip at tip, h tall.
 void launcherBrandGlove(ImDrawList* dl, ImVec2 tip, float h, float alpha);

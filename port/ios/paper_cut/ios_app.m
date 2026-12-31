@@ -98,6 +98,12 @@ void portIosLoadEnv(void) {
     fclose(f);
 }
 
+/* Whether an app here opens such an address; its scheme has to be in the Info.plist's LSApplicationQueriesSchemes. */
+int pceIosCanOpen(const char* address) {
+    NSURL* url = [NSURL URLWithString:@(address)];
+    return url != nil && [UIApplication.sharedApplication canOpenURL:url];
+}
+
 const char* portIosSavesDir(void) {
     return folder(sSaves, sizeof(sSaves), NSDocumentDirectory, @"Saves");
 }

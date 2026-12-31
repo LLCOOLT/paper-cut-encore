@@ -2156,3 +2156,15 @@ Le jeu et sa mise à jour peuvent rester dans deux dossiers, et une image RomFS 
 
 The game no longer closes in rooms where no partner is with Mario.
 Le jeu ne se ferme plus dans les salles où Mario est sans partenaire.
+
+Get Paper Cut
+Obtenir Paper Cut
+
+Have the GameCube version, too? Paper Cut is the one for it. This opens its newest release in your browser.
+Tu as aussi la version GameCube ? Paper Cut est fait pour elle. Ceci ouvre sa dernière version dans ton navigateur.
+
+Open Paper Cut
+Ouvrir Paper Cut
+
+Paper Cut plays the GameCube version. It is on this device already.
+Paper Cut fait tourner la version GameCube. Il est déjà sur cet appareil.

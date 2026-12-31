@@ -585,16 +585,11 @@ void launcherBrandIcon(ImDrawList* dl, ImVec2 o, float s, float time, float px, 
   }
 }
 
-ImTextureID launcherBrandIconTexture() {
-  static ImTextureID tex{};
-  static bool tried = false;
-  if (tried) {
-    return tex;
-  }
-  tried = true;
+ImTextureID launcherIconTexture(const unsigned char* png, unsigned size) {
+  ImTextureID tex{};
   // the shipped 512 px tile, box-filtered to 128 px on the CPU (the GPU would alias it, scaled down
   // that far without mipmaps), colours weighted by their alpha
-  SDL_IOStream* io = SDL_IOFromConstMem(portLogo512, portLogo512_size);
+  SDL_IOStream* io = SDL_IOFromConstMem(png, size);
   SDL_Surface* s = io != nullptr ? SDL_LoadPNG_IO(io, true) : nullptr;
   SDL_Surface* rgba = s != nullptr ? SDL_ConvertSurface(s, SDL_PIXELFORMAT_RGBA32) : nullptr;
   SDL_DestroySurface(s);
@@ -626,5 +621,10 @@ ImTextureID launcherBrandIconTexture() {
     tex = launcherTexture(kOut, kOut, px.data());
   }
   SDL_DestroySurface(rgba);
+  return tex;
+}
+
+ImTextureID launcherBrandIconTexture() {
+  static const ImTextureID tex = launcherIconTexture(portLogo512, portLogo512_size);
   return tex;
 }

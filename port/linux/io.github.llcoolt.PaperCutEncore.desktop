@@ -8,6 +8,6 @@ Icon=io.github.llcoolt.PaperCutEncore
 Terminal=false
 Categories=Game;
 Keywords=paper;mario;ttyd;thousand-year door;switch;
-MimeType=x-scheme-handler/papercut;
+MimeType=x-scheme-handler/papercut-encore;
 StartupWMClass=paper-cut-encore
 PrefersNonDefaultGPU=true

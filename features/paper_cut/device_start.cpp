@@ -11,6 +11,7 @@
 #include "framework/kit.h"
 #include "framework/package.h"
 #include "mod_sets.h"
+#include "other_program.h"
 #include "port/mem_guard.h"
 #include "port/handheld.h"
 #include "port/handheld_pc.h"
@@ -111,17 +112,17 @@ void pce_SetHandheldUp() {
 namespace {
 
 // ---------------------------------------------------------------------------------------------------------------------
-// Invite links, papercut://join/CODE
+// Invite links, papercut-encore://join/CODE
 // ---------------------------------------------------------------------------------------------------------------------
 
 #ifdef _WIN32
-/** Whether the links open this program, or nothing yet: another Paper Cut's stay as they are. */
+/** Whether the links open this program, or nothing yet: another copy's stay as they are. */
 bool AreLinksFree() {
     void* const currentUser = reinterpret_cast<void*>(static_cast<intptr_t>(static_cast<int32_t>(0x80000001)));
     const unsigned long ONLY_TEXT = 2;
     wchar_t command[2048], program[1024];
     unsigned long size = sizeof(command);
-    if (RegGetValueW(currentUser, L"Software\\Classes\\papercut\\shell\\open\\command", nullptr, ONLY_TEXT, nullptr,
+    if (RegGetValueW(currentUser, L"Software\\Classes\\papercut-encore\\shell\\open\\command", nullptr, ONLY_TEXT, nullptr,
                      command, &size) != 0) {
         return true;
     }
@@ -136,6 +137,9 @@ void ReadInvite() {
     }
 #ifdef _WIN32
     const bool isTest = getenv("PCE_HEADLESS") != nullptr || getenv("PCE_FAST") != nullptr;
+    if (!isTest) {
+        paper_cut::ReturnPaperCutLinks();
+    }
     if (!isTest && AreLinksFree()) {
         int count = 0;
         char* none[] = {nullptr};

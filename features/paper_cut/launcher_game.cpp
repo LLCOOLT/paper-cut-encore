@@ -34,9 +34,13 @@
 #include "launcher_look_own.h"
 #include "launcher_onboard.h"
 #include "launcher_popup.h"
+#include "other_program.h"
 #include "port/whats_new.h"
 #include "port/offscreen.h"
 #include "port/tr.h"
+
+extern const unsigned char portPaperCutIcon512[];  // Paper Cut's own (cmake/paper_cut.cmake)
+extern const unsigned int portPaperCutIcon512_size;
 
 namespace {
 
@@ -194,6 +198,15 @@ LauncherGame& GetGame() {
         game.folders = true;
         game.isRemake = true;
         game.noLinks = nullptr;  // Paper Mario 64, Super Paper Mario and Sticker Star have their lines under Your games
+        game.otherLink = "https://github.com/LLCOOLT/paper-cut/releases/latest";
+        game.otherGet = "Get Paper Cut";
+        game.otherGetNote = "Have the GameCube version, too? Paper Cut is the one for it. This opens its newest release in your browser.";
+        game.otherOpen = "Open Paper Cut";
+        game.otherOpenNote = "Paper Cut plays the GameCube version. It is on this device already.";
+        game.otherIcon = portPaperCutIcon512;
+        game.otherIconSize = portPaperCutIcon512_size;
+        game.otherIsHere = paper_cut::HasPaperCut;
+        game.otherStart = paper_cut::OpenPaperCut;
         return game;
     }();
     return s_Game;

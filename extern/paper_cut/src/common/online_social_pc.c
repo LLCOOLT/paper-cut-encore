@@ -463,7 +463,7 @@ int portFriendsInviteLink(int i, char* out, size_t size) {
     if (i < 0 || i >= sFriendCount) {
         return 0;
     }
-    snprintf(out, size, "papercut://join/%.4s-%.4s", sFriends[i].code, sFriends[i].code + 4);
+    snprintf(out, size, "%s://join/%.4s-%.4s", gPortInviteScheme, sFriends[i].code, sFriends[i].code + 4);
     return 1;
 }
 

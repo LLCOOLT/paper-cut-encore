@@ -180,11 +180,11 @@ int portStateSyncJoin(const char* text) {
 }
 
 int portStateSyncInviteCode(const char* url, char* out, size_t size) {
-    // papercut://join/CODE only, whatever comes after a / ? or #.
-    if (url == nullptr || out == nullptr || strncasecmp(url, "papercut:", 9) != 0) {
+    // papercut-encore://join/CODE only, or papercut:// as 0.1.0 made them, whatever comes after a / ? or #.
+    if (url == nullptr || out == nullptr || !portIsInviteLink(url)) {
         return 0;
     }
-    const char* rest = url + 9;
+    const char* rest = strchr(url, ':') + 1;
     rest += strspn(rest, "/");
     if (strncasecmp(rest, "join/", 5) != 0) {
         return 0;
@@ -204,7 +204,7 @@ int portStateSyncInviteLink(char* out, size_t size) {
     if (code.empty()) {
         return 0;
     }
-    return snprintf(out, size, "papercut://join/%s", code.c_str()) < static_cast<int>(size);
+    return snprintf(out, size, "%s://join/%s", gPortInviteScheme, code.c_str()) < static_cast<int>(size);
 }
 
 const char* portStateSyncPlayerName(int player) {

@@ -2156,3 +2156,15 @@ Il gioco e il suo aggiornamento possono stare in due cartelle, e va bene anche u
 
 The game no longer closes in rooms where no partner is with Mario.
 Il gioco non si chiude più nelle stanze in cui Mario è senza compagno.
+
+Get Paper Cut
+Scarica Paper Cut
+
+Have the GameCube version, too? Paper Cut is the one for it. This opens its newest release in your browser.
+Hai anche la versione GameCube? Per quella c'è Paper Cut. Questo apre la sua versione più recente nel tuo browser.
+
+Open Paper Cut
+Apri Paper Cut
+
+Paper Cut plays the GameCube version. It is on this device already.
+Paper Cut è per la versione GameCube. È già su questo dispositivo.

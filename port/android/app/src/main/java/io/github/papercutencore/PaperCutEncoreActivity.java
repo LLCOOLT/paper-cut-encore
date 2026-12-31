@@ -112,10 +112,10 @@ public class PaperCutEncoreActivity extends SystemBridge {
         takeInvite(getIntent());
     }
 
-    /** A friend's invite link, papercut://join/CODE, goes to the game as a dropped file does (features/paper_cut/device_start.cpp). */
+    /** A friend's invite link, papercut-encore://join/CODE, goes to the game as a dropped file does (features/paper_cut/device_start.cpp). */
     private static void takeInvite(Intent intent) {
         if (intent != null && Intent.ACTION_VIEW.equals(intent.getAction()) && intent.getData() != null
-                && "papercut".equals(intent.getData().getScheme())) {
+                && "papercut-encore".equals(intent.getData().getScheme())) {
             onNativeDropFile(intent.getDataString());
         }
     }

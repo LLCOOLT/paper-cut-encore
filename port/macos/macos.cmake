@@ -54,7 +54,8 @@ target_link_libraries(paper-cut-encore PRIVATE
   "-framework GameController"
   "-framework CoreHaptics"
   "-framework ForceFeedback"
-  "-framework Carbon")
+  "-framework Carbon"
+  "-framework CoreServices")
 
 # Bundle extern/core's launcher assets (matching FindAssetsFolder() in host/src/launcher.cpp) and features/*.txt.
 add_custom_command(TARGET paper-cut-encore POST_BUILD

@@ -357,6 +357,18 @@ int portAndroidOpenFd(const char* uri) {
     return fd;
 }
 
+int pceAndroidHasPaperCut(void) {
+    int isHere = 0;
+    callTree("hasPaperCut", "()I", nullptr, &isHere);
+    return isHere == 1;
+}
+
+int pceAndroidOpenPaperCut(void) {
+    int isOpen = 0;
+    callTree("openPaperCut", "()I", nullptr, &isOpen);
+    return isOpen == 1;
+}
+
 }  // extern "C"
 
 /** Starts the app in a new process with these arguments, one a line, and has this one ended (restart.cpp). */
