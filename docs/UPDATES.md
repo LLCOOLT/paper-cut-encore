@@ -7,6 +7,7 @@ automatically** (off by default).
 | Platform | What happens |
 |---|---|
 | Windows, macOS, Linux | **Download and install** fetches the package, compares it with the release's `SHA256SUMS.txt` and puts it in place at the next start |
+| AppImage, Flatpak | AppImageUpdate fetches the next AppImage; for a Flatpak, install the newer file |
 | Android | The package is fetched and checked the same way, then Android's own installer asks |
 | iPhone, iPad | AltStore or SideStore does it, with the source from [INSTALL.md](INSTALL.md#iphone) |
 | Started from RecompLauncher | The launcher keeps Paper Cut Encore up to date |

@@ -1160,6 +1160,19 @@
 			#undef AS_NO_THISCALL_FUNCTOR_METHOD
 			#define AS_SOFTFP
 			#define AS_CALLEE_DESTROY_OBJ_BY_VAL
+		#elif ENCORE && defined(__x86_64__)
+			// 64-bit Intel and AMD processors (Chromebooks): the same as on Linux
+			#define AS_X64_GCC
+			#undef AS_NO_THISCALL_FUNCTOR_METHOD
+			#define HAS_128_BIT_PRIMITIVES
+			#define SPLIT_OBJS_BY_MEMBER_TYPES
+			#define AS_LARGE_OBJS_PASSED_BY_REF
+			#define AS_LARGE_OBJ_MIN_SIZE 5
+			#undef CDECL_RETURN_SIMPLE_IN_MEMORY
+			#undef STDCALL_RETURN_SIMPLE_IN_MEMORY
+			#undef THISCALL_RETURN_SIMPLE_IN_MEMORY
+			#undef STDCALL
+			#define STDCALL
 		#elif defined(__aarch64__) || defined(__LP64__)
 			#define AS_ARM64
 			#undef STDCALL

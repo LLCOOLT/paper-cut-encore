@@ -6,7 +6,7 @@ The Thousand-Year Door runs on. It is not an emulator and contains no game data.
 What you need
 - Windows 10 or later (64-bit), Linux, macOS 13 or later, Android 9 or later or iOS 15 or later, with a graphics chip that has
   Vulkan 1.3 (on Apple's devices, Metal). Many older phones and graphics cards don't have it and can't run it.
-  Windows is tested the most. Mac and iPhone are hardly tested, Android only in an emulator; on Linux the game has not been played.
+  Windows is tested the most. Mac and iPhone are hardly tested, Android only in an emulator; on Linux the game has hardly been played.
 - Your own copy of the game, version 1.0.0 or 1.0.1: its RomFS, extracted into a folder, as one plain image (romfs.bin) or
   in a .nup file made from your copy, which needs no keys.
   The game and its update can be two folders: add the game's, then the update's. Paper Cut Encore asks for no console keys,

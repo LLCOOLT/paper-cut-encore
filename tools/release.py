@@ -4,7 +4,7 @@ usage: release.py VERSION [--build build-win] [--shader-tool local/shaders/aot/S
        release.py --check          only recomplauncher.json, against the program's own options and exit codes
 
 VERSION has to be the one in game/include/encore/version.h. Output: OUT/paper-cut-encore-VERSION-windows-x64.zip and
-OUT/SHA256SUMS.txt. The script stops when something would go into the package that must not: anything of the game's, keys,
+OUT/SHA256SUMS.txt. With a build and a shader tool for ARM64 it is ...-windows-arm64.zip, whose line is added to that file. The script stops when something would go into the package that must not: anything of the game's, keys,
 translated shaders, or the name of this computer's user. With --game, the folder of your own copy, the programs are also
 searched for pieces of the game's files."""
 import argparse, struct, hashlib, importlib, json, os, re, subprocess, sys, tempfile, zipfile
@@ -84,6 +84,11 @@ def check_profile():
     if profile['start']['program'] != PROGRAMS or profile['prepare']['program'] != PROGRAMS: bad.append('the programs are called ' + ', '.join(PROGRAMS))
     if bad: stop('recomplauncher.json: ' + '; '.join(bad))
     print('recomplauncher.json: %d settings and %d exit codes, as in the program' % (len(profile['settings']), len(codes)))
+
+
+def processor(name, data):
+    kind = struct.unpack_from('<H', data, struct.unpack_from('<I', data, 0x3c)[0] + 4)[0]
+    return {0x8664: 'x64', 0xaa64: 'arm64'}.get(kind) or stop('%s is for a processor that no package is for' % name)
 
 
 def windowed(data):
@@ -166,6 +171,8 @@ def main():
         files[PROGRAM] = windowed(read(stripped, 'rb'))
     if version.encode() not in files[PROGRAM]: stop('the program was built before the version was changed')
     files[SHADER_TOOL] = read(o.shader_tool, 'rb')
+    kind = processor(PROGRAM, files[PROGRAM])
+    if processor(SHADER_TOOL, files[SHADER_TOOL]) != kind: stop('the program and the shader tool are for two kinds of processor')
     for path in tracked('features'):
         if path.endswith(FEATURE_FILES) and os.path.exists(ROOT + '/' + path): files[path] = read(path, 'rb')
     for name, path in (('README.md', 'README.md'), ('LICENSE.txt', 'LICENSE'), ('HOW TO PLAY.txt', 'docs/HOW_TO_PLAY.txt'), ('recomplauncher.json', 'recomplauncher.json')):
@@ -179,13 +186,13 @@ def main():
     else: print('not compared with the game\'s files; do that before publishing: --game FOLDER')
 
     out = os.path.join(ROOT, o.out); os.makedirs(out, exist_ok=True)
-    package = 'paper-cut-encore-%s-windows-x64.zip' % version
+    package = 'paper-cut-encore-%s-windows-%s.zip' % (version, kind)
     with zipfile.ZipFile(out + '/' + package, 'w', zipfile.ZIP_DEFLATED, compresslevel=9) as z:
         for name in sorted(files):  # the same date in every file: the same input makes the same package
             info = zipfile.ZipInfo(name, (2026, 1, 1, 0, 0, 0)); info.compress_type = zipfile.ZIP_DEFLATED; info.external_attr = 0o644 << 16
             z.writestr(info, files[name])
     digest = hashlib.sha256(read(out + '/' + package, 'rb')).hexdigest()
-    with open(out + '/SHA256SUMS.txt', 'w', newline='\n') as f:
+    with open(out + '/SHA256SUMS.txt', 'w' if kind == 'x64' else 'a', newline='\n') as f:
         for name in [package] + update_delta.make(out + '/' + package, o.delta_from):
             f.write('%s  %s\n' % (hashlib.sha256(read(out + '/' + name, 'rb')).hexdigest(), name))
     print('%s: %d files, %.1f MB\nSHA-256 %s' % (out + '/' + package, len(files), os.path.getsize(out + '/' + package) / 1e6, digest))

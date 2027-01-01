@@ -101,17 +101,17 @@ static asQWORD __attribute__((noinline)) X64_CallFunction(const asQWORD *args, i
 	// Push the stack parameters, i.e. the arguments that won't be loaded into registers
 		"  movq %%rcx, %%rsi \n"
 		"  testl %%esi, %%esi \n"
-		"  jle endstack \n"
+		"  jle 2f \n"
 		"  subl $1, %%esi \n"
 		"  xorl %%edx, %%edx \n"
 		"  leaq 8(, %%rsi, 8), %%rcx \n"
-		"loopstack: \n"
+		"1: \n"
 		"  movq 112(%%r10, %%rdx), %%rax \n"
 		"  pushq %%rax \n"
 		"  addq $8, %%rdx \n"
 		"  cmpq %%rcx, %%rdx \n"
-		"  jne loopstack \n"
-		"endstack: \n"
+		"  jne 1b \n"
+		"2: \n"
 
 	// Populate integer and floating point parameters
 		"  movq %%r10, %%rax \n"
@@ -146,16 +146,16 @@ static asQWORD __attribute__((noinline)) X64_CallFunction(const asQWORD *args, i
 	// Put return value in retQW1 and retQW2, using either RAX:RDX or XMM0:XMM1 depending on type of return value
 		"  movl %5, %%ecx \n"
 		"  testb %%cl, %%cl \n"
-		"  je intret \n"
+		"  je 3f \n"
 		"  lea %3, %%rax \n"
 		"  movq %%xmm0, (%%rax) \n"
 		"  lea %4, %%rdx \n"
 		"  movq %%xmm1, (%%rdx) \n"
-		"  jmp endcall \n"
-		"intret: \n"
+		"  jmp 4f \n"
+		"3: \n"
 		"  movq %%rax, %3 \n"
 		"  movq %%rdx, %4 \n"
-		"endcall: \n"
+		"4: \n"
 
 		: : "g" ((asQWORD)cnt), "g" (args), "g" (func), "m" (retQW1), "m" (retQW2), "m" (returnFloat)
 		: "%xmm0", "%xmm1", "%xmm2", "%xmm3", "%xmm4", "%xmm5", "%xmm6", "%xmm7", 

@@ -75,6 +75,11 @@ endif()
 if(PCE_PROCESSOR MATCHES ";")
   message(FATAL_ERROR "One processor for each build: tools/release_others.py joins two apps for Macs into one")
 endif()
+if(APPLE AND PCE_PROCESSOR STREQUAL "x86_64")
+  # Apple's compiler passes an object that can be copied plainly, but not moved, by an older rule here: on the stack, not by its
+  # address. The scripts' engine calls with the address, as all other systems have it (as::ContextHandle, for one).
+  add_compile_options($<$<COMPILE_LANGUAGE:CXX,OBJCXX>:-fclang-abi-compat=latest>)
+endif()
 if(NOT PCE_PROCESSOR MATCHES "^(aarch64|arm64|ARM64)$")
   # Scripts keep vectors at addresses that are multiples of 4 or 8. The console's processor does not mind; here the
   # compiler must not use the instructions that need multiples of 16.
@@ -158,7 +163,7 @@ endforeach()
 add_library(sdk OBJECT ${SDK_SOURCES})
 target_link_libraries(sdk PUBLIC pce_settings)
 target_include_directories(sdk PRIVATE sdk/src extern/stb extern/opus/include ${PCE_VULKAN_INCLUDE_DIRS})
-if(APPLE)
+if(APPLE OR (WIN32 AND PCE_PROCESSOR MATCHES "^(aarch64|arm64|ARM64)$"))  # (sdk/include/pce/prefix.h says why)
   target_compile_options(sdk PRIVATE "-Dstatic_assert(...)=")
 endif()
 

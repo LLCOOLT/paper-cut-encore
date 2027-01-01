@@ -129,11 +129,17 @@ set_source_files_properties(${PAPER_CUT}/settings/features/discord.cpp PROPERTIE
 # RecompLauncher's achievements: this game's name in its catalogue.
 set_source_files_properties(${PAPER_CUT}/src/common/recomp_ach_pc.c PROPERTIES
   COMPILE_DEFINITIONS "PORT_RECOMP_GAME=\"paper-cut-encore\"")
-# Newer versions: this game's releases, packages and program, and what lies beside the program and is the player's.
+# Newer versions: this game's releases, packages and program, and what lies beside the program and is the player's. Each kind of
+# Mac has a package of its own.
+if(PCE_PROCESSOR MATCHES "^(aarch64|arm64|ARM64)$")
+  set(PCE_UPDATE_MAC arm64)
+else()
+  set(PCE_UPDATE_MAC x64)
+endif()
 set_source_files_properties(${PAPER_CUT}/settings/features/update_check.cpp PROPERTIES
   COMPILE_DEFINITIONS "PORT_UPDATE_REPOSITORY=\"LLCOOLT/paper-cut-encore\"")
 set_source_files_properties(${PAPER_CUT}/settings/features/update_install.cpp PROPERTIES
-  COMPILE_DEFINITIONS "PORT_UPDATE_PACKAGE=\"paper-cut-encore\";PORT_UPDATE_PROGRAM=\"$<IF:$<PLATFORM_ID:Windows>,Paper Cut Encore,paper-cut-encore>\";PORT_UPDATE_KEEPS=\"data/save/mods\";PORT_UPDATE_MAC=\"arm64\"")
+  COMPILE_DEFINITIONS "PORT_UPDATE_PACKAGE=\"paper-cut-encore\";PORT_UPDATE_PROGRAM=\"$<IF:$<PLATFORM_ID:Windows>,Paper Cut Encore,paper-cut-encore>\";PORT_UPDATE_KEEPS=\"data/save/mods\";PORT_UPDATE_MAC=\"${PCE_UPDATE_MAC}\"")
 # Its own entry in Steam: Paper Cut's stays.
 # A build for trying out says so in its reports (game/include/encore/version.h): -DPCE_VERSION_SUFFIX=-test1
 set(PCE_VERSION_SUFFIX "" CACHE STRING "What stands behind the version in reports")
@@ -142,6 +148,9 @@ set_source_files_properties(features/paper_cut/platform.cpp features/paper_cut/f
 set_source_files_properties(${PAPER_CUT}/settings/features/steam_shortcut.cpp PROPERTIES COMPILE_DEFINITIONS "PORT_STEAM_NAME=\"Paper Cut Encore\"")
 target_compile_definitions(paper_cut PRIVATE PORT_CLOUD_SYNC=1)  # saves through a folder that a cloud's program keeps
 if(WIN32)
+  # Two shared files use the C library's functions without naming its header, which for ARM64 no other header brings along.
+  set_source_files_properties(${PAPER_CUT}/settings/features/steam_shortcut.cpp ${PROJECT_SOURCE_DIR}/extern/core/src/online/relay_socket.cpp
+    PROPERTIES COMPILE_OPTIONS "-include;stdlib.h")
   # A key's name on the player's keyboard comes from Windows itself (host/src/hotkeys.cpp): the game's window is not one of SDL's.
   set_source_files_properties(${PAPER_CUT}/settings/key_layout.cpp PROPERTIES COMPILE_DEFINITIONS "SDL_GetKeyFromScancode=pce_GetLetterAtPlace")
   target_compile_definitions(paper_cut PRIVATE _WIN32_WINNT=0x0A00 NOMINMAX _CRT_SECURE_NO_WARNINGS=1)
@@ -162,6 +171,10 @@ file(GLOB PAPER_CUT_TLS_SOURCES CONFIGURE_DEPENDS ${PROJECT_SOURCE_DIR}/extern/m
 target_sources(paper_cut PRIVATE ${PAPER_CUT_TLS_SOURCES})
 target_include_directories(paper_cut PRIVATE extern/mbedtls/include)
 set_source_files_properties(${PAPER_CUT_TLS_SOURCES} PROPERTIES INCLUDE_DIRECTORIES ${PROJECT_SOURCE_DIR}/extern/mbedtls/library)
+if(CMAKE_SYSTEM_NAME STREQUAL "Linux" AND PCE_PROCESSOR MATCHES "^(aarch64|arm64|ARM64)$")
+  # (the system's elf.h, where the C library has these names from, is hidden behind the game's, sdk/include/elf.h)
+  set_source_files_properties(${PROJECT_SOURCE_DIR}/extern/mbedtls/library/aesce.c PROPERTIES COMPILE_OPTIONS "-include;linux/auxvec.h")
+endif()
 target_compile_definitions(paper_cut PRIVATE PORT_ONLINE_WS=1)
 # The direct way between two games of a room (src/common/online_ice_pc.c): libjuice as it is, but for agent.c, which is Paper Cut's with
 # a relay-only mode that keeps a player's address from the others (extern/libjuice/paper_cut/README.md). The same release as Paper Cut's.

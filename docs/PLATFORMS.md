@@ -6,12 +6,13 @@ comes with any download.
 | Platform | How | Status |
 | --- | --- | --- |
 | Windows x64 | the zip | played and tested the most |
-| Windows on ARM (Snapdragon X and others) | the x64 zip, under Windows' emulation | untested |
-| macOS (Apple silicon) | the zip | hardly tested; not for Macs with an Intel processor |
-| Linux x64 | the tar.gz | builds; the game has not been played there |
-| Linux ARM64 (Raspberry Pi 5, Asahi Linux, Snapdragon laptops) | the build files allow it | untested |
+| Windows on ARM (Snapdragon X and others) | the arm64 zip | untested on a device |
+| macOS (Apple silicon) | the arm64 zip | hardly tested |
+| macOS (Intel) | the x64 zip | tried on a Mac with Apple silicon only, untested on a device |
+| Linux x64 | the tar.gz, the AppImage or the Flatpak (glibc 2.35 or newer: Ubuntu 22.04, SteamOS) | hardly tested |
+| Linux ARM64 (Raspberry Pi 5, Asahi Linux, Snapdragon laptops) | the same for arm64 | untested on a device |
 | Android phones, tablets and handhelds | the APK | tested in an emulator, untested on a device |
-| Android TV / Google TV, Meta Quest, Chromebooks | the same APK, sideloaded | untested |
+| Android TV / Google TV, Meta Quest, Chromebooks | the same APK, sideloaded; Chromebooks with an Intel or AMD processor take the x86_64 one | untested |
 | iPhone and iPad | the IPA through AltStore or SideStore | iPhone hardly tested; iPad untested |
 | Steam Deck and Steam | General > More > Add to Steam: [STEAM_DECK.md](STEAM_DECK.md) | untested on a Deck |
 

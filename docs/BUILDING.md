@@ -46,12 +46,27 @@ Then the program:
     "$PCE_NINJA" -C build-win objects
     python tools/link.py
 
+### Windows on ARM
+
+The same llvm-mingw builds for ARM64, on any PC:
+
+    . tools/env.sh; export PCE_ARCH=aarch64
+    "$PCE_CMAKE" -S extern/SDL -B build-winarm-sdl3 -G Ninja -DCMAKE_MAKE_PROGRAM="$PCE_NINJA" -DCMAKE_TOOLCHAIN_FILE="$PWD/cmake/mingw-arm64.cmake" -DCMAKE_BUILD_TYPE=Release -DSDL_SHARED=OFF -DSDL_STATIC=ON
+    "$PCE_NINJA" -C build-winarm-sdl3 SDL3-static
+    "$PCE_CMAKE" -S . -B build-winarm -G Ninja -DCMAKE_MAKE_PROGRAM="$PCE_NINJA" -DCMAKE_TOOLCHAIN_FILE=cmake/mingw-arm64.cmake -DCMAKE_BUILD_TYPE=Dev
+    "$PCE_NINJA" -C build-winarm objects
+    python tools/link.py build-winarm
+
+Its shader tool: `sh tools/shaders/package.sh win-arm64`, which needs Visual Studio's ARM64 build tools.
+
 ## macOS
 
 Needs Xcode (or its Command Line Tools), CMake, Ninja, and MoltenVK 1.3 or newer (from the Vulkan SDK or Homebrew; `-DPCE_MOLTENVK_LIB=FILE` names another).
 
     cmake -S . -B build-macos -G Ninja -DCMAKE_TOOLCHAIN_FILE=cmake/macos.cmake -DCMAKE_BUILD_TYPE=RelWithDebInfo
     ninja -C build-macos
+
+For Macs with an Intel processor add `-DCMAKE_OSX_ARCHITECTURES=x86_64`, in a build folder of its own; the shader tool is `osx-x64`.
 
 ## iOS and iPadOS
 
@@ -74,6 +89,8 @@ Needs Clang 17 or newer with lld, libc++ and libc++abi as static libraries (`lib
 
     cmake -S . -B build-linux -G Ninja -DCMAKE_TOOLCHAIN_FILE=cmake/linux-clang.cmake -DCMAKE_BUILD_TYPE=Dev
     ninja -C build-linux
+
+`-DPCE_ARM_SYSROOT=FOLDER` builds for ARM64 on a PC (`cmake/linux-clang.cmake`); the shader tool is `linux-arm64`.
 
 ## Android
 

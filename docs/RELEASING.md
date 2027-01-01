@@ -7,7 +7,7 @@ Releases are on this repository's [Releases](https://github.com/LLCOOLT/paper-cu
 1. **The version.** Set `PCE_VERSION` in `game/include/encore/version.h`, in the form 1.2.3. All systems take theirs from there; phones also get a build number made of it, which has to grow with each release. Say what is new: a line for each headline in `features/paper_cut/whats_new.cpp` and on the launcher's card (`launcherNews` in `features/paper_cut/launcher_game.cpp`), and the notes in `docs/release_notes/VERSION.md`. Commit all of it.
 2. **The program.** Build and link it from a clean checkout with its submodules, as [BUILDING.md](BUILDING.md#windows) says. Configure it with `-DPCE_PACKAGE=ON`, which leaves the names of your folders out of it.
 3. **The shader tool,** once for each change to `tools/shaders`: `sh tools/shaders/package.sh`. If the change makes other shaders than before, raise the number of `STAMP` in `host/src/prepare.cpp`, so that every player's are made again.
-4. **The package:** `python tools/release.py 1.2.3 --game <your own game folder>`. It makes `dist/paper-cut-encore-1.2.3-windows-x64.zip` and `dist/SHA256SUMS.txt`.
+4. **The package:** `python tools/release.py 1.2.3 --game <your own game folder>`. It makes `dist/paper-cut-encore-1.2.3-windows-x64.zip` and `dist/SHA256SUMS.txt`. Then the one for ARM64: the same with `--build` and `--shader-tool` naming those for it ([BUILDING.md](BUILDING.md#windows-on-arm)).
 5. **Try it** as a player would, from another folder and with an empty data folder: `"Paper Cut Encore.exe" --prepare --game=<folder>`, then the same without `--prepare`.
 6. **The other systems,** as below.
 7. Make a draft release with the tag `v1.2.3`, upload the packages, `SHA256SUMS.txt` and `altstore-source.json`, paste the notes, publish. Keep the build folder: crash dumps can only be read with it.
@@ -25,10 +25,13 @@ Each is built on its own system as [BUILDING.md](BUILDING.md) says, with the sha
 | iOS and iPadOS | `release_others.py ios build-ios/paper-cut-encore.app` | none: AltStore and SideStore sign it for each player. It also writes `altstore-source.json` |
 | Android | `release_others.py android port/android/app/build/outputs/apk/release/app-release.apk`, once for each processor | your key, below |
 
+### Linux
+
+A program runs only where the C library is as new as the one it was built with, so build on Ubuntu 22.04. `tools/linux_packages.py` then makes the AppImage and the Flatpak from the zip, for each processor.
+
 ### macOS
 
-The app is for Macs with Apple silicon only, and looks for `...-macos-arm64.zip` when it asks for updates. The Intel build isn't ready: it crashes in the
-first town. Once it works, the script joins both apps into one, and `PORT_UPDATE_MAC` in `cmake/paper_cut.cmake` has to become `universal`.
+There is an app for each kind of Mac, and each looks for its own package when it asks for updates: `...-macos-arm64.zip` and `...-macos-x64.zip`. Run the script once for each.
 
 Without a "Developer ID" the script signs the app for nobody ("ad hoc"), which a Mac with Apple silicon needs to start it at all. Players then have to allow it once in the system's settings. With a paid developer account, sign and notarize before the script packs it:
 

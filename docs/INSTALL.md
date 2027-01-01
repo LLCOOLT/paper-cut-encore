@@ -35,10 +35,16 @@ Get it from
 | You have | Download | Then |
 |---|---|---|
 | Windows PC | `paper-cut-encore-<version>-windows-x64.zip` | Unzip it anywhere and start `Paper Cut Encore.exe`. |
+| Windows PC with an ARM processor (Snapdragon X) | `paper-cut-encore-<version>-windows-arm64.zip` | The same. |
 | Mac with Apple silicon (M1 or newer) | `paper-cut-encore-<version>-macos-arm64.zip` | Unzip it and open `Paper Cut Encore.app`. |
+| Mac with an Intel processor | `paper-cut-encore-<version>-macos-x64.zip` | The same. |
 | Linux PC | `paper-cut-encore-<version>-linux-x64.tar.gz` | Unpack it and start `paper-cut-encore`. |
+| Linux PC, one file | `Paper_Cut_Encore-<version>-x86_64.AppImage` | Allow it to run (`chmod +x`) and start it. |
+| Linux PC, Flatpak | `paper-cut-encore-<version>-linux-x64.flatpak` | `flatpak install --user` with the file's name. |
+| Linux on ARM (Raspberry Pi 5, Asahi) | the same three with `arm64` or `aarch64` in the name | The same. |
 | Steam Deck | `paper-cut-encore-<version>-linux-x64.tar.gz` | See [Steam Deck](#steam-deck) below. |
 | Android | `paper-cut-encore-<version>-android-arm64.apk` | Open it to install (allow "Install unknown apps" when asked). |
+| Chromebook with an Intel or AMD processor | `paper-cut-encore-<version>-android-x86_64.apk` | The same. |
 | iPhone, iPad | `paper-cut-encore-<version>-ios-unsigned.ipa` | See [iPhone](#iphone) below. |
 
 Every download plays both versions of the game. On phones and tablets the app is called **PC Encore**. `SHA256SUMS.txt` on the same page has a checksum for each file.
