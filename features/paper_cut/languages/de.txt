@@ -2130,6 +2130,21 @@ Gefunden: %s, mit Vulkan %s.
 Its driver lacks: %s.
 Ihrem Treiber fehlt: %s.
 
+The GPU driver "%s" isn't used any more, because it didn't start properly. To try it again, pick it in Settings > Graphics > GPU driver.
+Der GPU-Treiber "%s" wird nicht mehr verwendet, weil er nicht richtig gestartet ist. Um ihn erneut zu versuchen, wähle ihn unter Einstellungen > Grafik > GPU-Treiber.
+
+The GPU driver "%s" can't run this game. Pick another one in Settings > Graphics > GPU driver.
+Der GPU-Treiber "%s" kann dieses Spiel nicht ausführen. Wähle einen anderen unter Einstellungen > Grafik > GPU-Treiber.
+
+An Adreno graphics chip may get Vulkan 1.3 from a GPU driver of your own, such as Turnip. Turn on "Custom GPU driver" in the settings, then pick one in Settings > Graphics > GPU driver. That is at your own risk.
+Ein Adreno-Grafikchip kann Vulkan 1.3 eventuell durch einen eigenen GPU-Treiber wie Turnip bekommen. Schalte in den Einstellungen "Eigener GPU-Treiber" ein und wähle dann einen unter Einstellungen > Grafik > GPU-Treiber. Das geschieht auf eigene Gefahr.
+
+The graphics couldn't be started this time (%s). Close other apps and programs, then try again. If this comes back, restart your device.
+Die Grafik konnte diesmal nicht gestartet werden (%s). Schließe andere Apps und Programme und versuche es noch einmal. Kommt das wieder, starte dein Gerät neu.
+
+Android doesn't let Paper Cut Encore read your game's files. Allow it the access to all files in Android's settings, then try again.
+Android lässt Paper Cut Encore die Dateien deines Spiels nicht lesen. Erlaube ihm in den Einstellungen von Android den Zugriff auf alle Dateien und versuche es noch einmal.
+
 On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it.
 Auf einem Handy oder Tablet kann nur ein Update des Systems einen neueren Treiber bringen, und viele ältere bekommen nie eins.
 
@@ -2148,14 +2163,14 @@ Die Einstellungen von Paper Cut Encore: das Zahnrad im Startmenü, oder {SETTING
 Paper Cut Encore's settings: the gear in the Start menu, or the three-bar button.
 Die Einstellungen von Paper Cut Encore: das Zahnrad im Startmenü, oder die Drei-Striche-Taste.
 
-Menus in Traditional Chinese, and fan translations of the game under Text language.
-Menüs auf traditionellem Chinesisch, und Fan-Übersetzungen des Spiels unter Textsprache.
+On Android, the game no longer closes when a mode shows its results.
+Auf Android schließt sich das Spiel nicht mehr, wenn ein Modus seine Ergebnisse zeigt.
 
-The game and its update can stay in two folders, and a RomFS image or a .nup works too.
-Das Spiel und sein Update können in zwei Ordnern bleiben, und ein RomFS-Abbild oder eine .nup geht auch.
+It opens again on phones with a font it couldn't read.
+Es öffnet sich wieder auf Handys mit einer Schriftart, die es nicht lesen konnte.
 
-The game no longer closes in rooms where no partner is with Mario.
-Das Spiel schließt sich nicht mehr in Räumen, in denen kein Partner bei Mario ist.
+On Android, leaving the game while it starts no longer drops the GPU driver you picked.
+Auf Android geht der gewählte GPU-Treiber nicht mehr verloren, wenn du das Spiel beim Starten verlässt.
 
 Get Paper Cut
 Paper Cut holen
@@ -2168,3 +2183,6 @@ Paper Cut öffnen
 
 Paper Cut plays the GameCube version. It is on this device already.
 Paper Cut spielt die GameCube-Version. Es ist schon auf diesem Gerät.
+
+A report is ready in the settings, under "%s".
+Ein Bericht liegt in den Einstellungen bereit, unter "%s".

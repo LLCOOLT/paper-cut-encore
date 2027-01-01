@@ -2,6 +2,7 @@
   "format": 1,
   "game": "paper-cut-encore",
   "source": "events",
+  "console": "switch",
   "versions": ">=0.1.0",
   "achievements": [
     {"id": 1, "title": "A Paper Adventure", "description": "Finish the prologue.", "points": 5, "type": "progression", "event": "prologue", "icon": "map:gold"},

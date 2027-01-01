@@ -2142,6 +2142,21 @@ Found: %s, with Vulkan %s.
 Its driver lacks: %s.
 它的驅動程式缺少：%s。
 
+The GPU driver "%s" isn't used any more, because it didn't start properly. To try it again, pick it in Settings > Graphics > GPU driver.
+GPU驅動「%s」沒有正常啟動，因此不再使用。若要再次嘗試，請在 設定 > 圖形 > GPU驅動 中選擇它。
+
+The GPU driver "%s" can't run this game. Pick another one in Settings > Graphics > GPU driver.
+GPU驅動「%s」無法執行此遊戲。請在 設定 > 圖形 > GPU驅動 中選擇其他驅動。
+
+An Adreno graphics chip may get Vulkan 1.3 from a GPU driver of your own, such as Turnip. Turn on "Custom GPU driver" in the settings, then pick one in Settings > Graphics > GPU driver. That is at your own risk.
+Adreno 圖形晶片有時可以透過 Turnip 等自訂GPU驅動獲得 Vulkan 1.3。請在設定中開啟「自訂GPU驅動」，然後在 設定 > 圖形 > GPU驅動 中選擇一個。風險自負。
+
+The graphics couldn't be started this time (%s). Close other apps and programs, then try again. If this comes back, restart your device.
+這次無法啟動圖形（%s）。請關閉其他應用程式，然後再試一次。如果再次出現，請重新啟動裝置。
+
+Android doesn't let Paper Cut Encore read your game's files. Allow it the access to all files in Android's settings, then try again.
+Android 不允許 Paper Cut Encore 讀取你的遊戲檔案。請在 Android 設定中允許它存取所有檔案，然後再試一次。
+
 On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it.
 在手機或平板上，只有系統更新才能帶來更新的驅動程式，許多舊裝置永遠不會得到。
 
@@ -2160,14 +2175,14 @@ Paper Cut Encore的設定：開始選單裡的齒輪，或{SETTINGS}。
 Paper Cut Encore's settings: the gear in the Start menu, or the three-bar button.
 Paper Cut Encore的設定：開始選單裡的齒輪，或三橫線按鈕。
 
-Menus in Traditional Chinese, and fan translations of the game under Text language.
-新增繁體中文選單，並可在「文字語言」中選擇玩家製作的遊戲翻譯。
+On Android, the game no longer closes when a mode shows its results.
+在 Android 上，模式顯示結果時遊戲不再關閉。
 
-The game and its update can stay in two folders, and a RomFS image or a .nup works too.
-遊戲本體和更新可以分別放在兩個資料夾裡，也可以使用RomFS映像或.nup檔案。
+It opens again on phones with a font it couldn't read.
+在帶有無法讀取的字型的手機上，遊戲又能開啟了。
 
-The game no longer closes in rooms where no partner is with Mario.
-在沒有夥伴跟隨瑪利歐的房間裡，遊戲不會再退出。
+On Android, leaving the game while it starts no longer drops the GPU driver you picked.
+在 Android 上，啟動時離開遊戲不再會棄用你選擇的 GPU 驅動程式。
 
 Get Paper Cut
 取得 Paper Cut
@@ -2180,3 +2195,6 @@ Open Paper Cut
 
 Paper Cut plays the GameCube version. It is on this device already.
 Paper Cut 用於遊玩 GameCube 版。它已在這台裝置上。
+
+A report is ready in the settings, under "%s".
+設定的「%s」裡有一份報告。

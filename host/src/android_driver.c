@@ -7,7 +7,8 @@
  * Everything else goes to the real dlopen.
  *
  * This game has nothing but Vulkan, so a driver that makes no device ends the start. The "starting=" line in the state file is on
- * storage by then, and the next start uses the device's own driver and says so.
+ * storage by then, and the next start uses the device's own driver and says so. An app that was put away or closed while it started
+ * says nothing about the driver: the line is off storage for as long as it is out of sight.
  *
  * Unproven: neither built nor run yet. The PC this was written on has no Android tools and no Adreno. */
 #include "port/gpu_driver.h"
@@ -24,11 +25,14 @@
 #include <dlfcn.h>
 #include <errno.h>
 #include <jni.h>
+#include <pthread.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <sys/stat.h>
 #include <unistd.h>
+#define VK_NO_PROTOTYPES
+#include <vulkan/vulkan.h>
 
 void* __real_dlopen(const char* name, int flags);
 int __real_dlclose(void* handle);
@@ -44,7 +48,9 @@ static int sWhy = PORT_GPU_DRIVER_WHY_PICKED;
 static int sBlamed; /* the last run ended while such a driver started */
 static int sFrames;
 static int sWatching; /* a driver is starting: its frames count */
+static Uint64 sSeenFrom; /* since when it has been starting in front of the player, in SDL's milliseconds */
 static char sNotice[1024];
+static pthread_mutex_t sStartLock = PTHREAD_MUTEX_INITIALIZER; /* sWatching and what the state says of this start */
 
 const char* portGpuDriverDir(void) {
     if (sDir[0] == '\0') {
@@ -246,6 +252,83 @@ static int packagePresent(const char* id) {
     return stat(path, &st) == 0 && S_ISREG(st.st_mode);
 }
 
+/* Whether the device's own driver can run the game, which needs Vulkan 1.3. Many older phones have less, and play with a driver of
+ * the player's own or not at all. */
+static int isSystemDriverEnough(void) {
+    static int sIsEnough = -1;
+    const char* const test = getenv("PCE_VULKAN_NEEDED"); /* ("1.9": as in host/src/vulkan/device.cpp) */
+    const uint32_t needed = test != NULL && strncmp(test, "1.", 2) == 0 ? VK_MAKE_API_VERSION(0, 1, atoi(test + 2), 0) : VK_API_VERSION_1_3;
+    PFN_vkGetInstanceProcAddr get;
+    PFN_vkCreateInstance create;
+    VkInstance instance = VK_NULL_HANDLE;
+    VkApplicationInfo app = {VK_STRUCTURE_TYPE_APPLICATION_INFO};
+    VkInstanceCreateInfo info = {VK_STRUCTURE_TYPE_INSTANCE_CREATE_INFO};
+    void* lib;
+    if (sIsEnough >= 0) {
+        return sIsEnough;
+    }
+    sIsEnough = 0;
+    lib = __real_dlopen("libvulkan.so", RTLD_NOW | RTLD_LOCAL); /* (kept: drivers don't like to be unloaded) */
+    get = lib != NULL ? (PFN_vkGetInstanceProcAddr)dlsym(lib, "vkGetInstanceProcAddr") : NULL;
+    create = get != NULL ? (PFN_vkCreateInstance)get(NULL, "vkCreateInstance") : NULL;
+    app.apiVersion = VK_API_VERSION_1_1;
+    info.pApplicationInfo = &app;
+    if (create != NULL && create(&info, NULL, &instance) == VK_SUCCESS) {
+        PFN_vkEnumeratePhysicalDevices list = (PFN_vkEnumeratePhysicalDevices)get(instance, "vkEnumeratePhysicalDevices");
+        PFN_vkGetPhysicalDeviceProperties look = (PFN_vkGetPhysicalDeviceProperties)get(instance, "vkGetPhysicalDeviceProperties");
+        PFN_vkDestroyInstance destroy = (PFN_vkDestroyInstance)get(instance, "vkDestroyInstance");
+        VkPhysicalDevice cards[4];
+        uint32_t i, count = 4;
+        if (list != NULL && look != NULL && list(instance, &count, cards) >= 0) {
+            for (i = 0; i < count; i++) {
+                VkPhysicalDeviceProperties card;
+                look(cards[i], &card);
+                sIsEnough = sIsEnough || card.apiVersion >= needed;
+            }
+        }
+        if (destroy != NULL) {
+            destroy(instance, NULL);
+        }
+    }
+    return sIsEnough;
+}
+
+/* While the app is out of sight, its end isn't the driver's doing: the player closes it, or the system does. But a driver that has
+ * shown nothing for SECONDS_STUCK hangs, and closing the app is then all that a player can do: it stays to blame. */
+static void setAway(int isAway) {
+    enum { SECONDS_STUCK = 60 };
+    pthread_mutex_lock(&sStartLock);
+    if (sWatching && (sState.starting[0] != '\0') == (isAway != 0)) {
+        if (isAway && sFrames == 0 && SDL_GetTicks() - sSeenFrom >= SECONDS_STUCK * 1000) {
+            fprintf(stderr, "[gpu driver] %s has shown nothing for %d seconds: it stays to blame\n", sUsingLabel, SECONDS_STUCK);
+        } else {
+            snprintf(sState.starting, sizeof(sState.starting), "%s", isAway ? "" : sUsing);
+            writeState();
+        }
+    }
+    if (!isAway) {
+        sSeenFrom = SDL_GetTicks();
+    }
+    pthread_mutex_unlock(&sStartLock);
+}
+
+static bool SDLCALL onAppEvent(void* user, SDL_Event* event) {
+    (void)user;
+    if (event->type == SDL_EVENT_WILL_ENTER_BACKGROUND || event->type == SDL_EVENT_TERMINATING) {
+        setAway(1);
+    } else if (event->type == SDL_EVENT_DID_ENTER_FOREGROUND) {
+        setAway(0);
+    }
+    return true;
+}
+
+/* The same from the activity itself: SDL's events need the program's own loop, which waits while the driver is loaded. */
+JNIEXPORT void JNICALL Java_io_github_papercutencore_PaperCutEncoreActivity_nativeSetAway(JNIEnv* env, jclass type, jboolean isAway) {
+    (void)env;
+    (void)type;
+    setAway(isAway ? 1 : 0);
+}
+
 /* Once, when Vulkan is asked for the first time. */
 static void decide(void) {
     PortGpuDriverGates g;
@@ -261,6 +344,10 @@ static void decide(void) {
     g.vulkan = 1;
     g.safe = portSettingsPeek(NULL, "safe_graphics", 0) != 0;
     g.packagePresent = sState.selected[0] != '\0' && packagePresent(sState.selected);
+    if (g.safe && g.packagePresent && !isSystemDriverEnough()) {
+        g.safe = 0; /* (the least that is asked of the card is no use without a driver that can draw the game) */
+        fprintf(stderr, "[gpu driver] safe graphics is on, but the device's own driver has no Vulkan 1.3: the picked one stays\n");
+    }
     use = portGpuDriverDecide(&sState, &g, crashed, sizeof(crashed), &sWhy);
     if (crashed[0] != '\0') {
         char label[160];
@@ -280,16 +367,25 @@ static void decide(void) {
     snprintf(sUsing, sizeof(sUsing), "%s", sState.selected);
     packageLabel(sUsing, sUsingLabel, sizeof(sUsingLabel), NULL);
     fprintf(stderr, "[gpu driver] starting %s\n", sUsingLabel);
+    pthread_mutex_lock(&sStartLock);
+    sSeenFrom = SDL_GetTicks();
+    sWatching = 1; /* (from here on: loading it can take a while, and the player may leave meanwhile) */
+    pthread_mutex_unlock(&sStartLock);
     sHandle = openDriver(sUsing, why, sizeof(why));
-    sWatching = sHandle != NULL;
+    if (sHandle != NULL) {
+        SDL_AddEventWatch(onAppEvent, NULL);
+    }
     if (sHandle == NULL) {
         fprintf(stderr, "[gpu driver] %s can't be used: %s\n", sUsingLabel, why);
         snprintf(sNotice, sizeof(sNotice), "%s",
                  portTrf("The GPU driver \"%s\" couldn't be loaded, so Paper Cut uses your device's own driver. Pick "
                          "another one, or the system driver, in Settings > Graphics > GPU driver.",
                          sUsingLabel));
+        pthread_mutex_lock(&sStartLock);
+        sWatching = 0;
         portGpuDriverStartFailed(&sState);
         writeState();
+        pthread_mutex_unlock(&sStartLock);
     }
 }
 
@@ -324,7 +420,7 @@ void portGpuDriverFrame(void) {
         SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_INFORMATION, "Paper Cut Encore", sNotice, NULL);
         sNotice[0] = '\0';
     }
-    if (sWatching && ++sFrames >= PORT_GPU_DRIVER_OK_FRAMES) {
+    if (sWatching && ++sFrames == PORT_GPU_DRIVER_OK_FRAMES) {
         portGpuDriverQuit();
         fprintf(stderr, "[gpu driver] %s drew %d frames: a good start\n", sUsingLabel, sFrames);
     }
@@ -332,10 +428,38 @@ void portGpuDriverFrame(void) {
 
 /* Also when the game is left on purpose: the driver isn't to blame then. */
 void portGpuDriverQuit(void) {
+    pthread_mutex_lock(&sStartLock);
     if (sWatching) {
         sWatching = 0;
         portGpuDriverStartDone(&sState);
         writeState();
+    }
+    pthread_mutex_unlock(&sStartLock);
+}
+
+/* No driver here can draw the game (host/src/graphics_problem.cpp): what the player can do about it, "" when there is nothing. */
+void pce_GetDriverAdvice(char* out, size_t size) {
+    char label[160];
+    out[0] = '\0';
+    ensureState();
+    if (sHandle != NULL) {
+        snprintf(out, size, "%s", portTrf("The GPU driver \"%s\" can't run this game. Pick another one in Settings > Graphics > GPU driver.", sUsingLabel));
+        return;
+    }
+    if (!portGpuDriverAdreno()) {
+        return;
+    }
+    packageLabel(sState.selected, label, sizeof(label), NULL);
+    if (sState.selected[0] != '\0' && portGpuDriverStateFailed(&sState, sState.selected)) {
+        /* (a crash and a driver that couldn't be loaded alike) */
+        snprintf(out, size, "%s",
+                 portTrf("The GPU driver \"%s\" isn't used any more, because it didn't start properly. To try it again, pick it in "
+                         "Settings > Graphics > GPU driver.",
+                         label));
+    } else {
+        snprintf(out, size, "%s",
+                 portTr("An Adreno graphics chip may get Vulkan 1.3 from a GPU driver of your own, such as Turnip. Turn on \"Custom GPU "
+                        "driver\" in the settings, then pick one in Settings > Graphics > GPU driver. That is at your own risk."));
     }
 }
 

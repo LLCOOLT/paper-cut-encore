@@ -71,6 +71,7 @@ void FitLetters() {
     ImFontAtlas* const fonts = ImGui::GetIO().Fonts;
     unsigned char* pixels = nullptr;
     int width = 0, height = 0;
+    BuildLetters();
     fonts->GetTexDataAsRGBA32(&pixels, &width, &height);
     const Sint64 most = SDL_GetNumberProperty(SDL_GetRendererProperties(s_Renderer), SDL_PROP_RENDERER_MAX_TEXTURE_SIZE_NUMBER, 0);
     if (most > 0 && height > most && width < most) {
@@ -291,13 +292,16 @@ bool RunLauncher(const LauncherHost& host, files::RomSource* game) {
         if (!host.chosen.empty()) {
             portLauncherPreselect(host.chosen.c_str());
         }
+        if (!host.isInGame) {
+            host.askForFilesIn("");
+        }
         while (!isChosen && !s_IsClosed) {
             char folder[4096];
             if (portLauncherRun(portSettingsUserPath(), nullptr, folder, sizeof(folder)) == 0) {
                 break;
             }
             std::string reason;
-            if (!host.findGame(folder, game, &reason)) {
+            if (!host.findGame(folder, game, &reason) && !(host.askForFilesIn(folder) && host.findGame(folder, game, &reason))) {
                 host.tellProblem(portTr(reason.c_str()));
             } else {
                 isChosen = host.isPrepared() || PrepareGame(host, *game);

@@ -284,6 +284,8 @@ static void TestVersions(const stdfs::path& root) {
     CHECK(Version(make("101", 128496, {"sound", "ui", "character", "map", "shaders", "effect"})) == files::ROM_101);
     CHECK(Version(make("half", 128496, {"sound", "ui", "character", "map"})) == files::ROM_INCOMPLETE);
     CHECK(Version(make("other", 5, {"sound", "ui", "character", "map"})) == files::ROM_UNKNOWN_VERSION);
+    stdfs::remove_all(root / "other/msg");
+    CHECK(Version(root / "other") == files::ROM_INCOMPLETE);
     CHECK(Version(make("nothing", 5, {})) == files::ROM_OTHER_GAME);
 }
 

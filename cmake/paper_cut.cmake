@@ -135,6 +135,10 @@ set_source_files_properties(${PAPER_CUT}/settings/features/update_check.cpp PROP
 set_source_files_properties(${PAPER_CUT}/settings/features/update_install.cpp PROPERTIES
   COMPILE_DEFINITIONS "PORT_UPDATE_PACKAGE=\"paper-cut-encore\";PORT_UPDATE_PROGRAM=\"$<IF:$<PLATFORM_ID:Windows>,Paper Cut Encore,paper-cut-encore>\";PORT_UPDATE_KEEPS=\"data/save/mods\";PORT_UPDATE_MAC=\"arm64\"")
 # Its own entry in Steam: Paper Cut's stays.
+# A build for trying out says so in its reports (game/include/encore/version.h): -DPCE_VERSION_SUFFIX=-test1
+set(PCE_VERSION_SUFFIX "" CACHE STRING "What stands behind the version in reports")
+set_source_files_properties(features/paper_cut/platform.cpp features/paper_cut/flight.cpp features/paper_cut/whats_new.cpp PROPERTIES
+  COMPILE_DEFINITIONS "PCE_VERSION_SUFFIX=\"${PCE_VERSION_SUFFIX}\"")
 set_source_files_properties(${PAPER_CUT}/settings/features/steam_shortcut.cpp PROPERTIES COMPILE_DEFINITIONS "PORT_STEAM_NAME=\"Paper Cut Encore\"")
 target_compile_definitions(paper_cut PRIVATE PORT_CLOUD_SYNC=1)  # saves through a folder that a cloud's program keeps
 if(WIN32)

@@ -440,6 +440,7 @@ void Presenter::Present(Texture* texture, const Region& crop, bool waits) {
         wait.pSemaphores = &renderer.m_Timeline;
         wait.pValues = &m_AcquiredSerial[m_Next];
         const DriverCall call;
+        const Renderer::WaitTime time(&renderer);
         Check(vkWaitSemaphores(device.device, &wait, ~0ull), "Waiting for the last picture");
     }
     uint32_t index = 0;

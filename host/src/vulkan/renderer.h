@@ -114,6 +114,21 @@ public:
     gfx::ShaderSource shaderSource;
     gfx::Options options;
     gfx::Statistics GetStatistics();
+
+    /** Counts the time of its life as waiting for the card. */
+    class WaitTime {
+    public:
+        explicit WaitTime(Renderer* renderer) : m_Renderer(renderer), m_Start(std::chrono::steady_clock::now()) {}
+        ~WaitTime() {
+            m_Renderer->waitedMicroseconds += static_cast<uint32_t>(
+                std::chrono::duration_cast<std::chrono::microseconds>(std::chrono::steady_clock::now() - m_Start).count());
+        }
+
+    private:
+        Renderer* m_Renderer;
+        std::chrono::steady_clock::time_point m_Start;
+    };
+    std::atomic<uint32_t> waitedMicroseconds{0};  // in this frame, by any thread
     // Set by the window's thread, without the lock: it must not wait for a thread that waits for the window.
     std::atomic<void*> window{nullptr};
     std::atomic<bool> windowResized{false};

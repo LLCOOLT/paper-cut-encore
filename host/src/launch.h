@@ -57,6 +57,10 @@ bool ReadLaunch(int argc, char** argv, Launch* launch, int* exitCode);
  */
 bool FindGame(const std::string& chosen, const std::string& data, files::RomSource* game, std::string* reason);
 
+/** Whether the system lets the program read what is in there; Android wants the player's leave for it, which can be taken back. */
+bool CanReadFilesIn(const std::string& place);
+/** Asks the player for that leave, and waits for the answer. True: the files can be read now, and couldn't be before. */
+bool AskForFilesIn(const std::string& place);
 /** Finds the update of the game where its files lie without the game's own. */
 bool FindUpdate(const std::string& chosen, std::string* update);
 /** An update that lies beside a copy of the game; "": none. */

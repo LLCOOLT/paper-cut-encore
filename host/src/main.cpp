@@ -176,9 +176,9 @@ int main(int argc, char** argv) {
     if (launch.isPreparing) {
         return PrepareShaders(launch);
     }
-#if defined(__APPLE__) && defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE
+#if defined(__ANDROID__) || (defined(__APPLE__) && defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE)
     if (launch.isChoosing && !launch.data.empty()) {
-        // Nobody sees an app's messages there. The game's own log starts with the game.
+        // Nobody sees an app's messages there. The game's own log starts with the game. (Android: LastStart.java reads it)
         pce::host::OpenLog(launch.data + "/logs/launcher.txt");
         setvbuf(stderr, nullptr, _IONBF, 0);
         fprintf(stderr, "The launcher starts\n");

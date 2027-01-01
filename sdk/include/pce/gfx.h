@@ -24,6 +24,7 @@ struct Card {
     uint32_t version = 0;  // of Vulkan, in Vulkan's own packing; 0: it has no Vulkan
     bool isStandIn = false;  // a program that draws in the card's place
     std::string missing;   // parts of Vulkan 1.3 that the driver should have and hasn't, with ", " between
+    std::string refused;   // the driver has all of it, but gave no device this time: what it said
 };
 
 /** Set these before the game starts; the device is made by nn::gfx::Device::Initialize. */
@@ -73,10 +74,14 @@ struct Statistics {
     uint32_t pipelinesBuilt;
     uint32_t texturesUploaded;
     float recordMilliseconds;    // turning the game's commands into Vulkan's
+    float waitMilliseconds;      // waiting for the card: long while `record` is short means that the card is the slow part
     uint64_t textureMemory;      // bytes held by images
     bool hasTextureTables;       // without them, whatever reads its textures by handle is left out: characters, many objects
 };
 Statistics GetStatistics();
+
+/** The card and its driver as the log names them: "NAME, Vulkan 1.3, driver ...". From any thread, at any time; "" before the start. */
+const char* GetCardText();
 
 /** Says in the log how much was asked for and how much there is, and throws std::bad_alloc. */
 [[noreturn]] void ThrowNoMemory(size_t bytes);

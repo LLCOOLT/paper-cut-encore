@@ -52,6 +52,8 @@ void MakeLettersAgain();
 
 /** The fonts were made again (portUiFontsFrame). */
 void RemakeFontTexture();
+/** Makes the sheet of the current fonts, without those that can't be read: one of them would leave the pages without any letters. */
+void BuildLetters();
 
 }  // namespace paper_cut
 }  // namespace pce

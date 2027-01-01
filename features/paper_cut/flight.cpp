@@ -21,6 +21,7 @@
 #include "encore/version.h"
 #include "explore_aids/ways.h"
 #include "framework/kit.h"
+#include "pce/gfx.h"
 #include "port/flight.h"
 #include "port/settings.h"
 #include "shared/shared.h"
@@ -84,6 +85,7 @@ public:
         if (!m_IsStarted) {
             m_IsStarted = true;
             GetLastRun();  // (kept before this run's takes its place)
+            portCrashReportFound();  // (written now: the next start has no log of that run any more)
             SDL_AddEventWatch(OnEvent, this);
             atexit([] { Get().End(CLEAN); });
             std::thread([this] { Watch(); }).detach();
@@ -95,8 +97,11 @@ public:
         m_Longest = std::max(m_Longest, time);
         m_InSecond++;
         if (now - m_Second >= std::chrono::seconds(1)) {
-            char line[160];
-            snprintf(line, sizeof(line), "%s %s: %d frames, the longest %.0f ms", GetTime().c_str(), room.c_str(), m_InSecond, m_Longest);
+            const pce::gfx::Statistics card = pce::gfx::GetStatistics();
+            char line[240];
+            snprintf(line, sizeof(line), "%s %s: %d frames, the longest %.0f ms; %u draws, %.1f ms of work, %.1f ms waiting for the card, %u MB of pictures",
+                     GetTime().c_str(), room.c_str(), m_InSecond, m_Longest, card.draws, card.recordMilliseconds, card.waitMilliseconds,
+                     static_cast<unsigned>(card.textureMemory >> 20));
             m_Second = now;
             m_InSecond = 0;
             m_Longest = 0.0f;
@@ -115,6 +120,15 @@ public:
             WriteLocked();
             m_IsEnded = true;
         }
+    }
+
+    std::string GetLastSeconds(size_t count) {
+        std::lock_guard<std::mutex> lock(m_Mutex);
+        std::string text;
+        for (size_t i = m_Seconds.size() > count ? m_Seconds.size() - count : 0; i < m_Seconds.size(); i++) {
+            text += m_Seconds[i] + "\n";
+        }
+        return text;
     }
 
     /** The launcher is over the game, which stands still then. */
@@ -183,7 +197,7 @@ private:
         if (m_IsEnded) {
             return;
         }
-        std::string text = std::string("Paper Cut Encore ") + PCE_VERSION + ", " + SDL_GetPlatform() + "\nThe run: " + m_State + "\n\nWhat happened:\n";
+        std::string text = std::string("Paper Cut Encore ") + PCE_BUILD + ", " + SDL_GetPlatform() + "\nThe card: " + pce::gfx::GetCardText() + "\nThe run: " + m_State + "\n\nWhat happened:\n";
         for (const std::string& line : m_Events) {
             text += line + "\n";
         }
@@ -224,6 +238,7 @@ pce::features::EachFrame s_Frame([] {
 
 void pce_NoteLauncher(bool isUp) { Recorder::Get().ShowLauncher(isUp); }
 void pce_NoteWait() { Recorder::Get().NoteWait(); }
+std::string pce_TellLastSeconds(size_t count) { return Recorder::Get().GetLastSeconds(count); }
 
 extern "C" {
 

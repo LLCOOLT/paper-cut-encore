@@ -18,6 +18,7 @@
 #include "pce/system.h"
 #include "port/boot_fail.h"
 #include "port/flight.h"
+#include "port/gpu_driver.h"
 #include "port/mem_guard.h"
 #include "port/mods.h"
 #include "port/settings.h"
@@ -130,6 +131,9 @@ void pce_StartBegins() {
     pce::SetExitListener([] {
         pce_StartIsDone();
         portMemGuardQuit();
+#if PORT_GPU_DRIVERS
+        portGpuDriverQuit();  // (a driver that was still starting isn't to blame)
+#endif
         portFlightQuit("closed");  // (else the next start says that it closed unexpectedly)
     });
     if (portSettingsPeek(nullptr, "safe_graphics", 0) != 0) {

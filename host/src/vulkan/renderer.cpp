@@ -458,6 +458,7 @@ bool Renderer::Wait(uint64_t serial, uint64_t nanoseconds) {
     VkResult result;
     {
         const DriverCall call;
+        const WaitTime time(this);
         result = vkWaitSemaphores(device.device, &info, nanoseconds);
     }
     if (result < 0 && (host::IsAppBackgrounded() || gfx::IsWindowClosing())) {
@@ -880,6 +881,7 @@ void Renderer::Present(ScanBuffers& buffers, int interval) {
     }
     m_Current.frames = m_Last.frames + 1;
     m_Current.skippedDraws += m_Last.skippedDraws;
+    m_Current.waitMilliseconds = waitedMicroseconds.exchange(0) / 1000.0f;
     m_Last = m_Current;
     m_Current = {};
     std::vector<uint8_t> cacheToSave;

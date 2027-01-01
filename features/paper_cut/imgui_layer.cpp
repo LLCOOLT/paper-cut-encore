@@ -1,6 +1,8 @@
 // Dear ImGui's shapes as pictures: everything Paper Cut draws over the game, on the hud's layer (hud/hud.h).
 #include "imgui_layer.h"
 
+#include <imgui_internal.h>
+
 #include <algorithm>
 #include <chrono>
 #include <cmath>
@@ -124,6 +126,21 @@ void MakeSmallerCopies(Texture* texture) {
     texture->left = texture->top = texture->right = texture->bottom = 0;
 }
 
+/** Whether Dear ImGui can read this font: tried beside its own small one, as a font that adds no letter can't be built alone. */
+bool IsReadable(const ImFontConfig& source) {
+    static const ImWchar ONE[] = {' ', ' ', 0};
+    ImFontAtlas trial;
+    trial.AddFontDefault();
+    ImFontConfig font = source;
+    font.DstFont = nullptr;
+    font.GlyphRanges = ONE;
+    font.FontDataOwnedByAtlas = true;  // (else it is copied)
+    trial.AddFont(&font);
+    const bool isReadable = trial.Build();
+    trial.Sources[1].FontDataOwnedByAtlas = false;
+    return isReadable;
+}
+
 /** The letters' texture, which takes the place of the one before when the fonts were made again. */
 void MakeFontTexture() {
     ImGuiIO& io = ImGui::GetIO();
@@ -133,6 +150,7 @@ void MakeFontTexture() {
     }
     unsigned char* pixels;
     int width, height;
+    BuildLetters();
     io.Fonts->GetTexDataAsRGBA32(&pixels, &width, &height);
     io.Fonts->SetTexID(AddTexture(width, height, pixels));
     // The sheet is copied now. Its own pixels (160 MB with all languages' letters) and the font files it was made from are only
@@ -561,6 +579,29 @@ hud::Painter s_Painter([](hud::Canvas& canvas) {
 }  // namespace
 
 void RemakeFontTexture() { MakeFontTexture(); }
+
+void BuildLetters() {
+    ImFontAtlas* const fonts = ImGui::GetIO().Fonts;
+    if (fonts->IsBuilt() || fonts->Build()) {
+        return;
+    }
+    // One font that can't be read and there are no letters at all. The program's own are fine: it is one of the system's, whose kind
+    // may change with an update, or a language pack's. The letters that only it has are missing then.
+    for (int i = fonts->Sources.Size - 1; i >= 0; i--) {
+        ImFontConfig& source = fonts->Sources[i];
+        if (source.MergeMode && !IsReadable(source)) {
+            fprintf(stderr, "[letters] a font can't be read and is left out: %s\n", source.Name);
+            if (source.FontDataOwnedByAtlas) {
+                ImGui::MemFree(source.FontData);
+            }
+            fonts->Sources.erase(&source);
+        }
+    }
+    ImFontAtlasUpdateSourcesPointers(fonts);
+    if (!fonts->Build()) {
+        fprintf(stderr, "[letters] the letters can't be made\n");
+    }
+}
 
 bool ReadTexture(ImTextureID id, int* width, int* height, std::vector<unsigned char>* rgba) {
     const Texture* const texture = GetTexture(id);

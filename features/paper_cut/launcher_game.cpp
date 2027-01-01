@@ -358,11 +358,10 @@ void launcherLicences() {
 
 // The same things as in whats_new.cpp, each with a button to where it is. A release changes both (docs/RELEASING.md).
 const LauncherNewsLine* launcherNews(int* count) {
-    enum { TAB_PLAY = 0 };  // (Text language is on it; extern/paper_cut/settings/launcher_ui.cpp)
     static const LauncherNewsLine LINES[] = {
-        {"Menus in Traditional Chinese, and fan translations of the game under Text language.", "Show##news_language", TAB_PLAY, nullptr, nullptr, false},
-        {"The game and its update can stay in two folders, and a RomFS image or a .nup works too.", nullptr, 0, nullptr, nullptr, false},
-        {"The game no longer closes in rooms where no partner is with Mario.", nullptr, 0, nullptr, nullptr, false},
+        {"On Android, the game no longer closes when a mode shows its results.", nullptr, 0, nullptr, nullptr, false},
+        {"It opens again on phones with a font it couldn't read.", nullptr, 0, nullptr, nullptr, false},
+        {"On Android, leaving the game while it starts no longer drops the GPU driver you picked.", nullptr, 0, nullptr, nullptr, false},
     };
     *count = static_cast<int>(std::size(LINES));
     return LINES;

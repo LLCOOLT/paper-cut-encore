@@ -100,9 +100,7 @@ typedef struct PADStatus {
   u8 analogA;
   u8 analogB;
   s8 err;
-#ifdef TARGET_PC
-  u32 extButton;
-#endif
+  u32 extButton;  // (always: Paper Cut's code and this game's own, which TARGET_PC isn't defined for, hand these to each other)
 } PADStatus;
 
 typedef enum PADAxisSign {

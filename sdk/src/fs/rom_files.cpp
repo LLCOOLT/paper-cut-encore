@@ -111,10 +111,11 @@ RomVersion GetRomVersion(RomFiles& files) {
             return size == VERSION_FILE_SIZE_101 ? ROM_UPDATE_ONLY : isKnown ? ROM_INCOMPLETE : ROM_OTHER_GAME;
         }
     }
-    if (!isKnown) {
+    if (!isKnown && size >= 0) {
         return ROM_UNKNOWN_VERSION;
     }
-    if (!files.HasFolder("shaders") || !files.HasFolder("effect")) {
+    // (without that text, or when it can't be opened, nothing is known of the version)
+    if (!isKnown || !files.HasFolder("shaders") || !files.HasFolder("effect")) {
         return ROM_INCOMPLETE;
     }
     return size == VERSION_FILE_SIZE_100 ? ROM_100 : ROM_101;

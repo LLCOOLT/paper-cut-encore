@@ -158,6 +158,9 @@ static void TestCards() {
     CHECK(DescribeProblem(card).find("without Vulkan") != std::string::npos && DescribeProblem(card).find("new enough") != std::string::npos);
     card.missing = "synchronization2";
     CHECK(DescribeProblem(card).find("lacks: synchronization2.") != std::string::npos);
+    card.missing.clear();
+    card.refused = "vkCreateDevice -3";
+    CHECK(DescribeProblem(card).find("this time (vkCreateDevice -3)") != std::string::npos && DescribeProblem(card).find("1.3") == std::string::npos);
     CHECK(DescribeProblem({}).find("No graphics card with Vulkan") != std::string::npos);
     const gfx::Card own = GetSystemCard();
     printf("this computer's: %s %04x:%04x\n", own.name.c_str(), own.vendor, own.device);

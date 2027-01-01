@@ -84,6 +84,7 @@ What it takes: a computer once, an Apple ID, and the IPA.
 3. Copy your game's folder into the app's folder: the **Files** app > On My iPhone > **PC Encore**, or from a
    computer through Finder's device window (Files tab). A RomFS image goes there too, with `romfs` in its
    name or ending in `.bin`, and so does a `.nup` file; the launcher finds it by itself.
+   You can also pick such a file with **A file** in the launcher: it is moved into that folder.
 4. For updates, add Paper Cut Encore's source in AltStore or SideStore (Sources, +):
    `https://github.com/LLCOOLT/paper-cut-encore/releases/latest/download/altstore-source.json`
 
@@ -98,7 +99,10 @@ release page (or let AltStore or SideStore do it). Saves, settings and mods stay
 
 - "Paper Cut Encore needs a graphics card with Vulkan 1.3": the message names the card it found, its Vulkan version and what is missing. It also says
   whether a newer driver helps or the card is too old, as far as that is known. Get drivers from the maker of the card. On phones only a
-  system update brings a newer driver, and many older ones never get it.
+  system update brings a newer driver, and many older ones never get it. A phone with an Adreno chip may also take a driver of your own, such
+  as Turnip: turn on **Custom GPU driver** in the settings, then pick one in **Settings > Graphics > GPU driver**. That is at your own risk.
+- "The GPU driver ... isn't used any more": pick it again in **Settings > Graphics > GPU driver**.
+- "Android doesn't let Paper Cut Encore read your game's files": allow it the access to all files in Android's settings.
 - After a crash, the next start offers the crash report. It is `last_crash.txt` in your save folder ([SAVE_FILES.md](SAVE_FILES.md) says
   where that is). On Linux, `start_linux.txt` in the data folder says how far the start got.
 - **Settings > General > Updates and help > Report a problem** gathers all of it for you.

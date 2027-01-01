@@ -64,7 +64,7 @@ public:
 enum RomVersion {
     ROM_OTHER_GAME,   // nothing that looks like this game
     ROM_UPDATE_ONLY,  // the update's files without the game's
-    ROM_INCOMPLETE,
+    ROM_INCOMPLETE,   // some of its files are missing or can't be opened
     ROM_UNKNOWN_VERSION,
     ROM_100,
     ROM_101,

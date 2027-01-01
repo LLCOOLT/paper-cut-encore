@@ -80,7 +80,7 @@ android {
         minSdk 28
         targetSdk 35
         versionCode pceVersionCode
-        versionName pceVersion
+        versionName pceVersion + (project.findProperty('pce.suffix') ?: '')  // -Ppce.suffix=-test1: a build for a player to try
 
         ndk {
             abiFilters abi
@@ -89,6 +89,7 @@ android {
         externalNativeBuild {
             cmake {
                 arguments '-DANDROID_STL=c++_static', '-DCMAKE_BUILD_TYPE=RelWithDebInfo',
+                    "-DPCE_VERSION_SUFFIX=${project.findProperty('pce.suffix') ?: ''}",
                     // newer phones have memory pages of 16 KB
                     '-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON'
                 if (project.hasProperty('pce.jobs')) {

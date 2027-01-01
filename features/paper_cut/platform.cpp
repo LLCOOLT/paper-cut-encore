@@ -99,6 +99,13 @@ struct Report {
         }
         const stdfs::file_time_type dumped = stdfs::last_write_time(shared::GetCrashReport(), noDump);
         const bool hasDump = !noDump && dumped > ended - SAME_RUN && dumped < ended + SAME_RUN;
+        // The card stopped (device_lost.cpp): the player was told then. Only after the program closed is the report offered as well;
+        // one that started itself again goes on with the game, and the report is there to be sent.
+        const bool isLost = what.empty() && log.find("[gpu lost] on ") != std::string::npos;
+        const bool isOffered = !isLost || log.find("[gpu lost] closed") != std::string::npos;
+        if (isLost) {
+            what = "the graphics card or its driver stopped";
+        }
         if (!hasDump && what.empty()) {
             return;
         }
@@ -106,10 +113,10 @@ struct Report {
         if (stdfs::last_write_time(file, isUntold) == ended && !isUntold) {
             return;  // (told before: the launcher was left without a game since)
         }
-        isNew = true;
+        isNew = isOffered;
         std::ofstream out(file, std::ios::binary);
         // (the line with the version tells whose crash it was: the window after a crash looks for the id)
-        out << "Paper Cut: Encore " PCE_VERSION "\nversion: Switch (" PORT_GAME_ID ")\n*** crash: " << (what.empty() ? "the game crashed" : what) << "\n";
+        out << "Paper Cut: Encore " PCE_BUILD "\nversion: Switch (" PORT_GAME_ID ")\n*** crash: " << (what.empty() ? "the game crashed" : what) << "\n";
         if (log.find("\nOut of memory") != std::string::npos) {
             out << "message: out of memory\n";  // (the window after a crash tells what helps)
         }

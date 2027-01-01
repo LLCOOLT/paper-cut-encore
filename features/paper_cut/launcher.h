@@ -37,6 +37,8 @@ struct LauncherHost {
     /** A phone's own dialogs, which return when the player has answered; empty: closed without choosing. A computer isn't asked. */
     std::function<std::string()> askForFolder;
     std::function<std::string(const std::string& filter)> askForFile;
+    /** Android's access to the player's files, asked for again when it was taken back; "": for the game played last. True: it is there again. */
+    std::function<bool(const std::string& chosen)> askForFilesIn;
     std::function<void(const std::string& text)> tellProblem;
 };
 

@@ -69,6 +69,8 @@ static bool HasExtension(const std::vector<VkExtensionProperties>& list, const c
 Device::Device() {}
 Device::~Device() {}
 
+static char s_CardText[900] = "";
+
 bool Device::Create(bool validation) {
     if (!LoadVulkan()) {
         Log("No Vulkan driver was found");
@@ -310,7 +312,8 @@ bool Device::Create(bool validation) {
     if (result != VK_SUCCESS || !LoadDeviceFunctions(device)) {
         Log("No Vulkan device: %d", static_cast<int>(result));
         describe(properties);
-        problem.missing = "vkCreateDevice (" + std::to_string(static_cast<int>(result)) + ")";
+        // (one that says no isn't too old: it may be short of memory, or hold on to what a program before it had)
+        (result != VK_SUCCESS ? problem.refused : problem.missing) = "vkCreateDevice " + std::to_string(static_cast<int>(result));
         return false;
     }
     vkGetDeviceQueue(device, queueFamily, 0, &queue);
@@ -349,8 +352,12 @@ bool Device::Create(bool validation) {
     VkFormatProperties format;
     vkGetPhysicalDeviceFormatProperties(physical, VK_FORMAT_D24_UNORM_S8_UINT, &format);
     hasD24S8 = !isPlain && (format.optimalTilingFeatures & VK_FORMAT_FEATURE_DEPTH_STENCIL_ATTACHMENT_BIT) != 0;
-    Log("%s, Vulkan %u.%u%s%s%s%s", properties.deviceName, VK_API_VERSION_MAJOR(properties.apiVersion),
-        VK_API_VERSION_MINOR(properties.apiVersion), hasAstc ? ", native ASTC" : "", unpacksBc ? ", BC pictures unpacked here" : "",
+    VkPhysicalDeviceVulkan12Properties driver = {VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_VULKAN_1_2_PROPERTIES};
+    VkPhysicalDeviceProperties2 withDriver = {VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PROPERTIES_2, &driver};
+    vkGetPhysicalDeviceProperties2(physical, &withDriver);
+    snprintf(s_CardText, sizeof(s_CardText), "%s, Vulkan %u.%u.%u, driver %s %s", properties.deviceName, VK_API_VERSION_MAJOR(properties.apiVersion),
+             VK_API_VERSION_MINOR(properties.apiVersion), VK_API_VERSION_PATCH(properties.apiVersion), driver.driverName, driver.driverInfo);
+    Log("%s%s%s%s%s", s_CardText, hasAstc ? ", native ASTC" : "", unpacksBc ? ", BC pictures unpacked here" : "",
         hostImportAlignment != 0 ? "" : ", no host memory import", layers.empty() ? "" : ", validated");
     pce_LinuxStartSay(std::string("graphics card taken: ") + properties.deviceName);
     return true;
@@ -580,4 +587,7 @@ void Device::Name(VkObjectType type, uint64_t handle, const char* name) const {
 }
 
 }  // namespace vk
+
+const char* gfx::GetCardText() { return vk::s_CardText; }
+
 }  // namespace pce

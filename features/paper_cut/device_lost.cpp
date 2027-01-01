@@ -31,6 +31,7 @@
 #include "quick_resume/quick_resume.h"
 
 void pce_StartIsDone();  // failed_start.cpp
+std::string pce_TellLastSeconds(size_t count);  // flight.cpp
 
 extern "C" {
 void portRestartAfterLoss(int toLauncher, int kept);  // restart.cpp
@@ -150,7 +151,8 @@ void OnLost(const char* what) {
     if (s_Frames < 30) {
         return;
     }
-    fprintf(stderr, "[gpu lost] %s\n", what);
+    // (from what is kept already: the card is asked nothing more, and the renderer may be in the middle of something)
+    fprintf(stderr, "[gpu lost] %s\n[gpu lost] on %s\n%s", what, pce::gfx::GetCardText(), pce_TellLastSeconds(10).c_str());
     s_IsLost = true;
     if (std::this_thread::get_id() == s_GameThread) {
         Act();
@@ -172,7 +174,8 @@ void Watch() {
         seconds = now != 0 && now == call ? seconds + 1 : 0;
         call = now;
         if (seconds >= HANGS_AFTER && !s_IsLost) {
-            fprintf(stderr, "[gpu lost] the driver hasn't come back from a call for %d s: this program ends, the place is the one kept last\n", seconds);
+            fprintf(stderr, "[gpu lost] the driver hasn't come back from a call for %d s: this program ends, the place is the one kept last\n"
+                    "[gpu lost] on %s\n%s", seconds, pce::gfx::GetCardText(), pce_TellLastSeconds(10).c_str());
             Count();
             *s_Say = SAY_CLOSED;
             portSettingsSave();
@@ -201,9 +204,13 @@ pce::features::EachFrame s_Frame([] {
         OnLost("a test");
     }
     if (*s_Say != SAY_NOTHING && ++s_Shown == 45) {
-        portSaveStateNotice(portTr(*s_Say == SAY_AGAIN ? "The graphics card stopped, so Paper Cut started again."
-                                                       : "Last time the graphics card stopped, so Paper Cut closed. If it happens again, try "
-                                                         "Safe graphics."));
+        std::string text = portTr(*s_Say == SAY_AGAIN ? "The graphics card stopped, so Paper Cut started again."
+                                                      : "Last time the graphics card stopped, so Paper Cut closed. If it happens again, try "
+                                                        "Safe graphics.");
+        if (portCrashReportLast() != nullptr) {
+            text += std::string("\n") + portTrf("A report is ready in the settings, under \"%s\".", portTr("Report a problem"));
+        }
+        portSaveStateNotice(text.c_str());
         *s_Say = SAY_NOTHING;
         portSettingsSave();
     }

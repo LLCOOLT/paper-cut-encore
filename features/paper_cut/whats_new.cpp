@@ -33,12 +33,12 @@ const PortPauseInfo PAGE = {"What's new", GetLines, nullptr, nullptr, nullptr, n
 extern "C" {
 
 const char portWhatsNewVersion[] = PCE_VERSION;
-const char portWhatsNewBuild[] = PCE_VERSION;
+const char portWhatsNewBuild[] = PCE_BUILD;
 
 const PortWhatsNewLine portWhatsNewHighlights[] = {
-    LINE(PORT_WHATS_NEW_ITEM, "Menus in Traditional Chinese, and fan translations of the game under Text language."),
-    LINE(PORT_WHATS_NEW_ITEM, "The game and its update can stay in two folders, and a RomFS image or a .nup works too."),
-    LINE(PORT_WHATS_NEW_ITEM, "The game no longer closes in rooms where no partner is with Mario."),
+    LINE(PORT_WHATS_NEW_ITEM, "On Android, the game no longer closes when a mode shows its results."),
+    LINE(PORT_WHATS_NEW_ITEM, "It opens again on phones with a font it couldn't read."),
+    LINE(PORT_WHATS_NEW_ITEM, "On Android, leaving the game while it starts no longer drops the GPU driver you picked."),
 };
 const int portWhatsNewHighlightCount = std::size(portWhatsNewHighlights);
 

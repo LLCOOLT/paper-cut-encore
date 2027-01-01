@@ -109,7 +109,7 @@ def make():
     wrong += [f"{a['event']}: {a['points']} points; the launcher takes 5, 10, 25 and 50" for a in achievements if a["points"] not in (5, 10, 25, 50)]
     if not any(a.get("type") == "win" for a in achievements):
         wrong.append("nothing wins the game")
-    return {"format": 1, "game": "paper-cut-encore", "source": "events", "versions": ">=0.1.0",
+    return {"format": 1, "game": "paper-cut-encore", "source": "events", "console": "switch", "versions": ">=0.1.0",
             "achievements": achievements, "leaderboards": leaderboards}, wrong
 
 

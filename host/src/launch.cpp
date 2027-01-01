@@ -25,10 +25,15 @@
 #include <mach-o/dyld.h>
 #include <TargetConditionals.h>
 #endif
+#if defined(__ANDROID__)
+#include <jni.h>
+#endif
 #if defined(PCE_USE_SDL3)
+#include <SDL3/SDL_events.h>
 #include <SDL3/SDL_filesystem.h>
 #include <SDL3/SDL_messagebox.h>
 #include <SDL3/SDL_system.h>
+#include <SDL3/SDL_timer.h>
 #include <SDL3/SDL_vulkan.h>
 #endif
 #endif
@@ -180,6 +185,32 @@ const char PACKAGE_REASON[] = "That is a game package, and those are encrypted. 
                               "game's files from your own copy: extracted into a folder, as one plain RomFS image (romfs.bin) or in a .nup file.";
 const char UPDATE_REASON[] = "That is only the update. The folder of the game itself is needed as well.";
 
+#if defined(__ANDROID__)
+/** A question to the app's activity about a place; -1: it can't be asked now. */
+int CallActivity(const char* method, const std::string& place) {
+    auto* const env = static_cast<JNIEnv*>(SDL_GetAndroidJNIEnv());
+    const auto activity = env != nullptr ? static_cast<jobject>(SDL_GetAndroidActivity()) : nullptr;
+    if (activity == nullptr) {
+        return -1;
+    }
+    int answer = -1;
+    const jclass type = env->GetObjectClass(activity);
+    const jmethodID id = env->GetMethodID(type, method, "(Ljava/lang/String;)I");
+    const jstring text = id != nullptr ? env->NewStringUTF(place.c_str()) : nullptr;
+    if (text != nullptr) {
+        answer = env->CallIntMethod(activity, id, text);
+        env->DeleteLocalRef(text);
+    }
+    if (env->ExceptionCheck()) {
+        env->ExceptionClear();
+        answer = -1;
+    }
+    env->DeleteLocalRef(type);
+    env->DeleteLocalRef(activity);
+    return answer;
+}
+#endif
+
 /** A folder, an image or a .nup, as far as FindGame has to know it. */
 struct Place {
     std::string path;
@@ -267,7 +298,51 @@ bool FindInFile(const std::string& file, files::RomVersion* version, std::string
 
 }  // namespace
 
+bool CanReadFilesIn(const std::string& place) {
+#if defined(__ANDROID__)
+    return CallActivity("pceCanReadFilesIn", place) != 0;
+#else
+    (void)place;
+    return true;
+#endif
+}
+
+bool AskForFilesIn(const std::string& place) {
+#if defined(__ANDROID__)
+    std::error_code error;
+    if (place.empty() || !stdfs::exists(stdfs::u8path(place), error) || CanReadFilesIn(place) || CallActivity("pceAskForFilesBegin", place) != 1) {
+        return false;
+    }
+    while (CallActivity("pceAskForFilesPoll", place) < 0) {
+        SDL_PumpEvents();
+        if (SDL_HasEvent(SDL_EVENT_QUIT)) {
+            return false;
+        }
+        SDL_Delay(20);
+    }
+    fprintf(stderr, "[launcher] asked for the access to files: %s\n", CanReadFilesIn(place) ? "given" : "not given");
+    return CanReadFilesIn(place);
+#else
+    (void)place;
+    return false;
+#endif
+}
+
+static bool FindFiles(const std::string& chosen, const std::string& data, files::RomSource* game, std::string* reason);
+
 bool FindGame(const std::string& chosen, const std::string& data, files::RomSource* game, std::string* reason) {
+    if (FindFiles(chosen, data, game, reason)) {
+        return true;
+    }
+    std::error_code error;
+    if (stdfs::exists(stdfs::u8path(chosen), error) && !CanReadFilesIn(chosen)) {
+        // The folders can be seen even then, so the rest looks like a game with files missing.
+        *reason = "Android doesn't let Paper Cut Encore read your game's files. Allow it the access to all files in Android's settings, then try again.";
+    }
+    return false;
+}
+
+static bool FindFiles(const std::string& chosen, const std::string& data, files::RomSource* game, std::string* reason) {
     if (chosen.compare(0, 10, "content://") == 0) {
         *reason = "Android doesn't let Paper Cut Encore read that file where it is. Choose the folder that it lies in instead, and allow the access to files.";
         return false;

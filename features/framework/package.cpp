@@ -161,10 +161,16 @@ void CheckTexts(const Package& package) {
             labels.push_back(option.label + "_" + ToCapitals(option.choices[i]));
         }
     }
+    // (the key pages get the names of thousands of choices later, from the program: one line for all of them)
+    size_t missing = 0;
+    std::string first;
     for (const std::string& label : labels) {
-        if (!label.empty() && FindText(label.c_str()) == nullptr) {
-            Complain(package, "texts/en.txt", "there is no text " + label);
+        if (!label.empty() && FindText(label.c_str()) == nullptr && missing++ == 0) {
+            first = label;
         }
+    }
+    if (missing > 0) {
+        Complain(package, "texts/en.txt", "there is no text " + first + (missing > 1 ? ", nor " + std::to_string(missing - 1) + " more" : ""));
     }
 }
 

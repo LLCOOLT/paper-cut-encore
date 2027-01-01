@@ -16,6 +16,10 @@
 #include "linux_start.h"
 
 extern "C" const char* portTr(const char* english);  // extern/paper_cut/include/port/tr.h
+#if defined(__ANDROID__) && defined(__aarch64__)
+extern "C" void pce_GetDriverAdvice(char* out, size_t size);  // android_driver.c
+extern "C" void portGpuDriverQuit(void);
+#endif
 
 namespace pce {
 namespace host {
@@ -76,7 +80,25 @@ GraphicsVerdict JudgeCard(const gfx::Card& card) {
     return GRAPHICS_UNKNOWN;
 }
 
+/** What a driver of the player's own has to do with it: Android on arm64. */
+static std::string GetDriverAdvice() {
+#if defined(__ANDROID__) && defined(__aarch64__)
+    char advice[1024];
+    pce_GetDriverAdvice(advice, sizeof(advice));
+    return advice;
+#else
+    return "";
+#endif
+}
+
 std::string DescribeProblem(const gfx::Card& card) {
+    const std::string advice = GetDriverAdvice();
+    if (!card.refused.empty()) {
+        return Fill(portTr("The graphics couldn't be started this time (%s). Close other apps and programs, then try again. If this comes "
+                           "back, restart your device."),
+                    card.refused) +
+               (advice.empty() ? "" : "\n\n" + advice);
+    }
     std::string text = portTr("Paper Cut Encore needs a graphics card with Vulkan 1.3.");
     const auto add = [&text](const std::string& more) { text += "\n\n" + more; };
     if (card.name.empty()) {
@@ -90,7 +112,8 @@ std::string DescribeProblem(const gfx::Card& card) {
         add(Fill(portTr("Its driver lacks: %s."), card.missing));
     }
 #if defined(__ANDROID__) || (defined(__APPLE__) && defined(TARGET_OS_IPHONE) && TARGET_OS_IPHONE)
-    add(portTr("On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it."));
+    add(!advice.empty() ? advice
+                        : portTr("On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it."));
 #else
     switch (JudgeCard(card)) {
     case GRAPHICS_TOO_OLD: add(portTr("This card is too old: no driver for it has Vulkan 1.3. The game needs a newer card or another computer.")); break;
@@ -147,9 +170,14 @@ void StopWithoutGraphics(const gfx::Card& found) {
         const gfx::Card own = GetSystemCard();
         card = own.name.empty() ? card : own;
     }
-    fprintf(stderr, "No graphics card can draw the game: \"%s\" %04x:%04x, Vulkan %s, lacks \"%s\"\n", card.name.c_str(), card.vendor, card.device,
-            GetVersionText(card.version).c_str(), card.missing.c_str());
+    fprintf(stderr, "No graphics card can draw the game: \"%s\" %04x:%04x, Vulkan %s, lacks \"%s\", refused \"%s\"\n", card.name.c_str(), card.vendor, card.device,
+            GetVersionText(card.version).c_str(), card.missing.c_str(), card.refused.c_str());
     pce_LinuxStartSay("stopped: no graphics card with Vulkan 1.3");
+#if defined(__ANDROID__) && defined(__aarch64__)
+    if (!card.refused.empty()) {
+        portGpuDriverQuit();  // (it may well work the next time)
+    }
+#endif
     TellProblem(DescribeProblem(card));
     // (at once: the game has begun, and none of it could go on or end in its own way)
     fflush(nullptr);

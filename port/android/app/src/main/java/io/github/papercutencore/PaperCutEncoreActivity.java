@@ -86,6 +86,7 @@ public class PaperCutEncoreActivity extends SystemBridge {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        LastStart.watch(getApplicationContext());
         // Extract bundled assets/ and features/ before SDL loads libmain.so and launches SDL_main.
         // (PrepareActivity has done it already, unless something other than the home screen started the game)
         extractBundledAssets(this);
@@ -130,6 +131,7 @@ public class PaperCutEncoreActivity extends SystemBridge {
     @Override
     protected void onResume() {
         super.onResume();
+        setAway(false);
         if (secondScreen == null) {
             secondScreen = new SecondScreen(this);
         }
@@ -141,8 +143,20 @@ public class PaperCutEncoreActivity extends SystemBridge {
         }
     }
 
+    /** Whoever leaves the app while a graphics driver starts doesn't make that driver a broken one (host/src/android_driver.c). */
+    private static native void nativeSetAway(boolean isAway);
+
+    private static void setAway(boolean isAway) {
+        try {
+            nativeSetAway(isAway);
+        } catch (UnsatisfiedLinkError e) {
+            // (the program's library isn't there yet, or has no such drivers)
+        }
+    }
+
     @Override
     protected void onPause() {
+        setAway(true);
         if (secondScreen != null) {
             secondScreen.stop();
         }
@@ -547,6 +561,35 @@ public class PaperCutEncoreActivity extends SystemBridge {
             }
         });
         return 1;
+    }
+
+    /** Whether the game's files there can be read (host/src/launch.cpp). The player can take the access back at any time. */
+    public int pceCanReadFilesIn(String place) {
+        return canReadFilesIn(place) || (place + "/").startsWith(getDataDir().getAbsolutePath() + "/") ? 1 : 0;
+    }
+
+    /** Asks for that access again; pceAskForFilesPoll says when the player has answered. */
+    public int pceAskForFilesBegin(String place) {
+        if (isFinishing() || isDestroyed()) {
+            return 0;
+        }
+        synchronized (pickerLock) {
+            pickFolderState = -1;
+            pickFolderPath = "";
+        }
+        runOnUiThread(() -> {
+            try {
+                askForFiles(place);
+            } catch (RuntimeException e) { // (no window now: the app is being closed)
+                Log.w(TAG, "can't ask for the access to files", e);
+                endAskForFiles();
+            }
+        });
+        return 1;
+    }
+
+    public int pceAskForFilesPoll(String place) {
+        return pickFolderState;
     }
 
     public int pcePickFolderPoll() {

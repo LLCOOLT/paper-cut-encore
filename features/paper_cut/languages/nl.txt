@@ -2142,6 +2142,21 @@ Gevonden: %s, met Vulkan %s.
 Its driver lacks: %s.
 Het stuurprogramma mist: %s.
 
+The GPU driver "%s" isn't used any more, because it didn't start properly. To try it again, pick it in Settings > Graphics > GPU driver.
+De GPU-driver "%s" wordt niet meer gebruikt, omdat hij niet goed startte. Om hem opnieuw te proberen, kies hem in Instellingen > Graphics > GPU-driver.
+
+The GPU driver "%s" can't run this game. Pick another one in Settings > Graphics > GPU driver.
+De GPU-driver "%s" kan dit spel niet draaien. Kies een andere in Instellingen > Graphics > GPU-driver.
+
+An Adreno graphics chip may get Vulkan 1.3 from a GPU driver of your own, such as Turnip. Turn on "Custom GPU driver" in the settings, then pick one in Settings > Graphics > GPU driver. That is at your own risk.
+Een Adreno-grafische chip kan soms Vulkan 1.3 krijgen met een eigen GPU-driver, zoals Turnip. Zet "Eigen GPU-driver" aan in de instellingen en kies er dan een in Instellingen > Graphics > GPU-driver. Dat is op eigen risico.
+
+The graphics couldn't be started this time (%s). Close other apps and programs, then try again. If this comes back, restart your device.
+De graphics konden deze keer niet worden gestart (%s). Sluit andere apps en programma's en probeer het opnieuw. Gebeurt dit weer, start je apparaat dan opnieuw op.
+
+Android doesn't let Paper Cut Encore read your game's files. Allow it the access to all files in Android's settings, then try again.
+Android laat Paper Cut Encore de bestanden van je spel niet lezen. Geef het in de instellingen van Android toegang tot alle bestanden en probeer het opnieuw.
+
 On a phone or tablet only an update of the system can bring a newer driver, and many older ones never get it.
 Op een telefoon of tablet kan alleen een update van het systeem een nieuwer stuurprogramma brengen, en veel oudere krijgen die nooit.
 
@@ -2160,14 +2175,14 @@ De instellingen van Paper Cut Encore: het tandwiel in het Startmenu, of {SETTING
 Paper Cut Encore's settings: the gear in the Start menu, or the three-bar button.
 De instellingen van Paper Cut Encore: het tandwiel in het Startmenu, of de knop met drie streepjes.
 
-Menus in Traditional Chinese, and fan translations of the game under Text language.
-Menu's in traditioneel Chinees, en fanvertalingen van het spel onder Teksttaal.
+On Android, the game no longer closes when a mode shows its results.
+Op Android sluit het spel niet meer als een modus zijn resultaten toont.
 
-The game and its update can stay in two folders, and a RomFS image or a .nup works too.
-Het spel en de update mogen in twee mappen blijven, en een RomFS-image of een .nup werkt ook.
+It opens again on phones with a font it couldn't read.
+Het opent weer op telefoons met een lettertype dat het niet kon lezen.
 
-The game no longer closes in rooms where no partner is with Mario.
-Het spel sluit niet meer af in kamers waar geen partner bij Mario is.
+On Android, leaving the game while it starts no longer drops the GPU driver you picked.
+Op Android raak je het gekozen GPU-stuurprogramma niet meer kwijt als je het spel tijdens het starten verlaat.
 
 Get Paper Cut
 Paper Cut downloaden
@@ -2180,3 +2195,6 @@ Paper Cut openen
 
 Paper Cut plays the GameCube version. It is on this device already.
 Paper Cut speelt de GameCube-versie. Het staat al op dit apparaat.
+
+A report is ready in the settings, under "%s".
+Er staat een rapport klaar in de instellingen, onder "%s".

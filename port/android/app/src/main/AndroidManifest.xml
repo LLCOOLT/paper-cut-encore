@@ -93,5 +93,11 @@
             android:excludeFromRecents="true"
             android:noHistory="true"
             android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <!-- The report of a start that crashed, for the app that the player sends it with (PrepareActivity). -->
+        <provider
+            android:name=".ReportProvider"
+            android:authorities="${applicationId}.report"
+            android:exported="false"
+            android:grantUriPermissions="true" />
     </application>
 </manifest>

@@ -46,6 +46,7 @@ extern "C" const char* pce_ios_bundle_dir();
 extern "C" int pce_ios_pick_folder_begin();
 extern "C" int pce_ios_pick_folder_poll(char* out, size_t size);
 extern "C" int pce_ios_pick_file_begin();
+extern "C" int portIosImportPicked(const char* path, char* out, size_t size);  // port/ios/paper_cut/ios_app.m
 extern "C" int pce_ios_pick_file_poll(char* out, size_t size);
 #endif
 #endif
@@ -403,7 +404,16 @@ std::string AskForFile(const std::string& title, const std::string& filter) {
         }
         SDL_Delay(10);
     }
-    return state == 1 ? std::string(picked) : std::string();
+    if (state != 1) {
+        return "";
+    }
+    // The system hands over a copy that it throws away again. A copy of the game goes into the app's own folder (moved, not copied
+    // once more), where the launcher finds it from then on.
+    char kept[4096] = {};
+    if (files::IsRomContainer(picked) && portIosImportPicked(picked, kept, sizeof(kept)) != 0) {
+        return kept;
+    }
+    return picked;
 #else
     (void)title;
     (void)filter;
@@ -479,6 +489,9 @@ bool RunLauncher(Launch* launch, bool isInGame) {
     shown.cancelPrepare = [] { CancelPrepare(); };
     shown.askForFolder = [] { return AskForFolder(launcher::GetText("LAUNCHER_CHOOSE")); };
     shown.askForFile = [](const std::string& filter) { return AskForFile(launcher::GetText("LAUNCHER_CHOOSE_FILE"), filter); };
+    shown.askForFilesIn = [launch](const std::string& chosen) {
+        return AskForFilesIn(ResolveRememberedPath(!chosen.empty() ? chosen : GetLastGame(launch->data)));
+    };
     shown.tellProblem = [](const std::string& text) { TellProblem(text); };
     files::RomSource game;
     if (!paper_cut::RunLauncher(shown, &game)) {
