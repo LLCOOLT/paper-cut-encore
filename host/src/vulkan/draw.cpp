@@ -526,6 +526,15 @@ Renderer::Program* Renderer::MakeProgram(const std::array<const ShaderModule*, S
             set.layout = layouts[i] = TableLayout(i - 4);
             continue;
         }
+        if (i == SMALL_TABLE_SET && program.usesTables) {
+            set.layout = layouts[i] = TableLayout(2);
+            for (const ShaderBinding& b : set.bindings) {
+                if (b.kind == BindingKind::Image) {
+                    Log("A program has images and small tables in one set: its images are missing");
+                }
+            }
+            continue;
+        }
         std::sort(set.bindings.begin(), set.bindings.end(),
                   [](const ShaderBinding& a, const ShaderBinding& b) { return a.binding < b.binding; });
         // A module can name one binding twice, with different types of the same contents.
@@ -827,7 +836,10 @@ VkPipeline Renderer::BuildPipeline(const PipelineKey& key, Program& program) {
         return VK_NULL_HANDLE;
     }
     if (result != VK_SUCCESS) {
-        Log("A pipeline could not be built: VkResult %d", static_cast<int>(result));
+        Log("A pipeline could not be built: VkResult %d, vertex %016llx, pixel %016llx%s", static_cast<int>(result),
+            static_cast<unsigned long long>(program.modules[STAGE_VERTEX] != nullptr ? program.modules[STAGE_VERTEX]->code : 0),
+            static_cast<unsigned long long>(program.modules[STAGE_PIXEL] != nullptr ? program.modules[STAGE_PIXEL]->code : 0),
+            program.usesTables ? ", with textures by handle" : "");
         pipeline = VK_NULL_HANDLE;
     }
     m_Current.pipelinesBuilt++;
@@ -855,8 +867,8 @@ VkDescriptorSet Renderer::AllocateSet(VkDescriptorSetLayout layout) {
             const VkDescriptorPoolSize sizes[] = {{VK_DESCRIPTOR_TYPE_UNIFORM_BUFFER, 8192},
                                                   {VK_DESCRIPTOR_TYPE_STORAGE_BUFFER, 2048},
                                                   {VK_DESCRIPTOR_TYPE_COMBINED_IMAGE_SAMPLER, 8192},
-                                                  {VK_DESCRIPTOR_TYPE_SAMPLED_IMAGE, 1024},
-                                                  {VK_DESCRIPTOR_TYPE_SAMPLER, 1024},
+                                                  {VK_DESCRIPTOR_TYPE_SAMPLED_IMAGE, device.hasSmallTables ? 16 * 1024u : 1024u},
+                                                  {VK_DESCRIPTOR_TYPE_SAMPLER, device.hasSmallTables ? 2048u : 1024u},
                                                   {VK_DESCRIPTOR_TYPE_STORAGE_IMAGE, 512}};
             VkDescriptorPoolCreateInfo info = {VK_STRUCTURE_TYPE_DESCRIPTOR_POOL_CREATE_INFO};
             info.maxSets = 2048;
@@ -889,12 +901,21 @@ bool Renderer::BindDescriptors(Program& program, bool compute) {
     };
     Info infos[96];
     VkWriteDescriptorSet writes[96];
-    if (program.usesTables) {
+    VkDescriptorSet* boundSets = compute ? m_BoundComputeSets : m_BoundGraphicsSets;
+    if (program.usesTables && device.hasSmallTables) {
+        UpdateSmallTables();
+    } else if (program.usesTables) {
         UpdateTables();
     }
-    VkDescriptorSet* boundSets = compute ? m_BoundComputeSets : m_BoundGraphicsSets;
     for (int s = 0; s < program.setCount; s++) {
         const Program::Set& set = program.sets[s];
+        if (s == SMALL_TABLE_SET && program.usesTables && device.hasSmallTables) {
+            if (boundSets[s] != m_Context->tables.small) {
+                boundSets[s] = m_Context->tables.small;
+                vkCmdBindDescriptorSets(m_Context->commands, point, program.layout, s, 1, &boundSets[s], 0, nullptr);
+            }
+            continue;
+        }
         if ((dirty >> s & 1) == 0) {
             continue;
         }

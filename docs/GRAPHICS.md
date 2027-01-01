@@ -42,8 +42,14 @@ bit 20 on. A draw binds only what its shaders use. Unbound slots get a null desc
 two large descriptor sets with the indices of the game's pools (`tables.cpp`): textures, with a binding for each view type,
 and samplers. They hold only the textures that the game asked a handle for (`nvnDeviceGetTextureHandle`); the others would
 have to be uploaded for nothing. Each submission that can be under way has its own pair, brought up to date when a draw
-needs it. A handle that leads nowhere reads zeros. A chip has to allow 165,184 such textures; where it allows fewer, those draws are left out,
-and the player is told that characters and objects will be missing (`features/paper_cut/device_guard.cpp`). `PCE_NO_TABLES=1` tries that.
+needs it. A handle that leads nowhere reads zeros. A chip has to allow 165,184 such textures and six sets.
+
+Where it doesn't, and on every Android phone, there are small tables instead: handles are then numbers of our own, counted
+from 1, so one ordinary set with 512 places for flat pictures, 512 for cubes and 64 samplers holds all of them. The shaders
+are changed for it when they are loaded (`UseSmallTables` in `shader.cpp`). It needs four sets, which every phone allows.
+The reason is Qualcomm's driver: it says that it can do the large ones, but a player's phone showed no characters with them.
+`PCE_SMALL_TABLES=1` tries the small ones anywhere. Where a chip can do neither, those draws are left out, and the player is
+told that characters and objects will be missing (`features/paper_cut/device_guard.cpp`). `PCE_NO_TABLES=1` tries that.
 
 **Which way is up.** Row 0 of a render target is at clip y = -1, which is the bottom of the screen: viewports and scissors
 count from the bottom. The game shows it in several places: the full-screen passes have v = 0 at y = -1, the tile lighting

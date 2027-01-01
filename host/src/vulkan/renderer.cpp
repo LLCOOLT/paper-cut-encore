@@ -337,6 +337,7 @@ Renderer::Context& Renderer::Begin(bool isKept) {
         vkResetDescriptorPool(device.device, context->descriptorPools[i], 0);
     }
     context->usedPools = 0;
+    context->tables.small = VK_NULL_HANDLE;
     context->sets.clear();
     if (context->usedQueries != 0) {
         vkResetQueryPool(device.device, context->queries, 0, context->usedQueries);
@@ -1045,6 +1046,7 @@ void Renderer::UpdateSampling() {
     m_GraphicsSets = m_ComputeSets = ~0u;
     for (std::unique_ptr<Context>& context : m_Contexts) {
         context->tables.hasSamplers = false;
+        context->tables.small = VK_NULL_HANDLE;
     }
 }
 

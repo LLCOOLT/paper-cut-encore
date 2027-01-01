@@ -50,6 +50,10 @@ struct ShaderBinding {
     bool isWritten;
 };
 
+/** Where the small tables go (tables.cpp): after the places of the images in their set. */
+static const int SMALL_TABLE_SET = 3;
+static const uint32_t SMALL_TEXTURES_BINDING = 40, SMALL_SAMPLERS_BINDING = 42;  // 40: flat pictures, 41: cubes
+
 struct ShaderModule {
     uint64_t id;  // different for each module
     uint64_t code = 0;  // the hash of the game's own code, for the log

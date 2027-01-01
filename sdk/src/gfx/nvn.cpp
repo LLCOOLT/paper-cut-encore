@@ -159,7 +159,9 @@ static void DeviceGetInteger(const NVNdevice*, int name, int* value) {
 }
 static NVNtextureHandle DeviceGetTextureHandle(const NVNdevice*, int texture, int sampler) {
     Renderer().NoteTextureHandle(texture);
-    const NVNtextureHandle handle = MakeHandle(texture, sampler);
+    // (Such a handle only goes into the data of shaders. The slots get theirs from MakeHandle itself.)
+    const NVNtextureHandle handle =
+        Renderer().device.hasSmallTables ? Renderer().MakeSmallHandle(texture, sampler) : MakeHandle(texture, sampler);
     pce::gfx::TellHandle(static_cast<uint32_t>(handle));
     return handle;
 }

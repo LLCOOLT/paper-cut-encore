@@ -338,13 +338,32 @@ bool Device::Create(bool validation) {
     // Five kinds of textures, all with the indices of the game's pool, and what else a stage binds.
     hasTables = hasTables && p12.maxPerStageDescriptorUpdateAfterBindSampledImages >= 5 * 0x8100 + 64 &&
                 p12.maxPerStageDescriptorUpdateAfterBindSamplers >= 0x200 + 64 && p12.maxPerStageUpdateAfterBindResources >= 5 * 0x8100 + 0x400;
-    if (getenv("PCE_NO_TABLES") != nullptr) {  // (for tests: as on a chip with smaller limits)
-        hasTables = false;
+    hasTables = hasTables && p.properties.limits.maxBoundDescriptorSets >= 6;
+#ifdef __ANDROID__
+    const bool wantsSmall = true;  // (Qualcomm's driver says that it can do the large ones, but a player's phone showed no characters with them)
+#else
+    const bool wantsSmall = !hasTables || getenv("PCE_SMALL_TABLES") != nullptr;
+#endif
+    if (wantsSmall && features.shaderSampledImageArrayDynamicIndexing) {
+        // Two kinds of textures, beside the 32 slots of each stage.
+        const VkPhysicalDeviceLimits& limits = p.properties.limits;
+        const uint32_t textures = std::min({limits.maxPerStageDescriptorSampledImages, limits.maxDescriptorSetSampledImages / 3, limits.maxPerStageResources / 2});
+        const uint32_t samplers = std::min(limits.maxPerStageDescriptorSamplers, limits.maxDescriptorSetSamplers / 3);
+        smallTextures = textures > 48 ? std::min((textures - 48) / 2, 512u) : 0;
+        smallSamplers = samplers > 40 ? std::min(samplers - 40, 64u) : 0;
+        hasSmallTables = smallTextures >= 32 && smallSamplers >= 8;
+        hasTables = hasTables || hasSmallTables;
+    }
+    hasNonUniformTextures = v12.shaderSampledImageArrayNonUniformIndexing != VK_FALSE;
+    if (getenv("PCE_NO_TABLES") != nullptr) {  // (for tests: as on a chip that can do neither)
+        hasTables = hasSmallTables = false;
     }
     if (!hasTables) {
         Log("This chip can't do the textures by handle that the game needs (it allows %u, needed are %u and three features): characters and many "
             "objects will be missing",
             p12.maxPerStageDescriptorUpdateAfterBindSampledImages, 5 * 0x8100 + 64);
+    } else if (hasSmallTables) {
+        Log("Textures by handle: small tables, %u textures and %u samplers", smallTextures, smallSamplers);
     }
     hostImportAlignment = hasHostImport ? host.minImportedHostPointerAlignment : 0;
     maxOverestimation = conservative.maxExtraPrimitiveOverestimationSize;

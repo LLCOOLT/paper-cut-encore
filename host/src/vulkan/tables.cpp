@@ -1,6 +1,11 @@
 // Textures that a shader reaches by a handle from its own data (bindless): two large descriptor sets with the same
 // indices as the game's descriptor pools. Each submission context has its own pair, so that nothing a running
 // submission reads is changed; what differs from the game's pool is written when a draw needs the tables.
+//
+// The second way, for drivers that can't do that or don't do it right (Device::hasSmallTables): the handles are numbers of
+// our own, counted from 0, so that a table is only as long as the game has handles. The shaders are changed for it when they
+// are loaded (UseSmallTables in shader.cpp). Both tables lie in one ordinary set, which is made anew when something in it
+// changes. That needs four sets and nothing beyond Vulkan 1.0 but the marks for indices that differ between pixels.
 
 #include <algorithm>
 
@@ -25,9 +30,125 @@ void Renderer::NoteTextureHandle(uint32_t texture) {
     }
 }
 
+uint32_t Renderer::SmallNumbers::Get(uint32_t item, uint32_t length) {
+    std::lock_guard<std::mutex> lock(mutex);
+    if (items.empty()) {
+        // No handle is 0, as in the game: what a shader reads where none was written stands for nothing.
+        items.push_back(~0u);
+        asked.push_back(~0ull);
+    }
+    const auto known = numbers.find(item);
+    uint32_t number = known != numbers.end() ? known->second : static_cast<uint32_t>(items.size());
+    if (known == numbers.end()) {
+        if (number < length) {
+            items.push_back(item);
+            asked.push_back(0);
+        } else {
+            // The one that the game hasn't asked for the longest.
+            number = static_cast<uint32_t>(std::min_element(asked.begin(), asked.end()) - asked.begin());
+            LogOnce(0x9800000002, "More handles than a small table has places (%u): the oldest go", length);
+            numbers.erase(items[number]);
+            items[number] = item;
+        }
+        numbers[item] = number;
+        changes++;
+    }
+    asked[number] = ++clock;
+    return number;
+}
+
+uint64_t Renderer::MakeSmallHandle(uint32_t texture, uint32_t sampler) {
+    return m_SmallTextures.Get(texture, device.smallTextures) | static_cast<uint64_t>(m_SmallSamplers.Get(sampler, device.smallSamplers)) << 20;
+}
+
+/** Brings the context's small tables up to date: another set when anything in them is different. */
+void Renderer::UpdateSmallTables() {
+    Tables& tables = m_Context->tables;
+    DescriptorPool* textures = m_State.textures.get();
+    DescriptorPool* samplers = m_State.samplers.get();
+    const uint32_t textureVersion = textures != nullptr ? textures->version.load() : 0;
+    const uint32_t samplerVersion = samplers != nullptr ? samplers->version.load() : 0;
+    const uint32_t changes = m_SmallTextures.changes.load() + m_SmallSamplers.changes.load();
+    // (What stands for a texture can be another one each time.)
+    if (tables.small != VK_NULL_HANDLE && m_Recording == nullptr && textures == tables.textures.get() && samplers == tables.samplers.get() &&
+        textureVersion == tables.textureVersion && samplerVersion == tables.samplerVersion && changes == tables.smallChanges) {
+        return;
+    }
+    tables.textures = m_State.textures;
+    tables.samplers = m_State.samplers;
+    tables.textureVersion = m_Recording == nullptr ? textureVersion : ~0u;
+    tables.samplerVersion = samplerVersion;
+    tables.smallChanges = changes;
+    const uint32_t textureCount = device.smallTextures, samplerCount = device.smallSamplers;
+    std::vector<VkDescriptorImageInfo> infos(2 * textureCount + samplerCount);
+    for (uint32_t i = 0; i < textureCount; i++) {
+        infos[i] = {VK_NULL_HANDLE, GetDummyView(TABLE_TYPES[0]), VK_IMAGE_LAYOUT_GENERAL};
+        infos[textureCount + i] = {VK_NULL_HANDLE, GetDummyView(TABLE_TYPES[1]), VK_IMAGE_LAYOUT_GENERAL};
+    }
+    for (uint32_t i = 0; i < samplerCount; i++) {
+        infos[2 * textureCount + i] = {m_DefaultSampler, VK_NULL_HANDLE, VK_IMAGE_LAYOUT_UNDEFINED};
+    }
+    if (textures != nullptr) {
+        std::lock_guard<std::mutex> lock(textures->mutex);
+        std::lock_guard<std::mutex> numbers(m_SmallTextures.mutex);
+        for (uint32_t i = 0; i < m_SmallTextures.items.size(); i++) {
+            const uint32_t index = m_SmallTextures.items[i];
+            Texture* texture = index < textures->textures.size() ? Seen(textures->textures[index].texture.get()) : nullptr;
+            if (texture == nullptr) {
+                continue;
+            }
+            const ViewDescription& description = textures->textures[index].view;
+            for (uint32_t type = 0; type < 2; type++) {
+                const VkImageView view = texture->TypeOfView(description) == TABLE_TYPES[type] ? texture->GetView(description, Texture::USE_SAMPLED)
+                                                                                             : VK_NULL_HANDLE;
+                if (view != VK_NULL_HANDLE) {
+                    infos[type * textureCount + i].imageView = view;
+                }
+            }
+        }
+    }
+    if (samplers != nullptr) {
+        std::lock_guard<std::mutex> lock(samplers->mutex);
+        std::lock_guard<std::mutex> numbers(m_SmallSamplers.mutex);
+        for (uint32_t i = 0; i < m_SmallSamplers.items.size(); i++) {
+            const uint32_t index = m_SmallSamplers.items[i];
+            if (index < samplers->samplers.size() && samplers->samplers[index] != VK_NULL_HANDLE) {
+                infos[2 * textureCount + i].sampler = Tune(samplers->samplers[index]);
+            }
+        }
+    }
+    auto isSame = [](const VkDescriptorImageInfo& a, const VkDescriptorImageInfo& b) { return a.sampler == b.sampler && a.imageView == b.imageView; };
+    if (tables.small != VK_NULL_HANDLE && std::equal(infos.begin(), infos.end(), tables.written.begin(), tables.written.end(), isSame)) {
+        return;
+    }
+    tables.small = AllocateSet(TableLayout(2));
+    VkWriteDescriptorSet writes[3];
+    for (uint32_t i = 0; i < 3; i++) {
+        writes[i] = {VK_STRUCTURE_TYPE_WRITE_DESCRIPTOR_SET};
+        writes[i].dstSet = tables.small;
+        writes[i].dstBinding = SMALL_TEXTURES_BINDING + i;
+        writes[i].descriptorCount = i < 2 ? textureCount : samplerCount;
+        writes[i].descriptorType = i < 2 ? VK_DESCRIPTOR_TYPE_SAMPLED_IMAGE : VK_DESCRIPTOR_TYPE_SAMPLER;
+        writes[i].pImageInfo = &infos[i * textureCount];
+    }
+    vkUpdateDescriptorSets(device.device, 3, writes, 0, nullptr);
+    tables.written.swap(infos);
+}
+
 VkDescriptorSetLayout Renderer::TableLayout(int which) {
     VkDescriptorSetLayout& layout = m_TableLayouts[which];
     if (layout != VK_NULL_HANDLE) {
+        return layout;
+    }
+    if (which == 2) {
+        const VkDescriptorSetLayoutBinding small[3] = {
+            {SMALL_TEXTURES_BINDING, VK_DESCRIPTOR_TYPE_SAMPLED_IMAGE, device.smallTextures, VK_SHADER_STAGE_FRAGMENT_BIT, nullptr},
+            {SMALL_TEXTURES_BINDING + 1, VK_DESCRIPTOR_TYPE_SAMPLED_IMAGE, device.smallTextures, VK_SHADER_STAGE_FRAGMENT_BIT, nullptr},
+            {SMALL_SAMPLERS_BINDING, VK_DESCRIPTOR_TYPE_SAMPLER, device.smallSamplers, VK_SHADER_STAGE_FRAGMENT_BIT, nullptr}};
+        VkDescriptorSetLayoutCreateInfo info = {VK_STRUCTURE_TYPE_DESCRIPTOR_SET_LAYOUT_CREATE_INFO};
+        info.bindingCount = 3;
+        info.pBindings = small;
+        Check(vkCreateDescriptorSetLayout(device.device, &info, nullptr, &layout), "vkCreateDescriptorSetLayout");
         return layout;
     }
     VkDescriptorSetLayoutBinding bindings[TYPE_COUNT];

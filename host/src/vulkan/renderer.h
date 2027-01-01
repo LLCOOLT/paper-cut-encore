@@ -102,6 +102,8 @@ public:
 
     /** The game asked for a handle of the texture with this index: shaders may use it without a binding. Any thread. */
     void NoteTextureHandle(uint32_t texture);
+    /** With small tables: the handle that stands for this texture and sampler there. */
+    uint64_t MakeSmallHandle(uint32_t texture, uint32_t sampler);
 
     // For the texture and memory parts, which are called while the lock is held.
     void FillNewTexture(Texture* texture);
@@ -170,6 +172,10 @@ private:
         Ref<DescriptorPool> textures, samplers;  // as they were with these versions
         uint32_t textureVersion = 0, samplerVersion = 0, handled = 0;
         bool hasSamplers = false;
+        // The small ones, one set of the context's own pools for both; null when it has to be made.
+        VkDescriptorSet small = VK_NULL_HANDLE;
+        std::vector<VkDescriptorImageInfo> written;
+        uint32_t smallChanges = 0;  // of the numbers, as they were then
     };
     /** What one submission uses until the GPU is done with it. */
     struct Context {
@@ -235,7 +241,7 @@ private:
         };
         Set sets[6];
         int setCount = 0;
-        bool usesTables = false;  // sets 4 and 5, whose layouts belong to the renderer
+        bool usesTables = false;  // sets 4 and 5, or the small ones in set 3; their layouts belong to the renderer
         VkPipeline compute = VK_NULL_HANDLE;
     };
     struct PipelineKey {
@@ -380,7 +386,19 @@ private:
     uint32_t m_PipelinesBuiltSinceSave = 0;
     std::chrono::steady_clock::time_point m_LastCacheSave;
     VkSampler m_DefaultSampler = VK_NULL_HANDLE;
-    VkDescriptorSetLayout m_TableLayouts[2] = {};
+    void UpdateSmallTables();
+    VkDescriptorSetLayout m_TableLayouts[3] = {};  // textures, samplers; both of the small ones
+    /** What the numbers in the small tables stand for. */
+    struct SmallNumbers {
+        std::mutex mutex;
+        std::vector<uint32_t> items;                     // by number: the index in the game's pool
+        std::vector<uint64_t> asked;                     // by number: when the game last asked for it
+        std::unordered_map<uint32_t, uint32_t> numbers;  // by index
+        uint64_t clock = 0;
+        std::atomic<uint32_t> changes{0};
+        uint32_t Get(uint32_t item, uint32_t length);
+    };
+    SmallNumbers m_SmallTextures, m_SmallSamplers;
     std::atomic<uint64_t> m_HandledTextures[TEXTURE_TABLE_SIZE / 64] = {};  // a bit for each index
     std::atomic<uint32_t> m_HandledCount{0};
     Buffer m_ZeroBuffer;  // for what is not bound

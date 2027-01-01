@@ -71,7 +71,11 @@ public:
     VkPhysicalDeviceMemoryProperties memoryProperties = {};
     VkDeviceSize hostImportAlignment = 0;  // 0: host memory cannot be imported
     bool hasNullDescriptor = false;
-    bool hasTables = false;  // descriptor sets large enough for textures by handle
+    bool hasTables = false;  // textures by handle can be done, in one of two ways
+    // The second way: small tables of what the game has handles for, in place of the game's whole pools (tables.cpp).
+    bool hasSmallTables = false;
+    uint32_t smallTextures = 0, smallSamplers = 0;  // their lengths
+    bool hasNonUniformTextures = false;  // the index into a table may differ from pixel to pixel
     bool hasConservativeRaster = false;
     float maxOverestimation = 0.0f;
     bool hasCustomBorderColor = false;
