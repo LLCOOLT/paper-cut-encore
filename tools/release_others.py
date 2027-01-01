@@ -2,7 +2,7 @@
 
 usage: release_others.py linux PROGRAM SHADER_TOOL [--strip TOOL]     the .tar.gz and the .zip that updates take; both files are of one processor
        release_others.py macos APP [APP]                              the .zip; signs for itself ("ad hoc") when nobody has signed it.
-                                                                      With the apps for both kinds of Mac: one for all (not in use: 0.1.0 is for Apple silicon only)
+                                                                      With the apps for both kinds of Mac: one for all, which players download
        release_others.py ios APP                                      the unsigned .ipa, and the source for AltStore and SideStore
        release_others.py android APK                                  takes the signed .apk over under its name
        release_others.py source                                       only that source, again, from the .ipa in OUT
@@ -146,7 +146,7 @@ def macos(o):
     name = '%s-%s-macos-%s.zip' % (NAME, version(), kind)
     zip_bundle(app, 'Paper Cut Encore.app/', os.path.join(o.out, name), ['recomplauncher.json'])
     add_sum(o.out, name)
-    if kind == 'universal': print('the programs look for ...-macos-arm64.zip and ...-macos-x64.zip (cmake/paper_cut.cmake): with this package alone nobody on a Mac is offered the update')
+    if kind == 'universal': print('the programs look for ...-macos-arm64.zip and ...-macos-x64.zip (cmake/paper_cut.cmake): make those two as well, or nobody on a Mac is offered the update')
     for made in update_delta.make(os.path.join(o.out, name), o.delta_from): add_sum(o.out, made)
 
 

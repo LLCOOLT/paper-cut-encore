@@ -31,7 +31,7 @@ A program runs only where the C library is as new as the one it was built with, 
 
 ### macOS
 
-There is an app for each kind of Mac, and each looks for its own package when it asks for updates: `...-macos-arm64.zip` and `...-macos-x64.zip`. Run the script once for each.
+Players download one app for both kinds of Mac, `...-macos-universal.zip`. When the app asks for updates it takes the smaller package for its own processor, `...-macos-arm64.zip` or `...-macos-x64.zip`. So run the script three times: with each app alone, then with both. The last run changes the first app it is given, so give it copies.
 
 Without a "Developer ID" the script signs the app for nobody ("ad hoc"), which a Mac with Apple silicon needs to start it at all. Players then have to allow it once in the system's settings. With a paid developer account, sign and notarize before the script packs it:
 

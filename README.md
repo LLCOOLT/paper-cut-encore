@@ -57,7 +57,7 @@ Not all of these are finished or fully tested yet; online play is experimental a
 | macOS | Apple silicon, hardly tested; Intel untested on a device |
 | Linux | x86-64, hardly tested; ARM64 untested on a device (tar.gz, AppImage, Flatpak; glibc 2.35+); Steam Deck untested |
 | iOS and iPadOS | sideloaded; iPhone hardly tested; iPad untested |
-| Android | arm64, tested in an emulator, untested on a device; x86_64 for Chromebooks, untested |
+| Android | arm64, and x86_64 for Chromebooks; tested in an emulator, untested on a device |
 
 A graphics chip with Vulkan 1.3 is needed (Metal on Apple's devices). Many older phones and graphics cards don't have it.
 

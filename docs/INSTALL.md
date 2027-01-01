@@ -36,8 +36,7 @@ Get it from
 |---|---|---|
 | Windows PC | `paper-cut-encore-<version>-windows-x64.zip` | Unzip it anywhere and start `Paper Cut Encore.exe`. |
 | Windows PC with an ARM processor (Snapdragon X) | `paper-cut-encore-<version>-windows-arm64.zip` | The same. |
-| Mac with Apple silicon (M1 or newer) | `paper-cut-encore-<version>-macos-arm64.zip` | Unzip it and open `Paper Cut Encore.app`. |
-| Mac with an Intel processor | `paper-cut-encore-<version>-macos-x64.zip` | The same. |
+| Mac, with Apple silicon or an Intel processor | `paper-cut-encore-<version>-macos-universal.zip` | Unzip it and open `Paper Cut Encore.app`. |
 | Linux PC | `paper-cut-encore-<version>-linux-x64.tar.gz` | Unpack it and start `paper-cut-encore`. |
 | Linux PC, one file | `Paper_Cut_Encore-<version>-x86_64.AppImage` | Allow it to run (`chmod +x`) and start it. |
 | Linux PC, Flatpak | `paper-cut-encore-<version>-linux-x64.flatpak` | `flatpak install --user` with the file's name. |
